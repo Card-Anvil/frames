@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "baseline": "a3667b09d8c1ed8daf832f232d747542d4ffc566",
+  "baseline": "3b50dded943160b0bd05e0fcd0b316ca28867337",
   "items": {
     "skill:packages/frame-kit/skills/psd-import/SKILL.md": {
-      "fingerprint": "ecfb218d78eb3079c7d092baa157fdb9f7786ef363c5e81ef8b6ea61259d6a74",
+      "fingerprint": "767730f13d039efd4c4fc2c858fa42becabd97dd868c9a84a4198083add4efdb",
       "snapshot": {
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
-        "packages/frame-kit/skills/psd-import/SKILL.md": "cc210d90d38cea36f26891d83270e0db39a387947beda9b69d1dba0d856c9686",
+        "packages/frame-kit/skills/psd-import/SKILL.md": "ac928cc9823218335ec46f50dfd56cec320089400968d2f043f14f641b7adaae",
         "packages/frame-kit/skills/psd-import/references/recipe.md": "78a14e6c466212b5f735bd5bed00f901110f4033b6e3e27548c16f0f82413101",
         "packages/frame-kit/src/cli/psd/assets.test.ts": "e444ed1289a0c41a2f08ccdb9a60313be2e54c8c920755595bf976d2f049ae59",
         "packages/frame-kit/src/cli/psd/assets.ts": "193b4818c0ac968293430fed2b827e432f73a161e23823bf3820c8546531d28c",
@@ -18,28 +18,21 @@
         "packages/frame-kit/src/cli/psd/recipe.ts": "4cd5cc35281efc58eda5f2ab500aafc32eb42588a270e77bac082a6e8e762add",
         "packages/frame-kit/src/layout/frameLayers.ts": "3165876ec21f1b12d297cfa7c1d94b4963f4a6f9a3f1fe585fb18fb225764b74"
       },
-      "head": "eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
-      "outcome": "updated",
-      "reason": "SKILL.md and references/recipe.md document the new render fields for templates that colour shapes in code (fill, enableMask, layerMask) and mask invert, from the Etched export. They also say frames ship no rightHalf: Card Anvil splits two-colour crowns, nyx inserts and nickname banners with its shared mask whatever a frame ships (buildRightHalfMaskedNode in src/konva/nodes/imageNodes.ts), and assets now warns on rightHalf.to and writeMasks.rightHalf. The legendary-crown guidance is corrected to enableMask plus the usual crowns diff.",
+      "head": "3b50dded943160b0bd05e0fcd0b316ca28867337",
+      "outcome": "no-change",
+      "reason": "Release 0.9.0: library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
       "evidence": [
-        "Changed: packages/frame-kit/extendscript/psd-export.jsx at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
-        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
-        "Changed: packages/frame-kit/skills/psd-import/references/recipe.md at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
-        "Changed: packages/frame-kit/src/cli/psd/assets.test.ts at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
-        "Changed: packages/frame-kit/src/cli/psd/assets.ts at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
-        "Changed: packages/frame-kit/src/cli/psd/export.test.ts at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
-        "Changed: packages/frame-kit/src/cli/psd/recipe.test.ts at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
-        "Changed: packages/frame-kit/src/cli/psd/recipe.ts at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1"
+        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 3b50dded943160b0bd05e0fcd0b316ca28867337"
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "3216e6c724a660a000d3f025d60d41e5d9e9e3d96e8e3383ec48e0d2f884ba28",
+      "fingerprint": "797954c1af12a1ffa24e82571360e933d234fe4021ec39fb58a463587acdfffe",
       "snapshot": {
         "_artifacts/domain_map.yaml": "e6368e3874e7cbe25cefd32e4d1dfc1ab4529b9ed9e113ec460ab6091d09c95b",
         "_artifacts/skill_spec.md": "5b93384c5ea194f3aea68b4a1e895beb8c1d6359f60531861969fdf0c86e2e71",
         "_artifacts/skill_tree.yaml": "dd26f40cbdf6ea76e51bd01d29c277c2b61a8ffa1983388701a1f784f7cf5747",
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
-        "packages/frame-kit/skills/psd-import/SKILL.md": "cc210d90d38cea36f26891d83270e0db39a387947beda9b69d1dba0d856c9686",
+        "packages/frame-kit/skills/psd-import/SKILL.md": "ac928cc9823218335ec46f50dfd56cec320089400968d2f043f14f641b7adaae",
         "packages/frame-kit/skills/psd-import/references/recipe.md": "78a14e6c466212b5f735bd5bed00f901110f4033b6e3e27548c16f0f82413101",
         "packages/frame-kit/src/cli/psd/assets.test.ts": "e444ed1289a0c41a2f08ccdb9a60313be2e54c8c920755595bf976d2f049ae59",
         "packages/frame-kit/src/cli/psd/assets.ts": "193b4818c0ac968293430fed2b827e432f73a161e23823bf3820c8546531d28c",
@@ -51,21 +44,11 @@
         "packages/frame-kit/src/cli/psd/recipe.ts": "4cd5cc35281efc58eda5f2ab500aafc32eb42588a270e77bac082a6e8e762add",
         "packages/frame-kit/src/layout/frameLayers.ts": "3165876ec21f1b12d297cfa7c1d94b4963f4a6f9a3f1fe585fb18fb225764b74"
       },
-      "head": "eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
-      "outcome": "updated",
-      "reason": "skill_tree.yaml synced to the revised SKILL.md description; skill_spec.md records the no-rightHalf decision, its evidence and the Photoshop verification; domain_map.yaml now describes checking the blend rather than shipping a rightHalf, and the vector-template fields. intent maintainer validate passes after rebasing onto trunk 0ff231e.",
+      "head": "3b50dded943160b0bd05e0fcd0b316ca28867337",
+      "outcome": "no-change",
+      "reason": "Release 0.9.0: library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
       "evidence": [
-        "Changed: _artifacts/domain_map.yaml at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
-        "Changed: _artifacts/skill_spec.md at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
-        "Changed: _artifacts/skill_tree.yaml at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
-        "Changed: packages/frame-kit/extendscript/psd-export.jsx at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
-        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
-        "Changed: packages/frame-kit/skills/psd-import/references/recipe.md at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
-        "Changed: packages/frame-kit/src/cli/psd/assets.test.ts at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
-        "Changed: packages/frame-kit/src/cli/psd/assets.ts at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
-        "Changed: packages/frame-kit/src/cli/psd/export.test.ts at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
-        "Changed: packages/frame-kit/src/cli/psd/recipe.test.ts at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
-        "Changed: packages/frame-kit/src/cli/psd/recipe.ts at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1"
+        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 3b50dded943160b0bd05e0fcd0b316ca28867337"
       ]
     },
     "source:.prettierignore": {
