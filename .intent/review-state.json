@@ -64,15 +64,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "a8826beac4d4dfda84a5dcfb9952cdc983c151dcca9ffaf7be2dc0cc7d803529",
+      "fingerprint": "f7ba2d8fa9d9dabb58eff85976995edff41e23936cbae87eebada054ddd676eb",
       "snapshot": {
-        "README.md": "d015bff4f6c527bbe630caa51552fdc222f61447fc72dda9e2ef626b5ce559c3"
+        "README.md": "2c9e88443b5ee12cdffe7c42d112e8f5c8e560c241334388c7748babc39fca1d"
       },
-      "head": "a3667b09d8c1ed8daf832f232d747542d4ffc566",
-      "outcome": "updated",
-      "reason": "New psd-import skill written with the frame-kit psd command; checked against the source and a Crimson Fang parity run",
+      "head": "90ec2b3959d49f3e6d41983825b3ef795944ecfe",
+      "outcome": "no-change",
+      "reason": "Root README only gains the frame-kit psd line in its command list after merging trunk's m15 note; the psd-import guidance is unaffected",
       "evidence": [
-        "Changed: README.md at a3667b09d8c1ed8daf832f232d747542d4ffc566"
+        "Changed: README.md at 90ec2b3959d49f3e6d41983825b3ef795944ecfe"
       ]
     },
     "source:packages/frame-kit/README.md": {
