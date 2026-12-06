@@ -283,6 +283,11 @@ type: {
 }
 ```
 
+The P/T text works the same way. Card Anvil draws it in the `pt` box's `color`
+on every card, vehicles included, so a frame whose vehicle plate (`pt.v`) is
+darker than its other plates says so: M15 gives its `pt` box
+`{ when: { frameColor: "v" }, style: { color: "white" } }`.
+
 ## Frames without frame art
 
 A layout whose `base` is empty has no frame art: the art runs to the edges, and

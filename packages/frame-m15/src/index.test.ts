@@ -67,6 +67,24 @@ describe("M15 frame", () => {
     expect(resolved.collectorInfo?.color).toBe("black");
   });
 
+  // The vehicle P/T plate is dark and every other plate light, so the P/T
+  // text is white on a vehicle alone. The renderer draws black otherwise.
+  it.each(["normal", "saga"] as const)(
+    "draws %s's P/T white on a vehicle only",
+    (layout) => {
+      const { boxes } = m15Frame.config.layouts[layout];
+      const color = (frameColor: "v" | "a" | "r") =>
+        resolveBoxOverrides(boxes, {
+          border: "default",
+          settings: {},
+          frameColor,
+        }).pt?.color;
+      expect(color("v")).toBe("white");
+      expect(color("a")).toBeUndefined();
+      expect(color("r")).toBeUndefined();
+    },
+  );
+
   // Planeswalkers ship no border mask, so no border color ever reaches them.
   it("never restyles the planeswalker's collector text", () => {
     const { boxes } = m15Frame.config.layouts.normal_planeswalker;
