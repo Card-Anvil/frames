@@ -14,10 +14,12 @@ skills:
       Use when building a Card Anvil frame's art from a layered Photoshop
       template (.psd), such as a Proxyshop template: writing or fixing a
       `frame-kit psd` recipe, exporting layer combinations from Photoshop,
-      generating the frame's sheets, crops, crowns, masks and two-colour
-      rightHalf blend, reading report.json failures, or turning boxes.draft.ts
-      into the frame's boxes. Not for hand-drawn art, tuning boxes visually
-      (frame-kit studio), or packaging frames (frame-kit validate/build).
+      generating the frame's sheets, crops, crowns and masks, checking the
+      two-colour blend, reading report.json failures, turning boxes.draft.ts
+      into the frame's boxes, or colouring a template whose shapes are coloured
+      in code, such as Proxyshop's vector templates. Not for hand-drawn art,
+      tuning boxes visually (frame-kit studio), or packaging frames (frame-kit
+      validate/build).
     sources:
       - Card-Anvil/frames:packages/frame-kit/src/cli/psd/*.ts
       - Card-Anvil/frames:packages/frame-kit/extendscript/psd-export.jsx

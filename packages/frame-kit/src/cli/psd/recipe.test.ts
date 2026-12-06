@@ -54,6 +54,63 @@ describe("expandRecipe", () => {
     ).toThrow(PackagingError);
   });
 
+  it("fills fill colours and mask paths from the row", () => {
+    const renders = expandRecipe({
+      frame: "t",
+      tables: {
+        colors: [
+          { c: "w", pin: "#FCFEFF" },
+          { c: "u", pin: "0075be" },
+        ],
+      },
+      renders: [
+        {
+          name: "base/{c}",
+          each: "colors",
+          show: ["Pinlines"],
+          fill: [{ layer: "Pinlines", color: "{pin}" }],
+          enableMask: ["Pinlines/Shape/{c}"],
+        },
+        { name: "mask/blend", layerMask: "Masks/1/2" },
+      ],
+    });
+    expect(renders).toEqual([
+      {
+        name: "base/w",
+        show: ["Pinlines"],
+        hide: [],
+        fill: [{ layer: "Pinlines", color: "fcfeff" }],
+        enableMask: ["Pinlines/Shape/w"],
+      },
+      {
+        name: "base/u",
+        show: ["Pinlines"],
+        hide: [],
+        fill: [{ layer: "Pinlines", color: "0075be" }],
+        enableMask: ["Pinlines/Shape/u"],
+      },
+      { name: "mask/blend", show: [], hide: [], layerMask: "Masks/1/2" },
+    ]);
+  });
+
+  it("refuses a fill colour that is not #rrggbb", () => {
+    expect(() =>
+      expandRecipe({
+        frame: "t",
+        renders: [{ name: "x", fill: [{ layer: "Pinlines", color: "#fff" }] }],
+      }),
+    ).toThrow(/Render "x": fill colour "#fff" is not "#rrggbb"/);
+  });
+
+  it("refuses a layerMask render that also shows or fills", () => {
+    expect(() =>
+      expandRecipe({
+        frame: "t",
+        renders: [{ name: "x", layerMask: "Masks/1/2", show: ["Border"] }],
+      }),
+    ).toThrow(/Render "x": layerMask renders the mask on its own/);
+  });
+
   it("refuses two renders of one name", () => {
     expect(() =>
       expandRecipe({

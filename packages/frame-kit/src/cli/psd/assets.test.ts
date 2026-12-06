@@ -212,6 +212,62 @@ describe("masks", () => {
     expect(top.data[(9 * 16 + 3) * 4 + 3]).toBe(0);
   });
 
+  it("inverts a mask after everything else", async () => {
+    await render("mask/body", 16, 16, [
+      { x: 0, y: 0, width: 16, height: 16, color: RED },
+    ]);
+    // The body with its top quarter masked away, as a legendary crown does.
+    await render("mask/body-legendary", 16, 16, [
+      { x: 0, y: 4, width: 16, height: 12, color: RED },
+    ]);
+    // A ramp, opaque on the left.
+    await render("mask/ramp", 16, 16, [
+      {
+        x: 0,
+        y: 0,
+        width: 16,
+        height: 16,
+        color: (x) => [255, 255, 255, 255 - x * 17],
+      },
+    ]);
+    const report = await build({
+      canvas: [16, 16],
+      masks: {
+        legendary: {
+          union: ["mask/body"],
+          minus: ["mask/body-legendary"],
+          invert: true,
+        },
+        ramp: { union: ["mask/ramp"], invert: true },
+      },
+      writeMasks: { legendary: "legendary.png", ramp: "ramp.png" },
+    });
+    expect(report.failures).toEqual([]);
+    expect(report.warnings).toEqual([]);
+    expect(report.masks.legendary?.coverage).toBe(0.75);
+    const legendary = await asset("legendary.png");
+    expect(legendary.data[(2 * 16 + 8) * 4 + 3]).toBe(0);
+    expect(legendary.data[(8 * 16 + 8) * 4 + 3]).toBe(255);
+    const ramp = await asset("ramp.png");
+    expect(ramp.data[(8 * 16 + 0) * 4 + 3]).toBe(0);
+    expect(ramp.data[(8 * 16 + 15) * 4 + 3]).toBe(255);
+  });
+
+  it("warns when a frame would ship its own rightHalf", async () => {
+    await render("mask/a", 16, 16, [
+      { x: 8, y: 0, width: 8, height: 16, color: RED },
+    ]);
+    const report = await build({
+      canvas: [16, 16],
+      masks: { rightHalf: { union: ["mask/a"] } },
+      writeMasks: { rightHalf: "rightHalf.png" },
+    });
+    expect(report.failures).toEqual([]);
+    expect(report.warnings).toEqual([
+      expect.stringMatching(/^writeMasks\.rightHalf: .*shared rightHalf/),
+    ]);
+  });
+
   it("warns when two shapes that should match do not", async () => {
     await render("mask/a", 16, 16, [
       { x: 0, y: 0, width: 8, height: 16, color: RED },
@@ -271,6 +327,10 @@ describe("rightHalf", () => {
       { pairs: [{ P: "RB", a: "r", b: "b" }] },
     );
     expect(report.failures).toEqual([]);
+    // Writing it is allowed, for inspection, but a frame should not ship it.
+    expect(report.warnings).toEqual([
+      expect.stringMatching(/^rightHalf\.to: .*shared rightHalf/),
+    ]);
     expect(report.rightHalf["pair/RB"]).toBeLessThan(1);
     expect(report.rightHalf.profile).toEqual({
       "10%": 20,

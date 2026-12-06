@@ -5,10 +5,14 @@
 //   out      absolute output folder (forward slashes)
 //   dump     true to write layers.json
 //   baseline { hide: [paths], show: [paths], clear: [group paths] }
-//   renders  [{ name, show: [paths], hide: [paths] }] — already expanded
-// Every render starts from the baseline, applies its own hide/show, and is
-// saved as a flattened full-canvas PNG at <out>/raw/<name>.png. The document
-// itself is never saved.
+//   renders  [{ name, show: [paths], hide: [paths],
+//              fill?: [{ layer, color: "rrggbb" }], enableMask?: [paths],
+//              layerMask?: path }] — already expanded
+// Every render starts from the baseline, applies its own hide/show, then its
+// fills and masks, and is saved as a flattened full-canvas PNG at
+// <out>/raw/<name>.png. A layerMask render instead hides everything and draws
+// that layer's mask alone. Whatever a render adds or turns on is taken away
+// again before the next one, and the document itself is never saved.
 
 /* global PSD_IMPORT */
 
@@ -135,6 +139,51 @@
     return info;
   }
 
+  function layerDesc(l) {
+    var ref = new ActionReference();
+    ref.putIdentifier(charIDToTypeID("Lyr "), l.id);
+    return executeActionGet(ref);
+  }
+  function hex2(v) {
+    var s = Math.max(0, Math.min(255, Math.round(v))).toString(16);
+    return s.length < 2 ? "0" + s : s;
+  }
+
+  // A solid-fill or shape layer's own colour, as six hex digits, or null.
+  function fillColor(l) {
+    try {
+      var d = layerDesc(l);
+      var adj = d.getList(stringIDToTypeID("adjustment")).getObjectValue(0);
+      var c = adj.getObjectValue(charIDToTypeID("Clr "));
+      return (
+        hex2(c.getDouble(charIDToTypeID("Rd  "))) +
+        hex2(c.getDouble(charIDToTypeID("Grn "))) +
+        hex2(c.getDouble(charIDToTypeID("Bl  ")))
+      );
+    } catch (e) {
+      return null;
+    }
+  }
+
+  // { pixel, enabled, vector } when the layer has a layer or vector mask.
+  function maskInfo(l) {
+    try {
+      var d = layerDesc(l);
+      var key = function (k) {
+        var id = stringIDToTypeID(k);
+        return d.hasKey(id) && d.getBoolean(id);
+      };
+      var m = {
+        pixel: key("hasUserMask"),
+        enabled: key("userMaskEnabled"),
+        vector: key("hasVectorMask"),
+      };
+      return m.pixel || m.vector ? m : null;
+    } catch (e) {
+      return null;
+    }
+  }
+
   function dumpTree(container) {
     var out = [];
     for (var i = 0; i < container.layers.length; i++) {
@@ -147,12 +196,18 @@
         blend: String(l.blendMode),
         bounds: bounds(l),
       };
+      var mask = maskInfo(l);
+      if (mask) n.mask = mask;
       if (l.typename === "LayerSet") {
         n.children = dumpTree(l);
       } else {
         n.kind = String(l.kind);
         n.clipped = l.grouped;
         if (l.kind === LayerKind.TEXT) n.text = textInfo(l);
+        if (l.kind === LayerKind.SOLIDFILL) {
+          var color = fillColor(l);
+          if (color) n.fill = color;
+        }
       }
       out.push(n);
     }
@@ -176,6 +231,83 @@
       setVisible(p, true);
       p = p.parent;
     }
+  }
+
+  // ---- fills and masks ----
+
+  // Make `l` the active layer without changing what is visible.
+  function select(l) {
+    var ref = new ActionReference();
+    ref.putIdentifier(charIDToTypeID("Lyr "), l.id);
+    var d = new ActionDescriptor();
+    d.putReference(charIDToTypeID("null"), ref);
+    d.putBoolean(charIDToTypeID("MkVs"), false);
+    executeAction(charIDToTypeID("slct"), d, DialogModes.NO);
+  }
+
+  // A Solid Color fill directly above `target`, clipped to it, so it covers
+  // exactly the pixels `target` draws: Proxyshop's create_color_layer, placed
+  // explicitly rather than wherever Photoshop puts a new layer.
+  function addFill(target, hex) {
+    select(target);
+    var rgb = new ActionDescriptor();
+    rgb.putDouble(charIDToTypeID("Rd  "), parseInt(hex.substr(0, 2), 16));
+    rgb.putDouble(charIDToTypeID("Grn "), parseInt(hex.substr(2, 2), 16));
+    rgb.putDouble(charIDToTypeID("Bl  "), parseInt(hex.substr(4, 2), 16));
+    var solid = new ActionDescriptor();
+    solid.putObject(charIDToTypeID("Clr "), charIDToTypeID("RGBC"), rgb);
+    var content = new ActionDescriptor();
+    content.putObject(charIDToTypeID("Type"), stringIDToTypeID("solidColorLayer"), solid);
+    var ref = new ActionReference();
+    ref.putClass(stringIDToTypeID("contentLayer"));
+    var d = new ActionDescriptor();
+    d.putReference(charIDToTypeID("null"), ref);
+    d.putObject(charIDToTypeID("Usng"), stringIDToTypeID("contentLayer"), content);
+    executeAction(charIDToTypeID("Mk  "), d, DialogModes.NO);
+    var fill = doc.activeLayer;
+    fill.move(target, ElementPlacement.PLACEBEFORE);
+    fill.grouped = true;
+    return fill;
+  }
+
+  function setMaskEnabled(l, on) {
+    var ref = new ActionReference();
+    ref.putIdentifier(charIDToTypeID("Lyr "), l.id);
+    var props = new ActionDescriptor();
+    props.putBoolean(charIDToTypeID("UsrM"), on);
+    var d = new ActionDescriptor();
+    d.putReference(charIDToTypeID("null"), ref);
+    d.putObject(charIDToTypeID("T   "), charIDToTypeID("Lyr "), props);
+    executeAction(charIDToTypeID("setd"), d, DialogModes.NO);
+  }
+
+  function requireMask(l, path) {
+    var m = maskInfo(l);
+    if (!m || !m.pixel) throw new Error("No layer mask: " + path);
+    return m;
+  }
+
+  // A new top-level layer holding `l`'s layer mask as white, with every other
+  // top-level layer hidden. The mask's area outside its bounds counts too.
+  function maskAlone(l, path) {
+    requireMask(l, path);
+    for (var i = 0; i < doc.layers.length; i++) setVisible(doc.layers[i], false);
+    select(l);
+    var sel = new ActionReference();
+    sel.putProperty(charIDToTypeID("Chnl"), charIDToTypeID("fsel"));
+    var mask = new ActionReference();
+    mask.putEnumerated(charIDToTypeID("Chnl"), charIDToTypeID("Chnl"), charIDToTypeID("Msk "));
+    var d = new ActionDescriptor();
+    d.putReference(charIDToTypeID("null"), sel);
+    d.putReference(charIDToTypeID("T   "), mask);
+    executeAction(charIDToTypeID("setd"), d, DialogModes.NO);
+    var layer = doc.artLayers.add();
+    layer.move(doc.layers[0], ElementPlacement.PLACEBEFORE);
+    var white = new SolidColor();
+    white.rgb.hexValue = "FFFFFF";
+    doc.selection.fill(white);
+    doc.selection.deselect();
+    return layer;
   }
 
   // ---- run ----
@@ -238,12 +370,29 @@
     png.interlaced = false;
     for (var r = 0; r < renders.length; r++) {
       var job = renders[r];
+      // What this render adds or turns on, taken away again before the next.
+      var added = [];
+      var masked = [];
       try {
         restore();
-        applyBaseline();
-        var k;
-        for (k = 0; k < (job.hide || []).length; k++) setVisible(find(job.hide[k]), false);
-        for (k = 0; k < (job.show || []).length; k++) showWithParents(find(job.show[k]));
+        var k, l;
+        if (job.layerMask) {
+          added.push(maskAlone(find(job.layerMask), job.layerMask));
+        } else {
+          applyBaseline();
+          for (k = 0; k < (job.hide || []).length; k++) setVisible(find(job.hide[k]), false);
+          for (k = 0; k < (job.show || []).length; k++) showWithParents(find(job.show[k]));
+          for (k = 0; k < (job.enableMask || []).length; k++) {
+            l = find(job.enableMask[k]);
+            if (!requireMask(l, job.enableMask[k]).enabled) {
+              setMaskEnabled(l, true);
+              masked.push(l);
+            }
+          }
+          for (k = 0; k < (job.fill || []).length; k++) {
+            added.push(addFill(find(job.fill[k].layer), job.fill[k].color));
+          }
+        }
         var target = new File(cfg.out + "/raw/" + job.name + ".png");
         if (!target.parent.exists) target.parent.create();
         doc.saveAs(target, png, true, Extension.LOWERCASE);
@@ -251,8 +400,22 @@
       } catch (e) {
         errors.push(job.name + ": " + e);
         say("ERROR " + job.name + ": " + e);
+      } finally {
+        try {
+          for (k = added.length - 1; k >= 0; k--) added[k].remove();
+          for (k = 0; k < masked.length; k++) setMaskEnabled(masked[k], false);
+        } catch (e) {
+          // Every later render would start from a changed document.
+          errors.push("cleaning up after " + job.name + ": " + e);
+          say("ERROR cleaning up after " + job.name + ", stopping: " + e);
+          r = renders.length;
+        }
       }
     }
+  } catch (e) {
+    // Without this a failed dump or baseline would still end in "DONE".
+    errors.push(String(e));
+    say("ERROR " + e);
   } finally {
     restore();
     if (opened) doc.close(SaveOptions.DONOTSAVECHANGES);

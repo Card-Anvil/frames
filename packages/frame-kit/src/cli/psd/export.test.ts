@@ -53,6 +53,28 @@ describe("exportConfig", () => {
     ]);
   });
 
+  it("passes fills and masks through to Photoshop", () => {
+    const config = exportConfig(
+      {
+        frame: "t",
+        renders: [
+          {
+            name: "base/u",
+            fill: [{ layer: "Pinlines", color: "#0075BE" }],
+            enableMask: ["Pinlines/Shape/Normal"],
+          },
+          { name: "mask/blend", layerMask: "Masks/1/2" },
+        ],
+      },
+      { psd: "t.psd", work: "w" },
+    );
+    const script = exportScript(config, "");
+    expect(script).toContain(
+      '"fill":[{"layer":"Pinlines","color":"0075be"}],"enableMask":["Pinlines/Shape/Normal"]',
+    );
+    expect(script).toContain('"layerMask":"Masks/1/2"');
+  });
+
   it("renders nothing, but dumps, with dumpOnly", () => {
     const config = exportConfig(recipe, {
       psd: "t.psd",

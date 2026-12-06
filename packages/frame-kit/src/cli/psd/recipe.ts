@@ -3,7 +3,8 @@
  * to a frame's assets. One recipe drives both halves of `frame-kit psd` — the
  * Photoshop export and the asset build.
  *
- * Every `{key}` in a render's name, show and hide (and in the fields of a
+ * Every `{key}` in a render's name, show, hide, fill, enableMask and
+ * layerMask (and in the fields of a
  * `post` entry that say so) is filled from a row of the table its `each`
  * names, so one entry can stand for every colour.
  */
@@ -28,6 +29,18 @@ const Each = z
   .describe("Repeat this entry once per row of the named table")
   .optional();
 
+const FillSchema = z.strictObject({
+  layer: z
+    .string()
+    .describe(
+      "The layer or group to colour. The fill sits directly above it, clipped " +
+        "to it, so it covers exactly the pixels it draws.",
+    ),
+  color: z
+    .string()
+    .describe('"#rrggbb", or a {key} that a table row fills with one'),
+});
+
 const RenderSchema = z.strictObject({
   name: z
     .string()
@@ -37,6 +50,24 @@ const RenderSchema = z.strictObject({
     "Layers to show, along with every group they sit in",
   ),
   hide: LayerPaths.optional(),
+  fill: z
+    .array(FillSchema)
+    .optional()
+    .describe(
+      "Solid colour fills to add, after show and hide, for templates that " +
+        "colour a shape in code rather than with a layer of their own",
+    ),
+  enableMask: LayerPaths.optional().describe(
+    "Layers whose disabled layer mask to turn on for this render",
+  ),
+  layerMask: z
+    .string()
+    .optional()
+    .describe(
+      "Render this layer's layer mask on its own, as white whose alpha is the " +
+        "mask, for a layer that carries only a mask. Takes no show, hide, fill " +
+        "or enableMask.",
+    ),
 });
 
 const SheetSchema = z.strictObject({
@@ -78,6 +109,10 @@ const MaskSchema = z.strictObject({
     .optional()
     .describe("Renders or masks to take away: multiplies by (1 - alpha)"),
   rect: Rect.optional().describe("Keep only this area"),
+  invert: z
+    .boolean()
+    .optional()
+    .describe("Last of all, swap covered and clear: alpha becomes 1 - alpha"),
 });
 
 const RightHalfSchema = z.strictObject({
@@ -88,7 +123,14 @@ const RightHalfSchema = z.strictObject({
   within: z
     .array(z.string())
     .describe("Masks or renders where the blend is measured"),
-  to: z.string().optional().describe("Where to write the solved mask"),
+  to: z
+    .string()
+    .optional()
+    .describe(
+      "Where to write the solved mask. Leave it out: Card Anvil's shared " +
+        "rightHalf also splits crowns and nickname banners, so a frame's own " +
+        "would not line up with them. Writing one warns.",
+    ),
   maxRms: z.number().optional().describe("Largest acceptable RMS (default 3)"),
   minSamples: z
     .number()
@@ -174,11 +216,24 @@ export type RightHalfSpec = z.infer<typeof RightHalfSchema>;
 
 export type Row = Record<string, string>;
 
-/** A render with its placeholders filled. */
+/** A solid colour fill with its placeholders filled. */
+export interface ExpandedFill {
+  layer: string;
+  /** Six lower-case hex digits, without "#". */
+  color: string;
+}
+
+/**
+ * A render with its placeholders filled. The optional fields are present only
+ * when the render uses them.
+ */
 export interface ExpandedRender {
   name: string;
   show: string[];
   hide: string[];
+  fill?: ExpandedFill[];
+  enableMask?: string[];
+  layerMask?: string;
 }
 
 /** Parse and check a recipe, with errors that name the recipe's file. */
@@ -266,12 +321,47 @@ export function expandRecipe(recipe: PsdRecipe): ExpandedRender[] {
         throw new PackagingError(`Render "${name}" twice`);
       }
       seen.add(name);
-      out.push({
+      const render: ExpandedRender = {
         name,
         show: (entry.show ?? []).map((p) => fill(p, row)),
         hide: (entry.hide ?? []).map((p) => fill(p, row)),
-      });
+      };
+      if (entry.fill) {
+        render.fill = entry.fill.map((f) => ({
+          layer: fill(f.layer, row),
+          color: hexColor(fill(f.color, row), name),
+        }));
+      }
+      if (entry.enableMask) {
+        render.enableMask = entry.enableMask.map((p) => fill(p, row));
+      }
+      if (entry.layerMask !== undefined) {
+        if (
+          render.show.length > 0 ||
+          render.hide.length > 0 ||
+          render.fill ||
+          render.enableMask
+        ) {
+          throw new PackagingError(
+            `Render "${name}": layerMask renders the mask on its own, so it ` +
+              "takes no show, hide, fill or enableMask",
+          );
+        }
+        render.layerMask = fill(entry.layerMask, row);
+      }
+      out.push(render);
     }
   }
   return out;
+}
+
+/** `value` as six lower-case hex digits, or an error naming the render. */
+function hexColor(value: string, render: string): string {
+  const match = /^#?([0-9a-fA-F]{6})$/.exec(value);
+  if (!match?.[1]) {
+    throw new PackagingError(
+      `Render "${render}": fill colour "${value}" is not "#rrggbb"`,
+    );
+  }
+  return match[1].toLowerCase();
 }

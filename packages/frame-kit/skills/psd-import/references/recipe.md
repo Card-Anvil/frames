@@ -16,30 +16,65 @@ folder.
 | `frame`    | string, required                        | Names the work folder, `.psd-export/<frame>/`              |
 | `tables`   | `{ name: [{ key: "value" }] }`          | Rows that fill `{key}` placeholders in entries with `each` |
 | `baseline` | `{ clear?, hide?, show? }`, layer paths | Applied before every render                                |
-| `renders`  | `[{ name, each?, show?, hide? }]`       | One full-canvas PNG each                                   |
+| `renders`  | `[{ name, each?, show?, hide?, … }]`    | One full-canvas PNG each; fields below                     |
 | `post`     | object, below                           | What `frame-kit psd assets` builds                         |
 
-In `renders`, `{key}` is filled in `name`, `show` and `hide`. Two renders with
-one name are an error.
+## `renders`
+
+| Field        | Shape                           | Meaning                                            |
+| ------------ | ------------------------------- | -------------------------------------------------- |
+| `name`       | string, required                | `raw/<name>.png`; may contain `/`                  |
+| `each`       | table name                      | One render per row                                 |
+| `show`       | layer paths                     | Shown, with every group above them                 |
+| `hide`       | layer paths                     | Hidden                                             |
+| `fill`       | `[{ layer, color: "#rrggbb" }]` | A Solid Color fill directly above `layer`, clipped |
+| `enableMask` | layer paths                     | Turn on each layer's disabled layer mask           |
+| `layerMask`  | layer path                      | Render only this layer's layer mask; nothing else  |
+
+`{key}` is filled in every one of them, `fill`'s `layer` and `color` included.
+Two renders with one name are an error.
+
+A render applies, in order: the baseline, `hide`, `show`, `enableMask`, then
+`fill`. Fills and masks are removed again before the next render, so they never
+leak into one that does not ask for them.
+
+- **`fill`** is for templates that colour a shape in code. Proxyshop's vector
+  templates draw a white or black `Shape` group and clip a Solid Color fill to
+  it at render time, from a colour map in the template class. The fill sits
+  directly above `layer` in its parent and is clipped to it, so it covers
+  exactly the pixels `layer` draws, whether `layer` is a group or one layer.
+  `layer` must be shown, by the baseline or `show`, for the fill to show.
+  `color` must be six hex digits after filling, or expansion fails.
+- **`enableMask`** turns on a mask the PSD stores disabled, such as a mask that
+  hides the top of the frame where a legendary crown goes. A path whose layer
+  has no layer mask is an error.
+- **`layerMask`** writes white whose alpha is the layer's layer mask, with every
+  other layer hidden. Use it for a layer that carries only a mask, such as
+  Proxyshop's `Masks/1/2` blend: shown, it renders nothing. Area outside the
+  mask's own bounds counts as the mask's background colour. It cannot be
+  combined with `show`, `hide`, `fill` or `enableMask`.
+
+A render with a missing layer fails as `No layer: <path>`, and one with a
+`enableMask` or `layerMask` path that has no mask as `No layer mask: <path>`.
 
 ## `post`
 
 `{key}` is filled only in the fields listed per entry. `group`, `within` and
 `carve` are literal.
 
-| Field          | Shape                                      | Filled                  |
-| -------------- | ------------------------------------------ | ----------------------- |
-| `frameDir`     | string, required                           |                         |
-| `canvas`       | `[width, height]`, default `[3264, 4440]`  |                         |
-| `artWindow`    | `[x, y, w, h]`                             |                         |
-| `sheets`       | `[{ from, to, each?, artWindow?: false }]` | `from`, `to`            |
-| `crops`        | `[{ from, to, each?, group }]`             | `from`, `to`            |
-| `crowns`       | `[{ with, without, to, each?, group }]`    | `with`, `without`, `to` |
-| `masks`        | `{ name: { union, minus?, rect? } }`       |                         |
-| `compareMasks` | `{ name: [a, b] }`                         |                         |
-| `rightHalf`    | object, below                              | `pair`, `a`, `b`        |
-| `writeMasks`   | `{ maskName: path }`                       |                         |
-| `boxes`        | `{ key: { layer } }`                       |                         |
+| Field          | Shape                                         | Filled                  |
+| -------------- | --------------------------------------------- | ----------------------- |
+| `frameDir`     | string, required                              |                         |
+| `canvas`       | `[width, height]`, default `[3264, 4440]`     |                         |
+| `artWindow`    | `[x, y, w, h]`                                |                         |
+| `sheets`       | `[{ from, to, each?, artWindow?: false }]`    | `from`, `to`            |
+| `crops`        | `[{ from, to, each?, group }]`                | `from`, `to`            |
+| `crowns`       | `[{ with, without, to, each?, group }]`       | `with`, `without`, `to` |
+| `masks`        | `{ name: { union, minus?, rect?, invert? } }` |                         |
+| `compareMasks` | `{ name: [a, b] }`                            |                         |
+| `rightHalf`    | object, below                                 | `pair`, `a`, `b`        |
+| `writeMasks`   | `{ maskName: path }`                          |                         |
+| `boxes`        | `{ key: { layer } }`                          |                         |
 
 They run in this order: sheets, crops and crowns, masks, compareMasks,
 rightHalf, writeMasks, boxes. A mask can only use masks defined before it, and
@@ -75,6 +110,9 @@ Each mask is per-pixel alpha in 0–1.
 - `minus`: renders or masks to take away. Multiplies by (1 − alpha).
 - `rect`: `[x, y, w, h]`. Zeroes everything outside it. This splits one shape
   in two, such as `title` and `type` from `titleAndType`.
+- `invert`: `true` swaps covered and clear, after the three above. For
+  example, a `legendary` cutout, everything except what a crown mask removes:
+  `{ "union": ["mask/body"], "minus": ["mask/body-legendary"], "invert": true }`.
 
 `report.masks[name].coverage` is the fraction of the sheet covered.
 `compareMasks` records the mean absolute difference between two shapes in
@@ -82,11 +120,23 @@ Each mask is per-pixel alpha in 0–1.
 should match, such as a normal and a land text box, when they do not.
 
 `writeMasks` writes a mask as white pixels whose alpha is the mask. **Fails**
-for a mask name that does not exist.
+for a mask name that does not exist, and **warns** for one named `rightHalf`
+(below).
 
 ### rightHalf
 
-frame-kit's two-colour blend mask, solved from the PSD's own two-colour layers.
+**Do not ship a `rightHalf` mask.** Card Anvil has a shared one, used for any
+layout that does not ship its own. It always splits two-colour crowns, nyx
+inserts and nickname banners with that shared mask, whatever the frame ships.
+So a frame-specific `rightHalf` makes the frame blend in one place and its
+crown or nickname banner in another, which shows on every two-colour
+legendary and nickname card. Leave it out, even when the template's own blend
+sits elsewhere. Writing one, through `to` or `writeMasks`, **warns**.
+
+The section is still worth running on templates with two-colour layers. It
+measures how well a blend rebuilds the PSD's pairs, and with `gold` it carves
+gold-only ornaments out of the colour masks. Both of those are kept without
+writing the mask:
 
 ```json
 "rightHalf": {
@@ -95,7 +145,6 @@ frame-kit's two-colour blend mask, solved from the PSD's own two-colour layers.
   "a": "base/{a}",
   "b": "base/{b}",
   "within": ["pinlines", "rules"],
-  "to": "regular/masks/rightHalf.png",
   "gold": "base/m",
   "carve": ["pinlines", "rules"],
   "maxRms": 3
@@ -114,7 +163,9 @@ How it is solved:
     1 after the last.
 - The profile is smoothed by `smooth` columns either side (default 9).
 - The mask varies only across x, which is how frame-kit uses it.
-- The result is the mask named `rightHalf`, written to `to` if given.
+- The result is the mask named `rightHalf`, written to `to` if given. Give
+  `to` only to look at it: the RMS is measured against this solved blend, not
+  Card Anvil's shared one, so it says how well the art blends, not where.
 
 `report.rightHalf` has:
 
@@ -172,16 +223,34 @@ So:
 - `pinlines` and `rules` must cover every pixel that changes colour on a
   two-colour card and nothing else.
 - `titleAndType` covers the bars.
-- `rightHalf` is the blend across the card.
+- `rightHalf` is the blend across the card. It is Card Anvil's shared mask;
+  the frame does not ship one (see `rightHalf` above).
 
 A gold-only ornament inside `pinlines` would be painted over by the colours.
 That is what `gold` and `carve` remove.
+
+An overlay whose mask the layout does not ship is skipped, except `rightHalf`,
+which falls back to the shared mask. So a template whose text box follows the
+title bars (`twins`) rather than the pinlines leaves `rules` out and puts the
+text box in `titleAndType`; a gold pair then keeps the gold text box.
+
+A template that blends two colours in code, such as a Proxyshop vector
+template drawing a gradient fill, has no two-colour layers, so there is no pair
+to render and no `rightHalf` section. Its blend comes from Card Anvil's shared
+mask like any other frame's; compare a two-colour card with the template's own
+render, and expect the split to sit where Card Anvil puts it rather than where
+the template did.
 
 ## Output files
 
 - **The work folder** (`.psd-export/<frame>/` by default) holds:
   - `raw/<render>.png`;
-  - `layers.json`, with `--dump`;
+  - `layers.json`, with `--dump`. Each node has `name`, `type`, `visible`,
+    `opacity`, `blend` and `bounds`, plus `children` for a group, and for a
+    layer `kind` and `clipped`. Text layers add `text` (font, colour, size).
+    Solid-fill and shape layers add `fill`, their own colour as six hex digits.
+    A layer or group with a mask adds `mask: { pixel, enabled, vector }`, so a
+    disabled mask shows as `pixel: true, enabled: false`;
   - `export.log`;
   - `_run.jsx`, the script Photoshop ran;
   - `report.json`: failures, warnings, placements, rightHalf, masks, the size

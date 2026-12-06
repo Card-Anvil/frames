@@ -1,7 +1,7 @@
 ---
 name: psd-import
 description: >
-  Use when building a Card Anvil frame's art from a layered Photoshop template (.psd), such as a Proxyshop template: writing or fixing a `frame-kit psd` recipe, exporting layer combinations from Photoshop, generating the frame's sheets, crops, crowns, masks and two-colour rightHalf blend, reading report.json failures, or turning boxes.draft.ts into the frame's boxes. Not for hand-drawn art, tuning boxes visually (frame-kit studio), or packaging frames (frame-kit validate/build).
+  Use when building a Card Anvil frame's art from a layered Photoshop template (.psd), such as a Proxyshop template: writing or fixing a `frame-kit psd` recipe, exporting layer combinations from Photoshop, generating the frame's sheets, crops, crowns and masks, checking the two-colour blend, reading report.json failures, turning boxes.draft.ts into the frame's boxes, or colouring a template whose shapes are coloured in code, such as Proxyshop's vector templates. Not for hand-drawn art, tuning boxes visually (frame-kit studio), or packaging frames (frame-kit validate/build).
 metadata:
   purpose: >
     Convert a layered Photoshop or Proxyshop template into a Card Anvil frame's assets and starting boxes with `frame-kit psd export` and `frame-kit psd assets`, driven by a JSON recipe.
@@ -133,13 +133,65 @@ The shape, with the patterns that matter:
   contains `/` (`Power / Toughness`) still resolves: the longest matching run
   of segments wins.
 - Every render starts from the visibility the document had when the export
-  began, then applies the baseline, then its own `hide`, then its own `show`.
-  Showing a layer also shows every group above it. If the PSD is already open
-  in Photoshop, its current visibility is the starting point, and it is left
-  open and unsaved.
+  began, then applies the baseline, then its own `hide`, then its own `show`,
+  then any `enableMask` and `fill` (below), which are undone before the next
+  render. Showing a layer also shows every group above it. If the PSD is
+  already open in Photoshop, its current visibility is the starting point, and
+  it is left open and unsaved.
 - `baseline.clear` shows a group and hides all its children. Use it for colour
   groups, so each render turns on exactly one colour.
 - Render names may contain `/` and become subfolders of `raw/`.
+
+## Templates that colour shapes in code
+
+Proxyshop's vector templates (classes extending `VectorTemplate`) keep part of
+the frame as a plain white or black `Shape` group and colour it while rendering:
+a Solid Color fill clipped to the group, or a gradient for two colours. Showing
+layers alone then renders every colour the same. The tells:
+
+- In `layers.json`, a group whose only child is `Shape`, with no colour
+  layers beside it, and shape layers whose `fill` is one flat colour.
+- In the template's Python class, a `*_color_map` of RGB lists and
+  `generate_layer` called with them.
+
+Read the colours from the class, not the PSD: copy each map entry the frame
+needs into a table as `#rrggbb`, and give each render a `fill`:
+
+```json
+"tables": {
+  "colors": [
+    { "c": "w", "C": "W", "pin": "#fcfeff" },
+    { "c": "u", "C": "U", "pin": "#0075be" }
+  ]
+},
+"renders": [
+  {
+    "name": "base/{c}",
+    "each": "colors",
+    "show": ["Pinlines/Shape/Normal", "Textbox/{C}"],
+    "fill": [{ "layer": "Pinlines", "color": "{pin}" }]
+  },
+  {
+    "name": "crown/{c}",
+    "each": "colors",
+    "show": ["Pinlines/Shape/Normal", "Textbox/{C}", "Pinlines/Shape/Legendary"],
+    "enableMask": ["Pinlines/Shape/Normal"],
+    "fill": [{ "layer": "Pinlines", "color": "{pin}" }]
+  }
+]
+```
+
+- **Two colours:** these templates blend in code too, so there are no
+  two-colour layers and no `rightHalf` section. Ship no `rightHalf` mask: the
+  frame uses Card Anvil's shared one, like its crowns and nickname banners
+  (the reference's `rightHalf` section says why).
+- **Legendary:** a crown that replaces the top of the frame does it through a
+  layer mask the PSD stores disabled (`mask.enabled: false` in `layers.json`).
+  Turn it on with `enableMask` in the crown render, as above, and cut the crown
+  with `crowns` against the plain render as usual. Then check that the crown
+  render is nowhere more transparent than the base. A crown overlay can only
+  add pixels, so anything it removes needs a `legendary` cutout, built with
+  `invert` (see the reference's masks section).
 
 ## Common mistakes
 
@@ -160,6 +212,14 @@ The shape, with the patterns that matter:
 - **Giving a crop and a crown the same `group`.** Groups are shared between
   `crops` and `crowns`, so they would be cut to one combined box. Use distinct
   names unless that is intended.
+- **Every colour rendering the same.** The template colours a shape in code;
+  add a `fill` from the class's colour map (above).
+- **A blank render of a mask layer.** A layer that carries only a mask draws
+  nothing when shown. Use `layerMask` to see the mask.
+- **Shipping a `rightHalf` mask.** Card Anvil splits two-colour crowns and
+  nickname banners with its shared mask whatever the frame ships, so a
+  frame's own makes them disagree with the frame. `assets` warns; leave `to`
+  off the `rightHalf` section and keep `rightHalf` out of `writeMasks`.
 - **Editing assets by hand and then re-running `assets`.** The command
   overwrites everything under `frameDir` that the recipe names. Put the fix in
   the recipe instead.

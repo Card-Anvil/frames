@@ -148,7 +148,6 @@
       "a": "base/{a}",
       "b": "base/{b}",
       "within": ["pinlines", "rules"],
-      "to": "regular/masks/rightHalf.png",
       "gold": "base/m",
       "carve": ["pinlines", "rules"],
       "maxRms": 3
