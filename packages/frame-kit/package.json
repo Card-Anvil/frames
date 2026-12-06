@@ -12,8 +12,10 @@
   },
   "files": [
     "dist",
+    "extendscript",
     "schema",
-    "README.md"
+    "README.md",
+    "skills/psd-import"
   ],
   "exports": {
     ".": {
@@ -89,5 +91,8 @@
   },
   "bin": {
     "frame-kit": "./dist/cli/main.js"
-  }
+  },
+  "keywords": [
+    "tanstack-intent"
+  ]
 }

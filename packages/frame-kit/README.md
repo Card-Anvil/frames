@@ -83,6 +83,7 @@ frame-kit build --out dist        # check, then pack each one
 frame-kit build --out dist --watch  # …and repack whenever a source changes
 frame-kit schema meta             # a format as JSON Schema
 frame-kit trim --shared a.png b.png  # cut art down to what is visible
+frame-kit psd assets recipe.json  # build frame art from a Photoshop template
 frame-kit --help
 ```
 
@@ -202,6 +203,55 @@ Dragging a box rewrites the literal it came from, in place — nothing is
 reprinted, so comments and formatting survive. Editing needs `typescript`
 installed (an optional peer); without it the studio still runs read-only. Values
 that are not written as literals are reported as such rather than edited.
+
+### `frame-kit psd`
+
+```bash
+frame-kit psd export <recipe.json> --psd <file.psd> [--dump] [--dump-only] [--only <prefix>]
+frame-kit psd assets <recipe.json> [--skip-assets]
+# both: [--root <dir>] [--work <dir>]
+```
+
+Builds a frame's art from a layered Photoshop template, such as a Proxyshop
+`.psd`. A JSON **recipe** maps the PSD's layers to the frame's asset families,
+and it drives two steps:
+
+1. **`export`** drives Photoshop to render each layer combination the recipe
+   lists as a full-canvas PNG. Photoshop does the compositing because nothing
+   else gets adjustment layers, blend modes, clipping and group masks exactly
+   right. `--dump` also writes `layers.json`: the layer tree with bounds, blend
+   modes, and each text layer's font, effective size and colour.
+2. **`assets`** turns those PNGs into the frame's sheets, crops, crowns and
+   masks, solves the two-colour `rightHalf` blend from the PSD's own two-colour
+   layers, checks the results, and drafts `boxes.draft.ts` from `layers.json`.
+   It writes a `report.json` with every placement, mask coverage, blend RMS and
+   file size, and exits `1` if a check failed.
+
+```bash
+frame-kit psd export frames/my-frame/psd-recipe.json --psd ~/templates/my.psd --dump-only
+frame-kit psd export frames/my-frame/psd-recipe.json --psd ~/templates/my.psd --dump
+frame-kit psd assets frames/my-frame/psd-recipe.json
+```
+
+Renders, `layers.json` and the reports go to the work folder,
+`.psd-export/<recipe.frame>/` under `--root` by default. It is scratch: keep it,
+and the PSD, out of version control, and commit the recipe and the assets.
+Assets are written under the recipe's `post.frameDir`, relative to `--root`.
+Barrels and `boxes.ts` stay hand-written: the draft is a starting point.
+
+- **`export` needs Windows with Photoshop installed.** It talks to Photoshop
+  over COM, and starts it if it is not running. `assets` runs anywhere.
+- **Install the template's fonts first.** Missing-font dialogs are suppressed,
+  so a text layer in a missing font renders in a substitute without a word.
+- **The PSD must be the canvas size** — 3264 × 4440 at 1200 DPI, the full
+  printed sheet including bleed, by default — because nothing is scaled.
+  Proxyshop's 1200 DPI templates already are.
+
+Recipes have a JSON Schema: `frame-kit schema psd-recipe`, also shipped as
+`schema/psd-recipe.schema.json`, so `"$schema"` gives an editor completion. The
+recipe format and workflow are documented in the
+[`psd-import` agent skill](skills/psd-import/SKILL.md), which ships with this
+package.
 
 ### `@cardanvil/frame-kit/layout`
 
