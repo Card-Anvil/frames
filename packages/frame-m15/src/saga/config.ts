@@ -68,6 +68,8 @@ const boxes: CardBoxes = {
     width: 350,
     height: 200,
     fontSize: 160,
+    // White on a vehicle, as the regular layout's is.
+    overrides: [{ when: { frameColor: "v" }, style: { color: "white" } }],
   },
   nicknameTitle: {
     x: 580,

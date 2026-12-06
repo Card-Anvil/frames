@@ -58,6 +58,8 @@ const boxes: CardBoxes = {
     width: 530,
     height: 260,
     fontSize: 116,
+    // The vehicle plate is dark, so a vehicle's P/T is white.
+    overrides: [{ when: { frameColor: "v" }, style: { color: "white" } }],
   },
   ptImage: {
     x: 2429,
