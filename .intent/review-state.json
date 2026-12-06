@@ -3,52 +3,69 @@
   "baseline": "a3667b09d8c1ed8daf832f232d747542d4ffc566",
   "items": {
     "skill:packages/frame-kit/skills/psd-import/SKILL.md": {
-      "fingerprint": "319052c5819150a75f9be43f74fe76ab24b269cc95574efd76fafb384c0c1ce6",
+      "fingerprint": "ecfb218d78eb3079c7d092baa157fdb9f7786ef363c5e81ef8b6ea61259d6a74",
       "snapshot": {
-        "packages/frame-kit/extendscript/psd-export.jsx": "f04097394fdd3b85d63f0a41dc2c57f1809d28dd9f58758b02c489bb287faa6b",
-        "packages/frame-kit/skills/psd-import/SKILL.md": "418c2ceb0d00f542c8bf30d07c6200e08fec1db19003db584f6f3db519ad1037",
-        "packages/frame-kit/skills/psd-import/references/recipe.md": "bc3ab30c41537c7211cff10eb8ed74885d5708a595105f3f0a95a79eb58e1e4c",
-        "packages/frame-kit/src/cli/psd/assets.test.ts": "97df3f57b823a2d9c2a40cc67960290b28c00b6af4f81a11f7708d71b96fa169",
-        "packages/frame-kit/src/cli/psd/assets.ts": "b36465ecb329409ef253708d430453c67c20b4ed52a65b489f98160347a5df4c",
+        "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
+        "packages/frame-kit/skills/psd-import/SKILL.md": "cc210d90d38cea36f26891d83270e0db39a387947beda9b69d1dba0d856c9686",
+        "packages/frame-kit/skills/psd-import/references/recipe.md": "78a14e6c466212b5f735bd5bed00f901110f4033b6e3e27548c16f0f82413101",
+        "packages/frame-kit/src/cli/psd/assets.test.ts": "e444ed1289a0c41a2f08ccdb9a60313be2e54c8c920755595bf976d2f049ae59",
+        "packages/frame-kit/src/cli/psd/assets.ts": "193b4818c0ac968293430fed2b827e432f73a161e23823bf3820c8546531d28c",
         "packages/frame-kit/src/cli/psd/command.ts": "14301f852f5d0e924d00b00c03dd2aa749e48c7b871025cbd0b91aa12ac07dda",
-        "packages/frame-kit/src/cli/psd/export.test.ts": "4c3c375f97df5814609d91b82e150c18aa0cb7f7396b96dc08a7e0b27d66b59f",
+        "packages/frame-kit/src/cli/psd/export.test.ts": "4b139698c8c394b12080bf5fa8a069cd246cdb437f8fdad79821a8e229adeaa1",
         "packages/frame-kit/src/cli/psd/export.ts": "20ff509324c6b6d4a100171685dcb2b1a296acb7e30792ad7a4e1bb7b4d4967d",
         "packages/frame-kit/src/cli/psd/png.ts": "dac3540669f68979a4a6e5f9022e8e6177f2498b8d9e9577a49be4a8b2668522",
-        "packages/frame-kit/src/cli/psd/recipe.test.ts": "c97dc4b991798fb78e6588aa213e0e463ffeb58d5ca6db9c0aebc9a8aa459a6f",
-        "packages/frame-kit/src/cli/psd/recipe.ts": "277bf78a3432032a7846574b49f2c970cc24363b478b68a64cd29a4c49ae52a6",
+        "packages/frame-kit/src/cli/psd/recipe.test.ts": "a00c0a2b9431f33a5d22baeb384aea83e09450662d13959d56e060530f708bc3",
+        "packages/frame-kit/src/cli/psd/recipe.ts": "4cd5cc35281efc58eda5f2ab500aafc32eb42588a270e77bac082a6e8e762add",
         "packages/frame-kit/src/layout/frameLayers.ts": "3165876ec21f1b12d297cfa7c1d94b4963f4a6f9a3f1fe585fb18fb225764b74"
       },
-      "head": "e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32",
-      "outcome": "no-change",
-      "reason": "frameLayers.ts only gains pinlineColors for render conditions; the psd-import guidance on two-colour compositing is unaffected",
+      "head": "eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
+      "outcome": "updated",
+      "reason": "SKILL.md and references/recipe.md document the new render fields for templates that colour shapes in code (fill, enableMask, layerMask) and mask invert, from the Etched export. They also say frames ship no rightHalf: Card Anvil splits two-colour crowns, nyx inserts and nickname banners with its shared mask whatever a frame ships (buildRightHalfMaskedNode in src/konva/nodes/imageNodes.ts), and assets now warns on rightHalf.to and writeMasks.rightHalf. The legendary-crown guidance is corrected to enableMask plus the usual crowns diff.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/frameLayers.ts at e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32"
+        "Changed: packages/frame-kit/extendscript/psd-export.jsx at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
+        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
+        "Changed: packages/frame-kit/skills/psd-import/references/recipe.md at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
+        "Changed: packages/frame-kit/src/cli/psd/assets.test.ts at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
+        "Changed: packages/frame-kit/src/cli/psd/assets.ts at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
+        "Changed: packages/frame-kit/src/cli/psd/export.test.ts at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
+        "Changed: packages/frame-kit/src/cli/psd/recipe.test.ts at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
+        "Changed: packages/frame-kit/src/cli/psd/recipe.ts at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1"
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "6418f9a5c78c495d7017d742a6a56148871fb88cb82225323619f649db2c89a5",
+      "fingerprint": "3216e6c724a660a000d3f025d60d41e5d9e9e3d96e8e3383ec48e0d2f884ba28",
       "snapshot": {
-        "_artifacts/domain_map.yaml": "3f1203669bcb79cd6941b43e215ba97b0cfcf2812826018f5c56cd062ed5b4a6",
-        "_artifacts/skill_spec.md": "aa49b1ae987ee639945135f8d4ba29758b595e270bcab3caf24eb91ac7324500",
-        "_artifacts/skill_tree.yaml": "726be18fbbf6082fbb266dc605413ec2ff136f2b90807827e8520b0c00dccf02",
-        "packages/frame-kit/extendscript/psd-export.jsx": "f04097394fdd3b85d63f0a41dc2c57f1809d28dd9f58758b02c489bb287faa6b",
-        "packages/frame-kit/skills/psd-import/SKILL.md": "418c2ceb0d00f542c8bf30d07c6200e08fec1db19003db584f6f3db519ad1037",
-        "packages/frame-kit/skills/psd-import/references/recipe.md": "bc3ab30c41537c7211cff10eb8ed74885d5708a595105f3f0a95a79eb58e1e4c",
-        "packages/frame-kit/src/cli/psd/assets.test.ts": "97df3f57b823a2d9c2a40cc67960290b28c00b6af4f81a11f7708d71b96fa169",
-        "packages/frame-kit/src/cli/psd/assets.ts": "b36465ecb329409ef253708d430453c67c20b4ed52a65b489f98160347a5df4c",
+        "_artifacts/domain_map.yaml": "e6368e3874e7cbe25cefd32e4d1dfc1ab4529b9ed9e113ec460ab6091d09c95b",
+        "_artifacts/skill_spec.md": "5b93384c5ea194f3aea68b4a1e895beb8c1d6359f60531861969fdf0c86e2e71",
+        "_artifacts/skill_tree.yaml": "dd26f40cbdf6ea76e51bd01d29c277c2b61a8ffa1983388701a1f784f7cf5747",
+        "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
+        "packages/frame-kit/skills/psd-import/SKILL.md": "cc210d90d38cea36f26891d83270e0db39a387947beda9b69d1dba0d856c9686",
+        "packages/frame-kit/skills/psd-import/references/recipe.md": "78a14e6c466212b5f735bd5bed00f901110f4033b6e3e27548c16f0f82413101",
+        "packages/frame-kit/src/cli/psd/assets.test.ts": "e444ed1289a0c41a2f08ccdb9a60313be2e54c8c920755595bf976d2f049ae59",
+        "packages/frame-kit/src/cli/psd/assets.ts": "193b4818c0ac968293430fed2b827e432f73a161e23823bf3820c8546531d28c",
         "packages/frame-kit/src/cli/psd/command.ts": "14301f852f5d0e924d00b00c03dd2aa749e48c7b871025cbd0b91aa12ac07dda",
-        "packages/frame-kit/src/cli/psd/export.test.ts": "4c3c375f97df5814609d91b82e150c18aa0cb7f7396b96dc08a7e0b27d66b59f",
+        "packages/frame-kit/src/cli/psd/export.test.ts": "4b139698c8c394b12080bf5fa8a069cd246cdb437f8fdad79821a8e229adeaa1",
         "packages/frame-kit/src/cli/psd/export.ts": "20ff509324c6b6d4a100171685dcb2b1a296acb7e30792ad7a4e1bb7b4d4967d",
         "packages/frame-kit/src/cli/psd/png.ts": "dac3540669f68979a4a6e5f9022e8e6177f2498b8d9e9577a49be4a8b2668522",
-        "packages/frame-kit/src/cli/psd/recipe.test.ts": "c97dc4b991798fb78e6588aa213e0e463ffeb58d5ca6db9c0aebc9a8aa459a6f",
-        "packages/frame-kit/src/cli/psd/recipe.ts": "277bf78a3432032a7846574b49f2c970cc24363b478b68a64cd29a4c49ae52a6",
+        "packages/frame-kit/src/cli/psd/recipe.test.ts": "a00c0a2b9431f33a5d22baeb384aea83e09450662d13959d56e060530f708bc3",
+        "packages/frame-kit/src/cli/psd/recipe.ts": "4cd5cc35281efc58eda5f2ab500aafc32eb42588a270e77bac082a6e8e762add",
         "packages/frame-kit/src/layout/frameLayers.ts": "3165876ec21f1b12d297cfa7c1d94b4963f4a6f9a3f1fe585fb18fb225764b74"
       },
-      "head": "e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32",
-      "outcome": "no-change",
-      "reason": "No skill scope changes: the pinlines condition is authoring contract, not psd-import",
+      "head": "eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
+      "outcome": "updated",
+      "reason": "skill_tree.yaml synced to the revised SKILL.md description; skill_spec.md records the no-rightHalf decision, its evidence and the Photoshop verification; domain_map.yaml now describes checking the blend rather than shipping a rightHalf, and the vector-template fields. intent maintainer validate passes after rebasing onto trunk 0ff231e.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/frameLayers.ts at e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32"
+        "Changed: _artifacts/domain_map.yaml at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
+        "Changed: _artifacts/skill_spec.md at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
+        "Changed: _artifacts/skill_tree.yaml at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
+        "Changed: packages/frame-kit/extendscript/psd-export.jsx at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
+        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
+        "Changed: packages/frame-kit/skills/psd-import/references/recipe.md at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
+        "Changed: packages/frame-kit/src/cli/psd/assets.test.ts at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
+        "Changed: packages/frame-kit/src/cli/psd/assets.ts at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
+        "Changed: packages/frame-kit/src/cli/psd/export.test.ts at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
+        "Changed: packages/frame-kit/src/cli/psd/recipe.test.ts at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
+        "Changed: packages/frame-kit/src/cli/psd/recipe.ts at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1"
       ]
     },
     "source:.prettierignore": {
@@ -112,15 +129,15 @@
       ]
     },
     "source:packages/frame-kit/src/cli/psd/__fixtures__/crimson-fang.recipe.json": {
-      "fingerprint": "34c71084167f4c1c1537cecfb751530353081b8aff24a517f4649397d9535d50",
+      "fingerprint": "db9fa99f1aca6766609f32ba382b67b895fefd36b4c90ddd1d3f27ffe91efc10",
       "snapshot": {
-        "packages/frame-kit/src/cli/psd/__fixtures__/crimson-fang.recipe.json": "6f80b37d67f1628373f879e41b5ff85716ad96d984544ce55fd080784f6d7efe"
+        "packages/frame-kit/src/cli/psd/__fixtures__/crimson-fang.recipe.json": "3ca15a983f8a37f12dea83e12179dcea87c6758ed29f0f66a6dc854c56fd2b71"
       },
-      "head": "a3667b09d8c1ed8daf832f232d747542d4ffc566",
-      "outcome": "updated",
-      "reason": "New psd-import skill written with the frame-kit psd command; checked against the source and a Crimson Fang parity run",
+      "head": "eaaad81eccb38bfa53df5e89e94a972fc4aa78c1",
+      "outcome": "no-change",
+      "reason": "The Crimson Fang fixture drops rightHalf.to, as frames now ship no rightHalf; the skill already says so in this change",
       "evidence": [
-        "Changed: packages/frame-kit/src/cli/psd/__fixtures__/crimson-fang.recipe.json at a3667b09d8c1ed8daf832f232d747542d4ffc566"
+        "Changed: packages/frame-kit/src/cli/psd/__fixtures__/crimson-fang.recipe.json at eaaad81eccb38bfa53df5e89e94a972fc4aa78c1"
       ]
     },
     "source:packages/frame-kit/src/cli/schema.test.ts": {
