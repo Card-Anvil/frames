@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "baseline": "a3667b09d8c1ed8daf832f232d747542d4ffc566",
+  "items": {
+    "skill:packages/frame-kit/skills/psd-import/SKILL.md": {
+      "fingerprint": "145901d33cd93f6d6bc645dd89c3f80ef3dad8607bf7e39ff37e961600c6e048",
+      "snapshot": {
+        "packages/frame-kit/extendscript/psd-export.jsx": "f04097394fdd3b85d63f0a41dc2c57f1809d28dd9f58758b02c489bb287faa6b",
+        "packages/frame-kit/skills/psd-import/SKILL.md": "bc6d1c55747e4148fb971a048d16c55848644d7b697a6017d92a52eb9c7dbfdd",
+        "packages/frame-kit/skills/psd-import/references/recipe.md": "bc3ab30c41537c7211cff10eb8ed74885d5708a595105f3f0a95a79eb58e1e4c",
+        "packages/frame-kit/src/cli/psd/assets.test.ts": "97df3f57b823a2d9c2a40cc67960290b28c00b6af4f81a11f7708d71b96fa169",
+        "packages/frame-kit/src/cli/psd/assets.ts": "b36465ecb329409ef253708d430453c67c20b4ed52a65b489f98160347a5df4c",
+        "packages/frame-kit/src/cli/psd/command.ts": "14301f852f5d0e924d00b00c03dd2aa749e48c7b871025cbd0b91aa12ac07dda",
+        "packages/frame-kit/src/cli/psd/export.test.ts": "4c3c375f97df5814609d91b82e150c18aa0cb7f7396b96dc08a7e0b27d66b59f",
+        "packages/frame-kit/src/cli/psd/export.ts": "20ff509324c6b6d4a100171685dcb2b1a296acb7e30792ad7a4e1bb7b4d4967d",
+        "packages/frame-kit/src/cli/psd/png.ts": "dac3540669f68979a4a6e5f9022e8e6177f2498b8d9e9577a49be4a8b2668522",
+        "packages/frame-kit/src/cli/psd/recipe.test.ts": "c97dc4b991798fb78e6588aa213e0e463ffeb58d5ca6db9c0aebc9a8aa459a6f",
+        "packages/frame-kit/src/cli/psd/recipe.ts": "277bf78a3432032a7846574b49f2c970cc24363b478b68a64cd29a4c49ae52a6",
+        "packages/frame-kit/src/layout/frameLayers.ts": "ac81641139808ba0e89f59cc9040a0e9611e7725f7dad3e2dfc2981fe4231176"
+      },
+      "head": "a3667b09d8c1ed8daf832f232d747542d4ffc566",
+      "outcome": "updated",
+      "reason": "New psd-import skill written with the frame-kit psd command; checked against the source and a Crimson Fang parity run",
+      "evidence": [
+        "Changed: packages/frame-kit/extendscript/psd-export.jsx, packages/frame-kit/skills/psd-import/SKILL.md, packages/frame-kit/skills/psd-import/references/recipe.md, packages/frame-kit/src/cli/psd/assets.test.ts, packages/frame-kit/src/cli/psd/assets.ts, packages/frame-kit/src/cli/psd/command.ts, packages/frame-kit/src/cli/psd/export.test.ts, packages/frame-kit/src/cli/psd/export.ts, packages/frame-kit/src/cli/psd/png.ts, packages/frame-kit/src/cli/psd/recipe.test.ts, packages/frame-kit/src/cli/psd/recipe.ts at a3667b09d8c1ed8daf832f232d747542d4ffc566"
+      ]
+    },
+    "planning:_artifacts": {
+      "fingerprint": "4df00c4f19621956f67a7b51d942a4ca0a37eeec06c35de22fc1098fb1f7d75b",
+      "snapshot": {
+        "_artifacts/domain_map.yaml": "3f1203669bcb79cd6941b43e215ba97b0cfcf2812826018f5c56cd062ed5b4a6",
+        "_artifacts/skill_spec.md": "aa49b1ae987ee639945135f8d4ba29758b595e270bcab3caf24eb91ac7324500",
+        "_artifacts/skill_tree.yaml": "726be18fbbf6082fbb266dc605413ec2ff136f2b90807827e8520b0c00dccf02",
+        "packages/frame-kit/extendscript/psd-export.jsx": "f04097394fdd3b85d63f0a41dc2c57f1809d28dd9f58758b02c489bb287faa6b",
+        "packages/frame-kit/skills/psd-import/SKILL.md": "bc6d1c55747e4148fb971a048d16c55848644d7b697a6017d92a52eb9c7dbfdd",
+        "packages/frame-kit/skills/psd-import/references/recipe.md": "bc3ab30c41537c7211cff10eb8ed74885d5708a595105f3f0a95a79eb58e1e4c",
+        "packages/frame-kit/src/cli/psd/assets.test.ts": "97df3f57b823a2d9c2a40cc67960290b28c00b6af4f81a11f7708d71b96fa169",
+        "packages/frame-kit/src/cli/psd/assets.ts": "b36465ecb329409ef253708d430453c67c20b4ed52a65b489f98160347a5df4c",
+        "packages/frame-kit/src/cli/psd/command.ts": "14301f852f5d0e924d00b00c03dd2aa749e48c7b871025cbd0b91aa12ac07dda",
+        "packages/frame-kit/src/cli/psd/export.test.ts": "4c3c375f97df5814609d91b82e150c18aa0cb7f7396b96dc08a7e0b27d66b59f",
+        "packages/frame-kit/src/cli/psd/export.ts": "20ff509324c6b6d4a100171685dcb2b1a296acb7e30792ad7a4e1bb7b4d4967d",
+        "packages/frame-kit/src/cli/psd/png.ts": "dac3540669f68979a4a6e5f9022e8e6177f2498b8d9e9577a49be4a8b2668522",
+        "packages/frame-kit/src/cli/psd/recipe.test.ts": "c97dc4b991798fb78e6588aa213e0e463ffeb58d5ca6db9c0aebc9a8aa459a6f",
+        "packages/frame-kit/src/cli/psd/recipe.ts": "277bf78a3432032a7846574b49f2c970cc24363b478b68a64cd29a4c49ae52a6",
+        "packages/frame-kit/src/layout/frameLayers.ts": "ac81641139808ba0e89f59cc9040a0e9611e7725f7dad3e2dfc2981fe4231176"
+      },
+      "head": "a3667b09d8c1ed8daf832f232d747542d4ffc566",
+      "outcome": "updated",
+      "reason": "New psd-import skill written with the frame-kit psd command; checked against the source and a Crimson Fang parity run",
+      "evidence": [
+        "Changed: _artifacts/domain_map.yaml, _artifacts/skill_spec.md, _artifacts/skill_tree.yaml, packages/frame-kit/extendscript/psd-export.jsx, packages/frame-kit/skills/psd-import/SKILL.md, packages/frame-kit/skills/psd-import/references/recipe.md, packages/frame-kit/src/cli/psd/assets.test.ts, packages/frame-kit/src/cli/psd/assets.ts, packages/frame-kit/src/cli/psd/command.ts, packages/frame-kit/src/cli/psd/export.test.ts, packages/frame-kit/src/cli/psd/export.ts, packages/frame-kit/src/cli/psd/png.ts, packages/frame-kit/src/cli/psd/recipe.test.ts, packages/frame-kit/src/cli/psd/recipe.ts at a3667b09d8c1ed8daf832f232d747542d4ffc566"
+      ]
+    },
+    "source:.prettierignore": {
+      "fingerprint": "b4a010cdd34d00a38f6b5bed8c2649fbda1a8118561722100186fe6e75fd4819",
+      "snapshot": {
+        ".prettierignore": "9d7743b0859e5163052aeff420ea5d019ee52223b333753f25383bf92ccb281a"
+      },
+      "head": "a3667b09d8c1ed8daf832f232d747542d4ffc566",
+      "outcome": "updated",
+      "reason": "New psd-import skill written with the frame-kit psd command; checked against the source and a Crimson Fang parity run",
+      "evidence": [
+        "Changed: .prettierignore at a3667b09d8c1ed8daf832f232d747542d4ffc566"
+      ]
+    },
+    "source:README.md": {
+      "fingerprint": "a8826beac4d4dfda84a5dcfb9952cdc983c151dcca9ffaf7be2dc0cc7d803529",
+      "snapshot": {
+        "README.md": "d015bff4f6c527bbe630caa51552fdc222f61447fc72dda9e2ef626b5ce559c3"
+      },
+      "head": "a3667b09d8c1ed8daf832f232d747542d4ffc566",
+      "outcome": "updated",
+      "reason": "New psd-import skill written with the frame-kit psd command; checked against the source and a Crimson Fang parity run",
+      "evidence": [
+        "Changed: README.md at a3667b09d8c1ed8daf832f232d747542d4ffc566"
+      ]
+    },
+    "source:packages/frame-kit/README.md": {
+      "fingerprint": "94d5aed78ae4b8bbcf2db00e883c5a17e4756cc8ab0b353b656b55c19162e802",
+      "snapshot": {
+        "packages/frame-kit/README.md": "b9d2fc15112faffc384786205f4a5e782d4b68cfa13c6bf5b964d433ef0a9ae0"
+      },
+      "head": "a3667b09d8c1ed8daf832f232d747542d4ffc566",
+      "outcome": "updated",
+      "reason": "New psd-import skill written with the frame-kit psd command; checked against the source and a Crimson Fang parity run",
+      "evidence": [
+        "Changed: packages/frame-kit/README.md at a3667b09d8c1ed8daf832f232d747542d4ffc566"
+      ]
+    },
+    "source:packages/frame-kit/src/cli/index.ts": {
+      "fingerprint": "170a6df41c5a08b2c075126eacafd0a9931ec9f5e6683d52c95a3faedd0e0289",
+      "snapshot": {
+        "packages/frame-kit/src/cli/index.ts": "185c31cc4fc343e65488c3f160e6ca0c84c7ac0600023fccb015d27c5034f975"
+      },
+      "head": "a3667b09d8c1ed8daf832f232d747542d4ffc566",
+      "outcome": "updated",
+      "reason": "New psd-import skill written with the frame-kit psd command; checked against the source and a Crimson Fang parity run",
+      "evidence": [
+        "Changed: packages/frame-kit/src/cli/index.ts at a3667b09d8c1ed8daf832f232d747542d4ffc566"
+      ]
+    },
+    "source:packages/frame-kit/src/cli/main.ts": {
+      "fingerprint": "ddd81b276fa9e41b0aa86e3571cd8ef0e8f0f9fd67a38cea57d2acdade2dd377",
+      "snapshot": {
+        "packages/frame-kit/src/cli/main.ts": "24d4d97185fbd6f91cfcf0bf35cb35f42eb4079636488cc3f9be3d8f7667a8ca"
+      },
+      "head": "a3667b09d8c1ed8daf832f232d747542d4ffc566",
+      "outcome": "updated",
+      "reason": "New psd-import skill written with the frame-kit psd command; checked against the source and a Crimson Fang parity run",
+      "evidence": [
+        "Changed: packages/frame-kit/src/cli/main.ts at a3667b09d8c1ed8daf832f232d747542d4ffc566"
+      ]
+    },
+    "source:packages/frame-kit/src/cli/psd/__fixtures__/crimson-fang.recipe.json": {
+      "fingerprint": "34c71084167f4c1c1537cecfb751530353081b8aff24a517f4649397d9535d50",
+      "snapshot": {
+        "packages/frame-kit/src/cli/psd/__fixtures__/crimson-fang.recipe.json": "6f80b37d67f1628373f879e41b5ff85716ad96d984544ce55fd080784f6d7efe"
+      },
+      "head": "a3667b09d8c1ed8daf832f232d747542d4ffc566",
+      "outcome": "updated",
+      "reason": "New psd-import skill written with the frame-kit psd command; checked against the source and a Crimson Fang parity run",
+      "evidence": [
+        "Changed: packages/frame-kit/src/cli/psd/__fixtures__/crimson-fang.recipe.json at a3667b09d8c1ed8daf832f232d747542d4ffc566"
+      ]
+    },
+    "source:packages/frame-kit/src/cli/schema.test.ts": {
+      "fingerprint": "fcddf2bbd2bb6f34068695807a437e5f9a7bdb9a827dfecfcde73c5e8d9b06f3",
+      "snapshot": {
+        "packages/frame-kit/src/cli/schema.test.ts": "af7fb681275f44cac3fe4524b3c495faeabf400d38c546bf765143ec18a04478"
+      },
+      "head": "a3667b09d8c1ed8daf832f232d747542d4ffc566",
+      "outcome": "updated",
+      "reason": "New psd-import skill written with the frame-kit psd command; checked against the source and a Crimson Fang parity run",
+      "evidence": [
+        "Changed: packages/frame-kit/src/cli/schema.test.ts at a3667b09d8c1ed8daf832f232d747542d4ffc566"
+      ]
+    },
+    "source:packages/frame-kit/src/cli/schema.ts": {
+      "fingerprint": "126aa0b8e2933af78ed61ef4e99cd96b6c75f6cb0dca3424cba3f0cd843b5c22",
+      "snapshot": {
+        "packages/frame-kit/src/cli/schema.ts": "edf975ed1760760144b35bad1c112ebf5f95bcca2e50e926559d4f86622eb9ee"
+      },
+      "head": "a3667b09d8c1ed8daf832f232d747542d4ffc566",
+      "outcome": "updated",
+      "reason": "New psd-import skill written with the frame-kit psd command; checked against the source and a Crimson Fang parity run",
+      "evidence": [
+        "Changed: packages/frame-kit/src/cli/schema.ts at a3667b09d8c1ed8daf832f232d747542d4ffc566"
+      ]
+    }
+  }
+}

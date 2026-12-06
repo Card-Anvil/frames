@@ -25,9 +25,11 @@ describe("JSON Schema output", () => {
   });
 
   it("ships only the schemas with a consumer that cannot use zod", () => {
-    expect(SHIPPED_SCHEMAS).toEqual(["meta", "index"]);
+    expect(SHIPPED_SCHEMAS).toEqual(["meta", "index", "psd-recipe"]);
     for (const name of SHIPPED_SCHEMAS) {
-      expect(schemaFilename(name)).toMatch(/^frame-[a-z]+\.schema\.json$/);
+      expect(schemaFilename(name)).toMatch(
+        /^(frame|psd)-[a-z]+\.schema\.json$/,
+      );
     }
   });
 });

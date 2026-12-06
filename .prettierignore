@@ -7,6 +7,10 @@ pnpm-lock.yaml
 *.otf
 *.woff2
 
+# Photoshop ExtendScript is ES3; prettier would rewrite it into syntax
+# Photoshop cannot run.
+packages/frame-kit/extendscript/
+
 # Vendored agent skills — kept byte-identical to their source.
 .agents/skills/
 

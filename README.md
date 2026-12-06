@@ -576,6 +576,7 @@ frame-kit build --out dist             # check, then pack
 frame-kit build --out dist --watch     # …and repack on every change
 frame-kit schema meta                  # a format as JSON Schema
 frame-kit trim --shared <png...>       # cut art down to what is visible
+frame-kit psd export|assets <recipe>   # build art from a Photoshop template
 frame-kit --help
 ```
 

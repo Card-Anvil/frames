@@ -1,0 +1,376 @@
+{
+  "frame": "crimson-fang",
+  "tables": {
+    "colors": [
+      { "c": "w", "C": "W" },
+      { "c": "u", "C": "U" },
+      { "c": "b", "C": "B" },
+      { "c": "r", "C": "R" },
+      { "c": "g", "C": "G" },
+      { "c": "m", "C": "Gold" },
+      { "c": "a", "C": "Artifact" },
+      { "c": "c", "C": "Colorless" }
+    ],
+    "landColors": [
+      { "c": "w", "C": "W" },
+      { "c": "u", "C": "U" },
+      { "c": "b", "C": "B" },
+      { "c": "r", "C": "R" },
+      { "c": "g", "C": "G" },
+      { "c": "m", "C": "Gold" }
+    ],
+    "bars": [
+      { "C": "W" },
+      { "C": "U" },
+      { "C": "B" },
+      { "C": "R" },
+      { "C": "G" },
+      { "C": "Gold" },
+      { "C": "Artifact" },
+      { "C": "Colorless" },
+      { "C": "Land" }
+    ],
+    "pairs": [
+      { "P": "WU", "a": "w", "b": "u" },
+      { "P": "UB", "a": "u", "b": "b" },
+      { "P": "BR", "a": "b", "b": "r" },
+      { "P": "RG", "a": "r", "b": "g" },
+      { "P": "GW", "a": "g", "b": "w" },
+      { "P": "WB", "a": "w", "b": "b" },
+      { "P": "UR", "a": "u", "b": "r" },
+      { "P": "BG", "a": "b", "b": "g" },
+      { "P": "RW", "a": "r", "b": "w" },
+      { "P": "GU", "a": "g", "b": "u" }
+    ],
+    "frontDfc": [
+      { "v": "convertdfc" },
+      { "v": "sunmoondfc" },
+      { "v": "compasslanddfc" },
+      { "v": "originpwdfc" },
+      { "v": "mooneldrazidfc" },
+      { "v": "upsidedowndfc" }
+    ],
+    "backDfc": [
+      { "v": "convertdfc" },
+      { "v": "sunmoondfc" },
+      { "v": "compasslanddfc" },
+      { "v": "originpwdfc" },
+      { "v": "mooneldrazidfc" },
+      { "v": "upsidedowndfc" },
+      { "v": "fandfc" }
+    ]
+  },
+  "post": {
+    "frameDir": "frames/crimson-fang",
+    "canvas": [3264, 4440],
+    "artWindow": [520, 760, 2225, 1550],
+    "sheets": [
+      { "from": "base/{c}", "to": "regular/base/{c}.png", "each": "colors" },
+      { "from": "base/l", "to": "regular/base/l.png" },
+      {
+        "from": "land/{c}",
+        "to": "regular/land/{c}.png",
+        "each": "landColors"
+      },
+      {
+        "from": "back/base/{c}",
+        "to": "transform/back/base/{c}.png",
+        "each": "colors"
+      },
+      {
+        "from": "dfc/front/{v}",
+        "to": "transform/icons/front/{v}.png",
+        "each": "frontDfc",
+        "artWindow": false
+      },
+      {
+        "from": "dfc/back/{v}",
+        "to": "transform/icons/back/{v}.png",
+        "each": "backDfc",
+        "artWindow": false
+      }
+    ],
+    "crops": [
+      {
+        "from": "pt/{c}",
+        "to": "regular/pt/{c}.png",
+        "each": "colors",
+        "group": "pt"
+      }
+    ],
+    "crowns": [
+      {
+        "with": "crown/{c}",
+        "without": "base/{c}",
+        "to": "regular/crowns/{c}.png",
+        "each": "colors",
+        "group": "crown"
+      },
+      {
+        "with": "crown/l",
+        "without": "base/l",
+        "to": "regular/crowns/l.png",
+        "group": "crown"
+      }
+    ],
+    "masks": {
+      "pinlines": { "union": ["mask/background", "mask/background-gold"] },
+      "rules": { "union": ["mask/textbox"], "minus": ["pinlines"] },
+      "titleAndType": {
+        "union": [
+          "mask/bars-W",
+          "mask/bars-U",
+          "mask/bars-B",
+          "mask/bars-R",
+          "mask/bars-G",
+          "mask/bars-Gold",
+          "mask/bars-Artifact",
+          "mask/bars-Colorless",
+          "mask/bars-Land"
+        ],
+        "minus": ["pinlines", "rules"]
+      },
+      "title": { "union": ["titleAndType"], "rect": [0, 0, 3264, 1500] },
+      "type": { "union": ["titleAndType"], "rect": [0, 1500, 3264, 2940] },
+      "border": {
+        "union": ["mask/border"],
+        "minus": ["pinlines", "rules", "titleAndType"]
+      }
+    },
+    "compareMasks": {
+      "landTextbox": ["mask/land-textbox", "mask/textbox"],
+      "mdfcTextbox": ["mask/mdfc-textbox", "mask/textbox"],
+      "goldBackground": ["mask/background-gold", "mask/background"]
+    },
+    "rightHalf": {
+      "each": "pairs",
+      "pair": "pair/{P}",
+      "a": "base/{a}",
+      "b": "base/{b}",
+      "within": ["pinlines", "rules"],
+      "to": "regular/masks/rightHalf.png",
+      "gold": "base/m",
+      "carve": ["pinlines", "rules"],
+      "maxRms": 3
+    },
+    "writeMasks": {
+      "pinlines": "regular/masks/pinlines.png",
+      "rules": "regular/masks/rules.png",
+      "titleAndType": "regular/masks/titleAndType.png",
+      "title": "regular/masks/title.png",
+      "type": "regular/masks/type.png",
+      "border": "regular/masks/border.png"
+    },
+    "boxes": {
+      "art": { "layer": "Art Frame" },
+      "fullArt": { "layer": "Full Art Frame" },
+      "setSymbol": { "layer": "Text and Icons/Expansion Reference" },
+      "rules": { "layer": "Text and Icons/Textbox Reference" },
+      "rulesText": { "layer": "Text and Icons/Rules Text - Creature" },
+      "title": { "layer": "Text and Icons/Card Name" },
+      "titleShifted": { "layer": "Text and Icons/Card Name Shift" },
+      "mana": { "layer": "Text and Icons/Mana Cost" },
+      "type": { "layer": "Text and Icons/Typeline" },
+      "typeShifted": { "layer": "Text and Icons/Typeline Shift" },
+      "pt": { "layer": "Text and Icons/Power / Toughness" },
+      "ptReference": { "layer": "Text and Icons/PT Reference" },
+      "artist": { "layer": "Legal/Artist" },
+      "set": { "layer": "Legal/Set" },
+      "dfcIcon": { "layer": "Text and Icons/Transform" }
+    }
+  },
+  "baseline": {
+    "clear": [
+      "Text and Icons",
+      "Text and Icons/Transform/Front",
+      "Text and Icons/Transform/Back",
+      "Color Indicator",
+      "PT Box",
+      "Background",
+      "Pinlines & Textbox",
+      "Land Pinlines & Textbox",
+      "MDFC Pinlines & Textbox",
+      "Legendary Crown",
+      "Name & Title Boxes"
+    ],
+    "hide": [
+      "Border Crop",
+      "Legal",
+      "Art Frame",
+      "Full Art Frame",
+      "Layer 1",
+      "BG",
+      "Text and Icons/Transform/Circle"
+    ],
+    "show": ["Vines", "Selective Color 1", "Shade", "Border"]
+  },
+  "renders": [
+    {
+      "name": "base/{c}",
+      "each": "colors",
+      "show": [
+        "Background/{C}",
+        "Pinlines & Textbox/{C}",
+        "Name & Title Boxes/{C}"
+      ]
+    },
+    {
+      "name": "base/l",
+      "show": [
+        "Background/Land",
+        "Land Pinlines & Textbox/Land",
+        "Name & Title Boxes/Land"
+      ]
+    },
+    {
+      "name": "land/{c}",
+      "each": "landColors",
+      "show": [
+        "Background/{C}",
+        "Land Pinlines & Textbox/{C}",
+        "Name & Title Boxes/{C}"
+      ]
+    },
+    {
+      "name": "back/base/{c}",
+      "each": "colors",
+      "show": [
+        "Background/{C}",
+        "MDFC Pinlines & Textbox/{C}",
+        "Name & Title Boxes/{C}"
+      ]
+    },
+    {
+      "name": "crown/{c}",
+      "each": "colors",
+      "show": [
+        "Background/{C}",
+        "Pinlines & Textbox/{C}",
+        "Name & Title Boxes/{C}",
+        "Legendary Crown/{C}"
+      ]
+    },
+    {
+      "name": "crown/l",
+      "show": [
+        "Background/Land",
+        "Land Pinlines & Textbox/Land",
+        "Name & Title Boxes/Land",
+        "Legendary Crown/Land"
+      ]
+    },
+    {
+      "name": "pt/{c}",
+      "each": "colors",
+      "hide": ["Vines", "Selective Color 1", "Shade", "Border"],
+      "show": ["PT Box/{C}"]
+    },
+    {
+      "name": "mask/background",
+      "hide": ["Vines", "Selective Color 1", "Shade", "Border"],
+      "show": ["Background/W"]
+    },
+    {
+      "name": "mask/background-gold",
+      "hide": ["Vines", "Selective Color 1", "Shade", "Border"],
+      "show": ["Background/Gold"]
+    },
+    {
+      "name": "mask/textbox",
+      "hide": ["Vines", "Selective Color 1", "Shade", "Border"],
+      "show": ["Pinlines & Textbox/W"]
+    },
+    {
+      "name": "mask/land-textbox",
+      "hide": ["Vines", "Selective Color 1", "Shade", "Border"],
+      "show": ["Land Pinlines & Textbox/W"]
+    },
+    {
+      "name": "mask/mdfc-textbox",
+      "hide": ["Vines", "Selective Color 1", "Shade", "Border"],
+      "show": ["MDFC Pinlines & Textbox/W"]
+    },
+    {
+      "name": "mask/bars-{C}",
+      "each": "bars",
+      "hide": ["Vines", "Selective Color 1", "Shade", "Border"],
+      "show": ["Name & Title Boxes/{C}"]
+    },
+    {
+      "name": "mask/border",
+      "hide": ["Vines", "Selective Color 1", "Shade"],
+      "show": ["Border"]
+    },
+    {
+      "name": "pair/{P}",
+      "each": "pairs",
+      "show": [
+        "Background/{P}",
+        "Pinlines & Textbox/{P}",
+        "Name & Title Boxes/Gold"
+      ]
+    },
+    {
+      "name": "dfc/front/{v}",
+      "each": "frontDfc",
+      "hide": ["Vines", "Selective Color 1", "Shade", "Border"],
+      "show": [
+        "Text and Icons/Transform/Circle",
+        "Text and Icons/Transform/Front/{v}"
+      ]
+    },
+    {
+      "name": "dfc/back/{v}",
+      "each": "backDfc",
+      "hide": ["Vines", "Selective Color 1", "Shade", "Border"],
+      "show": [
+        "Text and Icons/Transform/Circle",
+        "Text and Icons/Transform/Back/{v}"
+      ]
+    },
+    {
+      "name": "ref/r",
+      "show": [
+        "BG",
+        "Background/R",
+        "Pinlines & Textbox/R",
+        "Name & Title Boxes/R",
+        "PT Box/R",
+        "Text and Icons/Card Name",
+        "Text and Icons/Mana Cost",
+        "Text and Icons/Typeline",
+        "Text and Icons/Power / Toughness",
+        "Text and Icons/Rules Text - Creature",
+        "Text and Icons/Expansion Reference",
+        "Legal/Artist",
+        "Legal/Set"
+      ]
+    },
+    {
+      "name": "ref/r-transform",
+      "show": [
+        "BG",
+        "Background/R",
+        "MDFC Pinlines & Textbox/R",
+        "Name & Title Boxes/R",
+        "Legendary Crown/R",
+        "Text and Icons/Card Name Shift",
+        "Text and Icons/Mana Cost",
+        "Text and Icons/Typeline",
+        "Text and Icons/Transform/Circle",
+        "Text and Icons/Transform/Back/sunmoondfc"
+      ]
+    },
+    {
+      "name": "ref/r-mdfc-bars",
+      "show": [
+        "BG",
+        "Background/R",
+        "MDFC Pinlines & Textbox/R",
+        "Name & Title Boxes/R-mdfc",
+        "Text and Icons/Transform/Circle",
+        "Text and Icons/Transform/Back/sunmoondfc"
+      ]
+    }
+  ]
+}

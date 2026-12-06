@@ -44,6 +44,23 @@ export {
   startFrameServer,
 } from "./loadFrame.js";
 export {
+  type PsdAssetOptions,
+  type PsdAssetReport,
+  buildPsdAssets,
+} from "./psd/assets.js";
+export {
+  type PsdExportOptions,
+  type PsdExportResult,
+  exportPsd,
+} from "./psd/export.js";
+export {
+  type PsdRecipe,
+  PsdRecipeSchema,
+  expandRecipe,
+  parseRecipe,
+  readRecipe,
+} from "./psd/recipe.js";
+export {
   type Problem,
   Reporter,
   type Severity,

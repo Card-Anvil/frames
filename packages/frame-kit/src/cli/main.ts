@@ -7,6 +7,7 @@ import { validateFrames } from "./api.js";
 import { buildFrames } from "./build.js";
 import { describeBytes } from "./bundle.js";
 import { PackagingError } from "./errors.js";
+import { runPsd } from "./psd/command.js";
 import { Reporter, inGitHubActions } from "./report.js";
 import { SCHEMA_NAMES, type SchemaName, toJsonSchema } from "./schema.js";
 import { stableStringify } from "./stableJson.js";
@@ -24,6 +25,9 @@ Usage:
   frame-kit studio [options]             open the visual box editor
   frame-kit trim <png...> [options]      cut images down to their visible
                                          pixels, and say where they sit
+  frame-kit psd <export|assets> ...      build frame assets from a layered
+                                         Photoshop template, per a recipe
+                                         (see frame-kit psd --help)
   frame-kit --help
   frame-kit --version
 
@@ -378,6 +382,9 @@ async function main(argv: string[]): Promise<number> {
   }
   if (command === "trim") {
     return await runTrim(argv.slice(1));
+  }
+  if (command === "psd") {
+    return await runPsd(argv.slice(1));
   }
   if (command !== "validate" && command !== "build") {
     console.error(`Unknown command "${command}".\n\n${USAGE}`);

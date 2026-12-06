@@ -4,6 +4,7 @@ import { FrameManifestSchema } from "../manifest/contract.js";
 import { FrameSchema } from "../schema/frame.js";
 import { FrameMetaSchema } from "../schema/frameMeta.js";
 import { FrameIndexSchema } from "./frameIndex.js";
+import { PsdRecipeSchema } from "./psd/recipe.js";
 
 /**
  * The formats this package defines, and what each is called on disk.
@@ -21,6 +22,8 @@ const SCHEMA_FILES = {
   manifest: "frame-manifest.schema.json",
   /** A frame object. Large — emitted on request, not shipped. */
   frame: "frame.schema.json",
+  /** A `frame-kit psd` recipe. Written by hand, so completion helps. */
+  "psd-recipe": "psd-recipe.schema.json",
 } as const;
 
 export type SchemaName = keyof typeof SCHEMA_FILES;
@@ -35,6 +38,7 @@ const SCHEMAS: Record<SchemaName, z.ZodType> = {
   index: FrameIndexSchema,
   manifest: FrameManifestSchema,
   frame: FrameSchema,
+  "psd-recipe": PsdRecipeSchema,
 };
 
 export const SCHEMA_NAMES = Object.keys(SCHEMA_FILES) as SchemaName[];
@@ -57,4 +61,4 @@ export function schemaFilename(name: SchemaName): string {
  * other two are hundreds of kilobytes and have no consumer that could not use
  * the zod schema instead.
  */
-export const SHIPPED_SCHEMAS: SchemaName[] = ["meta", "index"];
+export const SHIPPED_SCHEMAS: SchemaName[] = ["meta", "index", "psd-recipe"];

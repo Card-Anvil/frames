@@ -1,0 +1,30 @@
+library:
+  name: "@cardanvil/frames-workspace"
+  version: 0.0.0
+domains:
+  - name: frame-authoring
+    description: >
+      Making the art and boxes of a Card Anvil frame with @cardanvil/frame-kit,
+      before it is validated and packed.
+skills:
+  - name: psd-import
+    slug: psd-import
+    domain: frame-authoring
+    description: >
+      Convert a layered Photoshop or Proxyshop template into a Card Anvil
+      frame's assets and starting boxes with `frame-kit psd export` and
+      `frame-kit psd assets`, driven by a JSON recipe.
+    packages:
+      - "@cardanvil/frame-kit"
+    tasks:
+      - Write a recipe mapping a PSD's layer groups to a frame's asset families
+      - Export layer combinations from Photoshop and diagnose export.log errors
+      - Build sheets, crops, crowns and masks, and fix report.json failures
+      - Solve the two-colour rightHalf blend and carve gold-only ornaments
+      - Turn boxes.draft.ts and crop placements into the frame's boxes and barrels
+    covers:
+      - frame-kit psd export
+      - frame-kit psd assets
+      - frame-kit schema psd-recipe
+      - PsdRecipeSchema
+gaps: []

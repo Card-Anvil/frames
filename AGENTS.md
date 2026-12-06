@@ -32,6 +32,7 @@ Node 24+, pnpm (both pinned).
 | What does the contract package expose?                   | [`packages/frame-kit/README.md`](packages/frame-kit/README.md)                |
 | How does a frame reach a user? What can a browser fetch? | [`docs/distribution.md`](docs/distribution.md)                                |
 | What happens once a bundle reaches the app?              | Card Anvil's `docs/third-party-frames.md`                                     |
+| How is a frame built from a Photoshop / Proxyshop PSD?   | `packages/frame-kit/skills/psd-import/SKILL.md`; code in `src/cli/psd/`       |
 
 ## Card dimensions — be exact
 
@@ -115,6 +116,28 @@ commit the result. `pnpm sync:agents:check` fails if they have drifted.
 | --------------------- | ---------------------------------------- |
 | `chakra-ui`           | Chakra v3 component APIs, props, theming |
 | `konva-documentation` | Konva canvas APIs, used by the studio    |
+
+### Skills frame-kit ships
+
+`packages/frame-kit/skills/` holds skills for **frame authors**, published in the npm package and
+installed into their repositories by [TanStack Intent](https://tanstack.com/intent)
+(`npx @tanstack/intent install`). They are not synced into this repository's `.claude/skills`:
+`.agents/skills/` is for agents working _on_ this repository, `packages/frame-kit/skills/` for
+agents working _with_ frame-kit. Intent's planning records live in `_artifacts/`, and
+`check-skills.yml` validates them on every pull request.
+
+<!-- intent-maintainer:start -->
+
+### Maintaining the skills
+
+Use the repository’s installed Intent. If it is unavailable, report the missing dependency instead of downloading a replacement.
+Before substantial library source, documentation, examples, tests, or skill work, run `pnpm exec intent maintainer meta generate-skill` and follow the packaged maintainer procedure.
+Use the current request and repository evidence. For initial skills, propose a useful batch and reuse any scope already agreed with the maintainer.
+Before handing off a skill batch or library change, run `pnpm exec intent maintainer review --json`. Follow the maintainer procedure to update affected guidance, run task checks, and record completed review outcomes. Report an evidence-backed no-op or missing evidence explicitly.
+Create and incrementally maintain domain_map.yaml, skill_spec.md, and skill_tree.yaml in the established artifact location for every skill batch. Preserve prior tasks, maintainer decisions, and remaining work.
+Keep maintainer decisions and changes in the repository; do not require the user to repeat the procedure in later sessions.
+Use intent maintainer setup to initialize missing records, maintainer add to register skills, maintainer status to identify work, and maintainer sync to update generated metadata. Finish with intent maintainer check.
+<!-- intent-maintainer:end -->
 
 ## Testing a frame change
 
