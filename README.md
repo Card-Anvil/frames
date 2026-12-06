@@ -288,6 +288,27 @@ on every card, vehicles included, so a frame whose vehicle plate (`pt.v`) is
 darker than its other plates says so: M15 gives its `pt` box
 `{ when: { frameColor: "v" }, style: { color: "white" } }`.
 
+`when.pinlines` matches the card's pinline colors instead, left to right: a
+two-color pair is its two colors in printed order (`b`, `r`), anything else one
+color — `w u b r g`, `m` for three or more, `a c l` for a colorless artifact,
+colorless card or colorless land. Unlike `frameColor`, an artifact, vehicle or
+land keeps its colors here. Match the whole value, the colors run together
+(`"br"`, or `["br", "bg"]` for any of them), or by position, an index to a
+color or colors:
+
+```ts
+collectorInfo: {
+  ...bounds,
+  color: "black",
+  // White wherever the left of the frame is black: mono black, BR and BG
+  // pairs and hybrids, black artifacts and lands — never three colors (`m`).
+  overrides: [{ when: { pinlines: { 0: "b" } }, style: { color: "white" } }],
+}
+```
+
+Every position named must hold, and a position the card does not have never
+does, so `{ 1: "b" }` only ever matches a pair.
+
 ## Frames without frame art
 
 A layout whose `base` is empty has no frame art: the art runs to the edges, and

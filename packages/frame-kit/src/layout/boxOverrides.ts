@@ -1,4 +1,8 @@
-import type { BorderState, RenderCondition } from "../schema/condition.js";
+import type {
+  BorderState,
+  PinlinesCondition,
+  RenderCondition,
+} from "../schema/condition.js";
 import type { CardBoxes, SecondFaceBoxes, TextBox } from "../schema/frame.js";
 import type { FrameColor } from "../schema/frameAssets.js";
 
@@ -13,6 +17,39 @@ export interface OverrideState {
    * matches without one.
    */
   frameColor?: FrameColor;
+  /**
+   * The card's pinline colors, left to right (see `pinlineColors`), when
+   * there is a card. A condition on them never matches without one.
+   */
+  pinlines?: readonly FrameColor[];
+}
+
+/** Whether a card's pinline colors satisfy a `pinlines` condition. */
+function pinlinesMatch(
+  when: PinlinesCondition,
+  pinlines: readonly FrameColor[],
+): boolean {
+  if (typeof when === "string") {
+    return pinlines.join("") === when;
+  }
+  if (isPinlinesValueList(when)) {
+    return when.includes(pinlines.join(""));
+  }
+  return Object.entries(when).every(([index, wanted]) => {
+    const color = pinlines[Number(index)];
+    if (color === undefined) {
+      return false;
+    }
+    return typeof wanted === "string"
+      ? color === wanted
+      : wanted.includes(color);
+  });
+}
+
+function isPinlinesValueList(
+  when: PinlinesCondition,
+): when is readonly string[] {
+  return Array.isArray(when);
 }
 
 /**
@@ -79,6 +116,13 @@ export function overrideMatches(
     if (state.frameColor === undefined || !colors.includes(state.frameColor)) {
       return false;
     }
+  }
+  if (
+    when.pinlines !== undefined &&
+    (state.pinlines === undefined ||
+      !pinlinesMatch(when.pinlines, state.pinlines))
+  ) {
+    return false;
   }
   return Object.entries(when.settings ?? {}).every(
     ([key, value]) => state.settings[key] === value,
