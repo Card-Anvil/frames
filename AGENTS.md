@@ -169,7 +169,9 @@ around that.
 
 1. **Actions → Release frame-kit → Run workflow → pick `patch`, `minor` or `major` → Run.**
    It works out the next version, checks the frames still pack, and opens a pull request with the
-   bump.
+   bump. The same commit stamps the skills in `packages/frame-kit/skills/` with the new version
+   (`metadata.library_version`) and records that in `.intent/review-state.json`, so Intent does
+   not report them as stale.
 2. **Merge that pull request.** The push to `trunk` starts _Publish frame-kit_, which tags
    `frame-kit-v<version>`, cuts the GitHub release, and publishes to npm with trusted publishing —
    there is no NPM_TOKEN in this repository and there should never be one.

@@ -3,10 +3,10 @@
   "baseline": "a3667b09d8c1ed8daf832f232d747542d4ffc566",
   "items": {
     "skill:packages/frame-kit/skills/psd-import/SKILL.md": {
-      "fingerprint": "145901d33cd93f6d6bc645dd89c3f80ef3dad8607bf7e39ff37e961600c6e048",
+      "fingerprint": "9cbdaabecef1aee09f0d16ce231c5a740c1a0c5adfbeaf8e68d57c716b4feba6",
       "snapshot": {
         "packages/frame-kit/extendscript/psd-export.jsx": "f04097394fdd3b85d63f0a41dc2c57f1809d28dd9f58758b02c489bb287faa6b",
-        "packages/frame-kit/skills/psd-import/SKILL.md": "bc6d1c55747e4148fb971a048d16c55848644d7b697a6017d92a52eb9c7dbfdd",
+        "packages/frame-kit/skills/psd-import/SKILL.md": "418c2ceb0d00f542c8bf30d07c6200e08fec1db19003db584f6f3db519ad1037",
         "packages/frame-kit/skills/psd-import/references/recipe.md": "bc3ab30c41537c7211cff10eb8ed74885d5708a595105f3f0a95a79eb58e1e4c",
         "packages/frame-kit/src/cli/psd/assets.test.ts": "97df3f57b823a2d9c2a40cc67960290b28c00b6af4f81a11f7708d71b96fa169",
         "packages/frame-kit/src/cli/psd/assets.ts": "b36465ecb329409ef253708d430453c67c20b4ed52a65b489f98160347a5df4c",
@@ -18,21 +18,21 @@
         "packages/frame-kit/src/cli/psd/recipe.ts": "277bf78a3432032a7846574b49f2c970cc24363b478b68a64cd29a4c49ae52a6",
         "packages/frame-kit/src/layout/frameLayers.ts": "ac81641139808ba0e89f59cc9040a0e9611e7725f7dad3e2dfc2981fe4231176"
       },
-      "head": "a3667b09d8c1ed8daf832f232d747542d4ffc566",
-      "outcome": "updated",
-      "reason": "New psd-import skill written with the frame-kit psd command; checked against the source and a Crimson Fang parity run",
+      "head": "41074e8806975e1a7b484d220fd9b2b5e33c28f9",
+      "outcome": "no-change",
+      "reason": "Stamped psd-import with 0.8.0, the release it shipped in, and taught the release workflow to stamp each new version; the guidance itself is unchanged",
       "evidence": [
-        "Changed: packages/frame-kit/extendscript/psd-export.jsx, packages/frame-kit/skills/psd-import/SKILL.md, packages/frame-kit/skills/psd-import/references/recipe.md, packages/frame-kit/src/cli/psd/assets.test.ts, packages/frame-kit/src/cli/psd/assets.ts, packages/frame-kit/src/cli/psd/command.ts, packages/frame-kit/src/cli/psd/export.test.ts, packages/frame-kit/src/cli/psd/export.ts, packages/frame-kit/src/cli/psd/png.ts, packages/frame-kit/src/cli/psd/recipe.test.ts, packages/frame-kit/src/cli/psd/recipe.ts at a3667b09d8c1ed8daf832f232d747542d4ffc566"
+        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 41074e8806975e1a7b484d220fd9b2b5e33c28f9"
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "4df00c4f19621956f67a7b51d942a4ca0a37eeec06c35de22fc1098fb1f7d75b",
+      "fingerprint": "b6d271a43bdd8581974e83d82dc6f3d73e40667fe3fad933fbc80c75e1eb5e15",
       "snapshot": {
         "_artifacts/domain_map.yaml": "3f1203669bcb79cd6941b43e215ba97b0cfcf2812826018f5c56cd062ed5b4a6",
         "_artifacts/skill_spec.md": "aa49b1ae987ee639945135f8d4ba29758b595e270bcab3caf24eb91ac7324500",
         "_artifacts/skill_tree.yaml": "726be18fbbf6082fbb266dc605413ec2ff136f2b90807827e8520b0c00dccf02",
         "packages/frame-kit/extendscript/psd-export.jsx": "f04097394fdd3b85d63f0a41dc2c57f1809d28dd9f58758b02c489bb287faa6b",
-        "packages/frame-kit/skills/psd-import/SKILL.md": "bc6d1c55747e4148fb971a048d16c55848644d7b697a6017d92a52eb9c7dbfdd",
+        "packages/frame-kit/skills/psd-import/SKILL.md": "418c2ceb0d00f542c8bf30d07c6200e08fec1db19003db584f6f3db519ad1037",
         "packages/frame-kit/skills/psd-import/references/recipe.md": "bc3ab30c41537c7211cff10eb8ed74885d5708a595105f3f0a95a79eb58e1e4c",
         "packages/frame-kit/src/cli/psd/assets.test.ts": "97df3f57b823a2d9c2a40cc67960290b28c00b6af4f81a11f7708d71b96fa169",
         "packages/frame-kit/src/cli/psd/assets.ts": "b36465ecb329409ef253708d430453c67c20b4ed52a65b489f98160347a5df4c",
@@ -44,11 +44,11 @@
         "packages/frame-kit/src/cli/psd/recipe.ts": "277bf78a3432032a7846574b49f2c970cc24363b478b68a64cd29a4c49ae52a6",
         "packages/frame-kit/src/layout/frameLayers.ts": "ac81641139808ba0e89f59cc9040a0e9611e7725f7dad3e2dfc2981fe4231176"
       },
-      "head": "a3667b09d8c1ed8daf832f232d747542d4ffc566",
-      "outcome": "updated",
-      "reason": "New psd-import skill written with the frame-kit psd command; checked against the source and a Crimson Fang parity run",
+      "head": "41074e8806975e1a7b484d220fd9b2b5e33c28f9",
+      "outcome": "no-change",
+      "reason": "Stamped psd-import with 0.8.0, the release it shipped in, and taught the release workflow to stamp each new version; the guidance itself is unchanged",
       "evidence": [
-        "Changed: _artifacts/domain_map.yaml, _artifacts/skill_spec.md, _artifacts/skill_tree.yaml, packages/frame-kit/extendscript/psd-export.jsx, packages/frame-kit/skills/psd-import/SKILL.md, packages/frame-kit/skills/psd-import/references/recipe.md, packages/frame-kit/src/cli/psd/assets.test.ts, packages/frame-kit/src/cli/psd/assets.ts, packages/frame-kit/src/cli/psd/command.ts, packages/frame-kit/src/cli/psd/export.test.ts, packages/frame-kit/src/cli/psd/export.ts, packages/frame-kit/src/cli/psd/png.ts, packages/frame-kit/src/cli/psd/recipe.test.ts, packages/frame-kit/src/cli/psd/recipe.ts at a3667b09d8c1ed8daf832f232d747542d4ffc566"
+        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 41074e8806975e1a7b484d220fd9b2b5e33c28f9"
       ]
     },
     "source:.prettierignore": {
@@ -145,6 +145,18 @@
       "reason": "New psd-import skill written with the frame-kit psd command; checked against the source and a Crimson Fang parity run",
       "evidence": [
         "Changed: packages/frame-kit/src/cli/schema.ts at a3667b09d8c1ed8daf832f232d747542d4ffc566"
+      ]
+    },
+    "source:.github/workflows/release-frame-kit.yml": {
+      "fingerprint": "d40ce605bd3338d3057a8572b08cc0a780c38dc7962dda3dc53ebdcfa1d72fbb",
+      "snapshot": {
+        ".github/workflows/release-frame-kit.yml": "5358843ab133f6ee82ebc50520bfc40d9ff2cee200bbc90076e3fe30ec08d682"
+      },
+      "head": "41074e8806975e1a7b484d220fd9b2b5e33c28f9",
+      "outcome": "no-change",
+      "reason": "Stamped psd-import with 0.8.0, the release it shipped in, and taught the release workflow to stamp each new version; the guidance itself is unchanged",
+      "evidence": [
+        "Changed: .github/workflows/release-frame-kit.yml at 41074e8806975e1a7b484d220fd9b2b5e33c28f9"
       ]
     }
   }

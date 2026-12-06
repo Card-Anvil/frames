@@ -152,6 +152,27 @@ jobs:
           jq --arg v "$VERSION" '.version = $v' package.json > package.json.tmp
           mv package.json.tmp package.json
 
+      # The skills frame-kit ships say which version their guidance describes,
+      # and Intent reports a skill whose version lags the package as stale. A
+      # release can claim the new version honestly: check-skills.yml refuses a
+      # pull request until every change to a skill's sources has a recorded
+      # review, so whatever reaches trunk has been reviewed already.
+      #
+      # Restamping changes SKILL.md, which is itself a change to review, so the
+      # outcome is recorded here and committed with the bump; otherwise
+      # check-skills would fail the release pull request. Prettier runs because
+      # --set-version rewrites the frontmatter in its own YAML style.
+      - name: Stamp the skills with the version
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          set -euo pipefail
+          pnpm exec intent maintainer validate packages/frame-kit/skills --set-version "$VERSION"
+          pnpm exec prettier --write packages/frame-kit/skills
+          pnpm exec intent maintainer review --base HEAD \
+            --unchanged "Release $VERSION: library_version stamped. The guidance was reviewed on each pull request that changed its sources."
+          pnpm exec intent maintainer check --base HEAD
+
       - name: Open the release pull request
         env:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
@@ -170,7 +191,7 @@ jobs:
           git config user.name "${APP_SLUG}[bot]"
           git config user.email "${bot_id}+${APP_SLUG}[bot]@users.noreply.github.com"
           git checkout -b "$BRANCH"
-          git add packages/frame-kit/package.json
+          git add packages/frame-kit/package.json packages/frame-kit/skills .intent/review-state.json
           git commit -m "chore(frame-kit): release $VERSION"
           # Forced because a run that failed after pushing leaves the branch
           # behind, and re-running is the obvious next thing to do — an
@@ -185,7 +206,8 @@ jobs:
 
           {
             if [ -n "$NOTES" ]; then printf '%s\n\n' "$NOTES"; fi
-            printf 'Raises `@cardanvil/frame-kit` to **%s**.\n\n' "$VERSION"
+            printf 'Raises `@cardanvil/frame-kit` to **%s**, and stamps the skills it ships\n' "$VERSION"
+            printf 'with that version.\n\n'
             printf 'Merging this publishes it: the push to `trunk` starts *Publish frame-kit*,\n'
             printf 'which tags `frame-kit-v%s`, cuts the GitHub release, and publishes to npm.\n\n' "$VERSION"
             printf 'Typecheck, tests, build and `frames:validate` all passed before this was\n'

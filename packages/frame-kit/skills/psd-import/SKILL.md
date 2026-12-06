@@ -1,21 +1,13 @@
 ---
 name: psd-import
 description: >
-  Use when building a Card Anvil frame's art from a layered Photoshop template
-  (.psd), such as a Proxyshop template: writing or fixing a `frame-kit psd`
-  recipe, exporting layer combinations from Photoshop, generating the frame's
-  sheets, crops, crowns, masks and two-colour rightHalf blend, reading
-  report.json failures, or turning boxes.draft.ts into the frame's boxes. Not
-  for hand-drawn art, tuning boxes visually (frame-kit studio), or packaging
-  frames (frame-kit validate/build).
+  Use when building a Card Anvil frame's art from a layered Photoshop template (.psd), such as a Proxyshop template: writing or fixing a `frame-kit psd` recipe, exporting layer combinations from Photoshop, generating the frame's sheets, crops, crowns, masks and two-colour rightHalf blend, reading report.json failures, or turning boxes.draft.ts into the frame's boxes. Not for hand-drawn art, tuning boxes visually (frame-kit studio), or packaging frames (frame-kit validate/build).
 metadata:
   purpose: >
-    Convert a layered Photoshop or Proxyshop template into a Card Anvil
-    frame's assets and starting boxes with `frame-kit psd export` and
-    `frame-kit psd assets`, driven by a JSON recipe.
+    Convert a layered Photoshop or Proxyshop template into a Card Anvil frame's assets and starting boxes with `frame-kit psd export` and `frame-kit psd assets`, driven by a JSON recipe.
   type: core
   library: "@cardanvil/frame-kit"
-  library_version: "0.7.0"
+  library_version: "0.8.0"
 sources:
   - "Card-Anvil/frames:packages/frame-kit/src/cli/psd/*.ts"
   - "Card-Anvil/frames:packages/frame-kit/extendscript/psd-export.jsx"
