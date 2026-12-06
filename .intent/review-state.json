@@ -3,7 +3,7 @@
   "baseline": "a3667b09d8c1ed8daf832f232d747542d4ffc566",
   "items": {
     "skill:packages/frame-kit/skills/psd-import/SKILL.md": {
-      "fingerprint": "9cbdaabecef1aee09f0d16ce231c5a740c1a0c5adfbeaf8e68d57c716b4feba6",
+      "fingerprint": "319052c5819150a75f9be43f74fe76ab24b269cc95574efd76fafb384c0c1ce6",
       "snapshot": {
         "packages/frame-kit/extendscript/psd-export.jsx": "f04097394fdd3b85d63f0a41dc2c57f1809d28dd9f58758b02c489bb287faa6b",
         "packages/frame-kit/skills/psd-import/SKILL.md": "418c2ceb0d00f542c8bf30d07c6200e08fec1db19003db584f6f3db519ad1037",
@@ -16,17 +16,17 @@
         "packages/frame-kit/src/cli/psd/png.ts": "dac3540669f68979a4a6e5f9022e8e6177f2498b8d9e9577a49be4a8b2668522",
         "packages/frame-kit/src/cli/psd/recipe.test.ts": "c97dc4b991798fb78e6588aa213e0e463ffeb58d5ca6db9c0aebc9a8aa459a6f",
         "packages/frame-kit/src/cli/psd/recipe.ts": "277bf78a3432032a7846574b49f2c970cc24363b478b68a64cd29a4c49ae52a6",
-        "packages/frame-kit/src/layout/frameLayers.ts": "ac81641139808ba0e89f59cc9040a0e9611e7725f7dad3e2dfc2981fe4231176"
+        "packages/frame-kit/src/layout/frameLayers.ts": "3165876ec21f1b12d297cfa7c1d94b4963f4a6f9a3f1fe585fb18fb225764b74"
       },
-      "head": "41074e8806975e1a7b484d220fd9b2b5e33c28f9",
+      "head": "e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32",
       "outcome": "no-change",
-      "reason": "Stamped psd-import with 0.8.0, the release it shipped in, and taught the release workflow to stamp each new version; the guidance itself is unchanged",
+      "reason": "frameLayers.ts only gains pinlineColors for render conditions; the psd-import guidance on two-colour compositing is unaffected",
       "evidence": [
-        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 41074e8806975e1a7b484d220fd9b2b5e33c28f9"
+        "Changed: packages/frame-kit/src/layout/frameLayers.ts at e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32"
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "b6d271a43bdd8581974e83d82dc6f3d73e40667fe3fad933fbc80c75e1eb5e15",
+      "fingerprint": "6418f9a5c78c495d7017d742a6a56148871fb88cb82225323619f649db2c89a5",
       "snapshot": {
         "_artifacts/domain_map.yaml": "3f1203669bcb79cd6941b43e215ba97b0cfcf2812826018f5c56cd062ed5b4a6",
         "_artifacts/skill_spec.md": "aa49b1ae987ee639945135f8d4ba29758b595e270bcab3caf24eb91ac7324500",
@@ -42,13 +42,13 @@
         "packages/frame-kit/src/cli/psd/png.ts": "dac3540669f68979a4a6e5f9022e8e6177f2498b8d9e9577a49be4a8b2668522",
         "packages/frame-kit/src/cli/psd/recipe.test.ts": "c97dc4b991798fb78e6588aa213e0e463ffeb58d5ca6db9c0aebc9a8aa459a6f",
         "packages/frame-kit/src/cli/psd/recipe.ts": "277bf78a3432032a7846574b49f2c970cc24363b478b68a64cd29a4c49ae52a6",
-        "packages/frame-kit/src/layout/frameLayers.ts": "ac81641139808ba0e89f59cc9040a0e9611e7725f7dad3e2dfc2981fe4231176"
+        "packages/frame-kit/src/layout/frameLayers.ts": "3165876ec21f1b12d297cfa7c1d94b4963f4a6f9a3f1fe585fb18fb225764b74"
       },
-      "head": "41074e8806975e1a7b484d220fd9b2b5e33c28f9",
+      "head": "e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32",
       "outcome": "no-change",
-      "reason": "Stamped psd-import with 0.8.0, the release it shipped in, and taught the release workflow to stamp each new version; the guidance itself is unchanged",
+      "reason": "No skill scope changes: the pinlines condition is authoring contract, not psd-import",
       "evidence": [
-        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 41074e8806975e1a7b484d220fd9b2b5e33c28f9"
+        "Changed: packages/frame-kit/src/layout/frameLayers.ts at e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32"
       ]
     },
     "source:.prettierignore": {
@@ -64,15 +64,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "f7ba2d8fa9d9dabb58eff85976995edff41e23936cbae87eebada054ddd676eb",
+      "fingerprint": "49b397cae3bebce8cb0a66865bb5ce9b542bac5760910057367db33bcf091e76",
       "snapshot": {
-        "README.md": "2c9e88443b5ee12cdffe7c42d112e8f5c8e560c241334388c7748babc39fca1d"
+        "README.md": "83be7461bd176691ab341abb3ff457d42bfa58a4e5bced8959f4f59050fd9c95"
       },
-      "head": "90ec2b3959d49f3e6d41983825b3ef795944ecfe",
-      "outcome": "no-change",
-      "reason": "Root README only gains the frame-kit psd line in its command list after merging trunk's m15 note; the psd-import guidance is unaffected",
+      "head": "e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32",
+      "outcome": "updated",
+      "reason": "Documents the new pinlines render condition beside frameColor, with an example",
       "evidence": [
-        "Changed: README.md at 90ec2b3959d49f3e6d41983825b3ef795944ecfe"
+        "Changed: README.md at e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -157,6 +157,102 @@
       "reason": "Stamped psd-import with 0.8.0, the release it shipped in, and taught the release workflow to stamp each new version; the guidance itself is unchanged",
       "evidence": [
         "Changed: .github/workflows/release-frame-kit.yml at 41074e8806975e1a7b484d220fd9b2b5e33c28f9"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/boxOverrides.test.ts": {
+      "fingerprint": "ab64c3c710d8dbe5579e8f4e2c67a7ef2110c9736135032c1dbed03145fc4b3f",
+      "snapshot": {
+        "packages/frame-kit/src/layout/boxOverrides.test.ts": "fb684b5c217d81b20be68ad781657c185f05739c9965e763d9e2982ef4499911"
+      },
+      "head": "e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32",
+      "outcome": "no-change",
+      "reason": "Adds the pinlines render condition and its studio wiring; no shipped skill describes text overrides",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/boxOverrides.test.ts at e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/boxOverrides.ts": {
+      "fingerprint": "41ed6a6f85db10483e8c344f4d9b731852840ffa01e366cc823db4264b145e39",
+      "snapshot": {
+        "packages/frame-kit/src/layout/boxOverrides.ts": "abff968561d7d0e12b4db5d1089608fa050904116716caf0494cc0da6069375d"
+      },
+      "head": "e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32",
+      "outcome": "no-change",
+      "reason": "Adds the pinlines render condition and its studio wiring; no shipped skill describes text overrides",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/boxOverrides.ts at e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/frameLayers.test.ts": {
+      "fingerprint": "2fce1ec5930089a68d8bdb0afddfddd2d730e2d80bde3e62ba9dc379f7852b81",
+      "snapshot": {
+        "packages/frame-kit/src/layout/frameLayers.test.ts": "61cc6bf9e557798c504821f7322535c01ae81195a6bcc2740d8536a45180f9d3"
+      },
+      "head": "e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32",
+      "outcome": "no-change",
+      "reason": "Adds the pinlines render condition and its studio wiring; no shipped skill describes text overrides",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/frameLayers.test.ts at e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/index.ts": {
+      "fingerprint": "a30daddf0ad184489c117a9349beca88060da0e08af86bd7b75eca7dddfa964e",
+      "snapshot": {
+        "packages/frame-kit/src/layout/index.ts": "8499da7c386807a9db23b3d0f1ed2506f10747a16a2c709a6a8b066fc9eabbe1"
+      },
+      "head": "e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32",
+      "outcome": "no-change",
+      "reason": "Adds the pinlines render condition and its studio wiring; no shipped skill describes text overrides",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/index.ts at e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32"
+      ]
+    },
+    "source:packages/frame-kit/src/manifest/contract.ts": {
+      "fingerprint": "16e866d4d8f3737e49568a6f0fe79ec20eaa2a87e060f5805018faf9bf73e6b0",
+      "snapshot": {
+        "packages/frame-kit/src/manifest/contract.ts": "ab092d23006f59c4fbf6f05b577fb42397a5c2a8f80f38c69441cd7c5e9f4894"
+      },
+      "head": "e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32",
+      "outcome": "no-change",
+      "reason": "Adds the pinlines render condition and its studio wiring; no shipped skill describes text overrides",
+      "evidence": [
+        "Changed: packages/frame-kit/src/manifest/contract.ts at e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32"
+      ]
+    },
+    "source:packages/frame-kit/src/schema/condition.ts": {
+      "fingerprint": "e2ace17376cab20127437e5f9414742f55de96abdd77c167308c5be1ec62c485",
+      "snapshot": {
+        "packages/frame-kit/src/schema/condition.ts": "aa051e44d24f12a3a7c119d2444d00009ed740d07be02dff4507ab2c3174e04d"
+      },
+      "head": "e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32",
+      "outcome": "no-change",
+      "reason": "Adds the pinlines render condition and its studio wiring; no shipped skill describes text overrides",
+      "evidence": [
+        "Changed: packages/frame-kit/src/schema/condition.ts at e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32"
+      ]
+    },
+    "source:packages/frame-studio/src/App.tsx": {
+      "fingerprint": "b6b0e3743dd4fba2625ea26b653a2d000e7067ff0a26e07bd941b4a9ed56476a",
+      "snapshot": {
+        "packages/frame-studio/src/App.tsx": "a50fedc41ce03a8b2f7a329cf373e30f1eef20dcf0db70437b16fb7a05a57079"
+      },
+      "head": "e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32",
+      "outcome": "no-change",
+      "reason": "Adds the pinlines render condition and its studio wiring; no shipped skill describes text overrides",
+      "evidence": [
+        "Changed: packages/frame-studio/src/App.tsx at e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32"
+      ]
+    },
+    "source:packages/frame-studio/src/components/Inspector.tsx": {
+      "fingerprint": "eb9b61d21dfd5d7776d32dfabb0ad447ac8366379db8e840527f85b06faf20fe",
+      "snapshot": {
+        "packages/frame-studio/src/components/Inspector.tsx": "950e189a84befae9fe143e3fe2c4a14cbffb26d7ee1fa17b8d0b991e4f206ee1"
+      },
+      "head": "e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32",
+      "outcome": "no-change",
+      "reason": "Adds the pinlines render condition and its studio wiring; no shipped skill describes text overrides",
+      "evidence": [
+        "Changed: packages/frame-studio/src/components/Inspector.tsx at e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32"
       ]
     }
   }
