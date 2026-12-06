@@ -175,6 +175,18 @@ export function splitTwoColor(value: string): [FrameColor, FrameColor] | null {
 }
 
 /**
+ * A card's pinline colours, left to right, as a `pinlines` render condition
+ * matches them: a two-colour pair's two colours (`WU` -> `["w", "u"]`), or
+ * the one token anything else is (`B` -> `["b"]`, three colours or `Gold` ->
+ * `["m"]`, `Artifact` -> `["a"]`).
+ *
+ * @param pinlines - `FrameDetails.pinlines`
+ */
+export function pinlineColors(pinlines: string): FrameColor[] {
+  return splitTwoColor(pinlines) ?? [colorToken(pinlines)];
+}
+
+/**
  * The ref for a colour within a family.
  *
  * Families do not all carry every colour, and the fallbacks are deliberate:

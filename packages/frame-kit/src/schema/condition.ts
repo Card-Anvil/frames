@@ -23,6 +23,33 @@ export const BorderStateSchema = z.enum(["default", "light", "dark", "none"]);
 export type BorderState = z.infer<typeof BorderStateSchema>;
 
 /**
+ * A card's pinline colors as one string, left to right: a two-color pair
+ * (`"br"`), or a single color (`"b"`, `"m"`, `"a"`, `"c"`, `"l"`). See
+ * `pinlines` on `RenderConditionSchema`.
+ */
+export const PinlinesValueSchema = z
+  .string()
+  .regex(
+    /^(?:[wubrg]{2}|[wubrgmacl])$/,
+    'a two-color pair such as "br", or one of w u b r g m a c l',
+  );
+
+/** The colors a pinline position may be: one, or any of several. */
+const PinlineColorsSchema = z.union([
+  FrameColorEnum,
+  z.array(FrameColorEnum).readonly(),
+]);
+
+/** `pinlines` on `RenderConditionSchema`: a whole value, or by position. */
+export const PinlinesConditionSchema = z.union([
+  PinlinesValueSchema,
+  z.array(PinlinesValueSchema).readonly(),
+  z.partialRecord(z.enum(["0", "1"]), PinlineColorsSchema),
+]);
+
+export type PinlinesCondition = z.infer<typeof PinlinesConditionSchema>;
+
+/**
  * What must hold for one render for something conditional to apply: a text
  * box's `overrides`, a gradient or a tinted image. Every condition named must
  * hold; a condition left out matches anything.
@@ -49,6 +76,24 @@ export const RenderConditionSchema = z.object({
   frameColor: z
     .union([FrameColorEnum, z.array(FrameColorEnum).readonly()])
     .optional(),
+  /**
+   * The colors of the card's pinlines, left to right. A two-color pair is
+   * its two colors in the order cards print them (`["b", "r"]`); anything
+   * else is one color: `w`/`u`/`b`/`r`/`g`, `m` for three or more, `a`, `c`
+   * or `l` for a colorless artifact, colorless card or colorless land. An
+   * artifact, vehicle or land with colors has those colors, unlike
+   * `frameColor`.
+   *
+   * Written two ways:
+   *
+   * - The whole value, the colors run together in order: `"br"`, or `"b"`.
+   *   An array matches any of them: `["br", "bg"]`.
+   * - By position, an object from index to color: `{ 0: "b" }` holds when
+   *   the left (or only) color is black, `{ 1: ["u", "b"] }` when a pair's
+   *   right color is blue or black. Every position named must hold, and a
+   *   position the card does not have never does.
+   */
+  pinlines: PinlinesConditionSchema.optional(),
 });
 
 export type RenderCondition = z.infer<typeof RenderConditionSchema>;

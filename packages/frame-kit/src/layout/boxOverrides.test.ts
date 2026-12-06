@@ -9,6 +9,7 @@ import {
   type TextBox,
   TextBoxSchema,
 } from "../schema/frame.js";
+import type { FrameColor } from "../schema/frameAssets.js";
 import {
   type OverrideState,
   resolveBoxOverrides,
@@ -69,6 +70,85 @@ describe("resolveBoxOverrides", () => {
 
   it("never matches a frame color without a card", () => {
     expect(collector(byFrameColor)?.color).toBe("white");
+  });
+
+  it("matches the pinlines as a whole, exactly and in order", () => {
+    const byWhole = {
+      ...text,
+      overrides: [
+        { when: { pinlines: "br" }, style: { color: "orange" } },
+        { when: { pinlines: ["wu", "m"] }, style: { color: "cyan" } },
+      ],
+    } satisfies TextBox;
+    const at = (pinlines: readonly FrameColor[]) =>
+      collector(byWhole, { pinlines })?.color;
+    expect(at(["b", "r"])).toBe("orange");
+    expect(at(["w", "u"])).toBe("cyan");
+    expect(at(["m"])).toBe("cyan");
+    expect(at(["b"])).toBe("white");
+    expect(at(["b", "g"])).toBe("white");
+  });
+
+  it("matches the pinlines by position", () => {
+    const leftBlack = {
+      ...text,
+      color: "black",
+      overrides: [
+        { when: { pinlines: { 0: "b" } }, style: { color: "white" } },
+      ],
+    } satisfies TextBox;
+    const at = (pinlines: readonly FrameColor[]) =>
+      collector(leftBlack, { pinlines })?.color;
+    expect(at(["b"])).toBe("white");
+    expect(at(["b", "r"])).toBe("white");
+    expect(at(["b", "g"])).toBe("white");
+    expect(at(["u", "b"])).toBe("black");
+    expect(at(["w", "b"])).toBe("black");
+    expect(at(["m"])).toBe("black");
+    expect(at(["a"])).toBe("black");
+  });
+
+  it("needs every position named, and a pair for the second", () => {
+    const whiteThenBlueOrBlack = {
+      ...text,
+      overrides: [
+        {
+          when: { pinlines: { 0: "w", 1: ["u", "b"] } },
+          style: { color: "cyan" },
+        },
+      ],
+    } satisfies TextBox;
+    const at = (pinlines: readonly FrameColor[]) =>
+      collector(whiteThenBlueOrBlack, { pinlines })?.color;
+    expect(at(["w", "u"])).toBe("cyan");
+    expect(at(["w", "b"])).toBe("cyan");
+    expect(at(["u", "b"])).toBe("white");
+    expect(at(["w"])).toBe("white");
+  });
+
+  it("never matches the pinlines without a card", () => {
+    const byPosition = {
+      ...text,
+      overrides: [{ when: { pinlines: { 0: "b" } }, style: { color: "red" } }],
+    } satisfies TextBox;
+    expect(collector(byPosition)?.color).toBe("white");
+  });
+
+  it("accepts only pinline values a card can have", () => {
+    const parses = (pinlines: unknown) =>
+      TextBoxSchema.safeParse({
+        ...text,
+        overrides: [{ when: { pinlines }, style: { color: "red" } }],
+      }).success;
+    expect(parses("br")).toBe(true);
+    expect(parses("m")).toBe(true);
+    expect(parses(["br", "bg"])).toBe(true);
+    expect(parses({ 0: "b", 1: ["r", "g"] })).toBe(true);
+    expect(parses("BR")).toBe(false);
+    expect(parses("wub")).toBe(false);
+    expect(parses("mr")).toBe(false);
+    expect(parses({ 2: "b" })).toBe(false);
+    expect(parses({ 0: "x" })).toBe(false);
   });
 
   it("merges an override whose border matches", () => {

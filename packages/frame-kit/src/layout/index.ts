@@ -71,6 +71,7 @@ export {
   frameFamily,
   makeFamilyRef,
   orderColors,
+  pinlineColors,
   printedColorOrder,
   selectFrameLayers,
   selectStorybookFrameLayers,

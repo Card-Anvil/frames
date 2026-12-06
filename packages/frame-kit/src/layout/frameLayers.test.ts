@@ -6,6 +6,7 @@ import {
   familyFor,
   frameDetailsFor,
   orderColors,
+  pinlineColors,
   printedColorOrder,
   selectFrameLayers,
   selectStorybookFrameLayers,
@@ -146,6 +147,35 @@ describe("frameDetailsFor", () => {
       background: LAYERS.LAND,
       identity: "G",
     });
+  });
+});
+
+describe("pinlineColors", () => {
+  const pinlinesOf = (shape: CardShape) =>
+    pinlineColors(details(shape).pinlines);
+
+  it("splits a two-colour pair in printed order", () => {
+    expect(pinlinesOf({ colors: ["r", "b"] })).toEqual(["b", "r"]);
+    expect(pinlinesOf({ colors: ["w", "g"] })).toEqual(["g", "w"]);
+    expect(pinlinesOf({ colors: ["b", "r"], isHybrid: true })).toEqual([
+      "b",
+      "r",
+    ]);
+  });
+
+  it("keeps a coloured artifact's and land's colours", () => {
+    expect(pinlinesOf({ colors: ["b"], isArtifact: true })).toEqual(["b"]);
+    expect(pinlinesOf({ colors: ["b", "g"], isLand: true })).toEqual([
+      "b",
+      "g",
+    ]);
+  });
+
+  it("makes everything else one token", () => {
+    expect(pinlinesOf({ colors: ["w", "u", "b"] })).toEqual(["m"]);
+    expect(pinlinesOf({ colors: [], isArtifact: true })).toEqual(["a"]);
+    expect(pinlinesOf({ colors: [] })).toEqual(["c"]);
+    expect(pinlinesOf({ colors: [], isLand: true })).toEqual(["l"]);
   });
 });
 

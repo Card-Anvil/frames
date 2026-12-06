@@ -15,6 +15,8 @@ import { FrameSchema } from "../schema/frame.js";
  *   render with reduced fidelity.
  *
  * Version history:
+ * - 1.14: added the optional `pinlines` condition, the card's pinline colors
+ *   matched as a whole or by position, wherever `frameColor` is accepted.
  * - 1.13: added the optional `fonts` a frame ships; the optional `gradients`,
  *   `tintedImages`, `rulesSlide` and `manaSymbols` on a layout; the optional
  *   `power` and `toughness` text boxes; the optional `shadowBlur` on text
@@ -65,7 +67,7 @@ import { FrameSchema } from "../schema/frame.js";
  * - 1.2: added the optional `mask` asset URL on text boxes (shaped text).
  * - 1.1: added the optional `license` field on the manifest.
  */
-export const CONTRACT_VERSION = "1.13";
+export const CONTRACT_VERSION = "1.14";
 
 /** The only manifest kind any loader understands today. */
 export const DECLARATIVE_KIND = "declarative";
