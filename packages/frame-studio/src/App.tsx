@@ -15,6 +15,9 @@ import {
   type OverrideState,
   type TemplateSettingValues,
   borderStateFor,
+  colorToken,
+  frameDetailsFor,
+  pinlineColors,
 } from "@cardanvil/frame-kit/layout";
 
 import {
@@ -199,8 +202,11 @@ export function App(): React.JSX.Element {
   const useFullBorder = inEffect?.layout.useFullBorder === true;
 
   /** What text boxes' `overrides` match on, for the card on the canvas. */
-  const overrideState = useMemo<OverrideState>(
-    () => ({
+  const overrideState = useMemo<OverrideState>(() => {
+    // The card's colors as Card Anvil matches them: its background as
+    // `frameColor`, its pinlines left to right as `pinlines`.
+    const details = frameDetailsFor(shape);
+    return {
       border: borderStateFor({
         borderColor,
         masks: view ? masksIn(view, maskSlot) : undefined,
@@ -214,19 +220,21 @@ export function App(): React.JSX.Element {
         useUBCrowns,
         ...(variant === null ? {} : { frameVariant: variant }),
       },
-    }),
-    [
-      view,
-      maskSlot,
-      borderColor,
-      useNoBorder,
-      useFullBorder,
-      inEffect,
-      useNyxBorder,
-      useUBCrowns,
-      variant,
-    ],
-  );
+      frameColor: colorToken(details.background),
+      pinlines: pinlineColors(details.pinlines),
+    };
+  }, [
+    shape,
+    view,
+    maskSlot,
+    borderColor,
+    useNoBorder,
+    useFullBorder,
+    inEffect,
+    useNyxBorder,
+    useUBCrowns,
+    variant,
+  ]);
   const previewBoxes = useMemo(
     () =>
       view && boxSlot ? resolvedBoxesIn(view, boxSlot, overrideState) : [],

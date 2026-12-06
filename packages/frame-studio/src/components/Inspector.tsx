@@ -37,13 +37,35 @@ const scalarFields = (box: TextBox): string[] =>
     )
     .map(([field]) => field);
 
+/** One value or any of several, as a condition writes it. */
+const anyOf = (value: string | readonly string[]): string =>
+  typeof value === "string" ? value : value.join(" | ");
+
+type PinlinesWhen = NonNullable<TextBoxOverride["when"]["pinlines"]>;
+
+/** Whether a `pinlines` condition names whole values rather than positions. */
+const isWholeValue = (
+  pinlines: PinlinesWhen,
+): pinlines is string | readonly string[] =>
+  typeof pinlines === "string" || Array.isArray(pinlines);
+
+/** A `pinlines` condition: `pinlines br`, or `pinlines[0] b`. */
+function describePinlines(pinlines: PinlinesWhen): string[] {
+  if (isWholeValue(pinlines)) {
+    return [`pinlines ${anyOf(pinlines)}`];
+  }
+  return Object.entries(pinlines).map(
+    ([index, colors]) => `pinlines[${index}] ${anyOf(colors)}`,
+  );
+}
+
 function describeWhen(when: TextBoxOverride["when"]): string {
   const parts = [
-    ...(when.border === undefined
+    ...(when.border === undefined ? [] : [`border ${anyOf(when.border)}`]),
+    ...(when.frameColor === undefined
       ? []
-      : [
-          `border ${typeof when.border === "string" ? when.border : when.border.join(" | ")}`,
-        ]),
+      : [`frameColor ${anyOf(when.frameColor)}`]),
+    ...(when.pinlines === undefined ? [] : describePinlines(when.pinlines)),
     ...Object.entries(when.settings ?? {}).map(
       ([key, value]) => `${key} = ${String(value)}`,
     ),
