@@ -31,10 +31,38 @@ starting boxes.
 assets were pixel-identical to those from the earlier sharp-based tool in the consumer repository.
 The report (placements, mask coverage, rightHalf profile and RMS) matched exactly.
 
-**Remaining:** none recorded.
+**Vector templates (added with render `fill`, `enableMask`, `layerMask` and mask `invert`):**
+
+- Evidence: Proxyshop's `EtchedTemplate` (`src/templates/normal.py`) and `LOTRTemplate`. Their
+  frame body is a white or black `Shape` group that `VectorTemplate.generate_layer` colours with
+  a clipped Solid Color fill or gradient from a class colour map, and their two-colour textbox
+  blend copies the mask of an empty `Masks/1/2` layer. Visibility alone cannot export either.
+- Decision (maintainer): bake each colour into ordinary sheets at export, rather than tint a
+  mask at render time in Card Anvil. No Frame schema or contract change.
+- Decision: the skill says to read colours from the template class, not the PSD, because the PSD
+  holds no colour for those shapes. Gradients are not reproduced.
+- Decision (maintainer): **a frame ships no `rightHalf`; it uses Card Anvil's shared mask.**
+  Evidence: Card Anvil's `buildRightHalfMaskedNode` (`src/konva/nodes/imageNodes.ts`) splits
+  two-colour crowns, nyx inserts and nickname banners with `globalMasks.rightHalf` whatever the
+  layout ships, so Etched's template-derived mask put its nickname banner's split visibly off
+  its body's. The maintainer preferred the shared mask over making the app honour the frame's.
+  `assets` now warns on `rightHalf.to` and on `writeMasks.rightHalf`; the `rightHalf` section is
+  kept for its RMS check and gold carving. Crimson Fang and Etched were changed to match.
+- Decision: legendary crowns that replace the top of the frame through a disabled mask use
+  `enableMask` and the usual `crowns` diff. Etched showed no pixel the crown render makes more
+  transparent than the base, so no `legendary` cutout was needed; the skill says to check that.
+- Verification: unit tests cover expansion, hex validation, `layerMask` exclusivity, the config
+  reaching Photoshop, `invert` and the shipped-`rightHalf` warnings. The ExtendScript half ran in
+  Photoshop on Etched (34 renders, `DONE`): fills, `enableMask`, `layerMask` and the cleanup
+  between renders all worked, and `assets` built the frame with no failures or warnings.
+  Crimson Fang rebuilt pixel-identical apart from the dropped `rightHalf.png`.
+
+**Remaining:** none recorded. A fresh-consumer run of the skill has not been done.
 
 ## Coverage and batch history
 
 - Added `psd-import` together with the `frame-kit psd` command, migrated from a consumer
   repository's `tools/psd-import`. Authored against frame-kit 0.7.0 and released in the next
   version.
+- Extended `psd-import` for templates that colour shapes in code (Proxyshop vector templates),
+  against frame-kit 0.8.0 plus render fills and masks; for the next minor release.

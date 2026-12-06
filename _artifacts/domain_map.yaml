@@ -20,7 +20,10 @@ skills:
       - Write a recipe mapping a PSD's layer groups to a frame's asset families
       - Export layer combinations from Photoshop and diagnose export.log errors
       - Build sheets, crops, crowns and masks, and fix report.json failures
-      - Solve the two-colour rightHalf blend and carve gold-only ornaments
+      - Check the two-colour blend against the template's pairs and carve
+        gold-only ornaments, shipping no rightHalf of the frame's own
+      - Colour shapes a template colours in code (Proxyshop vector templates)
+        with fills, and build legendary crowns and cutouts from its masks
       - Turn boxes.draft.ts and crop placements into the frame's boxes and barrels
     covers:
       - frame-kit psd export

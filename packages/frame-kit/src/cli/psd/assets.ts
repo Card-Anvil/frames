@@ -271,6 +271,12 @@ export interface LayerNode {
   name: string;
   bounds: Box;
   children?: LayerNode[];
+  /** Photoshop's LayerKind, e.g. "LayerKind.SOLIDFILL"; absent on groups. */
+  kind?: string;
+  /** A solid-fill or shape layer's own colour, six hex digits. */
+  fill?: string;
+  /** Present when the layer has a layer mask or a vector mask. */
+  mask?: { pixel: boolean; enabled: boolean; vector: boolean };
   text?: {
     font?: string;
     justification?: string;
@@ -362,6 +368,18 @@ export function draftBoxesSource(
 }
 
 // ---- the build ----
+
+/**
+ * Why a frame should not ship its own `rightHalf`. Card Anvil splits two-colour
+ * crowns, nyx inserts and nickname banners through its shared mask whatever
+ * the frame ships, so a frame's own mask splits the frame in one place and
+ * those decorations in another.
+ */
+export const SHIPPED_RIGHT_HALF =
+  "this ships a rightHalf mask of the frame's own. Card Anvil always splits " +
+  "two-colour crowns and nickname banners with its shared rightHalf, so the " +
+  "frame and those would blend in different places. Leave it out and let the " +
+  "frame use the shared mask too.";
 
 /** Build every asset the recipe's `post` describes, and report on them. */
 export async function buildPsdAssets(
@@ -552,6 +570,11 @@ export async function buildPsdAssets(
             m[j * W + i] = 0;
           }
         }
+      }
+    }
+    if (spec.invert) {
+      for (let p = 0; p < N; p++) {
+        m[p] = 1 - (m[p] ?? 0);
       }
     }
     masks.set(name, m);
@@ -799,6 +822,9 @@ export async function buildPsdAssets(
   }
 
   if (post.rightHalf) {
+    if (post.rightHalf.to !== undefined) {
+      warn(`rightHalf.to: ${SHIPPED_RIGHT_HALF}`);
+    }
     await solveRightHalf(post.rightHalf);
   }
 
@@ -809,6 +835,9 @@ export async function buildPsdAssets(
     if (!m) {
       fail(`writeMasks: no mask "${name}"`);
       continue;
+    }
+    if (name === "rightHalf") {
+      warn(`writeMasks.rightHalf: ${SHIPPED_RIGHT_HALF}`);
     }
     await emit(to, maskPixels(m), W, H);
     log.info(`mask ${name} -> ${to}`);
