@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "baseline": "3b50dded943160b0bd05e0fcd0b316ca28867337",
+  "baseline": "61211c6f8dfee95c87dc61a86c2479066ebb2648",
   "items": {
     "skill:packages/frame-kit/skills/psd-import/SKILL.md": {
-      "fingerprint": "1d6ba1d9a432744ef47c51bcd468e131f78c64f3a10e9bddc2fa32843014ee87",
+      "fingerprint": "34c4f9b56659a7eab03a93ee0113f1a7eb597960517146c3e91c976355b30bf1",
       "snapshot": {
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
-        "packages/frame-kit/skills/psd-import/SKILL.md": "ad429226e5993ba2440bd4e4c88ff122ec486ad42b23fcd2e178fbbbcccc110b",
+        "packages/frame-kit/skills/psd-import/SKILL.md": "0ecf7e63ce146500a4c564359e6e3186fde6d454335a4d8193b4fdf0073d296a",
         "packages/frame-kit/skills/psd-import/references/recipe.md": "78a14e6c466212b5f735bd5bed00f901110f4033b6e3e27548c16f0f82413101",
         "packages/frame-kit/src/cli/psd/assets.test.ts": "e444ed1289a0c41a2f08ccdb9a60313be2e54c8c920755595bf976d2f049ae59",
         "packages/frame-kit/src/cli/psd/assets.ts": "193b4818c0ac968293430fed2b827e432f73a161e23823bf3820c8546531d28c",
@@ -18,22 +18,21 @@
         "packages/frame-kit/src/cli/psd/recipe.ts": "4cd5cc35281efc58eda5f2ab500aafc32eb42588a270e77bac082a6e8e762add",
         "packages/frame-kit/src/layout/frameLayers.ts": "89a8788debf93cd931a7e01f2a3474c951a9127955e8fb0ae55ad062a2744f82"
       },
-      "head": "4a9660548120ae17b33d2c220245cf2a8e804092",
-      "outcome": "updated",
-      "reason": "frameLayers.ts now takes a layout's sectionColors; the vector-template section tells authors to carry a template's per-section colour properties into sectionColors, with Etched's artifact body as the example",
+      "head": "61211c6f8dfee95c87dc61a86c2479066ebb2648",
+      "outcome": "no-change",
+      "reason": "Release 0.10.0: library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
       "evidence": [
-        "Changed: packages/frame-kit/skills/psd-import/SKILL.md (Templates that colour shapes in code)",
-        "Source: Proxyshop EtchedTemplate.pinlines_colors / crown_colors return Artifact for non-land artifacts"
+        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 61211c6f8dfee95c87dc61a86c2479066ebb2648"
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "bd226cb1d97f9165ad902f35aa0c6d8f010bb392f57da13377a20e26b3d68de0",
+      "fingerprint": "08f89f7e9724889d599966922e7f68600bc59fdec035859001d5d52023c6636b",
       "snapshot": {
         "_artifacts/domain_map.yaml": "2075725799e1e1556f61a94d1a800f40ec771ac4221a25be65779663a96f536e",
         "_artifacts/skill_spec.md": "773b28697efb6e27141a28e051824c8c127373b741999efc05367cf42921b930",
         "_artifacts/skill_tree.yaml": "dd26f40cbdf6ea76e51bd01d29c277c2b61a8ffa1983388701a1f784f7cf5747",
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
-        "packages/frame-kit/skills/psd-import/SKILL.md": "ad429226e5993ba2440bd4e4c88ff122ec486ad42b23fcd2e178fbbbcccc110b",
+        "packages/frame-kit/skills/psd-import/SKILL.md": "0ecf7e63ce146500a4c564359e6e3186fde6d454335a4d8193b4fdf0073d296a",
         "packages/frame-kit/skills/psd-import/references/recipe.md": "78a14e6c466212b5f735bd5bed00f901110f4033b6e3e27548c16f0f82413101",
         "packages/frame-kit/src/cli/psd/assets.test.ts": "e444ed1289a0c41a2f08ccdb9a60313be2e54c8c920755595bf976d2f049ae59",
         "packages/frame-kit/src/cli/psd/assets.ts": "193b4818c0ac968293430fed2b827e432f73a161e23823bf3820c8546531d28c",
@@ -45,11 +44,11 @@
         "packages/frame-kit/src/cli/psd/recipe.ts": "4cd5cc35281efc58eda5f2ab500aafc32eb42588a270e77bac082a6e8e762add",
         "packages/frame-kit/src/layout/frameLayers.ts": "89a8788debf93cd931a7e01f2a3474c951a9127955e8fb0ae55ad062a2744f82"
       },
-      "head": "ed7a68cb5833a8ec59f069be3e982f46742da69a",
-      "outcome": "updated",
-      "reason": "Recorded the sectionColors task in domain_map.yaml and the evidence and maintainer decisions in skill_spec.md",
+      "head": "61211c6f8dfee95c87dc61a86c2479066ebb2648",
+      "outcome": "no-change",
+      "reason": "Release 0.10.0: library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
       "evidence": [
-        "Changed: _artifacts/domain_map.yaml, _artifacts/skill_spec.md"
+        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 61211c6f8dfee95c87dc61a86c2479066ebb2648"
       ]
     },
     "source:.prettierignore": {
