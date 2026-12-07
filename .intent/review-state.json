@@ -281,15 +281,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frame.ts": {
-      "fingerprint": "4fa605e0454d43f1683a34266c23f1ea6760fb693d0d51ecfc5f330f62f01cda",
+      "fingerprint": "6624790d27358439b0031711885d2d55b112794dbb348986b3afe5dcde1435af",
       "snapshot": {
-        "packages/frame-kit/src/schema/frame.ts": "54604713c5926f146c176a7674a40d5c85e200f871ba3a7cead79a760354e8f8"
+        "packages/frame-kit/src/schema/frame.ts": "d21ac90cd05c171c1c804917ad423a6e78513c0958ae6f98927587ff39ddde9d"
       },
-      "head": "4a9660548120ae17b33d2c220245cf2a8e804092",
+      "head": "3e47a7378ce02f3af967553d7ce890238e7aaea4",
       "outcome": "no-change",
-      "reason": "Implements the sectionColors layout option; the psd-import skill's guidance on it is updated in this change, and the option is documented on its schema and in the READMEs",
+      "reason": "Formatting only: prettier reflowed one line of the sectionColors field in LayoutConfigSchema; no guidance affected",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts at 4a9660548120ae17b33d2c220245cf2a8e804092"
+        "Changed: packages/frame-kit/src/schema/frame.ts at 3e47a7378ce02f3af967553d7ce890238e7aaea4"
       ]
     },
     "source:packages/frame-kit/src/schema/index.ts": {
