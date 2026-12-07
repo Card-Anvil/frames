@@ -3,10 +3,10 @@
   "baseline": "3b50dded943160b0bd05e0fcd0b316ca28867337",
   "items": {
     "skill:packages/frame-kit/skills/psd-import/SKILL.md": {
-      "fingerprint": "767730f13d039efd4c4fc2c858fa42becabd97dd868c9a84a4198083add4efdb",
+      "fingerprint": "1d6ba1d9a432744ef47c51bcd468e131f78c64f3a10e9bddc2fa32843014ee87",
       "snapshot": {
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
-        "packages/frame-kit/skills/psd-import/SKILL.md": "ac928cc9823218335ec46f50dfd56cec320089400968d2f043f14f641b7adaae",
+        "packages/frame-kit/skills/psd-import/SKILL.md": "ad429226e5993ba2440bd4e4c88ff122ec486ad42b23fcd2e178fbbbcccc110b",
         "packages/frame-kit/skills/psd-import/references/recipe.md": "78a14e6c466212b5f735bd5bed00f901110f4033b6e3e27548c16f0f82413101",
         "packages/frame-kit/src/cli/psd/assets.test.ts": "e444ed1289a0c41a2f08ccdb9a60313be2e54c8c920755595bf976d2f049ae59",
         "packages/frame-kit/src/cli/psd/assets.ts": "193b4818c0ac968293430fed2b827e432f73a161e23823bf3820c8546531d28c",
@@ -16,23 +16,24 @@
         "packages/frame-kit/src/cli/psd/png.ts": "dac3540669f68979a4a6e5f9022e8e6177f2498b8d9e9577a49be4a8b2668522",
         "packages/frame-kit/src/cli/psd/recipe.test.ts": "a00c0a2b9431f33a5d22baeb384aea83e09450662d13959d56e060530f708bc3",
         "packages/frame-kit/src/cli/psd/recipe.ts": "4cd5cc35281efc58eda5f2ab500aafc32eb42588a270e77bac082a6e8e762add",
-        "packages/frame-kit/src/layout/frameLayers.ts": "3165876ec21f1b12d297cfa7c1d94b4963f4a6f9a3f1fe585fb18fb225764b74"
+        "packages/frame-kit/src/layout/frameLayers.ts": "89a8788debf93cd931a7e01f2a3474c951a9127955e8fb0ae55ad062a2744f82"
       },
-      "head": "3b50dded943160b0bd05e0fcd0b316ca28867337",
-      "outcome": "no-change",
-      "reason": "Release 0.9.0: library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
+      "head": "4a9660548120ae17b33d2c220245cf2a8e804092",
+      "outcome": "updated",
+      "reason": "frameLayers.ts now takes a layout's sectionColors; the vector-template section tells authors to carry a template's per-section colour properties into sectionColors, with Etched's artifact body as the example",
       "evidence": [
-        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 3b50dded943160b0bd05e0fcd0b316ca28867337"
+        "Changed: packages/frame-kit/skills/psd-import/SKILL.md (Templates that colour shapes in code)",
+        "Source: Proxyshop EtchedTemplate.pinlines_colors / crown_colors return Artifact for non-land artifacts"
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "797954c1af12a1ffa24e82571360e933d234fe4021ec39fb58a463587acdfffe",
+      "fingerprint": "5ba96689d87cbd5804f7cceb88c81292db0a9e0fb204a329c470367bd63b71e9",
       "snapshot": {
-        "_artifacts/domain_map.yaml": "e6368e3874e7cbe25cefd32e4d1dfc1ab4529b9ed9e113ec460ab6091d09c95b",
-        "_artifacts/skill_spec.md": "5b93384c5ea194f3aea68b4a1e895beb8c1d6359f60531861969fdf0c86e2e71",
+        "_artifacts/domain_map.yaml": "2075725799e1e1556f61a94d1a800f40ec771ac4221a25be65779663a96f536e",
+        "_artifacts/skill_spec.md": "b14515ba9956ad544e861e1babed9b87069a71b29a7d8c4c36e832a8db0b0e72",
         "_artifacts/skill_tree.yaml": "dd26f40cbdf6ea76e51bd01d29c277c2b61a8ffa1983388701a1f784f7cf5747",
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
-        "packages/frame-kit/skills/psd-import/SKILL.md": "ac928cc9823218335ec46f50dfd56cec320089400968d2f043f14f641b7adaae",
+        "packages/frame-kit/skills/psd-import/SKILL.md": "ad429226e5993ba2440bd4e4c88ff122ec486ad42b23fcd2e178fbbbcccc110b",
         "packages/frame-kit/skills/psd-import/references/recipe.md": "78a14e6c466212b5f735bd5bed00f901110f4033b6e3e27548c16f0f82413101",
         "packages/frame-kit/src/cli/psd/assets.test.ts": "e444ed1289a0c41a2f08ccdb9a60313be2e54c8c920755595bf976d2f049ae59",
         "packages/frame-kit/src/cli/psd/assets.ts": "193b4818c0ac968293430fed2b827e432f73a161e23823bf3820c8546531d28c",
@@ -42,13 +43,13 @@
         "packages/frame-kit/src/cli/psd/png.ts": "dac3540669f68979a4a6e5f9022e8e6177f2498b8d9e9577a49be4a8b2668522",
         "packages/frame-kit/src/cli/psd/recipe.test.ts": "a00c0a2b9431f33a5d22baeb384aea83e09450662d13959d56e060530f708bc3",
         "packages/frame-kit/src/cli/psd/recipe.ts": "4cd5cc35281efc58eda5f2ab500aafc32eb42588a270e77bac082a6e8e762add",
-        "packages/frame-kit/src/layout/frameLayers.ts": "3165876ec21f1b12d297cfa7c1d94b4963f4a6f9a3f1fe585fb18fb225764b74"
+        "packages/frame-kit/src/layout/frameLayers.ts": "89a8788debf93cd931a7e01f2a3474c951a9127955e8fb0ae55ad062a2744f82"
       },
-      "head": "3b50dded943160b0bd05e0fcd0b316ca28867337",
-      "outcome": "no-change",
-      "reason": "Release 0.9.0: library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
+      "head": "4a9660548120ae17b33d2c220245cf2a8e804092",
+      "outcome": "updated",
+      "reason": "Recorded the sectionColors task in domain_map.yaml and the evidence and maintainer decisions in skill_spec.md",
       "evidence": [
-        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 3b50dded943160b0bd05e0fcd0b316ca28867337"
+        "Changed: _artifacts/domain_map.yaml, _artifacts/skill_spec.md"
       ]
     },
     "source:.prettierignore": {
@@ -64,27 +65,27 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "49b397cae3bebce8cb0a66865bb5ce9b542bac5760910057367db33bcf091e76",
+      "fingerprint": "72d6402c9b88659d067ce059a123c64cfa8c4d32f43021da91b436dc627aa3fe",
       "snapshot": {
-        "README.md": "83be7461bd176691ab341abb3ff457d42bfa58a4e5bced8959f4f59050fd9c95"
+        "README.md": "e3af21c830af1ceabe64db00d530654a03fe49b41d9892b97214fcbf90ae73bd"
       },
-      "head": "e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32",
+      "head": "4a9660548120ae17b33d2c220245cf2a8e804092",
       "outcome": "updated",
-      "reason": "Documents the new pinlines render condition beside frameColor, with an example",
+      "reason": "Documents sectionColors for frame authors, with Etched's rule as the worked example",
       "evidence": [
-        "Changed: README.md at e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32"
+        "Changed: README.md, 'Choosing which color each section takes'"
       ]
     },
     "source:packages/frame-kit/README.md": {
-      "fingerprint": "94d5aed78ae4b8bbcf2db00e883c5a17e4756cc8ab0b353b656b55c19162e802",
+      "fingerprint": "b7fd826fd56b06f4daed07f1b63833e286a80a23404075da19ade8548d1f08f3",
       "snapshot": {
-        "packages/frame-kit/README.md": "b9d2fc15112faffc384786205f4a5e782d4b68cfa13c6bf5b964d433ef0a9ae0"
+        "packages/frame-kit/README.md": "b88539d8a0815cb4098c2705b76bf31d2f0d7fb532e1b1b67042fe3e9897ed1d"
       },
-      "head": "a3667b09d8c1ed8daf832f232d747542d4ffc566",
+      "head": "4a9660548120ae17b33d2c220245cf2a8e804092",
       "outcome": "updated",
-      "reason": "New psd-import skill written with the frame-kit psd command; checked against the source and a Crimson Fang parity run",
+      "reason": "Lists sectionColorsFor and singleSectionColor among the layout functions",
       "evidence": [
-        "Changed: packages/frame-kit/README.md at a3667b09d8c1ed8daf832f232d747542d4ffc566"
+        "Changed: packages/frame-kit/README.md, @cardanvil/frame-kit/layout"
       ]
     },
     "source:packages/frame-kit/src/cli/index.ts": {
@@ -196,27 +197,27 @@
       ]
     },
     "source:packages/frame-kit/src/layout/index.ts": {
-      "fingerprint": "a30daddf0ad184489c117a9349beca88060da0e08af86bd7b75eca7dddfa964e",
+      "fingerprint": "da915e2293cd700ca07b1479b1dcf555e5f951fa271d33651726a2524fe8c0a9",
       "snapshot": {
-        "packages/frame-kit/src/layout/index.ts": "8499da7c386807a9db23b3d0f1ed2506f10747a16a2c709a6a8b066fc9eabbe1"
+        "packages/frame-kit/src/layout/index.ts": "0d0b53b9976f47c5e829437881103356290db9321c67afbd71b33ce2f55347ec"
       },
-      "head": "e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32",
+      "head": "4a9660548120ae17b33d2c220245cf2a8e804092",
       "outcome": "no-change",
-      "reason": "Adds the pinlines render condition and its studio wiring; no shipped skill describes text overrides",
+      "reason": "Implements the sectionColors layout option; the psd-import skill's guidance on it is updated in this change, and the option is documented on its schema and in the READMEs",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/index.ts at e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32"
+        "Changed: packages/frame-kit/src/layout/index.ts at 4a9660548120ae17b33d2c220245cf2a8e804092"
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "16e866d4d8f3737e49568a6f0fe79ec20eaa2a87e060f5805018faf9bf73e6b0",
+      "fingerprint": "db7123d7a556e7333b01293afe8d2dc066a947e25c6398602a40a70d9209e234",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "ab092d23006f59c4fbf6f05b577fb42397a5c2a8f80f38c69441cd7c5e9f4894"
+        "packages/frame-kit/src/manifest/contract.ts": "0152bfa0b2eacfee5b779f0b63be7dbc572afb7da2809d2af7125bcdddfc9d86"
       },
-      "head": "e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32",
+      "head": "4a9660548120ae17b33d2c220245cf2a8e804092",
       "outcome": "no-change",
-      "reason": "Adds the pinlines render condition and its studio wiring; no shipped skill describes text overrides",
+      "reason": "Implements the sectionColors layout option; the psd-import skill's guidance on it is updated in this change, and the option is documented on its schema and in the READMEs",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32"
+        "Changed: packages/frame-kit/src/manifest/contract.ts at 4a9660548120ae17b33d2c220245cf2a8e804092"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
@@ -232,15 +233,15 @@
       ]
     },
     "source:packages/frame-studio/src/App.tsx": {
-      "fingerprint": "b6b0e3743dd4fba2625ea26b653a2d000e7067ff0a26e07bd941b4a9ed56476a",
+      "fingerprint": "61bdb1524bcbd50b9ea51f92ceb128e641f3ed603249b567a0f88b3c948851b0",
       "snapshot": {
-        "packages/frame-studio/src/App.tsx": "a50fedc41ce03a8b2f7a329cf373e30f1eef20dcf0db70437b16fb7a05a57079"
+        "packages/frame-studio/src/App.tsx": "2379774cc3aa0311db3512240e656420a143b6c39735e3cdef27ab6d356ba017"
       },
-      "head": "e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32",
+      "head": "4a9660548120ae17b33d2c220245cf2a8e804092",
       "outcome": "no-change",
-      "reason": "Adds the pinlines render condition and its studio wiring; no shipped skill describes text overrides",
+      "reason": "Implements the sectionColors layout option; the psd-import skill's guidance on it is updated in this change, and the option is documented on its schema and in the READMEs",
       "evidence": [
-        "Changed: packages/frame-studio/src/App.tsx at e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32"
+        "Changed: packages/frame-studio/src/App.tsx at 4a9660548120ae17b33d2c220245cf2a8e804092"
       ]
     },
     "source:packages/frame-studio/src/components/Inspector.tsx": {
@@ -253,6 +254,90 @@
       "reason": "Adds the pinlines render condition and its studio wiring; no shipped skill describes text overrides",
       "evidence": [
         "Changed: packages/frame-studio/src/components/Inspector.tsx at e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/sectionColors.test.ts": {
+      "fingerprint": "c4bb9b93601c7021c602d153dad64616b69124b0e0084d97e7714abd0d54d7ee",
+      "snapshot": {
+        "packages/frame-kit/src/layout/sectionColors.test.ts": "9a6fcefbead11cc2c6c97cde43d21030f1c0016b706325caa56bd0702c4bd78b"
+      },
+      "head": "4a9660548120ae17b33d2c220245cf2a8e804092",
+      "outcome": "no-change",
+      "reason": "Implements the sectionColors layout option; the psd-import skill's guidance on it is updated in this change, and the option is documented on its schema and in the READMEs",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/sectionColors.test.ts at 4a9660548120ae17b33d2c220245cf2a8e804092"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/sectionColors.ts": {
+      "fingerprint": "3936192258cbf648c99ae02bd716308226a2bdaba4c9908d00fba11614dc53fd",
+      "snapshot": {
+        "packages/frame-kit/src/layout/sectionColors.ts": "79d7923da4de7dfec7c4338f2abbf530e2b29cbef307f5e7a604e9c5b6469478"
+      },
+      "head": "4a9660548120ae17b33d2c220245cf2a8e804092",
+      "outcome": "no-change",
+      "reason": "Implements the sectionColors layout option; the psd-import skill's guidance on it is updated in this change, and the option is documented on its schema and in the READMEs",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/sectionColors.ts at 4a9660548120ae17b33d2c220245cf2a8e804092"
+      ]
+    },
+    "source:packages/frame-kit/src/schema/frame.ts": {
+      "fingerprint": "4fa605e0454d43f1683a34266c23f1ea6760fb693d0d51ecfc5f330f62f01cda",
+      "snapshot": {
+        "packages/frame-kit/src/schema/frame.ts": "54604713c5926f146c176a7674a40d5c85e200f871ba3a7cead79a760354e8f8"
+      },
+      "head": "4a9660548120ae17b33d2c220245cf2a8e804092",
+      "outcome": "no-change",
+      "reason": "Implements the sectionColors layout option; the psd-import skill's guidance on it is updated in this change, and the option is documented on its schema and in the READMEs",
+      "evidence": [
+        "Changed: packages/frame-kit/src/schema/frame.ts at 4a9660548120ae17b33d2c220245cf2a8e804092"
+      ]
+    },
+    "source:packages/frame-kit/src/schema/index.ts": {
+      "fingerprint": "3a51e21f32d3ccef09b84476fd499b7b15fef16ef96c0e8123a83ec11a8ac25f",
+      "snapshot": {
+        "packages/frame-kit/src/schema/index.ts": "182852a4e65026cdc72116f0fbddc20705b6416ac313640339ab21c6234c616f"
+      },
+      "head": "4a9660548120ae17b33d2c220245cf2a8e804092",
+      "outcome": "no-change",
+      "reason": "Implements the sectionColors layout option; the psd-import skill's guidance on it is updated in this change, and the option is documented on its schema and in the READMEs",
+      "evidence": [
+        "Changed: packages/frame-kit/src/schema/index.ts at 4a9660548120ae17b33d2c220245cf2a8e804092"
+      ]
+    },
+    "source:packages/frame-kit/src/schema/sectionColors.ts": {
+      "fingerprint": "8fa2922721ba5b9f2ab00f452921078b5ea446f6ab1e3a03056d1b6c222ae053",
+      "snapshot": {
+        "packages/frame-kit/src/schema/sectionColors.ts": "bc05c75c2dbb5156c931470e01a9f31170a2d8d5fe60d59ce1d1f83d21910e09"
+      },
+      "head": "4a9660548120ae17b33d2c220245cf2a8e804092",
+      "outcome": "no-change",
+      "reason": "Implements the sectionColors layout option; the psd-import skill's guidance on it is updated in this change, and the option is documented on its schema and in the READMEs",
+      "evidence": [
+        "Changed: packages/frame-kit/src/schema/sectionColors.ts at 4a9660548120ae17b33d2c220245cf2a8e804092"
+      ]
+    },
+    "source:packages/frame-studio/src/lib/composite.test.ts": {
+      "fingerprint": "51c10eb4a5aff4877fe1efb12347073469872698bceed7fcd3d93681b19dd821",
+      "snapshot": {
+        "packages/frame-studio/src/lib/composite.test.ts": "313f6e969aedcee187901456c6dca78cb33e4d836cc5f9f221f850a9d03f9af2"
+      },
+      "head": "4a9660548120ae17b33d2c220245cf2a8e804092",
+      "outcome": "no-change",
+      "reason": "Implements the sectionColors layout option; the psd-import skill's guidance on it is updated in this change, and the option is documented on its schema and in the READMEs",
+      "evidence": [
+        "Changed: packages/frame-studio/src/lib/composite.test.ts at 4a9660548120ae17b33d2c220245cf2a8e804092"
+      ]
+    },
+    "source:packages/frame-studio/src/lib/composite.ts": {
+      "fingerprint": "1985904cbe6c7b372d82adde4fea1bbafc690adb6561d82c66f2c3552146561d",
+      "snapshot": {
+        "packages/frame-studio/src/lib/composite.ts": "aad0bf35cb621763e0e9697ff72f2f136c4247dc3f43724d3a00a5747ba60b1b"
+      },
+      "head": "4a9660548120ae17b33d2c220245cf2a8e804092",
+      "outcome": "no-change",
+      "reason": "Implements the sectionColors layout option; the psd-import skill's guidance on it is updated in this change, and the option is documented on its schema and in the READMEs",
+      "evidence": [
+        "Changed: packages/frame-studio/src/lib/composite.ts at 4a9660548120ae17b33d2c220245cf2a8e804092"
       ]
     }
   }
