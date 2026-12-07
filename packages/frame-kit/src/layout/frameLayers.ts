@@ -1,4 +1,6 @@
 import type { FrameColor, FrameRef } from "../schema/frameAssets.js";
+// Types only: the resolver imports this module's colour helpers.
+import type { ResolvedSectionColors, SectionColor } from "./sectionColors.js";
 
 /**
  * The subset of Proxyshop's `LAYERS` enum the frame logic needs: canonical
@@ -244,53 +246,63 @@ export function frameFamily(
   return lower.includes("land") ? "land" : "normal";
 }
 
-/** Section overlays that recolour pinlines, text box and twins. */
+/**
+ * The overlays colouring one masked section. Two colours: the left runs the
+ * full width and the right is masked to its half. One colour: nothing when
+ * it is the base frame's already.
+ */
+function maskOverlays(
+  color: SectionColor,
+  mask: "pinlines" | "rules" | "titleAndType",
+  family: FrameFamily,
+  baseRef: FrameRef,
+): FrameOverlay[] {
+  if (typeof color !== "string") {
+    return [
+      { frame: makeFamilyRef(color[0], family), mask, preserveAlpha: true },
+      {
+        frame: makeFamilyRef(color[1], family),
+        mask,
+        secondaryMask: "rightHalf",
+        preserveAlpha: true,
+      },
+    ];
+  }
+  const ref = makeFamilyRef(color, family);
+  return sameRef(ref, baseRef)
+    ? []
+    : [{ frame: ref, mask, preserveAlpha: true }];
+}
+
+/**
+ * Section overlays that recolour pinlines, text box and twins: the pinlines
+ * and text box in the pinline colours, the twins in theirs, unless the
+ * layout's `sectionColors` decided otherwise.
+ */
 function buildSectionOverlays(
   details: FrameDetails,
   family: FrameFamily,
   baseRef: FrameRef,
+  sectionColors: ResolvedSectionColors,
 ): FrameOverlay[] {
-  const overlays: FrameOverlay[] = [];
-  const pinlineSplit = splitTwoColor(details.pinlines);
-
-  if (pinlineSplit) {
-    // Two colours: the left colour runs full width, the right is masked to
-    // its half, for both the pinlines and the text box.
-    const first = makeFamilyRef(pinlineSplit[0], family);
-    const second = makeFamilyRef(pinlineSplit[1], family);
-    overlays.push(
-      { frame: first, mask: "pinlines", preserveAlpha: true },
-      {
-        frame: second,
-        mask: "pinlines",
-        secondaryMask: "rightHalf",
-        preserveAlpha: true,
-      },
-      { frame: first, mask: "rules", preserveAlpha: true },
-      {
-        frame: second,
-        mask: "rules",
-        secondaryMask: "rightHalf",
-        preserveAlpha: true,
-      },
-    );
-  } else {
-    const pinlines = makeFamilyRef(colorToken(details.pinlines), family);
-    if (!sameRef(pinlines, baseRef)) {
-      overlays.push(
-        { frame: pinlines, mask: "pinlines", preserveAlpha: true },
-        { frame: pinlines, mask: "rules", preserveAlpha: true },
-      );
-    }
-  }
-
-  const twins = makeFamilyRef(colorToken(details.twins), family);
-  if (!sameRef(twins, baseRef)) {
-    overlays.push({ frame: twins, mask: "titleAndType", preserveAlpha: true });
-  }
-
+  const pinlines =
+    splitTwoColor(details.pinlines) ?? colorToken(details.pinlines);
   // The border follows the background, which the base frame already supplies.
-  return overlays;
+  return [
+    ...maskOverlays(
+      sectionColors.pinlines ?? pinlines,
+      "pinlines",
+      family,
+      baseRef,
+    ),
+    ...maskOverlays(sectionColors.rules ?? pinlines, "rules", family, baseRef),
+    ...maskOverlays(
+      sectionColors.titleAndType ?? colorToken(details.twins),
+      "titleAndType",
+      family,
+      baseRef,
+    ),
+  ];
 }
 
 export interface SelectOptions {
@@ -304,6 +316,13 @@ export interface SelectOptions {
    * colour-based base rather than losing the colour entirely.
    */
   readonly hasPinlineMask?: boolean;
+  /**
+   * The colours the layout's `sectionColors` decided for this card (see
+   * `sectionColorsFor`). They recolour the base frame, pinlines, text box and
+   * bars of an ordinary frame. A two-colour hybrid's halves and a frame
+   * halved for want of a pinlines mask are drawn as usual.
+   */
+  readonly sectionColors?: ResolvedSectionColors;
 }
 
 /**
@@ -322,6 +341,7 @@ export function selectFrameLayers(
     family = "normal",
     hybridTitleMask = "titleAndType",
     hasPinlineMask = true,
+    sectionColors = {},
   } = options;
 
   if (details.isHybrid) {
@@ -374,13 +394,23 @@ export function selectFrameLayers(
     }
   }
 
-  const baseColor = colorToken(
-    family === "land" || usesArtifactFallback
-      ? details.identity
-      : details.background,
-  );
+  const baseColor =
+    sectionColors.base !== undefined
+      ? typeof sectionColors.base === "string"
+        ? sectionColors.base
+        : "m" // a pair cannot be one base frame; gold, as for a gold card
+      : colorToken(
+          family === "land" || usesArtifactFallback
+            ? details.identity
+            : details.background,
+        );
   const baseRef = makeFamilyRef(baseColor, family);
-  const overlays = buildSectionOverlays(details, family, baseRef);
+  const overlays = buildSectionOverlays(
+    details,
+    family,
+    baseRef,
+    sectionColors,
+  );
 
   return {
     baseFrame: baseRef,

@@ -261,6 +261,12 @@ How a frame is drawn for one card, as pure functions:
   set of `FrameDetails` selects. Split out of Card Anvil's `getFrameLayers`, so
   the studio and the renderer cannot drift on two-colour splits, hybrid halves
   or the coloured-artifact fallback.
+- `sectionColorsFor(details, rules, state, facts)` — the colors a layout's
+  `sectionColors` rules decide for one card, matched against the same render
+  state as `overrides`. Only the sections a rule decides are returned: hand
+  them to `selectFrameLayers` as `sectionColors`, and use the crown, nickname
+  and P/T ones in place of `crownColors`, `nicknameColors` and `ptBoxColor`
+  (`singleSectionColor` for the plate).
 - `frameDetailsFor(shape)` — those details from a plain description of a card
   (colours plus artifact / vehicle / land / enchantment / hybrid / devoid),
   for callers with no Scryfall card to parse.

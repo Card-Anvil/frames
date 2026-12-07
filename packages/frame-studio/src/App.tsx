@@ -262,6 +262,7 @@ export function App(): React.JSX.Element {
             useNoBorder,
             useFullBorder,
             inspectMasks: maskOverride,
+            renderState: overrideState,
           })
         : { layers: [], frameCutoutUrls: [], cutoutUrls: [] },
     [
@@ -278,6 +279,7 @@ export function App(): React.JSX.Element {
       useNoBorder,
       useFullBorder,
       maskOverride,
+      overrideState,
     ],
   );
 

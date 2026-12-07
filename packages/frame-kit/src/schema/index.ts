@@ -6,3 +6,4 @@ export * from "./frameAssets.js";
 export * from "./frameMeta.js";
 export * from "./layout.js";
 export * from "./paint.js";
+export * from "./sectionColors.js";
