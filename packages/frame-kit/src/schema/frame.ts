@@ -9,13 +9,13 @@ import {
   LayoutMasksSchema,
 } from "./frameAssets.js";
 import { LayoutEnum } from "./layout.js";
-import { SectionColorsSchema } from "./sectionColors.js";
 import {
   GradientSchema,
   HexColorSchema,
   SlidingBoxEnum,
   TintedImageSchema,
 } from "./paint.js";
+import { SectionColorsSchema } from "./sectionColors.js";
 
 export interface Bounds {
   x: number;
