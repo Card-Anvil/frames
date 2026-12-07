@@ -192,6 +192,15 @@ needs into a table as `#rrggbb`, and give each render a `fill`:
   render is nowhere more transparent than the base. A crown overlay can only
   add pixels, so anything it removes needs a `legendary` cutout, built with
   `invert` (see the reference's masks section).
+- **Which colour each section takes:** the class also picks a colour per
+  section (`pinlines_colors`, `textbox_colors`, `twins_colors`,
+  `crown_colors`, `pt_colors`), and a template may override Card Anvil's
+  defaults: `EtchedTemplate` keeps an artifact's body and crown the Artifact
+  colour whatever the card's colours. Where the class differs, say so on the
+  layout with `sectionColors` (documented on `SectionColorsSchema`) rather
+  than baking a special case into the art. Check a
+  printed card too: Etched's printed P/T plate is the artifact colour, though
+  the class draws it in the card's.
 
 ## Common mistakes
 

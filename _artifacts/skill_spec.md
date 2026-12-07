@@ -57,6 +57,19 @@ The report (placements, mask coverage, rightHalf profile and RMS) matched exactl
   between renders all worked, and `assets` built the frame with no failures or warnings.
   Crimson Fang rebuilt pixel-identical apart from the dropped `rightHalf.png`.
 
+**Per-section colours (added with the layout's `sectionColors`, contract 1.15):**
+
+- Evidence: Etched rendered a coloured artifact's body, crown, nickname banner and P/T plate in
+  the card's colours. `EtchedTemplate.pinlines_colors` and `crown_colors` return Artifact for
+  any non-land artifact, and printed etched cards (CMM Torrential Gearhulk, CMR Armix) keep the
+  body, crown and plate silver. Frames had no way to say so; Card Anvil chose every section's
+  colour in code.
+- Decision (maintainer): a general, per-section rule list on the layout, conditional on the
+  existing render conditions, rather than an artifact-only flag. The P/T plate follows the
+  printed card rather than Proxyshop.
+- Decision: the skill points authors at `sectionColors` from the vector-template section,
+  because that is where a template's colour properties are read.
+
 **Remaining:** none recorded. A fresh-consumer run of the skill has not been done.
 
 ## Coverage and batch history
@@ -66,3 +79,5 @@ The report (placements, mask coverage, rightHalf profile and RMS) matched exactl
   version.
 - Extended `psd-import` for templates that colour shapes in code (Proxyshop vector templates),
   against frame-kit 0.8.0 plus render fills and masks; for the next minor release.
+- Pointed `psd-import` at the layout's `sectionColors` for a template's per-section colours,
+  against frame-kit 0.9.0 plus `sectionColors`; for the next minor release.
