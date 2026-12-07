@@ -66,17 +66,19 @@ export type SectionColorRule = z.infer<typeof SectionColorRuleSchema>;
  * `when` holds decides it. A section no rule decides keeps its usual color,
  * so an empty list changes nothing.
  *
- * E.g. the etched frame's body, crown, nickname banner and P/T plate stay the
- * artifact color on a colored artifact or vehicle, while its text box and
- * bars keep the card's colors:
+ * E.g. the etched frame's body, crown and nickname banner stay the artifact
+ * color on a colored artifact or vehicle, and its P/T plate on an artifact (a
+ * vehicle keeps the vehicle plate), while its text box and bars keep the
+ * card's colors:
  *
  * ```ts
  * sectionColors: [
  *   {
- *     sections: ["pinlines", "crown", "nickname", "pt"],
+ *     sections: ["pinlines", "crown", "nickname"],
  *     color: "a",
  *     when: { frameColor: ["a", "v"] },
  *   },
+ *   { sections: ["pt"], color: "a", when: { frameColor: "a" } },
  * ]
  * ```
  */

@@ -35,13 +35,14 @@ const resolve = (
     shape,
   );
 
-/** The etched frame's rule: artifact body, crown, banner and plate. */
+/** The etched frame's rules: artifact body, crown and banner; plate but on a vehicle. */
 const etched = SectionColorsSchema.parse([
   {
-    sections: ["pinlines", "crown", "nickname", "pt"],
+    sections: ["pinlines", "crown", "nickname"],
     color: "a",
     when: { frameColor: ["a", "v"] },
   },
+  { sections: ["pt"], color: "a", when: { frameColor: "a" } },
 ]);
 
 describe("SectionColorsSchema", () => {
@@ -83,9 +84,10 @@ describe("sectionColorsFor", () => {
       nickname: "a",
       pt: "a",
     });
+    // A vehicle keeps its own plate.
     expect(
       resolve({ colors: ["r"], isArtifact: true, isVehicle: true }, etched),
-    ).toMatchObject({ pinlines: "a", pt: "a" });
+    ).toEqual({ pinlines: "a", crown: "a", nickname: "a" });
   });
 
   it("skips a rule whose condition does not hold", () => {

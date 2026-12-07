@@ -327,16 +327,18 @@ across a masked section or a banner; the base frame and the P/T plate, drawn in
 one color, take gold (`m`) for a pair.
 
 Etched paints its body through the `pinlines` mask, but an artifact's body,
-crown, nickname banner and P/T plate stay the artifact color whatever the
-card's colors — only its text box and bars take them:
+crown and nickname banner stay the artifact color whatever the card's colors,
+and so does its P/T plate unless it is a vehicle's — only its text box and bars
+take the card's colors:
 
 ```ts
 sectionColors: [
   {
-    sections: ["pinlines", "crown", "nickname", "pt"],
+    sections: ["pinlines", "crown", "nickname"],
     color: "a",
     when: { frameColor: ["a", "v"] },
   },
+  { sections: ["pt"], color: "a", when: { frameColor: "a" } },
 ],
 ```
 
