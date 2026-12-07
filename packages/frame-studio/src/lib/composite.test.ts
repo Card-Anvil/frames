@@ -418,10 +418,11 @@ describe("section colors", () => {
   const etched = {
     sectionColors: [
       {
-        sections: ["pinlines", "crown", "nickname", "pt"],
+        sections: ["pinlines", "crown", "nickname"],
         color: "a",
         when: { frameColor: ["a", "v"] },
       },
+      { sections: ["pt"], color: "a", when: { frameColor: "a" } },
     ],
     frameAssets: {
       base: { u: "/u.png", a: "/a.png" },

@@ -66,7 +66,7 @@ The report (placements, mask coverage, rightHalf profile and RMS) matched exactl
   colour in code.
 - Decision (maintainer): a general, per-section rule list on the layout, conditional on the
   existing render conditions, rather than an artifact-only flag. The P/T plate follows the
-  printed card rather than Proxyshop.
+  printed card rather than Proxyshop; a vehicle keeps the vehicle plate, as printed (ACR Jackdaw).
 - Decision: the skill points authors at `sectionColors` from the vector-template section,
   because that is where a template's colour properties are read.
 
