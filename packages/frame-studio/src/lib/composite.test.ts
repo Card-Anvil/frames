@@ -412,3 +412,54 @@ describe("inspection masks", () => {
     expect(result.cutoutUrls).toEqual(["/pinlines.png"]);
   });
 });
+
+describe("section colors", () => {
+  /** The etched frame's rule: artifact body, crown, banner and plate. */
+  const etched = {
+    sectionColors: [
+      {
+        sections: ["pinlines", "crown", "nickname", "pt"],
+        color: "a",
+        when: { frameColor: ["a", "v"] },
+      },
+    ],
+    frameAssets: {
+      base: { u: "/u.png", a: "/a.png" },
+      crown: { base: { u: "/crown-u.png", a: "/crown-a.png" } },
+      nickname: { u: "/nickname-u.png", a: "/nickname-a.png" },
+      pt: { u: "/pt-u.png", a: "/pt-a.png" },
+    },
+  };
+  const blueArtifact = {
+    colors: ["u"],
+    isArtifact: true,
+    isLegendary: true,
+  } as const;
+  const creature = { nickname: "Gearhulk", power: "5", toughness: "6" };
+
+  it("keeps a colored artifact's body, crown, banner and plate the artifact color", () => {
+    const { layers } = run(blueArtifact, creature, etched);
+    expect(layers.map((l) => [l.url, l.maskUrl])).toEqual([
+      ["/a.png", undefined],
+      ["/u.png", "/rules.png"],
+      ["/u.png", "/twins.png"],
+      ["/crown-a.png", undefined],
+      ["/nickname-a.png", undefined],
+      ["/pt-a.png", undefined],
+    ]);
+  });
+
+  it("leaves a card the rule's condition does not match alone", () => {
+    const { layers } = run(
+      { colors: ["u"], isLegendary: true },
+      creature,
+      etched,
+    );
+    expect(layers.map((l) => l.url)).toEqual([
+      "/u.png",
+      "/crown-u.png",
+      "/nickname-u.png",
+      "/pt-u.png",
+    ]);
+  });
+});

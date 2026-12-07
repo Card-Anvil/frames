@@ -1,0 +1,219 @@
+import { describe, expect, it } from "vitest";
+
+import { SectionColorsSchema } from "../schema/sectionColors.js";
+import type { OverrideState } from "./boxOverrides.js";
+import {
+  type CardShape,
+  colorToken,
+  familyFor,
+  frameDetailsFor,
+  pinlineColors,
+  selectFrameLayers,
+} from "./frameLayers.js";
+import { sectionColorsFor, singleSectionColor } from "./sectionColors.js";
+
+/** The render state for a card, as the app and the studio build it. */
+const stateFor = (shape: CardShape, settings = {}): OverrideState => {
+  const details = frameDetailsFor(shape);
+  return {
+    border: "default",
+    settings,
+    frameColor: colorToken(details.background),
+    pinlines: pinlineColors(details.pinlines),
+  };
+};
+
+const resolve = (
+  shape: CardShape,
+  rules: Parameters<typeof sectionColorsFor>[1],
+  settings = {},
+) =>
+  sectionColorsFor(
+    frameDetailsFor(shape),
+    rules,
+    stateFor(shape, settings),
+    shape,
+  );
+
+/** The etched frame's rule: artifact body, crown, banner and plate. */
+const etched = SectionColorsSchema.parse([
+  {
+    sections: ["pinlines", "crown", "nickname", "pt"],
+    color: "a",
+    when: { frameColor: ["a", "v"] },
+  },
+]);
+
+describe("SectionColorsSchema", () => {
+  it("accepts a fixed color or a source, with or without a condition", () => {
+    expect(
+      SectionColorsSchema.safeParse([
+        { sections: ["crown"], color: "a" },
+        { sections: ["pt"], color: { from: "background" }, when: {} },
+      ]).success,
+    ).toBe(true);
+  });
+
+  it("refuses a rule naming no sections, or an unknown one", () => {
+    expect(
+      SectionColorsSchema.safeParse([{ sections: [], color: "a" }]).success,
+    ).toBe(false);
+    expect(
+      SectionColorsSchema.safeParse([{ sections: ["border"], color: "a" }])
+        .success,
+    ).toBe(false);
+    expect(
+      SectionColorsSchema.safeParse([
+        { sections: ["pt"], color: { from: "frame" } },
+      ]).success,
+    ).toBe(false);
+  });
+});
+
+describe("sectionColorsFor", () => {
+  it("decides nothing without rules", () => {
+    expect(resolve({ colors: ["u"], isArtifact: true }, undefined)).toEqual({});
+    expect(resolve({ colors: ["u"], isArtifact: true }, [])).toEqual({});
+  });
+
+  it("applies a rule whose condition holds", () => {
+    expect(resolve({ colors: ["u"], isArtifact: true }, etched)).toEqual({
+      pinlines: "a",
+      crown: "a",
+      nickname: "a",
+      pt: "a",
+    });
+    expect(
+      resolve({ colors: ["r"], isArtifact: true, isVehicle: true }, etched),
+    ).toMatchObject({ pinlines: "a", pt: "a" });
+  });
+
+  it("skips a rule whose condition does not hold", () => {
+    expect(resolve({ colors: ["u"] }, etched)).toEqual({});
+    // An artifact land's frame color is the land's, so it keeps its colors.
+    expect(
+      resolve({ colors: ["u"], isArtifact: true, isLand: true }, etched),
+    ).toEqual({});
+  });
+
+  it("lets the first rule that holds decide each section", () => {
+    const rules = SectionColorsSchema.parse([
+      { sections: ["crown"], color: "c", when: { frameColor: "g" } },
+      { sections: ["crown", "pt"], color: "a" },
+      { sections: ["crown", "pt", "nickname"], color: "l" },
+    ]);
+    expect(resolve({ colors: ["u"] }, rules)).toEqual({
+      crown: "a",
+      pt: "a",
+      nickname: "l",
+    });
+    expect(resolve({ colors: ["g"] }, rules)).toMatchObject({ crown: "c" });
+  });
+
+  it("matches a rule's condition on template settings", () => {
+    const rules = SectionColorsSchema.parse([
+      { sections: ["pt"], color: "a", when: { settings: { silverPt: true } } },
+    ]);
+    expect(resolve({ colors: ["u"] }, rules)).toEqual({});
+    expect(resolve({ colors: ["u"] }, rules, { silverPt: true })).toEqual({
+      pt: "a",
+    });
+  });
+
+  it("takes a color from the card's details", () => {
+    const from = (source: "background" | "pinlines" | "twins" | "identity") =>
+      SectionColorsSchema.parse([
+        { sections: ["crown"], color: { from: source } },
+      ]);
+    const wuArtifact = { colors: ["w", "u"], isArtifact: true } as const;
+    expect(resolve(wuArtifact, from("background")).crown).toBe("a");
+    expect(resolve(wuArtifact, from("pinlines")).crown).toEqual(["w", "u"]);
+    expect(resolve(wuArtifact, from("twins")).crown).toBe("m");
+    expect(resolve(wuArtifact, from("identity")).crown).toEqual(["w", "u"]);
+    // A colorless artifact's identity is the artifact color, as its banners'.
+    expect(resolve({ isArtifact: true }, from("identity")).crown).toBe("a");
+  });
+});
+
+describe("singleSectionColor", () => {
+  it("keeps one color and makes a pair gold", () => {
+    expect(singleSectionColor("u")).toBe("u");
+    expect(singleSectionColor(["w", "u"])).toBe("m");
+  });
+});
+
+describe("selectFrameLayers with section colors", () => {
+  const layers = (shape: CardShape, rules: typeof etched) =>
+    selectFrameLayers(frameDetailsFor(shape), {
+      family: familyFor(shape),
+      sectionColors: resolve(shape, rules),
+    });
+  const summary = (shape: CardShape, rules: typeof etched) => {
+    const l = layers(shape, rules);
+    return [
+      l.baseFrame.color,
+      ...(l.overlays ?? []).map(
+        (o) => `${o.frame.color}:${o.mask}${o.secondaryMask ? "/R" : ""}`,
+      ),
+    ];
+  };
+
+  it("changes nothing for rules that do not apply", () => {
+    for (const shape of [
+      { colors: ["r"] },
+      { colors: ["w", "u"] },
+      { colors: ["w", "u", "b"] },
+      { colors: ["b", "g"], isHybrid: true },
+      { colors: ["g"], isLand: true },
+      { colors: ["w", "u"], isLand: true },
+      { isColorless: true },
+    ] satisfies CardShape[]) {
+      const plain = selectFrameLayers(frameDetailsFor(shape), {
+        family: familyFor(shape),
+      });
+      expect(layers(shape, etched)).toEqual(plain);
+    }
+  });
+
+  it("keeps a colored artifact's body the artifact color under the etched rule", () => {
+    // Only the text box and bars take the card's color.
+    expect(summary({ colors: ["u"], isArtifact: true }, etched)).toEqual([
+      "a",
+      "u:rules",
+      "u:titleAndType",
+    ]);
+    // Without the rule, the pinlines take it too.
+    expect(summary({ colors: ["u"], isArtifact: true }, [])).toEqual([
+      "a",
+      "u:pinlines",
+      "u:rules",
+      "u:titleAndType",
+    ]);
+  });
+
+  it("splits only the text box of a two-color artifact under the etched rule", () => {
+    expect(summary({ colors: ["w", "u"], isArtifact: true }, etched)).toEqual([
+      "a",
+      "w:rules",
+      "u:rules/R",
+      "m:titleAndType",
+    ]);
+  });
+
+  it("recolors the base frame and bars, splitting a pair across a masked section", () => {
+    const rules = SectionColorsSchema.parse([
+      { sections: ["base"], color: { from: "pinlines" } },
+      { sections: ["titleAndType"], color: { from: "pinlines" } },
+    ]);
+    // A pair cannot be one base frame, so the base is gold.
+    expect(summary({ colors: ["w", "u"] }, rules)).toEqual([
+      "m",
+      "w:pinlines",
+      "u:pinlines/R",
+      "w:rules",
+      "u:rules/R",
+      "w:titleAndType",
+      "u:titleAndType/R",
+    ]);
+  });
+});

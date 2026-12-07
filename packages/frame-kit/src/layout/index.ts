@@ -86,6 +86,12 @@ export {
   tintColor,
 } from "./paint.js";
 export {
+  type ResolvedSectionColors,
+  type SectionColor,
+  sectionColorsFor,
+  singleSectionColor,
+} from "./sectionColors.js";
+export {
   type ResolvedBaseFrame,
   hasFrameArt,
   resolveBaseFrame,

@@ -309,6 +309,43 @@ collectorInfo: {
 Every position named must hold, and a position the card does not have never
 does, so `{ 1: "b" }` only ever matches a pair.
 
+## Choosing which color each section takes
+
+Card Anvil picks each part of the card's color the way M15 does. The base frame
+follows the card's background: its color, or artifact, gold, land, vehicle or
+colorless. The pinlines and text box follow its pinline colors, and the title
+and type bars its twins. The crown, nickname banner and P/T plate follow its
+colors. A frame whose template colors a section differently says so with
+`sectionColors` on the layout: rules, each naming sections, the color they
+take and, optionally, `when`, the same conditions as text `overrides`.
+
+The sections are `base`, the overlays drawn through the `pinlines`, `rules` and
+`titleAndType` masks, and the `crown`, `nickname` and `pt` decorations. A
+color is one of the [colors](#colors), or `{ from }` one of the card's:
+`background`, `pinlines`, `twins` or `identity`. A two-color pair splits
+across a masked section or a banner; the base frame and the P/T plate, drawn in
+one color, take gold (`m`) for a pair.
+
+Etched paints its body through the `pinlines` mask, but an artifact's body,
+crown, nickname banner and P/T plate stay the artifact color whatever the
+card's colors — only its text box and bars take them:
+
+```ts
+sectionColors: [
+  {
+    sections: ["pinlines", "crown", "nickname", "pt"],
+    color: "a",
+    when: { frameColor: ["a", "v"] },
+  },
+],
+```
+
+Rules are read in order, and the first one whose `when` holds decides each
+section it names. A section no rule decides keeps its usual color. A two-color
+hybrid's halves, and a frame halved for want of a `pinlines` mask, keep theirs
+for the base, pinlines, text box and bars; the decorations follow the rules
+either way.
+
 ## Frames without frame art
 
 A layout whose `base` is empty has no frame art: the art runs to the edges, and

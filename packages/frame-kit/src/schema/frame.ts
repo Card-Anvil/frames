@@ -9,6 +9,7 @@ import {
   LayoutMasksSchema,
 } from "./frameAssets.js";
 import { LayoutEnum } from "./layout.js";
+import { SectionColorsSchema } from "./sectionColors.js";
 import {
   GradientSchema,
   HexColorSchema,
@@ -674,6 +675,12 @@ export const LayoutConfigSchema = z.object({
    * the colorless hybrid wash.
    */
   hybridTitleMask: z.enum(["title", "titleAndType"]).optional(),
+  /**
+   * Which color each section of the card — base frame, pinlines, text box,
+   * bars, crown, nickname banner, P/T plate — is drawn in, where this layout
+   * differs from the renderer's own choice. See `SectionColorsSchema`.
+   */
+  sectionColors: SectionColorsSchema.optional(),
   /**
    * Frame assets for the back face of double-faced cards (transform, modal
    * DFC). When present, the renderer swaps to these for `faceIndex === 1`.

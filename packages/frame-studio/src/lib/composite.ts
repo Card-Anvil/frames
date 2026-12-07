@@ -1,19 +1,23 @@
-import type {
-  FrameAssets,
-  FrameColor as FrameColorToken,
+import {
+  type FrameAssets,
+  type FrameColor as FrameColorToken,
+  SectionColorsSchema,
 } from "@cardanvil/frame-kit";
 import {
   type BannerColors,
   type CardShape,
   type DecorationCard,
+  type OverrideState,
   type Placement,
   type PlacementConfig,
+  colorToken,
   crownColors,
   decorationsFor,
   familyFor,
   frameCutoutMasks,
   frameDetailsFor,
   nicknameColors,
+  pinlineColors,
   placeAsset,
   ptBoxColor,
   resolveBaseFrame,
@@ -23,8 +27,10 @@ import {
   resolveNyxInsertAsset,
   resolvePtBoxAsset,
   ringMaskFor,
+  sectionColorsFor,
   selectFrameLayers,
   selectStorybookFrameLayers,
+  singleSectionColor,
 } from "@cardanvil/frame-kit/layout";
 
 import type { FramePayload, FrameSlot } from "../api/types.js";
@@ -68,6 +74,12 @@ export interface CompositeInput {
   readonly useFullBorder: boolean;
   /** Section masks switched on for inspection, applied over everything. */
   readonly inspectMasks: ReadonlySet<string>;
+  /**
+   * The render the layout's `sectionColors` rules are matched against, as
+   * text box `overrides` are. Without one, the card's colors with the
+   * default border and no settings.
+   */
+  readonly renderState?: OverrideState;
 }
 
 export interface CompositeResult {
@@ -125,6 +137,7 @@ export function composite(input: CompositeInput): CompositeResult {
     useNoBorder,
     useFullBorder,
     inspectMasks,
+    renderState,
   } = input;
 
   const assets = assetSlot
@@ -142,15 +155,33 @@ export function composite(input: CompositeInput): CompositeResult {
 
   const family = familyFor(shape, useNyxBorder);
   const details = frameDetailsFor(shape);
+  const layoutPath = boxSlot?.path.slice(0, -1) ?? [];
   const hybridTitleMask = atPath(payload.frame, [
-    ...(boxSlot?.path.slice(0, -1) ?? []),
+    ...layoutPath,
     "hybridTitleMask",
   ]);
+  // The colours the layout's `sectionColors` rules decide for this card, as
+  // the renderer decides them; every other section keeps its usual colour.
+  const rules = SectionColorsSchema.safeParse(
+    atPath(payload.frame, [...layoutPath, "sectionColors"]),
+  );
+  const decided = sectionColorsFor(
+    details,
+    rules.success ? rules.data : undefined,
+    renderState ?? {
+      border: "default",
+      settings: {},
+      frameColor: colorToken(details.background),
+      pinlines: pinlineColors(details.pinlines),
+    },
+    shape,
+  );
   const selectOptions = {
     family,
     ...(hybridTitleMask === "title"
       ? { hybridTitleMask: "title" as const }
       : {}),
+    sectionColors: decided,
   };
   // A storybook Adventure colours its pages on their own, as the renderer
   // does for a layout with an `adventureRules` mask. A shape has no adventure
@@ -205,7 +236,6 @@ export function composite(input: CompositeInput): CompositeResult {
   // same way the renderer decides them — legendary gets a crown, nickname text
   // gets a plate, power *and* toughness get a PT box — so the studio shows what
   // the app would show instead of asking the author to guess.
-  const layoutPath = boxSlot?.path.slice(0, -1) ?? [];
   const numbersAt = (
     ...path: string[]
   ): { x: number; y: number } | undefined => {
@@ -254,8 +284,9 @@ export function composite(input: CompositeInput): CompositeResult {
     addDecoration("black", assets.black, borderColor ?? undefined);
   }
 
+  const crown = decided.crown ?? crownColors(details, shape);
   if (wanted.crown) {
-    for (const color of halves(crownColors(details, shape))) {
+    for (const color of halves(crown)) {
       addDecoration(
         `crown.${color}`,
         resolveCrownAsset(assets, color, {
@@ -265,7 +296,7 @@ export function composite(input: CompositeInput): CompositeResult {
       );
     }
     if (useNyxInsert) {
-      for (const color of halves(crownColors(details, shape))) {
+      for (const color of halves(crown)) {
         addDecoration(
           `crown.nyxInsert.${color}`,
           resolveNyxInsertAsset(assets, color, useUBCrowns),
@@ -278,20 +309,25 @@ export function composite(input: CompositeInput): CompositeResult {
   // plate — the same test the renderer makes.
   const crownCarriesNickname =
     wanted.crown &&
-    halves(crownColors(details, shape)).some(
+    halves(crown).some(
       (color) =>
         resolveCrownAsset(assets, color, { nickname: true, useUBCrowns }) !==
         resolveCrownAsset(assets, color, { nickname: false, useUBCrowns }),
     );
 
   if (hasNickname && !crownCarriesNickname) {
-    for (const color of halves(nicknameColors(details, shape))) {
+    for (const color of halves(
+      decided.nickname ?? nicknameColors(details, shape),
+    )) {
       addDecoration(`nickname.${color}`, resolveNicknameAsset(assets, color));
     }
   }
 
   if (wanted.ptBox) {
-    const color = ptBoxColor(details, shape);
+    const color =
+      decided.pt === undefined
+        ? ptBoxColor(details, shape)
+        : singleSectionColor(decided.pt);
     addDecoration(`pt.${color}`, resolvePtBoxAsset(assets, color));
   }
 
