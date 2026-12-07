@@ -24,6 +24,8 @@ skills:
         gold-only ornaments, shipping no rightHalf of the frame's own
       - Colour shapes a template colours in code (Proxyshop vector templates)
         with fills, and build legendary crowns and cutouts from its masks
+      - Carry a template's per-section colour choices into the layout's
+        `sectionColors` where they differ from Card Anvil's defaults
       - Turn boxes.draft.ts and crop placements into the frame's boxes and barrels
     covers:
       - frame-kit psd export
