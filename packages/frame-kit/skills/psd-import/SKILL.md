@@ -7,7 +7,7 @@ metadata:
     Convert a layered Photoshop or Proxyshop template into a Card Anvil frame's assets and starting boxes with `frame-kit psd export` and `frame-kit psd assets`, driven by a JSON recipe.
   type: core
   library: "@cardanvil/frame-kit"
-  library_version: "0.9.0"
+  library_version: "0.10.0"
 sources:
   - "Card-Anvil/frames:packages/frame-kit/src/cli/psd/*.ts"
   - "Card-Anvil/frames:packages/frame-kit/extendscript/psd-export.jsx"
