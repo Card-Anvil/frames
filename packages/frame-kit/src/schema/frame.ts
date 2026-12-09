@@ -48,6 +48,12 @@ const TextBoxFieldsSchema = BoundsSchema.extend({
   /** Per-box font family override. When set, the renderer uses this instead
    * of the language-resolved default (e.g. title font). */
   fontFamily: z.string().optional(),
+  /**
+   * Upright (`normal`) or `italic`, over the style the box's field is drawn
+   * in. Read by the true name under a nickname (`nicknameTitle`), which is
+   * otherwise italic; other fields keep their own style.
+   */
+  fontStyle: z.enum(["normal", "italic"]).optional(),
   opacity: z.number().min(0).max(1).optional(),
   /**
    * Whether this box's content gets a drop-shadow.

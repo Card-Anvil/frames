@@ -21,7 +21,9 @@ import { FrameSchema } from "../schema/frame.js";
  *   - `typeLineDash` on a layout, images drawn in place of the em dash
  *     between a type line's types and subtypes;
  *   - `fitToName` on a layout's `nicknameConfig`, stretching the nickname
- *     banner to the card's true name.
+ *     banner to the card's true name;
+ *   - `fontStyle` on text boxes, which can set the true name under a
+ *     nickname upright.
  * - 1.15: added the optional `sectionColors` on a layout, rules choosing the
  *   color of the base frame, pinlines, text box, bars, crown, nickname banner
  *   and P/T plate, each under the same conditions as `overrides`.
