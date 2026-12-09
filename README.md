@@ -455,8 +455,9 @@ the layout paints whatever else it wants over it.
   frame's own.
 - A text box's **`fontStyle`** sets the true name under a nickname upright
   (`normal`) rather than italic, as a pixel font with no italic wants.
-- **`fonts`** ship fonts for text boxes to name in `fontFamily`. A frame's fonts
-  are its own: naming one the app also has, such as "Beleren", still draws the
+- **`fonts`** ship fonts for text boxes to name in `fontFamily`, or in
+  `flavorFontFamily` for a box's flavor text, which otherwise keeps the app's
+  flavor font. A frame's fonts are its own: naming one the app also has, such as "Beleren", still draws the
   frame's file. Ship only fonts whose license allows redistribution.
 
 ## Extending another frame

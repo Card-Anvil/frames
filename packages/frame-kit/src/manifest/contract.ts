@@ -23,7 +23,8 @@ import { FrameSchema } from "../schema/frame.js";
  *   - `fitToName` on a layout's `nicknameConfig`, stretching the nickname
  *     banner to the card's true name;
  *   - `fontStyle` on text boxes, which can set the true name under a
- *     nickname upright.
+ *     nickname upright;
+ *   - `flavorFontFamily` on text boxes, the font their flavor text is set in.
  * - 1.15: added the optional `sectionColors` on a layout, rules choosing the
  *   color of the base frame, pinlines, text box, bars, crown, nickname banner
  *   and P/T plate, each under the same conditions as `overrides`.
