@@ -54,6 +54,12 @@ const TextBoxFieldsSchema = BoundsSchema.extend({
    * otherwise italic; other fields keep their own style.
    */
   fontStyle: z.enum(["normal", "italic"]).optional(),
+  /**
+   * The font the box's flavor text is set in. `fontFamily` sets the rest of
+   * its text, and flavor keeps the app's flavor font unless this names one.
+   * Read by the boxes that hold flavor text: `rules` and `keyword`.
+   */
+  flavorFontFamily: z.string().optional(),
   opacity: z.number().min(0).max(1).optional(),
   /**
    * Whether this box's content gets a drop-shadow.
