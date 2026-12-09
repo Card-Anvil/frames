@@ -64,15 +64,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "ad26f01d036b2f29025f8165c4393ac5c679cc9ce4fd2f134c1a71299bdf3540",
+      "fingerprint": "69c98b1836d67b05b647656f5f22c1ccb3f2e8b30ee54e27b522009086e054a7",
       "snapshot": {
-        "README.md": "064286fab64c954ce2199c0c80b387d785163bea349275751cda10a0d8088e7e"
+        "README.md": "f7cf98b67d37ae0f616619822f442f9096611c73c974afd07d1523498e6fbde6"
       },
-      "head": "fd29319871e1e98c3996b5d446aecbda586a816e",
+      "head": "597225429a27a77b0fbdac2aae762b9a5dd10f27",
       "outcome": "no-change",
-      "reason": "Optional layout and text box fields with renderer helpers (manaSlot, typeLineDash, nicknameConfig.fitToName, fontStyle, flavorFontFamily); no skill covers layout or box fields, and psd-import's recipe and export are untouched.",
+      "reason": "manaSymbols.font is documented in the README and schema; the skills do not cover layout fields",
       "evidence": [
-        "Changed: README.md at fd29319871e1e98c3996b5d446aecbda586a816e"
+        "Changed: README.md at 597225429a27a77b0fbdac2aae762b9a5dd10f27"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -208,15 +208,15 @@
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "5e3c64576de6a992aa9da3fe3da729e498f656dd1413c42a11757a8d6e3bdf2d",
+      "fingerprint": "5b528d372b675c73d5dfdbb5eda1e58697cf5b9c3c63fd899ab21964e3df6078",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "f0b9ec58d1cc5bb2d179b404a586ecadf6b78249488d86c73390116538a6503a"
+        "packages/frame-kit/src/manifest/contract.ts": "a9183024b5eab873fe45d490d0f2ea9a07ca375cefbb2702df7e32346cb5f1a9"
       },
-      "head": "fd29319871e1e98c3996b5d446aecbda586a816e",
+      "head": "597225429a27a77b0fbdac2aae762b9a5dd10f27",
       "outcome": "no-change",
-      "reason": "Optional layout and text box fields with renderer helpers (manaSlot, typeLineDash, nicknameConfig.fitToName, fontStyle, flavorFontFamily); no skill covers layout or box fields, and psd-import's recipe and export are untouched.",
+      "reason": "manaSymbols.font is documented in the README and schema; the skills do not cover layout fields",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at fd29319871e1e98c3996b5d446aecbda586a816e"
+        "Changed: packages/frame-kit/src/manifest/contract.ts at 597225429a27a77b0fbdac2aae762b9a5dd10f27"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
@@ -280,15 +280,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frame.ts": {
-      "fingerprint": "a2801ffe4aeb7d29569b295dfd800b7ec315bc32fd1323427d6f6ad00e6a647b",
+      "fingerprint": "c16743da2f73f5d990270f06dd432e68cb03b1249dc259d98ceac483ebbd241c",
       "snapshot": {
-        "packages/frame-kit/src/schema/frame.ts": "6f50116ba7a96e3fc198b7eec4b762a74e5fe1fc2e5551991f9a474998490236"
+        "packages/frame-kit/src/schema/frame.ts": "7c584ce312df7d857ef5e3d8bcdab7285b4d12adbc40267409611c9444772369"
       },
-      "head": "fd29319871e1e98c3996b5d446aecbda586a816e",
+      "head": "597225429a27a77b0fbdac2aae762b9a5dd10f27",
       "outcome": "no-change",
-      "reason": "Optional layout and text box fields with renderer helpers (manaSlot, typeLineDash, nicknameConfig.fitToName, fontStyle, flavorFontFamily); no skill covers layout or box fields, and psd-import's recipe and export are untouched.",
+      "reason": "manaSymbols.font is documented in the README and schema; the skills do not cover layout fields",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts at fd29319871e1e98c3996b5d446aecbda586a816e"
+        "Changed: packages/frame-kit/src/schema/frame.ts at 597225429a27a77b0fbdac2aae762b9a5dd10f27"
       ]
     },
     "source:packages/frame-kit/src/schema/index.ts": {
@@ -421,6 +421,18 @@
       "reason": "Optional layout and text box fields with renderer helpers (manaSlot, typeLineDash, nicknameConfig.fitToName, fontStyle, flavorFontFamily); no skill covers layout or box fields, and psd-import's recipe and export are untouched.",
       "evidence": [
         "Changed: packages/frame-kit/src/schema/paint.ts at fd29319871e1e98c3996b5d446aecbda586a816e"
+      ]
+    },
+    "source:packages/frame-kit/src/schema/manaSymbolFont.test.ts": {
+      "fingerprint": "0931187aeb26f92cd4a8bae985f02ad1ef791dabd4b240215876171f2cba9f78",
+      "snapshot": {
+        "packages/frame-kit/src/schema/manaSymbolFont.test.ts": "a3c2fd021b9d34046826e58d855e0d66f17e2bac3c314edf6ac5add1a286fcb8"
+      },
+      "head": "597225429a27a77b0fbdac2aae762b9a5dd10f27",
+      "outcome": "no-change",
+      "reason": "manaSymbols.font is documented in the README and schema; the skills do not cover layout fields",
+      "evidence": [
+        "Changed: packages/frame-kit/src/schema/manaSymbolFont.test.ts at 597225429a27a77b0fbdac2aae762b9a5dd10f27"
       ]
     }
   }
