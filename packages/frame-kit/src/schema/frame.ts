@@ -539,6 +539,42 @@ export type PowerToughnessRow = z.infer<typeof PowerToughnessRowSchema>;
 /** The five colors and colorless, the keys of a mana symbol color map. */
 export const ManaColorEnum = z.enum(["W", "U", "B", "R", "G", "C"]);
 
+/** One layer of a symbol: its text in the symbol font, in one color. */
+export const ManaSymbolLayerSchema = z.object({
+  text: z.string().min(1),
+  color: HexColorSchema,
+});
+
+export type ManaSymbolLayer = z.infer<typeof ManaSymbolLayerSchema>;
+
+/**
+ * Mana symbols drawn in a font the frame ships, in place of the app's own.
+ *
+ * `family` names one of the frame's `fonts`. `symbols` gives, per symbol as
+ * it is written in a card's text (`{W}`, `{2}`, `{T}`), the layers it is
+ * drawn as: each layer's text set at the same place, one over another in
+ * order, each in its own color. A font whose glyphs are the parts of a symbol
+ * (a disc, an icon, a shadow) can so draw every symbol in colors the frame
+ * picks, without a glyph per color.
+ *
+ * A symbol keeps the room the app's own takes, so costs and rules text are
+ * laid out as before: its layers are centered on that room, the widest layer
+ * across it. The first layer takes the box's drop shadow or outline. A symbol
+ * not listed is drawn as the app draws it, in `manaSymbols`' colors, and so is
+ * every symbol in a box the user has given symbols of their own.
+ *
+ * An app older than contract 1.16 draws every symbol its own way.
+ */
+export const ManaSymbolFontSchema = z.object({
+  family: z.string().min(1),
+  symbols: z.record(
+    z.string().regex(/^\{[^{}]+\}$/, "a symbol as it is written, such as {W}"),
+    z.array(ManaSymbolLayerSchema).min(1).readonly(),
+  ),
+});
+
+export type ManaSymbolFont = z.infer<typeof ManaSymbolFontSchema>;
+
 /**
  * How the card's mana symbols are drawn, wherever they appear: the mana cost,
  * rules text, abilities, and the keyword and flipside boxes alike.
@@ -557,6 +593,8 @@ export const ManaSymbolStyleSchema = z.object({
    * `{X}` and the like.
    */
   glyphColors: z.partialRecord(ManaColorEnum, HexColorSchema).optional(),
+  /** Symbols drawn in a font the frame ships. See `ManaSymbolFontSchema`. */
+  font: ManaSymbolFontSchema.optional(),
 });
 
 export type ManaSymbolStyle = z.infer<typeof ManaSymbolStyleSchema>;

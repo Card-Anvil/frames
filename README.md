@@ -452,7 +452,27 @@ the layout paints whatever else it wants over it.
   the text leaves room, and every gradient and tinted image marked `slides` with
   them, so short text shows more art.
 - **`manaSymbols`** draws the card's mana symbols hollow, or in colors of the
-  frame's own.
+  frame's own. Its **`font`** draws them in a font the frame ships instead:
+  each symbol is layers of text in that font, set over one another, each in a
+  color of its own, so one disc glyph serves every color. A symbol keeps the
+  room the app's takes, its layers centered on it; one not listed is drawn the
+  app's way:
+
+  ```ts
+  manaSymbols: {
+    font: {
+      family: "Stardew Valley Mana", // one of the frame's `fonts`
+      symbols: {
+        "{W}": [
+          { text: "o", color: "#f4ecbe" }, // disc: takes the box's shadow
+          { text: "s", color: "#85381a" }, // the coin's edge
+          { text: "w", color: "#16140c" }, // icon
+        ],
+      },
+    },
+  },
+  ```
+
 - A text box's **`fontStyle`** sets the true name under a nickname upright
   (`normal`) rather than italic, as a pixel font with no italic wants.
 - **`fonts`** ship fonts for text boxes to name in `fontFamily`, or in

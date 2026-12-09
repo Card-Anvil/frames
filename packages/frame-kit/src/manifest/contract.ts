@@ -24,7 +24,9 @@ import { FrameSchema } from "../schema/frame.js";
  *     banner to the card's true name;
  *   - `fontStyle` on text boxes, which can set the true name under a
  *     nickname upright;
- *   - `flavorFontFamily` on text boxes, the font their flavor text is set in.
+ *   - `flavorFontFamily` on text boxes, the font their flavor text is set in;
+ *   - `font` on a layout's `manaSymbols`, mana symbols drawn in a font the
+ *     frame ships, layer over layer, each layer in a color of its own.
  * - 1.15: added the optional `sectionColors` on a layout, rules choosing the
  *   color of the base frame, pinlines, text box, bars, crown, nickname banner
  *   and P/T plate, each under the same conditions as `overrides`.
