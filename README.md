@@ -421,6 +421,22 @@ the layout paints whatever else it wants over it.
   ],
   ```
 
+- **`typeLineDash`** draws images in place of the em dash between a type
+  line's types and subtypes, such as a divider the height of the type bar. An
+  image's `x` is from where the dash would start, a space past the types, and
+  its `y` from the top of the type box; the subtypes resume a space past the
+  images. A line with no dash, a rich-text line, a type box not aligned left,
+  and an older app all keep the dash:
+
+  ```ts
+  typeLineDash: {
+    images: [
+      { src: bevel, x: 0, y: -11, height: 143, color: "#dc7f45" },
+      { src: bar, x: 11, y: -22, height: 165, color: "#9e4123" },
+    ],
+  },
+  ```
+
 - **`rulesSlide`** moves the boxes above the rules text down, in steps, when
   the text leaves room, and every gradient and tinted image marked `slides` with
   them, so short text shows more art.

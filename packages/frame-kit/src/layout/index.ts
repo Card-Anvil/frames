@@ -105,6 +105,14 @@ export {
 } from "./powerToughnessRow.js";
 export { rulesSlideOffset, slideBoxes } from "./rulesSlide.js";
 export {
+  type TypeLineDashLayout,
+  type TypeLineDashMetrics,
+  type TypeLineParts,
+  layOutTypeLineDash,
+  splitTypeLine,
+  typeLineDashWidth,
+} from "./typeLineDash.js";
+export {
   type SettingValue,
   type TemplateSettingValues,
   layoutTemplateSettings,
