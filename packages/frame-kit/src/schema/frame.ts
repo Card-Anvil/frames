@@ -14,6 +14,7 @@ import {
   HexColorSchema,
   SlidingBoxEnum,
   TintedImageSchema,
+  TypeLineDashSchema,
 } from "./paint.js";
 import { SectionColorsSchema } from "./sectionColors.js";
 
@@ -659,6 +660,8 @@ export const LayoutConfigSchema = z.object({
   gradients: z.array(GradientSchema).readonly().optional(),
   /** Shapes painted in the card's colors. See `TintedImageSchema`. */
   tintedImages: z.array(TintedImageSchema).readonly().optional(),
+  /** Drawn in place of the type line's em dash. See `TypeLineDashSchema`. */
+  typeLineDash: TypeLineDashSchema.optional(),
   rulesSlide: RulesSlideSchema.optional(),
   powerToughnessRow: PowerToughnessRowSchema.optional(),
   manaSymbols: ManaSymbolStyleSchema.optional(),

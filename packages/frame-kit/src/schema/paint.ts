@@ -133,3 +133,38 @@ export const TintedImageSchema = z.object({
 });
 
 export type TintedImage = z.infer<typeof TintedImageSchema>;
+
+/**
+ * One image of a `TypeLineDash`, painted as a tinted image is. `x` is from
+ * where the dash would start, a space past the types; `y` is from the top of
+ * the type box the line is drawn in, so one set fits every type box of a
+ * layout, a second face's included.
+ */
+export const TypeLineDashImageSchema = TintedImageSchema.pick({
+  src: true,
+  x: true,
+  y: true,
+  width: true,
+  height: true,
+  color: true,
+});
+
+export type TypeLineDashImage = z.infer<typeof TypeLineDashImageSchema>;
+
+/**
+ * Images drawn in place of the em dash between a type line's types and its
+ * subtypes, such as a divider the height of the type bar. The subtypes
+ * resume a space past the right edge of the image reaching furthest right,
+ * and the line shrinks to fit beside the set symbol with them in it.
+ *
+ * Only for a left-aligned type box, and only on a line with words either
+ * side of its dash. A line written as rich text keeps its dash, as does a
+ * loader older than contract 1.16, so a frame can rely on the dash as its
+ * fallback.
+ */
+export const TypeLineDashSchema = z.object({
+  /** Drawn in order, the first underneath. */
+  images: z.array(TypeLineDashImageSchema).min(1).readonly(),
+});
+
+export type TypeLineDash = z.infer<typeof TypeLineDashSchema>;

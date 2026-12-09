@@ -15,8 +15,11 @@ import { FrameSchema } from "../schema/frame.js";
  *   render with reduced fidelity.
  *
  * Version history:
- * - 1.16: added the optional `manaSlot` on tinted images, placing one beside
- *   the mana cost so it moves as the cost widens.
+ * - 1.16: added, all optional:
+ *   - `manaSlot` on tinted images, placing one beside the mana cost so it
+ *     moves as the cost widens;
+ *   - `typeLineDash` on a layout, images drawn in place of the em dash
+ *     between a type line's types and subtypes.
  * - 1.15: added the optional `sectionColors` on a layout, rules choosing the
  *   color of the base frame, pinlines, text box, bars, crown, nickname banner
  *   and P/T plate, each under the same conditions as `overrides`.
