@@ -114,6 +114,15 @@ export const TintedImageSchema = z.object({
    * Without a row, `x` places it as usual.
    */
   ptSlot: z.enum(["power", "toughness"]).optional(),
+  /**
+   * Placed beside the card's mana cost, where the layout's `mana` box aligns
+   * it right (the default): the image's right edge goes to the cost's left
+   * edge, so it moves left as the cost widens, and `x` only nudges it from
+   * there (usually 0 or less). Drawn only on a card with a mana cost, and the
+   * title stops short of it as it does of the cost. With the cost aligned any
+   * other way, `x` places it as usual.
+   */
+  manaSlot: z.boolean().optional(),
   /** Moves with the boxes when the layout's `rulesSlide` moves them. */
   slides: z.boolean().optional(),
   /**

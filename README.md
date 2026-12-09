@@ -407,6 +407,20 @@ the layout paints whatever else it wants over it.
   With no symbol drawn in either slot, say when a setting turns them off, the
   two print as one `P/T` ending at `right`, in the `toughness` box's style.
 
+- A tinted image marked **`manaSlot`** sits beside the mana cost: its right edge
+  goes to the cost's left edge, and `x` nudges it from there. A divider between
+  the title and the cost then moves left as the cost widens, the title stops
+  short of it, and a card with no mana cost draws none:
+
+  ```ts
+  mana: { x: 262, y: 262, width: 1665, height: 88, fontSize: 40 }, // spans the title bar
+  // …
+  tintedImages: [
+    { src: bar, x: -11, y: 240, color: "#9e4123", manaSlot: true },
+    { src: bevel, x: -22, y: 251, color: "#dc7f45", manaSlot: true },
+  ],
+  ```
+
 - **`rulesSlide`** moves the boxes above the rules text down, in steps, when
   the text leaves room, and every gradient and tinted image marked `slides` with
   them, so short text shows more art.

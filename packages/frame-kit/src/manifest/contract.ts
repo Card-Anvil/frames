@@ -15,6 +15,8 @@ import { FrameSchema } from "../schema/frame.js";
  *   render with reduced fidelity.
  *
  * Version history:
+ * - 1.16: added the optional `manaSlot` on tinted images, placing one beside
+ *   the mana cost so it moves as the cost widens.
  * - 1.15: added the optional `sectionColors` on a layout, rules choosing the
  *   color of the base frame, pinlines, text box, bars, crown, nickname banner
  *   and P/T plate, each under the same conditions as `overrides`.
@@ -70,7 +72,7 @@ import { FrameSchema } from "../schema/frame.js";
  * - 1.2: added the optional `mask` asset URL on text boxes (shaped text).
  * - 1.1: added the optional `license` field on the manifest.
  */
-export const CONTRACT_VERSION = "1.15";
+export const CONTRACT_VERSION = "1.16";
 
 /** The only manifest kind any loader understands today. */
 export const DECLARATIVE_KIND = "declarative";
