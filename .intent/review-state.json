@@ -64,15 +64,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "363c1436bfd98804d0cc06c2851262b02d0b2cba6ddfc24017d35f3534f7d3e9",
+      "fingerprint": "ad26f01d036b2f29025f8165c4393ac5c679cc9ce4fd2f134c1a71299bdf3540",
       "snapshot": {
-        "README.md": "50bcde3eea6d6e6a9ced751cfb47467e2ad6e8aee61348128ba0e4bdfd4dcbb0"
+        "README.md": "064286fab64c954ce2199c0c80b387d785163bea349275751cda10a0d8088e7e"
       },
-      "head": "ed7a68cb5833a8ec59f069be3e982f46742da69a",
-      "outcome": "updated",
-      "reason": "Documents sectionColors for frame authors, with Etched's rule as the worked example",
+      "head": "fd29319871e1e98c3996b5d446aecbda586a816e",
+      "outcome": "no-change",
+      "reason": "Optional layout and text box fields with renderer helpers (manaSlot, typeLineDash, nicknameConfig.fitToName, fontStyle, flavorFontFamily); no skill covers layout or box fields, and psd-import's recipe and export are untouched.",
       "evidence": [
-        "Changed: README.md, 'Choosing which color each section takes'"
+        "Changed: README.md at fd29319871e1e98c3996b5d446aecbda586a816e"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -196,27 +196,27 @@
       ]
     },
     "source:packages/frame-kit/src/layout/index.ts": {
-      "fingerprint": "da915e2293cd700ca07b1479b1dcf555e5f951fa271d33651726a2524fe8c0a9",
+      "fingerprint": "8a4b63e479380baebe3a7d8e04994fefc71c6276a1fc4c75bef07064e934daec",
       "snapshot": {
-        "packages/frame-kit/src/layout/index.ts": "0d0b53b9976f47c5e829437881103356290db9321c67afbd71b33ce2f55347ec"
+        "packages/frame-kit/src/layout/index.ts": "10eb8e8867735760b759f73130c2c0f9d551f87cb6af884d5cfbd4ac8a93d29c"
       },
-      "head": "4a9660548120ae17b33d2c220245cf2a8e804092",
+      "head": "fd29319871e1e98c3996b5d446aecbda586a816e",
       "outcome": "no-change",
-      "reason": "Implements the sectionColors layout option; the psd-import skill's guidance on it is updated in this change, and the option is documented on its schema and in the READMEs",
+      "reason": "Optional layout and text box fields with renderer helpers (manaSlot, typeLineDash, nicknameConfig.fitToName, fontStyle, flavorFontFamily); no skill covers layout or box fields, and psd-import's recipe and export are untouched.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/index.ts at 4a9660548120ae17b33d2c220245cf2a8e804092"
+        "Changed: packages/frame-kit/src/layout/index.ts at fd29319871e1e98c3996b5d446aecbda586a816e"
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "db7123d7a556e7333b01293afe8d2dc066a947e25c6398602a40a70d9209e234",
+      "fingerprint": "5e3c64576de6a992aa9da3fe3da729e498f656dd1413c42a11757a8d6e3bdf2d",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "0152bfa0b2eacfee5b779f0b63be7dbc572afb7da2809d2af7125bcdddfc9d86"
+        "packages/frame-kit/src/manifest/contract.ts": "f0b9ec58d1cc5bb2d179b404a586ecadf6b78249488d86c73390116538a6503a"
       },
-      "head": "4a9660548120ae17b33d2c220245cf2a8e804092",
+      "head": "fd29319871e1e98c3996b5d446aecbda586a816e",
       "outcome": "no-change",
-      "reason": "Implements the sectionColors layout option; the psd-import skill's guidance on it is updated in this change, and the option is documented on its schema and in the READMEs",
+      "reason": "Optional layout and text box fields with renderer helpers (manaSlot, typeLineDash, nicknameConfig.fitToName, fontStyle, flavorFontFamily); no skill covers layout or box fields, and psd-import's recipe and export are untouched.",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at 4a9660548120ae17b33d2c220245cf2a8e804092"
+        "Changed: packages/frame-kit/src/manifest/contract.ts at fd29319871e1e98c3996b5d446aecbda586a816e"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
@@ -280,15 +280,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frame.ts": {
-      "fingerprint": "6624790d27358439b0031711885d2d55b112794dbb348986b3afe5dcde1435af",
+      "fingerprint": "a2801ffe4aeb7d29569b295dfd800b7ec315bc32fd1323427d6f6ad00e6a647b",
       "snapshot": {
-        "packages/frame-kit/src/schema/frame.ts": "d21ac90cd05c171c1c804917ad423a6e78513c0958ae6f98927587ff39ddde9d"
+        "packages/frame-kit/src/schema/frame.ts": "6f50116ba7a96e3fc198b7eec4b762a74e5fe1fc2e5551991f9a474998490236"
       },
-      "head": "3e47a7378ce02f3af967553d7ce890238e7aaea4",
+      "head": "fd29319871e1e98c3996b5d446aecbda586a816e",
       "outcome": "no-change",
-      "reason": "Formatting only: prettier reflowed one line of the sectionColors field in LayoutConfigSchema; no guidance affected",
+      "reason": "Optional layout and text box fields with renderer helpers (manaSlot, typeLineDash, nicknameConfig.fitToName, fontStyle, flavorFontFamily); no skill covers layout or box fields, and psd-import's recipe and export are untouched.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts at 3e47a7378ce02f3af967553d7ce890238e7aaea4"
+        "Changed: packages/frame-kit/src/schema/frame.ts at fd29319871e1e98c3996b5d446aecbda586a816e"
       ]
     },
     "source:packages/frame-kit/src/schema/index.ts": {
@@ -337,6 +337,90 @@
       "reason": "Implements the sectionColors layout option; the psd-import skill's guidance on it is updated in this change, and the option is documented on its schema and in the READMEs",
       "evidence": [
         "Changed: packages/frame-studio/src/lib/composite.ts at 4a9660548120ae17b33d2c220245cf2a8e804092"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/manaSlot.test.ts": {
+      "fingerprint": "632f62f45dd50bd42367877e8e9097e067bf0756d819365773cdc2e3070b79fd",
+      "snapshot": {
+        "packages/frame-kit/src/layout/manaSlot.test.ts": "d2bd7c7cdfc76ab360621f12fa8ac7dd51c7b5426283c6592907c9c5ed6290a3"
+      },
+      "head": "fd29319871e1e98c3996b5d446aecbda586a816e",
+      "outcome": "no-change",
+      "reason": "Optional layout and text box fields with renderer helpers (manaSlot, typeLineDash, nicknameConfig.fitToName, fontStyle, flavorFontFamily); no skill covers layout or box fields, and psd-import's recipe and export are untouched.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/manaSlot.test.ts at fd29319871e1e98c3996b5d446aecbda586a816e"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/manaSlot.ts": {
+      "fingerprint": "64d595c56654ef51a3e0f6c336a3e02c89155cf69290350148485f05d94c304d",
+      "snapshot": {
+        "packages/frame-kit/src/layout/manaSlot.ts": "d8129e62f06b7449320e602cd54b968eabfae809c343df6c22e0b99dcd3ccf6d"
+      },
+      "head": "fd29319871e1e98c3996b5d446aecbda586a816e",
+      "outcome": "no-change",
+      "reason": "Optional layout and text box fields with renderer helpers (manaSlot, typeLineDash, nicknameConfig.fitToName, fontStyle, flavorFontFamily); no skill covers layout or box fields, and psd-import's recipe and export are untouched.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/manaSlot.ts at fd29319871e1e98c3996b5d446aecbda586a816e"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/nicknameFit.test.ts": {
+      "fingerprint": "535fcd9575009ab6d53bb5975950915ef780b0164f9620612b747a7958c8e173",
+      "snapshot": {
+        "packages/frame-kit/src/layout/nicknameFit.test.ts": "b6f3f710eb50e82da53c9ab77ac4aff9433a62c910168f100d5d99251d5051f3"
+      },
+      "head": "fd29319871e1e98c3996b5d446aecbda586a816e",
+      "outcome": "no-change",
+      "reason": "Optional layout and text box fields with renderer helpers (manaSlot, typeLineDash, nicknameConfig.fitToName, fontStyle, flavorFontFamily); no skill covers layout or box fields, and psd-import's recipe and export are untouched.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/nicknameFit.test.ts at fd29319871e1e98c3996b5d446aecbda586a816e"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/nicknameFit.ts": {
+      "fingerprint": "3db0f1c58aab15ed44c7deb8811fb876703665fbc8ddf9b62b5d36e9d20f40bd",
+      "snapshot": {
+        "packages/frame-kit/src/layout/nicknameFit.ts": "15dd4be86646905785199fe9be79c04c5511e379b3ba0e416f21cbcd4ad2fe78"
+      },
+      "head": "fd29319871e1e98c3996b5d446aecbda586a816e",
+      "outcome": "no-change",
+      "reason": "Optional layout and text box fields with renderer helpers (manaSlot, typeLineDash, nicknameConfig.fitToName, fontStyle, flavorFontFamily); no skill covers layout or box fields, and psd-import's recipe and export are untouched.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/nicknameFit.ts at fd29319871e1e98c3996b5d446aecbda586a816e"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/typeLineDash.test.ts": {
+      "fingerprint": "e1d500187e503fbfd19180e3f3e7c0623e8d0be002de92d951f2c77f9f452fea",
+      "snapshot": {
+        "packages/frame-kit/src/layout/typeLineDash.test.ts": "12f12f07fd1cb95070f991a76ff31865a8a8fa80485e5009dbb4fc941165365d"
+      },
+      "head": "fd29319871e1e98c3996b5d446aecbda586a816e",
+      "outcome": "no-change",
+      "reason": "Optional layout and text box fields with renderer helpers (manaSlot, typeLineDash, nicknameConfig.fitToName, fontStyle, flavorFontFamily); no skill covers layout or box fields, and psd-import's recipe and export are untouched.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/typeLineDash.test.ts at fd29319871e1e98c3996b5d446aecbda586a816e"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/typeLineDash.ts": {
+      "fingerprint": "e90371dd1afcc1ddb092c1b2604882d5b97ee2bf67ec8d3d66a9fc23b48c7bb3",
+      "snapshot": {
+        "packages/frame-kit/src/layout/typeLineDash.ts": "74950c217b0ef2140617c0640281ac57fe0ed16714e03528e7e3241d02fa59ae"
+      },
+      "head": "fd29319871e1e98c3996b5d446aecbda586a816e",
+      "outcome": "no-change",
+      "reason": "Optional layout and text box fields with renderer helpers (manaSlot, typeLineDash, nicknameConfig.fitToName, fontStyle, flavorFontFamily); no skill covers layout or box fields, and psd-import's recipe and export are untouched.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/typeLineDash.ts at fd29319871e1e98c3996b5d446aecbda586a816e"
+      ]
+    },
+    "source:packages/frame-kit/src/schema/paint.ts": {
+      "fingerprint": "fd66d6d5fdb7fd9c1b1a7e8de5186ad4baf1740d49978c9c202f1ab2d006d1f8",
+      "snapshot": {
+        "packages/frame-kit/src/schema/paint.ts": "d2e39b9e00af4ca33fd9997af8fe05aa60fd312e0fb3caba51b5ae4b5097ae24"
+      },
+      "head": "fd29319871e1e98c3996b5d446aecbda586a816e",
+      "outcome": "no-change",
+      "reason": "Optional layout and text box fields with renderer helpers (manaSlot, typeLineDash, nicknameConfig.fitToName, fontStyle, flavorFontFamily); no skill covers layout or box fields, and psd-import's recipe and export are untouched.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/schema/paint.ts at fd29319871e1e98c3996b5d446aecbda586a816e"
       ]
     }
   }
