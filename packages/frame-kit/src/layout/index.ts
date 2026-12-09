@@ -97,6 +97,7 @@ export {
   resolveBaseFrame,
   resolveFrameAsset,
 } from "./resolveFrameAsset.js";
+export { type ManaSlotImage, manaSlotLeft, manaSlotX } from "./manaSlot.js";
 export {
   type PowerToughnessRowPlacement,
   type PowerToughnessRowWidths,
