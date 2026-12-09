@@ -437,6 +437,17 @@ the layout paints whatever else it wants over it.
   },
   ```
 
+- **`nicknameConfig.fitToName`** fits the nickname banner to the card's true
+  name in the `nicknameTitle` box. The banner art's `left` and `right` px are
+  its ends, drawn as they are either side of the name, and the art between them
+  stretches to span it, so a banner whose middle is the same in every column
+  hugs any name with no seam. The name shrinks to fit its box, which is how wide
+  the banner can grow:
+
+  ```ts
+  nicknameConfig: { x: 275, y: 416, fitToName: { left: 44, right: 44 } },
+  ```
+
 - **`rulesSlide`** moves the boxes above the rules text down, in steps, when
   the text leaves room, and every gradient and tinted image marked `slides` with
   them, so short text shows more art.
