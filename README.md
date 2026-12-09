@@ -453,6 +453,8 @@ the layout paints whatever else it wants over it.
   them, so short text shows more art.
 - **`manaSymbols`** draws the card's mana symbols hollow, or in colors of the
   frame's own.
+- A text box's **`fontStyle`** sets the true name under a nickname upright
+  (`normal`) rather than italic, as a pixel font with no italic wants.
 - **`fonts`** ship fonts for text boxes to name in `fontFamily`. A frame's fonts
   are its own: naming one the app also has, such as "Beleren", still draws the
   frame's file. Ship only fonts whose license allows redistribution.
