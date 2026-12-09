@@ -99,6 +99,11 @@ export {
 } from "./resolveFrameAsset.js";
 export { type ManaSlotImage, manaSlotLeft, manaSlotX } from "./manaSlot.js";
 export {
+  type NicknameSpan,
+  alignedTextLeft,
+  nicknameBannerSpan,
+} from "./nicknameFit.js";
+export {
   type PowerToughnessRowPlacement,
   type PowerToughnessRowWidths,
   powerToughnessRow,

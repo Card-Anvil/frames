@@ -571,9 +571,34 @@ export const defaultCrownConfig: CrownRenderConfig = {
   y: 220,
 };
 
+/**
+ * A nickname banner fitted to the card's true name: see
+ * `NicknameRenderConfigSchema`'s `fitToName`.
+ */
+export const NicknameFitSchema = z.object({
+  /** The width of the banner art's left end, drawn as it is. */
+  left: z.number().int().nonnegative(),
+  /** The width of the banner art's right end, drawn as it is. */
+  right: z.number().int().nonnegative(),
+  /** Space between the name and each end, in px. Defaults to 0. */
+  padding: z.number().nonnegative().optional(),
+});
+
+export type NicknameFit = z.infer<typeof NicknameFitSchema>;
+
 const NicknameRenderConfigSchema = z.object({
   x: z.number(),
   y: z.number(),
+  /**
+   * Fits the banner to the card's true name, the `nicknameTitle` box's text,
+   * rather than drawing it at its own width. Its two ends are drawn as they
+   * are, either side of the name, and the art between them is stretched to
+   * span it: art whose middle is the same in every column, as a pixel-art
+   * banner's is, stretches with no seam. The name shrinks to fit its box, so
+   * the box is how wide the banner can grow; `x` is not used, as the banner
+   * goes wherever the name is.
+   */
+  fitToName: NicknameFitSchema.optional(),
 });
 
 export type NicknameRenderConfig = z.infer<typeof NicknameRenderConfigSchema>;
