@@ -64,15 +64,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "9917da0c47e5a3e93e4a4e807acd6c3c28c79cc840a5ecf5ebd2666f92e27776",
+      "fingerprint": "583ca5247af4721d47b02055432a6ccfb1a02b07f2cf8b0e799621d0e2f37a3a",
       "snapshot": {
-        "README.md": "960283f4c75fe5f6f4465f80c6f227a032a1a9867773c478310d30bc4272bdf5"
+        "README.md": "1901438445b1519e3fb1f7c550687fd4a8e145164f57ef7aeb5cda69074fc282"
       },
-      "head": "26d1b082f72132f39e3990c909b3b394206d3928",
+      "head": "7c75e4f2d3a9b65cf802eabf3b46b6fe7631dcfb",
       "outcome": "no-change",
-      "reason": "Text box shadowColor, shadowStyle and textShadow with the richTextShadowFor helper are documented in the README and schema; the skills do not cover text box fields, and psd-import's recipe and export are untouched",
+      "reason": "letterSpacing now also spaces the rules box's rules and flavor text; documented in the README, schema and contract notes, and the skills do not cover text box fields",
       "evidence": [
-        "Changed: README.md at 26d1b082f72132f39e3990c909b3b394206d3928"
+        "Changed: README.md at 7c75e4f2d3a9b65cf802eabf3b46b6fe7631dcfb"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -208,15 +208,15 @@
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "0c13ad821ecfe4132d10a1bea3c44dee96a5cffb5549842f55758d231007b051",
+      "fingerprint": "309db780529829c8a2e882e6856dfa5ab4b75e6e94c874dd8c62c5d3779249fc",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "7b886fd47cb91295e0a66da27a2bbf8ce5f3fe9d7b4e470bf8ee3fdc3d6ae225"
+        "packages/frame-kit/src/manifest/contract.ts": "ee412ee03ff40d52adcb15b5253b142bc3b90a8432bb7576548cc3206037a32e"
       },
-      "head": "26d1b082f72132f39e3990c909b3b394206d3928",
+      "head": "7c75e4f2d3a9b65cf802eabf3b46b6fe7631dcfb",
       "outcome": "no-change",
-      "reason": "Text box shadowColor, shadowStyle and textShadow with the richTextShadowFor helper are documented in the README and schema; the skills do not cover text box fields, and psd-import's recipe and export are untouched",
+      "reason": "letterSpacing now also spaces the rules box's rules and flavor text; documented in the README, schema and contract notes, and the skills do not cover text box fields",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at 26d1b082f72132f39e3990c909b3b394206d3928"
+        "Changed: packages/frame-kit/src/manifest/contract.ts at 7c75e4f2d3a9b65cf802eabf3b46b6fe7631dcfb"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
@@ -280,15 +280,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frame.ts": {
-      "fingerprint": "448ae2f755bf955d799eb13c3bb24075990da0abd70698b45a8d75fb2b04149a",
+      "fingerprint": "877c6960e28db85ebd7c3b1464e4a7942ef1d4c0d294bb39375dbe590d41b3a4",
       "snapshot": {
-        "packages/frame-kit/src/schema/frame.ts": "be9dfc91e466107ef0ac5241151b01ebf6c6ecfca319358cbeffa99008be4b6e"
+        "packages/frame-kit/src/schema/frame.ts": "7d03aa7d89c861244eb85c74eb3889e149993d48d3a30e761601f5c2f8b2e8c1"
       },
-      "head": "26d1b082f72132f39e3990c909b3b394206d3928",
+      "head": "7c75e4f2d3a9b65cf802eabf3b46b6fe7631dcfb",
       "outcome": "no-change",
-      "reason": "Text box shadowColor, shadowStyle and textShadow with the richTextShadowFor helper are documented in the README and schema; the skills do not cover text box fields, and psd-import's recipe and export are untouched",
+      "reason": "letterSpacing now also spaces the rules box's rules and flavor text; documented in the README, schema and contract notes, and the skills do not cover text box fields",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts at 26d1b082f72132f39e3990c909b3b394206d3928"
+        "Changed: packages/frame-kit/src/schema/frame.ts at 7c75e4f2d3a9b65cf802eabf3b46b6fe7631dcfb"
       ]
     },
     "source:packages/frame-kit/src/schema/index.ts": {

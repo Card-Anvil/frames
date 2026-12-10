@@ -43,7 +43,8 @@ const TextBoxFieldsSchema = BoundsSchema.extend({
    * expressed at the box's own `fontSize` — each run scales it by its font
    * size so it reads as constant tracking. Non-zero spacing switches Konva
    * to per-character drawing with kerning off; the canvas measurement path
-   * mirrors that so measured widths match the render. */
+   * mirrors that so measured widths match the render. The rules box spaces
+   * its rules and flavor text by it too, since contract 1.16. */
   letterSpacing: z.number().optional(),
   /** Per-box font family override. When set, the renderer uses this instead
    * of the language-resolved default (e.g. title font). */
