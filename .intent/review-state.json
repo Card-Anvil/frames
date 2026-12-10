@@ -64,27 +64,27 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "69c98b1836d67b05b647656f5f22c1ccb3f2e8b30ee54e27b522009086e054a7",
+      "fingerprint": "9917da0c47e5a3e93e4a4e807acd6c3c28c79cc840a5ecf5ebd2666f92e27776",
       "snapshot": {
-        "README.md": "f7cf98b67d37ae0f616619822f442f9096611c73c974afd07d1523498e6fbde6"
+        "README.md": "960283f4c75fe5f6f4465f80c6f227a032a1a9867773c478310d30bc4272bdf5"
       },
-      "head": "597225429a27a77b0fbdac2aae762b9a5dd10f27",
+      "head": "26d1b082f72132f39e3990c909b3b394206d3928",
       "outcome": "no-change",
-      "reason": "manaSymbols.font is documented in the README and schema; the skills do not cover layout fields",
+      "reason": "Text box shadowColor, shadowStyle and textShadow with the richTextShadowFor helper are documented in the README and schema; the skills do not cover text box fields, and psd-import's recipe and export are untouched",
       "evidence": [
-        "Changed: README.md at 597225429a27a77b0fbdac2aae762b9a5dd10f27"
+        "Changed: README.md at 26d1b082f72132f39e3990c909b3b394206d3928"
       ]
     },
     "source:packages/frame-kit/README.md": {
-      "fingerprint": "b7fd826fd56b06f4daed07f1b63833e286a80a23404075da19ade8548d1f08f3",
+      "fingerprint": "7790f0317acec31e96b1ba0e94c75cf65027b323bb27878bb3ecddf999e6cc01",
       "snapshot": {
-        "packages/frame-kit/README.md": "b88539d8a0815cb4098c2705b76bf31d2f0d7fb532e1b1b67042fe3e9897ed1d"
+        "packages/frame-kit/README.md": "764ca3370d637d941f4c69e4832c1aee8775e0501d18749060a661c6ce312db0"
       },
-      "head": "4a9660548120ae17b33d2c220245cf2a8e804092",
-      "outcome": "updated",
-      "reason": "Lists sectionColorsFor and singleSectionColor among the layout functions",
+      "head": "26d1b082f72132f39e3990c909b3b394206d3928",
+      "outcome": "no-change",
+      "reason": "Text box shadowColor, shadowStyle and textShadow with the richTextShadowFor helper are documented in the README and schema; the skills do not cover text box fields, and psd-import's recipe and export are untouched",
       "evidence": [
-        "Changed: packages/frame-kit/README.md, @cardanvil/frame-kit/layout"
+        "Changed: packages/frame-kit/README.md at 26d1b082f72132f39e3990c909b3b394206d3928"
       ]
     },
     "source:packages/frame-kit/src/cli/index.ts": {
@@ -196,27 +196,27 @@
       ]
     },
     "source:packages/frame-kit/src/layout/index.ts": {
-      "fingerprint": "8a4b63e479380baebe3a7d8e04994fefc71c6276a1fc4c75bef07064e934daec",
+      "fingerprint": "7e8ae166babb4929dc6688107710d5647e42fa98fa9a0a7f520e6f59ef4936ba",
       "snapshot": {
-        "packages/frame-kit/src/layout/index.ts": "10eb8e8867735760b759f73130c2c0f9d551f87cb6af884d5cfbd4ac8a93d29c"
+        "packages/frame-kit/src/layout/index.ts": "8ca39ac1eb3ae5d028f40ca95e87d057c18e7541a35e1fbcb4f358d937217120"
       },
-      "head": "fd29319871e1e98c3996b5d446aecbda586a816e",
+      "head": "26d1b082f72132f39e3990c909b3b394206d3928",
       "outcome": "no-change",
-      "reason": "Optional layout and text box fields with renderer helpers (manaSlot, typeLineDash, nicknameConfig.fitToName, fontStyle, flavorFontFamily); no skill covers layout or box fields, and psd-import's recipe and export are untouched.",
+      "reason": "Text box shadowColor, shadowStyle and textShadow with the richTextShadowFor helper are documented in the README and schema; the skills do not cover text box fields, and psd-import's recipe and export are untouched",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/index.ts at fd29319871e1e98c3996b5d446aecbda586a816e"
+        "Changed: packages/frame-kit/src/layout/index.ts at 26d1b082f72132f39e3990c909b3b394206d3928"
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "5b528d372b675c73d5dfdbb5eda1e58697cf5b9c3c63fd899ab21964e3df6078",
+      "fingerprint": "0c13ad821ecfe4132d10a1bea3c44dee96a5cffb5549842f55758d231007b051",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "a9183024b5eab873fe45d490d0f2ea9a07ca375cefbb2702df7e32346cb5f1a9"
+        "packages/frame-kit/src/manifest/contract.ts": "7b886fd47cb91295e0a66da27a2bbf8ce5f3fe9d7b4e470bf8ee3fdc3d6ae225"
       },
-      "head": "597225429a27a77b0fbdac2aae762b9a5dd10f27",
+      "head": "26d1b082f72132f39e3990c909b3b394206d3928",
       "outcome": "no-change",
-      "reason": "manaSymbols.font is documented in the README and schema; the skills do not cover layout fields",
+      "reason": "Text box shadowColor, shadowStyle and textShadow with the richTextShadowFor helper are documented in the README and schema; the skills do not cover text box fields, and psd-import's recipe and export are untouched",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at 597225429a27a77b0fbdac2aae762b9a5dd10f27"
+        "Changed: packages/frame-kit/src/manifest/contract.ts at 26d1b082f72132f39e3990c909b3b394206d3928"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
@@ -280,15 +280,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frame.ts": {
-      "fingerprint": "c16743da2f73f5d990270f06dd432e68cb03b1249dc259d98ceac483ebbd241c",
+      "fingerprint": "448ae2f755bf955d799eb13c3bb24075990da0abd70698b45a8d75fb2b04149a",
       "snapshot": {
-        "packages/frame-kit/src/schema/frame.ts": "7c584ce312df7d857ef5e3d8bcdab7285b4d12adbc40267409611c9444772369"
+        "packages/frame-kit/src/schema/frame.ts": "be9dfc91e466107ef0ac5241151b01ebf6c6ecfca319358cbeffa99008be4b6e"
       },
-      "head": "597225429a27a77b0fbdac2aae762b9a5dd10f27",
+      "head": "26d1b082f72132f39e3990c909b3b394206d3928",
       "outcome": "no-change",
-      "reason": "manaSymbols.font is documented in the README and schema; the skills do not cover layout fields",
+      "reason": "Text box shadowColor, shadowStyle and textShadow with the richTextShadowFor helper are documented in the README and schema; the skills do not cover text box fields, and psd-import's recipe and export are untouched",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts at 597225429a27a77b0fbdac2aae762b9a5dd10f27"
+        "Changed: packages/frame-kit/src/schema/frame.ts at 26d1b082f72132f39e3990c909b3b394206d3928"
       ]
     },
     "source:packages/frame-kit/src/schema/index.ts": {
@@ -433,6 +433,30 @@
       "reason": "manaSymbols.font is documented in the README and schema; the skills do not cover layout fields",
       "evidence": [
         "Changed: packages/frame-kit/src/schema/manaSymbolFont.test.ts at 597225429a27a77b0fbdac2aae762b9a5dd10f27"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/textStyle.test.ts": {
+      "fingerprint": "4d1cb92edadbc67a0fd37518ffa0d1d6423605d00705b83ee8a86e2b99decec3",
+      "snapshot": {
+        "packages/frame-kit/src/layout/textStyle.test.ts": "2f208104db864e36cd7b80a599141d70df693247e548930aa7937f48ac825526"
+      },
+      "head": "26d1b082f72132f39e3990c909b3b394206d3928",
+      "outcome": "no-change",
+      "reason": "Text box shadowColor, shadowStyle and textShadow with the richTextShadowFor helper are documented in the README and schema; the skills do not cover text box fields, and psd-import's recipe and export are untouched",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/textStyle.test.ts at 26d1b082f72132f39e3990c909b3b394206d3928"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/textStyle.ts": {
+      "fingerprint": "7924f7d4d6c35e09bf0537ed84085da4a013e283638564523285a3b83d486f9a",
+      "snapshot": {
+        "packages/frame-kit/src/layout/textStyle.ts": "246bc24c5f7bab290d9b1ce93a8aba807898beddf4ad105a8b83c374e81e87f7"
+      },
+      "head": "26d1b082f72132f39e3990c909b3b394206d3928",
+      "outcome": "no-change",
+      "reason": "Text box shadowColor, shadowStyle and textShadow with the richTextShadowFor helper are documented in the README and schema; the skills do not cover text box fields, and psd-import's recipe and export are untouched",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/textStyle.ts at 26d1b082f72132f39e3990c909b3b394206d3928"
       ]
     }
   }
