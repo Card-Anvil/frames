@@ -476,7 +476,9 @@ the layout paints whatever else it wants over it.
 - A text box's **`textShadow`** gives its words a drop shadow, in its
   **`shadowColor`**, on rules and keyword text as well as plain text, where
   `shadow` would shadow only the symbols. Its offsets are given at the box's
-  `fontSize` and shrink with the text.
+  `fontSize` and shrink with the text. **`shadowStyle: "block"`** joins the
+  shadow to the text, a pixel font's solid shadow, rather than dropping a copy
+  apart from it.
 - A text box's **`fontStyle`** sets the true name under a nickname upright
   (`normal`) rather than italic, as a pixel font with no italic wants.
 - **`fonts`** ship fonts for text boxes to name in `fontFamily`, or in

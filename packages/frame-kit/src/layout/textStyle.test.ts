@@ -31,6 +31,24 @@ describe("textShadowFor", () => {
     expect(shadow?.offsetX).toBeCloseTo(-2.9);
     expect(shadow?.offsetY).toBeCloseTo(7.5);
     expect(shadow?.blur).toBe(0);
+    expect(shadow?.style).toBe("drop");
+  });
+
+  it("takes the box's shadowStyle", () => {
+    expect(
+      textShadowFor({ ...text, shadow: true, shadowStyle: "block" })?.style,
+    ).toBe("block");
+  });
+
+  it("drops a blurred shadow whatever its style", () => {
+    expect(
+      textShadowFor({
+        ...text,
+        shadow: true,
+        shadowStyle: "block",
+        shadowBlur: 4,
+      })?.style,
+    ).toBe("drop");
   });
 
   it("blurs by the box's shadowBlur", () => {
@@ -88,7 +106,13 @@ describe("richTextShadowFor", () => {
         shadowOffsetY: 5,
         shadowColor: "#dd9454",
       }),
-    ).toEqual({ color: "#dd9454", offsetX: -5, offsetY: 5, blur: 0 });
+    ).toEqual({
+      color: "#dd9454",
+      offsetX: -5,
+      offsetY: 5,
+      blur: 0,
+      style: "drop",
+    });
   });
 
   it("gives way to an outline", () => {

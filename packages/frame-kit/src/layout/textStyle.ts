@@ -15,6 +15,9 @@ export interface TextShadow {
   offsetY: number;
   /** In canvas pixels; 0 is a hard edge. */
   blur: number;
+  /** `block` also draws the shadow at the offset's two sides, joining it to
+   * the text (see `shadowStyle`); `drop` is the one copy at the offset. */
+  style: "drop" | "block";
 }
 
 type StyledBox = Pick<
@@ -27,6 +30,7 @@ type StyledBox = Pick<
   | "shadowOffsetY"
   | "shadowBlur"
   | "shadowColor"
+  | "shadowStyle"
   | "textShadow"
 >;
 
@@ -65,10 +69,13 @@ function shadowOf(box: StyledBox): TextShadow | undefined {
   if (textOutlineFor(box)) {
     return undefined;
   }
+  const blur = box.shadowBlur ?? 0;
   return {
     color: box.shadowColor ?? TEXT_SHADOW_COLOR,
     offsetX: box.shadowOffsetX ?? -(box.fontSize * 0.029),
     offsetY: box.shadowOffsetY ?? box.fontSize * 0.075,
-    blur: box.shadowBlur ?? 0,
+    blur,
+    // A blurred shadow is only ever dropped.
+    style: blur > 0 ? "drop" : (box.shadowStyle ?? "drop"),
   };
 }

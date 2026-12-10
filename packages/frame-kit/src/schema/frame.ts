@@ -91,6 +91,15 @@ const TextBoxFieldsSchema = BoundsSchema.extend({
    */
   shadowColor: HexColorSchema.optional(),
   /**
+   * How the text shadow meets the text. `drop`, the default, is one copy at
+   * the offset. `block` draws it at the offset and at each of the offset's
+   * two sides as well, so the shadow joins the text along both edges with no
+   * notch at either end of a stroke: one pixel left and one down, it is a
+   * pixel font's solid shadow, as game text has it. Read wherever
+   * `shadowColor` is; it has no effect with `shadowBlur`.
+   */
+  shadowStyle: z.enum(["drop", "block"]).optional(),
+  /**
    * Whether the box's words get a drop shadow, on every kind of text box.
    *
    * On the boxes that set rich text (`rules`, `keyword`, and the text of
@@ -139,6 +148,7 @@ export const TextBoxOverrideSchema = z.object({
     shadowOffsetY: true,
     shadowBlur: true,
     shadowColor: true,
+    shadowStyle: true,
     textShadow: true,
     opacity: true,
   }),
