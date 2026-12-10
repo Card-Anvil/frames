@@ -29,7 +29,9 @@ import { FrameSchema } from "../schema/frame.js";
  *     frame ships, layer over layer, each layer in a color of its own;
  *   - `shadowColor`, `shadowStyle` and `textShadow` on text boxes, a text
  *     shadow in a color of the frame's choosing, dropped or joined to the text
- *     as a block, on rich text as well as plain.
+ *     as a block, on rich text as well as plain;
+ *   - and `letterSpacing` on the rules box now spaces its rules and flavor
+ *     text, which older apps set at the standard spacing.
  * - 1.15: added the optional `sectionColors` on a layout, rules choosing the
  *   color of the base frame, pinlines, text box, bars, crown, nickname banner
  *   and P/T plate, each under the same conditions as `overrides`.

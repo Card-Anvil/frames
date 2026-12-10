@@ -479,6 +479,9 @@ the layout paints whatever else it wants over it.
   `fontSize` and shrink with the text. **`shadowStyle: "block"`** joins the
   shadow to the text, a pixel font's solid shadow, rather than dropping a copy
   apart from it.
+- A text box's **`letterSpacing`** spaces the rules box's rules and flavor
+  text as well as plain text, given at the box's `fontSize` like the shadow's
+  offsets.
 - A text box's **`fontStyle`** sets the true name under a nickname upright
   (`normal`) rather than italic, as a pixel font with no italic wants.
 - **`fonts`** ship fonts for text boxes to name in `fontFamily`, or in
