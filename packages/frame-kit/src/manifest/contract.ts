@@ -26,7 +26,9 @@ import { FrameSchema } from "../schema/frame.js";
  *     nickname upright;
  *   - `flavorFontFamily` on text boxes, the font their flavor text is set in;
  *   - `font` on a layout's `manaSymbols`, mana symbols drawn in a font the
- *     frame ships, layer over layer, each layer in a color of its own.
+ *     frame ships, layer over layer, each layer in a color of its own;
+ *   - `shadowColor` and `textShadow` on text boxes, a text shadow in a color
+ *     of the frame's choosing, on rich text as well as plain.
  * - 1.15: added the optional `sectionColors` on a layout, rules choosing the
  *   color of the base frame, pinlines, text box, bars, crown, nickname banner
  *   and P/T plate, each under the same conditions as `overrides`.

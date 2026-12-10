@@ -130,6 +130,7 @@ export {
   type TextShadow,
   textOutlineFor,
   textShadowFor,
+  richTextShadowFor,
 } from "./textStyle.js";
 export {
   type Matrix,

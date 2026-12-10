@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 
 import {
   TEXT_SHADOW_COLOR,
+  richTextShadowFor,
   textOutlineFor,
   textShadowFor,
 } from "./textStyle.js";
@@ -49,11 +50,52 @@ describe("textShadowFor", () => {
     ).toMatchObject({ offsetX: 4, offsetY: 6 });
   });
 
+  it("is drawn in the box's shadowColor", () => {
+    expect(
+      textShadowFor({ ...text, shadow: true, shadowColor: "#dd9454" })?.color,
+    ).toBe("#dd9454");
+  });
+
+  it("is turned on by textShadow as by shadow", () => {
+    expect(textShadowFor({ ...text, textShadow: true })).toEqual(
+      textShadowFor({ ...text, shadow: true }),
+    );
+  });
+
   it("gives way to an outline", () => {
     expect(
       textShadowFor({
         ...text,
         shadow: true,
+        outlineColor: "black",
+        outlineWidth: 19,
+      }),
+    ).toBeUndefined();
+  });
+});
+
+describe("richTextShadowFor", () => {
+  it("ignores shadow, which on rich text is the symbols'", () => {
+    expect(richTextShadowFor({ ...text, shadow: true })).toBeUndefined();
+  });
+
+  it("shadows the words when the box asks with textShadow", () => {
+    expect(
+      richTextShadowFor({
+        ...text,
+        textShadow: true,
+        shadowOffsetX: -5,
+        shadowOffsetY: 5,
+        shadowColor: "#dd9454",
+      }),
+    ).toEqual({ color: "#dd9454", offsetX: -5, offsetY: 5, blur: 0 });
+  });
+
+  it("gives way to an outline", () => {
+    expect(
+      richTextShadowFor({
+        ...text,
+        textShadow: true,
         outlineColor: "black",
         outlineWidth: 19,
       }),

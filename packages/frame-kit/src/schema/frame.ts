@@ -84,6 +84,27 @@ const TextBoxFieldsSchema = BoundsSchema.extend({
   /** How far the drop-shadow is blurred, in px. Defaults to 0, a hard edge.
    * Plain-text boxes only, and only meaningful when `shadow` is true. */
   shadowBlur: z.number().nonnegative().optional(),
+  /**
+   * The color the box's text shadow is drawn in, a hex color. Defaults to a
+   * near-black. Read wherever words are shadowed, by `shadow` on a plain-text
+   * box or by `textShadow`; symbols keep their own shadow color.
+   */
+  shadowColor: HexColorSchema.optional(),
+  /**
+   * Whether the box's words get a drop shadow, on every kind of text box.
+   *
+   * On the boxes that set rich text (`rules`, `keyword`, and the text of
+   * saga chapters and planeswalker abilities) it is the only way to shadow
+   * the words, since `shadow` there means the symbols'. The shadow takes the
+   * same `shadowOffsetX`, `shadowOffsetY` and `shadowColor`, given at the
+   * box's `fontSize` and scaled with the text as it shrinks to fit.
+   *
+   * On a plain-text box it does what `shadow: true` does. A frame that
+   * shadows text in a color of its own can use it there too, so that a
+   * loader that knows neither field draws no shadow at all rather than one
+   * in the default color. An outline wins over it, as over `shadow`.
+   */
+  textShadow: z.boolean().optional(),
   /** Shaped-text mask: a full-canvas-sized PNG whose opaque pixels define the
    * region text in this box may occupy. Alpha is what matters (any pixel with
    * alpha > ~12% counts as inside), so color is irrelevant. Each wrapped line
@@ -117,6 +138,8 @@ export const TextBoxOverrideSchema = z.object({
     shadowOffsetX: true,
     shadowOffsetY: true,
     shadowBlur: true,
+    shadowColor: true,
+    textShadow: true,
     opacity: true,
   }),
 });
