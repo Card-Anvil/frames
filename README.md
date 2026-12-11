@@ -443,7 +443,9 @@ the layout paints whatever else it wants over it.
   its ends, drawn as they are either side of the name, and the art between them
   stretches to span it, so a banner whose middle is the same in every column
   hugs any name with no seam. The name shrinks to fit its box, which is how wide
-  the banner can grow:
+  the banner can grow. `x` still matters: apps older than contract 1.16 ignore
+  `fitToName` and draw the banner there, so set it where the banner sits on a
+  name of usual length:
 
   ```ts
   nicknameConfig: { x: 275, y: 416, fitToName: { left: 44, right: 44 } },
@@ -457,7 +459,8 @@ the layout paints whatever else it wants over it.
   each symbol is layers of text in that font, set over one another, each in a
   color of its own, so one disc glyph serves every color. A symbol keeps the
   room the app's takes, its layers centered on it; one not listed is drawn the
-  app's way:
+  app's way. `family` must be one of the frame's `fonts`, which `validate`
+  checks, as the app has no symbol fonts of its own:
 
   ```ts
   manaSymbols: {
@@ -482,8 +485,10 @@ the layout paints whatever else it wants over it.
   apart from it.
 - A mana cost box's **`shadowColor`**, **`shadowStyle`** and shadow offsets
   style its symbols' shadow, which is otherwise the app's dark drop shadow.
-  The offsets are canvas pixels at the symbol size the box's height gives, so
-  a symbol font's coin can cast its own edge:
+  **Unlike other boxes' offsets**, these are canvas pixels at the symbol size
+  the box's height gives, not units of the box's `fontSize`, so offsets copied
+  from the title box do not carry over. A symbol font's coin can so cast its
+  own edge:
 
   ```ts
   // 2 of 19 pixels to the em straight down, the em the box's 128 px height
@@ -494,7 +499,8 @@ the layout paints whatever else it wants over it.
   text as well as plain text, given at the box's `fontSize` like the shadow's
   offsets.
 - A text box's **`fontStyle`** sets the true name under a nickname upright
-  (`normal`) rather than italic, as a pixel font with no italic wants.
+  (`normal`) rather than italic, as a pixel font with no italic wants. Only
+  `nicknameTitle` reads it; every other box ignores it.
 - **`fonts`** ship fonts for text boxes to name in `fontFamily`, or in
   `flavorFontFamily` for a box's flavor text, which otherwise keeps the app's
   flavor font. A frame's fonts are its own: naming one the app also has, such as "Beleren", still draws the
