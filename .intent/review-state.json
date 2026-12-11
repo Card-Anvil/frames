@@ -3,7 +3,7 @@
   "baseline": "61211c6f8dfee95c87dc61a86c2479066ebb2648",
   "items": {
     "skill:packages/frame-kit/skills/psd-import/SKILL.md": {
-      "fingerprint": "34c4f9b56659a7eab03a93ee0113f1a7eb597960517146c3e91c976355b30bf1",
+      "fingerprint": "b13d28eb80986766400de602837100bb6bfa8542a0a2d4df156cfe3a929842f3",
       "snapshot": {
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
         "packages/frame-kit/skills/psd-import/SKILL.md": "0ecf7e63ce146500a4c564359e6e3186fde6d454335a4d8193b4fdf0073d296a",
@@ -16,17 +16,18 @@
         "packages/frame-kit/src/cli/psd/png.ts": "dac3540669f68979a4a6e5f9022e8e6177f2498b8d9e9577a49be4a8b2668522",
         "packages/frame-kit/src/cli/psd/recipe.test.ts": "a00c0a2b9431f33a5d22baeb384aea83e09450662d13959d56e060530f708bc3",
         "packages/frame-kit/src/cli/psd/recipe.ts": "4cd5cc35281efc58eda5f2ab500aafc32eb42588a270e77bac082a6e8e762add",
-        "packages/frame-kit/src/layout/frameLayers.ts": "89a8788debf93cd931a7e01f2a3474c951a9127955e8fb0ae55ad062a2744f82"
+        "packages/frame-kit/src/layout/frameLayers.ts": "4f3f4d8c015cb4f3b44ddf9678f743dfaff023cf9cb2e6c7ed568cf41effba1b"
       },
-      "head": "61211c6f8dfee95c87dc61a86c2479066ebb2648",
+      "head": "6111409809c11a07f9b15da787dff3fd84a62729",
       "outcome": "no-change",
-      "reason": "Release 0.10.0: library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
+      "reason": "frameLayers.ts now skips the no-pinlines halving when sectionColors decides base; the skill already sends authors to sectionColors for per-section colours and says nothing about the halving",
       "evidence": [
-        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 61211c6f8dfee95c87dc61a86c2479066ebb2648"
+        "Read: packages/frame-kit/skills/psd-import/SKILL.md (Templates that colour shapes in code)",
+        "Read: packages/frame-kit/skills/psd-import/references/recipe.md (rightHalf)"
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "08f89f7e9724889d599966922e7f68600bc59fdec035859001d5d52023c6636b",
+      "fingerprint": "9ed7a75afbf39000951ec1118727a35597d640383728ce463035aa9e1ac7af96",
       "snapshot": {
         "_artifacts/domain_map.yaml": "2075725799e1e1556f61a94d1a800f40ec771ac4221a25be65779663a96f536e",
         "_artifacts/skill_spec.md": "773b28697efb6e27141a28e051824c8c127373b741999efc05367cf42921b930",
@@ -42,13 +43,13 @@
         "packages/frame-kit/src/cli/psd/png.ts": "dac3540669f68979a4a6e5f9022e8e6177f2498b8d9e9577a49be4a8b2668522",
         "packages/frame-kit/src/cli/psd/recipe.test.ts": "a00c0a2b9431f33a5d22baeb384aea83e09450662d13959d56e060530f708bc3",
         "packages/frame-kit/src/cli/psd/recipe.ts": "4cd5cc35281efc58eda5f2ab500aafc32eb42588a270e77bac082a6e8e762add",
-        "packages/frame-kit/src/layout/frameLayers.ts": "89a8788debf93cd931a7e01f2a3474c951a9127955e8fb0ae55ad062a2744f82"
+        "packages/frame-kit/src/layout/frameLayers.ts": "4f3f4d8c015cb4f3b44ddf9678f743dfaff023cf9cb2e6c7ed568cf41effba1b"
       },
-      "head": "61211c6f8dfee95c87dc61a86c2479066ebb2648",
+      "head": "6111409809c11a07f9b15da787dff3fd84a62729",
       "outcome": "no-change",
-      "reason": "Release 0.10.0: library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
+      "reason": "No new task or maintainer decision: the change refines how an existing sectionColors base rule applies, already recorded under per-section colours",
       "evidence": [
-        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 61211c6f8dfee95c87dc61a86c2479066ebb2648"
+        "Read: _artifacts/skill_spec.md, _artifacts/domain_map.yaml"
       ]
     },
     "source:.prettierignore": {
@@ -64,13 +65,13 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "363c1436bfd98804d0cc06c2851262b02d0b2cba6ddfc24017d35f3534f7d3e9",
+      "fingerprint": "28e9035d08d7ae6fdf17a4a8497782e5fcb71098ee32dfc94ba7c6b3431aaab3",
       "snapshot": {
-        "README.md": "50bcde3eea6d6e6a9ced751cfb47467e2ad6e8aee61348128ba0e4bdfd4dcbb0"
+        "README.md": "2d689c24c44f9f4aefbf864727cfe49bc3913841e9271307f66dc628d3211b22"
       },
-      "head": "ed7a68cb5833a8ec59f069be3e982f46742da69a",
+      "head": "6111409809c11a07f9b15da787dff3fd84a62729",
       "outcome": "updated",
-      "reason": "Documents sectionColors for frame authors, with Etched's rule as the worked example",
+      "reason": "Says a sectionColors base rule stops the no-pinlines halving, with Retro's rule as the example",
       "evidence": [
         "Changed: README.md, 'Choosing which color each section takes'"
       ]
@@ -184,15 +185,15 @@
       ]
     },
     "source:packages/frame-kit/src/layout/frameLayers.test.ts": {
-      "fingerprint": "2fce1ec5930089a68d8bdb0afddfddd2d730e2d80bde3e62ba9dc379f7852b81",
+      "fingerprint": "21d10ca24c378eb4e6744c426ef69d5765d78467797cfb57d4d671868a4b2519",
       "snapshot": {
-        "packages/frame-kit/src/layout/frameLayers.test.ts": "61cc6bf9e557798c504821f7322535c01ae81195a6bcc2740d8536a45180f9d3"
+        "packages/frame-kit/src/layout/frameLayers.test.ts": "3b78e24b694c54e607ed031168d06d137c5788508ca3f23eee4ce80e52a4a814"
       },
-      "head": "e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32",
+      "head": "6111409809c11a07f9b15da787dff3fd84a62729",
       "outcome": "no-change",
-      "reason": "Adds the pinlines render condition and its studio wiring; no shipped skill describes text overrides",
+      "reason": "Tests for the sectionColors base rule stopping the no-pinlines halving, and hybrids still halving; no shipped skill describes it",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/frameLayers.test.ts at e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32"
+        "Changed: packages/frame-kit/src/layout/frameLayers.test.ts"
       ]
     },
     "source:packages/frame-kit/src/layout/index.ts": {
@@ -337,6 +338,18 @@
       "reason": "Implements the sectionColors layout option; the psd-import skill's guidance on it is updated in this change, and the option is documented on its schema and in the READMEs",
       "evidence": [
         "Changed: packages/frame-studio/src/lib/composite.ts at 4a9660548120ae17b33d2c220245cf2a8e804092"
+      ]
+    },
+    "source:packages/frame-retro/src/regular/config.ts": {
+      "fingerprint": "e22fa86929b7892be65844dd234a89d220e8c62853caac516726c6d4c2ec66cc",
+      "snapshot": {
+        "packages/frame-retro/src/regular/config.ts": "9b42a3373fa7ace2df0458797eee252b608343e0fc82cd92001e62cfbc5ccc10"
+      },
+      "head": "6111409809c11a07f9b15da787dff3fd84a62729",
+      "outcome": "no-change",
+      "reason": "Retro's own layout config gains a sectionColors base rule; frame data, not frame-kit guidance. The README now uses it as the example",
+      "evidence": [
+        "Changed: packages/frame-retro/src/regular/config.ts"
       ]
     }
   }
