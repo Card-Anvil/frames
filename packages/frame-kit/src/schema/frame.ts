@@ -51,8 +51,9 @@ const TextBoxFieldsSchema = BoundsSchema.extend({
   fontFamily: z.string().optional(),
   /**
    * Upright (`normal`) or `italic`, over the style the box's field is drawn
-   * in. Read by the true name under a nickname (`nicknameTitle`), which is
-   * otherwise italic; other fields keep their own style.
+   * in. Read only by the true name under a nickname (`nicknameTitle`), which
+   * is otherwise italic: every other box ignores it, and keeps its field's
+   * own style.
    */
   fontStyle: z.enum(["normal", "italic"]).optional(),
   /**
@@ -82,9 +83,11 @@ const TextBoxFieldsSchema = BoundsSchema.extend({
    * units, same convention as the default formula). Only meaningful when
    * `shadow` is true.
    *
-   * On a mana cost box they place its symbols' shadow, in canvas px at the
-   * symbol size the box's height gives, scaled with a symbol drawn at another
-   * size. Older apps than contract 1.16 ignore them there.
+   * **Unlike on other boxes**, on a mana cost box they place its symbols'
+   * shadow, and are canvas px at the symbol size the box's height gives,
+   * scaled with a symbol drawn at another size, not units of the box's
+   * `fontSize`. Offsets copied from a title box do not carry over. Older apps
+   * than contract 1.16 ignore them there.
    */
   shadowOffsetX: z.number().optional(),
   shadowOffsetY: z.number().optional(),
@@ -688,8 +691,10 @@ const NicknameRenderConfigSchema = z.object({
    * are, either side of the name, and the art between them is stretched to
    * span it: art whose middle is the same in every column, as a pixel-art
    * banner's is, stretches with no seam. The name shrinks to fit its box, so
-   * the box is how wide the banner can grow; `x` is not used, as the banner
-   * goes wherever the name is.
+   * the box is how wide the banner can grow. The banner goes wherever the
+   * name is, so `x` is only used by apps older than contract 1.16, which
+   * ignore this and draw the banner at `x` at its own width: set it where
+   * the banner sits on a name of usual length, not to a placeholder.
    */
   fitToName: NicknameFitSchema.optional(),
 });
