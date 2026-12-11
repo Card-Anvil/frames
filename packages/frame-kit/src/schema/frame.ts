@@ -77,9 +77,15 @@ const TextBoxFieldsSchema = BoundsSchema.extend({
    * always wins.
    */
   shadow: z.boolean().optional(),
-  /** Overrides the drop-shadow's default offset (in the box's own `fontSize`
+  /**
+   * Overrides the drop-shadow's default offset (in the box's own `fontSize`
    * units, same convention as the default formula). Only meaningful when
-   * `shadow` is true. */
+   * `shadow` is true.
+   *
+   * On a mana cost box they place its symbols' shadow, in canvas px at the
+   * symbol size the box's height gives, scaled with a symbol drawn at another
+   * size. Older apps than contract 1.16 ignore them there.
+   */
   shadowOffsetX: z.number().optional(),
   shadowOffsetY: z.number().optional(),
   /** How far the drop-shadow is blurred, in px. Defaults to 0, a hard edge.
@@ -88,7 +94,8 @@ const TextBoxFieldsSchema = BoundsSchema.extend({
   /**
    * The color the box's text shadow is drawn in, a hex color. Defaults to a
    * near-black. Read wherever words are shadowed, by `shadow` on a plain-text
-   * box or by `textShadow`; symbols keep their own shadow color.
+   * box or by `textShadow`, and by a mana cost box for its symbols' shadow;
+   * the symbols among a rich box's words take the words' shadow.
    */
   shadowColor: HexColorSchema.optional(),
   /**
@@ -105,9 +112,10 @@ const TextBoxFieldsSchema = BoundsSchema.extend({
    *
    * On the boxes that set rich text (`rules`, `keyword`, and the text of
    * saga chapters and planeswalker abilities) it is the only way to shadow
-   * the words, since `shadow` there means the symbols'. The shadow takes the
-   * same `shadowOffsetX`, `shadowOffsetY` and `shadowColor`, given at the
-   * box's `fontSize` and scaled with the text as it shrinks to fit.
+   * the words, since `shadow` there means the symbols'. The symbols set among
+   * the words take the same shadow, so a line is shadowed as one. The shadow
+   * takes the same `shadowOffsetX`, `shadowOffsetY` and `shadowColor`, given
+   * at the box's `fontSize` and scaled with the text as it shrinks to fit.
    *
    * On a plain-text box it does what `shadow: true` does. A frame that
    * shadows text in a color of its own can use it there too, so that a
@@ -593,7 +601,8 @@ export type ManaSymbolLayer = z.infer<typeof ManaSymbolLayerSchema>;
  *
  * A symbol keeps the room the app's own takes, so costs and rules text are
  * laid out as before: its layers are centered on that room, the widest layer
- * across it. The first layer takes the box's drop shadow or outline. A symbol
+ * across it. The first layer takes the box's drop shadow or outline, and
+ * among a rich box's words their `textShadow`. A symbol
  * not listed is drawn as the app draws it, in `manaSymbols`' colors, and so is
  * every symbol in a box the user has given symbols of their own.
  *

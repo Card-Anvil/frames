@@ -465,7 +465,6 @@ the layout paints whatever else it wants over it.
       symbols: {
         "{W}": [
           { text: "o", color: "#f4ecbe" }, // disc: takes the box's shadow
-          { text: "s", color: "#85381a" }, // the coin's edge
           { text: "w", color: "#16140c" }, // icon
         ],
       },
@@ -475,10 +474,21 @@ the layout paints whatever else it wants over it.
 
 - A text box's **`textShadow`** gives its words a drop shadow, in its
   **`shadowColor`**, on rules and keyword text as well as plain text, where
-  `shadow` would shadow only the symbols. Its offsets are given at the box's
+  `shadow` would shadow only the symbols; the symbols among the words take it
+  too. Its offsets are given at the box's
   `fontSize` and shrink with the text. **`shadowStyle: "block"`** joins the
   shadow to the text, a pixel font's solid shadow, rather than dropping a copy
   apart from it.
+- A mana cost box's **`shadowColor`**, **`shadowStyle`** and shadow offsets
+  style its symbols' shadow, which is otherwise the app's dark drop shadow.
+  The offsets are canvas pixels at the symbol size the box's height gives, so
+  a symbol font's coin can cast its own edge:
+
+  ```ts
+  // 2 of 19 pixels to the em straight down, the em the box's 128 px height
+  mana: { ...box, shadowColor: "#85381a", shadowOffsetX: 0, shadowOffsetY: (2 * 128) / 19 },
+  ```
+
 - A text box's **`letterSpacing`** spaces the rules box's rules and flavor
   text as well as plain text, given at the box's `fontSize` like the shadow's
   offsets.
