@@ -64,15 +64,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "e0865c533acedabe4cff0f7bbdab63533ee9b717a27cec5ed63b29d7412331d0",
+      "fingerprint": "bd7573af91abce30ef7e9c6fd036954e1413284da2657abe0ecdc6227cbfb07b",
       "snapshot": {
-        "README.md": "47bb87b4f352ad42988263272359f0e87c5617427fb184c719aff44bd927abfa"
+        "README.md": "cf3ba1f670ca8e8badefa5ae0b8e820da62ba90b07045cc3d807902768f976a4"
       },
-      "head": "3d0a96bd0c2de12007dc97ed11b4d44b57fb339f",
+      "head": "f0b69dfc4bae24b1974cad4eabc18316ab2552d6",
       "outcome": "no-change",
-      "reason": "A mana cost box's shadowColor, shadowStyle and offsets now style its symbols' shadow, and textShadow shadows the symbols among a rich box's words; documented in the README, schema and contract notes, and the skills do not cover text box fields or manaSymbols",
+      "reason": "manaSlot is now documented as drawn only beside a right-aligned cost, in the schema and README; the skills do not cover tinted images",
       "evidence": [
-        "Changed: README.md at 3d0a96bd0c2de12007dc97ed11b4d44b57fb339f"
+        "Changed: README.md at f0b69dfc4bae24b1974cad4eabc18316ab2552d6"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -412,15 +412,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/paint.ts": {
-      "fingerprint": "fd66d6d5fdb7fd9c1b1a7e8de5186ad4baf1740d49978c9c202f1ab2d006d1f8",
+      "fingerprint": "5f42ae805e32981d332ed460ef6a79d9e8590e72ab11fd145e2a12b55bbcab5a",
       "snapshot": {
-        "packages/frame-kit/src/schema/paint.ts": "d2e39b9e00af4ca33fd9997af8fe05aa60fd312e0fb3caba51b5ae4b5097ae24"
+        "packages/frame-kit/src/schema/paint.ts": "dec586d51363fd9bf714477f26d35459ee86e76811022703f053d972752fe3c0"
       },
-      "head": "fd29319871e1e98c3996b5d446aecbda586a816e",
+      "head": "f0b69dfc4bae24b1974cad4eabc18316ab2552d6",
       "outcome": "no-change",
-      "reason": "Optional layout and text box fields with renderer helpers (manaSlot, typeLineDash, nicknameConfig.fitToName, fontStyle, flavorFontFamily); no skill covers layout or box fields, and psd-import's recipe and export are untouched.",
+      "reason": "manaSlot is now documented as drawn only beside a right-aligned cost, in the schema and README; the skills do not cover tinted images",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/paint.ts at fd29319871e1e98c3996b5d446aecbda586a816e"
+        "Changed: packages/frame-kit/src/schema/paint.ts at f0b69dfc4bae24b1974cad4eabc18316ab2552d6"
       ]
     },
     "source:packages/frame-kit/src/schema/manaSymbolFont.test.ts": {
