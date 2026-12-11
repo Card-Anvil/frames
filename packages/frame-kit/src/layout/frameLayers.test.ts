@@ -286,6 +286,25 @@ describe("selectFrameLayers", () => {
     ]);
   });
 
+  // Retro: no pinlines mask, but its `sectionColors` keep gold cards gold.
+  it("keeps a two-colour card on gold when sectionColors decides the base", () => {
+    const layers = selectFrameLayers(frameDetailsFor({ colors: ["w", "u"] }), {
+      hasPinlineMask: false,
+      sectionColors: { base: "m" },
+    });
+    expect(layers.baseFrame).toEqual({ family: "base", color: "m" });
+    expect(layers.overlays?.some((o) => o.mask === "rightHalf")).not.toBe(true);
+  });
+
+  it("still halves a two-colour hybrid when sectionColors decides the base", () => {
+    const layers = selectFrameLayers(
+      frameDetailsFor({ colors: ["w", "u"], isHybrid: true }),
+      { hasPinlineMask: false, sectionColors: { base: "m" } },
+    );
+    expect(layers.baseFrame).toEqual({ family: "base", color: "w" });
+    expect(layers.overlays?.[0]?.mask).toBe("rightHalf");
+  });
+
   it("keeps three or more colours on gold when there is no pinlines mask", () => {
     const layers = selectFrameLayers(
       frameDetailsFor({ colors: ["w", "u", "b"] }),

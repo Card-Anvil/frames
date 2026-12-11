@@ -88,4 +88,9 @@ export const regularLayoutConfig: LayoutConfig = {
     land,
   },
   masks,
+  // Retro frames print a two-color card on plain gold. With no pinlines mask
+  // it would otherwise be halved into its two colors; hybrids still are.
+  sectionColors: [
+    { sections: ["base"], color: "m", when: { frameColor: "m" } },
+  ],
 };
