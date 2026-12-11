@@ -48,9 +48,7 @@
       "head": "6111409809c11a07f9b15da787dff3fd84a62729",
       "outcome": "no-change",
       "reason": "No new task or maintainer decision: the change refines how an existing sectionColors base rule applies, already recorded under per-section colours",
-      "evidence": [
-        "Read: _artifacts/skill_spec.md, _artifacts/domain_map.yaml"
-      ]
+      "evidence": ["Read: _artifacts/skill_spec.md, _artifacts/domain_map.yaml"]
     },
     "source:.prettierignore": {
       "fingerprint": "b4a010cdd34d00a38f6b5bed8c2649fbda1a8118561722100186fe6e75fd4819",
@@ -192,9 +190,7 @@
       "head": "6111409809c11a07f9b15da787dff3fd84a62729",
       "outcome": "no-change",
       "reason": "Tests for the sectionColors base rule stopping the no-pinlines halving, and hybrids still halving; no shipped skill describes it",
-      "evidence": [
-        "Changed: packages/frame-kit/src/layout/frameLayers.test.ts"
-      ]
+      "evidence": ["Changed: packages/frame-kit/src/layout/frameLayers.test.ts"]
     },
     "source:packages/frame-kit/src/layout/index.ts": {
       "fingerprint": "da915e2293cd700ca07b1479b1dcf555e5f951fa271d33651726a2524fe8c0a9",
@@ -348,9 +344,7 @@
       "head": "6111409809c11a07f9b15da787dff3fd84a62729",
       "outcome": "no-change",
       "reason": "Retro's own layout config gains a sectionColors base rule; frame data, not frame-kit guidance. The README now uses it as the example",
-      "evidence": [
-        "Changed: packages/frame-retro/src/regular/config.ts"
-      ]
+      "evidence": ["Changed: packages/frame-retro/src/regular/config.ts"]
     }
   }
 }
