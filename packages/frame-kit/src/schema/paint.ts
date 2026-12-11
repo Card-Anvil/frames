@@ -118,9 +118,10 @@ export const TintedImageSchema = z.object({
    * Placed beside the card's mana cost, where the layout's `mana` box aligns
    * it right (the default): the image's right edge goes to the cost's left
    * edge, so it moves left as the cost widens, and `x` only nudges it from
-   * there (usually 0 or less). Drawn only on a card with a mana cost, and the
-   * title stops short of it as it does of the cost. With the cost aligned any
-   * other way, `x` places it as usual.
+   * there (usually 0 or less). Drawn only on a card with a mana cost aligned
+   * right, and the title stops short of it as it does of the cost. With the
+   * cost aligned any other way it is not drawn, as `x`, a nudge from the
+   * cost's edge, would place it near the sheet's.
    */
   manaSlot: z.boolean().optional(),
   /** Moves with the boxes when the layout's `rulesSlide` moves them. */

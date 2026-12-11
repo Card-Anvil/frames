@@ -410,7 +410,8 @@ the layout paints whatever else it wants over it.
 - A tinted image marked **`manaSlot`** sits beside the mana cost: its right edge
   goes to the cost's left edge, and `x` nudges it from there. A divider between
   the title and the cost then moves left as the cost widens, the title stops
-  short of it, and a card with no mana cost draws none:
+  short of it, and a card with no mana cost, or with the `mana` box aligned
+  other than right, draws none:
 
   ```ts
   mana: { x: 262, y: 262, width: 1665, height: 88, fontSize: 40 }, // spans the title bar
