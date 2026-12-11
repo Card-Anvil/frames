@@ -21,6 +21,7 @@ import {
   startFrameServer,
 } from "./loadFrame.js";
 import { Reporter } from "./report.js";
+import { unshippedSymbolFonts } from "./symbolFonts.js";
 
 /** Namespace reserved for Card Anvil's own frames. */
 const RESERVED_ID_PREFIX = "com.cardanvil.";
@@ -154,6 +155,21 @@ async function loadOne(
         message: issue.message,
       });
     }
+    return undefined;
+  }
+
+  const unshipped = unshippedSymbolFonts(parsed.data);
+  for (const { path: at, family } of unshipped) {
+    reporter.error({
+      frame: slug,
+      file: relativePosix(root, discovered.entryFile),
+      path: at,
+      message:
+        `"${family}" is not one of the frame's fonts, so its symbol layers ` +
+        `would be set in another font. Add it to \`fonts\`, or fix the name.`,
+    });
+  }
+  if (unshipped.length > 0) {
     return undefined;
   }
 
