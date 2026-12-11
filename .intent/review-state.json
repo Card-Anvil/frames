@@ -64,15 +64,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "583ca5247af4721d47b02055432a6ccfb1a02b07f2cf8b0e799621d0e2f37a3a",
+      "fingerprint": "e0865c533acedabe4cff0f7bbdab63533ee9b717a27cec5ed63b29d7412331d0",
       "snapshot": {
-        "README.md": "1901438445b1519e3fb1f7c550687fd4a8e145164f57ef7aeb5cda69074fc282"
+        "README.md": "47bb87b4f352ad42988263272359f0e87c5617427fb184c719aff44bd927abfa"
       },
-      "head": "7c75e4f2d3a9b65cf802eabf3b46b6fe7631dcfb",
+      "head": "3d0a96bd0c2de12007dc97ed11b4d44b57fb339f",
       "outcome": "no-change",
-      "reason": "letterSpacing now also spaces the rules box's rules and flavor text; documented in the README, schema and contract notes, and the skills do not cover text box fields",
+      "reason": "A mana cost box's shadowColor, shadowStyle and offsets now style its symbols' shadow, and textShadow shadows the symbols among a rich box's words; documented in the README, schema and contract notes, and the skills do not cover text box fields or manaSymbols",
       "evidence": [
-        "Changed: README.md at 7c75e4f2d3a9b65cf802eabf3b46b6fe7631dcfb"
+        "Changed: README.md at 3d0a96bd0c2de12007dc97ed11b4d44b57fb339f"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -208,15 +208,15 @@
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "309db780529829c8a2e882e6856dfa5ab4b75e6e94c874dd8c62c5d3779249fc",
+      "fingerprint": "0602e844acb5ca4fe7e6ae8b78b8ec21b4ff016dbc45aab00d3b86daeb5e6972",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "ee412ee03ff40d52adcb15b5253b142bc3b90a8432bb7576548cc3206037a32e"
+        "packages/frame-kit/src/manifest/contract.ts": "30a4f72a5cdb4a436e077768ad12aab5d03a8c4fac8b4235fbec9402d3cd4a51"
       },
-      "head": "7c75e4f2d3a9b65cf802eabf3b46b6fe7631dcfb",
+      "head": "3d0a96bd0c2de12007dc97ed11b4d44b57fb339f",
       "outcome": "no-change",
-      "reason": "letterSpacing now also spaces the rules box's rules and flavor text; documented in the README, schema and contract notes, and the skills do not cover text box fields",
+      "reason": "A mana cost box's shadowColor, shadowStyle and offsets now style its symbols' shadow, and textShadow shadows the symbols among a rich box's words; documented in the README, schema and contract notes, and the skills do not cover text box fields or manaSymbols",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at 7c75e4f2d3a9b65cf802eabf3b46b6fe7631dcfb"
+        "Changed: packages/frame-kit/src/manifest/contract.ts at 3d0a96bd0c2de12007dc97ed11b4d44b57fb339f"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
@@ -280,15 +280,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frame.ts": {
-      "fingerprint": "877c6960e28db85ebd7c3b1464e4a7942ef1d4c0d294bb39375dbe590d41b3a4",
+      "fingerprint": "08261989ba7a59e3fd338bd86ae846872e5c3ec7e2874ac8dc04adb118d51042",
       "snapshot": {
-        "packages/frame-kit/src/schema/frame.ts": "7d03aa7d89c861244eb85c74eb3889e149993d48d3a30e761601f5c2f8b2e8c1"
+        "packages/frame-kit/src/schema/frame.ts": "283d2b2aa26635ebfbc203a93ef46fdebda76f6922a17948339b802bfa1a0409"
       },
-      "head": "7c75e4f2d3a9b65cf802eabf3b46b6fe7631dcfb",
+      "head": "3d0a96bd0c2de12007dc97ed11b4d44b57fb339f",
       "outcome": "no-change",
-      "reason": "letterSpacing now also spaces the rules box's rules and flavor text; documented in the README, schema and contract notes, and the skills do not cover text box fields",
+      "reason": "A mana cost box's shadowColor, shadowStyle and offsets now style its symbols' shadow, and textShadow shadows the symbols among a rich box's words; documented in the README, schema and contract notes, and the skills do not cover text box fields or manaSymbols",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts at 7c75e4f2d3a9b65cf802eabf3b46b6fe7631dcfb"
+        "Changed: packages/frame-kit/src/schema/frame.ts at 3d0a96bd0c2de12007dc97ed11b4d44b57fb339f"
       ]
     },
     "source:packages/frame-kit/src/schema/index.ts": {
