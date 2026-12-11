@@ -64,27 +64,27 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "363c1436bfd98804d0cc06c2851262b02d0b2cba6ddfc24017d35f3534f7d3e9",
+      "fingerprint": "6324912ce455f9c2f16c1ce6b224e1dcbd39a8c3f7b1657fadb616ffeb3de35c",
       "snapshot": {
-        "README.md": "50bcde3eea6d6e6a9ced751cfb47467e2ad6e8aee61348128ba0e4bdfd4dcbb0"
+        "README.md": "fcbb454b75b82c36f7a936999adc426c9e60fc9fb80f098fed7667fba758aa94"
       },
-      "head": "ed7a68cb5833a8ec59f069be3e982f46742da69a",
-      "outcome": "updated",
-      "reason": "Documents sectionColors for frame authors, with Etched's rule as the worked example",
+      "head": "6b3cb458f99459b22df641b89c0e941bd580e020",
+      "outcome": "no-change",
+      "reason": "validate now refuses a symbol font the frame does not ship, and the fontStyle, mana cost shadow offset and nicknameConfig.x docs are reworded in the schema and README; the skills do not cover text box fields, manaSymbols, nicknameConfig or the validate checks",
       "evidence": [
-        "Changed: README.md, 'Choosing which color each section takes'"
+        "Changed: README.md at 6b3cb458f99459b22df641b89c0e941bd580e020"
       ]
     },
     "source:packages/frame-kit/README.md": {
-      "fingerprint": "b7fd826fd56b06f4daed07f1b63833e286a80a23404075da19ade8548d1f08f3",
+      "fingerprint": "7790f0317acec31e96b1ba0e94c75cf65027b323bb27878bb3ecddf999e6cc01",
       "snapshot": {
-        "packages/frame-kit/README.md": "b88539d8a0815cb4098c2705b76bf31d2f0d7fb532e1b1b67042fe3e9897ed1d"
+        "packages/frame-kit/README.md": "764ca3370d637d941f4c69e4832c1aee8775e0501d18749060a661c6ce312db0"
       },
-      "head": "4a9660548120ae17b33d2c220245cf2a8e804092",
-      "outcome": "updated",
-      "reason": "Lists sectionColorsFor and singleSectionColor among the layout functions",
+      "head": "26d1b082f72132f39e3990c909b3b394206d3928",
+      "outcome": "no-change",
+      "reason": "Text box shadowColor, shadowStyle and textShadow with the richTextShadowFor helper are documented in the README and schema; the skills do not cover text box fields, and psd-import's recipe and export are untouched",
       "evidence": [
-        "Changed: packages/frame-kit/README.md, @cardanvil/frame-kit/layout"
+        "Changed: packages/frame-kit/README.md at 26d1b082f72132f39e3990c909b3b394206d3928"
       ]
     },
     "source:packages/frame-kit/src/cli/index.ts": {
@@ -196,27 +196,27 @@
       ]
     },
     "source:packages/frame-kit/src/layout/index.ts": {
-      "fingerprint": "da915e2293cd700ca07b1479b1dcf555e5f951fa271d33651726a2524fe8c0a9",
+      "fingerprint": "7e8ae166babb4929dc6688107710d5647e42fa98fa9a0a7f520e6f59ef4936ba",
       "snapshot": {
-        "packages/frame-kit/src/layout/index.ts": "0d0b53b9976f47c5e829437881103356290db9321c67afbd71b33ce2f55347ec"
+        "packages/frame-kit/src/layout/index.ts": "8ca39ac1eb3ae5d028f40ca95e87d057c18e7541a35e1fbcb4f358d937217120"
       },
-      "head": "4a9660548120ae17b33d2c220245cf2a8e804092",
+      "head": "26d1b082f72132f39e3990c909b3b394206d3928",
       "outcome": "no-change",
-      "reason": "Implements the sectionColors layout option; the psd-import skill's guidance on it is updated in this change, and the option is documented on its schema and in the READMEs",
+      "reason": "Text box shadowColor, shadowStyle and textShadow with the richTextShadowFor helper are documented in the README and schema; the skills do not cover text box fields, and psd-import's recipe and export are untouched",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/index.ts at 4a9660548120ae17b33d2c220245cf2a8e804092"
+        "Changed: packages/frame-kit/src/layout/index.ts at 26d1b082f72132f39e3990c909b3b394206d3928"
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "db7123d7a556e7333b01293afe8d2dc066a947e25c6398602a40a70d9209e234",
+      "fingerprint": "0602e844acb5ca4fe7e6ae8b78b8ec21b4ff016dbc45aab00d3b86daeb5e6972",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "0152bfa0b2eacfee5b779f0b63be7dbc572afb7da2809d2af7125bcdddfc9d86"
+        "packages/frame-kit/src/manifest/contract.ts": "30a4f72a5cdb4a436e077768ad12aab5d03a8c4fac8b4235fbec9402d3cd4a51"
       },
-      "head": "4a9660548120ae17b33d2c220245cf2a8e804092",
+      "head": "3d0a96bd0c2de12007dc97ed11b4d44b57fb339f",
       "outcome": "no-change",
-      "reason": "Implements the sectionColors layout option; the psd-import skill's guidance on it is updated in this change, and the option is documented on its schema and in the READMEs",
+      "reason": "A mana cost box's shadowColor, shadowStyle and offsets now style its symbols' shadow, and textShadow shadows the symbols among a rich box's words; documented in the README, schema and contract notes, and the skills do not cover text box fields or manaSymbols",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at 4a9660548120ae17b33d2c220245cf2a8e804092"
+        "Changed: packages/frame-kit/src/manifest/contract.ts at 3d0a96bd0c2de12007dc97ed11b4d44b57fb339f"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
@@ -280,15 +280,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frame.ts": {
-      "fingerprint": "6624790d27358439b0031711885d2d55b112794dbb348986b3afe5dcde1435af",
+      "fingerprint": "8bbad3aa763ade6803c6f678415ff2481e629e8ad42e85f8ef1e20f9d6871619",
       "snapshot": {
-        "packages/frame-kit/src/schema/frame.ts": "d21ac90cd05c171c1c804917ad423a6e78513c0958ae6f98927587ff39ddde9d"
+        "packages/frame-kit/src/schema/frame.ts": "203538c3b04ac5a35f5df9fa7d5c3e9b68ba10d3e8fad35549155c868affaab1"
       },
-      "head": "3e47a7378ce02f3af967553d7ce890238e7aaea4",
+      "head": "6b3cb458f99459b22df641b89c0e941bd580e020",
       "outcome": "no-change",
-      "reason": "Formatting only: prettier reflowed one line of the sectionColors field in LayoutConfigSchema; no guidance affected",
+      "reason": "validate now refuses a symbol font the frame does not ship, and the fontStyle, mana cost shadow offset and nicknameConfig.x docs are reworded in the schema and README; the skills do not cover text box fields, manaSymbols, nicknameConfig or the validate checks",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts at 3e47a7378ce02f3af967553d7ce890238e7aaea4"
+        "Changed: packages/frame-kit/src/schema/frame.ts at 6b3cb458f99459b22df641b89c0e941bd580e020"
       ]
     },
     "source:packages/frame-kit/src/schema/index.ts": {
@@ -337,6 +337,162 @@
       "reason": "Implements the sectionColors layout option; the psd-import skill's guidance on it is updated in this change, and the option is documented on its schema and in the READMEs",
       "evidence": [
         "Changed: packages/frame-studio/src/lib/composite.ts at 4a9660548120ae17b33d2c220245cf2a8e804092"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/manaSlot.test.ts": {
+      "fingerprint": "632f62f45dd50bd42367877e8e9097e067bf0756d819365773cdc2e3070b79fd",
+      "snapshot": {
+        "packages/frame-kit/src/layout/manaSlot.test.ts": "d2bd7c7cdfc76ab360621f12fa8ac7dd51c7b5426283c6592907c9c5ed6290a3"
+      },
+      "head": "fd29319871e1e98c3996b5d446aecbda586a816e",
+      "outcome": "no-change",
+      "reason": "Optional layout and text box fields with renderer helpers (manaSlot, typeLineDash, nicknameConfig.fitToName, fontStyle, flavorFontFamily); no skill covers layout or box fields, and psd-import's recipe and export are untouched.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/manaSlot.test.ts at fd29319871e1e98c3996b5d446aecbda586a816e"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/manaSlot.ts": {
+      "fingerprint": "64d595c56654ef51a3e0f6c336a3e02c89155cf69290350148485f05d94c304d",
+      "snapshot": {
+        "packages/frame-kit/src/layout/manaSlot.ts": "d8129e62f06b7449320e602cd54b968eabfae809c343df6c22e0b99dcd3ccf6d"
+      },
+      "head": "fd29319871e1e98c3996b5d446aecbda586a816e",
+      "outcome": "no-change",
+      "reason": "Optional layout and text box fields with renderer helpers (manaSlot, typeLineDash, nicknameConfig.fitToName, fontStyle, flavorFontFamily); no skill covers layout or box fields, and psd-import's recipe and export are untouched.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/manaSlot.ts at fd29319871e1e98c3996b5d446aecbda586a816e"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/nicknameFit.test.ts": {
+      "fingerprint": "535fcd9575009ab6d53bb5975950915ef780b0164f9620612b747a7958c8e173",
+      "snapshot": {
+        "packages/frame-kit/src/layout/nicknameFit.test.ts": "b6f3f710eb50e82da53c9ab77ac4aff9433a62c910168f100d5d99251d5051f3"
+      },
+      "head": "fd29319871e1e98c3996b5d446aecbda586a816e",
+      "outcome": "no-change",
+      "reason": "Optional layout and text box fields with renderer helpers (manaSlot, typeLineDash, nicknameConfig.fitToName, fontStyle, flavorFontFamily); no skill covers layout or box fields, and psd-import's recipe and export are untouched.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/nicknameFit.test.ts at fd29319871e1e98c3996b5d446aecbda586a816e"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/nicknameFit.ts": {
+      "fingerprint": "3db0f1c58aab15ed44c7deb8811fb876703665fbc8ddf9b62b5d36e9d20f40bd",
+      "snapshot": {
+        "packages/frame-kit/src/layout/nicknameFit.ts": "15dd4be86646905785199fe9be79c04c5511e379b3ba0e416f21cbcd4ad2fe78"
+      },
+      "head": "fd29319871e1e98c3996b5d446aecbda586a816e",
+      "outcome": "no-change",
+      "reason": "Optional layout and text box fields with renderer helpers (manaSlot, typeLineDash, nicknameConfig.fitToName, fontStyle, flavorFontFamily); no skill covers layout or box fields, and psd-import's recipe and export are untouched.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/nicknameFit.ts at fd29319871e1e98c3996b5d446aecbda586a816e"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/typeLineDash.test.ts": {
+      "fingerprint": "e1d500187e503fbfd19180e3f3e7c0623e8d0be002de92d951f2c77f9f452fea",
+      "snapshot": {
+        "packages/frame-kit/src/layout/typeLineDash.test.ts": "12f12f07fd1cb95070f991a76ff31865a8a8fa80485e5009dbb4fc941165365d"
+      },
+      "head": "fd29319871e1e98c3996b5d446aecbda586a816e",
+      "outcome": "no-change",
+      "reason": "Optional layout and text box fields with renderer helpers (manaSlot, typeLineDash, nicknameConfig.fitToName, fontStyle, flavorFontFamily); no skill covers layout or box fields, and psd-import's recipe and export are untouched.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/typeLineDash.test.ts at fd29319871e1e98c3996b5d446aecbda586a816e"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/typeLineDash.ts": {
+      "fingerprint": "e90371dd1afcc1ddb092c1b2604882d5b97ee2bf67ec8d3d66a9fc23b48c7bb3",
+      "snapshot": {
+        "packages/frame-kit/src/layout/typeLineDash.ts": "74950c217b0ef2140617c0640281ac57fe0ed16714e03528e7e3241d02fa59ae"
+      },
+      "head": "fd29319871e1e98c3996b5d446aecbda586a816e",
+      "outcome": "no-change",
+      "reason": "Optional layout and text box fields with renderer helpers (manaSlot, typeLineDash, nicknameConfig.fitToName, fontStyle, flavorFontFamily); no skill covers layout or box fields, and psd-import's recipe and export are untouched.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/typeLineDash.ts at fd29319871e1e98c3996b5d446aecbda586a816e"
+      ]
+    },
+    "source:packages/frame-kit/src/schema/paint.ts": {
+      "fingerprint": "5f42ae805e32981d332ed460ef6a79d9e8590e72ab11fd145e2a12b55bbcab5a",
+      "snapshot": {
+        "packages/frame-kit/src/schema/paint.ts": "dec586d51363fd9bf714477f26d35459ee86e76811022703f053d972752fe3c0"
+      },
+      "head": "f0b69dfc4bae24b1974cad4eabc18316ab2552d6",
+      "outcome": "no-change",
+      "reason": "manaSlot is now documented as drawn only beside a right-aligned cost, in the schema and README; the skills do not cover tinted images",
+      "evidence": [
+        "Changed: packages/frame-kit/src/schema/paint.ts at f0b69dfc4bae24b1974cad4eabc18316ab2552d6"
+      ]
+    },
+    "source:packages/frame-kit/src/schema/manaSymbolFont.test.ts": {
+      "fingerprint": "0931187aeb26f92cd4a8bae985f02ad1ef791dabd4b240215876171f2cba9f78",
+      "snapshot": {
+        "packages/frame-kit/src/schema/manaSymbolFont.test.ts": "a3c2fd021b9d34046826e58d855e0d66f17e2bac3c314edf6ac5add1a286fcb8"
+      },
+      "head": "597225429a27a77b0fbdac2aae762b9a5dd10f27",
+      "outcome": "no-change",
+      "reason": "manaSymbols.font is documented in the README and schema; the skills do not cover layout fields",
+      "evidence": [
+        "Changed: packages/frame-kit/src/schema/manaSymbolFont.test.ts at 597225429a27a77b0fbdac2aae762b9a5dd10f27"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/textStyle.test.ts": {
+      "fingerprint": "4d1cb92edadbc67a0fd37518ffa0d1d6423605d00705b83ee8a86e2b99decec3",
+      "snapshot": {
+        "packages/frame-kit/src/layout/textStyle.test.ts": "2f208104db864e36cd7b80a599141d70df693247e548930aa7937f48ac825526"
+      },
+      "head": "26d1b082f72132f39e3990c909b3b394206d3928",
+      "outcome": "no-change",
+      "reason": "Text box shadowColor, shadowStyle and textShadow with the richTextShadowFor helper are documented in the README and schema; the skills do not cover text box fields, and psd-import's recipe and export are untouched",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/textStyle.test.ts at 26d1b082f72132f39e3990c909b3b394206d3928"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/textStyle.ts": {
+      "fingerprint": "7924f7d4d6c35e09bf0537ed84085da4a013e283638564523285a3b83d486f9a",
+      "snapshot": {
+        "packages/frame-kit/src/layout/textStyle.ts": "246bc24c5f7bab290d9b1ce93a8aba807898beddf4ad105a8b83c374e81e87f7"
+      },
+      "head": "26d1b082f72132f39e3990c909b3b394206d3928",
+      "outcome": "no-change",
+      "reason": "Text box shadowColor, shadowStyle and textShadow with the richTextShadowFor helper are documented in the README and schema; the skills do not cover text box fields, and psd-import's recipe and export are untouched",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/textStyle.ts at 26d1b082f72132f39e3990c909b3b394206d3928"
+      ]
+    },
+    "source:packages/frame-kit/src/cli/api.ts": {
+      "fingerprint": "d4409170fdb912a40c5264929e1d852001b6f263a5008c6bd0a3022985237590",
+      "snapshot": {
+        "packages/frame-kit/src/cli/api.ts": "2ffbf268690594da6c6b825a373339235a4dec5da893df0824f403e2bb89980a"
+      },
+      "head": "6b3cb458f99459b22df641b89c0e941bd580e020",
+      "outcome": "no-change",
+      "reason": "validate now refuses a symbol font the frame does not ship, and the fontStyle, mana cost shadow offset and nicknameConfig.x docs are reworded in the schema and README; the skills do not cover text box fields, manaSymbols, nicknameConfig or the validate checks",
+      "evidence": [
+        "Changed: packages/frame-kit/src/cli/api.ts at 6b3cb458f99459b22df641b89c0e941bd580e020"
+      ]
+    },
+    "source:packages/frame-kit/src/cli/symbolFonts.test.ts": {
+      "fingerprint": "c7f5cd62229cc848f30fc1dcd421529a3175a8108a6aa02450ac744f44acce2a",
+      "snapshot": {
+        "packages/frame-kit/src/cli/symbolFonts.test.ts": "7f9a1571cf7128ed0afbecc41745df376b097a2be8987a28fba4fefde4ba7fe3"
+      },
+      "head": "6b3cb458f99459b22df641b89c0e941bd580e020",
+      "outcome": "no-change",
+      "reason": "validate now refuses a symbol font the frame does not ship, and the fontStyle, mana cost shadow offset and nicknameConfig.x docs are reworded in the schema and README; the skills do not cover text box fields, manaSymbols, nicknameConfig or the validate checks",
+      "evidence": [
+        "Changed: packages/frame-kit/src/cli/symbolFonts.test.ts at 6b3cb458f99459b22df641b89c0e941bd580e020"
+      ]
+    },
+    "source:packages/frame-kit/src/cli/symbolFonts.ts": {
+      "fingerprint": "0d37d97a7d90b524d90d39df03e6ecb72989513fc9f25697b34d9016786f1704",
+      "snapshot": {
+        "packages/frame-kit/src/cli/symbolFonts.ts": "7037232bec7f7d517fd16ccc690e4b6a1d4e0a386fe3de6071f7b59cfc6bb7ad"
+      },
+      "head": "6b3cb458f99459b22df641b89c0e941bd580e020",
+      "outcome": "no-change",
+      "reason": "validate now refuses a symbol font the frame does not ship, and the fontStyle, mana cost shadow offset and nicknameConfig.x docs are reworded in the schema and README; the skills do not cover text box fields, manaSymbols, nicknameConfig or the validate checks",
+      "evidence": [
+        "Changed: packages/frame-kit/src/cli/symbolFonts.ts at 6b3cb458f99459b22df641b89c0e941bd580e020"
       ]
     }
   }

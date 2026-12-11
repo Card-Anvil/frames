@@ -407,13 +407,103 @@ the layout paints whatever else it wants over it.
   With no symbol drawn in either slot, say when a setting turns them off, the
   two print as one `P/T` ending at `right`, in the `toughness` box's style.
 
+- A tinted image marked **`manaSlot`** sits beside the mana cost: its right edge
+  goes to the cost's left edge, and `x` nudges it from there. A divider between
+  the title and the cost then moves left as the cost widens, the title stops
+  short of it, and a card with no mana cost, or with the `mana` box aligned
+  other than right, draws none:
+
+  ```ts
+  mana: { x: 262, y: 262, width: 1665, height: 88, fontSize: 40 }, // spans the title bar
+  // …
+  tintedImages: [
+    { src: bar, x: -11, y: 240, color: "#9e4123", manaSlot: true },
+    { src: bevel, x: -22, y: 251, color: "#dc7f45", manaSlot: true },
+  ],
+  ```
+
+- **`typeLineDash`** draws images in place of the em dash between a type
+  line's types and subtypes, such as a divider the height of the type bar. An
+  image's `x` is from where the dash would start, a space past the types, and
+  its `y` from the top of the type box; the subtypes resume a space past the
+  images. A line with no dash, a rich-text line, a type box not aligned left,
+  and an older app all keep the dash:
+
+  ```ts
+  typeLineDash: {
+    images: [
+      { src: bevel, x: 0, y: -11, height: 143, color: "#dc7f45" },
+      { src: bar, x: 11, y: -22, height: 165, color: "#9e4123" },
+    ],
+  },
+  ```
+
+- **`nicknameConfig.fitToName`** fits the nickname banner to the card's true
+  name in the `nicknameTitle` box. The banner art's `left` and `right` px are
+  its ends, drawn as they are either side of the name, and the art between them
+  stretches to span it, so a banner whose middle is the same in every column
+  hugs any name with no seam. The name shrinks to fit its box, which is how wide
+  the banner can grow. `x` still matters: apps older than contract 1.16 ignore
+  `fitToName` and draw the banner there, so set it where the banner sits on a
+  name of usual length:
+
+  ```ts
+  nicknameConfig: { x: 275, y: 416, fitToName: { left: 44, right: 44 } },
+  ```
+
 - **`rulesSlide`** moves the boxes above the rules text down, in steps, when
   the text leaves room, and every gradient and tinted image marked `slides` with
   them, so short text shows more art.
 - **`manaSymbols`** draws the card's mana symbols hollow, or in colors of the
-  frame's own.
-- **`fonts`** ship fonts for text boxes to name in `fontFamily`. A frame's fonts
-  are its own: naming one the app also has, such as "Beleren", still draws the
+  frame's own. Its **`font`** draws them in a font the frame ships instead:
+  each symbol is layers of text in that font, set over one another, each in a
+  color of its own, so one disc glyph serves every color. A symbol keeps the
+  room the app's takes, its layers centered on it; one not listed is drawn the
+  app's way. `family` must be one of the frame's `fonts`, which `validate`
+  checks, as the app has no symbol fonts of its own:
+
+  ```ts
+  manaSymbols: {
+    font: {
+      family: "Stardew Valley Mana", // one of the frame's `fonts`
+      symbols: {
+        "{W}": [
+          { text: "o", color: "#f4ecbe" }, // disc: takes the box's shadow
+          { text: "w", color: "#16140c" }, // icon
+        ],
+      },
+    },
+  },
+  ```
+
+- A text box's **`textShadow`** gives its words a drop shadow, in its
+  **`shadowColor`**, on rules and keyword text as well as plain text, where
+  `shadow` would shadow only the symbols; the symbols among the words take it
+  too. Its offsets are given at the box's
+  `fontSize` and shrink with the text. **`shadowStyle: "block"`** joins the
+  shadow to the text, a pixel font's solid shadow, rather than dropping a copy
+  apart from it.
+- A mana cost box's **`shadowColor`**, **`shadowStyle`** and shadow offsets
+  style its symbols' shadow, which is otherwise the app's dark drop shadow.
+  **Unlike other boxes' offsets**, these are canvas pixels at the symbol size
+  the box's height gives, not units of the box's `fontSize`, so offsets copied
+  from the title box do not carry over. A symbol font's coin can so cast its
+  own edge:
+
+  ```ts
+  // 2 of 19 pixels to the em straight down, the em the box's 128 px height
+  mana: { ...box, shadowColor: "#85381a", shadowOffsetX: 0, shadowOffsetY: (2 * 128) / 19 },
+  ```
+
+- A text box's **`letterSpacing`** spaces the rules box's rules and flavor
+  text as well as plain text, given at the box's `fontSize` like the shadow's
+  offsets.
+- A text box's **`fontStyle`** sets the true name under a nickname upright
+  (`normal`) rather than italic, as a pixel font with no italic wants. Only
+  `nicknameTitle` reads it; every other box ignores it.
+- **`fonts`** ship fonts for text boxes to name in `fontFamily`, or in
+  `flavorFontFamily` for a box's flavor text, which otherwise keeps the app's
+  flavor font. A frame's fonts are its own: naming one the app also has, such as "Beleren", still draws the
   frame's file. Ship only fonts whose license allows redistribution.
 
 ## Extending another frame

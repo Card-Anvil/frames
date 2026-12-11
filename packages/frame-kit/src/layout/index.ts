@@ -97,12 +97,26 @@ export {
   resolveBaseFrame,
   resolveFrameAsset,
 } from "./resolveFrameAsset.js";
+export { type ManaSlotImage, manaSlotLeft, manaSlotX } from "./manaSlot.js";
+export {
+  type NicknameSpan,
+  alignedTextLeft,
+  nicknameBannerSpan,
+} from "./nicknameFit.js";
 export {
   type PowerToughnessRowPlacement,
   type PowerToughnessRowWidths,
   powerToughnessRow,
 } from "./powerToughnessRow.js";
 export { rulesSlideOffset, slideBoxes } from "./rulesSlide.js";
+export {
+  type TypeLineDashLayout,
+  type TypeLineDashMetrics,
+  type TypeLineParts,
+  layOutTypeLineDash,
+  splitTypeLine,
+  typeLineDashWidth,
+} from "./typeLineDash.js";
 export {
   type SettingValue,
   type TemplateSettingValues,
@@ -116,6 +130,7 @@ export {
   type TextShadow,
   textOutlineFor,
   textShadowFor,
+  richTextShadowFor,
 } from "./textStyle.js";
 export {
   type Matrix,

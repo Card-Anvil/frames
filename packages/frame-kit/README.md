@@ -297,7 +297,8 @@ How a frame is drawn for one card, as pure functions:
   `layoutTemplateSettings(settings, layout)` — a frame's settings the way Card
   Anvil stores them, and the values in effect for one layout.
 - `textOutlineFor(box)` / `textShadowFor(box)` — how a plain-text box is
-  outlined or shadowed.
+  outlined or shadowed; `richTextShadowFor(box)` the shadow under the words of
+  a rich-text box, which only `textShadow` turns on.
 - `getReadableTextColor` and friends — the contrast rule that decides whether
   a border color reads as light or dark.
 

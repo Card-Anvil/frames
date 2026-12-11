@@ -15,6 +15,25 @@ import { FrameSchema } from "../schema/frame.js";
  *   render with reduced fidelity.
  *
  * Version history:
+ * - 1.16: added, all optional:
+ *   - `manaSlot` on tinted images, placing one beside the mana cost so it
+ *     moves as the cost widens;
+ *   - `typeLineDash` on a layout, images drawn in place of the em dash
+ *     between a type line's types and subtypes;
+ *   - `fitToName` on a layout's `nicknameConfig`, stretching the nickname
+ *     banner to the card's true name;
+ *   - `fontStyle` on text boxes, which can set the true name under a
+ *     nickname upright;
+ *   - `flavorFontFamily` on text boxes, the font their flavor text is set in;
+ *   - `font` on a layout's `manaSymbols`, mana symbols drawn in a font the
+ *     frame ships, layer over layer, each layer in a color of its own;
+ *   - `shadowColor`, `shadowStyle` and `textShadow` on text boxes, a text
+ *     shadow in a color of the frame's choosing, dropped or joined to the text
+ *     as a block, on rich text as well as plain, where the symbols among the
+ *     words take it too; on a mana cost box, `shadowColor`, `shadowStyle`
+ *     and the shadow offsets now style its symbols' shadow;
+ *   - and `letterSpacing` on the rules box now spaces its rules and flavor
+ *     text, which older apps set at the standard spacing.
  * - 1.15: added the optional `sectionColors` on a layout, rules choosing the
  *   color of the base frame, pinlines, text box, bars, crown, nickname banner
  *   and P/T plate, each under the same conditions as `overrides`.
@@ -70,7 +89,7 @@ import { FrameSchema } from "../schema/frame.js";
  * - 1.2: added the optional `mask` asset URL on text boxes (shaped text).
  * - 1.1: added the optional `license` field on the manifest.
  */
-export const CONTRACT_VERSION = "1.15";
+export const CONTRACT_VERSION = "1.16";
 
 /** The only manifest kind any loader understands today. */
 export const DECLARATIVE_KIND = "declarative";

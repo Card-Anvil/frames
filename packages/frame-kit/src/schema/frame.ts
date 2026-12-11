@@ -14,6 +14,7 @@ import {
   HexColorSchema,
   SlidingBoxEnum,
   TintedImageSchema,
+  TypeLineDashSchema,
 } from "./paint.js";
 import { SectionColorsSchema } from "./sectionColors.js";
 
@@ -42,11 +43,25 @@ const TextBoxFieldsSchema = BoundsSchema.extend({
    * expressed at the box's own `fontSize` — each run scales it by its font
    * size so it reads as constant tracking. Non-zero spacing switches Konva
    * to per-character drawing with kerning off; the canvas measurement path
-   * mirrors that so measured widths match the render. */
+   * mirrors that so measured widths match the render. The rules box spaces
+   * its rules and flavor text by it too, since contract 1.16. */
   letterSpacing: z.number().optional(),
   /** Per-box font family override. When set, the renderer uses this instead
    * of the language-resolved default (e.g. title font). */
   fontFamily: z.string().optional(),
+  /**
+   * Upright (`normal`) or `italic`, over the style the box's field is drawn
+   * in. Read only by the true name under a nickname (`nicknameTitle`), which
+   * is otherwise italic: every other box ignores it, and keeps its field's
+   * own style.
+   */
+  fontStyle: z.enum(["normal", "italic"]).optional(),
+  /**
+   * The font the box's flavor text is set in. `fontFamily` sets the rest of
+   * its text, and flavor keeps the app's flavor font unless this names one.
+   * Read by the boxes that hold flavor text: `rules` and `keyword`.
+   */
+  flavorFontFamily: z.string().optional(),
   opacity: z.number().min(0).max(1).optional(),
   /**
    * Whether this box's content gets a drop-shadow.
@@ -63,14 +78,54 @@ const TextBoxFieldsSchema = BoundsSchema.extend({
    * always wins.
    */
   shadow: z.boolean().optional(),
-  /** Overrides the drop-shadow's default offset (in the box's own `fontSize`
+  /**
+   * Overrides the drop-shadow's default offset (in the box's own `fontSize`
    * units, same convention as the default formula). Only meaningful when
-   * `shadow` is true. */
+   * `shadow` is true.
+   *
+   * **Unlike on other boxes**, on a mana cost box they place its symbols'
+   * shadow, and are canvas px at the symbol size the box's height gives,
+   * scaled with a symbol drawn at another size, not units of the box's
+   * `fontSize`. Offsets copied from a title box do not carry over. Older apps
+   * than contract 1.16 ignore them there.
+   */
   shadowOffsetX: z.number().optional(),
   shadowOffsetY: z.number().optional(),
   /** How far the drop-shadow is blurred, in px. Defaults to 0, a hard edge.
    * Plain-text boxes only, and only meaningful when `shadow` is true. */
   shadowBlur: z.number().nonnegative().optional(),
+  /**
+   * The color the box's text shadow is drawn in, a hex color. Defaults to a
+   * near-black. Read wherever words are shadowed, by `shadow` on a plain-text
+   * box or by `textShadow`, and by a mana cost box for its symbols' shadow;
+   * the symbols among a rich box's words take the words' shadow.
+   */
+  shadowColor: HexColorSchema.optional(),
+  /**
+   * How the text shadow meets the text. `drop`, the default, is one copy at
+   * the offset. `block` draws it at the offset and at each of the offset's
+   * two sides as well, so the shadow joins the text along both edges with no
+   * notch at either end of a stroke: one pixel left and one down, it is a
+   * pixel font's solid shadow, as game text has it. Read wherever
+   * `shadowColor` is; it has no effect with `shadowBlur`.
+   */
+  shadowStyle: z.enum(["drop", "block"]).optional(),
+  /**
+   * Whether the box's words get a drop shadow, on every kind of text box.
+   *
+   * On the boxes that set rich text (`rules`, `keyword`, and the text of
+   * saga chapters and planeswalker abilities) it is the only way to shadow
+   * the words, since `shadow` there means the symbols'. The symbols set among
+   * the words take the same shadow, so a line is shadowed as one. The shadow
+   * takes the same `shadowOffsetX`, `shadowOffsetY` and `shadowColor`, given
+   * at the box's `fontSize` and scaled with the text as it shrinks to fit.
+   *
+   * On a plain-text box it does what `shadow: true` does. A frame that
+   * shadows text in a color of its own can use it there too, so that a
+   * loader that knows neither field draws no shadow at all rather than one
+   * in the default color. An outline wins over it, as over `shadow`.
+   */
+  textShadow: z.boolean().optional(),
   /** Shaped-text mask: a full-canvas-sized PNG whose opaque pixels define the
    * region text in this box may occupy. Alpha is what matters (any pixel with
    * alpha > ~12% counts as inside), so color is irrelevant. Each wrapped line
@@ -104,6 +159,9 @@ export const TextBoxOverrideSchema = z.object({
     shadowOffsetX: true,
     shadowOffsetY: true,
     shadowBlur: true,
+    shadowColor: true,
+    shadowStyle: true,
+    textShadow: true,
     opacity: true,
   }),
 });
@@ -526,6 +584,43 @@ export type PowerToughnessRow = z.infer<typeof PowerToughnessRowSchema>;
 /** The five colors and colorless, the keys of a mana symbol color map. */
 export const ManaColorEnum = z.enum(["W", "U", "B", "R", "G", "C"]);
 
+/** One layer of a symbol: its text in the symbol font, in one color. */
+export const ManaSymbolLayerSchema = z.object({
+  text: z.string().min(1),
+  color: HexColorSchema,
+});
+
+export type ManaSymbolLayer = z.infer<typeof ManaSymbolLayerSchema>;
+
+/**
+ * Mana symbols drawn in a font the frame ships, in place of the app's own.
+ *
+ * `family` names one of the frame's `fonts`. `symbols` gives, per symbol as
+ * it is written in a card's text (`{W}`, `{2}`, `{T}`), the layers it is
+ * drawn as: each layer's text set at the same place, one over another in
+ * order, each in its own color. A font whose glyphs are the parts of a symbol
+ * (a disc, an icon, a shadow) can so draw every symbol in colors the frame
+ * picks, without a glyph per color.
+ *
+ * A symbol keeps the room the app's own takes, so costs and rules text are
+ * laid out as before: its layers are centered on that room, the widest layer
+ * across it. The first layer takes the box's drop shadow or outline, and
+ * among a rich box's words their `textShadow`. A symbol
+ * not listed is drawn as the app draws it, in `manaSymbols`' colors, and so is
+ * every symbol in a box the user has given symbols of their own.
+ *
+ * An app older than contract 1.16 draws every symbol its own way.
+ */
+export const ManaSymbolFontSchema = z.object({
+  family: z.string().min(1),
+  symbols: z.record(
+    z.string().regex(/^\{[^{}]+\}$/, "a symbol as it is written, such as {W}"),
+    z.array(ManaSymbolLayerSchema).min(1).readonly(),
+  ),
+});
+
+export type ManaSymbolFont = z.infer<typeof ManaSymbolFontSchema>;
+
 /**
  * How the card's mana symbols are drawn, wherever they appear: the mana cost,
  * rules text, abilities, and the keyword and flipside boxes alike.
@@ -544,6 +639,8 @@ export const ManaSymbolStyleSchema = z.object({
    * `{X}` and the like.
    */
   glyphColors: z.partialRecord(ManaColorEnum, HexColorSchema).optional(),
+  /** Symbols drawn in a font the frame ships. See `ManaSymbolFontSchema`. */
+  font: ManaSymbolFontSchema.optional(),
 });
 
 export type ManaSymbolStyle = z.infer<typeof ManaSymbolStyleSchema>;
@@ -570,9 +667,36 @@ export const defaultCrownConfig: CrownRenderConfig = {
   y: 220,
 };
 
+/**
+ * A nickname banner fitted to the card's true name: see
+ * `NicknameRenderConfigSchema`'s `fitToName`.
+ */
+export const NicknameFitSchema = z.object({
+  /** The width of the banner art's left end, drawn as it is. */
+  left: z.number().int().nonnegative(),
+  /** The width of the banner art's right end, drawn as it is. */
+  right: z.number().int().nonnegative(),
+  /** Space between the name and each end, in px. Defaults to 0. */
+  padding: z.number().nonnegative().optional(),
+});
+
+export type NicknameFit = z.infer<typeof NicknameFitSchema>;
+
 const NicknameRenderConfigSchema = z.object({
   x: z.number(),
   y: z.number(),
+  /**
+   * Fits the banner to the card's true name, the `nicknameTitle` box's text,
+   * rather than drawing it at its own width. Its two ends are drawn as they
+   * are, either side of the name, and the art between them is stretched to
+   * span it: art whose middle is the same in every column, as a pixel-art
+   * banner's is, stretches with no seam. The name shrinks to fit its box, so
+   * the box is how wide the banner can grow. The banner goes wherever the
+   * name is, so `x` is only used by apps older than contract 1.16, which
+   * ignore this and draw the banner at `x` at its own width: set it where
+   * the banner sits on a name of usual length, not to a placeholder.
+   */
+  fitToName: NicknameFitSchema.optional(),
 });
 
 export type NicknameRenderConfig = z.infer<typeof NicknameRenderConfigSchema>;
@@ -659,6 +783,8 @@ export const LayoutConfigSchema = z.object({
   gradients: z.array(GradientSchema).readonly().optional(),
   /** Shapes painted in the card's colors. See `TintedImageSchema`. */
   tintedImages: z.array(TintedImageSchema).readonly().optional(),
+  /** Drawn in place of the type line's em dash. See `TypeLineDashSchema`. */
+  typeLineDash: TypeLineDashSchema.optional(),
   rulesSlide: RulesSlideSchema.optional(),
   powerToughnessRow: PowerToughnessRowSchema.optional(),
   manaSymbols: ManaSymbolStyleSchema.optional(),
