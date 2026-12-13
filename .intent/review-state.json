@@ -71,9 +71,7 @@
       "head": "3b2c1f68f4623bc1c39b5d07d097d455ecf08c6b",
       "outcome": "no-change",
       "reason": "Merge of trunk into this branch: the README keeps this branch's sectionColors base rule section and trunk's fonts section; each was reviewed on its own pull request, and the skills cover neither",
-      "evidence": [
-        "Changed: README.md, merge of origin/trunk"
-      ]
+      "evidence": ["Changed: README.md, merge of origin/trunk"]
     },
     "source:packages/frame-kit/README.md": {
       "fingerprint": "7790f0317acec31e96b1ba0e94c75cf65027b323bb27878bb3ecddf999e6cc01",
@@ -191,9 +189,7 @@
       "head": "6111409809c11a07f9b15da787dff3fd84a62729",
       "outcome": "no-change",
       "reason": "Tests for the sectionColors base rule stopping the no-pinlines halving, and hybrids still halving; no shipped skill describes it",
-      "evidence": [
-        "Changed: packages/frame-kit/src/layout/frameLayers.test.ts"
-      ]
+      "evidence": ["Changed: packages/frame-kit/src/layout/frameLayers.test.ts"]
     },
     "source:packages/frame-kit/src/layout/index.ts": {
       "fingerprint": "7e8ae166babb4929dc6688107710d5647e42fa98fa9a0a7f520e6f59ef4936ba",
@@ -347,9 +343,7 @@
       "head": "6111409809c11a07f9b15da787dff3fd84a62729",
       "outcome": "no-change",
       "reason": "Retro's own layout config gains a sectionColors base rule; frame data, not frame-kit guidance. The README now uses it as the example",
-      "evidence": [
-        "Changed: packages/frame-retro/src/regular/config.ts"
-      ]
+      "evidence": ["Changed: packages/frame-retro/src/regular/config.ts"]
     },
     "source:packages/frame-kit/src/layout/manaSlot.test.ts": {
       "fingerprint": "632f62f45dd50bd42367877e8e9097e067bf0756d819365773cdc2e3070b79fd",
