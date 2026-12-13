@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "baseline": "61211c6f8dfee95c87dc61a86c2479066ebb2648",
+  "baseline": "59ebf05118988a349344e9387585a463a67c6f2c",
   "items": {
     "skill:packages/frame-kit/skills/psd-import/SKILL.md": {
-      "fingerprint": "b13d28eb80986766400de602837100bb6bfa8542a0a2d4df156cfe3a929842f3",
+      "fingerprint": "3d6ba0b161474cd197a850dbb118c7f3302f89c8189121fa4aa0347fb5eb339c",
       "snapshot": {
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
-        "packages/frame-kit/skills/psd-import/SKILL.md": "0ecf7e63ce146500a4c564359e6e3186fde6d454335a4d8193b4fdf0073d296a",
+        "packages/frame-kit/skills/psd-import/SKILL.md": "fddf0caffbae36aaec3d9dae923c6f156c3328784c61ff56cd058870f8039281",
         "packages/frame-kit/skills/psd-import/references/recipe.md": "78a14e6c466212b5f735bd5bed00f901110f4033b6e3e27548c16f0f82413101",
         "packages/frame-kit/src/cli/psd/assets.test.ts": "e444ed1289a0c41a2f08ccdb9a60313be2e54c8c920755595bf976d2f049ae59",
         "packages/frame-kit/src/cli/psd/assets.ts": "193b4818c0ac968293430fed2b827e432f73a161e23823bf3820c8546531d28c",
@@ -18,22 +18,21 @@
         "packages/frame-kit/src/cli/psd/recipe.ts": "4cd5cc35281efc58eda5f2ab500aafc32eb42588a270e77bac082a6e8e762add",
         "packages/frame-kit/src/layout/frameLayers.ts": "4f3f4d8c015cb4f3b44ddf9678f743dfaff023cf9cb2e6c7ed568cf41effba1b"
       },
-      "head": "6111409809c11a07f9b15da787dff3fd84a62729",
+      "head": "59ebf05118988a349344e9387585a463a67c6f2c",
       "outcome": "no-change",
-      "reason": "frameLayers.ts now skips the no-pinlines halving when sectionColors decides base; the skill already sends authors to sectionColors for per-section colours and says nothing about the halving",
+      "reason": "Release 0.11.0: library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
       "evidence": [
-        "Read: packages/frame-kit/skills/psd-import/SKILL.md (Templates that colour shapes in code)",
-        "Read: packages/frame-kit/skills/psd-import/references/recipe.md (rightHalf)"
+        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 59ebf05118988a349344e9387585a463a67c6f2c"
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "9ed7a75afbf39000951ec1118727a35597d640383728ce463035aa9e1ac7af96",
+      "fingerprint": "f8bf4ecfa91e99d1a9ac1d9ce242f80b2a90154bb4281db8d673690033ec5dad",
       "snapshot": {
         "_artifacts/domain_map.yaml": "2075725799e1e1556f61a94d1a800f40ec771ac4221a25be65779663a96f536e",
         "_artifacts/skill_spec.md": "773b28697efb6e27141a28e051824c8c127373b741999efc05367cf42921b930",
         "_artifacts/skill_tree.yaml": "dd26f40cbdf6ea76e51bd01d29c277c2b61a8ffa1983388701a1f784f7cf5747",
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
-        "packages/frame-kit/skills/psd-import/SKILL.md": "0ecf7e63ce146500a4c564359e6e3186fde6d454335a4d8193b4fdf0073d296a",
+        "packages/frame-kit/skills/psd-import/SKILL.md": "fddf0caffbae36aaec3d9dae923c6f156c3328784c61ff56cd058870f8039281",
         "packages/frame-kit/skills/psd-import/references/recipe.md": "78a14e6c466212b5f735bd5bed00f901110f4033b6e3e27548c16f0f82413101",
         "packages/frame-kit/src/cli/psd/assets.test.ts": "e444ed1289a0c41a2f08ccdb9a60313be2e54c8c920755595bf976d2f049ae59",
         "packages/frame-kit/src/cli/psd/assets.ts": "193b4818c0ac968293430fed2b827e432f73a161e23823bf3820c8546531d28c",
@@ -45,10 +44,12 @@
         "packages/frame-kit/src/cli/psd/recipe.ts": "4cd5cc35281efc58eda5f2ab500aafc32eb42588a270e77bac082a6e8e762add",
         "packages/frame-kit/src/layout/frameLayers.ts": "4f3f4d8c015cb4f3b44ddf9678f743dfaff023cf9cb2e6c7ed568cf41effba1b"
       },
-      "head": "6111409809c11a07f9b15da787dff3fd84a62729",
+      "head": "59ebf05118988a349344e9387585a463a67c6f2c",
       "outcome": "no-change",
-      "reason": "No new task or maintainer decision: the change refines how an existing sectionColors base rule applies, already recorded under per-section colours",
-      "evidence": ["Read: _artifacts/skill_spec.md, _artifacts/domain_map.yaml"]
+      "reason": "Release 0.11.0: library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
+      "evidence": [
+        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 59ebf05118988a349344e9387585a463a67c6f2c"
+      ]
     },
     "source:.prettierignore": {
       "fingerprint": "b4a010cdd34d00a38f6b5bed8c2649fbda1a8118561722100186fe6e75fd4819",
@@ -70,7 +71,9 @@
       "head": "3b2c1f68f4623bc1c39b5d07d097d455ecf08c6b",
       "outcome": "no-change",
       "reason": "Merge of trunk into this branch: the README keeps this branch's sectionColors base rule section and trunk's fonts section; each was reviewed on its own pull request, and the skills cover neither",
-      "evidence": ["Changed: README.md, merge of origin/trunk"]
+      "evidence": [
+        "Changed: README.md, merge of origin/trunk"
+      ]
     },
     "source:packages/frame-kit/README.md": {
       "fingerprint": "7790f0317acec31e96b1ba0e94c75cf65027b323bb27878bb3ecddf999e6cc01",
@@ -188,7 +191,9 @@
       "head": "6111409809c11a07f9b15da787dff3fd84a62729",
       "outcome": "no-change",
       "reason": "Tests for the sectionColors base rule stopping the no-pinlines halving, and hybrids still halving; no shipped skill describes it",
-      "evidence": ["Changed: packages/frame-kit/src/layout/frameLayers.test.ts"]
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/frameLayers.test.ts"
+      ]
     },
     "source:packages/frame-kit/src/layout/index.ts": {
       "fingerprint": "7e8ae166babb4929dc6688107710d5647e42fa98fa9a0a7f520e6f59ef4936ba",
@@ -342,7 +347,9 @@
       "head": "6111409809c11a07f9b15da787dff3fd84a62729",
       "outcome": "no-change",
       "reason": "Retro's own layout config gains a sectionColors base rule; frame data, not frame-kit guidance. The README now uses it as the example",
-      "evidence": ["Changed: packages/frame-retro/src/regular/config.ts"]
+      "evidence": [
+        "Changed: packages/frame-retro/src/regular/config.ts"
+      ]
     },
     "source:packages/frame-kit/src/layout/manaSlot.test.ts": {
       "fingerprint": "632f62f45dd50bd42367877e8e9097e067bf0756d819365773cdc2e3070b79fd",
