@@ -50,13 +50,6 @@ const TextBoxFieldsSchema = BoundsSchema.extend({
    * of the language-resolved default (e.g. title font). */
   fontFamily: z.string().optional(),
   /**
-   * Upright (`normal`) or `italic`, over the style the box's field is drawn
-   * in. Read only by the true name under a nickname (`nicknameTitle`), which
-   * is otherwise italic: every other box ignores it, and keeps its field's
-   * own style.
-   */
-  fontStyle: z.enum(["normal", "italic"]).optional(),
-  /**
    * The font the box's flavor text is set in. `fontFamily` sets the rest of
    * its text, and flavor keeps the app's flavor font unless this names one.
    * Read by the boxes that hold flavor text: `rules` and `keyword`.
