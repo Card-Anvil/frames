@@ -64,15 +64,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "6324912ce455f9c2f16c1ce6b224e1dcbd39a8c3f7b1657fadb616ffeb3de35c",
+      "fingerprint": "e079ba18254302cbffecc6270fefc2ac9a127a8bb27679910e49c99fa913eb34",
       "snapshot": {
-        "README.md": "fcbb454b75b82c36f7a936999adc426c9e60fc9fb80f098fed7667fba758aa94"
+        "README.md": "1fde13fba73d605644fddbdb2d026dfa502ae5d3daf429c8f5945140ac1087ef"
       },
-      "head": "6b3cb458f99459b22df641b89c0e941bd580e020",
+      "head": "793edf6e08400a89c6c49932400feb9da3f8866d",
       "outcome": "no-change",
-      "reason": "validate now refuses a symbol font the frame does not ship, and the fontStyle, mana cost shadow offset and nicknameConfig.x docs are reworded in the schema and README; the skills do not cover text box fields, manaSymbols, nicknameConfig or the validate checks",
+      "reason": "fontStyle is dropped from text boxes and contract 1.16, and the README's fonts section says a font with no italic draws italic text upright; the skills do not cover text box fields or fonts",
       "evidence": [
-        "Changed: README.md at 6b3cb458f99459b22df641b89c0e941bd580e020"
+        "Changed: README.md at 793edf6e08400a89c6c49932400feb9da3f8866d"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -208,15 +208,15 @@
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "0602e844acb5ca4fe7e6ae8b78b8ec21b4ff016dbc45aab00d3b86daeb5e6972",
+      "fingerprint": "b2c9e22aa489906a96d9984ce617ad176bb34cafa840229c5e734d5c1c322346",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "30a4f72a5cdb4a436e077768ad12aab5d03a8c4fac8b4235fbec9402d3cd4a51"
+        "packages/frame-kit/src/manifest/contract.ts": "b79158057ca0f77201fb1f9b27d046f46d4c5f25c628b4c2274cbefaa1de491b"
       },
-      "head": "3d0a96bd0c2de12007dc97ed11b4d44b57fb339f",
+      "head": "793edf6e08400a89c6c49932400feb9da3f8866d",
       "outcome": "no-change",
-      "reason": "A mana cost box's shadowColor, shadowStyle and offsets now style its symbols' shadow, and textShadow shadows the symbols among a rich box's words; documented in the README, schema and contract notes, and the skills do not cover text box fields or manaSymbols",
+      "reason": "fontStyle is dropped from text boxes and contract 1.16, and the README's fonts section says a font with no italic draws italic text upright; the skills do not cover text box fields or fonts",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at 3d0a96bd0c2de12007dc97ed11b4d44b57fb339f"
+        "Changed: packages/frame-kit/src/manifest/contract.ts at 793edf6e08400a89c6c49932400feb9da3f8866d"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
@@ -280,15 +280,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frame.ts": {
-      "fingerprint": "8bbad3aa763ade6803c6f678415ff2481e629e8ad42e85f8ef1e20f9d6871619",
+      "fingerprint": "1ad8804591a8eae47d5b483d9b062914c852b0354ccc101c2ab65fba6924916d",
       "snapshot": {
-        "packages/frame-kit/src/schema/frame.ts": "203538c3b04ac5a35f5df9fa7d5c3e9b68ba10d3e8fad35549155c868affaab1"
+        "packages/frame-kit/src/schema/frame.ts": "0c700b9d0ddec266c790b1ba46a74d37a3e82353863732426db95eabac945022"
       },
-      "head": "6b3cb458f99459b22df641b89c0e941bd580e020",
+      "head": "793edf6e08400a89c6c49932400feb9da3f8866d",
       "outcome": "no-change",
-      "reason": "validate now refuses a symbol font the frame does not ship, and the fontStyle, mana cost shadow offset and nicknameConfig.x docs are reworded in the schema and README; the skills do not cover text box fields, manaSymbols, nicknameConfig or the validate checks",
+      "reason": "fontStyle is dropped from text boxes and contract 1.16, and the README's fonts section says a font with no italic draws italic text upright; the skills do not cover text box fields or fonts",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts at 6b3cb458f99459b22df641b89c0e941bd580e020"
+        "Changed: packages/frame-kit/src/schema/frame.ts at 793edf6e08400a89c6c49932400feb9da3f8866d"
       ]
     },
     "source:packages/frame-kit/src/schema/index.ts": {
