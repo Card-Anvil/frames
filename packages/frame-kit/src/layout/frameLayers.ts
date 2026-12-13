@@ -319,8 +319,9 @@ export interface SelectOptions {
   /**
    * The colours the layout's `sectionColors` decided for this card (see
    * `sectionColorsFor`). They recolour the base frame, pinlines, text box and
-   * bars of an ordinary frame. A two-colour hybrid's halves and a frame
-   * halved for want of a pinlines mask are drawn as usual.
+   * bars of an ordinary frame. A two-colour hybrid's halves are drawn as
+   * usual. A frame with no pinlines mask is halved for a two-colour card
+   * only when no rule decided its `base`.
    */
   readonly sectionColors?: ResolvedSectionColors;
 }
@@ -372,10 +373,13 @@ export function selectFrameLayers(
     details.identity.length > 0;
 
   // Without a pinlines mask the split pinline overlays can never draw, so a
-  // two-colour card would fall to the gold frame; halve the base instead.
+  // two-colour card would fall to the gold frame; halve the base instead —
+  // unless the layout's `sectionColors` decided the base, as Retro's does to
+  // keep its two-colour cards gold.
   if (
     family !== "land" &&
     !hasPinlineMask &&
+    sectionColors.base === undefined &&
     !details.isColorless &&
     (details.background === LAYERS.GOLD || usesArtifactFallback)
   ) {

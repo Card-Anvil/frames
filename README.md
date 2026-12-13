@@ -344,9 +344,16 @@ sectionColors: [
 
 Rules are read in order, and the first one whose `when` holds decides each
 section it names. A section no rule decides keeps its usual color. A two-color
-hybrid's halves, and a frame halved for want of a `pinlines` mask, keep theirs
-for the base, pinlines, text box and bars; the decorations follow the rules
-either way.
+hybrid's halves keep theirs for the base, pinlines, text box and bars; the
+decorations follow the rules either way.
+
+A layout with no `pinlines` mask cannot split a two-color card's pinlines, so
+it halves the base frame into the card's two colors instead. A rule that
+decides `base` stops that. Retro, whose two-color cards are printed on gold:
+
+```ts
+sectionColors: [{ sections: ["base"], color: "m", when: { frameColor: "m" } }],
+```
 
 ## Frames without frame art
 
