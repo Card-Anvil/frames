@@ -114,6 +114,16 @@ export const TintedImageSchema = z.object({
    * Without a row, `x` places it as usual.
    */
   ptSlot: z.enum(["power", "toughness"]).optional(),
+  /**
+   * Placed beside the card's mana cost, where the layout's `mana` box aligns
+   * it right (the default): the image's right edge goes to the cost's left
+   * edge, so it moves left as the cost widens, and `x` only nudges it from
+   * there (usually 0 or less). Drawn only on a card with a mana cost aligned
+   * right, and the title stops short of it as it does of the cost. With the
+   * cost aligned any other way it is not drawn, as `x`, a nudge from the
+   * cost's edge, would place it near the sheet's.
+   */
+  manaSlot: z.boolean().optional(),
   /** Moves with the boxes when the layout's `rulesSlide` moves them. */
   slides: z.boolean().optional(),
   /**
@@ -124,3 +134,38 @@ export const TintedImageSchema = z.object({
 });
 
 export type TintedImage = z.infer<typeof TintedImageSchema>;
+
+/**
+ * One image of a `TypeLineDash`, painted as a tinted image is. `x` is from
+ * where the dash would start, a space past the types; `y` is from the top of
+ * the type box the line is drawn in, so one set fits every type box of a
+ * layout, a second face's included.
+ */
+export const TypeLineDashImageSchema = TintedImageSchema.pick({
+  src: true,
+  x: true,
+  y: true,
+  width: true,
+  height: true,
+  color: true,
+});
+
+export type TypeLineDashImage = z.infer<typeof TypeLineDashImageSchema>;
+
+/**
+ * Images drawn in place of the em dash between a type line's types and its
+ * subtypes, such as a divider the height of the type bar. The subtypes
+ * resume a space past the right edge of the image reaching furthest right,
+ * and the line shrinks to fit beside the set symbol with them in it.
+ *
+ * Only for a left-aligned type box, and only on a line with words either
+ * side of its dash. A line written as rich text keeps its dash, as does a
+ * loader older than contract 1.16, so a frame can rely on the dash as its
+ * fallback.
+ */
+export const TypeLineDashSchema = z.object({
+  /** Drawn in order, the first underneath. */
+  images: z.array(TypeLineDashImageSchema).min(1).readonly(),
+});
+
+export type TypeLineDash = z.infer<typeof TypeLineDashSchema>;

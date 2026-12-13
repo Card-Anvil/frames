@@ -15,6 +15,9 @@ export interface TextShadow {
   offsetY: number;
   /** In canvas pixels; 0 is a hard edge. */
   blur: number;
+  /** `block` also draws the shadow at the offset's two sides, joining it to
+   * the text (see `shadowStyle`); `drop` is the one copy at the offset. */
+  style: "drop" | "block";
 }
 
 type StyledBox = Pick<
@@ -26,6 +29,9 @@ type StyledBox = Pick<
   | "shadowOffsetX"
   | "shadowOffsetY"
   | "shadowBlur"
+  | "shadowColor"
+  | "shadowStyle"
+  | "textShadow"
 >;
 
 /** A box's outline, when it sets both an `outlineColor` and an `outlineWidth`. */
@@ -45,13 +51,31 @@ export function textOutlineFor(box: StyledBox): TextOutline | undefined {
  * plain text only.
  */
 export function textShadowFor(box: StyledBox): TextShadow | undefined {
-  if (!box.shadow || textOutlineFor(box)) {
+  return box.shadow || box.textShadow ? shadowOf(box) : undefined;
+}
+
+/**
+ * The drop shadow the words of a rich-text box — rules, keyword, saga and
+ * planeswalker text — are drawn with: only when it asks for one with
+ * `textShadow`, since `shadow` on these boxes is the symbols', and never
+ * alongside an outline. The offsets are at the box's `fontSize`; scale them
+ * with the size a run is set at.
+ */
+export function richTextShadowFor(box: StyledBox): TextShadow | undefined {
+  return box.textShadow ? shadowOf(box) : undefined;
+}
+
+function shadowOf(box: StyledBox): TextShadow | undefined {
+  if (textOutlineFor(box)) {
     return undefined;
   }
+  const blur = box.shadowBlur ?? 0;
   return {
-    color: TEXT_SHADOW_COLOR,
+    color: box.shadowColor ?? TEXT_SHADOW_COLOR,
     offsetX: box.shadowOffsetX ?? -(box.fontSize * 0.029),
     offsetY: box.shadowOffsetY ?? box.fontSize * 0.075,
-    blur: box.shadowBlur ?? 0,
+    blur,
+    // A blurred shadow is only ever dropped.
+    style: blur > 0 ? "drop" : (box.shadowStyle ?? "drop"),
   };
 }
