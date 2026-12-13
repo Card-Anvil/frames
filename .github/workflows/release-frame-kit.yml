@@ -161,7 +161,9 @@ jobs:
       # Restamping changes SKILL.md, which is itself a change to review, so the
       # outcome is recorded here and committed with the bump; otherwise
       # check-skills would fail the release pull request. Prettier runs because
-      # --set-version rewrites the frontmatter in its own YAML style.
+      # --set-version rewrites the frontmatter in its own YAML style, and the
+      # review rewrites .intent/review-state.json in its own JSON style, which
+      # ci's format check refuses.
       - name: Stamp the skills with the version
         env:
           VERSION: ${{ steps.version.outputs.version }}
@@ -171,6 +173,7 @@ jobs:
           pnpm exec prettier --write packages/frame-kit/skills
           pnpm exec intent maintainer review --base HEAD \
             --unchanged "Release $VERSION: library_version stamped. The guidance was reviewed on each pull request that changed its sources."
+          pnpm exec prettier --write .intent/review-state.json
           pnpm exec intent maintainer check --base HEAD
 
       - name: Open the release pull request
