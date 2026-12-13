@@ -498,13 +498,13 @@ the layout paints whatever else it wants over it.
 - A text box's **`letterSpacing`** spaces the rules box's rules and flavor
   text as well as plain text, given at the box's `fontSize` like the shadow's
   offsets.
-- A text box's **`fontStyle`** sets the true name under a nickname upright
-  (`normal`) rather than italic, as a pixel font with no italic wants. Only
-  `nicknameTitle` reads it; every other box ignores it.
 - **`fonts`** ship fonts for text boxes to name in `fontFamily`, or in
   `flavorFontFamily` for a box's flavor text, which otherwise keeps the app's
   flavor font. A frame's fonts are its own: naming one the app also has, such as "Beleren", still draws the
-  frame's file. Ship only fonts whose license allows redistribution.
+  frame's file. A font that ships no italic face draws italic text (flavor
+  text, the true name under a nickname) upright in its own faces, rather than
+  in a slant the browser fakes. Ship only fonts whose license allows
+  redistribution.
 
 ## Extending another frame
 

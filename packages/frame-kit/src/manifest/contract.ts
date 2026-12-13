@@ -22,8 +22,6 @@ import { FrameSchema } from "../schema/frame.js";
  *     between a type line's types and subtypes;
  *   - `fitToName` on a layout's `nicknameConfig`, stretching the nickname
  *     banner to the card's true name;
- *   - `fontStyle` on text boxes, which can set the true name under a
- *     nickname upright;
  *   - `flavorFontFamily` on text boxes, the font their flavor text is set in;
  *   - `font` on a layout's `manaSymbols`, mana symbols drawn in a font the
  *     frame ships, layer over layer, each layer in a color of its own;
