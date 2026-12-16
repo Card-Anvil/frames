@@ -15,6 +15,12 @@ import { FrameSchema } from "../schema/frame.js";
  *   render with reduced fidelity.
  *
  * Version history:
+ * - 1.17: added the `<layout>_station` layouts, for a card with the Station
+ *   keyword, and the optional `stationConfig` on a layout, which insets its
+ *   threshold bands' text and sets each threshold in the room that leaves,
+ *   `markerGap` from its text, or in a badge from the optional
+ *   `frameAssets.station`, and can tint each band (`bandBacking`) and space
+ *   the sections further down than they are fitted (`spreadBottom`).
  * - 1.16: added, all optional:
  *   - `manaSlot` on tinted images, placing one beside the mana cost so it
  *     moves as the cost widens;
@@ -87,7 +93,7 @@ import { FrameSchema } from "../schema/frame.js";
  * - 1.2: added the optional `mask` asset URL on text boxes (shaped text).
  * - 1.1: added the optional `license` field on the manifest.
  */
-export const CONTRACT_VERSION = "1.16";
+export const CONTRACT_VERSION = "1.17";
 
 /** The only manifest kind any loader understands today. */
 export const DECLARATIVE_KIND = "declarative";

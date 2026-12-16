@@ -20,6 +20,7 @@ import {
   borderlessSourceMaterialSagaTransformLayoutConfig,
   borderlessSourceMaterialSectionedLayoutConfig,
 } from "./sectioned/config";
+import { borderlessSourceMaterialStationLayoutConfig } from "./station/config";
 import {
   borderlessSourceMaterialAftermathLayoutConfig,
   borderlessSourceMaterialBattleLayoutConfig,
@@ -113,6 +114,11 @@ export const borderlessSourceMaterialFrame = {
       ),
       case: withCollectorInfoDefaults(
         borderlessSourceMaterialSectionedLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      // A Spacecraft's or a Planet's rules, then a band for each threshold.
+      normal_station: withCollectorInfoDefaults(
+        borderlessSourceMaterialStationLayoutConfig,
         defaultCollectorInfoBounds,
       ),
       normal_planeswalker: withCollectorInfoDefaults(

@@ -53,6 +53,7 @@ describe("layoutSlots", () => {
       "powerToughnessRow",
       "sagaConfig",
       "sectionConfig",
+      "stationConfig",
     ]);
   });
 
