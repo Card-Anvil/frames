@@ -146,15 +146,15 @@
       ]
     },
     "source:.github/workflows/release-frame-kit.yml": {
-      "fingerprint": "d40ce605bd3338d3057a8572b08cc0a780c38dc7962dda3dc53ebdcfa1d72fbb",
+      "fingerprint": "cbbc4fd9a6170a76c4b5689a9c7f8b0e82104a066baee26219f747feca9936c2",
       "snapshot": {
-        ".github/workflows/release-frame-kit.yml": "5358843ab133f6ee82ebc50520bfc40d9ff2cee200bbc90076e3fe30ec08d682"
+        ".github/workflows/release-frame-kit.yml": "f1cabed434e7116826bbd5fc2b4f16330e0833025a7516d8d992f3418c767ae0"
       },
-      "head": "41074e8806975e1a7b484d220fd9b2b5e33c28f9",
+      "head": "2a198a160982b4c724480acc739419ad8c46f1f5",
       "outcome": "no-change",
-      "reason": "Stamped psd-import with 0.8.0, the release it shipped in, and taught the release workflow to stamp each new version; the guidance itself is unchanged",
+      "reason": "The release workflow now formats .intent/review-state.json after recording its review; no skill guidance describes the release workflow.",
       "evidence": [
-        "Changed: .github/workflows/release-frame-kit.yml at 41074e8806975e1a7b484d220fd9b2b5e33c28f9"
+        "Changed: .github/workflows/release-frame-kit.yml at 2a198a160982b4c724480acc739419ad8c46f1f5"
       ]
     },
     "source:packages/frame-kit/src/layout/boxOverrides.test.ts": {
