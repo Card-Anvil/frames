@@ -36,6 +36,7 @@ import {
   borderlessSagaTransformTextlessLayoutConfig,
   borderlessSagaTransformCreatureTextlessLayoutConfig,
 } from "./saga/transform/config";
+import { borderlessStationLayoutConfig } from "./station/config";
 import { borderlessTransformLayoutConfig } from "./transform/config";
 import { borderlessTransformTextlessLayoutConfig } from "./transform/config";
 
@@ -110,6 +111,11 @@ export const borderlessFrame = {
       ),
       case: withCollectorInfoDefaults(
         borderlessCaseLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      // A Spacecraft's or a Planet's rules, then a band for each threshold.
+      normal_station: withCollectorInfoDefaults(
+        borderlessStationLayoutConfig,
         defaultCollectorInfoBounds,
       ),
       normal_planeswalker: withCollectorInfoDefaults(

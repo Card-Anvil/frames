@@ -81,6 +81,51 @@ describe("Borderless frame", () => {
   });
 });
 
+describe("Borderless station layout", () => {
+  const { normal, normal_station: station } = borderlessFrame.config.layouts;
+
+  // The badges, plate and band tints are picked by the card's P/T color.
+  it("has a badge, a plate and a band tint for every P/T color it can pick", () => {
+    for (const color of ["w", "u", "b", "r", "g", "m", "a", "c"] as const) {
+      expect(station.frameAssets.station?.badge[color], color).toBeDefined();
+      expect(station.frameAssets.pt?.[color], color).toBeDefined();
+      expect(station.stationConfig?.bandBacking?.colors[color]).toBeDefined();
+    }
+  });
+
+  // The plate sits inside the last band, which wraps around the P/T box.
+  it("puts the P/T plate inside the text box's bottom-right corner", () => {
+    const { abilities, pt, ptImage } = station.boxes;
+    expect(abilities && pt && ptImage).toBeTruthy();
+    if (!abilities || !pt || !ptImage) {
+      return;
+    }
+    expect(ptImage).toEqual({ x: pt.x, y: pt.y });
+    expect(pt.y).toBeGreaterThan(abilities.y);
+    expect(pt.y + pt.height).toBeLessThan(abilities.y + abilities.height);
+    expect(pt.x).toBeLessThan(abilities.x + abilities.width);
+  });
+
+  // The column is the rules box's, run out toward the text box's borders as
+  // the printed cards set their text.
+  it("keeps the regular frame, its masks and the rules column", () => {
+    const { abilities } = station.boxes;
+    const { rules } = normal.boxes;
+    expect(abilities && rules).toBeTruthy();
+    if (!abilities || !rules) {
+      return;
+    }
+    expect(station.frameAssets.base).toBe(normal.frameAssets.base);
+    expect(station.masks).toBe(normal.masks);
+    expect(station.boxes.rules).toBeUndefined();
+    expect(abilities).toMatchObject({ x: rules.x, width: rules.width });
+    expect(abilities.y).toBeLessThanOrEqual(rules.y);
+    expect(abilities.y + abilities.height).toBeGreaterThanOrEqual(
+      rules.y + rules.height,
+    );
+  });
+});
+
 describe("frame.meta.json", () => {
   it("describes this package", () => {
     const meta = FrameMetaSchema.parse(frameMeta);
