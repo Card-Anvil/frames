@@ -127,6 +127,11 @@ export function placeAsset(
         kind: "dynamic",
         reason: "chapter badges are laid out from the card's chapter count",
       };
+    case "station":
+      return {
+        kind: "dynamic",
+        reason: "threshold badges are laid out from the card's thresholds",
+      };
     case "flipside":
       return {
         kind: "dynamic",
