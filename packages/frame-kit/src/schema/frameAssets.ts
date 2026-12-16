@@ -133,6 +133,15 @@ export const SagaAssetConfigSchema = z.object({
 });
 export type SagaAssetConfig = z.infer<typeof SagaAssetConfigSchema>;
 
+/**
+ * A station card's threshold badges, one per color: each threshold ("8+") is
+ * set in one, placed by the layout's `stationConfig`.
+ */
+export const StationAssetConfigSchema = z.object({
+  badge: ColorSetSchema,
+});
+export type StationAssetConfig = z.infer<typeof StationAssetConfigSchema>;
+
 /** The full frame-asset tree for a layout. */
 export const FrameAssetsSchema = z.object({
   base: BaseColorSetSchema,
@@ -155,6 +164,7 @@ export const FrameAssetsSchema = z.object({
   black: AssetUrlSchema.optional(),
   planeswalker: PlaneswalkerAssetConfigSchema.optional(),
   saga: SagaAssetConfigSchema.optional(),
+  station: StationAssetConfigSchema.optional(),
   /**
    * Drawn between the sections of a column — a Case's steps, a Class's
    * levels — the way a Saga's divider is drawn between its chapters: across

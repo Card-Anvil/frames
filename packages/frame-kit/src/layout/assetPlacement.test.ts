@@ -90,7 +90,7 @@ describe("placeAsset", () => {
 
   // These are laid out from measurements a static preview does not have.
   it("reports dynamically placed families rather than guessing", () => {
-    for (const family of ["planeswalker", "saga", "flipside"]) {
+    for (const family of ["planeswalker", "saga", "station", "flipside"]) {
       const placement = placeAsset(`${family}.plus`);
       expect(placement.kind).toBe("dynamic");
       expect(placement.kind === "dynamic" && placement.reason).toBeTruthy();

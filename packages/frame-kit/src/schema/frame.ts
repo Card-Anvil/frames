@@ -530,9 +530,41 @@ export const StationRenderConfigSchema = z.object({
   staticTextPaddingX: z.number(),
   /**
    * Space between a threshold and its band's text, in px. Defaults to 0.3 of
-   * the text's size, as between a loyalty cost and its ability.
+   * the text's size, as between a loyalty cost and its ability. Not used
+   * with `frameAssets.station`, whose badges hold the thresholds.
    */
   markerGap: z.number().optional(),
+  /**
+   * With `frameAssets.station`, how far right of the abilities box's left
+   * edge each threshold's badge is centered, in px, and its threshold in it.
+   * A badge is centered on its band's text, and drawn at its own size.
+   * Defaults to 0: on the edge.
+   */
+  badgeOffsetX: z.number().optional(),
+  /**
+   * How far down the sheet the rules and bands are spread, in px, once their
+   * text is fitted to the abilities box: lower than the box's bottom, the
+   * room between is shared out around every section, so the text keeps the
+   * size and wrapping the box gives it but is spaced as if the box ran on.
+   * For a frame whose printed text is set a little narrower than Card
+   * Anvil's: spaced to the box's border, as printed, without growing so wide
+   * that a line wraps around the P/T box that would not on the card.
+   */
+  spreadBottom: z.number().optional(),
+  /**
+   * A tint painted behind each threshold's band, over the frame and under the
+   * text, cut to the layout's `rules` mask (without one, to the abilities
+   * box). A band reaches halfway to the section above it and below it, and
+   * the last one as far down as the mask does, or to the box's bottom. The tint is the color of the card's P/T box,
+   * from `colors`; each band is painted at the next of `opacity`, the last
+   * one held for any band past them, so later thresholds can show stronger.
+   */
+  bandBacking: z
+    .object({
+      colors: z.partialRecord(FrameColorEnum, z.string()),
+      opacity: z.array(z.number().min(0).max(1)).min(1),
+    })
+    .optional(),
 });
 
 export type StationRenderConfig = z.infer<typeof StationRenderConfigSchema>;
