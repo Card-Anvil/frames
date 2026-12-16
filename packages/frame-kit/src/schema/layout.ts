@@ -42,11 +42,17 @@ export type ScryfallLayoutName = (typeof SCRYFALL_LAYOUTS)[number];
  * planeswalker is `normal` to Scryfall, yet needs its own box geometry. Crossed
  * with every Scryfall layout to form `<layout>_<special>`.
  *
+ * `station` is a card with the Station keyword — a Spacecraft or a Planet —
+ * whose rules print as a block of text above a band for each charge counter
+ * threshold. Scryfall files these under `normal`, but only a frame with a
+ * `<layout>_station` layout draws one: a regular layout would set its
+ * thresholds as plain rules text.
+ *
  * `case` is here for compatibility only. Scryfall files a Case under a `case`
  * layout of its own (see `additionalLayouts`), and Card Anvil keys every Case
  * card there, so a `<layout>_case` key is never looked up.
  */
-export const specialLayouts = ["planeswalker", "case"] as const;
+export const specialLayouts = ["planeswalker", "case", "station"] as const;
 
 const customLayouts = SCRYFALL_LAYOUTS.flatMap((layout) =>
   specialLayouts.map((special) => `${layout}_${special}` as const),

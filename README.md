@@ -138,8 +138,8 @@ back to `c` when absent.
 ## Layouts
 
 `config.layouts` is keyed by layout name: every Scryfall layout, plus a
-`<layout>_planeswalker` / `<layout>_case` cross-product for shapes Scryfall does
-not distinguish but frames must, plus `saga_creature`, `saga_transform`,
+`<layout>_planeswalker` / `<layout>_case` / `<layout>_station` cross-product for
+shapes Scryfall does not distinguish but frames must, plus `saga_creature`, `saga_transform`,
 `saga_transform_creature`, `omen`, `prepare` and `aftermath`. A frame only
 declares the layouts it supports; unsupported ones show as disabled in the app.
 
@@ -149,6 +149,24 @@ and `insetRules` boxes and narrows `rules` to the column left over — the inset
 on the left for an Adventure or an Omen, on the right for a Prepare card.
 Scryfall files Omens under `adventure`; Card Anvil tells them apart by the
 inset's type line, so a frame can give each its own art.
+
+### Station cards
+
+A card with the Station keyword — a Spacecraft or a Planet — prints its rules
+as a block of text, then a band for each charge counter threshold, each set off
+by its threshold (`8+`). Scryfall files these under `normal`; Card Anvil keys
+them `normal_station`, and only a frame with that layout supports one — a
+regular layout would set its thresholds as plain rules text.
+
+A `normal_station` layout gives an `abilities` box, which the rules and bands
+share as a column of sections. `stationConfig.textPaddingX` is how far a band's
+text is inset from the box's left edge, its threshold set right-aligned in the
+room that leaves; a threshold wider than that room hangs past the edge, so a
+small inset sets it across the column's edge. `markerGap` is the space between
+a threshold and its text, and `staticTextPaddingX` insets the rules above the
+first band.
+The last band's text wraps around the `pt` box, so a Spacecraft's power and
+toughness stay clear; a Planet has none, and its text runs the full width.
 
 ### Cards read turned
 
