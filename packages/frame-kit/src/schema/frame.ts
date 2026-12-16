@@ -511,6 +511,42 @@ export const SectionRenderConfigSchema = z.object({
 export type SectionRenderConfig = z.infer<typeof SectionRenderConfigSchema>;
 
 /**
+ * Configuration for a station card's column: its rules, then a band for each
+ * charge counter threshold ("8+ | Flying"). Frame templates provide this via
+ * LayoutConfig.stationConfig.
+ */
+export const StationRenderConfigSchema = z.object({
+  /**
+   * How far a threshold's text starts in from the abilities box's left edge,
+   * in px. Its threshold ("8+") is set right-aligned in the space this leaves,
+   * and one wider than that space hangs past the box's left edge: an inset
+   * about half a threshold's width sets the thresholds across that edge.
+   */
+  textPaddingX: z.number(),
+  /**
+   * How far the rules above the first threshold start in from the abilities
+   * box's left edge, in px. They have no threshold to make room for.
+   */
+  staticTextPaddingX: z.number(),
+  /**
+   * Space between a threshold and its band's text, in px. Defaults to 0.3 of
+   * the text's size, as between a loyalty cost and its ability.
+   */
+  markerGap: z.number().optional(),
+});
+
+export type StationRenderConfig = z.infer<typeof StationRenderConfigSchema>;
+
+/**
+ * Default station render config values, used when a frame template does not
+ * provide its own.
+ */
+export const defaultStationConfig: StationRenderConfig = {
+  textPaddingX: 300,
+  staticTextPaddingX: 0,
+};
+
+/**
  * Where one of a layout's fixed dividers goes: the frame's `sectionDivider`,
  * drawn `length` long from (`x`, `y`) — rightwards for a horizontal one,
  * downwards for a vertical one, turned a quarter. `x`, `y` is on the line's
@@ -765,6 +801,7 @@ export const LayoutConfigSchema = z.object({
   planeswalkerConfig: PlaneswalkerRenderConfigSchema.optional(),
   sagaConfig: SagaRenderConfigSchema.optional(),
   sectionConfig: SectionRenderConfigSchema.optional(),
+  stationConfig: StationRenderConfigSchema.optional(),
   /**
    * Dividers that stay put whatever the card says — an inset spell's rules
    * set off from its name and type line, and the inset from the card's own
