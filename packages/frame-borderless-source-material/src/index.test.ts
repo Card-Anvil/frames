@@ -6,6 +6,7 @@ import {
   FrameSchema,
   type LayoutConfig,
   type Rotation,
+  omit,
 } from "@cardanvil/frame-kit";
 import {
   resolveBoxOverrides,
@@ -476,6 +477,34 @@ describe("Borderless Source Material planeswalker layouts", () => {
       expect(config.backBoxes?.rules).toBe(layouts.normal.boxes.rules);
     }
     expect(transform.boxes.flipsidePt).toBeDefined();
+  });
+});
+
+describe("Borderless Source Material station layout", () => {
+  const { normal, normal_station: station } =
+    borderlessSourceMaterialFrame.config.layouts;
+
+  // The rules and the threshold bands share the regular rules column, and a
+  // Spacecraft's power and toughness stay where a creature's are.
+  it("puts the column where the regular rules are", () => {
+    expect(station.boxes.rules).toBeUndefined();
+    const { rules } = normal.boxes;
+    expect(rules).toBeDefined();
+    if (rules) {
+      expect(station.boxes.abilities).toEqual(omit(rules, ["verticalAlign"]));
+    }
+    expect(station.boxes.pt).toBe(normal.boxes.pt);
+    expect(station.boxes.type).toBe(normal.boxes.type);
+  });
+
+  it("gives the bands a threshold column and the rules none", () => {
+    expect(station.stationConfig?.textPaddingX).toBeGreaterThan(0);
+    expect(station.stationConfig?.staticTextPaddingX).toBe(0);
+  });
+
+  it("gives the station layout the regular layout's art", () => {
+    expect(station.frameAssets).toBe(normal.frameAssets);
+    expect(station.masks).toBe(normal.masks);
   });
 });
 
