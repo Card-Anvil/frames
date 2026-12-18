@@ -477,22 +477,28 @@ the layout paints whatever else it wants over it.
   draw this dot at the start of the type line on any face that has a color
   indicator and no mana cost, such as the back of a transforming card. They
   draw it whether or not a layout sets this field. The dot has one wedge per
-  color, in printed order. With nothing set, it is drawn as Proxyshop's M15
-  template draws it: 0.93 of the type box's `fontSize` across, at the box's
-  left edge and centered on the box from top to bottom, in a black ring a
-  twentieth of its width, sunk in a bevel lit from the lower left. The type
-  line starts 0.3 of the dot's width past it. A type box with an outline
-  (`outlineColor` and `outlineWidth`) outlines the dot the same way and drops
-  the ring and the bevel. Each field changes one default: `size`, `x` and `y`
+  color, in printed order. With nothing set, it is drawn as printed 2015-frame
+  and borderless cards draw it, measured from scans: 1.02 of the type box's
+  `fontSize` across (108 px in M15's type bar), starting 0.136 of its width
+  left of the box with its center 8 px below the middle of the type line's
+  capitals, in a black ring a twelfth of its width, sunk in a bevel a quarter
+  of its width lit from below. The type line starts 0.45 of the dot's width
+  past it. A frame whose
+  `fontSize` sets larger or smaller capitals than M15's 106 should give
+  `size`, as Borderless does. A type box with an outline
+  (`outlineColor` and `outlineWidth`) outlines the dot the same way, sizes and
+  sets it like one of the line's letters (0.93 of `fontSize` across, at the
+  box's left edge and centered on it, 0.3 of its width before the text), and
+  drops the ring and the bevel. Each field changes one default: `size`, `x` and `y`
   (which move the dot right and down), `gap`, `ringColor`, `ringWidth`,
   `bevel` (`false`, or the band's `width` and where its `light` comes from,
   in degrees clockwise from the right), and a color per wedge:
 
   ```ts
   colorIndicator: {
-    size: 98,
-    ringWidth: 6,
-    bevel: { width: 12.5, light: 90 },
+    size: 108,
+    ringWidth: 10,
+    bevel: { width: 24, light: 135 },
     colors: { B: "#2b2b2b" },
   },
   ```
