@@ -20,26 +20,58 @@ export const DEFAULT_INDICATOR_COLORS: Readonly<
 export const DEFAULT_INDICATOR_RING_COLOR = "#000000";
 
 /*
- * The defaults are Proxyshop's M15 template's (Universes Beyond's copy of
- * it): a dot 99 px across in a type bar set at 106, with a ring 4.7 px wide,
- * lines 5.6 px wide between wedges, the type line moved 129 px right, and a
- * bevel 16 px wide lit from the lower left. Its vector templates (Etched,
- * Borderless) draw the same shape, 98 px across with a 6 px ring and lines
- * 7 px wide, and a 12.5 px bevel lit from below.
+ * The defaults are printed cards', measured on the sheet from Scryfall's
+ * scans of 2015-frame and borderless cards, which print the same dot: 108 px
+ * across beside capitals 96 px tall, with a ring 9 to 12 px wide and lines
+ * about 4.5 px wide between its wedges. The ring is drawn at the thin end of
+ * that: a pure black ring as wide as a scan's blurred one reads heavier. Its center is 111 px left of the type
+ * line's first letter and 8 px below the middle of the capitals; it starts
+ * 23 px left of where that letter would without it, and moves the type line
+ * 142 px right. It is sunk in a bevel lit from below that fades out about
+ * 27 px from the ring. These were taken from the dot's center, fitted to
+ * the inside of its ring: the shadow over its top half blurs into the ring
+ * in a scan, so its outer edge reads too far out. M15's type box is set to
+ * match: a frame whose `fontSize` sets its capitals larger or smaller than
+ * 106 does should give `size`.
  */
 
-/** The dot's width against the type box's `fontSize`. */
-const DEFAULT_SIZE_RATIO = 0.93;
+/** Where the dot sits and how much room it takes, against the type line. */
+interface IndicatorFit {
+  /** The dot's width against the type box's `fontSize`. */
+  size: number;
+  /** Where the dot starts against the type box's left edge, by its width. */
+  x: number;
+  /** Where the dot sits against the type box's middle, by its width. */
+  y: number;
+  /** The space before the type line against the dot's width. */
+  gap: number;
+}
+
+/**
+ * As printed. The dot sits a little below the middle of the capitals, which
+ * a line centered with its descenders puts above the box's middle: so a
+ * little above the box's middle.
+ */
+const PRINTED_FIT: IndicatorFit = {
+  size: 1.02,
+  x: -0.136,
+  y: -0.028,
+  gap: 0.45,
+};
+
+/**
+ * In an outlined type box, which no printed frame has: the dot sized and set
+ * like one of the line's letters, since the outline already makes it larger.
+ */
+const OUTLINED_FIT: IndicatorFit = { size: 0.93, x: 0, y: 0, gap: 0.3 };
 /** The ring's width against the dot's. */
-const DEFAULT_RING_RATIO = 1 / 20;
-/** How much wider a line between wedges is than the ring. */
-const DIVIDER_RATIO = 7 / 6;
-/** The space before the type line against the dot's width. */
-const DEFAULT_GAP_RATIO = 0.3;
+const DEFAULT_RING_RATIO = 1 / 12;
+/** The lines between wedges against the ring's width. */
+const DIVIDER_RATIO = 0.48;
 /** The bevel's width against the dot's. */
-const DEFAULT_BEVEL_RATIO = 0.16;
-/** Where the bevel's light comes from: the lower left. */
-const DEFAULT_BEVEL_LIGHT = 135;
+const DEFAULT_BEVEL_RATIO = 0.25;
+/** Where the bevel's light comes from: below. */
+const DEFAULT_BEVEL_LIGHT = 90;
 
 const isIndicatorColor = (letter: string): letter is IndicatorColor =>
   (COLOR_ORDER as readonly string[]).includes(letter);
@@ -158,14 +190,16 @@ export function layOutColorIndicator(
   if (ordered.length === 0) {
     return undefined;
   }
-  const size = config.size ?? Math.round(box.fontSize * DEFAULT_SIZE_RATIO);
-  const left = box.x + (config.x ?? 0);
-  const sweep = 360 / ordered.length;
-  const firstStart = FIRST_WEDGE_START[ordered.length] ?? 0;
   const outline =
     box.outlineColor && box.outlineWidth
       ? { color: box.outlineColor, width: box.outlineWidth }
       : undefined;
+  const fit = outline ? OUTLINED_FIT : PRINTED_FIT;
+  const size = config.size ?? Math.round(box.fontSize * fit.size);
+  const x = config.x ?? size * fit.x;
+  const left = box.x + x;
+  const sweep = 360 / ordered.length;
+  const firstStart = FIRST_WEDGE_START[ordered.length] ?? 0;
   const ringWidth = Math.min(
     config.ringWidth ?? (outline ? 0 : size * DEFAULT_RING_RATIO),
     size / 2,
@@ -179,7 +213,7 @@ export function layOutColorIndicator(
         };
   return {
     x: left + size / 2,
-    y: box.y + box.height / 2 + (config.y ?? 0),
+    y: box.y + box.height / 2 + (config.y ?? size * fit.y),
     radius: size / 2,
     ringWidth,
     ringColor: config.ringColor ?? DEFAULT_INDICATOR_RING_COLOR,
@@ -191,22 +225,74 @@ export function layOutColorIndicator(
       start: (firstStart + i * sweep) % 360,
       sweep,
     })),
-    textOffset:
-      (config.x ?? 0) + size + (config.gap ?? size * DEFAULT_GAP_RATIO),
+    textOffset: x + size + (config.gap ?? size * fit.gap),
   };
 }
 
 /*
- * The bevel's shade around the dot, fitted to Photoshop's own renders of
- * Proxyshop's outer bevel (precise, depth 150, size 12, soften 6, highlight
- * and shadow at 75%): a cosine series in the angle from the light, which the
- * M15 art and the vector templates share to within 0.05 once each is turned
- * to its own light.
+ * The bevel as printed cards shade it, fitted to Scryfall's scans of six
+ * 2015-frame and borderless cards: the white or black opacity that turns the
+ * type bar into what surrounds the ring, after taking out the scans' own blur.
+ * Two parts, each an opacity across the band times a share by the angle from
+ * the light:
+ *
+ * - a highlight toward the light, as the cosine of that angle to the power
+ *   1.4. Across the band it is brightest just off the ring, then holds about
+ *   half that until two thirds of the way out, and fades to its edge;
+ * - a shadow over the side away from it, none until 82° from the light and
+ *   all of it from 125° on. It is darkest by the ring and gone just short of
+ *   the band's edge.
  */
-const BEVEL_SHADE = [-0.051, 0.6283, 0.121, 0.0442] as const;
-/** The bevel fades out over the outer part of its band, as soften blurs it. */
-const BEVEL_FADE_FROM = 0.72;
-const BEVEL_FADE_TO = 1.02;
+
+/** Opacity across the band: `[across, opacity]`, straight between each two. */
+type BevelProfile = readonly (readonly [number, number])[];
+
+const HIGHLIGHT: BevelProfile = [
+  [0, 0.3],
+  [0.15, 0.81],
+  [0.3, 0.62],
+  [0.37, 0.53],
+  [0.59, 0.42],
+  [0.74, 0.23],
+  [1, 0],
+];
+/** The power of the cosine that shares the highlight out by angle. */
+const HIGHLIGHT_FALLOFF = 1.4;
+
+const SHADOW: BevelProfile = [
+  [0, 0.8],
+  [0.15, 0.88],
+  [0.3, 0.8],
+  [0.48, 0.48],
+  [0.59, 0.28],
+  [0.74, 0.07],
+  [0.93, 0],
+];
+/** Where the shadow starts and where it is whole, in degrees from the light. */
+const SHADOW_FROM = 82;
+const SHADOW_FULL = 125;
+
+/** A profile's opacity at `across`, and 0 past its last point. */
+function profileAt(profile: BevelProfile, across: number): number {
+  let previous: readonly [number, number] | undefined;
+  for (const point of profile) {
+    const [to, toOpacity] = point;
+    if (across <= to) {
+      if (!previous) {
+        return toOpacity;
+      }
+      const [from, fromOpacity] = previous;
+      return (
+        fromOpacity +
+        ((toOpacity - fromOpacity) * (across - from)) / (to - from)
+      );
+    }
+    previous = point;
+  }
+  return 0;
+}
+
+const cosine = (degrees: number): number => Math.cos((degrees * Math.PI) / 180);
 
 /**
  * How a bevel shades one point of its band: positive is white at that
@@ -222,14 +308,18 @@ export function indicatorBevelShade(
   if (across < 0 || across > 1) {
     return 0;
   }
-  const fromLight = ((angle - light) * Math.PI) / 180;
-  const shade = BEVEL_SHADE.reduce(
-    (sum, k, i) => sum + k * Math.cos(i * fromLight),
-    0,
-  );
-  const fade = Math.min(
+  // How far round from the light, 0 to 180 either way.
+  const away = Math.abs(((((angle - light) % 360) + 540) % 360) - 180);
+  const toward = cosine(away);
+  const highlight =
+    toward > 0 ? toward ** HIGHLIGHT_FALLOFF * profileAt(HIGHLIGHT, across) : 0;
+  const shadowShare = Math.min(
     1,
-    Math.max(0, (BEVEL_FADE_TO - across) / (BEVEL_FADE_TO - BEVEL_FADE_FROM)),
+    Math.max(
+      0,
+      (cosine(SHADOW_FROM) - toward) /
+        (cosine(SHADOW_FROM) - cosine(SHADOW_FULL)),
+    ),
   );
-  return shade * fade;
+  return highlight - shadowShare * profileAt(SHADOW, across);
 }
