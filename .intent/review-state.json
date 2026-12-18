@@ -64,15 +64,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "6414ef11e4ee14d463448a2bdc9e7f2f8507a5f10ceb4bde0c485a1ed2b78d09",
+      "fingerprint": "b90a7d583b6c9be0a09b5354bf94ffd679b35478eb4ed5efb650ac295eee6d9f",
       "snapshot": {
-        "README.md": "31763b5b6f422d6eb0703d03e82408d8629f1b6c95fe7ec55291f0c374f03f58"
+        "README.md": "f248e00c14865d89278e8e192d121619e8ea47d1282a920c500e65304b9fed81"
       },
-      "head": "f6e167ce6e6d24c57768d74fdd5ecebcf531b063",
+      "head": "7090627f2f47291d9b000a3e866a1840a0701500",
       "outcome": "no-change",
-      "reason": "The outlined type box's color indicator gap now runs clear of both outlines. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no layout render options, so its guidance does not change; the README's authoring reference is updated alongside.",
+      "reason": "Station spacing is a layout render option the app reads; Borderless's station box and spacing are measured off its printed cards. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no station or spacing options (grep -rniE 'station|spacing|spreadBottom|bandBacking|badge' packages/frame-kit/skills _artifacts: no matches), so its guidance does not change.",
       "evidence": [
-        "Changed: README.md at f6e167ce6e6d24c57768d74fdd5ecebcf531b063"
+        "Changed: README.md at 7090627f2f47291d9b000a3e866a1840a0701500"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -204,14 +204,16 @@
       "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "722a883e6cdb01fe8c5b83fb35f6504482265c00950075a0f7293b5f26913708",
+      "fingerprint": "1d36a84fc1266e082c9243c6e14a5a5cc80839c9caeac5794008199ee0289cf0",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "c98287f0228de91ae5af76a6f749e43522a80dd48cc198a93dad3b1ae6e346c1"
+        "packages/frame-kit/src/manifest/contract.ts": "3e672af91e6267c78dddb4e4ecc4aca6189df1be49f280594173c9339ead3dca"
       },
-      "head": "c91570ef4c647276e89adf5a060213e42ea389e1",
+      "head": "b1d1ef68187a4b1847096950df1bd2af8303249b",
       "outcome": "no-change",
-      "reason": "The color indicator is a layout render option the app draws. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no layout render options, so its guidance does not change.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "reason": "Station spacing is a layout render option the app reads; Borderless's station box and spacing are measured off its printed cards. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no station or spacing options (grep -rniE 'station|spacing|spreadBottom|bandBacking|badge' packages/frame-kit/skills _artifacts: no matches), so its guidance does not change.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/manifest/contract.ts at b1d1ef68187a4b1847096950df1bd2af8303249b"
+      ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
       "fingerprint": "e2ace17376cab20127437e5f9414742f55de96abdd77c167308c5be1ec62c485",
@@ -274,14 +276,16 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frame.ts": {
-      "fingerprint": "f857aa4a7bcbb0678391b8b00856bd1205bea3226cbe0b47b2f4ceb5ee4f0315",
+      "fingerprint": "f819842d3cae69a4cb134db614d418f6a3b0ffc5d55a9c7b667cdbac8cda14e4",
       "snapshot": {
-        "packages/frame-kit/src/schema/frame.ts": "d3901cc6acd93f0671c9fe7b45f1a143ee1ea5857b6464ff38fb2cf68fda339e"
+        "packages/frame-kit/src/schema/frame.ts": "4adae0a3788b41a58eca82d83faa46e7e3e57daffba44c7fe11537ac8699fa81"
       },
-      "head": "c91570ef4c647276e89adf5a060213e42ea389e1",
+      "head": "b1d1ef68187a4b1847096950df1bd2af8303249b",
       "outcome": "no-change",
-      "reason": "The color indicator is a layout render option the app draws. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no layout render options, so its guidance does not change.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "reason": "Station spacing is a layout render option the app reads; Borderless's station box and spacing are measured off its printed cards. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no station or spacing options (grep -rniE 'station|spacing|spreadBottom|bandBacking|badge' packages/frame-kit/skills _artifacts: no matches), so its guidance does not change.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/schema/frame.ts at b1d1ef68187a4b1847096950df1bd2af8303249b"
+      ]
     },
     "source:packages/frame-kit/src/schema/index.ts": {
       "fingerprint": "3a51e21f32d3ccef09b84476fd499b7b15fef16ef96c0e8123a83ec11a8ac25f",
@@ -558,14 +562,16 @@
       "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
     },
     "source:packages/frame-borderless/src/station/config.ts": {
-      "fingerprint": "816ae01a8232352ece14ee6047b575da8108e4442a92fb3bb20d6c8f279f7efe",
+      "fingerprint": "34f8b9be9b0f26990e4aa5b166048c549be58c85a062d1f0737b64edbfdb6ca6",
       "snapshot": {
-        "packages/frame-borderless/src/station/config.ts": "44ba0beda52cd8184acb7bc512f008c7f10795791fd414d1e144daed30470340"
+        "packages/frame-borderless/src/station/config.ts": "a3606f04d17a7dd4e259256b153b1606c6ddcc56792a15ce18c9ff774a5a6a48"
       },
-      "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
+      "head": "b1d1ef68187a4b1847096950df1bd2af8303249b",
       "outcome": "no-change",
-      "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "reason": "Station spacing is a layout render option the app reads; Borderless's station box and spacing are measured off its printed cards. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no station or spacing options (grep -rniE 'station|spacing|spreadBottom|bandBacking|badge' packages/frame-kit/skills _artifacts: no matches), so its guidance does not change.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/station/config.ts at b1d1ef68187a4b1847096950df1bd2af8303249b"
+      ]
     },
     "source:packages/frame-borderless/src/station/pt/index.ts": {
       "fingerprint": "09c0715ea87b40deb63c0a353d7893fccb56c700940dc8023a1710683b221455",
