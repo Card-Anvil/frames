@@ -1,6 +1,7 @@
 import { CardBoxes, LayoutConfig } from "@cardanvil/frame-kit";
 
 import {
+  borderlessColorIndicator,
   borderlessNormalBoxes,
   withTextlessOverrides,
 } from "../regular/config";
@@ -110,6 +111,7 @@ const boxes = {
 
 export const borderlessMdfcLayoutConfig: LayoutConfig = {
   boxes,
+  colorIndicator: borderlessColorIndicator,
   frameAssets: {
     base,
     land,

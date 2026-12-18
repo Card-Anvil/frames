@@ -1,6 +1,7 @@
 import { CardBoxes, LayoutConfig } from "@cardanvil/frame-kit";
 import { planeswalkerAbilityIcons } from "@cardanvil/frame-m15/extend";
 
+import { borderlessColorIndicator } from "../regular/config";
 import * as abilityMasks from "./abilities/masks";
 import * as nickname from "./nickname";
 // Regular frames (3-ability) + tall frames (4-ability)
@@ -116,6 +117,7 @@ const boxes4: CardBoxes = {
 
 export const borderlessPlaneswalkerLayoutConfig: LayoutConfig = {
   boxes: boxes3,
+  colorIndicator: borderlessColorIndicator,
   tallBoxes: boxes4,
   twoAbilityBoxes: boxes2,
   frameAssets: {

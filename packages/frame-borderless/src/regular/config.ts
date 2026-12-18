@@ -1,4 +1,9 @@
-import { CardBoxes, LayoutConfig, TextBox } from "@cardanvil/frame-kit";
+import {
+  CardBoxes,
+  ColorIndicator,
+  LayoutConfig,
+  TextBox,
+} from "@cardanvil/frame-kit";
 import type { LayoutMasks } from "@cardanvil/frame-kit";
 import { omit } from "@cardanvil/frame-kit";
 
@@ -92,8 +97,21 @@ export const borderlessNormalBoxes = {
   },
 } as const satisfies CardBoxes;
 
+/**
+ * The color indicator as Proxyshop's vector templates draw it: an 86 px disc
+ * in a 6 px stroke, sunk in an outer bevel 12 px deep lit from below, and
+ * centered on the type line's capitals rather than this frame's taller bar.
+ */
+export const borderlessColorIndicator: ColorIndicator = {
+  size: 98,
+  y: -5,
+  ringWidth: 6,
+  bevel: { width: 12.5, light: 90 },
+};
+
 export const borderlessNormalLayoutConfig: LayoutConfig = {
   boxes: borderlessNormalBoxes,
+  colorIndicator: borderlessColorIndicator,
   frameAssets: {
     base,
     land,

@@ -2,6 +2,7 @@ import { CardBoxes, LayoutConfig } from "@cardanvil/frame-kit";
 import { omit } from "@cardanvil/frame-kit";
 
 import {
+  borderlessColorIndicator,
   borderlessNormalLayoutConfig,
   withTextlessOverrides,
 } from "../regular/config";
@@ -24,6 +25,7 @@ import { borderlessSagaCreatureMasks } from "./creature/masks/masks";
 import { borderlessSagaMasks } from "./masks/masks";
 
 export const borderlessSagaLayoutConfig = {
+  colorIndicator: borderlessColorIndicator,
   boxes: omit(
     {
       ...borderlessNormalLayoutConfig.boxes,
