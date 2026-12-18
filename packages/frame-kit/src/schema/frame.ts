@@ -511,6 +511,12 @@ export const SectionRenderConfigSchema = z.object({
 
 export type SectionRenderConfig = z.infer<typeof SectionRenderConfigSchema>;
 
+/** Space above and below a station section's text, in line heights. */
+const StationGapSchema = z.object({
+  above: z.number().optional(),
+  below: z.number().optional(),
+});
+
 /**
  * Configuration for a station card's column: its rules, then a band for each
  * charge counter threshold ("8+ | Flying"). Frame templates provide this via
@@ -553,10 +559,28 @@ export const StationRenderConfigSchema = z.object({
    */
   spreadBottom: z.number().optional(),
   /**
+   * Space around each section's text, in line heights, from its first line's
+   * x-height to its last baseline, for a frame whose printed station cards
+   * are spaced otherwise than standard ones: the boxed borderless printings
+   * set their thresholds closer together and their text nearer the box's
+   * bottom. Any left out keep Card Anvil's, measured off standard station
+   * cards: 0.8 above the rules and 0.6 below them, 1.05 above a threshold's
+   * text and 0.6 below it, and 1.18 below the last section.
+   */
+  spacing: z
+    .object({
+      rules: StationGapSchema.optional(),
+      threshold: StationGapSchema.optional(),
+      /** Below the last section's text, to the abilities box's bottom. */
+      lastBelow: z.number().optional(),
+    })
+    .optional(),
+  /**
    * A tint painted behind each threshold's band, over the frame and under the
    * text, cut to the layout's `rules` mask (without one, to the abilities
-   * box). A band reaches halfway to the section above it and below it, and
-   * the last one as far down as the mask does, or to the box's bottom. The tint is the color of the card's P/T box,
+   * box). Two bands meet where the space below the upper one's text ends,
+   * and the last one reaches as far down as the mask does, or to the box's
+   * bottom. The tint is the color of the card's P/T box,
    * from `colors`; each band is painted at the next of `opacity`, the last
    * one held for any band past them, so later thresholds can show stronger.
    */
