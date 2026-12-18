@@ -38,6 +38,17 @@ export {
   parseNormalizedCssColor,
   relativeLuminance,
 } from "./color.js";
+export {
+  type ColorIndicatorBox,
+  type ColorIndicatorPlacement,
+  DEFAULT_INDICATOR_COLORS,
+  DEFAULT_INDICATOR_RING_COLOR,
+  type IndicatorBevel,
+  type IndicatorWedge,
+  indicatorBevelShade,
+  indicatorColorOrder,
+  layOutColorIndicator,
+} from "./colorIndicator.js";
 export { type FrameCutoutInput, frameCutoutMasks } from "./cutouts.js";
 export {
   type BannerColors,

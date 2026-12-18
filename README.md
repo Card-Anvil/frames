@@ -473,6 +473,30 @@ the layout paints whatever else it wants over it.
   },
   ```
 
+- **`colorIndicator`** places the color indicator. Apps from contract 1.18
+  draw this dot at the start of the type line on any face that has a color
+  indicator and no mana cost, such as the back of a transforming card. They
+  draw it whether or not a layout sets this field. The dot has one wedge per
+  color, in printed order. With nothing set, it is drawn as Proxyshop's M15
+  template draws it: 0.93 of the type box's `fontSize` across, at the box's
+  left edge and centered on the box from top to bottom, in a black ring a
+  twentieth of its width, sunk in a bevel lit from the lower left. The type
+  line starts 0.3 of the dot's width past it. A type box with an outline
+  (`outlineColor` and `outlineWidth`) outlines the dot the same way and drops
+  the ring and the bevel. Each field changes one default: `size`, `x` and `y`
+  (which move the dot right and down), `gap`, `ringColor`, `ringWidth`,
+  `bevel` (`false`, or the band's `width` and where its `light` comes from,
+  in degrees clockwise from the right), and a color per wedge:
+
+  ```ts
+  colorIndicator: {
+    size: 98,
+    ringWidth: 6,
+    bevel: { width: 12.5, light: 90 },
+    colors: { B: "#2b2b2b" },
+  },
+  ```
+
 - **`nicknameConfig.fitToName`** fits the nickname banner to the card's true
   name in the `nicknameTitle` box. The banner art's `left` and `right` px are
   its ends, drawn as they are either side of the name, and the art between them

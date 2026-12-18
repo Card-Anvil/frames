@@ -10,6 +10,7 @@ import {
 } from "./frameAssets.js";
 import { LayoutEnum } from "./layout.js";
 import {
+  ColorIndicatorSchema,
   GradientSchema,
   HexColorSchema,
   SlidingBoxEnum,
@@ -847,6 +848,8 @@ export const LayoutConfigSchema = z.object({
   tintedImages: z.array(TintedImageSchema).readonly().optional(),
   /** Drawn in place of the type line's em dash. See `TypeLineDashSchema`. */
   typeLineDash: TypeLineDashSchema.optional(),
+  /** The dot at the start of the type line. See `ColorIndicatorSchema`. */
+  colorIndicator: ColorIndicatorSchema.optional(),
   rulesSlide: RulesSlideSchema.optional(),
   powerToughnessRow: PowerToughnessRowSchema.optional(),
   manaSymbols: ManaSymbolStyleSchema.optional(),

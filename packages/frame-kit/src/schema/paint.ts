@@ -169,3 +169,69 @@ export const TypeLineDashSchema = z.object({
 });
 
 export type TypeLineDash = z.infer<typeof TypeLineDashSchema>;
+
+/** The five colors a color indicator can show. */
+export const IndicatorColorEnum = z.enum(["W", "U", "B", "R", "G"]);
+
+export type IndicatorColor = z.infer<typeof IndicatorColorEnum>;
+
+/**
+ * The color indicator: a dot at the start of the type line, in the colors of
+ * a face whose mana cost cannot say them, such as the back of a transforming
+ * card. It is split into one equal wedge per color, in their printed order:
+ * two colors on a diagonal, the first to the upper left; three clockwise from
+ * the lower left. Drawn only on a face with a color indicator and no mana
+ * cost, as printed cards do, and the type line starts `gap` past it.
+ *
+ * Every field is optional, and a layout without one still draws the dot as
+ * Proxyshop's M15 template does: 0.93 of the type box's `fontSize` across,
+ * set at the box's left edge and centered on it top to bottom, in a black
+ * ring sunk into the frame by a bevel lit from the lower left. A type box
+ * with an outline (`outlineColor` and `outlineWidth`) outlines the dot the
+ * same way, and then draws no ring and no bevel unless `ringWidth` or
+ * `bevel` asks for them. An app older than contract 1.18 draws no dot.
+ */
+export const ColorIndicatorSchema = z.object({
+  /**
+   * The dot's diameter, its ring included. Defaults to 0.93 of the type box's
+   * `fontSize`: 99 px in M15's type bar, set at 106.
+   */
+  size: z.number().positive().optional(),
+  /** Moves the dot right from the type box's left edge. Defaults to 0. */
+  x: z.number().optional(),
+  /** Moves the dot down from the type box's middle. Defaults to 0. */
+  y: z.number().optional(),
+  /** The space between the dot and the type line. Defaults to 0.3 of `size`. */
+  gap: z.number().nonnegative().optional(),
+  /** The ring around the dot and the lines between its wedges. Defaults to black. */
+  ringColor: HexColorSchema.optional(),
+  /**
+   * How wide the ring is. The lines between wedges are a sixth wider.
+   * Defaults to a twentieth of `size`, or 0 in an outlined type box.
+   */
+  ringWidth: z.number().nonnegative().optional(),
+  /**
+   * The bevel the dot sits sunk in: a band around the ring, shaded black
+   * away from the light and white toward it, as Proxyshop's outer bevel
+   * draws it. `false` draws none. Defaults to a band 0.16 of `size` wide lit
+   * from the lower left, as M15 has it, or none in an outlined type box.
+   */
+  bevel: z
+    .union([
+      z.literal(false),
+      z.object({
+        /** How wide the band is. Defaults to 0.16 of `size`. */
+        width: z.number().positive().optional(),
+        /**
+         * Where the light comes from, in degrees clockwise from the dot's
+         * right: 90 is straight below. Defaults to 135, the lower left.
+         */
+        light: z.number().optional(),
+      }),
+    ])
+    .optional(),
+  /** A wedge's color per mana color, in place of the app's. */
+  colors: z.partialRecord(IndicatorColorEnum, HexColorSchema).optional(),
+});
+
+export type ColorIndicator = z.infer<typeof ColorIndicatorSchema>;
