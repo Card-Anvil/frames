@@ -16,23 +16,28 @@ import * as pt from "./pt";
 // (Inspirit, Flagship Vessel): the rules in the text box as usual, then a
 // tinted band for each charge counter threshold, its threshold in a badge on
 // the box's left border. A Spacecraft's power and toughness sit in a plate of
-// their own over the box's right border, inside the last band, which wraps
-// around it.
+// their own over the box's right border, beside the threshold it becomes a
+// creature at, whose text wraps around it.
 
-/** The P/T plate, inside the last band and over the box's right border. */
+/**
+ * The P/T plate, over the box's right border. Where it is drawn down the box,
+ * the card's text decides: centered on the badge of the threshold the card
+ * becomes a creature at, the last one on all but a few cards.
+ */
 const ptPlate = { x: 2500, y: 3650, width: 450, height: 214 } as const;
 
 const boxes: CardBoxes = omit(
   {
     ...borderlessNormalBoxes,
-    // The text box inside its borders, shared by the rules and the bands: a
-    // printed station card sets its text closer to them than the regular
-    // rules box does.
+    // The text box inside its borders, shared by the rules and the bands, as
+    // measured off the printed borderless station cards (Hearthhull,
+    // Inspirit and Starship Enterprise): Card Anvil sets station text in it
+    // as printed station cards are set, whatever the frame.
     abilities: {
       x: 400,
-      y: 2750,
+      y: 2744,
       width: 2470,
-      height: 1195,
+      height: 1221,
       fontSize: 110,
       color: "white",
     },
@@ -55,11 +60,10 @@ const stationConfig = {
   textPaddingX: 100,
   staticTextPaddingX: 0,
   badgeOffsetX: -55,
-  // Spaced halfway on toward the box's bottom border, sized and wrapped to
-  // the box above so a line that fits beside the P/T box in print does here.
-  // The printings differ: Inspirit's text runs nearer the border than
-  // Hearthhull's, and halfway keeps both within about 14px.
-  spreadBottom: 3960,
+  // The printed borderless station cards set their thresholds closer
+  // together than standard ones, and their text nearer the box's bottom:
+  // measured off Hearthhull, Inspirit and Starship Enterprise.
+  spacing: { threshold: { above: 0.66 }, lastBelow: 0.52 },
   bandBacking: {
     colors: {
       w: "rgb(215, 205, 160)",

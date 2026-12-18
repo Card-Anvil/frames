@@ -22,8 +22,9 @@ import { FrameSchema } from "../schema/frame.js";
  *   keyword, and the optional `stationConfig` on a layout, which insets its
  *   threshold bands' text and sets each threshold in the room that leaves,
  *   `markerGap` from its text, or in a badge from the optional
- *   `frameAssets.station`, and can tint each band (`bandBacking`) and space
- *   the sections further down than they are fitted (`spreadBottom`).
+ *   `frameAssets.station`, and can tint each band (`bandBacking`), space
+ *   the sections further down than they are fitted (`spreadBottom`), and
+ *   space them otherwise than standard station cards are (`spacing`).
  * - 1.16: added, all optional:
  *   - `manaSlot` on tinted images, placing one beside the mana cost so it
  *     moves as the cost widens;
