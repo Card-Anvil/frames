@@ -1,6 +1,7 @@
 import { CardBoxes, LayoutConfig } from "@cardanvil/frame-kit";
 
 import {
+  borderlessColorIndicator,
   borderlessNormalBoxes,
   withTextlessOverrides,
 } from "../regular/config";
@@ -76,6 +77,7 @@ const backCrown = {
 
 export const borderlessTransformLayoutConfig: LayoutConfig = {
   boxes,
+  colorIndicator: borderlessColorIndicator,
   frameAssets: {
     base,
     land,

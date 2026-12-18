@@ -1,4 +1,9 @@
-import { CardBoxes, LayoutConfig, TextBox } from "@cardanvil/frame-kit";
+import {
+  CardBoxes,
+  ColorIndicator,
+  LayoutConfig,
+  TextBox,
+} from "@cardanvil/frame-kit";
 import type { LayoutMasks } from "@cardanvil/frame-kit";
 import { omit } from "@cardanvil/frame-kit";
 
@@ -92,8 +97,16 @@ export const borderlessNormalBoxes = {
   },
 } as const satisfies CardBoxes;
 
+/**
+ * The color indicator as printed: 108 px across, as M15's. This frame sets
+ * its type line in a larger `fontSize` for the same capitals, so the size
+ * the defaults would take from it is given instead.
+ */
+export const borderlessColorIndicator: ColorIndicator = { size: 108 };
+
 export const borderlessNormalLayoutConfig: LayoutConfig = {
   boxes: borderlessNormalBoxes,
+  colorIndicator: borderlessColorIndicator,
   frameAssets: {
     base,
     land,

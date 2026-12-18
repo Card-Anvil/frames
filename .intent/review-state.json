@@ -64,14 +64,16 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "7388de2f0dca38fd74c5003a8584fbe766a9a057f10220fb70c9ab31846ca7c9",
+      "fingerprint": "183d41a2e6db4e9ffdeccadc9ef2eb87038c77a98ef3645dc8ec323bc10ad980",
       "snapshot": {
-        "README.md": "adaa356a5bda898083c5af45428b9a13e13971604c8721ef405ee53ef7cd5671"
+        "README.md": "362b353709f32382ea95a27eea6d6d50209e0c5e580be6e76f266d060326a8ff"
       },
-      "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
+      "head": "d40e14cc841e3ede0068bdfb0103ba8637e26ceb",
       "outcome": "no-change",
-      "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "reason": "Authoring reference updated in the same commit to the new printed defaults (1.02 of fontSize, a twelfth for the ring, 0.45 gap).",
+      "evidence": [
+        "grep -rniE 'colorIndicator|color indicator|ringWidth|bevel' packages/frame-kit/skills _artifacts: no matches"
+      ]
     },
     "source:packages/frame-kit/README.md": {
       "fingerprint": "7790f0317acec31e96b1ba0e94c75cf65027b323bb27878bb3ecddf999e6cc01",
@@ -192,25 +194,23 @@
       "evidence": ["Changed: packages/frame-kit/src/layout/frameLayers.test.ts"]
     },
     "source:packages/frame-kit/src/layout/index.ts": {
-      "fingerprint": "7e8ae166babb4929dc6688107710d5647e42fa98fa9a0a7f520e6f59ef4936ba",
+      "fingerprint": "ed52cf36b3cb1d1b2e54760fccff3c2aa1a096e92c80f18ce742577da4473062",
       "snapshot": {
-        "packages/frame-kit/src/layout/index.ts": "8ca39ac1eb3ae5d028f40ca95e87d057c18e7541a35e1fbcb4f358d937217120"
+        "packages/frame-kit/src/layout/index.ts": "0b5366c03b7f0b098db9b017a2e06c034d5dfabc990a756cf24a7fec8f3f8ed1"
       },
-      "head": "26d1b082f72132f39e3990c909b3b394206d3928",
+      "head": "c91570ef4c647276e89adf5a060213e42ea389e1",
       "outcome": "no-change",
-      "reason": "Text box shadowColor, shadowStyle and textShadow with the richTextShadowFor helper are documented in the README and schema; the skills do not cover text box fields, and psd-import's recipe and export are untouched",
-      "evidence": [
-        "Changed: packages/frame-kit/src/layout/index.ts at 26d1b082f72132f39e3990c909b3b394206d3928"
-      ]
+      "reason": "The color indicator is a layout render option the app draws. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no layout render options, so its guidance does not change.",
+      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "41046d66d5ddac6e31d542a22713654e07fa36c49ecf90f1e3bdad827bc1f7ec",
+      "fingerprint": "722a883e6cdb01fe8c5b83fb35f6504482265c00950075a0f7293b5f26913708",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "50e391556e670168dc6adb44fcadfcec734da543fa79a92e00fb202b4226ce30"
+        "packages/frame-kit/src/manifest/contract.ts": "c98287f0228de91ae5af76a6f749e43522a80dd48cc198a93dad3b1ae6e346c1"
       },
-      "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
+      "head": "c91570ef4c647276e89adf5a060213e42ea389e1",
       "outcome": "no-change",
-      "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
+      "reason": "The color indicator is a layout render option the app draws. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no layout render options, so its guidance does not change.",
       "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
@@ -274,13 +274,13 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frame.ts": {
-      "fingerprint": "41a6294cbe5cc69052af8fe06d27e9155cf6456c4e3fa66d9aaed821eca8df2c",
+      "fingerprint": "f857aa4a7bcbb0678391b8b00856bd1205bea3226cbe0b47b2f4ceb5ee4f0315",
       "snapshot": {
-        "packages/frame-kit/src/schema/frame.ts": "36b970b3c9b21d910ed3f68691ecb779df44a842598cc82d3644a0dae60e0e93"
+        "packages/frame-kit/src/schema/frame.ts": "d3901cc6acd93f0671c9fe7b45f1a143ee1ea5857b6464ff38fb2cf68fda339e"
       },
-      "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
+      "head": "c91570ef4c647276e89adf5a060213e42ea389e1",
       "outcome": "no-change",
-      "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
+      "reason": "The color indicator is a layout render option the app draws. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no layout render options, so its guidance does not change.",
       "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
     },
     "source:packages/frame-kit/src/schema/index.ts": {
@@ -414,15 +414,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/paint.ts": {
-      "fingerprint": "5f42ae805e32981d332ed460ef6a79d9e8590e72ab11fd145e2a12b55bbcab5a",
+      "fingerprint": "22b508d1419e3b0a506f93b63d3aa138f4e0c011d05f648863752d94a63f0b79",
       "snapshot": {
-        "packages/frame-kit/src/schema/paint.ts": "dec586d51363fd9bf714477f26d35459ee86e76811022703f053d972752fe3c0"
+        "packages/frame-kit/src/schema/paint.ts": "dc378e179dae581da56292635b246936fc9825ecabc53086e5b35edfefce94d2"
       },
-      "head": "f0b69dfc4bae24b1974cad4eabc18316ab2552d6",
+      "head": "d40e14cc841e3ede0068bdfb0103ba8637e26ceb",
       "outcome": "no-change",
-      "reason": "manaSlot is now documented as drawn only beside a right-aligned cost, in the schema and README; the skills do not cover tinted images",
+      "reason": "Schema doc comments updated for the new defaults; field names and types unchanged, and no skill mentions colorIndicator.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/paint.ts at f0b69dfc4bae24b1974cad4eabc18316ab2552d6"
+        "grep -rniE 'colorIndicator|color indicator|ringWidth|bevel' packages/frame-kit/skills _artifacts: no matches"
       ]
     },
     "source:packages/frame-kit/src/schema/manaSymbolFont.test.ts": {
@@ -626,6 +626,82 @@
       "outcome": "no-change",
       "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
       "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+    },
+    "source:packages/frame-borderless/src/mdfc/config.ts": {
+      "fingerprint": "de1fe2733e6373ff87b0ab74483cb66370c583b23737a0ab0044e4e8a03f7892",
+      "snapshot": {
+        "packages/frame-borderless/src/mdfc/config.ts": "841b1e2fb5e7ab35206a82cd53ae30bef00b56dec89ebcfc36c783cc45f13f7e"
+      },
+      "head": "c91570ef4c647276e89adf5a060213e42ea389e1",
+      "outcome": "no-change",
+      "reason": "The color indicator is a layout render option the app draws. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no layout render options, so its guidance does not change.",
+      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+    },
+    "source:packages/frame-borderless/src/planewalker/config.ts": {
+      "fingerprint": "e5c48b2f596da60b536a0da75c474f31b52298b01bca75afcb95ca34c5beb713",
+      "snapshot": {
+        "packages/frame-borderless/src/planewalker/config.ts": "80e7ea6835817221be0c24bf9dfc0d8a9afb8e917a149364cbb3908d99d394b3"
+      },
+      "head": "c91570ef4c647276e89adf5a060213e42ea389e1",
+      "outcome": "no-change",
+      "reason": "The color indicator is a layout render option the app draws. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no layout render options, so its guidance does not change.",
+      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+    },
+    "source:packages/frame-borderless/src/regular/config.ts": {
+      "fingerprint": "fe465572167ceebf7924a536a0a3b5b77602994fff4dc3b255939fb4d7024905",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/config.ts": "a8786deb4243324492bf6d3bd0b4ff0af9ee95ce84a3c7b1b9ee532b225d8c8e"
+      },
+      "head": "d40e14cc841e3ede0068bdfb0103ba8637e26ceb",
+      "outcome": "no-change",
+      "reason": "Frame config value only (indicator size 118 -> 108); no skill covers per-frame indicator sizes.",
+      "evidence": [
+        "grep -rniE 'colorIndicator|color indicator|ringWidth|bevel' packages/frame-kit/skills _artifacts: no matches"
+      ]
+    },
+    "source:packages/frame-borderless/src/saga/config.ts": {
+      "fingerprint": "b95e0d81e3906d38210768be1266a68763000cc317fc22ab5509e1de004a892a",
+      "snapshot": {
+        "packages/frame-borderless/src/saga/config.ts": "93ba68c0831f7914f368849fb873c6065aadc07b2616450e37cddf4217b99b51"
+      },
+      "head": "c91570ef4c647276e89adf5a060213e42ea389e1",
+      "outcome": "no-change",
+      "reason": "The color indicator is a layout render option the app draws. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no layout render options, so its guidance does not change.",
+      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+    },
+    "source:packages/frame-borderless/src/transform/config.ts": {
+      "fingerprint": "a780784f119df5ba0361d42b8afac891daeb2520a53d44a2cd852e5c86cd6158",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/config.ts": "f9c1f9a43e5507c74295314c96739b53c37c2900786798f23957f066cbbdb9d9"
+      },
+      "head": "c91570ef4c647276e89adf5a060213e42ea389e1",
+      "outcome": "no-change",
+      "reason": "The color indicator is a layout render option the app draws. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no layout render options, so its guidance does not change.",
+      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+    },
+    "source:packages/frame-kit/src/layout/colorIndicator.test.ts": {
+      "fingerprint": "711e6033e48a068e9ed5e707e6ed4f06953f942f9afd28d6238d6d25e1ef9fe7",
+      "snapshot": {
+        "packages/frame-kit/src/layout/colorIndicator.test.ts": "d0775e40899c6f20295e0553a654bbd1f042ba7b87022f4f879f478d431d7274"
+      },
+      "head": "d40e14cc841e3ede0068bdfb0103ba8637e26ceb",
+      "outcome": "no-change",
+      "reason": "Unit tests for the new defaults; tests are not documented in any skill.",
+      "evidence": [
+        "grep -rniE 'colorIndicator|color indicator|ringWidth|bevel' packages/frame-kit/skills _artifacts: no matches"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/colorIndicator.ts": {
+      "fingerprint": "333f406bdc5aee4b0fac10d68ea739e5253b628df2b671b76ac8e14b839f4dfc",
+      "snapshot": {
+        "packages/frame-kit/src/layout/colorIndicator.ts": "e9fc749747f4d2427bfb6c1d6632a191f46fca939280e21a639583748517899c"
+      },
+      "head": "d40e14cc841e3ede0068bdfb0103ba8637e26ceb",
+      "outcome": "no-change",
+      "reason": "Default numbers and bevel shading changed, API unchanged; no shipped skill mentions colorIndicator, ringWidth or the bevel.",
+      "evidence": [
+        "grep -rniE 'colorIndicator|color indicator|ringWidth|bevel' packages/frame-kit/skills _artifacts: no matches"
+      ]
     }
   }
 }
