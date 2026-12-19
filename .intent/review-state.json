@@ -191,7 +191,9 @@
       "head": "6111409809c11a07f9b15da787dff3fd84a62729",
       "outcome": "no-change",
       "reason": "Tests for the sectionColors base rule stopping the no-pinlines halving, and hybrids still halving; no shipped skill describes it",
-      "evidence": ["Changed: packages/frame-kit/src/layout/frameLayers.test.ts"]
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/frameLayers.test.ts"
+      ]
     },
     "source:packages/frame-kit/src/layout/index.ts": {
       "fingerprint": "ed52cf36b3cb1d1b2e54760fccff3c2aa1a096e92c80f18ce742577da4473062",
@@ -201,7 +203,9 @@
       "head": "c91570ef4c647276e89adf5a060213e42ea389e1",
       "outcome": "no-change",
       "reason": "The color indicator is a layout render option the app draws. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no layout render options, so its guidance does not change.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "evidence": [
+        "packages/frame-kit/skills/psd-import/SKILL.md"
+      ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
       "fingerprint": "2da175b548494f1eb605a9c110d88ace271828945d363a6b83dc84f8130b008d",
@@ -343,7 +347,9 @@
       "head": "6111409809c11a07f9b15da787dff3fd84a62729",
       "outcome": "no-change",
       "reason": "Retro's own layout config gains a sectionColors base rule; frame data, not frame-kit guidance. The README now uses it as the example",
-      "evidence": ["Changed: packages/frame-retro/src/regular/config.ts"]
+      "evidence": [
+        "Changed: packages/frame-retro/src/regular/config.ts"
+      ]
     },
     "source:packages/frame-kit/src/layout/manaSlot.test.ts": {
       "fingerprint": "632f62f45dd50bd42367877e8e9097e067bf0756d819365773cdc2e3070b79fd",
@@ -665,7 +671,9 @@
       "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
       "outcome": "no-change",
       "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "evidence": [
+        "packages/frame-kit/skills/psd-import/SKILL.md"
+      ]
     },
     "source:packages/frame-borderless-source-material/src/index.ts": {
       "fingerprint": "7d5eba401c0ee794c9e6c039f03a4d8c016fd65619689452210e3a46a5b050f2",
@@ -675,7 +683,9 @@
       "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
       "outcome": "no-change",
       "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "evidence": [
+        "packages/frame-kit/skills/psd-import/SKILL.md"
+      ]
     },
     "source:packages/frame-borderless-source-material/src/station/config.ts": {
       "fingerprint": "54126910d0a6c4aa7cda60588dc8bcec4787b10405a5a95621937e27b6bf7095",
@@ -685,7 +695,9 @@
       "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
       "outcome": "no-change",
       "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "evidence": [
+        "packages/frame-kit/skills/psd-import/SKILL.md"
+      ]
     },
     "source:packages/frame-borderless/src/index.test.ts": {
       "fingerprint": "83204d962cad5140ad277c6fac244427c23e41df3a8e492b1dfd6114b6101c2e",
@@ -695,7 +707,9 @@
       "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
       "outcome": "no-change",
       "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "evidence": [
+        "packages/frame-kit/skills/psd-import/SKILL.md"
+      ]
     },
     "source:packages/frame-borderless/src/index.ts": {
       "fingerprint": "dcb9e2390eca6e4ffa727c8a7ef5d94346085bcb9e0ab2a52d1e0cec8f901da1",
@@ -705,7 +719,9 @@
       "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
       "outcome": "no-change",
       "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "evidence": [
+        "packages/frame-kit/skills/psd-import/SKILL.md"
+      ]
     },
     "source:packages/frame-borderless/src/station/badges/index.ts": {
       "fingerprint": "4e1f71cdcf36cddb22f7498b82f34ced06aab6eb0dcdddb142f0f9754192dcb1",
@@ -715,18 +731,20 @@
       "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
       "outcome": "no-change",
       "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "evidence": [
+        "packages/frame-kit/skills/psd-import/SKILL.md"
+      ]
     },
     "source:packages/frame-borderless/src/station/config.ts": {
-      "fingerprint": "c91ecb8787272a35a33ff2613b99f949b8ec3d30ac4020eecae7a290a7b05806",
+      "fingerprint": "b636007a64329d734b583ae562b59e170eaa79b426cfe0689bfc0f72ff177c6a",
       "snapshot": {
-        "packages/frame-borderless/src/station/config.ts": "a33b6ac572685842e1d097d339d818fe079583bcef7569304d3df7772c150117"
+        "packages/frame-borderless/src/station/config.ts": "4eab5531e90ea0b81efd2c6f63146f5ce7f7d0eb392bc8118da782a44c1fc1d4"
       },
-      "head": "91b27cf419db72eca77dac210b9ec59d46ddac28",
+      "head": "51f766654114a18d37d2215925545690ef8c298c",
       "outcome": "no-change",
-      "reason": "The station spacing a frame can set is unchanged; Borderless drops its override and the notes say how bands are centered. The only shipped skill, psd-import, names no station, section or spacing options.",
+      "reason": "Borderless's station layout draws lands on its plain frame art, a frame data change only. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no station layout or land frame choice, so its guidance does not change.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/station/config.ts at 91b27cf419db72eca77dac210b9ec59d46ddac28"
+        "Changed: packages/frame-borderless/src/station/config.ts at 51f766654114a18d37d2215925545690ef8c298c"
       ]
     },
     "source:packages/frame-borderless/src/station/pt/index.ts": {
@@ -737,7 +755,9 @@
       "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
       "outcome": "no-change",
       "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "evidence": [
+        "packages/frame-kit/skills/psd-import/SKILL.md"
+      ]
     },
     "source:packages/frame-kit/src/cli/studio/boxSets.test.ts": {
       "fingerprint": "938edf14c44d8f261786b9ed7d3bf7bc305b779b75942057a88e83d5ef117494",
@@ -747,7 +767,9 @@
       "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
       "outcome": "no-change",
       "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "evidence": [
+        "packages/frame-kit/skills/psd-import/SKILL.md"
+      ]
     },
     "source:packages/frame-kit/src/layout/assetPlacement.test.ts": {
       "fingerprint": "05d260248e566a39558e5bb7c65635853df02bc3a89370e2d6939dbe999df2b6",
@@ -757,7 +779,9 @@
       "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
       "outcome": "no-change",
       "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "evidence": [
+        "packages/frame-kit/skills/psd-import/SKILL.md"
+      ]
     },
     "source:packages/frame-kit/src/layout/assetPlacement.ts": {
       "fingerprint": "ec67ab1b1e80ba96b1f7887fade14572c6c1e69699d30e892a3fb989527f1c5e",
@@ -767,7 +791,9 @@
       "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
       "outcome": "no-change",
       "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "evidence": [
+        "packages/frame-kit/skills/psd-import/SKILL.md"
+      ]
     },
     "source:packages/frame-kit/src/schema/frameAssets.ts": {
       "fingerprint": "4cc38b22702af6dc5c21b6024d16b75fa30b6126746a5c28eb1fc717d078dc89",
@@ -777,7 +803,9 @@
       "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
       "outcome": "no-change",
       "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "evidence": [
+        "packages/frame-kit/skills/psd-import/SKILL.md"
+      ]
     },
     "source:packages/frame-kit/src/schema/layout.ts": {
       "fingerprint": "67aad745bb316c99db9b6f41f05ee77dc8db436b171fd6dc327404c5cfd24168",
@@ -787,7 +815,9 @@
       "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
       "outcome": "no-change",
       "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "evidence": [
+        "packages/frame-kit/skills/psd-import/SKILL.md"
+      ]
     },
     "source:packages/frame-borderless/src/mdfc/config.ts": {
       "fingerprint": "de1fe2733e6373ff87b0ab74483cb66370c583b23737a0ab0044e4e8a03f7892",
@@ -797,7 +827,9 @@
       "head": "c91570ef4c647276e89adf5a060213e42ea389e1",
       "outcome": "no-change",
       "reason": "The color indicator is a layout render option the app draws. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no layout render options, so its guidance does not change.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "evidence": [
+        "packages/frame-kit/skills/psd-import/SKILL.md"
+      ]
     },
     "source:packages/frame-borderless/src/planewalker/config.ts": {
       "fingerprint": "e5c48b2f596da60b536a0da75c474f31b52298b01bca75afcb95ca34c5beb713",
@@ -807,7 +839,9 @@
       "head": "c91570ef4c647276e89adf5a060213e42ea389e1",
       "outcome": "no-change",
       "reason": "The color indicator is a layout render option the app draws. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no layout render options, so its guidance does not change.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "evidence": [
+        "packages/frame-kit/skills/psd-import/SKILL.md"
+      ]
     },
     "source:packages/frame-borderless/src/regular/config.ts": {
       "fingerprint": "fe465572167ceebf7924a536a0a3b5b77602994fff4dc3b255939fb4d7024905",
@@ -829,7 +863,9 @@
       "head": "c91570ef4c647276e89adf5a060213e42ea389e1",
       "outcome": "no-change",
       "reason": "The color indicator is a layout render option the app draws. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no layout render options, so its guidance does not change.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "evidence": [
+        "packages/frame-kit/skills/psd-import/SKILL.md"
+      ]
     },
     "source:packages/frame-borderless/src/transform/config.ts": {
       "fingerprint": "a780784f119df5ba0361d42b8afac891daeb2520a53d44a2cd852e5c86cd6158",
@@ -839,7 +875,9 @@
       "head": "c91570ef4c647276e89adf5a060213e42ea389e1",
       "outcome": "no-change",
       "reason": "The color indicator is a layout render option the app draws. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no layout render options, so its guidance does not change.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "evidence": [
+        "packages/frame-kit/skills/psd-import/SKILL.md"
+      ]
     },
     "source:packages/frame-kit/src/layout/colorIndicator.test.ts": {
       "fingerprint": "af225c19c03a39a8a957004cb20a51f9d53a957d6685bf85f98e5c6d4eb9e647",
