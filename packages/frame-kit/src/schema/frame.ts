@@ -497,8 +497,50 @@ export const defaultSagaConfig: SagaRenderConfig = {
 };
 
 /**
- * Configuration for a column of sections — a Class's levels, a Case's steps.
- * Frame templates provide this via LayoutConfig.sectionConfig.
+ * Space above and below a section's text, in line heights, measured from its
+ * first line's x-height to its last baseline.
+ */
+export const SectionGapSchema = z.object({
+  above: z.number().optional(),
+  below: z.number().optional(),
+});
+
+export type SectionGapConfig = z.infer<typeof SectionGapSchema>;
+
+/**
+ * How a column of sections is spaced, in line heights, so every space scales
+ * with the text: the size is the one at which the text and these spaces fill
+ * the box, and any room left at the largest size is shared out in proportion
+ * to them. A layout Card Anvil already spaces this way (a station card's,
+ * measured off printed ones) keeps its own value for anything left out. Any
+ * other (a Class's, a Case's) is spaced in line heights only once `section`
+ * gives both `above` and `below`; until then it keeps its usual spacing.
+ */
+export const SectionSpacingSchema = z.object({
+  /** A line's height, as a multiple of the font size. */
+  lineHeight: z.number().optional(),
+  /**
+   * How far a blank line between two paragraphs of one section advances, in
+   * line heights.
+   */
+  paragraph: z.number().optional(),
+  /** Around each section's text: a station card's rules. */
+  section: SectionGapSchema.optional(),
+  /**
+   * Around the text of a section with a marker — a station card's
+   * thresholds — in place of `section`. A side left out keeps `section`'s.
+   */
+  marked: SectionGapSchema.optional(),
+  /** Below the last section's text, to the box's bottom. */
+  lastBelow: z.number().optional(),
+});
+
+export type SectionSpacingConfig = z.infer<typeof SectionSpacingSchema>;
+
+/**
+ * Configuration for a column of sections — a Class's levels, a Case's steps,
+ * a station card's rules and thresholds. Frame templates provide this via
+ * LayoutConfig.sectionConfig.
  */
 export const SectionRenderConfigSchema = z.object({
   /**
@@ -507,15 +549,19 @@ export const SectionRenderConfigSchema = z.object({
    * `SagaRenderConfig.skipReminder` does for a Saga's.
    */
   skipReminder: z.boolean().optional(),
+  /**
+   * How the column is spaced, for a frame whose printings are spaced
+   * otherwise than Card Anvil sets them: the boxed borderless station cards
+   * set their thresholds closer together, and their text nearer the box's
+   * bottom, than standard ones. Card Anvil spaces a station card as standard
+   * ones are measured: lines 1.315 of the font size, a blank line 0.42 of a
+   * line, 0.8 above the rules and 0.6 below them, 1.05 above a threshold's
+   * text and 0.6 below it, and 1.18 below the last section.
+   */
+  spacing: SectionSpacingSchema.optional(),
 });
 
 export type SectionRenderConfig = z.infer<typeof SectionRenderConfigSchema>;
-
-/** Space above and below a station section's text, in line heights. */
-const StationGapSchema = z.object({
-  above: z.number().optional(),
-  below: z.number().optional(),
-});
 
 /**
  * Configuration for a station card's column: its rules, then a band for each
@@ -548,33 +594,6 @@ export const StationRenderConfigSchema = z.object({
    * Defaults to 0: on the edge.
    */
   badgeOffsetX: z.number().optional(),
-  /**
-   * How far down the sheet the rules and bands are spread, in px, once their
-   * text is fitted to the abilities box: lower than the box's bottom, the
-   * room between is shared out around every section, so the text keeps the
-   * size and wrapping the box gives it but is spaced as if the box ran on.
-   * For a frame whose printed text is set a little narrower than Card
-   * Anvil's: spaced to the box's border, as printed, without growing so wide
-   * that a line wraps around the P/T box that would not on the card.
-   */
-  spreadBottom: z.number().optional(),
-  /**
-   * Space around each section's text, in line heights, from its first line's
-   * x-height to its last baseline, for a frame whose printed station cards
-   * are spaced otherwise than standard ones: the boxed borderless printings
-   * set their thresholds closer together and their text nearer the box's
-   * bottom. Any left out keep Card Anvil's, measured off standard station
-   * cards: 0.8 above the rules and 0.6 below them, 1.05 above a threshold's
-   * text and 0.6 below it, and 1.18 below the last section.
-   */
-  spacing: z
-    .object({
-      rules: StationGapSchema.optional(),
-      threshold: StationGapSchema.optional(),
-      /** Below the last section's text, to the abilities box's bottom. */
-      lastBelow: z.number().optional(),
-    })
-    .optional(),
   /**
    * A tint painted behind each threshold's band, over the frame and under the
    * text, cut to the layout's `rules` mask (without one, to the abilities
