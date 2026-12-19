@@ -64,15 +64,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "183d41a2e6db4e9ffdeccadc9ef2eb87038c77a98ef3645dc8ec323bc10ad980",
+      "fingerprint": "6414ef11e4ee14d463448a2bdc9e7f2f8507a5f10ceb4bde0c485a1ed2b78d09",
       "snapshot": {
-        "README.md": "362b353709f32382ea95a27eea6d6d50209e0c5e580be6e76f266d060326a8ff"
+        "README.md": "31763b5b6f422d6eb0703d03e82408d8629f1b6c95fe7ec55291f0c374f03f58"
       },
-      "head": "d40e14cc841e3ede0068bdfb0103ba8637e26ceb",
+      "head": "f6e167ce6e6d24c57768d74fdd5ecebcf531b063",
       "outcome": "no-change",
-      "reason": "Authoring reference updated in the same commit to the new printed defaults (1.02 of fontSize, a twelfth for the ring, 0.45 gap).",
+      "reason": "The outlined type box's color indicator gap now runs clear of both outlines. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no layout render options, so its guidance does not change; the README's authoring reference is updated alongside.",
       "evidence": [
-        "grep -rniE 'colorIndicator|color indicator|ringWidth|bevel' packages/frame-kit/skills _artifacts: no matches"
+        "Changed: README.md at f6e167ce6e6d24c57768d74fdd5ecebcf531b063"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -414,15 +414,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/paint.ts": {
-      "fingerprint": "22b508d1419e3b0a506f93b63d3aa138f4e0c011d05f648863752d94a63f0b79",
+      "fingerprint": "2c523c75ce3d682bab874f015ec9d8dcfaf96832f8ba2de693a6b35d9885b129",
       "snapshot": {
-        "packages/frame-kit/src/schema/paint.ts": "dc378e179dae581da56292635b246936fc9825ecabc53086e5b35edfefce94d2"
+        "packages/frame-kit/src/schema/paint.ts": "7cec60b0249d587dddd89f641fe7ec4eff5fdb5e2cd30c1d6f0811ce59856efb"
       },
-      "head": "d40e14cc841e3ede0068bdfb0103ba8637e26ceb",
+      "head": "f6e167ce6e6d24c57768d74fdd5ecebcf531b063",
       "outcome": "no-change",
-      "reason": "Schema doc comments updated for the new defaults; field names and types unchanged, and no skill mentions colorIndicator.",
+      "reason": "The outlined type box's color indicator gap now runs clear of both outlines. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no layout render options, so its guidance does not change; the README's authoring reference is updated alongside.",
       "evidence": [
-        "grep -rniE 'colorIndicator|color indicator|ringWidth|bevel' packages/frame-kit/skills _artifacts: no matches"
+        "Changed: packages/frame-kit/src/schema/paint.ts at f6e167ce6e6d24c57768d74fdd5ecebcf531b063"
       ]
     },
     "source:packages/frame-kit/src/schema/manaSymbolFont.test.ts": {
@@ -680,27 +680,27 @@
       "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
     },
     "source:packages/frame-kit/src/layout/colorIndicator.test.ts": {
-      "fingerprint": "711e6033e48a068e9ed5e707e6ed4f06953f942f9afd28d6238d6d25e1ef9fe7",
+      "fingerprint": "af225c19c03a39a8a957004cb20a51f9d53a957d6685bf85f98e5c6d4eb9e647",
       "snapshot": {
-        "packages/frame-kit/src/layout/colorIndicator.test.ts": "d0775e40899c6f20295e0553a654bbd1f042ba7b87022f4f879f478d431d7274"
+        "packages/frame-kit/src/layout/colorIndicator.test.ts": "972730e8ace82c478c73ab1cc91f772accae7befebf97193d66a9a87593e348e"
       },
-      "head": "d40e14cc841e3ede0068bdfb0103ba8637e26ceb",
+      "head": "f6e167ce6e6d24c57768d74fdd5ecebcf531b063",
       "outcome": "no-change",
-      "reason": "Unit tests for the new defaults; tests are not documented in any skill.",
+      "reason": "The outlined type box's color indicator gap now runs clear of both outlines. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no layout render options, so its guidance does not change; the README's authoring reference is updated alongside.",
       "evidence": [
-        "grep -rniE 'colorIndicator|color indicator|ringWidth|bevel' packages/frame-kit/skills _artifacts: no matches"
+        "Changed: packages/frame-kit/src/layout/colorIndicator.test.ts at f6e167ce6e6d24c57768d74fdd5ecebcf531b063"
       ]
     },
     "source:packages/frame-kit/src/layout/colorIndicator.ts": {
-      "fingerprint": "333f406bdc5aee4b0fac10d68ea739e5253b628df2b671b76ac8e14b839f4dfc",
+      "fingerprint": "8a1040a3999e4caa584a7ba1c46c8f4fa54a1e2253e4803dda766783d8702158",
       "snapshot": {
-        "packages/frame-kit/src/layout/colorIndicator.ts": "e9fc749747f4d2427bfb6c1d6632a191f46fca939280e21a639583748517899c"
+        "packages/frame-kit/src/layout/colorIndicator.ts": "260ac3ad9c95cb611ff95ab00d90319296b4405720ff1b16b1c1337655649ad7"
       },
-      "head": "d40e14cc841e3ede0068bdfb0103ba8637e26ceb",
+      "head": "f6e167ce6e6d24c57768d74fdd5ecebcf531b063",
       "outcome": "no-change",
-      "reason": "Default numbers and bevel shading changed, API unchanged; no shipped skill mentions colorIndicator, ringWidth or the bevel.",
+      "reason": "The outlined type box's color indicator gap now runs clear of both outlines. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no layout render options, so its guidance does not change; the README's authoring reference is updated alongside.",
       "evidence": [
-        "grep -rniE 'colorIndicator|color indicator|ringWidth|bevel' packages/frame-kit/skills _artifacts: no matches"
+        "Changed: packages/frame-kit/src/layout/colorIndicator.ts at f6e167ce6e6d24c57768d74fdd5ecebcf531b063"
       ]
     }
   }
