@@ -64,15 +64,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "0aa0b5902088e929db52b5a7b21403de5b7a8abe1f92ed5a36e77055156ba0db",
+      "fingerprint": "01af2e0c59b1b1d0c71288c36d7e699d5d7772763122e6b344fa97e98f3795a4",
       "snapshot": {
-        "README.md": "8f3eb135a2f93f0aca5bb2691abb1b6bfcee511929be4e2b4a8fbbe921b2df71"
+        "README.md": "7d1e1ea970514459ef7c9421880cc9df34567a02d4cd1c2487435beef69cbab7"
       },
-      "head": "6dfdcc3a77503752454feb54664fea38fdd1c3f8",
+      "head": "2deb91979d8d25a8918c7e663a98213e4000011c",
       "outcome": "no-change",
-      "reason": "Section spacing is a layout render option the app reads: it moves from stationConfig to sectionConfig, and spreadBottom is removed. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no station, section or spacing options (grep -rniE 'station|spacing|spreadBottom|sectionConfig|marked|lastBelow' packages/frame-kit/skills _artifacts: no matches), so its guidance does not change.",
+      "reason": "The station spacing a frame can set is unchanged; Borderless drops its override and the notes say how bands are centered. The only shipped skill, psd-import, names no station, section or spacing options.",
       "evidence": [
-        "Changed: README.md at 6dfdcc3a77503752454feb54664fea38fdd1c3f8"
+        "Changed: README.md at 2deb91979d8d25a8918c7e663a98213e4000011c"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -276,15 +276,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frame.ts": {
-      "fingerprint": "1743814f5d8c5afb3111614d582fd976e3134a1c260b5cd54864790866abd4dc",
+      "fingerprint": "42020893e3195bc77fce854400f8e429b31d7f5f9ee7e04ebd35372b154f2030",
       "snapshot": {
-        "packages/frame-kit/src/schema/frame.ts": "3497d69dbc42bd667d765a80be5ea6f0c64d9dba9b168d3daeeaca98141b063b"
+        "packages/frame-kit/src/schema/frame.ts": "b52e78bd07c5272627a399249ee0a89f2a255720d6f9c8489903c24aa4486bcb"
       },
-      "head": "143f8fe3b85165f41e61f128ee70896eceda8c11",
+      "head": "91b27cf419db72eca77dac210b9ec59d46ddac28",
       "outcome": "no-change",
-      "reason": "Section spacing is a layout render option the app reads: it moves from stationConfig to sectionConfig, and spreadBottom is removed. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no station, section or spacing options (grep -rniE 'station|spacing|spreadBottom|sectionConfig|marked|lastBelow' packages/frame-kit/skills _artifacts: no matches), so its guidance does not change.",
+      "reason": "The station spacing a frame can set is unchanged; Borderless drops its override and the notes say how bands are centered. The only shipped skill, psd-import, names no station, section or spacing options.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts at 143f8fe3b85165f41e61f128ee70896eceda8c11"
+        "Changed: packages/frame-kit/src/schema/frame.ts at 91b27cf419db72eca77dac210b9ec59d46ddac28"
       ]
     },
     "source:packages/frame-kit/src/schema/index.ts": {
@@ -562,15 +562,15 @@
       "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
     },
     "source:packages/frame-borderless/src/station/config.ts": {
-      "fingerprint": "adf88549b5985d601a2d8dcdd327ba59695351cf44c9bb458989ef85fe0da5f4",
+      "fingerprint": "c91ecb8787272a35a33ff2613b99f949b8ec3d30ac4020eecae7a290a7b05806",
       "snapshot": {
-        "packages/frame-borderless/src/station/config.ts": "6daa569432623d22874add3fedc58aff0e6a7479e1b1d583545086bcffb13677"
+        "packages/frame-borderless/src/station/config.ts": "a33b6ac572685842e1d097d339d818fe079583bcef7569304d3df7772c150117"
       },
-      "head": "143f8fe3b85165f41e61f128ee70896eceda8c11",
+      "head": "91b27cf419db72eca77dac210b9ec59d46ddac28",
       "outcome": "no-change",
-      "reason": "Section spacing is a layout render option the app reads: it moves from stationConfig to sectionConfig, and spreadBottom is removed. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no station, section or spacing options (grep -rniE 'station|spacing|spreadBottom|sectionConfig|marked|lastBelow' packages/frame-kit/skills _artifacts: no matches), so its guidance does not change.",
+      "reason": "The station spacing a frame can set is unchanged; Borderless drops its override and the notes say how bands are centered. The only shipped skill, psd-import, names no station, section or spacing options.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/station/config.ts at 143f8fe3b85165f41e61f128ee70896eceda8c11"
+        "Changed: packages/frame-borderless/src/station/config.ts at 91b27cf419db72eca77dac210b9ec59d46ddac28"
       ]
     },
     "source:packages/frame-borderless/src/station/pt/index.ts": {
