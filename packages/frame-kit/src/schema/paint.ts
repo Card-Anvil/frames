@@ -190,9 +190,9 @@ export type IndicatorColor = z.infer<typeof IndicatorColorEnum>;
  * by a bevel lit from below. A type box with an outline (`outlineColor` and
  * `outlineWidth`) outlines the dot the same way, sizes and sets it like one
  * of the line's letters (0.93 of `fontSize` across, at the box's left edge,
- * centered on the box, the type line 0.3 of its width past it), and draws no
- * ring and no bevel unless `ringWidth` or `bevel` asks for them. An app older
- * than contract 1.18 draws no dot.
+ * centered on the box, with 0.2 of its width clear between its outline and
+ * the type line's), and draws no ring and no bevel unless `ringWidth` or
+ * `bevel` asks for them. An app older than contract 1.18 draws no dot.
  */
 export const ColorIndicatorSchema = z.object({
   /**
@@ -217,7 +217,8 @@ export const ColorIndicatorSchema = z.object({
   y: z.number().optional(),
   /**
    * The space between the dot and the type line. Defaults to 0.45 of
-   * `size`, or 0.3 in an outlined type box.
+   * `size`. In an outlined type box it is the space left clear between the
+   * dot's outline and the letters', and defaults to 0.2 of `size`.
    */
   gap: z.number().nonnegative().optional(),
   /** The ring around the dot and the lines between its wedges. Defaults to black. */
