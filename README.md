@@ -488,8 +488,9 @@ the layout paints whatever else it wants over it.
   `size`, as Borderless does. A type box with an outline
   (`outlineColor` and `outlineWidth`) outlines the dot the same way, sizes and
   sets it like one of the line's letters (0.93 of `fontSize` across, at the
-  box's left edge and centered on it, 0.3 of its width before the text), and
-  drops the ring and the bevel. Each field changes one default: `size`, `x` and `y`
+  box's left edge and centered on it), and drops the ring and the bevel.
+  There `gap` is the space left clear between the dot's outline and the
+  letters', 0.2 of the dot's width unless set, so the two never merge. Each field changes one default: `size`, `x` and `y`
   (which move the dot right and down), `gap`, `ringColor`, `ringWidth`,
   `bevel` (`false`, or the band's `width` and where its `light` comes from,
   in degrees clockwise from the right), and a color per wedge:
