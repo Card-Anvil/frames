@@ -529,6 +529,8 @@ export const SectionSpacingSchema = z.object({
   /**
    * Around the text of a section with a marker — a station card's
    * thresholds — in place of `section`. A side left out keeps `section`'s.
+   * A station card's threshold is centered in its band, so there only the
+   * two sides' total counts.
    */
   marked: SectionGapSchema.optional(),
   /** Below the last section's text, to the box's bottom. */
@@ -551,12 +553,12 @@ export const SectionRenderConfigSchema = z.object({
   skipReminder: z.boolean().optional(),
   /**
    * How the column is spaced, for a frame whose printings are spaced
-   * otherwise than Card Anvil sets them: the boxed borderless station cards
-   * set their thresholds closer together, and their text nearer the box's
-   * bottom, than standard ones. Card Anvil spaces a station card as standard
-   * ones are measured: lines 1.315 of the font size, a blank line 0.42 of a
-   * line, 0.8 above the rules and 0.6 below them, 1.05 above a threshold's
-   * text and 0.6 below it, and 1.18 below the last section.
+   * otherwise than Card Anvil sets them. Card Anvil spaces a station card as
+   * printed ones are measured: lines 1.315 of the font size, a blank line
+   * 0.42 of a line, 0.8 above the rules and 0.6 below them, and 1.65 around a
+   * threshold's text (1.05 and 0.6), 2.23 around the last (1.05 and 1.18),
+   * half above it and half below. A band is never so short that its badge
+   * comes near its edges.
    */
   spacing: SectionSpacingSchema.optional(),
 });
@@ -590,7 +592,8 @@ export const StationRenderConfigSchema = z.object({
   /**
    * With `frameAssets.station`, how far right of the abilities box's left
    * edge each threshold's badge is centered, in px, and its threshold in it.
-   * A badge is centered on its band's text, and drawn at its own size.
+   * A badge is centered down its band, as the band's text is, and drawn at
+   * its own size.
    * Defaults to 0: on the edge.
    */
   badgeOffsetX: z.number().optional(),
