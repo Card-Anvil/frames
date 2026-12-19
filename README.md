@@ -172,10 +172,11 @@ as the P/T box is. Each threshold is then centered in its badge, and the badge
 on the text box's border. `bandBacking` tints each band in the card's P/T
 color, cut to the `rules` mask, stronger for later thresholds if its `opacity`
 list climbs. Card Anvil spaces the sections as printed station cards are, in
-line heights; `spacing` sets any of those spaces otherwise, for a frame whose
-printings are spaced differently (the boxed borderless ones sit tighter).
-`spreadBottom` spaces the sections further down than the box they are fitted
-to. A station P/T plate is the layout's own `frameAssets.pt` and `ptImage`, as
+line heights; `sectionConfig.spacing` sets any of those spaces otherwise, for a
+frame whose printings are spaced differently (the boxed borderless ones sit
+tighter): `section` around the rules, `marked` around each threshold's text,
+`lastBelow` under the last band, and `lineHeight` and `paragraph` for the
+lines. A station P/T plate is the layout's own `frameAssets.pt` and `ptImage`, as
 on any creature; Card Anvil draws it beside the threshold the card becomes a
 creature at, centered on its badge.
 The last band's text wraps around the `pt` box, so a Spacecraft's power and

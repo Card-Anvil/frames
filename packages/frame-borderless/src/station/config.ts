@@ -60,10 +60,6 @@ const stationConfig = {
   textPaddingX: 100,
   staticTextPaddingX: 0,
   badgeOffsetX: -55,
-  // The printed borderless station cards set their thresholds closer
-  // together than standard ones, and their text nearer the box's bottom:
-  // measured off Hearthhull, Inspirit and Starship Enterprise.
-  spacing: { threshold: { above: 0.66 }, lastBelow: 0.52 },
   bandBacking: {
     colors: {
       w: "rgb(215, 205, 160)",
@@ -88,4 +84,8 @@ export const borderlessStationLayoutConfig: LayoutConfig = {
     station: { badge: badges },
   },
   stationConfig,
+  // The printed borderless station cards set their thresholds closer
+  // together than standard ones, and their text nearer the box's bottom:
+  // measured off Hearthhull, Inspirit and Starship Enterprise.
+  sectionConfig: { spacing: { marked: { above: 0.66 }, lastBelow: 0.52 } },
 };
