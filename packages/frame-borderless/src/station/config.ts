@@ -5,6 +5,7 @@ import {
   omit,
 } from "@cardanvil/frame-kit";
 
+import * as base from "../regular/base";
 import {
   borderlessNormalBoxes,
   borderlessNormalLayoutConfig,
@@ -80,6 +81,18 @@ export const borderlessStationLayoutConfig: LayoutConfig = {
   boxes,
   frameAssets: {
     ...borderlessNormalLayoutConfig.frameAssets,
+    // A land with Station (a Planet, say) is printed on the plain frame, its
+    // text box without the glow the land frame rings it with: a land draws
+    // its colors from the plain art. No `l`, so a colorless one takes the
+    // plain `base.l` too, not the land frame's own.
+    land: {
+      w: base.w,
+      u: base.u,
+      b: base.b,
+      r: base.r,
+      g: base.g,
+      m: base.m,
+    },
     pt,
     station: { badge: badges },
   },
