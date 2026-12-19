@@ -84,8 +84,4 @@ export const borderlessStationLayoutConfig: LayoutConfig = {
     station: { badge: badges },
   },
   stationConfig,
-  // The printed borderless station cards set their thresholds closer
-  // together than standard ones, and their text nearer the box's bottom:
-  // measured off Hearthhull, Inspirit and Starship Enterprise.
-  sectionConfig: { spacing: { marked: { above: 0.66 }, lastBelow: 0.52 } },
 };
