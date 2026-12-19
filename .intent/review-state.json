@@ -501,6 +501,162 @@
         "Changed: packages/frame-kit/src/cli/symbolFonts.ts at 6b3cb458f99459b22df641b89c0e941bd580e020"
       ]
     },
+    "source:packages/frame-borderless/src/adventureStorybooks/masks/legendary.png": {
+      "fingerprint": "8526a586c7432b41432fb8c6e8b6634cbaa0ba92d9b69be3d37ae27eb3ad35fe",
+      "snapshot": {
+        "packages/frame-borderless/src/adventureStorybooks/masks/legendary.png": "c215b4f0bce0c577fc7e0168dbe230744f5ab14c561d8af55593cd0c2c7b3b5b"
+      },
+      "head": "0931fe9a8ce3f655871abff942f210dedda94871",
+      "outcome": "no-change",
+      "reason": "Only frame art changed: one mask and twelve M15 planeswalker PNGs had thin see-through pixels made solid. psd-import, the only shipped skill, covers building layers from a PSD and describes none of these files, so its guidance still holds.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/adventureStorybooks/masks/legendary.png at 0931fe9a8ce3f655871abff942f210dedda94871"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/regular/b.png": {
+      "fingerprint": "5b7329c645a840e619758faed55a5edcfd95afd7ed74556c27d37bc8bbb8ed90",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/regular/b.png": "6b0e671285dbf8520eb693432f90d2f0bebcfebb9413837e8777cd5372d9df55"
+      },
+      "head": "0931fe9a8ce3f655871abff942f210dedda94871",
+      "outcome": "no-change",
+      "reason": "Only frame art changed: one mask and twelve M15 planeswalker PNGs had thin see-through pixels made solid. psd-import, the only shipped skill, covers building layers from a PSD and describes none of these files, so its guidance still holds.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/regular/b.png at 0931fe9a8ce3f655871abff942f210dedda94871"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/regular/g.png": {
+      "fingerprint": "c2f45af6eb2bd7643546ab5128e2f536a7a2f899efe7f945cd4fa2ff81b5d9f1",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/regular/g.png": "a9a24e13f958627901b1b85e820a0b26f5b626afd749b6acc3b8e00e9e0360ed"
+      },
+      "head": "0931fe9a8ce3f655871abff942f210dedda94871",
+      "outcome": "no-change",
+      "reason": "Only frame art changed: one mask and twelve M15 planeswalker PNGs had thin see-through pixels made solid. psd-import, the only shipped skill, covers building layers from a PSD and describes none of these files, so its guidance still holds.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/regular/g.png at 0931fe9a8ce3f655871abff942f210dedda94871"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/regular/m.png": {
+      "fingerprint": "09cd785fbcf00e91d51f22823e75ab59fb0c04c975c8aa9b180e765112440999",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/regular/m.png": "241a54d1014dd1f92cb0a230674827afd178dc35f039e6e80c037cba32ff665b"
+      },
+      "head": "0931fe9a8ce3f655871abff942f210dedda94871",
+      "outcome": "no-change",
+      "reason": "Only frame art changed: one mask and twelve M15 planeswalker PNGs had thin see-through pixels made solid. psd-import, the only shipped skill, covers building layers from a PSD and describes none of these files, so its guidance still holds.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/regular/m.png at 0931fe9a8ce3f655871abff942f210dedda94871"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/regular/r.png": {
+      "fingerprint": "6ebcf602344d9964679913748cb3fc94ba21090f324c55945bcb4e5a61aa4524",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/regular/r.png": "9f846ffcd7ab31d624e195652a0911b182e920214b4e140cbea4cc07fca125ad"
+      },
+      "head": "0931fe9a8ce3f655871abff942f210dedda94871",
+      "outcome": "no-change",
+      "reason": "Only frame art changed: one mask and twelve M15 planeswalker PNGs had thin see-through pixels made solid. psd-import, the only shipped skill, covers building layers from a PSD and describes none of these files, so its guidance still holds.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/regular/r.png at 0931fe9a8ce3f655871abff942f210dedda94871"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/regular/u.png": {
+      "fingerprint": "2ec89d2d022c22740bcf60a37e39f6a15b5f95fea309eaadb7747d063b86bd2f",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/regular/u.png": "6aa5866d4af649f81a220144df060cd90cf8a5cf40b51425a9ba5fcbdbb29af0"
+      },
+      "head": "0931fe9a8ce3f655871abff942f210dedda94871",
+      "outcome": "no-change",
+      "reason": "Only frame art changed: one mask and twelve M15 planeswalker PNGs had thin see-through pixels made solid. psd-import, the only shipped skill, covers building layers from a PSD and describes none of these files, so its guidance still holds.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/regular/u.png at 0931fe9a8ce3f655871abff942f210dedda94871"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/regular/w.png": {
+      "fingerprint": "1c8bfd81b07103ec905b5424c2d976683488e90060b2267ca1c7f57128c76a74",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/regular/w.png": "efe5cf039f60fcf9f93c8a630598f167698bd7da54ec0f25111e8e67dee0caab"
+      },
+      "head": "0931fe9a8ce3f655871abff942f210dedda94871",
+      "outcome": "no-change",
+      "reason": "Only frame art changed: one mask and twelve M15 planeswalker PNGs had thin see-through pixels made solid. psd-import, the only shipped skill, covers building layers from a PSD and describes none of these files, so its guidance still holds.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/regular/w.png at 0931fe9a8ce3f655871abff942f210dedda94871"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/tall/b.png": {
+      "fingerprint": "728928e3d5ec2f8c9f5a036bdb2e68283ad7209f61c4354d7a7896bccc41f6ef",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/tall/b.png": "9e39503b068d2575db55251cd0f922624ea67c78164c050f2a8f401e3718957c"
+      },
+      "head": "0931fe9a8ce3f655871abff942f210dedda94871",
+      "outcome": "no-change",
+      "reason": "Only frame art changed: one mask and twelve M15 planeswalker PNGs had thin see-through pixels made solid. psd-import, the only shipped skill, covers building layers from a PSD and describes none of these files, so its guidance still holds.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/tall/b.png at 0931fe9a8ce3f655871abff942f210dedda94871"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/tall/g.png": {
+      "fingerprint": "8acf138cd03bcdb8865331fbc7f45248f9be1f67f36918e6e9d121d6de87fff2",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/tall/g.png": "6e81e7be49b464a3b5ed00d0ef466fae7bbdbd5cc65f0575c711856d208dc1ac"
+      },
+      "head": "0931fe9a8ce3f655871abff942f210dedda94871",
+      "outcome": "no-change",
+      "reason": "Only frame art changed: one mask and twelve M15 planeswalker PNGs had thin see-through pixels made solid. psd-import, the only shipped skill, covers building layers from a PSD and describes none of these files, so its guidance still holds.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/tall/g.png at 0931fe9a8ce3f655871abff942f210dedda94871"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/tall/m.png": {
+      "fingerprint": "77b41700cfa775910d23a89cf3b244f6664ceef999f6f47d807a72aac4e58b92",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/tall/m.png": "5a3bbd8b124dee749edb1c7bd2d402eb2561a75a9497203d13b83c94a8ea4817"
+      },
+      "head": "0931fe9a8ce3f655871abff942f210dedda94871",
+      "outcome": "no-change",
+      "reason": "Only frame art changed: one mask and twelve M15 planeswalker PNGs had thin see-through pixels made solid. psd-import, the only shipped skill, covers building layers from a PSD and describes none of these files, so its guidance still holds.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/tall/m.png at 0931fe9a8ce3f655871abff942f210dedda94871"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/tall/r.png": {
+      "fingerprint": "40802d0a9ecaa0e99c8a6a5415637bb99dc8b48e29caa7e1af41b6023f438d2b",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/tall/r.png": "4b11672b09c8145a1968a38a009e21c8407c0d53f8f1009cd636a5a2ce0704f6"
+      },
+      "head": "0931fe9a8ce3f655871abff942f210dedda94871",
+      "outcome": "no-change",
+      "reason": "Only frame art changed: one mask and twelve M15 planeswalker PNGs had thin see-through pixels made solid. psd-import, the only shipped skill, covers building layers from a PSD and describes none of these files, so its guidance still holds.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/tall/r.png at 0931fe9a8ce3f655871abff942f210dedda94871"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/tall/u.png": {
+      "fingerprint": "0e061bc44e9ef8ff97b1fc793bf71e28191315ac1eeccdb9a44d1f9b572905ae",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/tall/u.png": "e21b2704cf1e13e77110a07d1c115afb3d15c1179bd8b617c0a3da02b242ac79"
+      },
+      "head": "0931fe9a8ce3f655871abff942f210dedda94871",
+      "outcome": "no-change",
+      "reason": "Only frame art changed: one mask and twelve M15 planeswalker PNGs had thin see-through pixels made solid. psd-import, the only shipped skill, covers building layers from a PSD and describes none of these files, so its guidance still holds.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/tall/u.png at 0931fe9a8ce3f655871abff942f210dedda94871"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/tall/w.png": {
+      "fingerprint": "90dce858b11d0332005990ef48874e39c29fd67fa0863db70a255fb4e4e7f5bb",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/tall/w.png": "29bd9e0b2e5cdef8ecabb55c6f0398824afac190af21d27c93f263f99cbe1a1b"
+      },
+      "head": "0931fe9a8ce3f655871abff942f210dedda94871",
+      "outcome": "no-change",
+      "reason": "Only frame art changed: one mask and twelve M15 planeswalker PNGs had thin see-through pixels made solid. psd-import, the only shipped skill, covers building layers from a PSD and describes none of these files, so its guidance still holds.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/tall/w.png at 0931fe9a8ce3f655871abff942f210dedda94871"
+      ]
+    },
     "source:packages/frame-borderless-source-material/src/index.test.ts": {
       "fingerprint": "fb925e3d0c862fe6a0997d8173f7355bfad9fd361490dec868de14b89c1a7f7c",
       "snapshot": {
