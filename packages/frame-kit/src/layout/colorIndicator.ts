@@ -43,7 +43,10 @@ interface IndicatorFit {
   x: number;
   /** Where the dot sits against the type box's middle, by its width. */
   y: number;
-  /** The space before the type line against the dot's width. */
+  /**
+   * The space before the type line against the dot's width. In an outlined
+   * box, the space left clear between the dot's outline and the letters'.
+   */
   gap: number;
 }
 
@@ -62,8 +65,9 @@ const PRINTED_FIT: IndicatorFit = {
 /**
  * In an outlined type box, which no printed frame has: the dot sized and set
  * like one of the line's letters, since the outline already makes it larger.
+ * Without a gap between the two outlines they merge into one black shape.
  */
-const OUTLINED_FIT: IndicatorFit = { size: 0.93, x: 0, y: 0, gap: 0.3 };
+const OUTLINED_FIT: IndicatorFit = { size: 0.93, x: 0, y: 0, gap: 0.2 };
 /** The ring's width against the dot's. */
 const DEFAULT_RING_RATIO = 1 / 12;
 /** The lines between wedges against the ring's width. */
@@ -171,7 +175,9 @@ export interface ColorIndicatorPlacement {
   wedges: IndicatorWedge[];
   /**
    * How far right of the type box's left edge the type line starts: past the
-   * dot, and `gap` further.
+   * dot, and `gap` further. In an outlined box, also past both outlines:
+   * each is centered on its edge, so the dot's and the first letter's each
+   * reach half their width into the space between them.
    */
   textOffset: number;
 }
@@ -225,7 +231,8 @@ export function layOutColorIndicator(
       start: (firstStart + i * sweep) % 360,
       sweep,
     })),
-    textOffset: x + size + (config.gap ?? size * fit.gap),
+    textOffset:
+      x + size + (outline?.width ?? 0) + (config.gap ?? size * fit.gap),
   };
 }
 

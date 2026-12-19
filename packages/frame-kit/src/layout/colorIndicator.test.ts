@@ -161,7 +161,11 @@ describe("layOutColorIndicator", () => {
     expect(placed?.radius).toBe(51);
     expect(placed?.x).toBe(370 + 51);
     expect(placed?.y).toBe(2245 + 72);
-    expect(placed?.textOffset).toBeCloseTo(102 * 1.3);
+    // Past the dot and both outlines' halves, then a gap clear of them.
+    expect(placed?.textOffset).toBeCloseTo(102 + 44 + 102 * 0.2);
+    expect(
+      layOutColorIndicator(["U"], outlined, { size: 100, gap: 10 })?.textOffset,
+    ).toBe(100 + 44 + 10);
 
     const asked = layOutColorIndicator(["U"], outlined, {
       ringWidth: 5,
