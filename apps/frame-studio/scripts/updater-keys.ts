@@ -61,8 +61,8 @@ if (!existsSync(KEY)) {
     "--ci",
     "-w",
     KEY,
-    "-p",
-    password,
+    // As one argument: a password that starts with "-" would read as a flag.
+    `--password=${password}`,
   ]);
   writeFileSync(PASSWORD, password, { mode: 0o600 });
   console.log(`Made ${KEY}, with its password in ${PASSWORD}. Back both up.`);
