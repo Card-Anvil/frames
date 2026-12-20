@@ -122,7 +122,9 @@ Rules for the app:
 - **Shared state lives in a Zustand store** in `src/stores/` (`recentRepos.ts` is the pattern):
   select the slice a component needs, never the whole store.
 - **Imports inside the app use `#/`** (`#/components/AppHeader`).
-- **It updates itself** from the `frame-studio-updater` release, which
+- **It updates itself** — checking at start-up, every half hour and from the start screen's button,
+  one check at a time, never in development (`src/stores/updates.ts`) — from the
+  `frame-studio-updater` release, which
   `.github/workflows/updater-frame-studio.yml` points at a release when its draft is published.
   Release builds sign updates with the `FRAME_STUDIO_UPDATER_KEY` and
   `FRAME_STUDIO_UPDATER_KEY_PASSWORD` secrets; `pnpm --filter frame-studio updater:keys --secrets`
