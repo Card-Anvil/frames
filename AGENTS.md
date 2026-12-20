@@ -91,8 +91,12 @@ The desktop app for making and managing a frames repository, scaffolded from
   (`src-tauri/src/sidecar.rs`). It hosts what needs Node: frame-kit's `./studio` (the loaded frames
   and the edit engine) and the preview build Card Anvil links. The window reaches it over HTTP on
   127.0.0.1 with a token, through `src/sidecar.ts` only, which Storybook mocks. `pnpm sidecar:build`
-  bundles it to `sidecar/dist/main.js`; `tauri dev` runs that first. Types both sides share are in
-  `src/sidecarProtocol.ts`.
+  bundles it to `sidecar/dist/main.js`; `tauri dev` runs that first, with the `node` on your PATH.
+  Types both sides share are in `src/sidecarProtocol.ts`. **An installed app carries its own Node**:
+  `pnpm sidecar:stage` (run by the release config, `tauri.release.conf.json`) puts the bundle, the
+  Node running the script, its corepack, and Vite and TypeScript for the target in
+  `src-tauri/resources/sidecar` (ignored). Users install neither Node nor pnpm: a repository with
+  no `node_modules` is installed by the sidecar through corepack (`sidecar/dependencies.ts`).
 - `apps/frame-studio/src/editor` — the studio itself: canvas, boxes, masks, knobs and settings.
 
 Rules for the app:
@@ -111,7 +115,11 @@ Rules for the app:
   says which, and Storybook mocks it as Windows. **Dialogs and drawers open below the header and
   leave it usable:** import them from `#/components/ui/dialog` and `#/components/ui/drawer`,
   never the UI package's (oxlint enforces it).
-- **Shared state lives in a Zustand store** in `src/stores/` (`preferences.ts` is the pattern):
+- **Git and GitHub are set up on the first run** (`src/components/setup`). Git is the one tool the
+  app doesn't carry. GitHub sign-in is the device flow (`src-tauri/src/github.rs`), with the token
+  in the system keychain; it never reaches the window. It needs the OAuth app's client id at build
+  time, from the `FRAME_STUDIO_GITHUB_CLIENT_ID` variable; a build without one says it can't sign in.
+- **Shared state lives in a Zustand store** in `src/stores/` (`recentRepos.ts` is the pattern):
   select the slice a component needs, never the whole store.
 - **Imports inside the app use `#/`** (`#/components/AppHeader`).
 - **It updates itself** from the `frame-studio-updater` release, which
@@ -122,7 +130,8 @@ Rules for the app:
   every installed copy.
 - **It releases from `.github/workflows/release-frame-studio.yml`**: set the version in
   `apps/frame-studio/src-tauri/tauri.conf.json`, push the tag `frame-studio@v<version>` (or run the
-  workflow by hand), then publish the draft release once its installers are attached. Load the
+  workflow by hand), then publish the draft release once its installers are attached. macOS builds
+  once per processor, since the Node it carries is made for one. Load the
   `release-frame-studio` skill to cut one. Its releases, like frame-kit's, must not take
   `releases/latest`.
 - **`docs/screenshots/frame-studio` follows the UI.** `pnpm --filter frame-studio screenshots`

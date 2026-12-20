@@ -96,6 +96,8 @@ export const sidecar = {
   repo: () => json<RepoState>(sidecarFetch("/api/repo")),
   /** Opens the frames repository in `root`, closing any other. Resolves once its frames load. */
   openRepo: (root: string) => json<RepoState>(post("/api/repo", { root })),
+  /** Installs the chosen repository's dependencies again, after an install that failed. */
+  retryInstall: () => json<RepoState>(post("/api/repo/install", {})),
   /** Closes the open repository and empties the preview folder. */
   closeRepo: () => json<RepoState>(post("/api/repo/close", {})),
   /** Calls `listener` with every event the sidecar sends. Returns how to stop. */

@@ -12,11 +12,12 @@ export interface UseRepo {
   readonly opening: string | undefined;
   readonly open: (root: string) => Promise<void>;
   readonly close: () => Promise<void>;
+  readonly retryInstall: () => Promise<void>;
 }
 
 /**
  * The open repository and its preview build, kept current from the sidecar's events: opening,
- * closing and every rebuild.
+ * closing, installing its dependencies, and every rebuild.
  */
 export function useRepo(): UseRepo {
   const [state, setState] = useState<RepoState>();
@@ -39,6 +40,22 @@ export function useRepo(): UseRepo {
       if (event.type === "preview") {
         setState((current) =>
           current ? { ...current, preview: event.status } : current,
+        );
+      } else if (event.type === "install") {
+        setState((current) =>
+          current ? { ...current, install: event.status } : current,
+        );
+      } else if (event.type === "repo") {
+        // Opened once its dependencies installed, or opened or closed elsewhere: ask again.
+        sidecar.repo().then(
+          (next) => {
+            if (live) {
+              setState(next);
+            }
+          },
+          (error: unknown) => {
+            showError("Lost touch with Frame Studio's helper", error);
+          },
         );
       }
     });
@@ -68,5 +85,13 @@ export function useRepo(): UseRepo {
     }
   };
 
-  return { state, opening, open, close };
+  const retryInstall = async () => {
+    try {
+      setState(await sidecar.retryInstall());
+    } catch (error) {
+      showError("Couldn't install again", error);
+    }
+  };
+
+  return { state, opening, open, close, retryInstall };
 }

@@ -1,6 +1,8 @@
 //! The desktop app: Tauri commands over `frame-studio-core`, and the sidecar that hosts frame-kit.
 //! The window only shows what these answer; the work happens in the core and the sidecar.
 
+mod git;
+mod github;
 mod sidecar;
 
 use std::sync::Arc;
@@ -49,8 +51,14 @@ pub fn run() {
             .build();
         builder.plugin(tauri_plugin_process::init()).plugin(updater)
     };
+    // reqwest and the updater both use rustls, and leave choosing its crypto to the app. ring, as
+    // the updater picks when none is installed: deprecated in favour of aws-lc-rs, which would
+    // need CMake and NASM to build.
+    #[allow(deprecated)]
+    let _ = rustls::crypto::ring::default_provider().install_default();
     builder
         .manage(Arc::new(Sidecar::new()))
+        .manage(github::SignIn::default())
         .setup(|app| {
             // A sidecar that won't start is reported by `sidecar_info`, in the window.
             if let Err(error) = sidecar::start(app.handle()) {
@@ -59,7 +67,15 @@ pub fn run() {
             open_main_window(app)?;
             Ok(())
         })
-        .invoke_handler(tauri::generate_handler![sidecar::sidecar_info])
+        .invoke_handler(tauri::generate_handler![
+            sidecar::sidecar_info,
+            git::git_status,
+            github::github_status,
+            github::github_sign_in_start,
+            github::github_sign_in_finish,
+            github::github_sign_in_cancel,
+            github::github_sign_out,
+        ])
         .build(tauri::generate_context!())
         .expect("the app failed to start")
         .run(|app, event| {

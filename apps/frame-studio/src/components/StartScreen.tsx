@@ -1,7 +1,7 @@
 import { Button, Center, Spinner, Stack, Text } from "@chakra-ui/react";
 import { EmptyState } from "@cardanvil/studio-ui/empty-state";
 import { showError } from "@cardanvil/studio-ui/notify";
-import { LuFolderOpen } from "react-icons/lu";
+import { LuFolderOpen, LuSettings } from "react-icons/lu";
 
 import { api } from "#/api";
 import { useRecentRepos } from "#/stores/recentRepos";
@@ -10,10 +10,12 @@ export interface StartScreenProps {
   /** The folder being opened, while it loads. */
   readonly opening: string | undefined;
   readonly onOpen: (root: string) => void;
+  /** Shows the setup again: Git, and GitHub. */
+  readonly onSetup: () => void;
 }
 
 /** What the window shows with no repository open: open a folder, or one opened before. */
-export function StartScreen({ opening, onOpen }: StartScreenProps) {
+export function StartScreen({ opening, onOpen, onSetup }: StartScreenProps) {
   const roots = useRecentRepos((store) => store.roots);
 
   if (opening !== undefined) {
@@ -66,6 +68,10 @@ export function StartScreen({ opening, onOpen }: StartScreenProps) {
               ))}
             </Stack>
           )}
+          <Button size="sm" variant="ghost" color="fg.muted" onClick={onSetup}>
+            <LuSettings />
+            Git and GitHub setup
+          </Button>
         </Stack>
       </EmptyState>
     </Center>

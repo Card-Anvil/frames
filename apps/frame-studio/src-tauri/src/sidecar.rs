@@ -94,11 +94,9 @@ fn command_for(app: &AppHandle) -> Result<(PathBuf, PathBuf), String> {
         let script = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../sidecar/dist/main.js");
         return Ok((PathBuf::from("node"), script));
     }
-    let resources = app
-        .path()
-        .resource_dir()
-        .map_err(|error| error.to_string())?
-        .join("sidecar");
+    // On Windows the resource folder comes as a verbatim path (`\\?\C:\…`), and Node fails to
+    // run a script named that way.
+    let resources = dunce::simplified(&app.path().resource_dir().map_err(|error| error.to_string())?).join("sidecar");
     let node = resources.join(if cfg!(windows) { "node.exe" } else { "node" });
     Ok((node, resources.join("main.js")))
 }

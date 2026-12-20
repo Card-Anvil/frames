@@ -8,7 +8,7 @@ import { StartScreen } from "./StartScreen";
 
 const meta = {
   component: StartScreen,
-  args: { opening: undefined, onOpen: fn() },
+  args: { opening: undefined, onOpen: fn(), onSetup: fn() },
   parameters: { layout: "fullscreen" },
   beforeEach: () => {
     useRecentRepos.getState().reset();

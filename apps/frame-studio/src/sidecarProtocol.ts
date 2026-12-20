@@ -29,18 +29,32 @@ export interface PreviewStatus {
   readonly error: string | null;
 }
 
+/**
+ * Installing a repository's dependencies, which its frames can't load without. Opening a
+ * repository that has none starts it.
+ */
+export interface InstallStatus {
+  readonly state: "running" | "failed";
+  /** The install's latest output, oldest first. */
+  readonly log: readonly string[];
+  readonly error: string | null;
+}
+
 /** `GET /api/repo`, and the answer to opening or closing one. */
 export interface RepoState {
   /** The open repository's folder, or null before one is opened. */
   readonly root: string | null;
   readonly previewDir: string;
   readonly preview: PreviewStatus | null;
+  /** Its dependencies being installed, before its frames load; null once they have. */
+  readonly install: InstallStatus | null;
 }
 
 /** What `/api/events` sends. */
 export type SidecarEvent =
   | { readonly type: "repo"; readonly root: string | null }
   | { readonly type: "preview"; readonly status: PreviewStatus }
+  | { readonly type: "install"; readonly status: InstallStatus }
   | {
       readonly type: "frame" | "frame-error";
       readonly slug: string;

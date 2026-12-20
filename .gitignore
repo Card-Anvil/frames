@@ -21,3 +21,6 @@ __screenshots__/
 .vitest-attachments/
 target/
 **/src-tauri/gen/
+
+# Frame Studio's sidecar, staged for a release build (scripts/stage-sidecar.ts)
+apps/frame-studio/src-tauri/resources/

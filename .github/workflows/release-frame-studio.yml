@@ -39,6 +39,8 @@ jobs:
           draft=$(gh release view "$GITHUB_REF_NAME" --json isDraft --jq .isDraft 2>/dev/null || echo none)
           echo "published=$([ "$draft" = false ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
 
+      # macOS is built once for each processor, not as one universal app: the Node the sidecar runs
+      # on, and Vite's native parts, are made for one processor each.
       - id: pick
         env:
           # A tag push builds everything.
@@ -46,7 +48,8 @@ jobs:
         run: |
           all='[
             {"platform": "windows", "name": "Windows", "os": "windows-latest", "args": ""},
-            {"platform": "macos", "name": "macOS", "os": "macos-latest", "args": "--target universal-apple-darwin"},
+            {"platform": "macos", "name": "macOS (Apple silicon)", "os": "macos-latest", "args": "--target aarch64-apple-darwin"},
+            {"platform": "macos", "name": "macOS (Intel)", "os": "macos-latest", "args": "--target x86_64-apple-darwin"},
             {"platform": "linux", "name": "Linux", "os": "ubuntu-latest", "args": ""}
           ]'
           echo "matrix=$(jq -c --arg want "$WANT" '[.[] | select($want == "all" or .platform == $want)]' <<< "$all")" >> "$GITHUB_OUTPUT"
@@ -89,6 +92,8 @@ jobs:
 
       - run: pnpm install --frozen-lockfile
 
+      # The release config stages the sidecar first (scripts/stage-sidecar.ts): the Node this job
+      # runs, the one .nvmrc names, with Vite and TypeScript, for the build's target.
       - uses: tauri-apps/tauri-action@v1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -99,6 +104,9 @@ jobs:
           # that uploads the build's source maps. Either unset, and the app is built without it.
           VITE_SENTRY_DSN: ${{ vars.FRAME_STUDIO_SENTRY_DSN }}
           SENTRY_AUTH_TOKEN: ${{ secrets.SENTRY_AUTH_TOKEN }}
+          # Frame Studio's GitHub OAuth app, which signs users in with the device flow (not a
+          # secret). Unset, and the app is built unable to sign in.
+          FRAME_STUDIO_GITHUB_CLIENT_ID: ${{ vars.FRAME_STUDIO_GITHUB_CLIENT_ID }}
         with:
           projectPath: apps/frame-studio
           tauriScript: pnpm tauri

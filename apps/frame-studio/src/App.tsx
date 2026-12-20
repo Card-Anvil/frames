@@ -2,10 +2,13 @@ import { Box, Button, Center, Grid, Spinner } from "@chakra-ui/react";
 import { LuFolderClosed } from "react-icons/lu";
 
 import { AppHeader } from "#/components/AppHeader";
+import { InstallScreen } from "#/components/InstallScreen";
 import { PreviewDrawer } from "#/components/PreviewDrawer";
+import { SetupScreen } from "#/components/setup/SetupScreen";
 import { StartScreen } from "#/components/StartScreen";
 import { Editor } from "#/editor/Editor";
 import { useRepo } from "#/hooks/useRepo";
+import { useSetup } from "#/stores/setup";
 
 /** The last part of a folder's path: what a repository is called in the header. */
 const folderName = (root: string) =>
@@ -13,6 +16,7 @@ const folderName = (root: string) =>
 
 export function App() {
   const repo = useRepo();
+  const setup = useSetup();
   const root = repo.state?.root ?? null;
 
   return (
@@ -37,10 +41,19 @@ export function App() {
           <Center h="full">
             <Spinner size="lg" />
           </Center>
+        ) : root === null && !setup.done ? (
+          <SetupScreen onDone={setup.finish} />
         ) : root === null ? (
           <StartScreen
+            onSetup={setup.reopen}
             opening={repo.opening}
             onOpen={(next) => void repo.open(next)}
+          />
+        ) : repo.state.install ? (
+          <InstallScreen
+            root={root}
+            status={repo.state.install}
+            onRetry={() => void repo.retryInstall()}
           />
         ) : (
           // Keyed by folder: another repository starts the editor afresh.
