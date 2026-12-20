@@ -8,6 +8,7 @@ import { getCurrentWebview } from "@tauri-apps/api/webview";
 import { open } from "@tauri-apps/plugin-dialog";
 import { openUrl } from "@tauri-apps/plugin-opener";
 
+import type { AccessibleRepo } from "#/bindings/AccessibleRepo";
 import type { Bump } from "#/bindings/Bump";
 import type { FileChange } from "#/bindings/FileChange";
 import type { GitHubAccount } from "#/bindings/GitHubAccount";
@@ -16,6 +17,7 @@ import type { GitStatus } from "#/bindings/GitStatus";
 import type { NewGitHubRepo } from "#/bindings/NewGitHubRepo";
 import type { PublishedRepo } from "#/bindings/PublishedRepo";
 import type { PullRequest } from "#/bindings/PullRequest";
+import type { RepoAccess } from "#/bindings/RepoAccess";
 import type { ReleaseStatus } from "#/bindings/ReleaseStatus";
 import type { RepoChanges } from "#/bindings/RepoChanges";
 import type { SidecarInfo } from "#/bindings/SidecarInfo";
@@ -91,9 +93,20 @@ export const api = {
   githubSignOut: () => invoke<undefined>("github_sign_out"),
   /** `dir`'s `origin` URL, or null for a folder that isn't on GitHub yet. */
   gitRemote: (dir: string) => invoke<string | null>("git_remote", { dir }),
-  /** Makes `repo` on GitHub, commits everything in `dir` and pushes it (`src-tauri/src/publish.rs`). */
+  /** GitHub's page for making `repo`, filled in: the user makes it there. */
+  githubNewRepoUrl: (repo: NewGitHubRepo) =>
+    invoke<string>("github_new_repo_url", { repo }),
+  /**
+   * Commits everything in `dir` and pushes it to `repo`, which the user made on GitHub and gave
+   * Frame Studio (`src-tauri/src/publish.rs`).
+   */
   githubPublish: (dir: string, repo: NewGitHubRepo) =>
     invoke<PublishedRepo>("github_publish", { dir, repo }),
+  /** The repositories the user gave Frame Studio when they installed it. */
+  githubRepositories: () => invoke<AccessibleRepo[]>("github_repositories"),
+  /** Whether Frame Studio can work on the GitHub copy of the repository in `dir`. */
+  githubRepoAccess: (dir: string) =>
+    invoke<RepoAccess>("github_repo_access", { dir }),
   /** Clones a GitHub repository into a new folder under `parent`; resolves to that folder. */
   githubClone: (source: string, parent: string) =>
     invoke<string>("github_clone", { source, parent }),

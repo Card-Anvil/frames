@@ -104,9 +104,11 @@ jobs:
           # that uploads the build's source maps. Either unset, and the app is built without it.
           VITE_SENTRY_DSN: ${{ vars.FRAME_STUDIO_SENTRY_DSN }}
           SENTRY_AUTH_TOKEN: ${{ secrets.SENTRY_AUTH_TOKEN }}
-          # Frame Studio's GitHub OAuth app, which signs users in with the device flow (not a
-          # secret). Unset, and the app is built unable to sign in.
+          # Frame Studio's GitHub App, which signs users in with the device flow: its client id
+          # (not a secret) and its name in github.com/apps/<slug>, for its install page. Without
+          # the id, the app is built unable to sign in.
           FRAME_STUDIO_GITHUB_CLIENT_ID: ${{ vars.FRAME_STUDIO_GITHUB_CLIENT_ID }}
+          FRAME_STUDIO_GITHUB_APP_SLUG: ${{ vars.FRAME_STUDIO_GITHUB_APP_SLUG }}
         with:
           projectPath: apps/frame-studio
           tauriScript: pnpm tauri

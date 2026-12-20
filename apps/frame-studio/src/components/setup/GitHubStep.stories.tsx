@@ -61,10 +61,17 @@ export const SignedIn: Story = {
     mocked(api.githubStatus).mockResolvedValue({
       available: true,
       account: ADA,
+      installUrl: "https://github.com/apps/frame-studio/installations/new",
     });
   },
   play: async ({ canvas, userEvent }) => {
     await expect(await canvas.findByText(/Signed in as/)).toBeVisible();
+    await userEvent.click(
+      canvas.getByRole("button", { name: "Choose repositories" }),
+    );
+    await expect(api.openInBrowser).toHaveBeenCalledWith(
+      "https://github.com/apps/frame-studio/installations/new",
+    );
     await userEvent.click(canvas.getByRole("button", { name: "Sign out" }));
     await expect(api.githubSignOut).toHaveBeenCalled();
     await expect(
@@ -100,12 +107,13 @@ export const CancelsSigningIn: Story = {
   },
 };
 
-/** A build with no OAuth app, such as a development build: it says so, with nothing to press. */
+/** A build with no GitHub App, such as a development build: it says so, with nothing to press. */
 export const Unavailable: Story = {
   beforeEach: () => {
     mocked(api.githubStatus).mockResolvedValue({
       available: false,
       account: null,
+      installUrl: "https://github.com/apps/frame-studio/installations/new",
     });
   },
   play: async ({ canvas }) => {

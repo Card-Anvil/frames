@@ -33,7 +33,7 @@ rustls = { version = "0.23", default-features = false, features = [
   "ring",
   "std",
 ] }
-tokio = { version = "1", features = ["time"] }
+tokio = { version = "1", features = ["time", "sync"] }
 # Paths without Windows' `\\?\` prefix, which Node can't run a script from.
 dunce = "1"
 # The GitHub token, in the platform's keychain.
