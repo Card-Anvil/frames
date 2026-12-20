@@ -1588,27 +1588,27 @@
       ]
     },
     "source:apps/frame-studio/src/components/UpdateButton.stories.tsx": {
-      "fingerprint": "3d06cc5df8ed3367808fd931eb87c671059a38bbe5ad623a0e995d4f863e0ae6",
+      "fingerprint": "7d8b3766789503c978c94adaad8b19b9f9fa2154cb449bad88b7880526ebeb7d",
       "snapshot": {
-        "apps/frame-studio/src/components/UpdateButton.stories.tsx": "64205154c970919b39c29c0d8a9d0028dce00548e78e7cbb90d3403933f1c64d"
+        "apps/frame-studio/src/components/UpdateButton.stories.tsx": "d51a2a9728310980466981aa8eb6ce2ac117f71f56d3d49516074af5ae51b59e"
       },
-      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "head": "5f60a33f4e53daab9db6e845901a224d9fb87ad1",
       "outcome": "no-change",
-      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "reason": "Frame Studio's update checks; not a source of the psd-import skill.",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/UpdateButton.stories.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+        "Changed: apps/frame-studio/src/components/UpdateButton.stories.tsx at 5f60a33f4e53daab9db6e845901a224d9fb87ad1"
       ]
     },
     "source:apps/frame-studio/src/components/UpdateButton.tsx": {
-      "fingerprint": "ec2e2242bf55e0fdd55a19249533d00a950b21fbb1a70bfd4debc915f80e58fc",
+      "fingerprint": "7a87ded2e533e42dd91a6dd927b1fcf381b3092cdb17311a6138ae61d3ab9735",
       "snapshot": {
-        "apps/frame-studio/src/components/UpdateButton.tsx": "29c559a2cdd55ed4f544f9d304ac94d568e2312b0e8936c192ab5fe2121a8766"
+        "apps/frame-studio/src/components/UpdateButton.tsx": "a0d4595d5a7423ce02015a8d875a2f06bdbaab1ef98ca889e8002cc7364d980f"
       },
-      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "head": "5f60a33f4e53daab9db6e845901a224d9fb87ad1",
       "outcome": "no-change",
-      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "reason": "Frame Studio's update checks; not a source of the psd-import skill.",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/UpdateButton.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+        "Changed: apps/frame-studio/src/components/UpdateButton.tsx at 5f60a33f4e53daab9db6e845901a224d9fb87ad1"
       ]
     },
     "source:apps/frame-studio/src/components/WindowControls.stories.tsx": {
@@ -1672,15 +1672,15 @@
       ]
     },
     "source:apps/frame-studio/src/main.tsx": {
-      "fingerprint": "6e8b0e95000fe97e2c97554d507111e8eeb016224b56132b03022d9eb5f4e501",
+      "fingerprint": "9d10cc7b9898cb51e4f6ea4f4f7c4dd1eadf6306b11b7981dd92298ece44d678",
       "snapshot": {
-        "apps/frame-studio/src/main.tsx": "8a0b1990024d344a8b54eef440730d2948daaf29fdd3482f32ff2a1e4f4e1408"
+        "apps/frame-studio/src/main.tsx": "98d6b23d50a71eee413b1f9b9745f6d728c8bc2e9cd91d8502aefcc17e76f8f4"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "5f60a33f4e53daab9db6e845901a224d9fb87ad1",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's update checks; not a source of the psd-import skill.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/src/main.tsx at 5f60a33f4e53daab9db6e845901a224d9fb87ad1"
       ]
     },
     "source:apps/frame-studio/src/sentry.ts": {
@@ -2536,15 +2536,15 @@
       ]
     },
     "source:apps/frame-studio/src/components/StartScreen.tsx": {
-      "fingerprint": "7706efc6a263c532ff9461fa623df467c3530e4411482fcc0da11278d9ee7007",
+      "fingerprint": "12f31c8af1073cb2441a766d8e874dba8da7dd98a5570154faf428452734ea8e",
       "snapshot": {
-        "apps/frame-studio/src/components/StartScreen.tsx": "f7b281ad80640610fb3e16b8dd081b132e7dafa88cb79407cc868d45f004b4e1"
+        "apps/frame-studio/src/components/StartScreen.tsx": "c6ebcc59552fe79fb62abeedc111cb7c26b2427dd75184406b60efe960701ce6"
       },
-      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "head": "5f60a33f4e53daab9db6e845901a224d9fb87ad1",
       "outcome": "no-change",
-      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "reason": "Frame Studio's update checks; not a source of the psd-import skill.",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/StartScreen.tsx at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+        "Changed: apps/frame-studio/src/components/StartScreen.tsx at 5f60a33f4e53daab9db6e845901a224d9fb87ad1"
       ]
     },
     "source:apps/frame-studio/src/editor/Editor.tsx": {
@@ -4237,6 +4237,54 @@
       "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
       "evidence": [
         "Changed: packages/studio-ui/src/components/ui/avatar.tsx at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+      ]
+    },
+    "source:apps/frame-studio/src/components/CheckForUpdates.stories.tsx": {
+      "fingerprint": "2223558abc88ffd2c05a5121c811c19e4d242516ad40b5b16c1a2f81e465c8f6",
+      "snapshot": {
+        "apps/frame-studio/src/components/CheckForUpdates.stories.tsx": "3286059be2cd959ac254e4fdafc26ed42e064ece383377c6a1657c5ff119b05d"
+      },
+      "head": "5f60a33f4e53daab9db6e845901a224d9fb87ad1",
+      "outcome": "no-change",
+      "reason": "Frame Studio's update checks; not a source of the psd-import skill.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/CheckForUpdates.stories.tsx at 5f60a33f4e53daab9db6e845901a224d9fb87ad1"
+      ]
+    },
+    "source:apps/frame-studio/src/components/CheckForUpdates.tsx": {
+      "fingerprint": "068b6e7c816c505121df95f9189e57427f6a24ada31592534ebccbfd7138971c",
+      "snapshot": {
+        "apps/frame-studio/src/components/CheckForUpdates.tsx": "f644e03750d148a77e21e75f86534a89988767b315fc58e6b8f8dc5f5ee74790"
+      },
+      "head": "5f60a33f4e53daab9db6e845901a224d9fb87ad1",
+      "outcome": "no-change",
+      "reason": "Frame Studio's update checks; not a source of the psd-import skill.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/CheckForUpdates.tsx at 5f60a33f4e53daab9db6e845901a224d9fb87ad1"
+      ]
+    },
+    "source:apps/frame-studio/src/stores/updates.test.ts": {
+      "fingerprint": "9b4352a9e1dee9fd97015560b5150f0994c807c8610cf8e706b45db12ffeacc5",
+      "snapshot": {
+        "apps/frame-studio/src/stores/updates.test.ts": "0a20f6c494e5553692d03d65b9893c8b2f4371668382250dac78e4e7132b4e58"
+      },
+      "head": "5f60a33f4e53daab9db6e845901a224d9fb87ad1",
+      "outcome": "no-change",
+      "reason": "Frame Studio's update checks; not a source of the psd-import skill.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/stores/updates.test.ts at 5f60a33f4e53daab9db6e845901a224d9fb87ad1"
+      ]
+    },
+    "source:apps/frame-studio/src/stores/updates.ts": {
+      "fingerprint": "f629f4cf35272672f261e9a25ca7f8127ca6cc8d99bc8d062ec4a0481ab5e702",
+      "snapshot": {
+        "apps/frame-studio/src/stores/updates.ts": "9024decadfcd136c623f66e46f61acc8cb5e306a057b3ddc0ca170b296fd576d"
+      },
+      "head": "5f60a33f4e53daab9db6e845901a224d9fb87ad1",
+      "outcome": "no-change",
+      "reason": "Frame Studio's update checks; not a source of the psd-import skill.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/stores/updates.ts at 5f60a33f4e53daab9db6e845901a224d9fb87ad1"
       ]
     }
   }
