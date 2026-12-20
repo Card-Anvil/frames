@@ -72,6 +72,9 @@ export interface FrameSummary {
   layouts: string[];
   /** Checked, never released. */
   private: boolean;
+  /** The newest load's problems, counted. */
+  errors: number;
+  warnings: number;
 }
 
 export interface StudioInfo {

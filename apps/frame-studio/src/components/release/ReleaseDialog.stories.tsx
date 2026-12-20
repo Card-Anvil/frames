@@ -28,6 +28,8 @@ export const SuggestsMinor: Story = {
         stale: false,
         layouts: ["normal"],
         private: false,
+        errors: 0,
+        warnings: 0,
       },
       {
         slug: "showcase",
@@ -36,6 +38,8 @@ export const SuggestsMinor: Story = {
         stale: false,
         layouts: ["normal"],
         private: false,
+        errors: 0,
+        warnings: 0,
       },
     ]);
   },
