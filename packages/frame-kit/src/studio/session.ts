@@ -65,6 +65,10 @@ export interface FrameSummary {
   readonly id: string;
   readonly name: string;
   readonly stale: boolean;
+  /** Its layouts' keys, sorted, as a release's `frame-index.json` lists them. */
+  readonly layouts: readonly string[];
+  /** Checked, but never released. */
+  readonly private: boolean;
 }
 
 interface Entry {
@@ -259,6 +263,14 @@ export async function startSession(
           id: entry.payload.id,
           name: entry.payload.name,
           stale: entry.payload.stale,
+          layouts: [
+            ...new Set(
+              entry.payload.slots
+                .filter((slot) => slot.variant === null)
+                .map((slot) => slot.layout),
+            ),
+          ].sort(),
+          private: entry.discovered.meta.private,
         }))
         .sort((a, b) => a.slug.localeCompare(b.slug)),
     get: (slug) => cache.get(slug),

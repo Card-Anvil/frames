@@ -72,7 +72,13 @@ describe("startSession", () => {
     session = await startSession(root);
     const entry = session.get("fixture");
 
-    expect(session.list().map((frame) => frame.slug)).toEqual(["fixture"]);
+    expect(session.list()).toEqual([
+      expect.objectContaining({
+        slug: "fixture",
+        layouts: ["normal"],
+        private: false,
+      }),
+    ]);
     expect(entry?.payload.canvas).toEqual({ width: 3264, height: 4440 });
     expect(
       entry?.payload.slots.map((slot) => `${slot.layout}.${slot.key}`).sort(),
