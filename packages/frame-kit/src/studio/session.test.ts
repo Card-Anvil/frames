@@ -77,6 +77,7 @@ describe("startSession", () => {
         slug: "fixture",
         layouts: ["normal"],
         private: false,
+        errors: 0,
       }),
     ]);
     expect(entry?.payload.canvas).toEqual({ width: 3264, height: 4440 });
@@ -123,6 +124,8 @@ describe("startSession", () => {
     expect(after?.payload.stale).toBe(true);
     expect(after?.payload.frame).toEqual(before);
     expect(after?.payload.staleProblems?.length ?? 0).toBeGreaterThan(0);
+    // The list counts the failed load's problems, not the last good one's.
+    expect(session.list()[0]?.errors ?? 0).toBeGreaterThan(0);
   });
 
   it("recovers once the source parses again", async () => {

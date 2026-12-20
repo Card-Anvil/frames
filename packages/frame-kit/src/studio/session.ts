@@ -69,6 +69,9 @@ export interface FrameSummary {
   readonly layouts: readonly string[];
   /** Checked, but never released. */
   readonly private: boolean;
+  /** The newest load's problems, counted: when it failed, those of the load that failed. */
+  readonly errors: number;
+  readonly warnings: number;
 }
 
 interface Entry {
@@ -89,6 +92,17 @@ export interface StudioSession {
   watchDirs: () => string[];
   reload: (only?: readonly string[]) => Promise<string[]>;
   close: () => Promise<void>;
+}
+
+/** How many of `problems` are errors, and how many warnings. */
+function countProblems(problems: readonly Problem[]): {
+  errors: number;
+  warnings: number;
+} {
+  const errors = problems.filter(
+    (problem) => problem.severity === "error",
+  ).length;
+  return { errors, warnings: problems.length - errors };
 }
 
 /** Every box/asset/mask set a loaded frame actually defines. */
@@ -271,6 +285,11 @@ export async function startSession(
             ),
           ].sort(),
           private: entry.discovered.meta.private,
+          ...countProblems(
+            entry.payload.stale
+              ? (entry.payload.staleProblems ?? [])
+              : entry.payload.problems,
+          ),
         }))
         .sort((a, b) => a.slug.localeCompare(b.slug)),
     get: (slug) => cache.get(slug),
