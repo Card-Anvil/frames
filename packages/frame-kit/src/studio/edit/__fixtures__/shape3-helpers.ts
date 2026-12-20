@@ -1,5 +1,5 @@
 // Helper shapes: frame-kit's `omit`, and a local single-expression function.
-import { omit } from "../../../../authoring/omit.js";
+import { omit } from "../../../authoring/omit.js";
 
 const baseBoxes = {
   art: { x: 144, y: 144, width: 2976, height: 2172 },

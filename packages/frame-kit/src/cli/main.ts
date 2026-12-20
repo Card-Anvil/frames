@@ -11,7 +11,6 @@ import { runPsd } from "./psd/command.js";
 import { Reporter, inGitHubActions } from "./report.js";
 import { SCHEMA_NAMES, type SchemaName, toJsonSchema } from "./schema.js";
 import { stableStringify } from "./stableJson.js";
-import { runStudio } from "./studio/serve.js";
 import { type Rect, trimImages } from "./trim.js";
 import { watchFrames } from "./watch.js";
 
@@ -22,7 +21,6 @@ Usage:
   frame-kit build --out <dir> [options]  check every frame, then pack each one
   frame-kit schema <name> [--out <file>] print a format as JSON Schema
                                          (${SCHEMA_NAMES.join(" | ")})
-  frame-kit studio [options]             open the visual box editor
   frame-kit trim <png...> [options]      cut images down to their visible
                                          pixels, and say where they sit
   frame-kit psd <export|assets> ...      build frame assets from a layered
@@ -52,20 +50,9 @@ trim only:
   --out <dir>           write trimmed images here instead of replacing them
   --dry-run             say what would be cut, write nothing
 
-studio only:
-  --port <n>            port to serve on (default: 4620)
-  --host <h>            interface to bind (default: 127.0.0.1)
-  --open                open the studio in your browser
-  --dev                 serve the studio's own UI from source, with hot
-                        reloading (only inside the frames workspace)
-  --no-write            serve read-only; refuse every edit
-
 A trimmed image keeps its pixels exactly, and records where it sits on the
 sheet so a second trim still reports that position. Put the position in the
 frame where the field asks for one, such as a Saga's bannerOrigin.
-
-The studio edits the literals in your source when you drag a box, so run it on
-a clean working tree. It needs TypeScript installed to find them.
 
 A frame is any directory containing a frame.meta.json. One with "private": true
 is checked by validate but never built.
@@ -376,9 +363,6 @@ async function main(argv: string[]): Promise<number> {
   }
   if (command === "schema") {
     return await runSchema(argv.slice(1));
-  }
-  if (command === "studio") {
-    return await runStudio(argv.slice(1));
   }
   if (command === "trim") {
     return await runTrim(argv.slice(1));

@@ -1,4 +1,4 @@
-import { CollectorInfoLine } from "../schema/collectorInfo.js";
+import type { CollectorInfoLine } from "../schema/collectorInfo.js";
 
 /**
  * Default collector info layout with two lines, left-aligned.

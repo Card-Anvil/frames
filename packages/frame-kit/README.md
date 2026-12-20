@@ -74,6 +74,7 @@ const collectorBounds = {
 | `@cardanvil/frame-kit`           | The schemas (`FrameSchema`, `LayoutConfigSchema`, `FrameAssetsSchema`, …), the inferred types (`Frame`, `LayoutConfig`, `CardBoxes`, `TextBox`, `Layout`), and the authoring helpers |
 | `@cardanvil/frame-kit/manifest`  | The distributable format: `frameToManifest`, `manifestToFrame`, `walkAssets`, `FrameManifestSchema`, `isContractCompatible`, `assertDeclarative`                                     |
 | `@cardanvil/frame-kit/packaging` | The packaging tools the CLI is built on: `validateFrames`, `buildFrames`, `FrameIndexSchema`. Needs Node and Vite, so it is deliberately not on the main entry point                 |
+| `@cardanvil/frame-kit/studio`    | What Frame Studio runs to open a frames repository: `openStudio`, which loads its frames, answers the studio's HTTP routes and edits frame source. Needs Node, Vite and TypeScript   |
 
 ## The `frame-kit` command
 
@@ -180,29 +181,11 @@ draws exactly as before. Each trimmed image also records its position in an
 than in itself. Without `--out` each image replaces its original. Only 8-bit
 PNGs are trimmed: decoding 16 bits a channel would lose detail.
 
-### `frame-kit studio`
+### The studio
 
-```bash
-frame-kit studio [--root <dir>] [--port <n>] [--frame <slug>] [--no-write]
-```
-
-A visual box editor, served from `dist/studio` and opened at
-<http://localhost:4620>. It loads frames through the same Vite SSR loader
-`validate` uses, so what it draws is the validated frame, and it reloads when a
-source file changes.
-
-The card name and type line are previewed in Beleren at the authored size and
-flagged when they overflow — one line each, with no wrapping, symbols or
-auto-shrink, so the app remains the authority on a full render.
-
-Working on the studio's own UI: `--dev` serves it from source with hot
-reloading, on the same port as the API, so one command covers both. It needs
-the UI's source, which only exists inside the frames workspace.
-
-Dragging a box rewrites the literal it came from, in place — nothing is
-reprinted, so comments and formatting survive. Editing needs `typescript`
-installed (an optional peer); without it the studio still runs read-only. Values
-that are not written as literals are reported as such rather than edited.
+The visual box editor is Frame Studio, a desktop app in this repository
+(`apps/frame-studio`). It was `frame-kit studio` until 0.12; that command is
+gone. The app runs frame-kit's `./studio` export in a Node process of its own.
 
 ### `frame-kit psd`
 

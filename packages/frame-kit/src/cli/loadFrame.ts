@@ -70,7 +70,10 @@ export async function startFrameServer(root: string): Promise<FrameServer> {
     appType: "custom",
     logLevel: "warn",
     // Nothing is ever served over HTTP; the module runner is the whole point.
-    server: { middlewareMode: true, hmr: false, watch: null },
+    // `ws: false` too: Vite 8 opens its socket even with HMR off, and two
+    // servers (the studio's and a watch build's) then fight over its port.
+    // Vite 6 and 7 have no `ws` option and ignore it.
+    server: { middlewareMode: true, hmr: false, ws: false, watch: null },
     build: {
       // Vite inlines small assets as data URLs in serve mode too, not just at
       // build time. A data URL has no file to package, so an SVG mask under

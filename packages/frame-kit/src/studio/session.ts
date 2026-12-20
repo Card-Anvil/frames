@@ -1,25 +1,25 @@
 import path from "node:path";
 
-import { walkAssets } from "../../manifest/walk.js";
-import { setAtPath } from "../../manifest/walk.js";
-import type { Frame } from "../../schema/frame.js";
+import { walkAssets } from "../manifest/walk.js";
+import { setAtPath } from "../manifest/walk.js";
+import type { Frame } from "../schema/frame.js";
 import {
   DEFAULT_CANVAS_HEIGHT,
   DEFAULT_CANVAS_WIDTH,
-} from "../../schema/frame.js";
-import { FrameSchema } from "../../schema/frame.js";
-import { loadFrames } from "../api.js";
+} from "../schema/frame.js";
+import { FrameSchema } from "../schema/frame.js";
+import { loadFrames } from "../cli/api.js";
 import {
   type DiscoveredFrame,
   discoverFrames,
   relativePosix,
-} from "../discover.js";
+} from "../cli/discover.js";
 import {
   type FrameServer,
   invalidateFrameModules,
   startFrameServer,
-} from "../loadFrame.js";
-import { type Problem, Reporter } from "../report.js";
+} from "../cli/loadFrame.js";
+import { type Problem, Reporter } from "../cli/report.js";
 import { type LayoutSlot, layoutSlots } from "./boxSets.js";
 import { createSourceIndex } from "./edit/sourceIndex.js";
 import {

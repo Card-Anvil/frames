@@ -8,7 +8,7 @@ import { loadTypeScript } from "./ts.js";
 
 const fixtures = path.join(import.meta.dirname, "__fixtures__");
 const entryFile = path.join(fixtures, "shape2-config.ts");
-const root = path.resolve(import.meta.dirname, "../../../..");
+const root = path.resolve(import.meta.dirname, "../../..");
 
 let ctx: ResolveContext;
 
