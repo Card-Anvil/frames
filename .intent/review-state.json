@@ -3,11 +3,11 @@
   "baseline": "59ebf05118988a349344e9387585a463a67c6f2c",
   "items": {
     "skill:packages/frame-kit/skills/psd-import/SKILL.md": {
-      "fingerprint": "3d6ba0b161474cd197a850dbb118c7f3302f89c8189121fa4aa0347fb5eb339c",
+      "fingerprint": "7cdbf4cc5db7c7b5948201c54c86faf178bf3e2b6e639fa5df6725ed01e6d12e",
       "snapshot": {
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
         "packages/frame-kit/skills/psd-import/SKILL.md": "fddf0caffbae36aaec3d9dae923c6f156c3328784c61ff56cd058870f8039281",
-        "packages/frame-kit/skills/psd-import/references/recipe.md": "78a14e6c466212b5f735bd5bed00f901110f4033b6e3e27548c16f0f82413101",
+        "packages/frame-kit/skills/psd-import/references/recipe.md": "37f939d1bee12d62d1b556136e0f3f6670b95c7b13cb9cfc316240046172956b",
         "packages/frame-kit/src/cli/psd/assets.test.ts": "e444ed1289a0c41a2f08ccdb9a60313be2e54c8c920755595bf976d2f049ae59",
         "packages/frame-kit/src/cli/psd/assets.ts": "193b4818c0ac968293430fed2b827e432f73a161e23823bf3820c8546531d28c",
         "packages/frame-kit/src/cli/psd/command.ts": "14301f852f5d0e924d00b00c03dd2aa749e48c7b871025cbd0b91aa12ac07dda",
@@ -18,22 +18,22 @@
         "packages/frame-kit/src/cli/psd/recipe.ts": "4cd5cc35281efc58eda5f2ab500aafc32eb42588a270e77bac082a6e8e762add",
         "packages/frame-kit/src/layout/frameLayers.ts": "4f3f4d8c015cb4f3b44ddf9678f743dfaff023cf9cb2e6c7ed568cf41effba1b"
       },
-      "head": "59ebf05118988a349344e9387585a463a67c6f2c",
+      "head": "8b0af49b3d4c482b769ce2151594309f5a5df3c5",
       "outcome": "no-change",
-      "reason": "Release 0.11.0: library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
+      "reason": "Tooling switch from eslint/prettier to oxlint/oxfmt: recipe.md is re-wrapped only, and the other files are lint config and comments. The skill's guidance is unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 59ebf05118988a349344e9387585a463a67c6f2c"
+        "Changed: packages/frame-kit/skills/psd-import/references/recipe.md at 8b0af49b3d4c482b769ce2151594309f5a5df3c5"
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "f8bf4ecfa91e99d1a9ac1d9ce242f80b2a90154bb4281db8d673690033ec5dad",
+      "fingerprint": "f9a74763fae33e68ec64fcfa4edc9a410329499f511ca9b577d521bc5630a96c",
       "snapshot": {
         "_artifacts/domain_map.yaml": "2075725799e1e1556f61a94d1a800f40ec771ac4221a25be65779663a96f536e",
         "_artifacts/skill_spec.md": "773b28697efb6e27141a28e051824c8c127373b741999efc05367cf42921b930",
         "_artifacts/skill_tree.yaml": "dd26f40cbdf6ea76e51bd01d29c277c2b61a8ffa1983388701a1f784f7cf5747",
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
         "packages/frame-kit/skills/psd-import/SKILL.md": "fddf0caffbae36aaec3d9dae923c6f156c3328784c61ff56cd058870f8039281",
-        "packages/frame-kit/skills/psd-import/references/recipe.md": "78a14e6c466212b5f735bd5bed00f901110f4033b6e3e27548c16f0f82413101",
+        "packages/frame-kit/skills/psd-import/references/recipe.md": "37f939d1bee12d62d1b556136e0f3f6670b95c7b13cb9cfc316240046172956b",
         "packages/frame-kit/src/cli/psd/assets.test.ts": "e444ed1289a0c41a2f08ccdb9a60313be2e54c8c920755595bf976d2f049ae59",
         "packages/frame-kit/src/cli/psd/assets.ts": "193b4818c0ac968293430fed2b827e432f73a161e23823bf3820c8546531d28c",
         "packages/frame-kit/src/cli/psd/command.ts": "14301f852f5d0e924d00b00c03dd2aa749e48c7b871025cbd0b91aa12ac07dda",
@@ -44,23 +44,23 @@
         "packages/frame-kit/src/cli/psd/recipe.ts": "4cd5cc35281efc58eda5f2ab500aafc32eb42588a270e77bac082a6e8e762add",
         "packages/frame-kit/src/layout/frameLayers.ts": "4f3f4d8c015cb4f3b44ddf9678f743dfaff023cf9cb2e6c7ed568cf41effba1b"
       },
-      "head": "59ebf05118988a349344e9387585a463a67c6f2c",
+      "head": "8b0af49b3d4c482b769ce2151594309f5a5df3c5",
       "outcome": "no-change",
-      "reason": "Release 0.11.0: library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
+      "reason": "Tooling switch from eslint/prettier to oxlint/oxfmt: recipe.md is re-wrapped only, and the other files are lint config and comments. The skill's guidance is unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 59ebf05118988a349344e9387585a463a67c6f2c"
+        "Changed: packages/frame-kit/skills/psd-import/references/recipe.md at 8b0af49b3d4c482b769ce2151594309f5a5df3c5"
       ]
     },
     "source:.prettierignore": {
-      "fingerprint": "b4a010cdd34d00a38f6b5bed8c2649fbda1a8118561722100186fe6e75fd4819",
+      "fingerprint": "6b9e10e4e967f462a752ee95fd3fcb4967db2763e3e9228683444db552a4ca05",
       "snapshot": {
-        ".prettierignore": "9d7743b0859e5163052aeff420ea5d019ee52223b333753f25383bf92ccb281a"
+        ".prettierignore": null
       },
-      "head": "a3667b09d8c1ed8daf832f232d747542d4ffc566",
-      "outcome": "updated",
-      "reason": "New psd-import skill written with the frame-kit psd command; checked against the source and a Crimson Fang parity run",
+      "head": "8b0af49b3d4c482b769ce2151594309f5a5df3c5",
+      "outcome": "no-change",
+      "reason": "Tooling switch from eslint/prettier to oxlint/oxfmt: recipe.md is re-wrapped only, and the other files are lint config and comments. The skill's guidance is unchanged.",
       "evidence": [
-        "Changed: .prettierignore at a3667b09d8c1ed8daf832f232d747542d4ffc566"
+        "Changed: .prettierignore at 8b0af49b3d4c482b769ce2151594309f5a5df3c5"
       ]
     },
     "source:README.md": {
@@ -148,15 +148,15 @@
       ]
     },
     "source:.github/workflows/release-frame-kit.yml": {
-      "fingerprint": "cbbc4fd9a6170a76c4b5689a9c7f8b0e82104a066baee26219f747feca9936c2",
+      "fingerprint": "224cb4008682ee4da9b7aa80c8262dc02023421fb886189c47b8a034f9a651be",
       "snapshot": {
-        ".github/workflows/release-frame-kit.yml": "f1cabed434e7116826bbd5fc2b4f16330e0833025a7516d8d992f3418c767ae0"
+        ".github/workflows/release-frame-kit.yml": "b52c01d32af9c9258ba57d1ffad0f00d0dda429d96a2328f47f37759dbbcac96"
       },
-      "head": "2a198a160982b4c724480acc739419ad8c46f1f5",
+      "head": "8b0af49b3d4c482b769ce2151594309f5a5df3c5",
       "outcome": "no-change",
-      "reason": "The release workflow now formats .intent/review-state.json after recording its review; no skill guidance describes the release workflow.",
+      "reason": "Tooling switch from eslint/prettier to oxlint/oxfmt: recipe.md is re-wrapped only, and the other files are lint config and comments. The skill's guidance is unchanged.",
       "evidence": [
-        "Changed: .github/workflows/release-frame-kit.yml at 2a198a160982b4c724480acc739419ad8c46f1f5"
+        "Changed: .github/workflows/release-frame-kit.yml at 8b0af49b3d4c482b769ce2151594309f5a5df3c5"
       ]
     },
     "source:packages/frame-kit/src/layout/boxOverrides.test.ts": {
@@ -276,15 +276,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frame.ts": {
-      "fingerprint": "42020893e3195bc77fce854400f8e429b31d7f5f9ee7e04ebd35372b154f2030",
+      "fingerprint": "5dcf0f8150381345c22a908a6192dbeed6074566a90bf0beed4f3fe129c5ef31",
       "snapshot": {
-        "packages/frame-kit/src/schema/frame.ts": "b52e78bd07c5272627a399249ee0a89f2a255720d6f9c8489903c24aa4486bcb"
+        "packages/frame-kit/src/schema/frame.ts": "6853e4e0b4bc9da1fce50646662044044e5455d510ca33dc986bdef384713988"
       },
-      "head": "91b27cf419db72eca77dac210b9ec59d46ddac28",
+      "head": "8b0af49b3d4c482b769ce2151594309f5a5df3c5",
       "outcome": "no-change",
-      "reason": "The station spacing a frame can set is unchanged; Borderless drops its override and the notes say how bands are centered. The only shipped skill, psd-import, names no station, section or spacing options.",
+      "reason": "Tooling switch from eslint/prettier to oxlint/oxfmt: recipe.md is re-wrapped only, and the other files are lint config and comments. The skill's guidance is unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts at 91b27cf419db72eca77dac210b9ec59d46ddac28"
+        "Changed: packages/frame-kit/src/schema/frame.ts at 8b0af49b3d4c482b769ce2151594309f5a5df3c5"
       ]
     },
     "source:packages/frame-kit/src/schema/index.ts": {
@@ -770,14 +770,16 @@
       "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
     },
     "source:packages/frame-kit/src/schema/frameAssets.ts": {
-      "fingerprint": "4cc38b22702af6dc5c21b6024d16b75fa30b6126746a5c28eb1fc717d078dc89",
+      "fingerprint": "4c4ff9b9791905a4fbc1c2e76991a0db7d06ce82ac7c3c364f1ef20a2a307209",
       "snapshot": {
-        "packages/frame-kit/src/schema/frameAssets.ts": "51030038485ec77d32cedb5eacf4119fbe1f15eefa9625e16899135c7772968c"
+        "packages/frame-kit/src/schema/frameAssets.ts": "6af298da7f11854cb0865111f02a416ea479275b8708e2034bba25253c79d303"
       },
-      "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
+      "head": "8b0af49b3d4c482b769ce2151594309f5a5df3c5",
       "outcome": "no-change",
-      "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "reason": "Tooling switch from eslint/prettier to oxlint/oxfmt: recipe.md is re-wrapped only, and the other files are lint config and comments. The skill's guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/schema/frameAssets.ts at 8b0af49b3d4c482b769ce2151594309f5a5df3c5"
+      ]
     },
     "source:packages/frame-kit/src/schema/layout.ts": {
       "fingerprint": "67aad745bb316c99db9b6f41f05ee77dc8db436b171fd6dc327404c5cfd24168",
@@ -863,6 +865,54 @@
       "reason": "The outlined type box's color indicator gap now runs clear of both outlines. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no layout render options, so its guidance does not change; the README's authoring reference is updated alongside.",
       "evidence": [
         "Changed: packages/frame-kit/src/layout/colorIndicator.ts at f6e167ce6e6d24c57768d74fdd5ecebcf531b063"
+      ]
+    },
+    "source:.oxfmtrc.json": {
+      "fingerprint": "cec28f0164e1f8e75dda11c18b542bb4e8bc54759e5453a5b934e091ac940ec8",
+      "snapshot": {
+        ".oxfmtrc.json": "f0f1f717ba13f313207a0faff0b47e79b4310dd160764bb741dc7edb6238d03c"
+      },
+      "head": "8b0af49b3d4c482b769ce2151594309f5a5df3c5",
+      "outcome": "no-change",
+      "reason": "Tooling switch from eslint/prettier to oxlint/oxfmt: recipe.md is re-wrapped only, and the other files are lint config and comments. The skill's guidance is unchanged.",
+      "evidence": [
+        "Changed: .oxfmtrc.json at 8b0af49b3d4c482b769ce2151594309f5a5df3c5"
+      ]
+    },
+    "source:.oxlintrc.json": {
+      "fingerprint": "d49f33e3e7a3d92db976978350ce19a1c1229a2e0332d8319efe8798bb8485d6",
+      "snapshot": {
+        ".oxlintrc.json": "329373b7a009aceb5f8cc91a73956fc3b2cb77d82906b10f7e1a0b36568821eb"
+      },
+      "head": "8b0af49b3d4c482b769ce2151594309f5a5df3c5",
+      "outcome": "no-change",
+      "reason": "Tooling switch from eslint/prettier to oxlint/oxfmt: recipe.md is re-wrapped only, and the other files are lint config and comments. The skill's guidance is unchanged.",
+      "evidence": [
+        "Changed: .oxlintrc.json at 8b0af49b3d4c482b769ce2151594309f5a5df3c5"
+      ]
+    },
+    "source:eslint.config.js": {
+      "fingerprint": "df80230eaeda473d317619635cec746a35493c58f2e154d573f6f804933816a8",
+      "snapshot": {
+        "eslint.config.js": null
+      },
+      "head": "8b0af49b3d4c482b769ce2151594309f5a5df3c5",
+      "outcome": "no-change",
+      "reason": "Tooling switch from eslint/prettier to oxlint/oxfmt: recipe.md is re-wrapped only, and the other files are lint config and comments. The skill's guidance is unchanged.",
+      "evidence": [
+        "Changed: eslint.config.js at 8b0af49b3d4c482b769ce2151594309f5a5df3c5"
+      ]
+    },
+    "source:packages/frame-kit/src/cli/studio/edit/applyEdits.ts": {
+      "fingerprint": "e8b1b3d5e225f1a72f335bc4f5192f0c3d75b6554e79cfbd45db7cf986d58c66",
+      "snapshot": {
+        "packages/frame-kit/src/cli/studio/edit/applyEdits.ts": "30dc1e397277f57d27624a74e9f98a54e3cc77fbf3302c22e2ae5191d1561626"
+      },
+      "head": "8b0af49b3d4c482b769ce2151594309f5a5df3c5",
+      "outcome": "no-change",
+      "reason": "Tooling switch from eslint/prettier to oxlint/oxfmt: recipe.md is re-wrapped only, and the other files are lint config and comments. The skill's guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/cli/studio/edit/applyEdits.ts at 8b0af49b3d4c482b769ce2151594309f5a5df3c5"
       ]
     }
   }
