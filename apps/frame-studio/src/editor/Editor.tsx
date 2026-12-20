@@ -44,6 +44,7 @@ import { MaskPanel } from "./components/MaskPanel.js";
 import { SettingsPanel } from "./components/SettingsPanel.js";
 import { SharedEditDialog } from "./components/SharedEditDialog.js";
 import { ToolbarSelect } from "./components/ToolbarSelect.js";
+import { FrameDrawer } from "./frame/FrameDrawer.js";
 import { DEFAULT_SHAPE, describeSelection } from "./lib/cardShape.js";
 import { composite } from "./lib/composite.js";
 import {
@@ -63,6 +64,7 @@ import {
 import { maskLayers } from "./lib/layers.js";
 import { type PendingEdits, pathKey, withPending } from "./lib/optimistic.js";
 import { PRESETS, useSampleText } from "./state/useSampleText.js";
+import { AVAILABLE_FAMILIES } from "./text/fonts.js";
 import { isPreviewable } from "./text/singleLine.js";
 
 const noop = () => undefined;
@@ -194,6 +196,16 @@ export function Editor(): React.JSX.Element {
   const boxSlot = boxSlots.find((slot) => slot.key === slotKey);
   const assetSlot = slotsHere.find((slot) => slot.kind === "assets");
   const maskSlot = slotsHere.find((slot) => slot.kind === "masks");
+  // The families a box can name: the frame's own fonts first, then the studio's.
+  const frameFonts = (
+    payload?.frame as { fonts?: readonly { family: string }[] } | undefined
+  )?.fonts;
+  const fontFamilies = [
+    ...new Set([
+      ...(frameFonts ?? []).map((font) => font.family),
+      ...AVAILABLE_FAMILIES,
+    ]),
+  ];
   const knobSlots = useMemo(
     () => slotsHere.filter((slot) => slot.kind === "knobs"),
     [slotsHere],
@@ -495,6 +507,16 @@ export function Editor(): React.JSX.Element {
           </Badge>
         )}
 
+        {payload && (
+          <FrameDrawer
+            payload={payload}
+            artSlots={slotsHere.filter(
+              (slot) => slot.kind === "assets" || slot.kind === "masks",
+            )}
+            editable={editable}
+          />
+        )}
+
         <Button
           size="xs"
           variant={showCardFace ? "solid" : "outline"}
@@ -722,6 +744,8 @@ export function Editor(): React.JSX.Element {
                   commit(selected, { [field]: value });
                 }
               }}
+              frame={payload?.frame}
+              fontFamilies={fontFamilies}
             />
           )}
         </Box>

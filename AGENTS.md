@@ -150,6 +150,15 @@ Rules for the app:
   once per processor, since the Node it carries is made for one. Load the
   `release-frame-studio` skill to cut one. Its releases, like frame-kit's, must not take
   `releases/latest`.
+- **Everything is written to the frame's source by frame-kit's studio**, never by the window.
+  The canvas edits literals (`/api/edit`); the Frame drawer (`src/editor/frame`) adds and takes
+  out fields (`/api/change`), places art and fonts (`/api/assets/put`, `/api/fonts/add`) and
+  edits `frame.meta.json` (`/api/meta`). Its forms are drawn from the frame's JSON Schema
+  (`/api/schema`, read by `src/editor/lib/schema.ts`), so a field frame-kit adds appears with no
+  change here. A file dropped on the window reaches the target under the cursor through
+  `src/hooks/fileDrop.ts`: give a drop target `useFileDropTarget`, not a DOM `drop` handler,
+  since Tauri takes the drop before the page sees it. Building art from a PSD runs the
+  repository's own `frame-kit psd` (`sidecar/psd.ts`).
 - **`docs/screenshots/frame-studio` follows the UI.** `pnpm --filter frame-studio screenshots`
   photographs every story tagged `screenshot`, in light and dark; the `screenshots-frame-studio`
   skill says when and how.

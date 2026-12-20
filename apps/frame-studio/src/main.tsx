@@ -5,11 +5,13 @@ import { createRoot } from "react-dom/client";
 
 import { App } from "#/App";
 import { reactErrorHandlers, startSentry } from "#/sentry";
+import { startFileDrops } from "#/hooks/fileDrop";
 import { startUpdateChecks } from "#/stores/updates";
 import { system } from "#/theme";
 
 startSentry();
 startUpdateChecks();
+startFileDrops();
 
 const root = document.getElementById("root");
 if (!root) {

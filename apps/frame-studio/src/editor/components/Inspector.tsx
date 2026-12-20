@@ -1,12 +1,19 @@
 import {
   Badge,
   Box,
+  Button,
   Grid,
   HStack,
+  IconButton,
   Input,
   Text,
   VStack,
 } from "@chakra-ui/react";
+import {
+  NativeSelectField,
+  NativeSelectRoot,
+} from "@cardanvil/studio-ui/native-select";
+import { LuPlus, LuTrash2 } from "react-icons/lu";
 import { useEffect, useState } from "react";
 
 import type { TextBoxOverride } from "@cardanvil/frame-kit";
@@ -15,7 +22,16 @@ import {
   overrideMatches,
 } from "@cardanvil/frame-kit/layout";
 
-import { getSource } from "../api/client.js";
+import { getSchema, getSource } from "../api/client.js";
+import { applyChange } from "../frame/writes.js";
+import {
+  type JsonSchema,
+  childSchema,
+  isRequired,
+  missingFields,
+  schemaAt,
+  starterValue,
+} from "../lib/schema.js";
 import type { Provenance, TextBox } from "../api/types.js";
 
 export interface InspectorProps {
@@ -27,6 +43,98 @@ export interface InspectorProps {
   state: OverrideState;
   editable: boolean;
   onChange: (field: string, value: number | string | boolean) => void;
+  /** The frame as loaded, for the fields its schema lets a box add. */
+  frame?: unknown;
+  /** The families a box can name: the frame's own fonts, then the studio's. */
+  fontFamilies?: readonly string[];
+}
+
+/** The frame's schema, asked for once a box is inspected. */
+function useSchema(): JsonSchema | undefined {
+  const [schema, setSchema] = useState<JsonSchema>();
+  useEffect(() => {
+    let live = true;
+    getSchema().then(
+      (next) => {
+        if (live) {
+          setSchema(next);
+        }
+      },
+      // No schema: the inspector edits what is there, as before.
+      () => undefined,
+    );
+    return () => {
+      live = false;
+    };
+  }, []);
+  return schema;
+}
+
+/** Adds a field the box's schema allows and it doesn't write, with a starting value. */
+function AddBoxField({
+  slug,
+  path,
+  options,
+  root,
+  boxSchema,
+  editable,
+}: {
+  slug: string;
+  path: readonly string[];
+  options: readonly string[];
+  root: JsonSchema;
+  boxSchema: JsonSchema;
+  editable: boolean;
+}) {
+  const [picked, setPicked] = useState("");
+  const [busy, setBusy] = useState(false);
+  const child =
+    picked === "" ? undefined : childSchema(root, boxSchema, {}, picked);
+  const start = child ? starterValue(root, child) : undefined;
+  return (
+    <HStack gap="2" pt="1">
+      <NativeSelectRoot size="xs" disabled={!editable} flex="1">
+        <NativeSelectField
+          aria-label="A field to add to the box"
+          value={picked}
+          onChange={(event) => {
+            setPicked(event.target.value);
+          }}
+        >
+          <option value="">Add a field…</option>
+          {options.map((option) => (
+            <option key={option} value={option}>
+              {option}
+            </option>
+          ))}
+        </NativeSelectField>
+      </NativeSelectRoot>
+      <Button
+        size="2xs"
+        variant="outline"
+        disabled={!editable || start === undefined}
+        loading={busy}
+        onClick={() => {
+          if (start === undefined) {
+            return;
+          }
+          setBusy(true);
+          void applyChange(slug, {
+            op: "insert",
+            path: [...path, picked],
+            value: start,
+          }).then((ok) => {
+            setBusy(false);
+            if (ok) {
+              setPicked("");
+            }
+          });
+        }}
+      >
+        <LuPlus /> Add
+      </Button>
+    </HStack>
+  );
 }
 
 /** The fields edited one input apiece: the box's scalars, not its `overrides`. */
@@ -181,7 +289,18 @@ function ProvenanceBadge({ value }: { value: Provenance | undefined }) {
 const NO_PROVENANCE: Readonly<Record<string, Provenance>> = {};
 
 export function Inspector(props: InspectorProps): React.JSX.Element {
-  const { slug, boxKey, box, basePath, state, editable, onChange } = props;
+  const {
+    slug,
+    boxKey,
+    box,
+    basePath,
+    state,
+    editable,
+    onChange,
+    frame,
+    fontFamilies = [],
+  } = props;
+  const schema = useSchema();
   // Answers are kept with the box they were asked for, so another box shows none until its own
   // come back, without resetting state in an effect.
   const [answered, setAnswered] = useState<{
@@ -240,6 +359,13 @@ export function Inspector(props: InspectorProps): React.JSX.Element {
     );
   }
 
+  const boxPath = [...basePath, boxKey];
+  const boxSchema =
+    schema && frame !== undefined
+      ? schemaAt(schema, frame, boxPath)
+      : undefined;
+  const addable =
+    schema && boxSchema ? missingFields(schema, boxSchema, box) : [];
   const fields = scalarFields(box);
   const present = FIELD_ORDER.filter((field) => fields.includes(field)).concat(
     fields.filter((field) => !FIELD_ORDER.includes(field)),
@@ -267,34 +393,79 @@ export function Inspector(props: InspectorProps): React.JSX.Element {
               {field}
             </Text>
             <VStack align="stretch" gap="0">
-              <Input
-                size="xs"
-                value={
-                  typeof value === "string"
-                    ? value
-                    : typeof value === "number" || typeof value === "boolean"
-                      ? String(value)
-                      : ""
-                }
-                disabled={locked}
-                onChange={(event) => {
-                  const next =
-                    typeof value === "number"
-                      ? Number(event.target.value)
-                      : typeof value === "boolean"
-                        ? event.target.value === "true"
-                        : event.target.value;
-                  if (typeof next === "number" && Number.isNaN(next)) {
-                    return;
+              <HStack gap="1">
+                <Input
+                  size="xs"
+                  list={
+                    field === "fontFamily"
+                      ? "inspector-font-families"
+                      : undefined
                   }
-                  onChange(field, next);
-                }}
-              />
+                  value={
+                    typeof value === "string"
+                      ? value
+                      : typeof value === "number" || typeof value === "boolean"
+                        ? String(value)
+                        : ""
+                  }
+                  disabled={locked}
+                  onChange={(event) => {
+                    const next =
+                      typeof value === "number"
+                        ? Number(event.target.value)
+                        : typeof value === "boolean"
+                          ? event.target.value === "true"
+                          : event.target.value;
+                    if (typeof next === "number" && Number.isNaN(next)) {
+                      return;
+                    }
+                    onChange(field, next);
+                  }}
+                />
+                {schema &&
+                  boxSchema &&
+                  !isRequired(schema, boxSchema, box, field) && (
+                    <IconButton
+                      size="2xs"
+                      variant="ghost"
+                      aria-label={`Remove ${field}`}
+                      title={`Remove ${field}`}
+                      disabled={locked}
+                      onClick={() =>
+                        void applyChange(slug, {
+                          op: "remove",
+                          path: [...boxPath, field],
+                        })
+                      }
+                    >
+                      <LuTrash2 />
+                    </IconButton>
+                  )}
+              </HStack>
               <ProvenanceBadge value={source} />
             </VStack>
           </Grid>
         );
       })}
+
+      <datalist id="inspector-font-families">
+        {fontFamilies.map((family) => (
+          <option key={family} value={family}>
+            {family}
+          </option>
+        ))}
+      </datalist>
+
+      {schema && boxSchema && addable.length > 0 && (
+        <AddBoxField
+          slug={slug}
+          path={boxPath}
+          options={addable}
+          root={schema}
+          boxSchema={boxSchema}
+          editable={editable}
+        />
+      )}
 
       {box.overrides !== undefined && (
         <OverrideList overrides={box.overrides} state={state} />

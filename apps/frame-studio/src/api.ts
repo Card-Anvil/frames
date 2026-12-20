@@ -3,6 +3,8 @@
  * can mock this one module (`.storybook/preview.tsx`) and the stories run without a Tauri backend.
  */
 import { invoke } from "@tauri-apps/api/core";
+import type { UnlistenFn } from "@tauri-apps/api/event";
+import { getCurrentWebview } from "@tauri-apps/api/webview";
 import { open } from "@tauri-apps/plugin-dialog";
 import { openUrl } from "@tauri-apps/plugin-opener";
 
@@ -14,11 +16,54 @@ import type { PublishedRepo } from "#/bindings/PublishedRepo";
 import type { SidecarInfo } from "#/bindings/SidecarInfo";
 import type { SignInCode } from "#/bindings/SignInCode";
 
+/** Files dragged over the window, or dropped on it. */
+export interface FileDrop {
+  readonly kind: "over" | "drop" | "leave";
+  /** Empty while dragging over on some platforms: only a drop is sure to say. */
+  readonly paths: readonly string[];
+  readonly x: number;
+  readonly y: number;
+}
+
 export const api = {
   /** Where the sidecar listens: `sidecar_info` in `src-tauri/src/sidecar.rs`. Waits for it. */
   sidecarInfo: () => invoke<SidecarInfo>("sidecar_info"),
   /** Asks the user for a folder with the system's picker: its path, or null if they cancel. */
   chooseFolder: (title: string) => open({ directory: true, title }),
+  /**
+   * Asks the user for one file with the system's picker, of the kinds `extensions` names (with
+   * their dots): its path, or null if they cancel.
+   */
+  chooseFile: (title: string, kind: string, extensions: readonly string[]) =>
+    open({
+      title,
+      multiple: false,
+      directory: false,
+      filters: [
+        {
+          name: kind,
+          extensions: extensions.map((ext) => ext.replace(/^\./, "")),
+        },
+      ],
+    }),
+  /**
+   * Files dragged over the window and dropped on it, with where the pointer is in CSS pixels. The
+   * webview, not the page, receives them, so this is how a drop's paths are known.
+   */
+  onFileDrop: (handler: (drop: FileDrop) => void): Promise<UnlistenFn> =>
+    getCurrentWebview().onDragDropEvent(({ payload }) => {
+      if (payload.type === "leave") {
+        handler({ kind: "leave", paths: [], x: 0, y: 0 });
+        return;
+      }
+      const scale = window.devicePixelRatio || 1;
+      handler({
+        kind: payload.type === "drop" ? "drop" : "over",
+        paths: "paths" in payload ? payload.paths : [],
+        x: payload.position.x / scale,
+        y: payload.position.y / scale,
+      });
+    }),
   /** Opens a web page in the user's browser, not the app's window. */
   openInBrowser: (url: string) => openUrl(url),
   /**
