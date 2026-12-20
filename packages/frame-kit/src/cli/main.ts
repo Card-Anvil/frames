@@ -7,6 +7,7 @@ import { validateFrames } from "./api.js";
 import { buildFrames } from "./build.js";
 import { describeBytes } from "./bundle.js";
 import { PackagingError } from "./errors.js";
+import { migrateFrames } from "./migrate.js";
 import { runPsd } from "./psd/command.js";
 import { Reporter, inGitHubActions } from "./report.js";
 import { SCHEMA_NAMES, type SchemaName, toJsonSchema } from "./schema.js";
@@ -26,6 +27,8 @@ Usage:
   frame-kit psd <export|assets> ...      build frame assets from a layered
                                          Photoshop template, per a recipe
                                          (see frame-kit psd --help)
+  frame-kit migrate --from <x.y.z>       rewrite the frames for this frame-kit,
+                                         after upgrading from version x.y.z
   frame-kit --help
   frame-kit --version
 
@@ -43,6 +46,10 @@ build only:
   --tag <vX.Y.Z>        the release tag; with --repository, puts download URLs
                         in the index
   --watch               rebuild a frame whenever its source changes
+
+migrate only:
+  --from <x.y.z>        the frame-kit the frames were written for (required)
+  --dry-run             say which files would change, write nothing
 
 trim only:
   --shared              cut every image to one rectangle holding all of their
@@ -311,6 +318,61 @@ async function runTrim(argv: string[]): Promise<number> {
   return EXIT.ok;
 }
 
+async function runMigrate(argv: string[]): Promise<number> {
+  let values: {
+    from?: string | undefined;
+    root?: string | undefined;
+    "dry-run"?: boolean | undefined;
+    json?: boolean | undefined;
+  };
+  try {
+    ({ values } = parseArgs({
+      args: argv,
+      options: {
+        from: { type: "string" },
+        root: { type: "string" },
+        "dry-run": { type: "boolean" },
+        json: { type: "boolean" },
+      },
+      strict: true,
+    }));
+  } catch (cause) {
+    console.error(
+      `${cause instanceof Error ? cause.message : String(cause)}\n\n${USAGE}`,
+    );
+    return EXIT.usage;
+  }
+  if (values.from === undefined) {
+    console.error(`migrate needs --from <x.y.z>.\n\n${USAGE}`);
+    return EXIT.usage;
+  }
+  const result = await migrateFrames({
+    root: path.resolve(values.root ?? process.cwd()),
+    from: values.from,
+    to: await packageVersion(),
+    dryRun: values["dry-run"] === true,
+  });
+  if (values.json === true) {
+    console.log(JSON.stringify(result));
+    return EXIT.ok;
+  }
+  if (result.ran.length === 0) {
+    console.log(
+      `Nothing to change: frames written for ${values.from} work as they are.`,
+    );
+    return EXIT.ok;
+  }
+  for (const codemod of result.ran) {
+    console.log(`${codemod.version}: ${codemod.summary}`);
+  }
+  const verb = values["dry-run"] === true ? "Would change" : "Changed";
+  console.log(`\n${verb} ${String(result.changed.length)} files:`);
+  for (const file of result.changed) {
+    console.log(`  ${file}`);
+  }
+  return EXIT.ok;
+}
+
 function isSchemaName(name: string): name is SchemaName {
   return (SCHEMA_NAMES as string[]).includes(name);
 }
@@ -369,6 +431,9 @@ async function main(argv: string[]): Promise<number> {
   }
   if (command === "psd") {
     return await runPsd(argv.slice(1));
+  }
+  if (command === "migrate") {
+    return await runMigrate(argv.slice(1));
   }
   if (command !== "validate" && command !== "build") {
     console.error(`Unknown command "${command}".\n\n${USAGE}`);
