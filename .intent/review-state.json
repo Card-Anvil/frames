@@ -26,10 +26,10 @@
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "b36cab6fb69085dda1d0653a8e861ee769139eabefb511a8fe89eaf77aff378b",
+      "fingerprint": "f536ab67e5efb0d72c06f1368301272a36edf28d3e4605aa363f789e32e86cc2",
       "snapshot": {
         "_artifacts/domain_map.yaml": "2075725799e1e1556f61a94d1a800f40ec771ac4221a25be65779663a96f536e",
-        "_artifacts/skill_spec.md": "773b28697efb6e27141a28e051824c8c127373b741999efc05367cf42921b930",
+        "_artifacts/skill_spec.md": "cee683aa869a26a111c9cebd66707335d4534fbea491bedbcd19023ae740d9d4",
         "_artifacts/skill_tree.yaml": "5bf490aa3455044522f06260e6d0c42f1a51ba6ce112f140f8223fb03471e3cf",
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
         "packages/frame-kit/skills/psd-import/SKILL.md": "d20a0dcb780a16fa5f50d962cd296ed2624951711ce1eddba75eb041fb4f03b0",
@@ -44,10 +44,12 @@
         "packages/frame-kit/src/cli/psd/recipe.ts": "4cd5cc35281efc58eda5f2ab500aafc32eb42588a270e77bac082a6e8e762add",
         "packages/frame-kit/src/layout/frameLayers.ts": "4f3f4d8c015cb4f3b44ddf9678f743dfaff023cf9cb2e6c7ed568cf41effba1b"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
-      "outcome": "updated",
-      "reason": "skill_tree.yaml resynchronized after the psd-import skill's text changed.",
-      "evidence": ["intent maintainer sync"]
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: _artifacts/skill_spec.md at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
     },
     "source:.prettierignore": {
       "fingerprint": "6b9e10e4e967f462a752ee95fd3fcb4967db2763e3e9228683444db552a4ca05",
@@ -74,15 +76,15 @@
       ]
     },
     "source:packages/frame-kit/README.md": {
-      "fingerprint": "0bd29c82e365bf90928e63426d224f1c5e6577647d8ec2942eda33bd4ef68dc0",
+      "fingerprint": "d479e008beef922abf78e82d2abe3ae38b0c1dd2a66b688b78d907f8e835bc6d",
       "snapshot": {
-        "packages/frame-kit/README.md": "0f96dd3657a499518dcb401a9c004040182cf0395bcaa91d0455fa28000eb48d"
+        "packages/frame-kit/README.md": "b5c3631d63bb5195cf8053fea8e7b4823b8f19cbb5bd293086b3cff7e4ad59a8"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: packages/frame-kit/README.md at 912ec4cf8af81371061e7d852da8f217164b52ef"
       ]
     },
     "source:packages/frame-kit/src/cli/index.ts": {
@@ -1084,15 +1086,15 @@
       ]
     },
     "source:Cargo.lock": {
-      "fingerprint": "8ba2b6144c20a756ec40a21d9542bd1ec096b40ad86baeea75d75e9b8dbb9132",
+      "fingerprint": "83642b9cf59fb9792d26808cdadb64bf6035361d5acf9115d2dcc202df8e9259",
       "snapshot": {
-        "Cargo.lock": "726f25c5bedc9ba29b9ef1fce72f739b2d9df64146ad368db665b1ca04a60073"
+        "Cargo.lock": "10e11a70cefda1dda0314ae68f0653d37d5e0aa4ee2b6f03010f53297fe19ffd"
       },
-      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
       "outcome": "no-change",
-      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
       "evidence": [
-        "Changed: Cargo.lock at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+        "Changed: Cargo.lock at 912ec4cf8af81371061e7d852da8f217164b52ef"
       ]
     },
     "source:Cargo.toml": {
@@ -1132,15 +1134,15 @@
       ]
     },
     "source:apps/frame-studio/.storybook/preview.tsx": {
-      "fingerprint": "137fd86c8e69bf23bb14acb9d345bf09d33d8056ad82d799001e685efd11eaaf",
+      "fingerprint": "432b0bacaf9d092bd7a9ab05870472bfd53704ae2043e5f27b37d1c47c084973",
       "snapshot": {
-        "apps/frame-studio/.storybook/preview.tsx": "2bcc9c8c5f6c12358ca04e421a25dcddccd655f3944dcf8fbca4d6878f49bd94"
+        "apps/frame-studio/.storybook/preview.tsx": "d5f88f9f5bd3a15094438d1c5844ac133cbd2819140ff6781655a8731896a0de"
       },
-      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
       "outcome": "no-change",
-      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
       "evidence": [
-        "Changed: apps/frame-studio/.storybook/preview.tsx at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+        "Changed: apps/frame-studio/.storybook/preview.tsx at 912ec4cf8af81371061e7d852da8f217164b52ef"
       ]
     },
     "source:apps/frame-studio/.storybook/storybook.lock": {
@@ -1456,15 +1458,15 @@
       ]
     },
     "source:apps/frame-studio/src-tauri/src/lib.rs": {
-      "fingerprint": "9701e177e20aedae85acb1fbf6ad37cfa307d7daf42836dd85f79564ec041f28",
+      "fingerprint": "5d454b67b39a8523f04ee9c8129015675ab696ca085d9a19db46dbe6452f8064",
       "snapshot": {
-        "apps/frame-studio/src-tauri/src/lib.rs": "1f54d9a204c04b863e97e5e0bcaa6573949bd0a66e3fd626ef3c57ee8923e122"
+        "apps/frame-studio/src-tauri/src/lib.rs": "b715f748b5453f6ee2ff1849a9ca79ef1a201dd26ef3c4cfffc85b49b61709b3"
       },
-      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
       "outcome": "no-change",
-      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
       "evidence": [
-        "Changed: apps/frame-studio/src-tauri/src/lib.rs at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+        "Changed: apps/frame-studio/src-tauri/src/lib.rs at 912ec4cf8af81371061e7d852da8f217164b52ef"
       ]
     },
     "source:apps/frame-studio/src-tauri/src/main.rs": {
@@ -1516,27 +1518,27 @@
       ]
     },
     "source:apps/frame-studio/src/App.tsx": {
-      "fingerprint": "3ce1415d670bd9e9b5a38a4b262fb9f84e9ba14d6875e25c734975107521b8ab",
+      "fingerprint": "f73d1b73faee80ba6a95ccfe168ade751c71deac05248ea7a437669334a4f938",
       "snapshot": {
-        "apps/frame-studio/src/App.tsx": "d22f464f976415fa3076e6082a81e76797e41d83fcb220951b120d9a6d36d135"
+        "apps/frame-studio/src/App.tsx": "73aa8c55a9134448ae74cf77d5a6106748c9b576db0a9cec9407194445b13d49"
       },
-      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
       "outcome": "no-change",
-      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
       "evidence": [
-        "Changed: apps/frame-studio/src/App.tsx at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+        "Changed: apps/frame-studio/src/App.tsx at 912ec4cf8af81371061e7d852da8f217164b52ef"
       ]
     },
     "source:apps/frame-studio/src/api.ts": {
-      "fingerprint": "bc408f26349cb9415b817004fedaa13beed0ce753e4cc10c74ec4889d808678d",
+      "fingerprint": "79a5fe45b5e112c02ba88a9a0b484adb2c9490be67dcd07cc2145f0c4d1849ac",
       "snapshot": {
-        "apps/frame-studio/src/api.ts": "044cea8b4dc81e8dafa0b2f09e55f52d2eb40a5a32e65ed1ee8ab1459b16828f"
+        "apps/frame-studio/src/api.ts": "987ffca94ab7444d6b867495acf3d53c4a54ecac7e3bf34a422ca624768dd45c"
       },
-      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
       "outcome": "no-change",
-      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
       "evidence": [
-        "Changed: apps/frame-studio/src/api.ts at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+        "Changed: apps/frame-studio/src/api.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
       ]
     },
     "source:apps/frame-studio/src/appWindow.ts": {
@@ -1780,27 +1782,27 @@
       ]
     },
     "source:crates/studio-core/Cargo.toml": {
-      "fingerprint": "f33a0bdc2594264d1bd491fc3a8bf64686f7ec06ab21ded743a4d16885724b1b",
+      "fingerprint": "1ca190ecdfcdfa83855a00567700a96f798be2390bce6d4ea404f5627a419f1b",
       "snapshot": {
-        "crates/studio-core/Cargo.toml": "b4f3e4e278492393e9efeadfafa1c957c3e597a18eddb46280cd6f9e7d1aee6f"
+        "crates/studio-core/Cargo.toml": "04f174303f3e944fd9bf30560aef494194adceaf9a4690ae3f8fe87064d67720"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: crates/studio-core/Cargo.toml at 912ec4cf8af81371061e7d852da8f217164b52ef"
       ]
     },
     "source:crates/studio-core/src/lib.rs": {
-      "fingerprint": "07ada4f005132b5fb0fd6b27f4ddf824161642b9f5e514edf688f44ca35038f4",
+      "fingerprint": "dae015550ba7ffd399befa970c39b9444e461a5612f0335b7d5382b2458136d5",
       "snapshot": {
-        "crates/studio-core/src/lib.rs": "3cde55f08cc03a5919ad39d41d5897aa27961b72e5438dbc8ca07fbf82ee2dd8"
+        "crates/studio-core/src/lib.rs": "d2cd9bd1b43639cf66a350e48de5d396cf3cf32e762b9be785bdecf1fe42b956"
       },
-      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
       "outcome": "no-change",
-      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
       "evidence": [
-        "Changed: crates/studio-core/src/lib.rs at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+        "Changed: crates/studio-core/src/lib.rs at 912ec4cf8af81371061e7d852da8f217164b52ef"
       ]
     },
     "source:packages/frame-kit/src/cli/studio/serve.ts": {
@@ -2416,15 +2418,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/main.ts": {
-      "fingerprint": "4c87873d37881f02bfc3598e16d5ed592864e685868b284fe51ba0004e7d3b3a",
+      "fingerprint": "cca2fd563f43f926eeaf9fb11a4231097c9a948ca4070d2e35dce646887712a1",
       "snapshot": {
-        "apps/frame-studio/sidecar/main.ts": "a9bf90750d31fb3b583f2b700a608ce055710e7e2ff3c2c3bfd3aa38fbf8352c"
+        "apps/frame-studio/sidecar/main.ts": "f8581950218663cdb94a35ec43824dbb1b23800fba9276b2bcc2e8769d9be33f"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/sidecar/main.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
       ]
     },
     "source:apps/frame-studio/sidecar/preview.ts": {
@@ -2440,27 +2442,27 @@
       ]
     },
     "source:apps/frame-studio/sidecar/routes.ts": {
-      "fingerprint": "340e31ec8e0aa9596805958cf17c9fa43358eaa631efe5355efa497c80dc7aaf",
+      "fingerprint": "8a86682beed23bdcbcbc79e81a0102cb94359cc0fe9078df5a9d413bcc4a9128",
       "snapshot": {
-        "apps/frame-studio/sidecar/routes.ts": "216ae16753ca16e8f924ef66a6a9096f7045280449bbd8cefb496e73d99c06c0"
+        "apps/frame-studio/sidecar/routes.ts": "7589a29ef42ddd7dab969984cd64d8c4d11a8169743637583c2695c63b4252a1"
       },
-      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
       "outcome": "no-change",
-      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/routes.ts at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+        "Changed: apps/frame-studio/sidecar/routes.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
       ]
     },
     "source:apps/frame-studio/sidecar/tsconfig.json": {
-      "fingerprint": "e5b18f575f28d2bb580e4915a8360dae336483debb2b42f4653277fb1e424488",
+      "fingerprint": "6b8f505d314b28ff773a2d43b93ad145cdc150db056b0e33a0626317b1a99cbf",
       "snapshot": {
-        "apps/frame-studio/sidecar/tsconfig.json": "f0d086b6577bf801851645f6019a0434f487e1bb66a5740e97f82fc9eaac1f1d"
+        "apps/frame-studio/sidecar/tsconfig.json": "4eebf5d4d0df5a9342ae885a47d55818a0f407f7ed528db20248191f77f45128"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/sidecar/tsconfig.json at 912ec4cf8af81371061e7d852da8f217164b52ef"
       ]
     },
     "source:apps/frame-studio/sidecar/vite.config.ts": {
@@ -2476,27 +2478,27 @@
       ]
     },
     "source:apps/frame-studio/src-tauri/src/sidecar.rs": {
-      "fingerprint": "5ce29297832e0499a250032003fcb9da0a70bff4a5ad3a0cf32ad7d2c4b1b6a5",
+      "fingerprint": "d3ef907a753bf989e0d8f5f9ff72ec9965f5272d80f502fc22d0389dfc8b0e83",
       "snapshot": {
-        "apps/frame-studio/src-tauri/src/sidecar.rs": "a6b76eaa46ecd9590dcd98fde78f435eeca30a6223933b6f3cdbda8b1f270fda"
+        "apps/frame-studio/src-tauri/src/sidecar.rs": "969fde9a7982de3ca531b0e8eea9a998ac2c11b26313b2bc7e78d9509712b73d"
       },
-      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
       "outcome": "no-change",
-      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
       "evidence": [
-        "Changed: apps/frame-studio/src-tauri/src/sidecar.rs at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+        "Changed: apps/frame-studio/src-tauri/src/sidecar.rs at 912ec4cf8af81371061e7d852da8f217164b52ef"
       ]
     },
     "source:apps/frame-studio/src/bindings/SidecarInfo.ts": {
-      "fingerprint": "0550d0b56a6601ec8d968545a27652951711697c0e2aa33ced380b497287d7c1",
+      "fingerprint": "4fd13f01595826451081901a5c1bd066c3f401b483ee04d549d4187fc3c14d2e",
       "snapshot": {
-        "apps/frame-studio/src/bindings/SidecarInfo.ts": "3c1e1688ba6ad587cbf8a10e5bca643c071bda8cec6035d0672b24367f21819f"
+        "apps/frame-studio/src/bindings/SidecarInfo.ts": "1caf5046bc020fd9c1a0f6540b19aa4e6752968d0c3753686061433850df3251"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/src/bindings/SidecarInfo.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
       ]
     },
     "source:apps/frame-studio/src/components/PreviewDrawer.stories.tsx": {
@@ -2524,27 +2526,27 @@
       ]
     },
     "source:apps/frame-studio/src/components/StartScreen.stories.tsx": {
-      "fingerprint": "bbc5c3ccfeb94e51796d8c874f0f61b4c9ee19707f2eb4ded5bda5d86ab32621",
+      "fingerprint": "5e927a21dc7b0d5c6d1671874717d817ebcd0aedef335ed5bfc1c935390306a3",
       "snapshot": {
-        "apps/frame-studio/src/components/StartScreen.stories.tsx": "7937ec7173637409df13cf50ad090de32fd38470b83bb6f14c4b7048c63dacd5"
+        "apps/frame-studio/src/components/StartScreen.stories.tsx": "5ca118b6c6a375f76b08500817fe636086bf3733ac1721e6b1efce3c25ad570b"
       },
-      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
       "outcome": "no-change",
-      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/StartScreen.stories.tsx at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+        "Changed: apps/frame-studio/src/components/StartScreen.stories.tsx at 912ec4cf8af81371061e7d852da8f217164b52ef"
       ]
     },
     "source:apps/frame-studio/src/components/StartScreen.tsx": {
-      "fingerprint": "12f31c8af1073cb2441a766d8e874dba8da7dd98a5570154faf428452734ea8e",
+      "fingerprint": "9f9a0da97047e3151f22993abaf1590c08905572be930f1f193e1fca6b87136d",
       "snapshot": {
-        "apps/frame-studio/src/components/StartScreen.tsx": "c6ebcc59552fe79fb62abeedc111cb7c26b2427dd75184406b60efe960701ce6"
+        "apps/frame-studio/src/components/StartScreen.tsx": "2ca700425d71bb4380a8c27d6205678b6f3475abb72a8935fd47097a49969f99"
       },
-      "head": "5f60a33f4e53daab9db6e845901a224d9fb87ad1",
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
       "outcome": "no-change",
-      "reason": "Frame Studio's update checks; not a source of the psd-import skill.",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/StartScreen.tsx at 5f60a33f4e53daab9db6e845901a224d9fb87ad1"
+        "Changed: apps/frame-studio/src/components/StartScreen.tsx at 912ec4cf8af81371061e7d852da8f217164b52ef"
       ]
     },
     "source:apps/frame-studio/src/editor/Editor.tsx": {
@@ -2956,39 +2958,39 @@
       ]
     },
     "source:apps/frame-studio/src/hooks/useRepo.ts": {
-      "fingerprint": "d02b5f5c5da1a29bb143d18f7426e45cfd86640657f00c79e7aca5c72581a48c",
+      "fingerprint": "6c2f13f0f0986c2320f863c1993ab9b4f5e2caf86e60d9c942d0a435f128bdb3",
       "snapshot": {
-        "apps/frame-studio/src/hooks/useRepo.ts": "3931d76e3c5d1419c7a8c9e1bc38293d98da5d84ad498bd9b7b6a63197ef8c4e"
+        "apps/frame-studio/src/hooks/useRepo.ts": "c0fd7ea363b0f156691db25be940c31d1c8300f0d0222ce5a24c0175393e2604"
       },
-      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
       "outcome": "no-change",
-      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
       "evidence": [
-        "Changed: apps/frame-studio/src/hooks/useRepo.ts at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+        "Changed: apps/frame-studio/src/hooks/useRepo.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
       ]
     },
     "source:apps/frame-studio/src/sidecar.ts": {
-      "fingerprint": "21fddb13cbb05addb0246227a5cdeed041c0a1c93c1a790c0ab9424c1e4436b7",
+      "fingerprint": "4695a9afaa0f7f3f7d868a454b5867b939fc0b409ff888c4372701e57e1c153f",
       "snapshot": {
-        "apps/frame-studio/src/sidecar.ts": "ff8dc0abc87c2c338019af89c523cda1e2ac993b2871fd78566890744ec2a4cb"
+        "apps/frame-studio/src/sidecar.ts": "9629a8b5e1869c189144f68c9bc73298c6e44714b6f1bcd6e6631cbc38baa239"
       },
-      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
       "outcome": "no-change",
-      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
       "evidence": [
-        "Changed: apps/frame-studio/src/sidecar.ts at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+        "Changed: apps/frame-studio/src/sidecar.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
       ]
     },
     "source:apps/frame-studio/src/sidecarProtocol.ts": {
-      "fingerprint": "97fe7107ffda5b4ebceb7d80aeb1351a2117c173fefabd3b778ebbe2cf6b98f2",
+      "fingerprint": "10bbf329fdfd45839ba1e4d3d58ecf73e6fa267ee3003139fcce83c2518f8ad6",
       "snapshot": {
-        "apps/frame-studio/src/sidecarProtocol.ts": "1a87a195c62a1751118a3e6c8c1497a9ec4f56d4440d26bfc2288526e09c6298"
+        "apps/frame-studio/src/sidecarProtocol.ts": "7909f6ab2b38c04243ae2862ce5297836a539197dc16200217d30d8865449429"
       },
-      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
       "outcome": "no-change",
-      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
       "evidence": [
-        "Changed: apps/frame-studio/src/sidecarProtocol.ts at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+        "Changed: apps/frame-studio/src/sidecarProtocol.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
       ]
     },
     "source:apps/frame-studio/src/stores/recentRepos.test.ts": {
@@ -3028,15 +3030,15 @@
       ]
     },
     "source:crates/studio-core/src/sidecar.rs": {
-      "fingerprint": "5df003d4a61d97128d05ecedfa7e43f96e126f047b85f0c9d68bd3f0953fff6b",
+      "fingerprint": "ed4290f68114eac55ca9d023f0135d38125fd01cdfbd183f3f61097b360394c3",
       "snapshot": {
-        "crates/studio-core/src/sidecar.rs": "3ba4090e55307968709bb42c7897c32cb6718d2789e483ad9ad922bc23b28359"
+        "crates/studio-core/src/sidecar.rs": "3dc4cd3cb8ed3e03666b5e454f74a52979d09c7f9115d26c1e18fac0cd9f3da5"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: crates/studio-core/src/sidecar.rs at 912ec4cf8af81371061e7d852da8f217164b52ef"
       ]
     },
     "source:packages/frame-kit/src/authoring/collectorInfo.ts": {
@@ -4036,15 +4038,15 @@
       ]
     },
     "source:apps/frame-studio/src-tauri/src/github.rs": {
-      "fingerprint": "48d28dffed5e2fd848905ddd5ba9110e8620f63cef9ec54609acdee1e471b88a",
+      "fingerprint": "ce313797dd6188d91c05d00f814c27e9c1521845fedaf8ecee0cebe3b57d5b8a",
       "snapshot": {
-        "apps/frame-studio/src-tauri/src/github.rs": "66908cd2de08772d9a9a2ba4cb850f4a28df6f832dccefa27eaff8def39ce8e6"
+        "apps/frame-studio/src-tauri/src/github.rs": "fb8651ec4b20e73ebf3badafb70c330bb7aaa630455e3de9da27711d6a0f6105"
       },
-      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
       "outcome": "no-change",
-      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
       "evidence": [
-        "Changed: apps/frame-studio/src-tauri/src/github.rs at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+        "Changed: apps/frame-studio/src-tauri/src/github.rs at 912ec4cf8af81371061e7d852da8f217164b52ef"
       ]
     },
     "source:apps/frame-studio/src/bindings/GitHubAccount.ts": {
@@ -4204,15 +4206,15 @@
       ]
     },
     "source:crates/studio-core/src/github.rs": {
-      "fingerprint": "406473ff4d8bdbe4f8ec78cc5ddba4557d2097a2ef8915f70a4f944dab1a21ff",
+      "fingerprint": "bde21843b7458ffa2b5f4e1c30ffbee9b5acd32b679bebc177da996bf1a4be6d",
       "snapshot": {
-        "crates/studio-core/src/github.rs": "f5e59b9b24dfe4ef4d17f59048678164ffd2222b2e713c121cfbade4c7585b97"
+        "crates/studio-core/src/github.rs": "22bcb50f2c50c7a8cd3e7675ad960aa179e5ce1a1b1f60f25371860d44779c50"
       },
-      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
       "outcome": "no-change",
-      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
       "evidence": [
-        "Changed: crates/studio-core/src/github.rs at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+        "Changed: crates/studio-core/src/github.rs at 912ec4cf8af81371061e7d852da8f217164b52ef"
       ]
     },
     "source:packages/studio-ui/src/components/ui/avatar.stories.tsx": {
@@ -4285,6 +4287,654 @@
       "reason": "Frame Studio's update checks; not a source of the psd-import skill.",
       "evidence": [
         "Changed: apps/frame-studio/src/stores/updates.ts at 5f60a33f4e53daab9db6e845901a224d9fb87ad1"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/gitInfo.test.ts": {
+      "fingerprint": "c281f7920404e6c88d59c5aa0c5a8710590ce2a9a7957765b42c50ec72fd78ec",
+      "snapshot": {
+        "apps/frame-studio/sidecar/gitInfo.test.ts": "5d4dc02ae5108691e796bc82953834e1123e4a2ccd164455b82bea60f3543563"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/gitInfo.test.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/gitInfo.ts": {
+      "fingerprint": "eb9a66cb8020a536fa064d3f48509c3cdd149faa897862f5101bfaad07ca790e",
+      "snapshot": {
+        "apps/frame-studio/sidecar/gitInfo.ts": "4d4a3c41556f9e6c87e66ab626ec05b452ddd722c7fd0210f92b41f1b56984aa"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/gitInfo.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/art.ts": {
+      "fingerprint": "03e82969f01ed3e3eced9f10f6c58db092854edf6fa94a9b6872bfa617714633",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/art.ts": "2c1555340cf916452abe3cf5e0a267e2fa4ec085336463b508d4ee93de7009b6"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/scaffold/art.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/layouts.test.ts": {
+      "fingerprint": "9c610d560f6665e64464a6202d626c44ff077cb3c185af10dce582f9e5915288",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/layouts.test.ts": "2b682ea826975df4fc390e844b967d6ca662f3e145f95d8f4e50b58f6d020b6a"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/scaffold/layouts.test.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/layouts.ts": {
+      "fingerprint": "e9a872e8bd1a95e20921f1a77c33a62eba8b46970d455bf46676526658031777",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/layouts.ts": "05d7515822780fc1f3c7134e1c32c4bf4d88a6f3f14c95c2ab6ea2f0d4d37add"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/scaffold/layouts.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/migrations.ts": {
+      "fingerprint": "c2b6879a2979e0ebe363653ddb48c4e870eac2f3a64d0f6480202a73a33a8fbd",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/migrations.ts": "01c229c42017d2e5345e8b54ea03c572026cd9c1f52af382df844fafe56af7ce"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/scaffold/migrations.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/newFrame.test.ts": {
+      "fingerprint": "477b3a336a465c725aae6089543faf34416e906811d3235d3883cf2462165cf6",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/newFrame.test.ts": "9569cf7ca6f104f3918d01cba0dd2b79fdd83ffa4e24a186fa1ef4fc4cd8b22a"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/scaffold/newFrame.test.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/newFrame.ts": {
+      "fingerprint": "6e284322886f9f533f79d7402cf54b6935d34e3e8b5306efa737941d21e5cba9",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/newFrame.ts": "3513122006ffcebacc1ce052ca2c6add548066d5b5f2b0fa9236f8e186b73582"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/scaffold/newFrame.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/png.test.ts": {
+      "fingerprint": "e5648dde8441500405df8c799b7073e73af662c71a8372fd5acfd6039063d9b8",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/png.test.ts": "5feac35737839e92e353c6d2a7edc2076cf626aeaec2fd1014b9e8d801ce2e9a"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/scaffold/png.test.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/png.ts": {
+      "fingerprint": "464be7a066d11baaa1f631465990fb5af5e0231880df5300117b6c55e69191ba",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/png.ts": "11d6a08f5a36002a5e3a2d86fe6ee37ecf31e545e908c2ee0b591eb543dbddf8"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/scaffold/png.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/repo.test.ts": {
+      "fingerprint": "42306825df07586919431b8f8a8028cce26a3fc9f6d2f2c3237b86b29a577418",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/repo.test.ts": "928190885cae6a6090e278bf41c69b5048c8471bdd939134b562ebbb7661c447"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/scaffold/repo.test.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/repo.ts": {
+      "fingerprint": "db13a52e6a3ddf5ffa03c0d4a086e512ba7039d939c0efb232a38ba576410ced",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/repo.ts": "bd223a89ba77605ba25519bbe23e9a933d889b12f196c47be186e248a42ae35a"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/scaffold/repo.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/template.ts": {
+      "fingerprint": "64246090dd78ef86785a34cfe7a05ef84ec60da8c9fde0ad759e1221b6720b69",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/template.ts": "944fbd777847797694ab6d4cb154ceab52613d63ed8415939c570605d2a77f8b"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/scaffold/template.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/template/.devcontainer/devcontainer.json.tmpl": {
+      "fingerprint": "4064cc33b3329bff30551c3a39fc3fe65f5ec5ec29f47711272334e05bdb47ec",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/template/.devcontainer/devcontainer.json.tmpl": "3aa67cd9fa9035b5df573fb3a9398e36ee67da2ab7b9c89d5c51350826f6954a"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/scaffold/template/.devcontainer/devcontainer.json.tmpl at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/template/.editorconfig.tmpl": {
+      "fingerprint": "0edaf86f827f92516d8e7f7591573faef685a3c837821642fb573e97b99754b6",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/template/.editorconfig.tmpl": "5f686de76692e2ed8e3701062e4998ac58356b453358241e88fabe59bcf81ba8"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/scaffold/template/.editorconfig.tmpl at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/template/.gitattributes.tmpl": {
+      "fingerprint": "7578cf837457cc39e920eb73833becf14ec660f65e428a311ea79d5a5b48c79d",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/template/.gitattributes.tmpl": "ab80517c3d43f813c437a826f05318d28236229a6282dd61eb1416805072499f"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/scaffold/template/.gitattributes.tmpl at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/template/.github/ISSUE_TEMPLATE/config.yml.tmpl": {
+      "fingerprint": "f40caaafd02ef01a27f13e550736afa58b2951987a391d8056ddf3f25082772d",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/template/.github/ISSUE_TEMPLATE/config.yml.tmpl": "8f12f2c881bf2f13ea26b5a84b0250e77892334b392b668ac96f7bd26ec1f18f"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/scaffold/template/.github/ISSUE_TEMPLATE/config.yml.tmpl at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/template/.github/dependabot.yml.tmpl": {
+      "fingerprint": "6016e99e19687f51a0d4a5c03ed951b31285091cbb65bad6d2a54c1ffdc63a91",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/template/.github/dependabot.yml.tmpl": "70c4e114e1a5d161885d625652b2c00fd1f31d68c473d0ef1d681bdadf0ec377"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/scaffold/template/.github/dependabot.yml.tmpl at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/template/.github/workflows/release.yml.tmpl": {
+      "fingerprint": "b4ac816114856923ec23286b58439161552b2627f74846181214f582cc9a7a7b",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/template/.github/workflows/release.yml.tmpl": "df7cf36fc80e98a57a6a23f02444eddc717ba518df41ab6b66c917823ecc1531"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/scaffold/template/.github/workflows/release.yml.tmpl at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/template/.github/workflows/validate.yml.tmpl": {
+      "fingerprint": "3fe81f4b16981e56b83f106dcb2e0d4f8e0367eec9c1bb5a77f6cd932a471f96",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/template/.github/workflows/validate.yml.tmpl": "1c24f14f9db0f536c8f9ae886131fad11c478bc9b5e33376f19496ff8b1d21db"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/scaffold/template/.github/workflows/validate.yml.tmpl at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/template/.gitignore.tmpl": {
+      "fingerprint": "3105280fb9b60fc77f91d379d4e1b89e36e5918957c3d4fde6ad5d2682d16d1f",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/template/.gitignore.tmpl": "12805262fdeabd2981ca9da5151cde86254a7eb6e71b65132d8111470d682a82"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/scaffold/template/.gitignore.tmpl at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/template/.husky/pre-commit.tmpl": {
+      "fingerprint": "1f86338bb64cae0982b04f33455483960c92a85ccfa10da98d2c82517281cd63",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/template/.husky/pre-commit.tmpl": "024c4ce23e7632320405aae124eafb44413c266d767a7aa9f98eedceaaf8adec"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/scaffold/template/.husky/pre-commit.tmpl at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/template/.prettierignore.tmpl": {
+      "fingerprint": "320cff3a3254211a2d14cfdd29158d2cd92ad68240d38b1374893effd0321860",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/template/.prettierignore.tmpl": "33d6de4ae0ac61763ca0f4313f174e536c3ad4fe79bba50cd5ee339fb708d497"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/scaffold/template/.prettierignore.tmpl at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/template/.vscode/extensions.json.tmpl": {
+      "fingerprint": "7a64fca6fba577da928b50ad3150821b1dc625baa6b2d5bcda86ff73105df555",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/template/.vscode/extensions.json.tmpl": "c971030b44200dac4ee24a92dd1b904712069c4484c2a151d74ab56912a7fb77"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/scaffold/template/.vscode/extensions.json.tmpl at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/template/AGENTS.md.tmpl": {
+      "fingerprint": "5c2d0bc312497676299bda7bae0a72d2f2db2bc91fe1025ab741b772512e066f",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/template/AGENTS.md.tmpl": "5113f5268aa23e1d84ad9fc116ca1289af9ef78c86e33ee800bbf531719eca7b"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/scaffold/template/AGENTS.md.tmpl at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/template/CLAUDE.md.tmpl": {
+      "fingerprint": "7883ca99612fdac9af2296bb7fe4e2eb1c1edc0df08fc4d2cff4e2bb002e7360",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/template/CLAUDE.md.tmpl": "84d84520ce1fd729c186886b020f1b48d14c04dc3e33d7abdcf4b3a6d6576c0f"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/scaffold/template/CLAUDE.md.tmpl at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/template/LICENSE.tmpl": {
+      "fingerprint": "5d550efd30447aab0ed9d7a2a0b001906da9fd56e6aa28d9311433166e17a8d2",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/template/LICENSE.tmpl": "a4223bcbd6405d317a768dde089a546b3a038c3480acdf59c7e0efd7da8b04f7"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/scaffold/template/LICENSE.tmpl at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/template/README.md.tmpl": {
+      "fingerprint": "23c52e9467bf6afa42724b3bd613819cd84e98d77a8c596e3a0659dd777f9583",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/template/README.md.tmpl": "9b36e9d345e4a4313e307dbe0d5dc3c7b07cbed6bc003e6a76853b59d8bde57e"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/scaffold/template/README.md.tmpl at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/template/eslint.config.js.tmpl": {
+      "fingerprint": "a2bb0ae9d5d6bf5a75146821bd907172ed296a2c4048396af6d039bfac182adc",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/template/eslint.config.js.tmpl": "fa3139b0f80609aa1d6fa53f4f50499598b013c1af02d77245af392040d669a4"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/scaffold/template/eslint.config.js.tmpl at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/template/package.json.tmpl": {
+      "fingerprint": "7d0e36f2de512399c5417771af2ff42626f399c7f5ca296253797512bede6b5d",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/template/package.json.tmpl": "0c73a70dc3c41106e662cd829b8a256c2800a43d1157afbf1e16d4d84971540b"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/scaffold/template/package.json.tmpl at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/template/pnpm-workspace.yaml.tmpl": {
+      "fingerprint": "b690e1336c63b27deac7f943dfe003699fe41e5995df70eb1366db508d421cde",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/template/pnpm-workspace.yaml.tmpl": "afdd9c2fb4ec77fc58b1a1bca54342e1617d3078abb2233b804b7611531bbaf1"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/scaffold/template/pnpm-workspace.yaml.tmpl at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/template/tsconfig.json.tmpl": {
+      "fingerprint": "72baba37f03abfafcd1f8b671bf77e8d30eccb9d047e8bf96f57bf07b9584c0b",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/template/tsconfig.json.tmpl": "966961054f88235d3a618fa4179359695dca416853560cef0a945cb183232995"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/scaffold/template/tsconfig.json.tmpl at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/shims.test.ts": {
+      "fingerprint": "ce914a66cbacfc29fe40b98d329181a25e4976152b5979236aefde9f76b7b043",
+      "snapshot": {
+        "apps/frame-studio/sidecar/shims.test.ts": "51216129d527b3ff35d2198ee8a5bfe6e5f5d1c9b084a48343f68a3c547f7daa"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/shims.test.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/shims.ts": {
+      "fingerprint": "05b1ae4f4f0eeefceb0ea283cb1d742e4fa47f615da7240a0eaae58178d0aa51",
+      "snapshot": {
+        "apps/frame-studio/sidecar/shims.ts": "446b744675e33c4871115489e310100b562a84cf7fce6d020d484cf36636c7ef"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/shims.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/src-tauri/src/publish.rs": {
+      "fingerprint": "b404300918bb40b42fe471335f56527b56bd97e3e2123aaed3d20699f58e5afc",
+      "snapshot": {
+        "apps/frame-studio/src-tauri/src/publish.rs": "770e96ccb451959b45c597105ee5a8e64e06f3e2067c78cf324bbd0b92d0128a"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/src-tauri/src/publish.rs at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/src/bindings/NewGitHubRepo.ts": {
+      "fingerprint": "9b440ef8c6ee657d436bea6021249aa2001bc202679cd893fe6718b7b2bc802d",
+      "snapshot": {
+        "apps/frame-studio/src/bindings/NewGitHubRepo.ts": "b500b92e494d819adb4a779aff86f0206b41ac9e2a47df248adc424785cbad91"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/src/bindings/NewGitHubRepo.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/src/bindings/PublishedRepo.ts": {
+      "fingerprint": "4ac1941ea48d8d91ec73698f98dd7f94486cc3f876405ffcfdd0a95405ceb614",
+      "snapshot": {
+        "apps/frame-studio/src/bindings/PublishedRepo.ts": "28946af28cd7bfba3c301431a910679013a0b105c3b53eee870b7e5ad75abc15"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/src/bindings/PublishedRepo.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/src/components/NewFrameDialog.stories.tsx": {
+      "fingerprint": "6c1788ba975ba17367bbfe6215a4e26d8d94ee6dfff1796327758cfa8b99c028",
+      "snapshot": {
+        "apps/frame-studio/src/components/NewFrameDialog.stories.tsx": "a514bd08fb8702cb2fbc0055abc0d8f23379b1f14422da0cef9ccb3ff23ab1d8"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/NewFrameDialog.stories.tsx at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/src/components/NewFrameDialog.tsx": {
+      "fingerprint": "c213da6d4a9a3d5625361664aa9155c6eba74541f41e1bdb8f25f587d702edbd",
+      "snapshot": {
+        "apps/frame-studio/src/components/NewFrameDialog.tsx": "eeb12367bc9452ce2b2a02c20f8054769fbf0ae71bd21679e2d741b818702828"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/NewFrameDialog.tsx at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/src/components/PublishButton.stories.tsx": {
+      "fingerprint": "2cee1b3999b8863c8cd0f83b7a4025699f0c0822597d1784da99b07aedaefbcf",
+      "snapshot": {
+        "apps/frame-studio/src/components/PublishButton.stories.tsx": "cb0166e62e4398e5c5ef9c40870c410ebedf6e44f0be5a563004a8c6d29478f5"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/PublishButton.stories.tsx at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/src/components/PublishButton.tsx": {
+      "fingerprint": "6ca7338767152f4530d51e46a04326bc73e217eeed200d503fd1615fbea6d913",
+      "snapshot": {
+        "apps/frame-studio/src/components/PublishButton.tsx": "6d4352b7b393ad2767b3ae643060c67b2aa326bd8b87e13230d91b621b13a835"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/PublishButton.tsx at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/src/components/ScaffoldNotice.stories.tsx": {
+      "fingerprint": "480b42e31a286f123c1e87684b033658659444593150f55031472c74a72a2453",
+      "snapshot": {
+        "apps/frame-studio/src/components/ScaffoldNotice.stories.tsx": "cb0ed1090a1faae0211cca7e6b4cb16c2951c817165bdb2f372bd8470f0335b6"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/ScaffoldNotice.stories.tsx at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/src/components/ScaffoldNotice.tsx": {
+      "fingerprint": "ed571f94e5938a03c74496bed3bfd449656dea8fe79f05f1074e8e6a62edd650",
+      "snapshot": {
+        "apps/frame-studio/src/components/ScaffoldNotice.tsx": "ce84dc5726bd3594b9fc68bf9a704df5378a855cc871ff52e9c20a84ab29bfc6"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/ScaffoldNotice.tsx at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/src/components/repo/CloneDialog.stories.tsx": {
+      "fingerprint": "97b1adedd00b5dc5ebce63f7ee917af1ce9d788367ed892fffcbd78b4774ef70",
+      "snapshot": {
+        "apps/frame-studio/src/components/repo/CloneDialog.stories.tsx": "5c2dfa03e5cc73559a5a692072e727f4d0ff987e6d17a1572d8bdf8e00da367d"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/repo/CloneDialog.stories.tsx at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/src/components/repo/CloneDialog.tsx": {
+      "fingerprint": "a2ac14ebe15c6887abbc7aa9fd4af0dac7e53a39a19fccdcdfd96b036734c239",
+      "snapshot": {
+        "apps/frame-studio/src/components/repo/CloneDialog.tsx": "67e281d5ce1b151c6bce6ba35e3559bdddd333d7f060d16f2a7020dce6ff2ce5"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/repo/CloneDialog.tsx at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/src/components/repo/FolderField.tsx": {
+      "fingerprint": "5fb203aacbaee1a8066532cb7244dd0cf25f1f074bb6a9d38af57dd4c0e645d1",
+      "snapshot": {
+        "apps/frame-studio/src/components/repo/FolderField.tsx": "7a0e0ec5b20413be018010443daea2efb3b1abc50f001b35a907033a30b26ae6"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/repo/FolderField.tsx at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/src/components/repo/NewRepoDialog.stories.tsx": {
+      "fingerprint": "319fb9c4b4d2fcbb1c97c30579bf93f45f90f3f43d8bae8818cc9a8a59cd5de9",
+      "snapshot": {
+        "apps/frame-studio/src/components/repo/NewRepoDialog.stories.tsx": "c6471ce9870cf13c35f04c1a591b0b062954673288a8a8794a1dbbed8ba4955f"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/repo/NewRepoDialog.stories.tsx at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:apps/frame-studio/src/components/repo/NewRepoDialog.tsx": {
+      "fingerprint": "d2f8beca63ea530642ce39ef9eb327634bc02267c385e7a5a8ae5dade19a90c2",
+      "snapshot": {
+        "apps/frame-studio/src/components/repo/NewRepoDialog.tsx": "0849eab1fd83954092ffff3d2d8fe829d2f333fee8ff05195ac5e8186dbc5a50"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/repo/NewRepoDialog.tsx at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:crates/studio-core/src/publish.rs": {
+      "fingerprint": "c81b27accc57ba65fb378c38b802e58bfe98352deb9744761565f7ec03b317da",
+      "snapshot": {
+        "crates/studio-core/src/publish.rs": "e5b8e33fd5bdd6695edba9a629d4575b7ead8e56d9d4d86f068e6f40f2674081"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: crates/studio-core/src/publish.rs at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:docs/distribution.md": {
+      "fingerprint": "76f46f083c72fe7166083afa21832ae762c4a37d3ae5c23aa3aa13ad6d03d406",
+      "snapshot": {
+        "docs/distribution.md": "794c7cfff8725f97ec41258265488c2b4cf62164e94085466bca51080ba25b12"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: docs/distribution.md at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/checkbox.stories.tsx": {
+      "fingerprint": "efbcb2c6c1fdb04fde7d2bfdc834015e98556dac8337c1807e228a491469483a",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/checkbox.stories.tsx": "ede1f44c3dd5c8a432e3a4a5a861d225b95495f9293d18102290856a25279007"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/checkbox.stories.tsx at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/checkbox.tsx": {
+      "fingerprint": "45749016239f71275e81e1230b351cf79ba691e7040ab48e5138e7bf90aa9db8",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/checkbox.tsx": "3d55be89198196c6c04d3e71b7c5661a456e275fb66d06a535bbc4a4e8d5ab60"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/checkbox.tsx at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/native-select.stories.tsx": {
+      "fingerprint": "1117d66b55f92fcf6effec0f906416049e17753bf88afb490d4cf81372524bbc",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/native-select.stories.tsx": "ccfd7bf802bacac063f7de0784b8e611e741853c707cffe380cd1b0fd572fa30"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/native-select.stories.tsx at 912ec4cf8af81371061e7d852da8f217164b52ef"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/native-select.tsx": {
+      "fingerprint": "0329805c666b63f7d9454ba84a6dd94f28d03be193e73e5227b605a0bbf599a6",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/native-select.tsx": "eb67d7ff9e67e79542291ba2692ae8d4f7162b522fc58b4485f6b059a6570ce6"
+      },
+      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/native-select.tsx at 912ec4cf8af81371061e7d852da8f217164b52ef"
       ]
     }
   }
