@@ -15,6 +15,8 @@ import type {
   NewFrameOptions,
   NewFrameRequest,
   NewRepoRequest,
+  PsdRunRequest,
+  PsdRunResult,
   RepoState,
 } from "../src/sidecarProtocol.ts";
 import { hasDependencies, installDependencies } from "./dependencies.ts";
@@ -24,6 +26,7 @@ import { migrateScaffold, scaffoldStatus } from "./scaffold/migrations.ts";
 import { checkNewFrame, writeNewFrame } from "./scaffold/newFrame.ts";
 import { createRepository } from "./scaffold/repo.ts";
 import { type Preview, clearPreview, startPreview } from "./preview.ts";
+import { createRecipe, findRecipes, psdArgs, runFrameKit } from "./psd.ts";
 
 export interface Routes {
   /** Answers `url` if it is one of the sidecar's routes; false if not. */
@@ -254,6 +257,58 @@ export function createRoutes(options: {
           const root = openRoot(res);
           if (root !== null && req.method === "POST") {
             sendJson(res, 200, await migrateScaffold(root));
+          }
+          return true;
+        }
+        case "/api/psd": {
+          const root = openRoot(res);
+          if (root === null) {
+            return true;
+          }
+          if (req.method !== "POST") {
+            sendJson(res, 200, { recipes: await findRecipes(root) });
+            return true;
+          }
+          const request = (await readJsonBody(req)) as Partial<PsdRunRequest>;
+          let args: string[];
+          try {
+            if (
+              typeof request.recipe !== "string" ||
+              request.step === undefined
+            ) {
+              throw new Error("recipe and step are required");
+            }
+            const recipe = path.resolve(root, request.recipe);
+            if (path.relative(root, recipe).startsWith("..")) {
+              throw new Error("The recipe must be in this repository.");
+            }
+            args = psdArgs(request.step, recipe, request.psd);
+          } catch (error) {
+            sendJson(res, 400, {
+              error: error instanceof Error ? error.message : String(error),
+            });
+            return true;
+          }
+          const result: PsdRunResult = await runFrameKit(root, args);
+          sendJson(res, 200, result);
+          return true;
+        }
+        case "/api/psd/recipe": {
+          const root = openRoot(res);
+          if (root === null || req.method !== "POST") {
+            return true;
+          }
+          const body = (await readJsonBody(req)) as { slug?: unknown };
+          try {
+            const file = await createRecipe(
+              root,
+              typeof body.slug === "string" ? body.slug : "",
+            );
+            sendJson(res, 200, { file });
+          } catch (error) {
+            sendJson(res, 409, {
+              error: error instanceof Error ? error.message : String(error),
+            });
           }
           return true;
         }

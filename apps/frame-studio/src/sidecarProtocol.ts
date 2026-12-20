@@ -127,3 +127,35 @@ export interface ScaffoldStatus {
     readonly summary: string;
   }[];
 }
+
+/** A frame's `frame-kit psd` recipe. */
+export interface PsdRecipeInfo {
+  /** The frame folder it sits in. */
+  readonly slug: string;
+  /** Relative to the repository, with forward slashes. */
+  readonly file: string;
+  /** What it names its work folder: `.psd-export/<frame>`. */
+  readonly frame: string;
+  /** How many layer combinations it exports. */
+  readonly renders: number;
+}
+
+/**
+ * A step of building art from a PSD: read its layers into `layers.json`, export the recipe's
+ * renders (both Windows with Photoshop only), or build the frame's assets from the renders.
+ */
+export type PsdStep = "layers" | "export" | "assets";
+
+export interface PsdRunRequest {
+  /** The recipe, relative to the repository. */
+  readonly recipe: string;
+  readonly step: PsdStep;
+  /** The template, for `layers` and `export`. */
+  readonly psd?: string;
+}
+
+export interface PsdRunResult {
+  readonly ok: boolean;
+  /** What frame-kit printed. */
+  readonly output: string;
+}
