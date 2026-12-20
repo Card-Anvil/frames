@@ -868,27 +868,27 @@
       ]
     },
     "source:.oxfmtrc.json": {
-      "fingerprint": "cec28f0164e1f8e75dda11c18b542bb4e8bc54759e5453a5b934e091ac940ec8",
+      "fingerprint": "36364765634c38fb9226b51bc8155b63240e0b780097c6532eed0e647dd0a041",
       "snapshot": {
-        ".oxfmtrc.json": "f0f1f717ba13f313207a0faff0b47e79b4310dd160764bb741dc7edb6238d03c"
+        ".oxfmtrc.json": "e1f8349820c972fd7c7c17521b664683cc1e3816333f43972d5dc06031fc5bc6"
       },
-      "head": "8b0af49b3d4c482b769ce2151594309f5a5df3c5",
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
       "outcome": "no-change",
-      "reason": "Tooling switch from eslint/prettier to oxlint/oxfmt: recipe.md is re-wrapped only, and the other files are lint config and comments. The skill's guidance is unchanged.",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
       "evidence": [
-        "Changed: .oxfmtrc.json at 8b0af49b3d4c482b769ce2151594309f5a5df3c5"
+        "Changed: .oxfmtrc.json at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
       ]
     },
     "source:.oxlintrc.json": {
-      "fingerprint": "d5756848f77967ddcb03fe47213219097cbaf8776413c7c5b102d7a65c6857a1",
+      "fingerprint": "e771ec6a617eec0844fd57b9c58c56977a084226678e67125789afa2a3d29b0d",
       "snapshot": {
-        ".oxlintrc.json": "35b4d4eb6d06a9a691d71fe1e76f3358e2fa5ea9b720b35d46a0e4ba55b6f544"
+        ".oxlintrc.json": "e9a060b2eadce233b0742abd6ece2bb2d22bd328d10c343eb51e69e46bcb86d9"
       },
-      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
       "outcome": "no-change",
-      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
       "evidence": [
-        "Changed: .oxlintrc.json at b1bf0b29b959ce03e51111b752594979154378f1"
+        "Changed: .oxlintrc.json at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
       ]
     },
     "source:eslint.config.js": {
@@ -1000,15 +1000,15 @@
       ]
     },
     "source:.github/workflows/release-frame-studio.yml": {
-      "fingerprint": "f93a0262855125ac20593deaf9ebbbb23fc0c1ac2e408f201c0e6376f98dfb3b",
+      "fingerprint": "012eeecb6821e244bae1e3a33235ea0e3a0fcfb84daef631c1bad7b973e15df7",
       "snapshot": {
-        ".github/workflows/release-frame-studio.yml": "4ec953ac0d71075700922b6ce9c52b3808c26baeab87e45532539651efa2d2b2"
+        ".github/workflows/release-frame-studio.yml": "343e571c48bbf99ba1053c63b652097f1b88e08ae8a3cf72e0a83f0d6c35ff76"
       },
-      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
       "outcome": "no-change",
-      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
       "evidence": [
-        "Changed: .github/workflows/release-frame-studio.yml at b1bf0b29b959ce03e51111b752594979154378f1"
+        "Changed: .github/workflows/release-frame-studio.yml at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
       ]
     },
     "source:.github/workflows/updater-frame-studio.yml": {
@@ -1024,15 +1024,15 @@
       ]
     },
     "source:.gitignore": {
-      "fingerprint": "a455801ba880b42f5faf9ddc278d922d4f0c0da183b294250342a6e0d98a433d",
+      "fingerprint": "6f47dc66fddc00e9e5272ed3f498ea4f37007db13830c06e1feed51de7eff6b1",
       "snapshot": {
-        ".gitignore": "0f00461a38b66dc654e3f3f66db3ecb64cf80901e41a69fa14e27f058d31b8c7"
+        ".gitignore": "be89ccb386e1265121bd76b5ba9da20143ba2129882443f1c941cd21b6032375"
       },
-      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
       "outcome": "no-change",
-      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
       "evidence": [
-        "Changed: .gitignore at b1bf0b29b959ce03e51111b752594979154378f1"
+        "Changed: .gitignore at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
       ]
     },
     "source:.husky/pre-commit": {
@@ -1084,15 +1084,15 @@
       ]
     },
     "source:Cargo.lock": {
-      "fingerprint": "c82f607c3c775f68365e019662c46bcf8a105b46d733039310e82661d66a282a",
+      "fingerprint": "8ba2b6144c20a756ec40a21d9542bd1ec096b40ad86baeea75d75e9b8dbb9132",
       "snapshot": {
-        "Cargo.lock": "fc1e8314cc752a076217051a0e7b052c13091d373bc56bfea5ceeb0c5427278e"
+        "Cargo.lock": "726f25c5bedc9ba29b9ef1fce72f739b2d9df64146ad368db665b1ca04a60073"
       },
-      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
       "outcome": "no-change",
-      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
       "evidence": [
-        "Changed: Cargo.lock at b1bf0b29b959ce03e51111b752594979154378f1"
+        "Changed: Cargo.lock at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
       ]
     },
     "source:Cargo.toml": {
@@ -1132,15 +1132,15 @@
       ]
     },
     "source:apps/frame-studio/.storybook/preview.tsx": {
-      "fingerprint": "bf6ead0874ce9d9e13ad92e933a57cc9c8f1b36eed96d7b028d9264f1637b583",
+      "fingerprint": "137fd86c8e69bf23bb14acb9d345bf09d33d8056ad82d799001e685efd11eaaf",
       "snapshot": {
-        "apps/frame-studio/.storybook/preview.tsx": "83113e960b58173c24811fe2a5a59639b709103e864cbe7f5ee28c5799fbdc48"
+        "apps/frame-studio/.storybook/preview.tsx": "2bcc9c8c5f6c12358ca04e421a25dcddccd655f3944dcf8fbca4d6878f49bd94"
       },
-      "head": "edb25920e559f1ef4bf02c00ba989388bacb7090",
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
       "outcome": "no-change",
-      "reason": "Frame Studio's preview drawer and capability; not a source of the psd-import skill.",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
       "evidence": [
-        "Changed: apps/frame-studio/.storybook/preview.tsx at edb25920e559f1ef4bf02c00ba989388bacb7090"
+        "Changed: apps/frame-studio/.storybook/preview.tsx at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
       ]
     },
     "source:apps/frame-studio/.storybook/storybook.lock": {
@@ -1216,15 +1216,15 @@
       ]
     },
     "source:apps/frame-studio/src-tauri/Cargo.toml": {
-      "fingerprint": "ceb368bbb1cdbcec8fba4415145511b425bdbf7228f0df3e52ef44459d62034c",
+      "fingerprint": "fe8df0107c163d1debf65132812a2383e23cb8c08c6bde6e605e95f105eb62e4",
       "snapshot": {
-        "apps/frame-studio/src-tauri/Cargo.toml": "4ba870af43ea60668bb0aabac94d63b18823057c80f7880e9841927d3349e5df"
+        "apps/frame-studio/src-tauri/Cargo.toml": "3ac357b0b310b6ebcde417022f2777758dfc7b5dc4c35f120ba3a62978edcdc7"
       },
-      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
       "outcome": "no-change",
-      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
       "evidence": [
-        "Changed: apps/frame-studio/src-tauri/Cargo.toml at b1bf0b29b959ce03e51111b752594979154378f1"
+        "Changed: apps/frame-studio/src-tauri/Cargo.toml at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
       ]
     },
     "source:apps/frame-studio/src-tauri/build.rs": {
@@ -1456,15 +1456,15 @@
       ]
     },
     "source:apps/frame-studio/src-tauri/src/lib.rs": {
-      "fingerprint": "8a7b63ad4c11410e5562c25122a7150001c247337509706ecfa18fbb2c67c835",
+      "fingerprint": "9701e177e20aedae85acb1fbf6ad37cfa307d7daf42836dd85f79564ec041f28",
       "snapshot": {
-        "apps/frame-studio/src-tauri/src/lib.rs": "87e599809d1f293c5104fb2b91279382c3342ec66b6f5af6fae28897341c8c8f"
+        "apps/frame-studio/src-tauri/src/lib.rs": "1f54d9a204c04b863e97e5e0bcaa6573949bd0a66e3fd626ef3c57ee8923e122"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/src-tauri/src/lib.rs at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
       ]
     },
     "source:apps/frame-studio/src-tauri/src/main.rs": {
@@ -1492,51 +1492,51 @@
       ]
     },
     "source:apps/frame-studio/src-tauri/tauri.release.conf.json": {
-      "fingerprint": "d7f31eacdd8f177e7d3f19b3b7e37642b7cabb7c361a5ac7d3874bfc1d12510a",
+      "fingerprint": "80f5f1c0c20d7d6f621f21a4fc4116049f2366ef61ad49705384a79f8beaced5",
       "snapshot": {
-        "apps/frame-studio/src-tauri/tauri.release.conf.json": "57c941500a2911f9d6bdccb90470b30b1950b69ae345bcafea60a52934e0a26e"
+        "apps/frame-studio/src-tauri/tauri.release.conf.json": "29a450b46142366f62400f803812e4b7fac4f4db0305f63589cc33ef7ebd21b2"
       },
-      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
       "outcome": "no-change",
-      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
       "evidence": [
-        "Changed: apps/frame-studio/src-tauri/tauri.release.conf.json at b1bf0b29b959ce03e51111b752594979154378f1"
+        "Changed: apps/frame-studio/src-tauri/tauri.release.conf.json at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
       ]
     },
     "source:apps/frame-studio/src/App.stories.tsx": {
-      "fingerprint": "1ec9d433b76c3d4975053f7a02f80ef8c6a8406f682c14db508cfdbe0a2b24c8",
+      "fingerprint": "cf57394dfd0533e61af34de3e22f660e43bb6fc39c9f7aa4723a0571f57141af",
       "snapshot": {
-        "apps/frame-studio/src/App.stories.tsx": "e69e23858304ab21c3aefd14eb167ce83228d1a3efec9bb760d33afe70cec545"
+        "apps/frame-studio/src/App.stories.tsx": "88152cd2cfc18427501d90c5711aebeb92a595a6bf249f51ecffd4a88176f8b3"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/src/App.stories.tsx at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
       ]
     },
     "source:apps/frame-studio/src/App.tsx": {
-      "fingerprint": "388aa6a4772a7c39507abda5f6036454a8ac8e76c55f03e0feeab85298f0eff2",
+      "fingerprint": "3ce1415d670bd9e9b5a38a4b262fb9f84e9ba14d6875e25c734975107521b8ab",
       "snapshot": {
-        "apps/frame-studio/src/App.tsx": "aa1b722fcaef86ac2659461b7f42cd0f196d7288605c05d64201dd373ebd3459"
+        "apps/frame-studio/src/App.tsx": "d22f464f976415fa3076e6082a81e76797e41d83fcb220951b120d9a6d36d135"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/src/App.tsx at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
       ]
     },
     "source:apps/frame-studio/src/api.ts": {
-      "fingerprint": "ef01286e7179f4f3760008d5df2037c56d55654968a43f05f7004a7a6acdc740",
+      "fingerprint": "bc408f26349cb9415b817004fedaa13beed0ce753e4cc10c74ec4889d808678d",
       "snapshot": {
-        "apps/frame-studio/src/api.ts": "e2a4e7e1c0480b7fbde3eab06707e6864b6fc6b95037eddd0c0d5164fa07ca7e"
+        "apps/frame-studio/src/api.ts": "044cea8b4dc81e8dafa0b2f09e55f52d2eb40a5a32e65ed1ee8ab1459b16828f"
       },
-      "head": "edb25920e559f1ef4bf02c00ba989388bacb7090",
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
       "outcome": "no-change",
-      "reason": "Frame Studio's preview drawer and capability; not a source of the psd-import skill.",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
       "evidence": [
-        "Changed: apps/frame-studio/src/api.ts at edb25920e559f1ef4bf02c00ba989388bacb7090"
+        "Changed: apps/frame-studio/src/api.ts at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
       ]
     },
     "source:apps/frame-studio/src/appWindow.ts": {
@@ -1756,15 +1756,15 @@
       ]
     },
     "source:apps/frame-studio/vite.config.ts": {
-      "fingerprint": "472437490d6cd1d92261f84bc164d7f8587967c58f7da49065fbd1023c9fd0a6",
+      "fingerprint": "3b1f82326da56ff79eab2ee465abd58fae8ead74a55dd804aa47d796c99add45",
       "snapshot": {
-        "apps/frame-studio/vite.config.ts": "00969b263a34c192652cd5ea21306a81bf01db353dbf66bcace6d5494db878ac"
+        "apps/frame-studio/vite.config.ts": "2cc5e1c74e7d1a54ebd0a5dfaf8fb19c3c3dc9b866f94d6698656717de96b980"
       },
-      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
       "outcome": "no-change",
-      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
       "evidence": [
-        "Changed: apps/frame-studio/vite.config.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+        "Changed: apps/frame-studio/vite.config.ts at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
       ]
     },
     "source:apps/frame-studio/vitest.shims.d.ts": {
@@ -1792,15 +1792,15 @@
       ]
     },
     "source:crates/studio-core/src/lib.rs": {
-      "fingerprint": "40ac28f1718ab0e05a8ee3dbc8fd0600fd030f524c677eb1d865d2b9a1e33f04",
+      "fingerprint": "07ada4f005132b5fb0fd6b27f4ddf824161642b9f5e514edf688f44ca35038f4",
       "snapshot": {
-        "crates/studio-core/src/lib.rs": "d218e8d7892efc17f60acf1d4fb5cfda908eed8968b4a648d2c80a9dcf27a8f1"
+        "crates/studio-core/src/lib.rs": "3cde55f08cc03a5919ad39d41d5897aa27961b72e5438dbc8ca07fbf82ee2dd8"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: crates/studio-core/src/lib.rs at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
       ]
     },
     "source:packages/frame-kit/src/cli/studio/serve.ts": {
@@ -2440,15 +2440,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/routes.ts": {
-      "fingerprint": "6231cf22ca83ffe0b7afedc3db29fc555b4719161687a9b90d95d171bdbc1d52",
+      "fingerprint": "340e31ec8e0aa9596805958cf17c9fa43358eaa631efe5355efa497c80dc7aaf",
       "snapshot": {
-        "apps/frame-studio/sidecar/routes.ts": "ab1b155c40484d58a8dd6ebee93955a4ec0232e987d9da497a18abe0ec74c047"
+        "apps/frame-studio/sidecar/routes.ts": "216ae16753ca16e8f924ef66a6a9096f7045280449bbd8cefb496e73d99c06c0"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/sidecar/routes.ts at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
       ]
     },
     "source:apps/frame-studio/sidecar/tsconfig.json": {
@@ -2476,15 +2476,15 @@
       ]
     },
     "source:apps/frame-studio/src-tauri/src/sidecar.rs": {
-      "fingerprint": "85ecf0c7b78896cf5c6b686b27c0031a77e6564e814f0922e088cab673fdd08a",
+      "fingerprint": "5ce29297832e0499a250032003fcb9da0a70bff4a5ad3a0cf32ad7d2c4b1b6a5",
       "snapshot": {
-        "apps/frame-studio/src-tauri/src/sidecar.rs": "0253aea62358008fa0fb0b12d627c265eb5b6ac6e71e7886d41d44ca00e70a0c"
+        "apps/frame-studio/src-tauri/src/sidecar.rs": "a6b76eaa46ecd9590dcd98fde78f435eeca30a6223933b6f3cdbda8b1f270fda"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/src-tauri/src/sidecar.rs at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
       ]
     },
     "source:apps/frame-studio/src/bindings/SidecarInfo.ts": {
@@ -2524,27 +2524,27 @@
       ]
     },
     "source:apps/frame-studio/src/components/StartScreen.stories.tsx": {
-      "fingerprint": "a2967a24c3b7e87867dd6506954a11fb20ed23a3099ec408686a1e2e95e4a7a9",
+      "fingerprint": "bbc5c3ccfeb94e51796d8c874f0f61b4c9ee19707f2eb4ded5bda5d86ab32621",
       "snapshot": {
-        "apps/frame-studio/src/components/StartScreen.stories.tsx": "99f5f6023a2bebb387fe7740912632def49ebf405ae8bd99bc2167f934841dc9"
+        "apps/frame-studio/src/components/StartScreen.stories.tsx": "7937ec7173637409df13cf50ad090de32fd38470b83bb6f14c4b7048c63dacd5"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/src/components/StartScreen.stories.tsx at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
       ]
     },
     "source:apps/frame-studio/src/components/StartScreen.tsx": {
-      "fingerprint": "08c68af6382818652ae2bd4f61704fceacfe2482d6ca5805e8e6e1bab1352746",
+      "fingerprint": "7706efc6a263c532ff9461fa623df467c3530e4411482fcc0da11278d9ee7007",
       "snapshot": {
-        "apps/frame-studio/src/components/StartScreen.tsx": "749e975eb6a223f3869ae5609db874108bd760cfb538fbc337e320eb20bf85e7"
+        "apps/frame-studio/src/components/StartScreen.tsx": "f7b281ad80640610fb3e16b8dd081b132e7dafa88cb79407cc868d45f004b4e1"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/src/components/StartScreen.tsx at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
       ]
     },
     "source:apps/frame-studio/src/editor/Editor.tsx": {
@@ -2956,39 +2956,39 @@
       ]
     },
     "source:apps/frame-studio/src/hooks/useRepo.ts": {
-      "fingerprint": "11585572e52efe9b5e31aa281c190d630ef32d556e92588dbba24d9697278f18",
+      "fingerprint": "d02b5f5c5da1a29bb143d18f7426e45cfd86640657f00c79e7aca5c72581a48c",
       "snapshot": {
-        "apps/frame-studio/src/hooks/useRepo.ts": "f03b4dc5266ba3f981579f697eb28aa4d03ab254569ebb3f1a56669fad23705a"
+        "apps/frame-studio/src/hooks/useRepo.ts": "3931d76e3c5d1419c7a8c9e1bc38293d98da5d84ad498bd9b7b6a63197ef8c4e"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/src/hooks/useRepo.ts at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
       ]
     },
     "source:apps/frame-studio/src/sidecar.ts": {
-      "fingerprint": "9a02d2f9ff5e8aba043faaee2a88fd3287f87bac44d062bc771a432bfebf1b08",
+      "fingerprint": "21fddb13cbb05addb0246227a5cdeed041c0a1c93c1a790c0ab9424c1e4436b7",
       "snapshot": {
-        "apps/frame-studio/src/sidecar.ts": "825bf8b52bc85b5cf489eeb3a317f12eda0f36897f81ed18663cc54003429ca6"
+        "apps/frame-studio/src/sidecar.ts": "ff8dc0abc87c2c338019af89c523cda1e2ac993b2871fd78566890744ec2a4cb"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/src/sidecar.ts at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
       ]
     },
     "source:apps/frame-studio/src/sidecarProtocol.ts": {
-      "fingerprint": "9618f25579a4d32661bc3077a0d1c613cbee490ab0c712104799fdce920dff88",
+      "fingerprint": "97fe7107ffda5b4ebceb7d80aeb1351a2117c173fefabd3b778ebbe2cf6b98f2",
       "snapshot": {
-        "apps/frame-studio/src/sidecarProtocol.ts": "f7a4810c93ac58ceb17a4834e04ffcf6a72471b5c549a2eb7f43a3ec309801f4"
+        "apps/frame-studio/src/sidecarProtocol.ts": "1a87a195c62a1751118a3e6c8c1497a9ec4f56d4440d26bfc2288526e09c6298"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/src/sidecarProtocol.ts at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
       ]
     },
     "source:apps/frame-studio/src/stores/recentRepos.test.ts": {
@@ -3985,6 +3985,258 @@
       "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
       "evidence": [
         "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+      ]
+    },
+    "source:apps/frame-studio/scripts/stage-sidecar.ts": {
+      "fingerprint": "b62c4fe43ffcd3758e6327b6a9d7142b73e536bf6e4f62b41c6aaaea03407442",
+      "snapshot": {
+        "apps/frame-studio/scripts/stage-sidecar.ts": "df79141beddd3d9965ab89516faff2f821a8e79d0f27c4085c41026c16fb8009"
+      },
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "outcome": "no-change",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "evidence": [
+        "Changed: apps/frame-studio/scripts/stage-sidecar.ts at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/dependencies.test.ts": {
+      "fingerprint": "f55dffc278377384620d6a6dd18248e0b08eeb662e1f5ebd286b02dd09e44ad2",
+      "snapshot": {
+        "apps/frame-studio/sidecar/dependencies.test.ts": "80249fc38843dee01dfe38f6f4b428c16fe37314430fba5f4f992d3a05107679"
+      },
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "outcome": "no-change",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/dependencies.test.ts at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/dependencies.ts": {
+      "fingerprint": "af429c47762ad34cf1521b4178c317f8cbc8aac485c70676327a9b919c686fdd",
+      "snapshot": {
+        "apps/frame-studio/sidecar/dependencies.ts": "ccf7d44240881609f86b517e26c750301643d7c0aa63761b097d06fedfd51162"
+      },
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "outcome": "no-change",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/dependencies.ts at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+      ]
+    },
+    "source:apps/frame-studio/src-tauri/src/git.rs": {
+      "fingerprint": "dd5e786e864863a9117b414fa3115e5f5c3c6fa4e01500b6bc6903778a3cbd81",
+      "snapshot": {
+        "apps/frame-studio/src-tauri/src/git.rs": "903c44a9b45045e5ac31d251e6bd12b08d965a34756dc8190b75638f682da4b3"
+      },
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "outcome": "no-change",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "evidence": [
+        "Changed: apps/frame-studio/src-tauri/src/git.rs at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+      ]
+    },
+    "source:apps/frame-studio/src-tauri/src/github.rs": {
+      "fingerprint": "48d28dffed5e2fd848905ddd5ba9110e8620f63cef9ec54609acdee1e471b88a",
+      "snapshot": {
+        "apps/frame-studio/src-tauri/src/github.rs": "66908cd2de08772d9a9a2ba4cb850f4a28df6f832dccefa27eaff8def39ce8e6"
+      },
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "outcome": "no-change",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "evidence": [
+        "Changed: apps/frame-studio/src-tauri/src/github.rs at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+      ]
+    },
+    "source:apps/frame-studio/src/bindings/GitHubAccount.ts": {
+      "fingerprint": "08c71502d34400d4458b9113faef2979f4540c944a81c6999b591f5f9741fb9c",
+      "snapshot": {
+        "apps/frame-studio/src/bindings/GitHubAccount.ts": "464e95915848ecaab8a8c3de07400c58cda10cf0ab7ee6c8bfbfc41fa12849db"
+      },
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "outcome": "no-change",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/bindings/GitHubAccount.ts at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+      ]
+    },
+    "source:apps/frame-studio/src/bindings/GitHubStatus.ts": {
+      "fingerprint": "faa624d18d98b057bf7fdecdc17179ed30378a9d140f56a7e0f387fb92cd4271",
+      "snapshot": {
+        "apps/frame-studio/src/bindings/GitHubStatus.ts": "32dfee1ce5d252ff127a041164274e0b44aeb8c3965c1af8f30f07174460b0d8"
+      },
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "outcome": "no-change",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/bindings/GitHubStatus.ts at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+      ]
+    },
+    "source:apps/frame-studio/src/bindings/GitStatus.ts": {
+      "fingerprint": "4729c5a9c4ce224821b90d641e219a770a6db72ac647903421788f9e18115805",
+      "snapshot": {
+        "apps/frame-studio/src/bindings/GitStatus.ts": "22fcd54b8f98a38b162b525eb05593d4f6dadae844ea08d5b29ff8c56aa23186"
+      },
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "outcome": "no-change",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/bindings/GitStatus.ts at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+      ]
+    },
+    "source:apps/frame-studio/src/bindings/SignInCode.ts": {
+      "fingerprint": "afef74b798de222af5f570c8540b3a4755c7c88d508f9b7b77d645185f1d7b3e",
+      "snapshot": {
+        "apps/frame-studio/src/bindings/SignInCode.ts": "62c794f5e360de46634a91621761f91657dd4f9d201f1112e6dfed5bd59e6895"
+      },
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "outcome": "no-change",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/bindings/SignInCode.ts at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+      ]
+    },
+    "source:apps/frame-studio/src/components/InstallScreen.stories.tsx": {
+      "fingerprint": "d8e4072652413e98d5eac6ffba6c8e099a418a7c306d8c1e3648cb4809fc3c03",
+      "snapshot": {
+        "apps/frame-studio/src/components/InstallScreen.stories.tsx": "9128c33e44d26c17315926302e5d65f25526bbed0d8754b2527619170ae45c42"
+      },
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "outcome": "no-change",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/InstallScreen.stories.tsx at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+      ]
+    },
+    "source:apps/frame-studio/src/components/InstallScreen.tsx": {
+      "fingerprint": "127e1e6ba78c8d34dff914c0467b787ee0a30dafc3ca41b102f89f98ed4b8cb1",
+      "snapshot": {
+        "apps/frame-studio/src/components/InstallScreen.tsx": "c1afeeddd0c47df8009bc5a6f7338206f8a1adab2bd412add577ceb85eff4568"
+      },
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "outcome": "no-change",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/InstallScreen.tsx at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+      ]
+    },
+    "source:apps/frame-studio/src/components/setup/GitHubStep.stories.tsx": {
+      "fingerprint": "b14c08e85870c210b3472c5b869c117f5f10a1b3e5002824c35288b878561f6a",
+      "snapshot": {
+        "apps/frame-studio/src/components/setup/GitHubStep.stories.tsx": "552779fabffe883a5e2cc601e7720b449fc584c919e352df6454fe7410c46bfa"
+      },
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "outcome": "no-change",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/setup/GitHubStep.stories.tsx at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+      ]
+    },
+    "source:apps/frame-studio/src/components/setup/GitHubStep.tsx": {
+      "fingerprint": "18a78a59d6c6c9af3ef28dd90276048f6ac2b19c18fd8a5e597a3874824aa0d1",
+      "snapshot": {
+        "apps/frame-studio/src/components/setup/GitHubStep.tsx": "ff1b62567999925b24c6fe53fd00a829c16f75a21a10bee7b57b9786a6bdab42"
+      },
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "outcome": "no-change",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/setup/GitHubStep.tsx at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+      ]
+    },
+    "source:apps/frame-studio/src/components/setup/GitStep.stories.tsx": {
+      "fingerprint": "5e8524e37d37dac1b58c5302428886e528c2a45eefef23039a7d85dd896acf1f",
+      "snapshot": {
+        "apps/frame-studio/src/components/setup/GitStep.stories.tsx": "9c4fb53abccb79b1c8f12998b440a3be64607cae67d7987ecf7c12b14ab207a0"
+      },
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "outcome": "no-change",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/setup/GitStep.stories.tsx at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+      ]
+    },
+    "source:apps/frame-studio/src/components/setup/GitStep.tsx": {
+      "fingerprint": "f4bd232cc35d1d0385e7fde0e22ff25cbfd35711f479437c1bec7d1c85e0878c",
+      "snapshot": {
+        "apps/frame-studio/src/components/setup/GitStep.tsx": "dea01e4110460ade1571bf2aafbbd3bd5d538e3a544405b11f20ec7252731989"
+      },
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "outcome": "no-change",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/setup/GitStep.tsx at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+      ]
+    },
+    "source:apps/frame-studio/src/components/setup/SetupScreen.tsx": {
+      "fingerprint": "01ff8dc6f003894f0e280153d3156a8a9da34d48a31f50445175e1157d2cf1ed",
+      "snapshot": {
+        "apps/frame-studio/src/components/setup/SetupScreen.tsx": "15719e6e91651fe434e0d42015381dd0587f58548a3354cd200509ac09fce9fe"
+      },
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "outcome": "no-change",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/setup/SetupScreen.tsx at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+      ]
+    },
+    "source:apps/frame-studio/src/stores/setup.ts": {
+      "fingerprint": "702efe6aa34bec1e070b15225e52fc8e73902ca9445d29162fbbdb2b2f31d6fb",
+      "snapshot": {
+        "apps/frame-studio/src/stores/setup.ts": "89dbe879445d380a5ccf6631cbb1cc8227c146a1f135164e98b1124a4808223d"
+      },
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "outcome": "no-change",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/stores/setup.ts at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+      ]
+    },
+    "source:crates/studio-core/src/git.rs": {
+      "fingerprint": "310335e5680d5f05be37c77b0b34ae3273df0cf8a7c4e17c43a704ba6cd0c145",
+      "snapshot": {
+        "crates/studio-core/src/git.rs": "481bd1fa7e01421cdf2d6aafac1adc9853ac2cf484986be8cc731cbb04d4f0b1"
+      },
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "outcome": "no-change",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "evidence": [
+        "Changed: crates/studio-core/src/git.rs at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+      ]
+    },
+    "source:crates/studio-core/src/github.rs": {
+      "fingerprint": "406473ff4d8bdbe4f8ec78cc5ddba4557d2097a2ef8915f70a4f944dab1a21ff",
+      "snapshot": {
+        "crates/studio-core/src/github.rs": "f5e59b9b24dfe4ef4d17f59048678164ffd2222b2e713c121cfbade4c7585b97"
+      },
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "outcome": "no-change",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "evidence": [
+        "Changed: crates/studio-core/src/github.rs at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/avatar.stories.tsx": {
+      "fingerprint": "cb4f30f1b260c0ac2e050a72aca904f982532285cf52fa650040b6ce02898752",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/avatar.stories.tsx": "ecbaea211d5462e8ff324bf1f7ac9504f84196c852a8ce14d95a87dd98450fd2"
+      },
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "outcome": "no-change",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/avatar.stories.tsx at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/avatar.tsx": {
+      "fingerprint": "e5a0ee266f954b9a7400691435c4926d7972d828dd21aecf8826a9b9979aafba",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/avatar.tsx": "ef647e73d0d2dca8ebd6ec17d501ffcec82542d9026d08cfd69cac3f09beeb4c"
+      },
+      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "outcome": "no-change",
+      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/avatar.tsx at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
       ]
     }
   }
