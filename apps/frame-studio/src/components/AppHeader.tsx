@@ -1,4 +1,4 @@
-import { Heading, HStack } from "@chakra-ui/react";
+import { Heading, HStack, Text } from "@chakra-ui/react";
 import { ColorModeButton } from "@cardanvil/studio-ui/color-mode";
 import type { ReactNode } from "react";
 import { UpdateButton } from "#/components/UpdateButton";
@@ -9,8 +9,15 @@ import { HEADER_HEIGHT, headerProps } from "#/layout";
 /** Controls at the end of the header, before the color mode's. */
 const HEADER_ACTIONS: ReactNode[] = [<UpdateButton key="update" />];
 
+export interface AppHeaderProps {
+  /** The open repository's name, shown after the app's. */
+  readonly subtitle?: string;
+  /** The open repository's buttons, before the app's own. */
+  readonly children?: ReactNode;
+}
+
 /** The app's header: its name, then its buttons. */
-export function AppHeader() {
+export function AppHeader({ subtitle, children }: AppHeaderProps) {
   const frame = windowFrame();
   return (
     <HStack
@@ -33,12 +40,20 @@ export function AppHeader() {
         flex="1"
         display="flex"
         alignItems="center"
+        gap="3"
         px="4"
         py="2"
+        minW="0"
       >
         Frame Studio
+        {subtitle !== undefined && (
+          <Text as="span" fontWeight="normal" color="fg.muted" truncate>
+            {subtitle}
+          </Text>
+        )}
       </Heading>
       <HStack gap="2" pe="4">
+        {children}
         {HEADER_ACTIONS}
         <ColorModeButton />
       </HStack>

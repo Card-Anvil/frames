@@ -80,6 +80,8 @@ function loadImage(url: string): Promise<HTMLImageElement> {
     image.onerror = () => {
       reject(new Error(`could not load ${url}`));
     };
+    // The sidecar is another origin; without this, the canvas would be tainted.
+    image.crossOrigin = "anonymous";
     image.src = url;
   });
 }
@@ -576,7 +578,8 @@ export function CanvasPanel(props: CanvasPanelProps): React.JSX.Element {
     if (!overlay || !transformer) {
       return;
     }
-    for (const child of [...overlay.getChildren()]) {
+    // A copy: destroying a child takes it out of the array being walked.
+    for (const child of overlay.getChildren().slice()) {
       if (child !== transformer) {
         child.destroy();
       }

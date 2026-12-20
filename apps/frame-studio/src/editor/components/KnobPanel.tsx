@@ -22,9 +22,17 @@ export interface KnobPanelProps {
  * coordinate — and they are the values with no on-canvas handle to drag, which
  * is precisely why they are worth surfacing.
  */
+/** No answers yet: the start of every request. */
+const NO_PROVENANCE: Readonly<Record<string, Provenance>> = {};
+
 export function KnobPanel(props: KnobPanelProps): React.JSX.Element | null {
   const { slug, payload, slots, editable, onChange } = props;
-  const [provenance, setProvenance] = useState<Record<string, Provenance>>({});
+  // Answers are kept with the fields they were asked for, so a new set of fields shows none
+  // until its own come back, without resetting state in an effect.
+  const [answered, setAnswered] = useState<{
+    fields: unknown;
+    provenance: Record<string, Provenance>;
+  }>();
 
   const fields = useMemo(
     () =>
@@ -47,8 +55,10 @@ export function KnobPanel(props: KnobPanelProps): React.JSX.Element | null {
     [slots, payload],
   );
 
+  const provenance =
+    answered?.fields === fields ? answered.provenance : NO_PROVENANCE;
+
   useEffect(() => {
-    setProvenance({});
     if (fields.length === 0) {
       return;
     }
@@ -66,9 +76,12 @@ export function KnobPanel(props: KnobPanelProps): React.JSX.Element | null {
       }),
     ).then((entries) => {
       if (!cancelled) {
-        setProvenance(
-          Object.fromEntries(entries.filter((entry) => entry !== undefined)),
-        );
+        setAnswered({
+          fields,
+          provenance: Object.fromEntries(
+            entries.filter((entry) => entry !== undefined),
+          ),
+        });
       }
     });
     return () => {

@@ -177,14 +177,26 @@ function ProvenanceBadge({ value }: { value: Provenance | undefined }) {
   );
 }
 
+/** No answers yet: the start of every request. */
+const NO_PROVENANCE: Readonly<Record<string, Provenance>> = {};
+
 export function Inspector(props: InspectorProps): React.JSX.Element {
   const { slug, boxKey, box, basePath, state, editable, onChange } = props;
-  const [provenance, setProvenance] = useState<Record<string, Provenance>>({});
+  // Answers are kept with the box they were asked for, so another box shows none until its own
+  // come back, without resetting state in an effect.
+  const [answered, setAnswered] = useState<{
+    box: unknown;
+    boxKey: string;
+    provenance: Record<string, Provenance>;
+  }>();
+  const provenance =
+    answered !== undefined && answered.box === box && answered.boxKey === boxKey
+      ? answered.provenance
+      : NO_PROVENANCE;
 
   // Ask the server where each field is written, so a locked value is visible
   // before the user tries to drag it.
   useEffect(() => {
-    setProvenance({});
     if (!boxKey || !box) {
       return;
     }
@@ -205,9 +217,13 @@ export function Inspector(props: InspectorProps): React.JSX.Element {
       if (cancelled) {
         return;
       }
-      setProvenance(
-        Object.fromEntries(entries.filter((entry) => entry !== undefined)),
-      );
+      setAnswered({
+        box,
+        boxKey,
+        provenance: Object.fromEntries(
+          entries.filter((entry) => entry !== undefined),
+        ),
+      });
     });
     return () => {
       cancelled = true;

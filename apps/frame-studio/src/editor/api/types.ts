@@ -1,4 +1,4 @@
-/** Payload shapes served by `frame-kit studio`. Mirrors src/cli/studio. */
+/** Payload shapes the studio serves. Mirrors frame-kit's src/studio. */
 import type { CollectorInfoLine, TextBoxOverride } from "@cardanvil/frame-kit";
 
 export interface Bounds {

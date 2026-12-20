@@ -52,8 +52,11 @@ export function WindowControls() {
     sync();
     onWindowResized(settled).then(
       (unlisten) => {
-        if (current) stop = unlisten;
-        else unlisten();
+        if (current) {
+          stop = unlisten;
+        } else {
+          unlisten();
+        }
       },
       () => {},
     );

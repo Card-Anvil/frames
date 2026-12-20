@@ -13,12 +13,16 @@ import {
 } from "../src/appWindow.ts";
 
 import { api } from "../src/api.ts";
+import { sidecar } from "../src/sidecar.ts";
 import { system } from "../src/theme.ts";
 
 // Storybook has no Tauri backend, so every module that reaches it is mocked. Each export becomes
 // a spy; the defaults below answer as the Rust side would, and a story overrides them with
 // `mocked(api.x)` in its `beforeEach`.
 sb.mock(import("../src/api.ts"));
+sb.mock(import("../src/sidecar.ts"));
+// The editor talks to a live studio; the app's stories show the window around it.
+sb.mock(import("../src/editor/Editor.tsx"));
 sb.mock(import("@tauri-apps/api/core"));
 sb.mock(import("@tauri-apps/plugin-dialog"));
 sb.mock(import("@tauri-apps/plugin-opener"));
@@ -27,14 +31,37 @@ sb.mock(import("@tauri-apps/plugin-updater"));
 sb.mock(import("../src/appWindow.ts"));
 sb.mock(import("@tauri-apps/api/window"));
 
+/** Where a story's preview build writes. */
+const PREVIEW_DIR =
+  "C:\\Users\\ada\\AppData\\Roaming\\io.github.card-anvil.frames.frame-studio\\preview";
+
+const NO_REPO = { root: null, previewDir: PREVIEW_DIR, preview: null };
+
 const preview: Preview = {
   // The app's own system: the shared theme, and its layer over it (`src/theme.ts`).
   ...previewFor(system),
   beforeEach: () => {
-    mocked(api.greet).mockImplementation(async (name) => ({
-      message: `Hello, ${name.trim() || "world"}!`,
+    mocked(api.sidecarInfo).mockResolvedValue({
+      port: 4620,
+      token: "story",
+      previewDir: PREVIEW_DIR,
+    });
+    mocked(api.chooseFolder).mockResolvedValue(null);
+    mocked(api.copyText).mockResolvedValue();
+    // The sidecar with no repository open; a story opens one with `mocked(sidecar.repo)`.
+    mocked(sidecar.repo).mockResolvedValue(NO_REPO);
+    mocked(sidecar.openRepo).mockImplementation(async (root) => ({
+      ...NO_REPO,
+      root,
+      preview: {
+        dir: PREVIEW_DIR,
+        building: true,
+        lastBuild: null,
+        error: null,
+      },
     }));
-    mocked(api.chooseFile).mockResolvedValue(null);
+    mocked(sidecar.closeRepo).mockResolvedValue(NO_REPO);
+    mocked(sidecar.subscribe).mockReturnValue(() => {});
     mocked(api.openInBrowser).mockResolvedValue();
     mocked(check).mockResolvedValue(null);
     mocked(relaunch).mockResolvedValue();

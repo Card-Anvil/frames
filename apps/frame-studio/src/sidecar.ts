@@ -1,0 +1,113 @@
+/**
+ * The window's way to the sidecar: the Node process beside it that hosts frame-kit's studio and
+ * the preview build. Components import `sidecar`, never `fetch`, so Storybook can mock this one
+ * module (`.storybook/preview.tsx`).
+ */
+import { api } from "#/api";
+import type { SidecarInfo } from "#/bindings/SidecarInfo";
+import type { RepoState, SidecarEvent } from "#/sidecarProtocol";
+
+let connecting: Promise<SidecarInfo> | undefined;
+
+/** Where the sidecar listens. Asked of Rust once; a failure is asked again next time. */
+function connection(): Promise<SidecarInfo> {
+  connecting ??= api.sidecarInfo().catch((error: unknown) => {
+    connecting = undefined;
+    throw error;
+  });
+  return connecting;
+}
+
+/**
+ * A sidecar URL for something that can't send a header (an image, an event stream): the token
+ * rides in the query instead. `path` may already have a query.
+ */
+export async function sidecarUrl(path: string): Promise<string> {
+  const { port, token } = await connection();
+  const url = new URL(path, `http://127.0.0.1:${String(port)}`);
+  url.searchParams.set("t", token);
+  return url.href;
+}
+
+/** `fetch` against the sidecar, with its token. Throws with the sidecar's message on a failure. */
+export async function sidecarFetch(
+  path: string,
+  init: RequestInit = {},
+): Promise<Response> {
+  const { port, token } = await connection();
+  const headers = new Headers(init.headers);
+  headers.set("authorization", `Bearer ${token}`);
+  return fetch(`http://127.0.0.1:${String(port)}${path}`, { ...init, headers });
+}
+
+async function json<T>(response: Promise<Response>): Promise<T> {
+  const answer = await response;
+  const body: unknown = await answer.json();
+  if (!answer.ok) {
+    const message =
+      typeof body === "object" &&
+      body !== null &&
+      "error" in body &&
+      typeof body.error === "string"
+        ? body.error
+        : `${answer.url} answered ${String(answer.status)}`;
+    throw new Error(message);
+  }
+  return body as T;
+}
+
+const post = (path: string, body: unknown) =>
+  sidecarFetch(path, {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify(body),
+  });
+
+type Listener = (event: SidecarEvent) => void;
+const listeners = new Set<Listener>();
+let source: EventSource | undefined;
+
+/** One event stream for the whole window, opened with the first listener. */
+function listen(): void {
+  if (source) {
+    return;
+  }
+  void sidecarUrl("/api/events").then((url) => {
+    if (source || listeners.size === 0) {
+      return;
+    }
+    source = new EventSource(url);
+    source.addEventListener("message", (message: MessageEvent<string>) => {
+      let event: SidecarEvent;
+      try {
+        event = JSON.parse(message.data) as SidecarEvent;
+      } catch {
+        return; // a partial frame
+      }
+      for (const listener of listeners) {
+        listener(event);
+      }
+    });
+  });
+}
+
+export const sidecar = {
+  /** Where the preview build writes, and the open repository, if there is one. */
+  repo: () => json<RepoState>(sidecarFetch("/api/repo")),
+  /** Opens the frames repository in `root`, closing any other. Resolves once its frames load. */
+  openRepo: (root: string) => json<RepoState>(post("/api/repo", { root })),
+  /** Closes the open repository and empties the preview folder. */
+  closeRepo: () => json<RepoState>(post("/api/repo/close", {})),
+  /** Calls `listener` with every event the sidecar sends. Returns how to stop. */
+  subscribe: (listener: Listener): (() => void) => {
+    listeners.add(listener);
+    listen();
+    return () => {
+      listeners.delete(listener);
+      if (listeners.size === 0) {
+        source?.close();
+        source = undefined;
+      }
+    };
+  },
+};

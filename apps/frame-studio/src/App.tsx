@@ -1,92 +1,51 @@
-import {
-  Box,
-  Button,
-  Container,
-  Grid,
-  Input,
-  Link,
-  Stack,
-  Text,
-} from "@chakra-ui/react";
-import { Field } from "@cardanvil/studio-ui/field";
-import { showError } from "@cardanvil/studio-ui/notify";
-import { type FormEvent, useState } from "react";
+import { Box, Button, Center, Grid, Spinner } from "@chakra-ui/react";
+import { LuFolderClosed } from "react-icons/lu";
 
-import { api } from "#/api";
 import { AppHeader } from "#/components/AppHeader";
+import { PreviewDrawer } from "#/components/PreviewDrawer";
+import { StartScreen } from "#/components/StartScreen";
+import { Editor } from "#/editor/Editor";
+import { useRepo } from "#/hooks/useRepo";
 
-const TAURI_DOCS = "https://v2.tauri.app/";
-
-/** Runs `work`, and says what went wrong in a toast if it fails. */
-async function attempt(title: string, work: () => Promise<void>) {
-  try {
-    await work();
-  } catch (error) {
-    showError(title, error);
-  }
-}
+/** The last part of a folder's path: what a repository is called in the header. */
+const folderName = (root: string) =>
+  root.split(/[\\/]/).findLast((part) => part !== "") ?? root;
 
 export function App() {
-  const [name, setName] = useState("");
-  const [message, setMessage] = useState<string>();
-  const [file, setFile] = useState<string | null>(null);
-
-  const greet = (event: FormEvent) => {
-    event.preventDefault();
-    void attempt("Couldn't greet you", async () =>
-      setMessage((await api.greet(name)).message),
-    );
-  };
+  const repo = useRepo();
+  const root = repo.state?.root ?? null;
 
   return (
-    // The header stays put; the rest scrolls under it.
+    // The header stays put; the rest fills the window under it.
     <Grid templateRows="auto 1fr" h="100dvh">
-      <AppHeader />
-      <Box as="main" overflowY="auto" minH="0">
-        <Container maxW="xl" py={12}>
-          <Stack gap={8}>
-            <Stack as="form" gap={4} onSubmit={greet}>
-              <Field label="Your name">
-                <Input
-                  value={name}
-                  onChange={(event) => setName(event.target.value)}
-                />
-              </Field>
-              <Button type="submit" alignSelf="start">
-                Greet me
-              </Button>
-            </Stack>
-            {message && <Text fontSize="lg">{message}</Text>}
-
-            <Stack gap={2} align="start">
-              <Button
-                variant="outline"
-                onClick={() =>
-                  void attempt("Couldn't open the file picker", async () =>
-                    setFile(await api.chooseFile()),
-                  )
-                }
-              >
-                Choose a file
-              </Button>
-              {file && <Text wordBreak="break-all">You chose {file}</Text>}
-            </Stack>
-
-            <Text color="fg.muted" fontSize="sm">
-              The greeting comes from Rust: <code>crates/studio-core</code>,
-              through a Tauri command.{" "}
-              <Link
-                href={TAURI_DOCS}
-                onClick={(event) => {
-                  event.preventDefault();
-                  void api.openInBrowser(TAURI_DOCS);
-                }}
-              >
-                Tauri's docs
-              </Link>
-            </Text>
-          </Stack>
-        </Container>
+      <AppHeader subtitle={root === null ? undefined : folderName(root)}>
+        {repo.state && (
+          <PreviewDrawer
+            previewDir={repo.state.previewDir}
+            status={repo.state.preview}
+          />
+        )}
+        {root !== null && (
+          <Button size="sm" variant="ghost" onClick={() => void repo.close()}>
+            <LuFolderClosed />
+            Close repository
+          </Button>
+        )}
+      </AppHeader>
+      <Box as="main" minH="0" overflow="hidden">
+        {repo.state === undefined ? (
+          <Center h="full">
+            <Spinner size="lg" />
+          </Center>
+        ) : root === null ? (
+          <StartScreen
+            opening={repo.opening}
+            onOpen={(next) => void repo.open(next)}
+          />
+        ) : (
+          // Keyed by folder: another repository starts the editor afresh.
+          <Editor key={root} />
+        )}
       </Box>
     </Grid>
   );
