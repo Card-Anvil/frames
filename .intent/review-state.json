@@ -688,14 +688,16 @@
       "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
     },
     "source:packages/frame-borderless/src/index.test.ts": {
-      "fingerprint": "83204d962cad5140ad277c6fac244427c23e41df3a8e492b1dfd6114b6101c2e",
+      "fingerprint": "7b78eac414962d623936f31d3372a2ce9ffe497b400bde833490c852e523aab9",
       "snapshot": {
-        "packages/frame-borderless/src/index.test.ts": "02c2d0cce85ce2cb60134e8cab57081fcc40c9e191708b4f9da7a84160b5caa6"
+        "packages/frame-borderless/src/index.test.ts": "c846294144e1283d7f61e2378c5ca9e1a35dc4865559517c7c34fb4e347fd466"
       },
-      "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
+      "head": "bff1884f2580d6f746af3a3805115ef1e4ec9d16",
       "outcome": "no-change",
-      "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "reason": "Borderless token title box (size, height, black on the white banner) and its test are frame data; the only shipped skill, psd-import, builds frames from PSD layers and names neither tokens nor title styling, so its guidance does not change.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/index.test.ts at bff1884f2580d6f746af3a3805115ef1e4ec9d16"
+      ]
     },
     "source:packages/frame-borderless/src/index.ts": {
       "fingerprint": "dcb9e2390eca6e4ffa727c8a7ef5d94346085bcb9e0ab2a52d1e0cec8f901da1",
@@ -814,15 +816,15 @@
       "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
     },
     "source:packages/frame-borderless/src/regular/config.ts": {
-      "fingerprint": "fe465572167ceebf7924a536a0a3b5b77602994fff4dc3b255939fb4d7024905",
+      "fingerprint": "0211e7ad272ba26c639f4368fd121765983efe713b16b046be86045d71a9edc1",
       "snapshot": {
-        "packages/frame-borderless/src/regular/config.ts": "a8786deb4243324492bf6d3bd0b4ff0af9ee95ce84a3c7b1b9ee532b225d8c8e"
+        "packages/frame-borderless/src/regular/config.ts": "b1e254fdeba12488d777364ce744e5746e194028e6b491fd4a2af0dacc51be34"
       },
-      "head": "d40e14cc841e3ede0068bdfb0103ba8637e26ceb",
+      "head": "bff1884f2580d6f746af3a3805115ef1e4ec9d16",
       "outcome": "no-change",
-      "reason": "Frame config value only (indicator size 118 -> 108); no skill covers per-frame indicator sizes.",
+      "reason": "Borderless token title box (size, height, black on the white banner) and its test are frame data; the only shipped skill, psd-import, builds frames from PSD layers and names neither tokens nor title styling, so its guidance does not change.",
       "evidence": [
-        "grep -rniE 'colorIndicator|color indicator|ringWidth|bevel' packages/frame-kit/skills _artifacts: no matches"
+        "Changed: packages/frame-borderless/src/regular/config.ts at bff1884f2580d6f746af3a3805115ef1e4ec9d16"
       ]
     },
     "source:packages/frame-borderless/src/saga/config.ts": {
