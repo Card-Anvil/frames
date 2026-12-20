@@ -153,9 +153,10 @@ Rules for the app:
   `FRAME_STUDIO_UPDATER_KEY_PASSWORD` secrets; `pnpm --filter frame-studio updater:keys --secrets`
   sets them from the key in `~/.tauri`, which must never be lost or committed. A new key strands
   every installed copy.
-- **It releases from `.github/workflows/release-frame-studio.yml`**: set the version in
-  `apps/frame-studio/src-tauri/tauri.conf.json`, push the tag `frame-studio@v<version>` (or run the
-  workflow by hand), then publish the draft release once its installers are attached. macOS builds
+- **It releases with frame-kit, from one workflow** (see [Releasing](#releasing)): the Release
+  workflow's pull request sets the version in `apps/frame-studio/src-tauri/tauri.conf.json`, and
+  merging it starts `.github/workflows/release-frame-studio.yml`, which builds the installers into
+  a draft release. Publishing the draft, once its installers are checked, ships it. macOS builds
   once per processor, since the Node it carries is made for one. Load the
   `release-frame-studio` skill to cut one. Its releases, like frame-kit's, must not take
   `releases/latest`.
@@ -308,7 +309,9 @@ Rebuilds are debounced, and one already in flight finishes before the next start
 writing one bundle race. Anything the build itself produces is ignored, so a rebuild cannot
 retrigger itself.
 
-## Releasing frame-kit
+## Releasing
+
+frame-kit and Frame Studio release from one workflow, together or apart.
 
 **A release that breaks a frame ships a codemod**: add it to `CODEMODS` in
 `packages/frame-kit/src/cli/migrate.ts`, with a test, so `frame-kit migrate` and Frame Studio's
@@ -317,14 +320,26 @@ Update everything rewrite the frames instead of leaving their authors a changelo
 Two steps, because `trunk` is protected and locked and a release does not get to talk its way
 around that.
 
-1. **Actions → Release frame-kit → Run workflow → pick `patch`, `minor` or `major` → Run.**
-   It works out the next version, checks the frames still pack, and opens a pull request with the
-   bump. The same commit stamps the skills in `packages/frame-kit/skills/` with the new version
-   (`metadata.library_version`) and records that in `.intent/review-state.json`, so Intent does
-   not report them as stale.
-2. **Merge that pull request.** The push to `trunk` starts _Publish frame-kit_, which tags
-   `frame-kit-v<version>`, cuts the GitHub release, and publishes to npm with trusted publishing —
-   there is no NPM_TOKEN in this repository and there should never be one.
+1. **Actions → Release → Run workflow** (`release-kit-and-studio.yml`). Pick frame-kit's bump
+   (`none`, `patch`, `minor` or `major`) and Frame Studio's (the same, or `auto`), then Run.
+   It works out the versions, checks the frames still pack, and opens one pull request with the
+   bumps. A frame-kit bump stamps the skills in `packages/frame-kit/skills/` with the new version
+   (`metadata.library_version`) in the same commit and records that in
+   `.intent/review-state.json`, so Intent does not report them as stale.
+2. **Merge that pull request.** The push to `trunk` starts what each bump needs:
+   - frame-kit's version in `packages/frame-kit/package.json` starts _Publish frame-kit_, which
+     tags `frame-kit-v<version>`, cuts the GitHub release, and publishes to npm with trusted
+     publishing — there is no NPM_TOKEN in this repository and there should never be one.
+   - Frame Studio's version in `tauri.conf.json` starts _Release frame-studio_, which builds its
+     installers into the draft `frame-studio@v<version>`. **Publish the draft** once they're
+     checked: that's what reaches installed copies, through `frame-studio-updater`.
+
+**Frame Studio's `auto`** releases it as a patch when frame-kit's bump is breaking: any major, or a
+minor while frame-kit is 0.x. Frame Studio is built from frame-kit's source and edits repositories
+on frame-kit only up to the next breaking release (`SUPPORTED_FRAME_KIT`), so without it,
+repositories that upgrade are told to update the app. A frame-kit patch needs no Frame Studio
+release. Choosing `none` for Frame Studio beside a breaking frame-kit bump is allowed, with a
+warning.
 
 The version comes from the one in `packages/frame-kit/package.json`, not from tags: 0.2.0 was
 published before this repository tagged anything, so tags are not a complete history of the
