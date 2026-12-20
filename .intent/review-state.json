@@ -1134,15 +1134,15 @@
       ]
     },
     "source:apps/frame-studio/.storybook/preview.tsx": {
-      "fingerprint": "01601a9eb325e19d7623f5b2cafe1df74f518199e5b6b7006b1cdf2f448feae4",
+      "fingerprint": "2099808948836fbbee0136bb7785609faf4ef4e608358a503dc9a5c1c073e3b6",
       "snapshot": {
-        "apps/frame-studio/.storybook/preview.tsx": "8910e8b0bbdca16bc3b4e01a6c1890fe90f5eb597fd97f24514994c616d557b0"
+        "apps/frame-studio/.storybook/preview.tsx": "5bd9aa3704da2e4fd6a7a04e7adb5a6d943fc74ac2834b6b769e78ce3f4bb1e1"
       },
-      "head": "8a6cbd5a32877df3edb193955fdde63456d16ae7",
+      "head": "0d0d8a34c8a7f263678e2b808e6aeb2a163339b4",
       "outcome": "no-change",
-      "reason": "Frame Studio's Updates panel, and a new frame-kit migrate command for codemods (none yet); the psd-import skill's commands and the frames' authoring rules are unchanged.",
+      "reason": "Frame Studio's Frames dashboard, and the studio's frame list gaining problem counts; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
       "evidence": [
-        "Changed: apps/frame-studio/.storybook/preview.tsx at 8a6cbd5a32877df3edb193955fdde63456d16ae7"
+        "Changed: apps/frame-studio/.storybook/preview.tsx at 0d0d8a34c8a7f263678e2b808e6aeb2a163339b4"
       ]
     },
     "source:apps/frame-studio/.storybook/storybook.lock": {
@@ -1518,15 +1518,15 @@
       ]
     },
     "source:apps/frame-studio/src/App.tsx": {
-      "fingerprint": "a86eebcb90b0f7c47dd0e35e9cc2c7782b11504e6c7da87711aaccee9716f31f",
+      "fingerprint": "b220c78c7c4090dd95fd0f67c18c0eb3e426e0a98281a6aecbf1fe771f553e56",
       "snapshot": {
-        "apps/frame-studio/src/App.tsx": "3366bd63a5e67aa3c68a37d795772f8b50a2b0e6bbce3417f2d24a39f6f3221c"
+        "apps/frame-studio/src/App.tsx": "58512de622c77b1ef3b9193c74d3fcfbe53ea77605029706b51125278dd43d2f"
       },
-      "head": "8a6cbd5a32877df3edb193955fdde63456d16ae7",
+      "head": "0d0d8a34c8a7f263678e2b808e6aeb2a163339b4",
       "outcome": "no-change",
-      "reason": "Frame Studio's Updates panel, and a new frame-kit migrate command for codemods (none yet); the psd-import skill's commands and the frames' authoring rules are unchanged.",
+      "reason": "Frame Studio's Frames dashboard, and the studio's frame list gaining problem counts; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
       "evidence": [
-        "Changed: apps/frame-studio/src/App.tsx at 8a6cbd5a32877df3edb193955fdde63456d16ae7"
+        "Changed: apps/frame-studio/src/App.tsx at 0d0d8a34c8a7f263678e2b808e6aeb2a163339b4"
       ]
     },
     "source:apps/frame-studio/src/api.ts": {
@@ -2550,15 +2550,15 @@
       ]
     },
     "source:apps/frame-studio/src/editor/Editor.tsx": {
-      "fingerprint": "bab35fc2fd67a0d50e992db4f4a867987308ceb98188e5cbfc36883617dedc86",
+      "fingerprint": "ae5aac2f6d401388c00724d4758c2d418dafafa8752f34fe8908751ef125fa35",
       "snapshot": {
-        "apps/frame-studio/src/editor/Editor.tsx": "34630fd72fce0e4a3d2af472c0dd9e94ea73a098fc22526bdbb95e750df0c3ac"
+        "apps/frame-studio/src/editor/Editor.tsx": "43fca44193aecdcbc79b00fd592a13dd38ba630f07b6ca0ec71ef897079250bd"
       },
-      "head": "45284494f3b5ac45178e06881dc574645a9e8375",
+      "head": "0d0d8a34c8a7f263678e2b808e6aeb2a163339b4",
       "outcome": "no-change",
-      "reason": "Frame Studio's editing UI and the studio's write routes; no frame-kit command, schema or authoring rule the psd-import skill describes changed, and the app's PSD tab runs frame-kit psd exactly as the skill documents it.",
+      "reason": "Frame Studio's Frames dashboard, and the studio's frame list gaining problem counts; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/Editor.tsx at 45284494f3b5ac45178e06881dc574645a9e8375"
+        "Changed: apps/frame-studio/src/editor/Editor.tsx at 0d0d8a34c8a7f263678e2b808e6aeb2a163339b4"
       ]
     },
     "source:apps/frame-studio/src/editor/api/client.ts": {
@@ -2574,15 +2574,15 @@
       ]
     },
     "source:apps/frame-studio/src/editor/api/types.ts": {
-      "fingerprint": "23214143acb03e2b9be62264b238b3dda02b450fa27d63f5401df1b487754057",
+      "fingerprint": "3b52bae97337a1729115ff529e2ad5be55659c3c34c0cd6c1c9895631d9b09c0",
       "snapshot": {
-        "apps/frame-studio/src/editor/api/types.ts": "63a73667c16e54e9f96c38aa339c6a2a3843f750e07cdd5eaee5c7255363b6ca"
+        "apps/frame-studio/src/editor/api/types.ts": "3b1546c5546f9ae2c278b64896538d80eb0a9e35ae2f3dd496fe3750357d534d"
       },
-      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "head": "0d0d8a34c8a7f263678e2b808e6aeb2a163339b4",
       "outcome": "no-change",
-      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "Frame Studio's Frames dashboard, and the studio's frame list gaining problem counts; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/api/types.ts at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+        "Changed: apps/frame-studio/src/editor/api/types.ts at 0d0d8a34c8a7f263678e2b808e6aeb2a163339b4"
       ]
     },
     "source:apps/frame-studio/src/editor/components/BoxListbox.tsx": {
@@ -3486,27 +3486,27 @@
       ]
     },
     "source:packages/frame-kit/src/studio/session.test.ts": {
-      "fingerprint": "c7eea76cc127df16a27a006b334cec5341ab20e952286f9dd49545c51576d655",
+      "fingerprint": "c6fb5c073a4a79638f1a842aa726203dd92a59e9104733b7d06b1b55b92b11fa",
       "snapshot": {
-        "packages/frame-kit/src/studio/session.test.ts": "7531733703ef4f805890998f4474d8f30a56123b2c835ea29318d24fe21ee98b"
+        "packages/frame-kit/src/studio/session.test.ts": "2c38eeae111835c09c5a24056f652db1e58cdf4ca7d390f1b0841968f53998cb"
       },
-      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "head": "0d0d8a34c8a7f263678e2b808e6aeb2a163339b4",
       "outcome": "no-change",
-      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "Frame Studio's Frames dashboard, and the studio's frame list gaining problem counts; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
       "evidence": [
-        "Changed: packages/frame-kit/src/studio/session.test.ts at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+        "Changed: packages/frame-kit/src/studio/session.test.ts at 0d0d8a34c8a7f263678e2b808e6aeb2a163339b4"
       ]
     },
     "source:packages/frame-kit/src/studio/session.ts": {
-      "fingerprint": "5a05cb14af94e00ff4ac1605210b1c13633987ceef241a1ac1a771e6df4ab496",
+      "fingerprint": "9d50756c136f2d485bbee6ca70736f1a2430e568395f582920d68dfe56eb383c",
       "snapshot": {
-        "packages/frame-kit/src/studio/session.ts": "9a33b82021c6a835331c838ef07982c3317dc8aa6384fb0a030252b44a6852f2"
+        "packages/frame-kit/src/studio/session.ts": "438f62f649aea323375a7308d6d4d1e6724e76fb7bff955bf788f5f064eb3a14"
       },
-      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "head": "0d0d8a34c8a7f263678e2b808e6aeb2a163339b4",
       "outcome": "no-change",
-      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "Frame Studio's Frames dashboard, and the studio's frame list gaining problem counts; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
       "evidence": [
-        "Changed: packages/frame-kit/src/studio/session.ts at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+        "Changed: packages/frame-kit/src/studio/session.ts at 0d0d8a34c8a7f263678e2b808e6aeb2a163339b4"
       ]
     },
     "source:packages/frame-studio/index.html": {
@@ -5334,15 +5334,15 @@
       ]
     },
     "source:apps/frame-studio/src/components/release/ReleaseDialog.stories.tsx": {
-      "fingerprint": "c15957a3e652fd37e787b5565a999ba1913c929d051c611d0e720b7f46cb0499",
+      "fingerprint": "f86be5580e52b2edd0876c1bd4c99c1877a1150be302c24a1200b2974a4c01ab",
       "snapshot": {
-        "apps/frame-studio/src/components/release/ReleaseDialog.stories.tsx": "051a2c26f00cc2dc6161675fb050a5cb11d3ab363530d8a8d0070d24694f101e"
+        "apps/frame-studio/src/components/release/ReleaseDialog.stories.tsx": "d3ca65100d1d7810e62dad0a676b2a96458cab43904853f1afb99ba336cf9798"
       },
-      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "head": "0d0d8a34c8a7f263678e2b808e6aeb2a163339b4",
       "outcome": "no-change",
-      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "Frame Studio's Frames dashboard, and the studio's frame list gaining problem counts; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/release/ReleaseDialog.stories.tsx at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+        "Changed: apps/frame-studio/src/components/release/ReleaseDialog.stories.tsx at 0d0d8a34c8a7f263678e2b808e6aeb2a163339b4"
       ]
     },
     "source:apps/frame-studio/src/components/release/ReleaseDialog.tsx": {
@@ -5571,6 +5571,54 @@
       "reason": "Frame Studio's Updates panel, and a new frame-kit migrate command for codemods (none yet); the psd-import skill's commands and the frames' authoring rules are unchanged.",
       "evidence": [
         "Changed: packages/frame-kit/src/cli/migrate.ts at 8a6cbd5a32877df3edb193955fdde63456d16ae7"
+      ]
+    },
+    "source:apps/frame-studio/src/components/FramesDrawer.stories.tsx": {
+      "fingerprint": "1654123b1b26f024fcf8ba8fb51d3ee584311978582cb484955f129cc11ad816",
+      "snapshot": {
+        "apps/frame-studio/src/components/FramesDrawer.stories.tsx": "2c2a1dfc0ad1a54760cbd0414ed9fbbc513e503ad6a63ea0992c96c6c4074676"
+      },
+      "head": "0d0d8a34c8a7f263678e2b808e6aeb2a163339b4",
+      "outcome": "no-change",
+      "reason": "Frame Studio's Frames dashboard, and the studio's frame list gaining problem counts; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/FramesDrawer.stories.tsx at 0d0d8a34c8a7f263678e2b808e6aeb2a163339b4"
+      ]
+    },
+    "source:apps/frame-studio/src/components/FramesDrawer.tsx": {
+      "fingerprint": "6eb084938a27e3f8edf94a8e7b6a273efad9863e85c9a2c08f898c2c26f246c7",
+      "snapshot": {
+        "apps/frame-studio/src/components/FramesDrawer.tsx": "09d8c3ec2b9f69860586fb8b55985d0d3e01f580afdf716dc53361fa486004f3"
+      },
+      "head": "0d0d8a34c8a7f263678e2b808e6aeb2a163339b4",
+      "outcome": "no-change",
+      "reason": "Frame Studio's Frames dashboard, and the studio's frame list gaining problem counts; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/FramesDrawer.tsx at 0d0d8a34c8a7f263678e2b808e6aeb2a163339b4"
+      ]
+    },
+    "source:apps/frame-studio/src/components/framesStatus.test.ts": {
+      "fingerprint": "2ce3defe963af1947a647a0144fa9fb2f5f59ddf2e51890a9ba23808b64739c6",
+      "snapshot": {
+        "apps/frame-studio/src/components/framesStatus.test.ts": "2a2083b85fb0206412fa2ff5b04696eb46fa52083b0379cdb5b0e6fb29a8fc35"
+      },
+      "head": "0d0d8a34c8a7f263678e2b808e6aeb2a163339b4",
+      "outcome": "no-change",
+      "reason": "Frame Studio's Frames dashboard, and the studio's frame list gaining problem counts; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/framesStatus.test.ts at 0d0d8a34c8a7f263678e2b808e6aeb2a163339b4"
+      ]
+    },
+    "source:apps/frame-studio/src/stores/openFrame.ts": {
+      "fingerprint": "a83dca10346ad18aac092ad8cbcd42747a7aea51eac20066dd63b7704fb3e166",
+      "snapshot": {
+        "apps/frame-studio/src/stores/openFrame.ts": "e942f0a6ac5dad12231581d1ec1893d1813839f929cb127dc171cc50292339af"
+      },
+      "head": "0d0d8a34c8a7f263678e2b808e6aeb2a163339b4",
+      "outcome": "no-change",
+      "reason": "Frame Studio's Frames dashboard, and the studio's frame list gaining problem counts; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/stores/openFrame.ts at 0d0d8a34c8a7f263678e2b808e6aeb2a163339b4"
       ]
     }
   }
