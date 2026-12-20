@@ -16,6 +16,14 @@
         "--id=67d221efb4b9de65095a2579",
         "--name=konva_documentation"
       ]
+    },
+    "storybook-ui": {
+      "type": "http",
+      "url": "http://localhost:6008/mcp"
+    },
+    "storybook-frame-studio": {
+      "type": "http",
+      "url": "http://localhost:6009/mcp"
     }
   }
 }

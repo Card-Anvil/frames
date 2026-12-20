@@ -24,8 +24,9 @@
     "forceConsistentCasingInFileNames": true
   },
   "include": ["packages/*/src"],
-  // frame-studio is a React app: it needs `jsx` and DOM-only libs, so it
-  // carries its own tsconfig and is type-checked by its own `typecheck`
-  // script (see the root "typecheck").
-  "exclude": ["packages/frame-studio"]
+  // frame-studio and studio-ui are React code: they need `jsx` and DOM-only
+  // libs, so each carries its own tsconfig and is type-checked by its own
+  // `typecheck` script (see the root "typecheck"). apps/ is outside
+  // "include" already.
+  "exclude": ["packages/frame-studio", "packages/studio-ui"]
 }

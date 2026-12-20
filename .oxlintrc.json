@@ -10,7 +10,15 @@
   "env": {
     "builtin": true
   },
-  "ignorePatterns": ["**/dist", "attic", "**/*.tsbuildinfo"],
+  "ignorePatterns": [
+    "**/dist",
+    "attic",
+    "**/*.tsbuildinfo",
+    "**/storybook-static",
+    "**/src-tauri/gen",
+    "**/src-tauri/target",
+    "target"
+  ],
   "overrides": [
     {
       "files": ["**/*.ts"],
@@ -202,7 +210,11 @@
       }
     },
     {
-      "files": ["packages/frame-studio/**/*.tsx"],
+      "files": [
+        "packages/frame-studio/**/*.tsx",
+        "apps/**/*.tsx",
+        "packages/studio-ui/**/*.tsx"
+      ],
       "rules": {
         "constructor-super": "error",
         "for-direction": "error",
