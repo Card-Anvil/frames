@@ -15,6 +15,7 @@ import {
 import { api } from "../src/api.ts";
 import {
   addFont,
+  getFrames,
   getMeta,
   getSchema,
   postChange,
@@ -115,6 +116,52 @@ const preview: Preview = {
       name: "frames",
       htmlUrl: "https://github.com/ada/frames",
     });
+    // A repository on GitHub with nothing changed, released once.
+    mocked(api.gitChanges).mockResolvedValue({
+      branch: "main",
+      upstream: "origin/main",
+      ahead: 0,
+      behind: 0,
+      staged: [],
+      unstaged: [],
+      conflicted: [],
+    });
+    mocked(api.gitSuggestMessage).mockResolvedValue("Update the frames");
+    mocked(api.gitDiff).mockResolvedValue("");
+    mocked(api.gitStage).mockResolvedValue(undefined);
+    mocked(api.gitUnstage).mockResolvedValue(undefined);
+    mocked(api.gitCommit).mockResolvedValue(undefined);
+    mocked(api.gitPull).mockResolvedValue(undefined);
+    mocked(api.gitPush).mockResolvedValue(undefined);
+    mocked(api.releaseStatus).mockResolvedValue({
+      owner: "ada",
+      name: "frames",
+      htmlUrl: "https://github.com/ada/frames",
+      defaultBranch: "main",
+      latest: {
+        tag: "v1.2.0",
+        htmlUrl: "https://github.com/ada/frames/releases/tag/v1.2.0",
+        publishedAt: "2026-12-01T10:00:00Z",
+        hasIndex: true,
+        frames: [{ id: "ada/m15", layouts: ["normal"] }],
+      },
+      run: null,
+      hasWorkflow: true,
+    });
+    mocked(api.release).mockResolvedValue(undefined);
+    mocked(getFrames).mockResolvedValue([
+      {
+        slug: "m15",
+        id: "ada/m15",
+        name: "M15",
+        stale: false,
+        layouts: ["normal"],
+        private: false,
+      },
+    ]);
+    mocked(api.galleryListingUrl).mockResolvedValue(
+      "https://github.com/Card-Anvil/frame-gallery/issues/new?template=list-my-frames.yml",
+    );
     mocked(api.githubClone).mockImplementation(
       async (_source, parent) => `${parent}\\frames`,
     );

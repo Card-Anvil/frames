@@ -1,9 +1,11 @@
 //! The desktop app: Tauri commands over `frame-studio-core`, and the sidecar that hosts frame-kit.
 //! The window only shows what these answer; the work happens in the core and the sidecar.
 
+mod changes;
 mod git;
 mod github;
 mod publish;
+mod release;
 mod sidecar;
 
 use std::sync::Arc;
@@ -79,6 +81,17 @@ pub fn run() {
             publish::git_remote,
             publish::github_publish,
             publish::github_clone,
+            changes::git_changes,
+            changes::git_suggest_message,
+            changes::git_diff,
+            changes::git_stage,
+            changes::git_unstage,
+            changes::git_commit,
+            changes::git_pull,
+            changes::git_push,
+            release::github_release_status,
+            release::github_release,
+            release::gallery_listing_url,
         ])
         .build(tauri::generate_context!())
         .expect("the app failed to start")

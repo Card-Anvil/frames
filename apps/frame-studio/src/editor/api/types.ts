@@ -68,6 +68,10 @@ export interface FrameSummary {
   id: string;
   name: string;
   stale: boolean;
+  /** Its layouts' keys, sorted. */
+  layouts: string[];
+  /** Checked, never released. */
+  private: boolean;
 }
 
 export interface StudioInfo {

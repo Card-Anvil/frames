@@ -2,6 +2,8 @@ import { Box, Button, Center, Flex, Grid, Spinner } from "@chakra-ui/react";
 import { LuFolderClosed } from "react-icons/lu";
 
 import { AppHeader } from "#/components/AppHeader";
+import { ChangesDrawer } from "#/components/changes/ChangesDrawer";
+import { ReleaseDialog } from "#/components/release/ReleaseDialog";
 import { InstallScreen } from "#/components/InstallScreen";
 import { NewFrameDialog } from "#/components/NewFrameDialog";
 import { PublishButton } from "#/components/PublishButton";
@@ -37,6 +39,8 @@ export function App() {
           <>
             <NewFrameDialog />
             <PublishButton key={root} root={root} />
+            <ChangesDrawer key={`changes-${root}`} root={root} />
+            <ReleaseDialog key={`release-${root}`} root={root} />
           </>
         )}
         {root !== null && (

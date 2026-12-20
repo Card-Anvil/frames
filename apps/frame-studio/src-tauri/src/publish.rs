@@ -17,13 +17,13 @@ use crate::github::{client, saved_token, user_for};
 use crate::sidecar::Sidecar;
 
 /// The saved token, or the sentence that says to sign in.
-fn token() -> Result<String, String> {
+pub(crate) fn token() -> Result<String, String> {
     saved_token()?.ok_or_else(|| "Sign in to GitHub first, from the setup.".into())
 }
 
-/// Runs \`git args\` in \`dir\`, with the sidecar's \`node\` and \`pnpm\` first on the path for the
-/// repository's hooks, and \`env\` besides. Fails with Git's own words.
-fn run_git(dir: &Path, bin_dir: &str, args: &[&str], env: &[(String, String)]) -> Result<Output, String> {
+/// Runs `git args` in `dir`, with the sidecar's `node` and `pnpm` first on the path for the
+/// repository's hooks, and `env` besides. Fails with Git's own words.
+pub(crate) fn run_git(dir: &Path, bin_dir: &str, args: &[&str], env: &[(String, String)]) -> Result<Output, String> {
     let path = std::env::var_os("PATH").unwrap_or_default();
     let mut paths = vec![PathBuf::from(bin_dir)];
     paths.extend(std::env::split_paths(&path));
@@ -38,12 +38,32 @@ fn run_git(dir: &Path, bin_dir: &str, args: &[&str], env: &[(String, String)]) -
     if output.status.success() {
         Ok(output)
     } else {
-        let said = String::from_utf8_lossy(&output.stderr);
-        Err(format!("git {} failed: {}", args[0], said.trim()))
+        // A hook's complaint may be on either stream: lint-staged writes to both.
+        let said = [&output.stderr, &output.stdout]
+            .iter()
+            .map(|stream| String::from_utf8_lossy(stream).trim().to_owned())
+            .filter(|text| !text.is_empty())
+            .collect::<Vec<_>>()
+            .join("\n");
+        Err(format!("git {} failed: {said}", args[0]))
     }
 }
 
-/// The URL of \`dir\`'s \`origin\`, if it has one: a folder already on GitHub has nothing to publish.
+/// Someone who never set up Git commits as their GitHub account, with its private address: the
+/// variables that say so, or none when Git already knows who they are.
+pub(crate) fn identity_env(dir: &Path, bin_dir: &str, name: &str, email: &str) -> Vec<(String, String)> {
+    if run_git(dir, bin_dir, &["config", "user.email"], &[]).is_ok() {
+        return vec![];
+    }
+    vec![
+        ("GIT_AUTHOR_NAME".to_owned(), name.to_owned()),
+        ("GIT_AUTHOR_EMAIL".to_owned(), email.to_owned()),
+        ("GIT_COMMITTER_NAME".to_owned(), name.to_owned()),
+        ("GIT_COMMITTER_EMAIL".to_owned(), email.to_owned()),
+    ]
+}
+
+/// The URL of `dir`'s `origin`, if it has one: a folder already on GitHub has nothing to publish.
 #[tauri::command]
 pub async fn git_remote(dir: String) -> Result<Option<String>, String> {
     tauri::async_runtime::spawn_blocking(move || {
@@ -62,8 +82,8 @@ pub async fn git_remote(dir: String) -> Result<Option<String>, String> {
     .map_err(|error| error.to_string())?
 }
 
-/// Makes \`repo\` on GitHub for the signed-in account, commits everything in \`dir\` as its first
-/// commit, and pushes it to \`main\`.
+/// Makes `repo` on GitHub for the signed-in account, commits everything in `dir` as its first
+/// commit, and pushes it to `main`.
 #[tauri::command]
 pub async fn github_publish(
     dir: String,
@@ -124,18 +144,7 @@ pub async fn github_publish(
         if run_git(dir, &bin_dir, &["rev-parse", "--git-dir"], &[]).is_err() {
             run_git(dir, &bin_dir, &["init", "--initial-branch=main"], &[])?;
         }
-        // Someone who never set up Git commits as their GitHub account, with its private address.
-        let has_identity = run_git(dir, &bin_dir, &["config", "user.email"], &[]).is_ok();
-        let identity = if has_identity {
-            vec![]
-        } else {
-            vec![
-                ("GIT_AUTHOR_NAME".to_owned(), name.clone()),
-                ("GIT_AUTHOR_EMAIL".to_owned(), email.clone()),
-                ("GIT_COMMITTER_NAME".to_owned(), name),
-                ("GIT_COMMITTER_EMAIL".to_owned(), email),
-            ]
-        };
+        let identity = identity_env(dir, &bin_dir, &name, &email);
         run_git(dir, &bin_dir, &["add", "--all"], &[])?;
         run_git(
             dir,
@@ -158,7 +167,7 @@ pub async fn github_publish(
     Ok(published)
 }
 
-/// Clones \`source\` (a GitHub URL, or \`owner/name\`) into a new folder under \`parent\`, named for
+/// Clones `source` (a GitHub URL, or `owner/name`) into a new folder under `parent`, named for
 /// the repository, and says where.
 #[tauri::command]
 pub async fn github_clone(source: String, parent: String, sidecar: State<'_, Arc<Sidecar>>) -> Result<String, String> {

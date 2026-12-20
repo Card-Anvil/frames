@@ -159,6 +159,13 @@ Rules for the app:
   `src/hooks/fileDrop.ts`: give a drop target `useFileDropTarget`, not a DOM `drop` handler,
   since Tauri takes the drop before the page sees it. Building art from a PSD runs the
   repository's own `frame-kit psd` (`sidecar/psd.ts`).
+- **Changes and releases are Rust's too** (`src-tauri/src/changes.rs`, `src-tauri/src/release.rs`;
+  their parsing and types in `crates/studio-core`). The Changes drawer stages, commits, pulls
+  (fast-forward only, so a user never lands in a merge) and pushes; its commit message is drafted
+  from the frames a commit touches. The Release dialog runs the repository's `release.yml` with a
+  bump `src/lib/bump.ts` suggests from the latest release's `frame-index.json`: a frame or
+  layout gone is major, a new one minor, anything else a patch. Once a release carries its index,
+  it opens the gallery's "List my frames" form, filled in.
 - **`docs/screenshots/frame-studio` follows the UI.** `pnpm --filter frame-studio screenshots`
   photographs every story tagged `screenshot`, in light and dark; the `screenshots-frame-studio`
   skill says when and how.

@@ -8,11 +8,15 @@ import { getCurrentWebview } from "@tauri-apps/api/webview";
 import { open } from "@tauri-apps/plugin-dialog";
 import { openUrl } from "@tauri-apps/plugin-opener";
 
+import type { Bump } from "#/bindings/Bump";
+import type { FileChange } from "#/bindings/FileChange";
 import type { GitHubAccount } from "#/bindings/GitHubAccount";
 import type { GitHubStatus } from "#/bindings/GitHubStatus";
 import type { GitStatus } from "#/bindings/GitStatus";
 import type { NewGitHubRepo } from "#/bindings/NewGitHubRepo";
 import type { PublishedRepo } from "#/bindings/PublishedRepo";
+import type { ReleaseStatus } from "#/bindings/ReleaseStatus";
+import type { RepoChanges } from "#/bindings/RepoChanges";
 import type { SidecarInfo } from "#/bindings/SidecarInfo";
 import type { SignInCode } from "#/bindings/SignInCode";
 
@@ -92,6 +96,36 @@ export const api = {
   /** Clones a GitHub repository into a new folder under `parent`; resolves to that folder. */
   githubClone: (source: string, parent: string) =>
     invoke<string>("github_clone", { source, parent }),
+  /**
+   * The repository's branch and changes (`src-tauri/src/changes.rs`). With `fetch`, GitHub is asked
+   * first, so how far behind it is is current.
+   */
+  gitChanges: (dir: string, fetch: boolean) =>
+    invoke<RepoChanges>("git_changes", { dir, fetch }),
+  /** A commit message drafted from the frames `files` belong to. */
+  gitSuggestMessage: (files: readonly FileChange[]) =>
+    invoke<string>("git_suggest_message", { files }),
+  /** One file's diff: staged, or the working copy's; a file Git doesn't track is shown whole. */
+  gitDiff: (dir: string, path: string, staged: boolean, untracked: boolean) =>
+    invoke<string>("git_diff", { dir, path, staged, untracked }),
+  gitStage: (dir: string, paths: readonly string[]) =>
+    invoke<undefined>("git_stage", { dir, paths }),
+  gitUnstage: (dir: string, paths: readonly string[]) =>
+    invoke<undefined>("git_unstage", { dir, paths }),
+  /** Commits what is staged; the repository's pre-commit hook runs, and its refusal is the error. */
+  gitCommit: (dir: string, message: string) =>
+    invoke<undefined>("git_commit", { dir, message }),
+  gitPull: (dir: string) => invoke<undefined>("git_pull", { dir }),
+  gitPush: (dir: string) => invoke<undefined>("git_push", { dir }),
+  /** The repository's latest release, and its newest `release.yml` run (`src-tauri/src/release.rs`). */
+  releaseStatus: (dir: string) =>
+    invoke<ReleaseStatus>("github_release_status", { dir }),
+  /** Runs the repository's `release.yml` on GitHub. */
+  release: (dir: string, bump: Bump, notes: string) =>
+    invoke<undefined>("github_release", { dir, bump, notes }),
+  /** The gallery's "List my frames" form, filled in for the repository. */
+  galleryListingUrl: (dir: string) =>
+    invoke<string>("gallery_listing_url", { dir }),
   /** Puts `text` on the clipboard. */
   copyText: (text: string) => navigator.clipboard.writeText(text),
 };
