@@ -1,8 +1,8 @@
 # @cardanvil/frames-workspace skill spec
 
 Skills for people authoring frames with `@cardanvil/frame-kit`. They ship in the frame-kit
-package (`packages/frame-kit/skills/`). Consumer repositories, such as ones made from
-Card-Anvil/frame-template, install them with TanStack Intent.
+package (`packages/frame-kit/skills/`). Consumer repositories, such as the ones Frame Studio
+makes, install them with TanStack Intent.
 
 ## psd-import
 
