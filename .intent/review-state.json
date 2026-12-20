@@ -1204,15 +1204,15 @@
       ]
     },
     "source:apps/frame-studio/scripts/updater-keys.ts": {
-      "fingerprint": "475fe0f15e808eea8cf3730383fc7dd0ad44e9d614ed58bde42b4e1fba2e2d0c",
+      "fingerprint": "1575957615121269e2e974501ca37ff0ed29974f9a0f4d89cd3fcb377d253b46",
       "snapshot": {
-        "apps/frame-studio/scripts/updater-keys.ts": "0772af31885a166e0addf0f0a7d7ac841e8205e07f287e4436e71a3259da6473"
+        "apps/frame-studio/scripts/updater-keys.ts": "f569fb42619ea0d4aa1d70b27d9a4bc4672bca9f3158750ee13d53615a81ca3d"
       },
-      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "head": "bd9d6728b74392dba32bd73bfa57f9372d4f41d5",
       "outcome": "no-change",
-      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "reason": "Frame Studio's updater-keys script; not a source of the psd-import skill.",
       "evidence": [
-        "Changed: apps/frame-studio/scripts/updater-keys.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+        "Changed: apps/frame-studio/scripts/updater-keys.ts at bd9d6728b74392dba32bd73bfa57f9372d4f41d5"
       ]
     },
     "source:apps/frame-studio/src-tauri/Cargo.toml": {
