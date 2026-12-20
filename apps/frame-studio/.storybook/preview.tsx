@@ -13,6 +13,16 @@ import {
 } from "../src/appWindow.ts";
 
 import { api } from "../src/api.ts";
+import {
+  addFont,
+  getMeta,
+  getSchema,
+  postChange,
+  postEdits,
+  postMeta,
+  putAsset,
+} from "../src/editor/api/client.ts";
+import { STORY_META, STORY_SCHEMA } from "../src/editor/frame/fixtures.ts";
 import { sidecar } from "../src/sidecar.ts";
 import { system } from "../src/theme.ts";
 
@@ -30,6 +40,8 @@ sb.mock(import("@tauri-apps/plugin-process"));
 sb.mock(import("@tauri-apps/plugin-updater"));
 sb.mock(import("../src/appWindow.ts"));
 sb.mock(import("@tauri-apps/api/window"));
+sb.mock(import("@tauri-apps/api/webview"));
+sb.mock(import("../src/editor/api/client.ts"));
 
 /** Where a story's preview build writes. */
 const PREVIEW_DIR =
@@ -69,6 +81,31 @@ const preview: Preview = {
     mocked(api.githubSignInFinish).mockReturnValue(new Promise(() => {}));
     mocked(api.githubSignInCancel).mockResolvedValue(undefined);
     mocked(api.githubSignOut).mockResolvedValue(undefined);
+    mocked(api.chooseFile).mockResolvedValue(null);
+    // The frame drawer's studio: a frame that takes every change it is sent.
+    mocked(getSchema).mockResolvedValue(STORY_SCHEMA);
+    mocked(getMeta).mockResolvedValue(STORY_META);
+    mocked(postMeta).mockImplementation(async (_slug, changes) => ({
+      revision: 2,
+      meta: { ...STORY_META, ...changes },
+    }));
+    mocked(postEdits).mockResolvedValue({ ok: true, revision: 2 });
+    mocked(postChange).mockResolvedValue({ revision: 2 });
+    mocked(putAsset).mockResolvedValue({
+      revision: 2,
+      kind: "replace",
+      file: "frames/story/base/w.png",
+    });
+    mocked(addFont).mockResolvedValue({
+      revision: 2,
+      file: "frames/story/fonts/Story.woff2",
+    });
+    mocked(sidecar.psdRecipes).mockResolvedValue([]);
+    mocked(sidecar.createPsdRecipe).mockResolvedValue(
+      "frames/story/psd-recipe.json",
+    );
+    mocked(sidecar.runPsd).mockResolvedValue({ ok: true, output: "" });
+    mocked(api.onFileDrop).mockResolvedValue(() => undefined);
     // An open repository already on GitHub, unless a story says it isn't.
     mocked(api.gitRemote).mockResolvedValue(
       "https://github.com/ada/frames.git",

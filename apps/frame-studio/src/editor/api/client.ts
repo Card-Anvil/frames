@@ -1,4 +1,7 @@
 /** The studio's routes, which the sidecar answers once a repository is open. */
+import type { StructuralEdit } from "@cardanvil/frame-kit/studio";
+
+import type { JsonSchema } from "#/editor/lib/schema";
 import { sidecar, sidecarFetch, sidecarUrl } from "#/sidecar";
 
 import type {
@@ -117,4 +120,106 @@ export function subscribe(
       onEvent(event);
     }
   });
+}
+
+/** A write the studio refused: its code and a sentence for the user. */
+export class StudioRefusal extends Error {
+  constructor(
+    readonly code: string,
+    detail: string,
+  ) {
+    super(detail);
+    this.name = "StudioRefusal";
+  }
+}
+
+/** Posts `body` to a write route; its answer, or a `StudioRefusal` with the studio's reason. */
+async function write<T>(path: string, body: unknown): Promise<T> {
+  const response = await sidecarFetch(path, {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify(body),
+  });
+  const answer = (await response.json()) as T & {
+    code?: string;
+    detail?: string;
+    error?: string;
+  };
+  if (!response.ok) {
+    throw new StudioRefusal(
+      answer.code ?? String(response.status),
+      answer.detail ?? answer.error ?? `${path} → ${String(response.status)}`,
+    );
+  }
+  return answer;
+}
+
+/** Adds a property or list entry to a frame's source, or takes one out (`/api/change`). */
+export const postChange = (slug: string, change: StructuralEdit) =>
+  write<{ revision: number }>("/api/change", { frame: slug, change });
+
+/**
+ * Puts an image file where the field at `path` draws from: over the file it draws, into the
+ * barrel its siblings come from, or beside the frame with an import (`/api/assets/put`).
+ */
+export const putAsset = (
+  slug: string,
+  path: readonly string[],
+  from: string,
+  trim: boolean,
+) =>
+  write<{
+    revision: number;
+    kind: "replace" | "barrel" | "import";
+    file: string;
+  }>("/api/assets/put", { frame: slug, path, from, trim });
+
+export interface NewFont {
+  readonly from: string;
+  readonly family: string;
+  readonly weight?: "normal" | "bold";
+  readonly style?: "normal" | "italic";
+  readonly postScriptName?: string;
+}
+
+/** Copies a font into the frame and adds it to its `fonts` (`/api/fonts/add`). */
+export const addFont = (slug: string, font: NewFont) =>
+  write<{ revision: number; file: string }>("/api/fonts/add", {
+    frame: slug,
+    ...font,
+  });
+
+/** A frame's `frame.meta.json`, as written. */
+export interface FrameMetaFile {
+  readonly id: string;
+  readonly slug?: string;
+  readonly export?: string;
+  readonly private?: boolean;
+  readonly author: { readonly name: string; readonly url?: string };
+  readonly license: string;
+  readonly homepage?: string;
+  readonly [key: string]: unknown;
+}
+
+export const getMeta = (slug: string) =>
+  get<{ meta: FrameMetaFile }>(
+    `/api/meta?frame=${encodeURIComponent(slug)}`,
+  ).then((body) => body.meta);
+
+/** Changes `frame.meta.json`: a null takes a field out. Its id and entry can't change. */
+export const postMeta = (slug: string, changes: Record<string, unknown>) =>
+  write<{ revision: number; meta: FrameMetaFile }>("/api/meta", {
+    frame: slug,
+    changes,
+  });
+
+let schema: Promise<JsonSchema> | undefined;
+
+/** The frame's JSON Schema, asked for once: it is the app's frame-kit's, and doesn't change. */
+export function getSchema(): Promise<JsonSchema> {
+  schema ??= get<JsonSchema>("/api/schema").catch((error: unknown) => {
+    schema = undefined;
+    throw error;
+  });
+  return schema;
 }
