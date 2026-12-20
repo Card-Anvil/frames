@@ -1,35 +1,18 @@
 import { Button } from "@chakra-ui/react";
 import { relaunch } from "@tauri-apps/plugin-process";
-import { check, type Update } from "@tauri-apps/plugin-updater";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { LuDownload } from "react-icons/lu";
 
+import { type AvailableUpdate, useUpdates } from "#/stores/updates";
+
 /**
- * Checks for a newer release once at start-up, and offers to install it. Development builds don't
- * check: they'd always find the last release, older or not.
+ * Offers the newer release the last check found (`stores/updates.ts`: at start-up, every half
+ * hour, and from the start screen's button).
  */
 export function UpdateButton() {
-  const [update, setUpdate] = useState<Update | null>(null);
-
-  useEffect(() => {
-    let current = true;
-    if (import.meta.env.PROD) {
-      // Offline, or no release yet: say nothing.
-      check().then(
-        (found) => current && setUpdate(found),
-        () => {},
-      );
-    }
-    return () => {
-      current = false;
-    };
-  }, []);
-
+  const update = useUpdates((state) => state.update);
   return update ? <UpdateOffer update={update} /> : null;
 }
-
-/** The parts of an update the button uses. */
-export type AvailableUpdate = Pick<Update, "version" | "downloadAndInstall">;
 
 /** Offers `update`, and installs it and restarts the app when clicked. */
 export function UpdateOffer({ update }: { update: AvailableUpdate }) {

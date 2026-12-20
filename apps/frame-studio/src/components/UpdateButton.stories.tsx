@@ -2,7 +2,9 @@ import type { Meta, StoryObj } from "@storybook/react-vite";
 import { relaunch } from "@tauri-apps/plugin-process";
 import { expect, fn } from "storybook/test";
 
-import { type AvailableUpdate, UpdateOffer } from "./UpdateButton";
+import { type AvailableUpdate, useUpdates } from "#/stores/updates";
+
+import { UpdateButton, UpdateOffer } from "./UpdateButton";
 
 const update = (
   downloadAndInstall: AvailableUpdate["downloadAndInstall"],
@@ -57,5 +59,23 @@ export const Fails: Story = {
       "Error: The download was interrupted",
     );
     await expect(relaunch).not.toHaveBeenCalled();
+  },
+};
+
+/** The header's button: nothing until a check finds a newer release, then the offer. */
+export const FromTheLastCheck: Story = {
+  render: () => <UpdateButton />,
+  beforeEach: () => {
+    useUpdates.setState({ update: null });
+    return () => {
+      useUpdates.setState({ update: null });
+    };
+  },
+  play: async ({ canvas }) => {
+    await expect(canvas.queryByRole("button")).toBeNull();
+    useUpdates.setState({ update: update(fn(async () => {})) });
+    await expect(
+      await canvas.findByRole("button", { name: "Update to 1.2.0" }),
+    ).toBeVisible();
   },
 };

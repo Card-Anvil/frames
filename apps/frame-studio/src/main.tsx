@@ -5,9 +5,11 @@ import { createRoot } from "react-dom/client";
 
 import { App } from "#/App";
 import { reactErrorHandlers, startSentry } from "#/sentry";
+import { startUpdateChecks } from "#/stores/updates";
 import { system } from "#/theme";
 
 startSentry();
+startUpdateChecks();
 
 const root = document.getElementById("root");
 if (!root) {

@@ -1,9 +1,10 @@
-import { Button, Center, Spinner, Stack, Text } from "@chakra-ui/react";
+import { Button, Center, HStack, Spinner, Stack, Text } from "@chakra-ui/react";
 import { EmptyState } from "@cardanvil/studio-ui/empty-state";
 import { showError } from "@cardanvil/studio-ui/notify";
 import { LuFolderOpen, LuSettings } from "react-icons/lu";
 
 import { api } from "#/api";
+import { CheckForUpdates } from "#/components/CheckForUpdates";
 import { useRecentRepos } from "#/stores/recentRepos";
 
 export interface StartScreenProps {
@@ -68,10 +69,18 @@ export function StartScreen({ opening, onOpen, onSetup }: StartScreenProps) {
               ))}
             </Stack>
           )}
-          <Button size="sm" variant="ghost" color="fg.muted" onClick={onSetup}>
-            <LuSettings />
-            Git and GitHub setup
-          </Button>
+          <HStack gap="1">
+            <Button
+              size="sm"
+              variant="ghost"
+              color="fg.muted"
+              onClick={onSetup}
+            >
+              <LuSettings />
+              Git and GitHub setup
+            </Button>
+            <CheckForUpdates />
+          </HStack>
         </Stack>
       </EmptyState>
     </Center>
