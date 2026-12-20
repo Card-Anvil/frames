@@ -1552,15 +1552,15 @@
       ]
     },
     "source:apps/frame-studio/src/bindings/Greeting.ts": {
-      "fingerprint": "16a00c4bec4cb8e841243bb40b551fbcd9a0626840f8cfed4620cbf1539c92b6",
+      "fingerprint": "2b54e2eefa2dd435a72418dd83fcaed0cd4a9d1bbe7af5ac1da0511845aa4598",
       "snapshot": {
-        "apps/frame-studio/src/bindings/Greeting.ts": "e0a96cdb02654a7d1a04d335ea6064df1cb2177da410479d957699660a9c66f6"
+        "apps/frame-studio/src/bindings/Greeting.ts": null
       },
-      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "head": "ebd549a236eb48b49830216d89acdc6a04fdbcdc",
       "outcome": "no-change",
-      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "reason": "Scaffold files Frame Studio replaced (the greeting binding and an example store); not a source of the psd-import skill.",
       "evidence": [
-        "Changed: apps/frame-studio/src/bindings/Greeting.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+        "Changed: apps/frame-studio/src/bindings/Greeting.ts at ebd549a236eb48b49830216d89acdc6a04fdbcdc"
       ]
     },
     "source:apps/frame-studio/src/components/AppHeader.stories.tsx": {
@@ -1696,27 +1696,27 @@
       ]
     },
     "source:apps/frame-studio/src/stores/preferences.test.ts": {
-      "fingerprint": "83ca8b8972dad496fb5c84629fce70273f6c1c601a542442736c3f3bd6442aad",
+      "fingerprint": "15fd0f43a03eb4988db74d639a44ee35bba7f512602a09f01c27a0e720af0861",
       "snapshot": {
-        "apps/frame-studio/src/stores/preferences.test.ts": "6076ed7bcff195870022d94858439fa40f279e92ca0a60b8cd48f3708ba55352"
+        "apps/frame-studio/src/stores/preferences.test.ts": null
       },
-      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "head": "ebd549a236eb48b49830216d89acdc6a04fdbcdc",
       "outcome": "no-change",
-      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "reason": "Scaffold files Frame Studio replaced (the greeting binding and an example store); not a source of the psd-import skill.",
       "evidence": [
-        "Changed: apps/frame-studio/src/stores/preferences.test.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+        "Changed: apps/frame-studio/src/stores/preferences.test.ts at ebd549a236eb48b49830216d89acdc6a04fdbcdc"
       ]
     },
     "source:apps/frame-studio/src/stores/preferences.ts": {
-      "fingerprint": "3c9b7dc8b68f99c2e874be9b1cf1d13e9df05b42a456412c5aaf53e9eda0d903",
+      "fingerprint": "f156600cb6c7e1955231aa1b7bdbaa07c60d6bfbde7de0d0989e7307a2a744be",
       "snapshot": {
-        "apps/frame-studio/src/stores/preferences.ts": "5bbab06db4d4277cb6136de9920889723f957587aaaaed6eeb875455114abdf6"
+        "apps/frame-studio/src/stores/preferences.ts": null
       },
-      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "head": "ebd549a236eb48b49830216d89acdc6a04fdbcdc",
       "outcome": "no-change",
-      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "reason": "Scaffold files Frame Studio replaced (the greeting binding and an example store); not a source of the psd-import skill.",
       "evidence": [
-        "Changed: apps/frame-studio/src/stores/preferences.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+        "Changed: apps/frame-studio/src/stores/preferences.ts at ebd549a236eb48b49830216d89acdc6a04fdbcdc"
       ]
     },
     "source:apps/frame-studio/src/theme.ts": {
