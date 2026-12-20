@@ -268,6 +268,76 @@ mod tests {
         assert_eq!(changes.conflicted, vec![change("package.json", ChangeKind::Conflicted)]);
     }
 
+    /// Real Git's output, not a transcription of it: a commit, then a file changed, staged,
+    /// renamed, deleted and added.
+    #[test]
+    fn reads_what_git_writes() {
+        use std::process::Command;
+        let dir = std::env::temp_dir().join(format!("studio-core-status-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(dir.join("frames/m15")).unwrap();
+        let git = |args: &[&str]| {
+            let output = Command::new("git")
+                .args([
+                    "-c",
+                    "user.name=Test",
+                    "-c",
+                    "user.email=test@example.com",
+                    "-c",
+                    "commit.gpgsign=false",
+                ])
+                .args(args)
+                .current_dir(&dir)
+                .output()
+                .expect("git runs");
+            assert!(
+                output.status.success(),
+                "git {args:?}: {}",
+                String::from_utf8_lossy(&output.stderr)
+            );
+            String::from_utf8_lossy(&output.stdout).into_owned()
+        };
+        git(&["init", "--quiet", "--initial-branch=main"]);
+        std::fs::write(dir.join("frames/m15/index.ts"), "one\n").unwrap();
+        std::fs::write(dir.join("frames/m15/old name.ts"), "two\n").unwrap();
+        std::fs::write(dir.join("README.md"), "three\n").unwrap();
+        git(&["add", "--all"]);
+        git(&["commit", "--quiet", "--message", "first"]);
+        std::fs::write(dir.join("frames/m15/index.ts"), "one, changed\n").unwrap();
+        git(&["mv", "frames/m15/old name.ts", "frames/m15/new name.ts"]);
+        std::fs::remove_file(dir.join("README.md")).unwrap();
+        std::fs::write(dir.join("frames/m15/frame.meta.json"), "{}\n").unwrap();
+
+        let changes = parse_status(&git(&[
+            "status",
+            "--porcelain=v2",
+            "--branch",
+            "-z",
+            "--untracked-files=all",
+        ]));
+        let _ = std::fs::remove_dir_all(&dir);
+        assert_eq!(changes.branch.as_deref(), Some("main"));
+        assert_eq!(changes.upstream, None);
+        assert_eq!(
+            changes.staged,
+            vec![FileChange {
+                path: "frames/m15/new name.ts".into(),
+                previous: Some("frames/m15/old name.ts".into()),
+                kind: ChangeKind::Renamed,
+            }]
+        );
+        let mut unstaged = changes.unstaged.clone();
+        unstaged.sort_by(|a, b| a.path.cmp(&b.path));
+        assert_eq!(
+            unstaged,
+            vec![
+                change("README.md", ChangeKind::Deleted),
+                change("frames/m15/frame.meta.json", ChangeKind::Untracked),
+                change("frames/m15/index.ts", ChangeKind::Modified),
+            ]
+        );
+    }
+
     #[test]
     fn reads_a_branch_with_nothing_upstream() {
         let changes = parse_status("# branch.oid (initial)\0# branch.head (detached)\0");
