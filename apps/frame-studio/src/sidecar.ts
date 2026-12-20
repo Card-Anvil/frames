@@ -9,6 +9,9 @@ import type {
   NewFrameOptions,
   NewFrameRequest,
   NewRepoRequest,
+  PsdRecipeInfo,
+  PsdRunRequest,
+  PsdRunResult,
   RepoState,
   ScaffoldStatus,
   SidecarEvent,
@@ -116,6 +119,19 @@ export const sidecar = {
   /** Brings the open repository's template up to date. */
   migrateScaffold: () =>
     json<ScaffoldStatus>(post("/api/scaffold/migrate", {})),
+  /** The open repository's `frame-kit psd` recipes. */
+  psdRecipes: () =>
+    json<{ recipes: PsdRecipeInfo[] }>(sidecarFetch("/api/psd")).then(
+      (body) => body.recipes,
+    ),
+  /** Starts a frame's recipe; resolves to its path in the repository. */
+  createPsdRecipe: (slug: string) =>
+    json<{ file: string }>(post("/api/psd/recipe", { slug })).then(
+      (body) => body.file,
+    ),
+  /** Runs one step of building a frame's art from a PSD, and resolves when it ends. */
+  runPsd: (request: PsdRunRequest) =>
+    json<PsdRunResult>(post("/api/psd", request)),
   /** Installs the chosen repository's dependencies again, after an install that failed. */
   retryInstall: () => json<RepoState>(post("/api/repo/install", {})),
   /** Closes the open repository and empties the preview folder. */
