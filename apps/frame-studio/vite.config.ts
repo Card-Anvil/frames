@@ -1,7 +1,10 @@
 /// <reference types="vitest/config" />
 import { fileURLToPath, URL } from "node:url";
 
+import { readFileSync } from "node:fs";
+
 import babel from "@rolldown/plugin-babel";
+import { sentryVitePlugin } from "@sentry/vite-plugin";
 import { storybookTest } from "@storybook/addon-vitest/vitest-plugin";
 import react, { reactCompilerPreset } from "@vitejs/plugin-react";
 import { playwright } from "@vitest/browser-playwright";
@@ -10,6 +13,30 @@ import { defineConfig } from "vite";
 // Tauri loads the dev build from a fixed port, and watches src-tauri itself.
 // https://v2.tauri.app/start/frontend/vite/
 const host = process.env.TAURI_DEV_HOST;
+
+/** The app's version, which tauri.conf.json holds, so Sentry can name the release. */
+function appVersion(): string {
+  const config: unknown = JSON.parse(
+    readFileSync(
+      new URL("./src-tauri/tauri.conf.json", import.meta.url),
+      "utf8",
+    ),
+  );
+  if (
+    typeof config === "object" &&
+    config !== null &&
+    "version" in config &&
+    typeof config.version === "string"
+  ) {
+    return config.version;
+  }
+  throw new Error("src-tauri/tauri.conf.json has no version");
+}
+
+// Source maps go to Sentry, then are deleted, when a release build has a token to send them
+// with. Without one (any build but the release workflow's) the plugin isn't loaded.
+const sentryAuthToken = process.env.SENTRY_AUTH_TOKEN;
+const uploadsToSentry = sentryAuthToken !== undefined && sentryAuthToken !== "";
 
 export default defineConfig({
   resolve: {
@@ -25,7 +52,22 @@ export default defineConfig({
       "react-dom",
     ],
   },
-  plugins: [react(), babel({ presets: [reactCompilerPreset()] })],
+  plugins: [
+    react(),
+    babel({ presets: [reactCompilerPreset()] }),
+    ...(uploadsToSentry
+      ? [
+          sentryVitePlugin({
+            org: "card-anvil",
+            project: "frame-studio",
+            authToken: sentryAuthToken,
+            release: { name: `frame-studio@${appVersion()}` },
+            // The installed app has no use for them, and they would show every source file.
+            sourcemaps: { delete: true },
+          }),
+        ]
+      : []),
+  ],
   clearScreen: false,
   server: {
     port: 3000,
@@ -40,7 +82,7 @@ export default defineConfig({
   envPrefix: ["VITE_", "TAURI_ENV_*"],
   build: {
     target: "es2022",
-    sourcemap: !!process.env.TAURI_ENV_DEBUG,
+    sourcemap: uploadsToSentry || !!process.env.TAURI_ENV_DEBUG,
     // The app reads its bundle from disk, never downloads it, so one larger chunk costs nothing.
     chunkSizeWarningLimit: 1500,
   },

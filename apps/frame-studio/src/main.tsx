@@ -4,12 +4,15 @@ import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 
 import { App } from "#/App";
+import { reactErrorHandlers, startSentry } from "#/sentry";
 import { system } from "#/theme";
+
+startSentry();
 
 const root = document.getElementById("root");
 if (!root) throw new Error("index.html has no #root element");
 
-createRoot(root).render(
+createRoot(root, reactErrorHandlers).render(
   <StrictMode>
     <Provider system={system}>
       <App />
