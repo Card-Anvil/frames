@@ -76,15 +76,15 @@
       ]
     },
     "source:packages/frame-kit/README.md": {
-      "fingerprint": "ba4cbcf3ed26b8f8b7ac3080f09c0ffe4860e9204763b740aeba727d7580e208",
+      "fingerprint": "007dbfcb481133dd7af023ef1aa0122e6c6eb6f8f4b9b042503648fbb39cdfe6",
       "snapshot": {
-        "packages/frame-kit/README.md": "19c21448978ad50ef5a2c574466b70a75fb6b30291ab545ed60fd8a68923636b"
+        "packages/frame-kit/README.md": "bc03aa21face5355fe283da3b9d15ad169319ad509aaa8e879f5df68cb319a13"
       },
-      "head": "8a6cbd5a32877df3edb193955fdde63456d16ae7",
+      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
       "outcome": "no-change",
-      "reason": "Frame Studio's Updates panel, and a new frame-kit migrate command for codemods (none yet); the psd-import skill's commands and the frames' authoring rules are unchanged.",
+      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: packages/frame-kit/README.md at 8a6cbd5a32877df3edb193955fdde63456d16ae7"
+        "Changed: packages/frame-kit/README.md at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
       ]
     },
     "source:packages/frame-kit/src/cli/index.ts": {
@@ -918,15 +918,15 @@
       ]
     },
     "source:.agents/skills/release-frame-studio/SKILL.md": {
-      "fingerprint": "2f3a98c1075fbbf27994560573fa821a0b9144c34fad40a2b45a2b5b78575f9c",
+      "fingerprint": "aa5464458c3e5a2d7249701bc4b65830f8a59582d21df52cbc7ac72707e343f8",
       "snapshot": {
-        ".agents/skills/release-frame-studio/SKILL.md": "233242d359e3f6b5dac190c0b9497fc1e6523122729d0de90c0b6c4572bcf0b5"
+        ".agents/skills/release-frame-studio/SKILL.md": "9d82efe3391753521b66bd64e88691ef409ba294a6ccd6d9d5394991dfa9cbf5"
       },
-      "head": "5ccf63367770e995bc3f0838406ff2d5080cc82b",
+      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
       "outcome": "no-change",
-      "reason": "The frame-kit release workflow renamed and extended to release Frame Studio too; the version, checks, skill stamping and publishing steps for frame-kit are unchanged, and no skill guidance describes them.",
+      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: .agents/skills/release-frame-studio/SKILL.md at 5ccf63367770e995bc3f0838406ff2d5080cc82b"
+        "Changed: .agents/skills/release-frame-studio/SKILL.md at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
       ]
     },
     "source:.agents/skills/screenshots-frame-studio/SKILL.md": {
@@ -1134,15 +1134,15 @@
       ]
     },
     "source:apps/frame-studio/.storybook/preview.tsx": {
-      "fingerprint": "70df712871fa4efa634254c0f766a17c47cbd63db7793e91af075caccf423b8e",
+      "fingerprint": "343fcd75e66efa8c78b52a8c61fcf0bb492f51a13375adf092d88bfbfd8a0d59",
       "snapshot": {
-        "apps/frame-studio/.storybook/preview.tsx": "f769818502fde3323369739bf67e89db0e288071377ea35e9ddb4f8b6823c948"
+        "apps/frame-studio/.storybook/preview.tsx": "51df64b41cb6c0d32f194c5607b338b15924f24bf74ab0db7ec5e7e1c47feb1f"
       },
-      "head": "41753b5243275373bc18b21e3f2cf989884bcede",
+      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
       "outcome": "no-change",
-      "reason": "Frame Studio's GitHub sign-in moving to a GitHub App, in the app's Rust and window only; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/.storybook/preview.tsx at 41753b5243275373bc18b21e3f2cf989884bcede"
+        "Changed: apps/frame-studio/.storybook/preview.tsx at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
       ]
     },
     "source:apps/frame-studio/.storybook/storybook.lock": {
@@ -1482,15 +1482,15 @@
       ]
     },
     "source:apps/frame-studio/src-tauri/tauri.conf.json": {
-      "fingerprint": "dffb53c7a0f517e7cef80ab882b01e8403005714ef65bdfcd81d9665869b45d0",
+      "fingerprint": "216d7f7fa403ea02d10b5183b48663cedd861b48aba0adebb7220b6ff33dde6f",
       "snapshot": {
-        "apps/frame-studio/src-tauri/tauri.conf.json": "1d16570a1222d0aa8ba8d4e1c517e0fdaa0032194813d058a1aac622eefa51e3"
+        "apps/frame-studio/src-tauri/tauri.conf.json": "96a446c82e9be87a48012b87422a19e484ce190f36837fa0cf709aa3a8e648ca"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/src-tauri/tauri.conf.json at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
       ]
     },
     "source:apps/frame-studio/src-tauri/tauri.release.conf.json": {
@@ -1506,27 +1506,27 @@
       ]
     },
     "source:apps/frame-studio/src/App.stories.tsx": {
-      "fingerprint": "cf57394dfd0533e61af34de3e22f660e43bb6fc39c9f7aa4723a0571f57141af",
+      "fingerprint": "a7974181ce6cdbe0c5e81edadfd67196d630912742867c026a6f074eeca04bdd",
       "snapshot": {
-        "apps/frame-studio/src/App.stories.tsx": "88152cd2cfc18427501d90c5711aebeb92a595a6bf249f51ecffd4a88176f8b3"
+        "apps/frame-studio/src/App.stories.tsx": "f6737a9811ee5951474bf46a901c3a9c87cb0211717b5f7f514af01dbbe0e94a"
       },
-      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
       "outcome": "no-change",
-      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/App.stories.tsx at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+        "Changed: apps/frame-studio/src/App.stories.tsx at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
       ]
     },
     "source:apps/frame-studio/src/App.tsx": {
-      "fingerprint": "034b7e86892ffc312ba8c2b6fec90d2f5b9a9c2ced50e3f77784949289cb630e",
+      "fingerprint": "f54c9e9debc4659f9bef5b3c37b4f84c8de6d6e83a5eb635e47ff85b5a1deea0",
       "snapshot": {
-        "apps/frame-studio/src/App.tsx": "6f08796d64fded004811860a72042e9492434a81ebfe82faab07189bd9bb3370"
+        "apps/frame-studio/src/App.tsx": "ce65a86d919f012904cea636802d42d4f087463f1ac378b8fbe2ff855343c4a0"
       },
-      "head": "41753b5243275373bc18b21e3f2cf989884bcede",
+      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
       "outcome": "no-change",
-      "reason": "Frame Studio's GitHub sign-in moving to a GitHub App, in the app's Rust and window only; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/App.tsx at 41753b5243275373bc18b21e3f2cf989884bcede"
+        "Changed: apps/frame-studio/src/App.tsx at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
       ]
     },
     "source:apps/frame-studio/src/api.ts": {
@@ -2430,27 +2430,27 @@
       ]
     },
     "source:apps/frame-studio/sidecar/preview.ts": {
-      "fingerprint": "920e36e58b62342138fc5c05ae318d339f1684506a45d124774e01d4a4ecf034",
+      "fingerprint": "1898b4a32aeef2ac9a30a7cc1e1cda2ded90a2e2a18a005529736ba62922651c",
       "snapshot": {
-        "apps/frame-studio/sidecar/preview.ts": "3b06620d16b6d1de2d7d858bc604a2c07aefce42f7958d3baf93c50991048e4e"
+        "apps/frame-studio/sidecar/preview.ts": "6c88bdb9268e9917592e9f5d59a76bc14a160eb3ebcdc25cf1ab723fed598bb0"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/sidecar/preview.ts at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
       ]
     },
     "source:apps/frame-studio/sidecar/routes.ts": {
-      "fingerprint": "d84b0534cfd845c97660d9411ae4ab05e9fa0b8544e29974b9e0d2cc50b4b46e",
+      "fingerprint": "7b983e179031b54ddbbe036485b0b3e58abc7f64cc2daa79c4ca1c2b6efe482a",
       "snapshot": {
-        "apps/frame-studio/sidecar/routes.ts": "c5c0111f61061388ce091099723530f03bfe4f9b89d9c18d2da74936dd9d0c13"
+        "apps/frame-studio/sidecar/routes.ts": "8ad9452369cd42d3e1af950582c99ee44cacc27427350a8c29abca5cad9875e0"
       },
-      "head": "8a6cbd5a32877df3edb193955fdde63456d16ae7",
+      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
       "outcome": "no-change",
-      "reason": "Frame Studio's Updates panel, and a new frame-kit migrate command for codemods (none yet); the psd-import skill's commands and the frames' authoring rules are unchanged.",
+      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/routes.ts at 8a6cbd5a32877df3edb193955fdde63456d16ae7"
+        "Changed: apps/frame-studio/sidecar/routes.ts at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
       ]
     },
     "source:apps/frame-studio/sidecar/tsconfig.json": {
@@ -2550,15 +2550,15 @@
       ]
     },
     "source:apps/frame-studio/src/editor/Editor.tsx": {
-      "fingerprint": "ae5aac2f6d401388c00724d4758c2d418dafafa8752f34fe8908751ef125fa35",
+      "fingerprint": "7aea3e9f8355638ac08cb3c0d7f92663aa0ba5e05027945fa3a2c849d27ae406",
       "snapshot": {
-        "apps/frame-studio/src/editor/Editor.tsx": "43fca44193aecdcbc79b00fd592a13dd38ba630f07b6ca0ec71ef897079250bd"
+        "apps/frame-studio/src/editor/Editor.tsx": "14f6a74c8d932f511a8a588606f67f183ee5e3a220fd6934c20246820189849a"
       },
-      "head": "0d0d8a34c8a7f263678e2b808e6aeb2a163339b4",
+      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
       "outcome": "no-change",
-      "reason": "Frame Studio's Frames dashboard, and the studio's frame list gaining problem counts; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/Editor.tsx at 0d0d8a34c8a7f263678e2b808e6aeb2a163339b4"
+        "Changed: apps/frame-studio/src/editor/Editor.tsx at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
       ]
     },
     "source:apps/frame-studio/src/editor/api/client.ts": {
@@ -2598,15 +2598,15 @@
       ]
     },
     "source:apps/frame-studio/src/editor/components/CanvasPanel.tsx": {
-      "fingerprint": "9f0989d4a0ef9cfa4fd3cb5584c0cdec8ad277e14fbf7da4088afda8128fbf7e",
+      "fingerprint": "56c354f091d9bfec8f8a18cbb43cc41749bad4124be0e5f4db7021e320693448",
       "snapshot": {
-        "apps/frame-studio/src/editor/components/CanvasPanel.tsx": "b38f2afd5f34e874b64415c067c37831cd3985237292ebf661793ef3fb31492e"
+        "apps/frame-studio/src/editor/components/CanvasPanel.tsx": "58994abb9a4186ff2623246c4d5e167dafa1cce3ed685fa0ccff118b747954f5"
       },
-      "head": "45284494f3b5ac45178e06881dc574645a9e8375",
+      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
       "outcome": "no-change",
-      "reason": "Frame Studio's editing UI and the studio's write routes; no frame-kit command, schema or authoring rule the psd-import skill describes changed, and the app's PSD tab runs frame-kit psd exactly as the skill documents it.",
+      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/components/CanvasPanel.tsx at 45284494f3b5ac45178e06881dc574645a9e8375"
+        "Changed: apps/frame-studio/src/editor/components/CanvasPanel.tsx at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
       ]
     },
     "source:apps/frame-studio/src/editor/components/CardShapePanel.tsx": {
@@ -2622,15 +2622,15 @@
       ]
     },
     "source:apps/frame-studio/src/editor/components/Inspector.tsx": {
-      "fingerprint": "6c0d4ac3b4222704fc258207a47fd98b52135e69f7e219f3bb7274e235180ae1",
+      "fingerprint": "b42740ca3b14f906d6ffd0d617d5262e4b5404d154c516b78b762cc68e072bc5",
       "snapshot": {
-        "apps/frame-studio/src/editor/components/Inspector.tsx": "fc9a205d6c4ed0b065625f30f01b7538f6b690e6f3b5f6ce68f017be5e75ce72"
+        "apps/frame-studio/src/editor/components/Inspector.tsx": "2c9b9a5b90b78cead7f925f73b953f54aeb424511d18bb3039ad38401b839658"
       },
-      "head": "45284494f3b5ac45178e06881dc574645a9e8375",
+      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
       "outcome": "no-change",
-      "reason": "Frame Studio's editing UI and the studio's write routes; no frame-kit command, schema or authoring rule the psd-import skill describes changed, and the app's PSD tab runs frame-kit psd exactly as the skill documents it.",
+      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/components/Inspector.tsx at 45284494f3b5ac45178e06881dc574645a9e8375"
+        "Changed: apps/frame-studio/src/editor/components/Inspector.tsx at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
       ]
     },
     "source:apps/frame-studio/src/editor/components/KnobPanel.tsx": {
@@ -2694,15 +2694,15 @@
       ]
     },
     "source:apps/frame-studio/src/editor/lib/cardShape.ts": {
-      "fingerprint": "e5ad48afc0c345679492c79889979068cbde4d826834280c288932a4cb01a21e",
+      "fingerprint": "2067f98f5491349fb0f665c9259c720523fa96c7b49249701aa3d0463cb89105",
       "snapshot": {
-        "apps/frame-studio/src/editor/lib/cardShape.ts": "6c593315b11c3459368a70594f2ee325fb97430c7450c6b388b228383b9cd239"
+        "apps/frame-studio/src/editor/lib/cardShape.ts": "acf323db3e996bd4cf25435ff4d9eb648481c8518b8f21874eeece7d6c332edb"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/src/editor/lib/cardShape.ts at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
       ]
     },
     "source:apps/frame-studio/src/editor/lib/composite.test.ts": {
@@ -2718,15 +2718,15 @@
       ]
     },
     "source:apps/frame-studio/src/editor/lib/composite.ts": {
-      "fingerprint": "a992075ff9a04957b7c3e298d7e57c6a94b0f7f8ae0bed7e621026ff6c5fa949",
+      "fingerprint": "3dba640b4149b0c037779cfd389adc70efc4392d0c98a3c1e08804761a90b485",
       "snapshot": {
-        "apps/frame-studio/src/editor/lib/composite.ts": "aad0bf35cb621763e0e9697ff72f2f136c4247dc3f43724d3a00a5747ba60b1b"
+        "apps/frame-studio/src/editor/lib/composite.ts": "08930e5ff0c1ad9fb15d50e05cfb6b9257c318bb2c3eac95e9c966c82e884381"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/src/editor/lib/composite.ts at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
       ]
     },
     "source:apps/frame-studio/src/editor/lib/frameModel.test.ts": {
@@ -2742,15 +2742,15 @@
       ]
     },
     "source:apps/frame-studio/src/editor/lib/frameModel.ts": {
-      "fingerprint": "0414a0b0340c2bf0b00b5d0e4e9584bbe55850aae11e2b89a236cc8248c2fc6d",
+      "fingerprint": "0c5e1dc3d6f68e25451fefa57cd764cc99a054441aa1996f430cb6c3ab32d4c6",
       "snapshot": {
-        "apps/frame-studio/src/editor/lib/frameModel.ts": "15052207ad8bd009cad8fbdab599af367d0485b054c38d1cd6ad40e0995d9ee3"
+        "apps/frame-studio/src/editor/lib/frameModel.ts": "c0c93c4e46dc292d67d75e8063c56545b2504690d56e5f392de9242cb49270c6"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/src/editor/lib/frameModel.ts at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
       ]
     },
     "source:apps/frame-studio/src/editor/lib/frameSettings.test.ts": {
@@ -2766,15 +2766,15 @@
       ]
     },
     "source:apps/frame-studio/src/editor/lib/frameSettings.ts": {
-      "fingerprint": "334e528ea558834ed8e947e4460b28d59141e4607bfc89ac2db071966f4af33e",
+      "fingerprint": "e9226401f1ee64e69f0edd8009cbbfa98af3257be4a5e1da24ce436f3d4cc6c1",
       "snapshot": {
-        "apps/frame-studio/src/editor/lib/frameSettings.ts": "7b4705e70c3d03449ab812ac8e997e3f6afc043c630b94ba63d2bffe211e6ada"
+        "apps/frame-studio/src/editor/lib/frameSettings.ts": "63464150bc189b4e7abe0f2acc9b377615e3ffb5888f7cd6270277d1b9bdd6a9"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/src/editor/lib/frameSettings.ts at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
       ]
     },
     "source:apps/frame-studio/src/editor/lib/hues.ts": {
@@ -2946,15 +2946,15 @@
       ]
     },
     "source:apps/frame-studio/src/editor/text/singleLine.ts": {
-      "fingerprint": "46a2ff2e68a04d0a31ec738bbf122c3417bea005f2e1326daf84f63e70fa1208",
+      "fingerprint": "1f4b31e3b2e2dfb851817f3de59f7844b3fe7a65190b6acbd151c952772aa770",
       "snapshot": {
-        "apps/frame-studio/src/editor/text/singleLine.ts": "81353c73b70e594f27e3e1a90745584aca566c0a79b09604e696e909c25691b8"
+        "apps/frame-studio/src/editor/text/singleLine.ts": "3714cde3dd9a047f01e9deab5f4fba2dc2fa0f16ae1893f3261fccb143203313"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/src/editor/text/singleLine.ts at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
       ]
     },
     "source:apps/frame-studio/src/hooks/useRepo.ts": {
@@ -2970,27 +2970,27 @@
       ]
     },
     "source:apps/frame-studio/src/sidecar.ts": {
-      "fingerprint": "498858c0ecabb567763394d72601f8b7e4cde5de41e882d3d5d5f83cee9e627c",
+      "fingerprint": "42afbd5a47320f56d2a6be53a570b855ca37a3e472cd7aef885af567e474f40e",
       "snapshot": {
-        "apps/frame-studio/src/sidecar.ts": "469ad4692c15b0beb9b3c1eb810bc564aed97e628d8e3e8c3b9b8c76aef51672"
+        "apps/frame-studio/src/sidecar.ts": "e7978ce5c9c5c068893b4c7ab684036f4de4ddf1de84d94a581c6ed41539540b"
       },
-      "head": "8a6cbd5a32877df3edb193955fdde63456d16ae7",
+      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
       "outcome": "no-change",
-      "reason": "Frame Studio's Updates panel, and a new frame-kit migrate command for codemods (none yet); the psd-import skill's commands and the frames' authoring rules are unchanged.",
+      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/sidecar.ts at 8a6cbd5a32877df3edb193955fdde63456d16ae7"
+        "Changed: apps/frame-studio/src/sidecar.ts at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
       ]
     },
     "source:apps/frame-studio/src/sidecarProtocol.ts": {
-      "fingerprint": "12a468503b31e5913e0ecd69ea1939cd39751ecb42c1e068d7318e01f9182ef4",
+      "fingerprint": "2b0eecd1511e98506cc5ceeb6b60808ace9e5b4b44200b5e55064a3328af049d",
       "snapshot": {
-        "apps/frame-studio/src/sidecarProtocol.ts": "e808fbedcb8b787331bf4d97caa45018d2b108ef14f873790caf39e553c354c5"
+        "apps/frame-studio/src/sidecarProtocol.ts": "4abb9d6a3aaee0a48f7bd83c07b9b1759c791639d0a4a6b27d9801643caa58f1"
       },
-      "head": "8a6cbd5a32877df3edb193955fdde63456d16ae7",
+      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
       "outcome": "no-change",
-      "reason": "Frame Studio's Updates panel, and a new frame-kit migrate command for codemods (none yet); the psd-import skill's commands and the frames' authoring rules are unchanged.",
+      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/sidecarProtocol.ts at 8a6cbd5a32877df3edb193955fdde63456d16ae7"
+        "Changed: apps/frame-studio/src/sidecarProtocol.ts at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
       ]
     },
     "source:apps/frame-studio/src/stores/recentRepos.test.ts": {
@@ -5430,27 +5430,27 @@
       ]
     },
     "source:apps/frame-studio/sidecar/updates.test.ts": {
-      "fingerprint": "589f208f132436166ccc3d5c3bcc55e5b741e7d6aa30d4f8bc3cbe80ed7ac10a",
+      "fingerprint": "295a80d1b2192e8cd81a31824ac51fffd85b1ff55d6a8916e902432683b6f87a",
       "snapshot": {
-        "apps/frame-studio/sidecar/updates.test.ts": "2e1e1b9d50cec247543a504a93e67027dca7efbe5a4bbb80c96e86add6844ee8"
+        "apps/frame-studio/sidecar/updates.test.ts": "7537f51cd8ed323f017c84598f2e54b1276193c018a11738eec70e4c869377dc"
       },
-      "head": "8a6cbd5a32877df3edb193955fdde63456d16ae7",
+      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
       "outcome": "no-change",
-      "reason": "Frame Studio's Updates panel, and a new frame-kit migrate command for codemods (none yet); the psd-import skill's commands and the frames' authoring rules are unchanged.",
+      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/updates.test.ts at 8a6cbd5a32877df3edb193955fdde63456d16ae7"
+        "Changed: apps/frame-studio/sidecar/updates.test.ts at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
       ]
     },
     "source:apps/frame-studio/sidecar/updates.ts": {
-      "fingerprint": "082710cfd77d76276080fdfa78a33320f2752aefe2d505f96f412d4627f998bf",
+      "fingerprint": "8563e8241a071bf8eaceca42ebf3520a150fe7a391d444bf8f46a3d6bd160656",
       "snapshot": {
-        "apps/frame-studio/sidecar/updates.ts": "42fee07bd5b9ab1db9468b801ae1216b334ce63801b1ef6249277e87a676929b"
+        "apps/frame-studio/sidecar/updates.ts": "1497d2c7733cf6f41542ca630bab68b2441b69056ac985bd77625107f9622417"
       },
-      "head": "8a6cbd5a32877df3edb193955fdde63456d16ae7",
+      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
       "outcome": "no-change",
-      "reason": "Frame Studio's Updates panel, and a new frame-kit migrate command for codemods (none yet); the psd-import skill's commands and the frames' authoring rules are unchanged.",
+      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/updates.ts at 8a6cbd5a32877df3edb193955fdde63456d16ae7"
+        "Changed: apps/frame-studio/sidecar/updates.ts at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
       ]
     },
     "source:apps/frame-studio/src/bindings/PullRequest.ts": {
@@ -5514,15 +5514,15 @@
       ]
     },
     "source:apps/frame-studio/src/editor/lib/renderLayout.ts": {
-      "fingerprint": "5554b9b2e5b83a18b7ff28a1db298305274e10833a8bf8fba1289182e8b25a90",
+      "fingerprint": "583fa30ec9d37927a506e9b463167477edda4e708bb5e3143b72d5cce5463564",
       "snapshot": {
-        "apps/frame-studio/src/editor/lib/renderLayout.ts": "38230d295ceec24f42417e07981a3e9d193876d8fab3b77053f83bf9c574dd7f"
+        "apps/frame-studio/src/editor/lib/renderLayout.ts": "20f06e7f529dc77e6745986ec9d57a3c16872f093e7214a50247f132acd44d64"
       },
-      "head": "8a6cbd5a32877df3edb193955fdde63456d16ae7",
+      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
       "outcome": "no-change",
-      "reason": "Frame Studio's Updates panel, and a new frame-kit migrate command for codemods (none yet); the psd-import skill's commands and the frames' authoring rules are unchanged.",
+      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/lib/renderLayout.ts at 8a6cbd5a32877df3edb193955fdde63456d16ae7"
+        "Changed: apps/frame-studio/src/editor/lib/renderLayout.ts at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
       ]
     },
     "source:apps/frame-studio/src/lib/updates.test.ts": {
@@ -5670,15 +5670,75 @@
       ]
     },
     "source:.github/workflows/release-kit-and-studio.yml": {
-      "fingerprint": "19648a6caf7279ca3d50766e342310aa686bc5e8a070a2a62020693a817a8972",
+      "fingerprint": "135e1ec23e81ee66661c2ca96c88e49cd8fa1eabbf245ac5ec0d167124bfaf8f",
       "snapshot": {
-        ".github/workflows/release-kit-and-studio.yml": "5ad9b99992468f710eeb4d8062e5bc2609b26c82122bd18276b27442ac142fa4"
+        ".github/workflows/release-kit-and-studio.yml": "a18310d3c4d78e4d28a64900fc26f3c545e0fe8a7411cabc2f7931a00a0aaefc"
       },
-      "head": "5ccf63367770e995bc3f0838406ff2d5080cc82b",
+      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
       "outcome": "no-change",
-      "reason": "The frame-kit release workflow renamed and extended to release Frame Studio too; the version, checks, skill stamping and publishing steps for frame-kit are unchanged, and no skill guidance describes them.",
+      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: .github/workflows/release-kit-and-studio.yml at 5ccf63367770e995bc3f0838406ff2d5080cc82b"
+        "Changed: .github/workflows/release-kit-and-studio.yml at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/kit.test.ts": {
+      "fingerprint": "501f65109f9e0bfd4cc6a6f8e0793370f99c90b8dcc47df0e5506ceacc61126c",
+      "snapshot": {
+        "apps/frame-studio/sidecar/kit.test.ts": "b55a7e74f8d629f2cca3ec818c0084bdd495bf33ab96987bcd437cbb6565fa7c"
+      },
+      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
+      "outcome": "no-change",
+      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/kit.test.ts at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/kit.ts": {
+      "fingerprint": "c4ff2d7b50e1a8c110aca42c236e867b23317086e87f458d3307b610362c7799",
+      "snapshot": {
+        "apps/frame-studio/sidecar/kit.ts": "f6dd33bf1ab98eeed00384f8dc27e89e8cdab76c87f9154e759a4d92fa85cbdc"
+      },
+      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
+      "outcome": "no-change",
+      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
+      "evidence": [
+        "Changed: apps/frame-studio/sidecar/kit.ts at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
+      ]
+    },
+    "source:apps/frame-studio/src/editor/kit.test.ts": {
+      "fingerprint": "cf4ee267221ad98e6cf33c1abc6b895344c70bf83fa17f68192f8a6ad0e1b35a",
+      "snapshot": {
+        "apps/frame-studio/src/editor/kit.test.ts": "0cb58dc50e649b845734bbba4eae39ab39ea59c320cf3473cd9eb9540a160bba"
+      },
+      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
+      "outcome": "no-change",
+      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
+      "evidence": [
+        "Changed: apps/frame-studio/src/editor/kit.test.ts at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
+      ]
+    },
+    "source:apps/frame-studio/src/editor/kit.ts": {
+      "fingerprint": "bc641e18e8578025d14c28368ef319d58477beb05a93c2728e7097971452f083",
+      "snapshot": {
+        "apps/frame-studio/src/editor/kit.ts": "cf8b17aa8a16d00b8d8ed2a72b8fc8eb2ffc97425d2a24903f9f234b9125a6a6"
+      },
+      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
+      "outcome": "no-change",
+      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
+      "evidence": [
+        "Changed: apps/frame-studio/src/editor/kit.ts at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
+      ]
+    },
+    "source:apps/frame-studio/src/hooks/useRepoKit.ts": {
+      "fingerprint": "beea1dd7bc26acd4a5e1d49d0648fe12ed0c26e30698856b6a3d1045d8648ccc",
+      "snapshot": {
+        "apps/frame-studio/src/hooks/useRepoKit.ts": "e1eee9cddb2c1f011d4c80f93f55b9da2148bfb073b6b5e78c54703de88eeefd"
+      },
+      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
+      "outcome": "no-change",
+      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
+      "evidence": [
+        "Changed: apps/frame-studio/src/hooks/useRepoKit.ts at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
       ]
     }
   }
