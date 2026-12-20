@@ -15,3 +15,9 @@ export {
 } from "./server.js";
 export type { FramePayload, FrameSlot, FrameSummary } from "./session.js";
 export type { Edit } from "./edit/applyEdits.js";
+export type {
+  AssetRef,
+  InsertValue,
+  StructuralEdit,
+} from "./edit/structural.js";
+export { FONT_EXTENSIONS, IMAGE_EXTENSIONS } from "./assets.js";

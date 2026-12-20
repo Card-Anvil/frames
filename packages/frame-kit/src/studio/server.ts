@@ -1,8 +1,9 @@
 import { createReadStream } from "node:fs";
-import { stat } from "node:fs/promises";
+import { copyFile, mkdir, readFile, rm, stat } from "node:fs/promises";
 import type { IncomingMessage, ServerResponse } from "node:http";
 import path from "node:path";
 
+import { writeFileAtomic } from "../cli/atomic.js";
 import { devUrlToFile } from "../cli/devUrl.js";
 import { relativePosix } from "../cli/discover.js";
 import {
@@ -12,8 +13,22 @@ import {
 import { type Edit, applyEdits } from "./edit/applyEdits.js";
 import { type BoxSetRef, createImpactCache } from "./edit/impact.js";
 import { resolveFramePath } from "./edit/resolvePath.js";
-import { normalizeFile } from "./edit/sourceIndex.js";
+import { isUnderRoot, normalizeFile } from "./edit/sourceIndex.js";
+import { type StructuralEdit, applyStructuralEdit } from "./edit/structural.js";
+import {
+  type AssetPlan,
+  planAsset,
+  planFont,
+  withBarrelLine,
+} from "./assets.js";
+import { toJsonSchema } from "../cli/schema.js";
+import { trimImages } from "../cli/trim.js";
+import type { FramePath } from "../manifest/walk.js";
+import { FrameMetaSchema } from "../schema/frameMeta.js";
 import { startSession } from "./session.js";
+
+/** Meta fields Card Anvil and the build find a frame by: never changed by the studio. */
+const FIXED_META = new Set(["id", "slug", "entry", "export"]);
 
 /** How long a file we just wrote is still attributed to us. */
 const SELF_WRITE_TTL_MS = 2000;
@@ -140,6 +155,7 @@ export async function openStudio(options: StudioOptions): Promise<Studio> {
   const session = await startSession(root, options.only ?? []);
   const selfWrites = new Map<string, number>();
   const impacts = createImpactCache();
+  let schema: unknown;
 
   /** Every box set in a frame, for the shared-literal scan. */
   const boxSetsOf = (slug: string): BoxSetRef[] =>
@@ -336,6 +352,298 @@ export async function openStudio(options: StudioOptions): Promise<Studio> {
     });
   }
 
+  /** Refuses a write in a read-only studio; true when it did. */
+  function refusedReadOnly(res: ServerResponse): boolean {
+    if (!writeEnabled) {
+      sendJson(res, 403, {
+        code: "read-only",
+        detail: "This repository was opened read-only.",
+      });
+    }
+    return !writeEnabled;
+  }
+
+  /** After the studio itself wrote `files` for frame `slug`: reload it and say so. */
+  async function wrote(
+    slug: string,
+    files: readonly string[],
+  ): Promise<number> {
+    const now = Date.now();
+    for (const file of files) {
+      selfWrites.set(normalizeFile(file), now);
+    }
+    await session.reload([slug]);
+    const revision = session.get(slug)?.payload.revision ?? 0;
+    events.send({ type: "frame", slug, revision, cause: "self" });
+    return revision;
+  }
+
+  /** The frame a request names, or a 404 sent. */
+  function entryFor(res: ServerResponse, slug: string | undefined) {
+    const entry = session.get(slug ?? "");
+    if (!entry) {
+      sendJson(res, 404, { error: `no frame "${slug ?? ""}"` });
+    }
+    return entry;
+  }
+
+  const contextOf = () => ({
+    api: session.api,
+    index: session.index,
+    root: session.root,
+  });
+
+  /** Applies one structural edit to a frame; the rejection, or null once written. */
+  async function change(
+    entry: NonNullable<ReturnType<typeof session.get>>,
+    edit: StructuralEdit,
+  ) {
+    const result = await applyStructuralEdit({
+      ctx: contextOf(),
+      entryFile: entry.discovered.entryFile,
+      exportName: entry.discovered.meta.export,
+      frame: entry.raw,
+      edit,
+    });
+    return result.ok
+      ? { ok: true as const, file: result.file }
+      : {
+          ok: false as const,
+          code: result.reason,
+          detail: result.detail,
+          ...(result.source
+            ? {
+                source: {
+                  file: relativePosix(root, result.source.file),
+                  line: result.source.line,
+                  column: result.source.column,
+                },
+              }
+            : {}),
+        };
+  }
+
+  async function handleChange(
+    req: IncomingMessage,
+    res: ServerResponse,
+  ): Promise<void> {
+    if (refusedReadOnly(res)) {
+      return;
+    }
+    const body = (await readJsonBody(req)) as {
+      frame?: string;
+      change?: StructuralEdit;
+    };
+    const entry = entryFor(res, body.frame);
+    if (!entry || !body.change) {
+      if (entry) {
+        sendJson(res, 400, { error: "missing change" });
+      }
+      return;
+    }
+    const result = await change(entry, body.change);
+    if (!result.ok) {
+      sendJson(res, 409, result);
+      return;
+    }
+    const revision = await wrote(entry.payload.slug, [result.file]);
+    sendJson(res, 200, { revision });
+  }
+
+  /** Puts a dropped image where a frame's field draws it from. */
+  async function handleAssetPut(
+    req: IncomingMessage,
+    res: ServerResponse,
+  ): Promise<void> {
+    if (refusedReadOnly(res)) {
+      return;
+    }
+    const body = (await readJsonBody(req)) as {
+      frame?: string;
+      path?: FramePath;
+      from?: string;
+      trim?: boolean;
+    };
+    const entry = entryFor(res, body.frame);
+    if (!entry) {
+      return;
+    }
+    if (!body.path || typeof body.from !== "string") {
+      sendJson(res, 400, { error: "path and from are required" });
+      return;
+    }
+    let plan: AssetPlan;
+    try {
+      plan = planAsset({
+        frame: entry.raw,
+        path: body.path,
+        from: body.from,
+        frameDir: entry.discovered.dir,
+        fileOf: (url) =>
+          devUrlToFile(url, session.frameServer.root, session.frameServer.base),
+      });
+    } catch (error) {
+      sendJson(res, 400, {
+        code: "unsupported",
+        detail: error instanceof Error ? error.message : String(error),
+      });
+      return;
+    }
+    if (!isUnderRoot(plan.file, root)) {
+      sendJson(res, 409, {
+        code: "outside-root",
+        detail: `${path.basename(plan.file)} is outside this repository.`,
+      });
+      return;
+    }
+
+    const existed = plan.kind === "replace";
+    await mkdir(path.dirname(plan.file), { recursive: true });
+    await copyFile(body.from, plan.file);
+    const written = [plan.file];
+    if (
+      body.trim === true &&
+      path.extname(plan.file).toLowerCase() === ".png"
+    ) {
+      await trimImages([plan.file]);
+    }
+    if (plan.kind === "barrel") {
+      const text = await readFile(plan.barrel, "utf8");
+      await writeFileAtomic(plan.barrel, withBarrelLine(text, plan.line));
+      session.index.invalidate(plan.barrel);
+      written.push(plan.barrel);
+    } else if (plan.kind === "import") {
+      const result = await change(entry, plan.edit);
+      if (!result.ok) {
+        if (!existed) {
+          await rm(plan.file, { force: true });
+        }
+        sendJson(res, 409, result);
+        return;
+      }
+      written.push(result.file);
+    }
+    const revision = await wrote(entry.payload.slug, written);
+    sendJson(res, 200, {
+      revision,
+      kind: plan.kind,
+      file: relativePosix(root, plan.file),
+    });
+  }
+
+  /** Adds a dropped font to a frame's `fonts`. */
+  async function handleFontAdd(
+    req: IncomingMessage,
+    res: ServerResponse,
+  ): Promise<void> {
+    if (refusedReadOnly(res)) {
+      return;
+    }
+    const body = (await readJsonBody(req)) as {
+      frame?: string;
+      from?: string;
+      family?: string;
+      weight?: "normal" | "bold";
+      style?: "normal" | "italic";
+      postScriptName?: string;
+    };
+    const entry = entryFor(res, body.frame);
+    if (!entry) {
+      return;
+    }
+    let plan: ReturnType<typeof planFont>;
+    try {
+      plan = planFont(entry.raw, entry.discovered.dir, body.from ?? "", {
+        family: body.family ?? "",
+        ...(body.weight ? { weight: body.weight } : {}),
+        ...(body.style ? { style: body.style } : {}),
+        ...(body.postScriptName ? { postScriptName: body.postScriptName } : {}),
+      });
+    } catch (error) {
+      sendJson(res, 400, {
+        code: "unsupported",
+        detail: error instanceof Error ? error.message : String(error),
+      });
+      return;
+    }
+    await mkdir(path.dirname(plan.file), { recursive: true });
+    await copyFile(body.from ?? "", plan.file);
+    const result = await change(entry, plan.edit);
+    if (!result.ok) {
+      await rm(plan.file, { force: true });
+      sendJson(res, 409, result);
+      return;
+    }
+    const revision = await wrote(entry.payload.slug, [plan.file, result.file]);
+    sendJson(res, 200, { revision, file: relativePosix(root, plan.file) });
+  }
+
+  /** A frame's `frame.meta.json`: GET reads it, POST changes what may change. */
+  async function handleMeta(
+    req: IncomingMessage,
+    res: ServerResponse,
+    url: URL,
+  ): Promise<void> {
+    if (req.method !== "POST") {
+      const entry = entryFor(res, url.searchParams.get("frame") ?? "");
+      if (entry) {
+        const text = await readFile(entry.discovered.metaFile, "utf8");
+        sendJson(res, 200, { meta: JSON.parse(text) as unknown });
+      }
+      return;
+    }
+    if (refusedReadOnly(res)) {
+      return;
+    }
+    const body = (await readJsonBody(req)) as {
+      frame?: string;
+      changes?: Record<string, unknown>;
+    };
+    const entry = entryFor(res, body.frame);
+    if (!entry) {
+      return;
+    }
+    const changes = body.changes ?? {};
+    // How the app and the build find the frame: changing these here would
+    // break every card made with it, so they stay as the author wrote them.
+    const fixed = Object.keys(changes).filter((key) => FIXED_META.has(key));
+    if (fixed.length > 0) {
+      sendJson(res, 409, {
+        code: "fixed",
+        detail: `${fixed.join(", ")} can't be changed here: Card Anvil finds the frame by them.`,
+      });
+      return;
+    }
+    const current = JSON.parse(
+      await readFile(entry.discovered.metaFile, "utf8"),
+    ) as Record<string, unknown>;
+    // A null takes the field out; anything else sets it. The file's own order
+    // is kept, and a new field goes at the end.
+    const next = Object.fromEntries(
+      Object.entries({ ...current, ...changes }).filter(
+        ([, value]) => value !== null,
+      ),
+    );
+    const parsed = FrameMetaSchema.safeParse(next);
+    if (!parsed.success) {
+      sendJson(res, 400, {
+        code: "invalid",
+        detail: parsed.error.issues
+          .map((issue) => `${issue.path.join(".") || "meta"}: ${issue.message}`)
+          .join("; "),
+      });
+      return;
+    }
+    await writeFileAtomic(
+      entry.discovered.metaFile,
+      `${JSON.stringify(next, null, 2)}\n`,
+    );
+    const revision = await wrote(entry.payload.slug, [
+      entry.discovered.metaFile,
+    ]);
+    sendJson(res, 200, { revision, meta: next });
+  }
+
   const watcher: SourceWatcher = startSourceWatcher({
     root,
     dirs: session.watchDirs(),
@@ -393,6 +701,23 @@ export async function openStudio(options: StudioOptions): Promise<Studio> {
           return true;
         case "/api/edit":
           await handleEdit(req, res);
+          return true;
+        case "/api/change":
+          await handleChange(req, res);
+          return true;
+        case "/api/assets/put":
+          await handleAssetPut(req, res);
+          return true;
+        case "/api/fonts/add":
+          await handleFontAdd(req, res);
+          return true;
+        case "/api/meta":
+          await handleMeta(req, res, url);
+          return true;
+        case "/api/schema":
+          // The input view: what an author writes, defaults optional.
+          schema ??= toJsonSchema("frame");
+          sendJson(res, 200, schema);
           return true;
         default:
           return false;
