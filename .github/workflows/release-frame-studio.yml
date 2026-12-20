@@ -95,6 +95,10 @@ jobs:
           # Signs the update bundles; the matching public key is in tauri.conf.json.
           TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.FRAME_STUDIO_UPDATER_KEY }}
           TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.FRAME_STUDIO_UPDATER_KEY_PASSWORD }}
+          # Where installed copies report errors, traces and logs (not a secret), and the token
+          # that uploads the build's source maps. Either unset, and the app is built without it.
+          VITE_SENTRY_DSN: ${{ vars.FRAME_STUDIO_SENTRY_DSN }}
+          SENTRY_AUTH_TOKEN: ${{ secrets.SENTRY_AUTH_TOKEN }}
         with:
           projectPath: apps/frame-studio
           tauriScript: pnpm tauri

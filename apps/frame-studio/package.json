@@ -20,6 +20,7 @@
     "@cardanvil/studio-ui": "workspace:*",
     "@chakra-ui/react": "catalog:",
     "@emotion/react": "catalog:",
+    "@sentry/react": "catalog:",
     "@tauri-apps/api": "catalog:",
     "@tauri-apps/plugin-dialog": "catalog:",
     "@tauri-apps/plugin-opener": "catalog:",
@@ -33,6 +34,7 @@
   },
   "devDependencies": {
     "@rolldown/plugin-babel": "catalog:",
+    "@sentry/vite-plugin": "catalog:",
     "@storybook/addon-a11y": "catalog:",
     "@storybook/addon-docs": "catalog:",
     "@storybook/addon-mcp": "catalog:",
