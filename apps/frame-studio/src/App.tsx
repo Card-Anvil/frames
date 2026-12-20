@@ -4,6 +4,7 @@ import { LuFolderClosed } from "react-icons/lu";
 import { AppHeader } from "#/components/AppHeader";
 import { ChangesDrawer } from "#/components/changes/ChangesDrawer";
 import { ReleaseDialog } from "#/components/release/ReleaseDialog";
+import { UpdatesDrawer } from "#/components/updates/UpdatesDrawer";
 import { InstallScreen } from "#/components/InstallScreen";
 import { NewFrameDialog } from "#/components/NewFrameDialog";
 import { PublishButton } from "#/components/PublishButton";
@@ -41,6 +42,11 @@ export function App() {
             <PublishButton key={root} root={root} />
             <ChangesDrawer key={`changes-${root}`} root={root} />
             <ReleaseDialog key={`release-${root}`} root={root} />
+            <UpdatesDrawer
+              key={`updates-${root}`}
+              root={root}
+              previewDir={repo.state.previewDir}
+            />
           </>
         )}
         {root !== null && (

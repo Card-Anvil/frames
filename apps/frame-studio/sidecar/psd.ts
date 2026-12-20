@@ -3,12 +3,13 @@
  * repository's own frame-kit and the Node the app carries, behind the window's PSD form.
  */
 import { spawn } from "node:child_process";
-import { readFileSync } from "node:fs";
 import { readFile, readdir, writeFile } from "node:fs/promises";
-import { createRequire } from "node:module";
 import path from "node:path";
 
 import type { PsdRecipeInfo, PsdStep } from "../src/sidecarProtocol.ts";
+import { frameKitCli } from "./frameKitCli.ts";
+
+export { frameKitCli };
 
 /** Where a frame's recipe goes, by the psd-import skill's convention. */
 export const RECIPE_FILE = "psd-recipe.json";
@@ -76,20 +77,6 @@ export async function createRecipe(
     },
   );
   return path.relative(root, file).split(path.sep).join("/");
-}
-
-/** The repository's own frame-kit command-line script. */
-export function frameKitCli(root: string): string {
-  const require = createRequire(path.join(root, "package.json"));
-  const manifest = require.resolve("@cardanvil/frame-kit/package.json");
-  const { bin } = JSON.parse(readFileSync(manifest, "utf8")) as {
-    bin?: string | Record<string, string>;
-  };
-  const script = typeof bin === "string" ? bin : bin?.["frame-kit"];
-  if (script === undefined) {
-    throw new Error("This repository's frame-kit has no command-line script.");
-  }
-  return path.join(path.dirname(manifest), script);
 }
 
 /** The arguments for one step of the PSD flow. */

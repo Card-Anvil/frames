@@ -219,3 +219,54 @@ pub async fn git_push(dir: String, sidecar: State<'_, Arc<Sidecar>>) -> Result<(
     })
     .await
 }
+
+/// The branch the repository is on, for coming back to it.
+fn current_branch(dir: &Path, bin_dir: &str) -> Result<String, String> {
+    let output = run_git(dir, bin_dir, &["rev-parse", "--abbrev-ref", "HEAD"], &[])?;
+    Ok(String::from_utf8_lossy(&output.stdout).trim().to_owned())
+}
+
+/// Starts a branch `name` from where the repository is, and switches to it; resolves to the
+/// branch it was on. Refuses with changes not yet committed, so an undo has nothing of the
+/// user's to lose.
+#[tauri::command]
+pub async fn git_start_branch(dir: String, name: String, sidecar: State<'_, Arc<Sidecar>>) -> Result<String, String> {
+    let bin_dir = bin_dir(&sidecar).await?;
+    blocking(move || {
+        let dir = Path::new(&dir);
+        let status = run_git(dir, &bin_dir, &["status", "--porcelain"], &[])?;
+        if !status.stdout.is_empty() {
+            return Err("Commit or set aside your changes first: an update starts from a clean copy.".into());
+        }
+        let from = current_branch(dir, &bin_dir)?;
+        run_git(dir, &bin_dir, &["switch", "--create", &name], &[])?;
+        Ok(from)
+    })
+    .await
+}
+
+/// Undoes an update made on `branch`: throws away everything it changed, goes back to `to`, and
+/// deletes the branch. Only for a branch `git_start_branch` made from a clean copy.
+#[tauri::command]
+pub async fn git_abandon_branch(
+    dir: String,
+    branch: String,
+    to: String,
+    sidecar: State<'_, Arc<Sidecar>>,
+) -> Result<(), String> {
+    let bin_dir = bin_dir(&sidecar).await?;
+    blocking(move || {
+        let dir = Path::new(&dir);
+        if current_branch(dir, &bin_dir)? != branch {
+            return Err(format!(
+                "The repository isn't on {branch} any more, so there's nothing to undo here."
+            ));
+        }
+        run_git(dir, &bin_dir, &["reset", "--hard", "--quiet"], &[])?;
+        // Untracked files the update wrote; ignored ones, such as node_modules, stay.
+        run_git(dir, &bin_dir, &["clean", "-d", "--force", "--quiet"], &[])?;
+        run_git(dir, &bin_dir, &["switch", &to], &[])?;
+        run_git(dir, &bin_dir, &["branch", "-D", &branch], &[]).map(|_| ())
+    })
+    .await
+}

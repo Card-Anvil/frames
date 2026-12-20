@@ -166,6 +166,13 @@ Rules for the app:
   bump `src/lib/bump.ts` suggests from the latest release's `frame-index.json`: a frame or
   layout gone is major, a new one minor, anything else a patch. Once a release carries its index,
   it opens the gallery's "List my frames" form, filled in.
+- **Updates are the Updates drawer's** (`src/components/updates`). The sidecar
+  (`sidecar/updates.ts`) asks npm for frame-kit's newest version, compares the workflows' action
+  pins with the app's template, and reads the scaffold's migrations; Rust lists Dependabot's pull
+  requests. Update everything runs them all on a branch, checks every frame, draws each layout
+  before and after (`src/editor/lib/renderLayout.ts`), and is then kept as a pull request or
+  undone. The app edits repository frame-kits in `SUPPORTED_FRAME_KIT`: from a fixed oldest up to
+  the next breaking release after the one it is built with.
 - **`docs/screenshots/frame-studio` follows the UI.** `pnpm --filter frame-studio screenshots`
   photographs every story tagged `screenshot`, in light and dark; the `screenshots-frame-studio`
   skill says when and how.
@@ -289,6 +296,10 @@ writing one bundle race. Anything the build itself produces is ignored, so a reb
 retrigger itself.
 
 ## Releasing frame-kit
+
+**A release that breaks a frame ships a codemod**: add it to `CODEMODS` in
+`packages/frame-kit/src/cli/migrate.ts`, with a test, so `frame-kit migrate` and Frame Studio's
+Update everything rewrite the frames instead of leaving their authors a changelog.
 
 Two steps, because `trunk` is protected and locked and a release does not get to talk its way
 around that.
