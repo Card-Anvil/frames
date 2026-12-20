@@ -15,6 +15,12 @@ export const api = {
   chooseFolder: (title: string) => open({ directory: true, title }),
   /** Opens a web page in the user's browser, not the app's window. */
   openInBrowser: (url: string) => openUrl(url),
+  /**
+   * Asks Card Anvil to load frames from `folder`: its `cardanvil://link-frames` link, which it
+   * confirms with the user. The capability allows only that scheme besides the web's.
+   */
+  linkInCardAnvil: (folder: string) =>
+    openUrl(`cardanvil://link-frames?folder=${encodeURIComponent(folder)}`),
   /** Puts `text` on the clipboard. */
   copyText: (text: string) => navigator.clipboard.writeText(text),
 };

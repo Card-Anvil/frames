@@ -48,6 +48,7 @@ const preview: Preview = {
     });
     mocked(api.chooseFolder).mockResolvedValue(null);
     mocked(api.copyText).mockResolvedValue();
+    mocked(api.linkInCardAnvil).mockResolvedValue();
     // The sidecar with no repository open; a story opens one with `mocked(sidecar.repo)`.
     mocked(sidecar.repo).mockResolvedValue(NO_REPO);
     mocked(sidecar.openRepo).mockImplementation(async (root) => ({

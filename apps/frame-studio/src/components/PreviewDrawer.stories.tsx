@@ -48,6 +48,21 @@ export const Built: Story = {
   },
 };
 
+/** Card Anvil's link carries the folder; Card Anvil confirms before linking it. */
+export const OpensCardAnvil: Story = {
+  play: async ({ canvas, userEvent }) => {
+    await userEvent.click(
+      canvas.getByRole("button", { name: "Preview in Card Anvil" }),
+    );
+    const open = await screen.findByRole("button", {
+      name: "Open in Card Anvil",
+    });
+    await waitFor(() => expect(open).toBeVisible());
+    await userEvent.click(open);
+    await expect(api.linkInCardAnvil).toHaveBeenCalledWith(DIR);
+  },
+};
+
 /** Building for the first time. */
 export const Building: Story = {
   args: {
