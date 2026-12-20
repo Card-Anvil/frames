@@ -50,7 +50,10 @@ export interface AssetPlanOptions {
 const IDENTIFIER = /^[A-Za-z_$][\w$]*$/;
 
 /** `file`, or the first `name-2.ext`, `name-3.ext`… not already there. */
-export function freeFile(file: string, exists = existsSync): string {
+export function freeFile(
+  file: string,
+  exists: (file: string) => boolean = existsSync,
+): string {
   const ext = path.extname(file);
   const stem = file.slice(0, -ext.length || undefined);
   let candidate = file;
