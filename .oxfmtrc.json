@@ -1,0 +1,21 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "printWidth": 80,
+  "sortPackageJson": false,
+  "ignorePatterns": [
+    "*.png",
+    "*.jpg",
+    "*.jpeg",
+    "dist",
+    "pnpm-lock.yaml",
+    "*.ttf",
+    "*.otf",
+    "*.woff2",
+    "packages/frame-kit/extendscript/",
+    ".agents/skills/",
+    ".claude/skills/",
+    ".cursor/mcp.json",
+    ".vscode/mcp.json",
+    ".codex/"
+  ]
+}

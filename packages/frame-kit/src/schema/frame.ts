@@ -181,7 +181,7 @@ type TextBoxSchemaShape = typeof textBoxSchema;
  * layout, and spelled out in full at each of them the declaration output
  * outgrows what TypeScript will write (TS7056); named, it is written once.
  */
-// eslint-disable-next-line @typescript-eslint/no-empty-object-type -- a name for the type, nothing more
+// oxlint-disable-next-line @typescript-eslint/no-empty-object-type -- a name for the type, nothing more
 export interface TextBoxSchemaType extends TextBoxSchemaShape {}
 
 export const TextBoxSchema: TextBoxSchemaType = textBoxSchema;

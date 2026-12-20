@@ -129,6 +129,7 @@ export const SagaAssetConfigSchema = z.object({
    * their banner. Still accepted so a frame that declares these loads, but
    * never drawn.
    */
+  // oxlint-disable-next-line typescript/no-deprecated -- this declares it; nothing reads it
   bannerReadAheadMasks: BannerMasksSchema.optional(),
 });
 export type SagaAssetConfig = z.infer<typeof SagaAssetConfigSchema>;
