@@ -148,15 +148,15 @@
       ]
     },
     "source:.github/workflows/release-frame-kit.yml": {
-      "fingerprint": "224cb4008682ee4da9b7aa80c8262dc02023421fb886189c47b8a034f9a651be",
+      "fingerprint": "b3b05c00d0bb28bf7bf38110f2ffd454d13fdcbdba5a30b38f913236fd6e2a0a",
       "snapshot": {
-        ".github/workflows/release-frame-kit.yml": "b52c01d32af9c9258ba57d1ffad0f00d0dda429d96a2328f47f37759dbbcac96"
+        ".github/workflows/release-frame-kit.yml": null
       },
-      "head": "8b0af49b3d4c482b769ce2151594309f5a5df3c5",
+      "head": "5ccf63367770e995bc3f0838406ff2d5080cc82b",
       "outcome": "no-change",
-      "reason": "Tooling switch from eslint/prettier to oxlint/oxfmt: recipe.md is re-wrapped only, and the other files are lint config and comments. The skill's guidance is unchanged.",
+      "reason": "The frame-kit release workflow renamed and extended to release Frame Studio too; the version, checks, skill stamping and publishing steps for frame-kit are unchanged, and no skill guidance describes them.",
       "evidence": [
-        "Changed: .github/workflows/release-frame-kit.yml at 8b0af49b3d4c482b769ce2151594309f5a5df3c5"
+        "Changed: .github/workflows/release-frame-kit.yml at 5ccf63367770e995bc3f0838406ff2d5080cc82b"
       ]
     },
     "source:packages/frame-kit/src/layout/boxOverrides.test.ts": {
@@ -918,15 +918,15 @@
       ]
     },
     "source:.agents/skills/release-frame-studio/SKILL.md": {
-      "fingerprint": "c54a95085b51903c50fc6156f4a5ca3dc2d4f40e4088ccc2e094c4512945c69b",
+      "fingerprint": "2f3a98c1075fbbf27994560573fa821a0b9144c34fad40a2b45a2b5b78575f9c",
       "snapshot": {
-        ".agents/skills/release-frame-studio/SKILL.md": "627521894c05663058806ac0c9b021009ab0af95866757142f992c9e49f916b4"
+        ".agents/skills/release-frame-studio/SKILL.md": "233242d359e3f6b5dac190c0b9497fc1e6523122729d0de90c0b6c4572bcf0b5"
       },
-      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "head": "5ccf63367770e995bc3f0838406ff2d5080cc82b",
       "outcome": "no-change",
-      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "reason": "The frame-kit release workflow renamed and extended to release Frame Studio too; the version, checks, skill stamping and publishing steps for frame-kit are unchanged, and no skill guidance describes them.",
       "evidence": [
-        "Changed: .agents/skills/release-frame-studio/SKILL.md at b1bf0b29b959ce03e51111b752594979154378f1"
+        "Changed: .agents/skills/release-frame-studio/SKILL.md at 5ccf63367770e995bc3f0838406ff2d5080cc82b"
       ]
     },
     "source:.agents/skills/screenshots-frame-studio/SKILL.md": {
@@ -1002,15 +1002,15 @@
       ]
     },
     "source:.github/workflows/release-frame-studio.yml": {
-      "fingerprint": "8be07c63c58a5fc65ef55f759ddea152e24acf0a9b451dd9d6c3494c3777543c",
+      "fingerprint": "23d74ac2acd6633e8fcca9b7cfd45a2230137f31808d2bda7b7545aee388b5be",
       "snapshot": {
-        ".github/workflows/release-frame-studio.yml": "c3ee3d3a42344e8a0cbeb837f0c6fdc7a61565e6f3e98b0b45f1ffb57e234e1d"
+        ".github/workflows/release-frame-studio.yml": "a092bbb7058e1bb4ac6bf6dbe9ea463d4f558f4783def286e59d07982bb19bf4"
       },
-      "head": "41753b5243275373bc18b21e3f2cf989884bcede",
+      "head": "5ccf63367770e995bc3f0838406ff2d5080cc82b",
       "outcome": "no-change",
-      "reason": "Frame Studio's GitHub sign-in moving to a GitHub App, in the app's Rust and window only; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "The frame-kit release workflow renamed and extended to release Frame Studio too; the version, checks, skill stamping and publishing steps for frame-kit are unchanged, and no skill guidance describes them.",
       "evidence": [
-        "Changed: .github/workflows/release-frame-studio.yml at 41753b5243275373bc18b21e3f2cf989884bcede"
+        "Changed: .github/workflows/release-frame-studio.yml at 5ccf63367770e995bc3f0838406ff2d5080cc82b"
       ]
     },
     "source:.github/workflows/updater-frame-studio.yml": {
@@ -2406,15 +2406,15 @@
       ]
     },
     "source:.github/workflows/publish-frame-kit.yml": {
-      "fingerprint": "d6bce749123be891771bdfb3082be4a10328e10b734084ac394975f8fe42fe63",
+      "fingerprint": "7bf8260089a407dbc8eb99884d40a124f61b5a440732cc5719ada1d6e31a757f",
       "snapshot": {
-        ".github/workflows/publish-frame-kit.yml": "4d0025edda6e6ffdecc9a71a8b98044da4ffdc074f5dda16780afa6488a95909"
+        ".github/workflows/publish-frame-kit.yml": "68bb2323b9854ba5e2b2056d51692506b9b9e26aef30e2bf290ea271d2506e65"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "5ccf63367770e995bc3f0838406ff2d5080cc82b",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "The frame-kit release workflow renamed and extended to release Frame Studio too; the version, checks, skill stamping and publishing steps for frame-kit are unchanged, and no skill guidance describes them.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: .github/workflows/publish-frame-kit.yml at 5ccf63367770e995bc3f0838406ff2d5080cc82b"
       ]
     },
     "source:apps/frame-studio/sidecar/main.ts": {
@@ -5667,6 +5667,18 @@
       "reason": "Frame Studio's GitHub sign-in moving to a GitHub App, in the app's Rust and window only; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
       "evidence": [
         "Changed: apps/frame-studio/src/components/RepoAccessNotice.tsx at 41753b5243275373bc18b21e3f2cf989884bcede"
+      ]
+    },
+    "source:.github/workflows/release-kit-and-studio.yml": {
+      "fingerprint": "19648a6caf7279ca3d50766e342310aa686bc5e8a070a2a62020693a817a8972",
+      "snapshot": {
+        ".github/workflows/release-kit-and-studio.yml": "5ad9b99992468f710eeb4d8062e5bc2609b26c82122bd18276b27442ac142fa4"
+      },
+      "head": "5ccf63367770e995bc3f0838406ff2d5080cc82b",
+      "outcome": "no-change",
+      "reason": "The frame-kit release workflow renamed and extended to release Frame Studio too; the version, checks, skill stamping and publishing steps for frame-kit are unchanged, and no skill guidance describes them.",
+      "evidence": [
+        "Changed: .github/workflows/release-kit-and-studio.yml at 5ccf63367770e995bc3f0838406ff2d5080cc82b"
       ]
     }
   }
