@@ -98,7 +98,7 @@ A full-canvas copy. **Fails** if any pixel inside `artWindow` has alpha > 0.
 - Every member of a `group`, crops and crowns together, is cut to the union of
   their bounds. One placement then serves every colour.
 - Each group's box is written to `report.placements` as `{ x, y, width,
-height }` on the canvas. That position is what a frame field asks for, such
+  height }` on the canvas. That position is what a frame field asks for, such
   as a p/t plate's placement.
 - **Fails** on an empty crop or a crown that adds nothing.
 

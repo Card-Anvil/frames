@@ -160,7 +160,7 @@ jobs:
       #
       # Restamping changes SKILL.md, which is itself a change to review, so the
       # outcome is recorded here and committed with the bump; otherwise
-      # check-skills would fail the release pull request. Prettier runs because
+      # check-skills would fail the release pull request. oxfmt runs because
       # --set-version rewrites the frontmatter in its own YAML style, and the
       # review rewrites .intent/review-state.json in its own JSON style, which
       # ci's format check refuses.
@@ -170,10 +170,10 @@ jobs:
         run: |
           set -euo pipefail
           pnpm exec intent maintainer validate packages/frame-kit/skills --set-version "$VERSION"
-          pnpm exec prettier --write packages/frame-kit/skills
+          pnpm exec oxfmt packages/frame-kit/skills
           pnpm exec intent maintainer review --base HEAD \
             --unchanged "Release $VERSION: library_version stamped. The guidance was reviewed on each pull request that changed its sources."
-          pnpm exec prettier --write .intent/review-state.json
+          pnpm exec oxfmt .intent/review-state.json
           pnpm exec intent maintainer check --base HEAD
 
       - name: Open the release pull request

@@ -12,10 +12,10 @@
   "scripts": {
     "build": "pnpm --filter @cardanvil/frame-kit build",
     "typecheck": "tsc -b && pnpm --filter @cardanvil/frame-studio typecheck",
-    "lint": "eslint .",
-    "lint:fix": "eslint --fix .",
-    "format": "prettier --write .",
-    "format:ci": "prettier --check .",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
+    "format": "oxfmt",
+    "format:ci": "oxfmt --check",
     "test": "vitest run",
     "sync:agents": "node scripts/sync-agent-config.mjs",
     "sync:agents:check": "node scripts/sync-agent-config.mjs --check",
@@ -25,27 +25,13 @@
     "studio": "pnpm --filter @cardanvil/frame-kit build && node packages/frame-kit/dist/cli/main.js studio",
     "studio:dev": "pnpm --filter @cardanvil/frame-kit build:lib && node packages/frame-kit/dist/cli/main.js studio --dev"
   },
-  "prettier": {
-    "plugins": [
-      "@trivago/prettier-plugin-sort-imports"
-    ],
-    "importOrder": [
-      "^@cardanvil/(.*)$",
-      "^[./]"
-    ],
-    "importOrderSeparation": true
-  },
   "devDependencies": {
-    "@eslint/js": "^10.0.1",
     "@tanstack/intent": "0.5.7",
-    "@trivago/prettier-plugin-sort-imports": "^6.0.2",
     "@types/node": "^24.13.2",
-    "eslint": "^10.4.1",
-    "eslint-config-prettier": "^10.1.8",
-    "globals": "^17.6.0",
-    "prettier": "^3.8.4",
+    "oxfmt": "^0.83.0",
+    "oxlint": "1.98.0",
+    "oxlint-tsgolint": "7.1.2000",
     "typescript": "~6.0.3",
-    "typescript-eslint": "^8.61.0",
     "vite": "^8.3.4",
     "vitest": "^4.1.10",
     "zod": "^4.4.3"

@@ -87,7 +87,7 @@ export function literalDenotes(text: string, value: unknown): boolean {
  *
  * Numbers are written plainly — every real frame uses integers, and a drag
  * produces fractions nobody wants in source. Strings reuse the quote
- * character already there so the file still satisfies Prettier.
+ * character already there so the file still satisfies the formatter.
  */
 export function renderLiteral(value: EditableValue, previous: string): string {
   if (typeof value === "number") {

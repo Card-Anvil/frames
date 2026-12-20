@@ -82,7 +82,7 @@ this repo, and the conventions are the app's:
   of the two colour modes — both of which the studio ships.
 - **Components come from the CLI.** `npx @chakra-ui/cli snippet add <name>`
   writes into `src/components/ui/`. Those files are generated: do not hand-edit
-  them, and do not hold them to this repo's lint style — `eslint.config.js`
+  them, and do not hold them to this repo's lint style — `.oxlintrc.json`
   exempts them for exactly that reason. The CLI installs their dependencies
   into a nested `node_modules` under `src/`; move those to the package's own
   `devDependencies` and delete the nested copy, because a `package.json` inside
