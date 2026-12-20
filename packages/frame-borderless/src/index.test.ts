@@ -6,6 +6,7 @@ import {
   type LayoutConfig,
   onBorderTextOverrides,
 } from "@cardanvil/frame-kit";
+import { resolveBoxOverrides } from "@cardanvil/frame-kit/layout";
 
 import frameMeta from "../frame.meta.json";
 import * as exported from "./index";
@@ -76,6 +77,36 @@ describe("Borderless frame", () => {
         if (masks) {
           expect(masks.noBorder, `${name}.${key}`).toBeDefined();
         }
+      }
+    }
+  });
+
+  // The white token title banner is light and every other one dark, so the
+  // token title is black on a white token alone.
+  it("sets every token title black on a white token only", () => {
+    const { layouts, alternateLayouts } = borderlessFrame.config;
+    const tokens = {
+      token: layouts.token,
+      "short.token": alternateLayouts.short.token,
+      "textless.token": alternateLayouts.textless.token,
+    };
+    for (const [name, config] of Object.entries(tokens)) {
+      for (const [set, boxes] of Object.entries({
+        boxes: config.boxes,
+        creatureBoxes: config.creatureBoxes,
+      })) {
+        if (!boxes) {
+          continue;
+        }
+        const color = (frameColor: "w" | "u" | "c") =>
+          resolveBoxOverrides(boxes, {
+            border: "default",
+            settings: {},
+            frameColor,
+          }).title.color;
+        expect(color("w"), `${name}.${set}`).toBe("black");
+        expect(color("u"), `${name}.${set}`).toBe("white");
+        expect(color("c"), `${name}.${set}`).toBe("white");
       }
     }
   });

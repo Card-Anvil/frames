@@ -176,13 +176,22 @@ export const borderlessShortLayoutConfig: LayoutConfig = {
 // Token layout: spreads from the normal layout but centers the title and
 // uses Beleren Small Caps. Tokens have no mana cost, so the title can sit
 // centered rather than left-aligned. The width/x are inherited from the
-// normal title box (which matches the token width).
+// normal title box (which matches the token width). The white token title
+// banner is light, so the title is set in black there.
+//
+// Size and height are measured off printed borderless tokens (SLD Ooze 2819,
+// Wurm 2925, Treasure 2931, Food 918; WMOM Zombie): their names are ~7.5%
+// wider than at the normal title's 120, and their capitals centered at
+// y ≈ 457 on the sheet, a little above the banner's middle.
 export const borderlessTokenBoxes: CardBoxes = {
   ...borderlessNormalBoxes,
   title: {
     ...borderlessNormalBoxes.title,
+    y: 373,
+    fontSize: 129,
     textAlign: "center",
     fontFamily: "Beleren Small Caps",
+    overrides: [{ when: { frameColor: "w" }, style: { color: "black" } }],
   },
 };
 
