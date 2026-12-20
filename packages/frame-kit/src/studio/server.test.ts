@@ -221,9 +221,12 @@ describe("the studio's write routes", { timeout: 60_000 }, () => {
     const res = await fetch(`${base}/api/schema`);
     const schema = (await res.json()) as {
       properties: Record<string, unknown>;
+      $defs: Record<string, unknown>;
     };
     expect(Object.keys(schema.properties)).toEqual(
       expect.arrayContaining(["name", "fonts", "config"]),
     );
+    // Shared parts by reference: the layouts' config is one definition.
+    expect(Object.keys(schema.$defs).length).toBeGreaterThan(10);
   });
 });

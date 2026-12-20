@@ -3,6 +3,8 @@ import { copyFile, mkdir, readFile, rm, stat, utimes } from "node:fs/promises";
 import type { IncomingMessage, ServerResponse } from "node:http";
 import path from "node:path";
 
+import { z } from "zod";
+
 import { writeFileAtomic } from "../cli/atomic.js";
 import { devUrlToFile } from "../cli/devUrl.js";
 import { relativePosix } from "../cli/discover.js";
@@ -21,9 +23,9 @@ import {
   planFont,
   withBarrelLine,
 } from "./assets.js";
-import { toJsonSchema } from "../cli/schema.js";
 import { trimImages } from "../cli/trim.js";
 import type { FramePath } from "../manifest/walk.js";
+import { FrameSchema } from "../schema/frame.js";
 import { FrameMetaSchema } from "../schema/frameMeta.js";
 import { startSession } from "./session.js";
 
@@ -719,8 +721,13 @@ export async function openStudio(options: StudioOptions): Promise<Studio> {
           await handleMeta(req, res, url);
           return true;
         case "/api/schema":
-          // The input view: what an author writes, defaults optional.
-          schema ??= toJsonSchema("frame");
+          // The input view: what an author writes, defaults optional. Shared
+          // parts are referenced once, not repeated: inlined, the schema
+          // is megabytes, since every layout's config repeats in full.
+          schema ??= z.toJSONSchema(FrameSchema, {
+            io: "input",
+            reused: "ref",
+          });
           sendJson(res, 200, schema);
           return true;
         default:
