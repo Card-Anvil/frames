@@ -10,7 +10,7 @@ import {
 } from "@chakra-ui/react";
 import { Field } from "@cardanvil/studio-ui/field";
 import { showError, showSuccess } from "@cardanvil/studio-ui/notify";
-import { LuCopy, LuMonitorUp } from "react-icons/lu";
+import { LuCopy, LuExternalLink, LuMonitorUp } from "react-icons/lu";
 
 import { api } from "#/api";
 import {
@@ -98,6 +98,14 @@ function BuildSummary({ status }: { status: PreviewStatus | null }) {
  * build last did. The folder is the same for every repository, so it is linked once per computer.
  */
 export function PreviewDrawer({ previewDir, status }: PreviewDrawerProps) {
+  const link = async () => {
+    try {
+      await api.linkInCardAnvil(previewDir);
+    } catch (error) {
+      showError("Couldn't open Card Anvil", error);
+    }
+  };
+
   const copy = async () => {
     try {
       await api.copyText(previewDir);
@@ -126,7 +134,15 @@ export function PreviewDrawer({ previewDir, status }: PreviewDrawerProps) {
               <Text>
                 Frame Studio builds the open repository's frames into one
                 folder, the same one for every repository. Link Card Anvil's
-                desktop app to it once:
+                desktop app to it once.
+              </Text>
+              <Button alignSelf="start" onClick={() => void link()}>
+                <LuExternalLink />
+                Open in Card Anvil
+              </Button>
+              <Text fontSize="sm" color="fg.muted">
+                Card Anvil asks before it links the folder. If yours is too old
+                to answer, link it by hand:
               </Text>
               <List.Root as="ol" ps="5" gap="1">
                 <List.Item>
