@@ -16,7 +16,7 @@ import { boxesIn, isTurnedWithSet, rotationOf } from "../lib/frameModel.js";
 import { boxColor } from "../lib/hues.js";
 import { CARD_INSET, type Guide, snapBounds } from "../lib/snapping.js";
 import { buildCollectorPreview } from "../text/collector.js";
-import { loadFonts } from "../text/fonts.js";
+import { type FrameFace, loadFonts, loadFrameFonts } from "../text/fonts.js";
 import { buildPreviewText, isPreviewable } from "../text/singleLine.js";
 
 export interface CanvasPanelProps {
@@ -129,6 +129,12 @@ export function CanvasPanel(props: CanvasPanelProps): React.JSX.Element {
    * an edit writes numbers in the set's own space. The frame art never turns.
    */
   const rotation = rotationOf(payload, boxSlot);
+  // The frame's own fonts, by value: the payload is a new object on every reload, and the text
+  // shouldn't redraw unless the fonts did change.
+  const fontsKey = JSON.stringify(
+    (payload.frame as { fonts?: readonly FrameFace[] }).fonts ?? [],
+  );
+  const slug = payload.slug;
 
   /** Stage scale at which the whole sheet fits; the zoom baseline. */
   const fitScaleRef = useRef(1);
@@ -488,7 +494,10 @@ export function CanvasPanel(props: CanvasPanelProps): React.JSX.Element {
     }
     let cancelled = false;
 
-    void loadFonts().then(() => {
+    void Promise.all([
+      loadFonts(),
+      loadFrameFonts(slug, JSON.parse(fontsKey) as FrameFace[]),
+    ]).then(() => {
       if (cancelled) {
         return;
       }
@@ -563,6 +572,8 @@ export function CanvasPanel(props: CanvasPanelProps): React.JSX.Element {
   }, [
     previewBoxes,
     sampleText,
+    slug,
+    fontsKey,
     ptIsVehicle,
     hidden,
     onOverflow,
