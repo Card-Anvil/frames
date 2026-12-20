@@ -159,3 +159,54 @@ export interface PsdRunResult {
   /** What frame-kit printed. */
   readonly output: string;
 }
+
+/** The repository's frame-kit, and the newest. */
+export interface FrameKitStatus {
+  /** Null when nothing is installed yet. */
+  readonly installed: string | null;
+  /** The newest on npm; null offline. */
+  readonly latest: string | null;
+  /** Its `frame-kit-v*` release, with what changed. */
+  readonly notesUrl: string | null;
+  /**
+   * Whether this app edits the installed frame-kit: `repo-behind` asks for a repository update,
+   * `app-behind` for an app update.
+   */
+  readonly support: "ok" | "repo-behind" | "app-behind";
+  /** Whether this app edits the newest, so the repository can move to it. */
+  readonly latestSupported: boolean;
+}
+
+/** A GitHub Action a workflow pins older than the app's template does. */
+export interface ActionPin {
+  /** The workflow, relative to the repository. */
+  readonly file: string;
+  /** `owner/name`, such as `actions/checkout`. */
+  readonly action: string;
+  readonly from: string;
+  readonly to: string;
+}
+
+/** Everything the Updates panel lists for the open repository, but its pull requests. */
+export interface UpdatesStatus {
+  readonly frameKit: FrameKitStatus;
+  readonly scaffold: ScaffoldStatus;
+  readonly actions: readonly ActionPin[];
+}
+
+/** A frame-kit update: the version it moved from and to, and what its codemods changed. */
+export interface MigrateRun {
+  readonly from: string | null;
+  readonly to: string;
+  readonly ran: readonly {
+    readonly version: string;
+    readonly summary: string;
+  }[];
+  readonly changed: readonly string[];
+}
+
+/** `frame-kit validate`'s verdict and what it printed. */
+export interface ValidateRun {
+  readonly ok: boolean;
+  readonly output: string;
+}

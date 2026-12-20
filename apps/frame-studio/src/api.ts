@@ -15,6 +15,7 @@ import type { GitHubStatus } from "#/bindings/GitHubStatus";
 import type { GitStatus } from "#/bindings/GitStatus";
 import type { NewGitHubRepo } from "#/bindings/NewGitHubRepo";
 import type { PublishedRepo } from "#/bindings/PublishedRepo";
+import type { PullRequest } from "#/bindings/PullRequest";
 import type { ReleaseStatus } from "#/bindings/ReleaseStatus";
 import type { RepoChanges } from "#/bindings/RepoChanges";
 import type { SidecarInfo } from "#/bindings/SidecarInfo";
@@ -126,6 +127,21 @@ export const api = {
   /** The gallery's "List my frames" form, filled in for the repository. */
   galleryListingUrl: (dir: string) =>
     invoke<string>("gallery_listing_url", { dir }),
+  /**
+   * Starts branch `name` and switches to it; resolves to the branch it was on. Refuses with
+   * changes not yet committed.
+   */
+  gitStartBranch: (dir: string, name: string) =>
+    invoke<string>("git_start_branch", { dir, name }),
+  /** Throws away an update made on `branch`, goes back to `to`, and deletes the branch. */
+  gitAbandonBranch: (dir: string, branch: string, to: string) =>
+    invoke<undefined>("git_abandon_branch", { dir, branch, to }),
+  /** Dependabot's open pull requests on the repository. */
+  dependabotPulls: (dir: string) =>
+    invoke<PullRequest[]>("github_dependabot_pulls", { dir }),
+  /** Opens a pull request from `branch` into the default branch; resolves to its page. */
+  openPull: (dir: string, branch: string, title: string, body: string) =>
+    invoke<string>("github_open_pull", { dir, branch, title, body }),
   /** Puts `text` on the clipboard. */
   copyText: (text: string) => navigator.clipboard.writeText(text),
 };

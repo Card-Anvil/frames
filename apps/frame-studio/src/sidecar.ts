@@ -12,6 +12,9 @@ import type {
   PsdRecipeInfo,
   PsdRunRequest,
   PsdRunResult,
+  MigrateRun,
+  UpdatesStatus,
+  ValidateRun,
   RepoState,
   ScaffoldStatus,
   SidecarEvent,
@@ -132,6 +135,18 @@ export const sidecar = {
   /** Runs one step of building a frame's art from a PSD, and resolves when it ends. */
   runPsd: (request: PsdRunRequest) =>
     json<PsdRunResult>(post("/api/psd", request)),
+  /** What the open repository could update: frame-kit, its setup and its workflows' actions. */
+  updates: () => json<UpdatesStatus>(sidecarFetch("/api/updates")),
+  /** Raises the repository's frame-kit to `version`, and runs the codemods it brings. */
+  updateFrameKit: (version: string) =>
+    json<MigrateRun>(post("/api/updates/frame-kit", { version })),
+  /** Moves the workflows' actions to the versions the app's template pins. */
+  updateActions: () =>
+    json<{ changed: string[] }>(post("/api/updates/actions", {})),
+  /** `frame-kit validate` with the repository's own frame-kit. */
+  validate: () => json<ValidateRun>(post("/api/validate", {})),
+  /** Installs the open repository's dependencies again, then reopens it: after an undone update. */
+  reinstall: () => json<RepoState>(post("/api/repo/reinstall", {})),
   /** Installs the chosen repository's dependencies again, after an install that failed. */
   retryInstall: () => json<RepoState>(post("/api/repo/install", {})),
   /** Closes the open repository and empties the preview folder. */

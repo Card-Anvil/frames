@@ -80,6 +80,56 @@ pub struct ReleaseStatus {
     pub has_workflow: bool,
 }
 
+/// An open pull request, as the Updates panel lists it.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, TS)]
+#[serde(rename_all = "camelCase")]
+#[ts(export)]
+pub struct PullRequest {
+    pub number: u32,
+    pub title: String,
+    pub html_url: String,
+    pub author: String,
+}
+
+/// A pull request as GitHub writes it.
+#[derive(Debug, Clone, Deserialize)]
+pub struct GitHubPull {
+    pub number: u32,
+    pub title: String,
+    pub html_url: String,
+    pub user: GitHubLogin,
+}
+
+#[derive(Debug, Clone, Deserialize)]
+pub struct GitHubLogin {
+    pub login: String,
+}
+
+impl From<GitHubPull> for PullRequest {
+    fn from(pull: GitHubPull) -> Self {
+        PullRequest {
+            number: pull.number,
+            title: pull.title,
+            html_url: pull.html_url,
+            author: pull.user.login,
+        }
+    }
+}
+
+/// Dependabot's pull requests among `pulls`: the updates GitHub proposes for the repository.
+pub fn dependabot_pulls(pulls: Vec<GitHubPull>) -> Vec<PullRequest> {
+    pulls
+        .into_iter()
+        .filter(|pull| pull.user.login == "dependabot[bot]")
+        .map(PullRequest::from)
+        .collect()
+}
+
+/// A branch name for an update made on `date` (`YYYY-MM-DD`).
+pub fn update_branch(date: &str) -> String {
+    format!("update/{date}")
+}
+
 /// GitHub's release, the parts the app uses.
 #[derive(Debug, Clone, Deserialize)]
 pub struct GitHubRelease {
@@ -171,6 +221,19 @@ mod tests {
             }]
         );
         assert!(index_frames("not json").is_empty());
+    }
+
+    #[test]
+    fn keeps_dependabots_pulls() {
+        let pulls: Vec<GitHubPull> = serde_json::from_str(
+            r#"[{"number":3,"title":"Bump actions/checkout from 6 to 7","html_url":"https://github.com/a/b/pull/3","user":{"login":"dependabot[bot]"}},{"number":4,"title":"Mine","html_url":"https://github.com/a/b/pull/4","user":{"login":"ada"}}]"#,
+        )
+        .unwrap();
+        let kept = dependabot_pulls(pulls);
+        assert_eq!(kept.len(), 1);
+        assert_eq!(kept[0].number, 3);
+        assert_eq!(kept[0].author, "dependabot[bot]");
+        assert_eq!(update_branch("2026-12-20"), "update/2026-12-20");
     }
 
     #[test]

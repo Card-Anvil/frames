@@ -89,9 +89,13 @@ pub fn run() {
             changes::git_commit,
             changes::git_pull,
             changes::git_push,
+            changes::git_start_branch,
+            changes::git_abandon_branch,
             release::github_release_status,
             release::github_release,
             release::gallery_listing_url,
+            release::github_dependabot_pulls,
+            release::github_open_pull,
         ])
         .build(tauri::generate_context!())
         .expect("the app failed to start")

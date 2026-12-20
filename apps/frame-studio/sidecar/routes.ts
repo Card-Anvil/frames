@@ -27,6 +27,13 @@ import { checkNewFrame, writeNewFrame } from "./scaffold/newFrame.ts";
 import { createRepository } from "./scaffold/repo.ts";
 import { type Preview, clearPreview, startPreview } from "./preview.ts";
 import { createRecipe, findRecipes, psdArgs, runFrameKit } from "./psd.ts";
+import {
+  frameKitStatus,
+  outdatedPins,
+  updateFrameKit,
+  updatePins,
+  validate,
+} from "./updates.ts";
 
 export interface Routes {
   /** Answers `url` if it is one of the sidecar's routes; false if not. */
@@ -312,6 +319,54 @@ export function createRoutes(options: {
           }
           return true;
         }
+        case "/api/updates": {
+          const root = openRoot(res);
+          if (root !== null) {
+            const [frameKit, scaffold, actions] = await Promise.all([
+              frameKitStatus(root),
+              scaffoldStatus(root),
+              outdatedPins(root),
+            ]);
+            sendJson(res, 200, { frameKit, scaffold, actions });
+          }
+          return true;
+        }
+        case "/api/updates/frame-kit": {
+          const root = openRoot(res);
+          if (root === null || req.method !== "POST") {
+            return true;
+          }
+          const body = (await readJsonBody(req)) as { version?: unknown };
+          if (
+            typeof body.version !== "string" ||
+            !/^\d+\.\d+\.\d+$/.test(body.version)
+          ) {
+            sendJson(res, 400, { error: "version must be x.y.z" });
+            return true;
+          }
+          try {
+            sendJson(res, 200, await updateFrameKit(root, body.version));
+          } catch (error) {
+            sendJson(res, 500, {
+              error: error instanceof Error ? error.message : String(error),
+            });
+          }
+          return true;
+        }
+        case "/api/updates/actions": {
+          const root = openRoot(res);
+          if (root !== null && req.method === "POST") {
+            sendJson(res, 200, { changed: await updatePins(root) });
+          }
+          return true;
+        }
+        case "/api/validate": {
+          const root = openRoot(res);
+          if (root !== null && req.method === "POST") {
+            sendJson(res, 200, await validate(root));
+          }
+          return true;
+        }
         case "/api/repo":
           if (req.method === "POST") {
             const body = await readJsonBody(req);
@@ -337,6 +392,15 @@ export function createRoutes(options: {
           // Again, after an install that failed.
           if (req.method === "POST" && installing?.status.state === "failed") {
             install(installing.root);
+          }
+          sendJson(res, 200, describe());
+          return true;
+        case "/api/repo/reinstall":
+          // After an update is undone: its lockfile is back, so its packages must be too.
+          if (req.method === "POST" && repo) {
+            const root = repo.root;
+            await closeRepo();
+            install(root);
           }
           sendJson(res, 200, describe());
           return true;

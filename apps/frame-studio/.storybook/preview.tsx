@@ -15,6 +15,7 @@ import {
 import { api } from "../src/api.ts";
 import {
   addFont,
+  getFrame,
   getFrames,
   getMeta,
   getSchema,
@@ -149,6 +150,47 @@ const preview: Preview = {
       hasWorkflow: true,
     });
     mocked(api.release).mockResolvedValue(undefined);
+    mocked(api.dependabotPulls).mockResolvedValue([]);
+    mocked(api.gitStartBranch).mockResolvedValue("main");
+    mocked(api.gitAbandonBranch).mockResolvedValue(undefined);
+    mocked(api.openPull).mockResolvedValue(
+      "https://github.com/ada/frames/pull/9",
+    );
+    // A repository with nothing to update.
+    mocked(sidecar.updates).mockResolvedValue({
+      frameKit: {
+        installed: "0.11.0",
+        latest: "0.11.0",
+        notesUrl:
+          "https://github.com/Card-Anvil/frames/releases/tag/frame-kit-v0.11.0",
+        support: "ok",
+        latestSupported: true,
+      },
+      scaffold: { managed: true, version: 1, latest: 1, pending: [] },
+      actions: [],
+    });
+    mocked(sidecar.updateFrameKit).mockImplementation(async (version) => ({
+      from: "0.11.0",
+      to: version,
+      ran: [],
+      changed: [],
+    }));
+    mocked(sidecar.updateActions).mockResolvedValue({ changed: [] });
+    mocked(sidecar.validate).mockResolvedValue({ ok: true, output: "" });
+    mocked(sidecar.reinstall).mockResolvedValue(NO_REPO);
+    // A frame with no art, so a render of it is quick and empty.
+    mocked(getFrame).mockImplementation(async (slug) => ({
+      slug,
+      id: `ada/${slug}`,
+      name: slug,
+      revision: 1,
+      canvas: { width: 3264, height: 4440 },
+      frame: {},
+      slots: [],
+      sourceFiles: [],
+      problems: [],
+      stale: false,
+    }));
     mocked(getFrames).mockResolvedValue([
       {
         slug: "m15",

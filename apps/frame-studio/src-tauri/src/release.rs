@@ -3,7 +3,8 @@
 
 use frame_studio_core::publish::parse_github_repo;
 use frame_studio_core::release::{
-    Bump, GitHubRelease, ReleaseRun, ReleaseStatus, ReleaseSummary, WorkflowRuns, gallery_issue_url, index_frames,
+    Bump, GitHubPull, GitHubRelease, PullRequest, ReleaseRun, ReleaseStatus, ReleaseSummary, WorkflowRuns,
+    dependabot_pulls, gallery_issue_url, index_frames,
 };
 use reqwest::header::{ACCEPT, AUTHORIZATION};
 use reqwest::{RequestBuilder, StatusCode};
@@ -158,4 +159,46 @@ pub async fn github_release(dir: String, bump: Bump, notes: String) -> Result<()
 pub async fn gallery_listing_url(dir: String) -> Result<String, String> {
     let (owner, name) = github_repo(&dir).await?;
     Ok(gallery_issue_url(&owner, &name))
+}
+
+/// Dependabot's open pull requests on the repository: updates GitHub proposes on its own.
+#[tauri::command]
+pub async fn github_dependabot_pulls(dir: String) -> Result<Vec<PullRequest>, String> {
+    let (owner, name) = github_repo(&dir).await?;
+    let token = token()?;
+    let pulls: Vec<GitHubPull> = get_json(&format!("/repos/{owner}/{name}/pulls?state=open&per_page=100"), &token)
+        .await?
+        .unwrap_or_default();
+    Ok(dependabot_pulls(pulls))
+}
+
+/// Opens a pull request from `branch` into the repository's default branch; resolves to its page.
+#[tauri::command]
+pub async fn github_open_pull(dir: String, branch: String, title: String, body: String) -> Result<String, String> {
+    let (owner, name) = github_repo(&dir).await?;
+    let token = token()?;
+    let repository: Repository = get_json(&format!("/repos/{owner}/{name}"), &token)
+        .await?
+        .ok_or("GitHub can't find this repository, or your sign-in can't see it.")?;
+    #[derive(Deserialize)]
+    struct Created {
+        html_url: String,
+    }
+    let response = authed(client()?.post(format!("{API}/repos/{owner}/{name}/pulls")), &token)
+        .json(&serde_json::json!({
+            "title": title,
+            "head": branch,
+            "base": repository.default_branch,
+            "body": body,
+        }))
+        .send()
+        .await
+        .map_err(|error| format!("couldn't reach GitHub: {error}"))?;
+    if !response.status().is_success() {
+        let status = response.status();
+        let said = response.text().await.unwrap_or_default();
+        return Err(format!("GitHub refused the pull request ({status}): {said}"));
+    }
+    let created: Created = response.json().await.map_err(|error| error.to_string())?;
+    Ok(created.html_url)
 }
