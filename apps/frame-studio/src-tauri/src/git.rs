@@ -6,6 +6,8 @@ use frame_studio_core::git::{GitStatus, read_version};
 
 /// `git` with no console window of its own on Windows.
 pub fn git() -> Command {
+    // Only Windows has anything to change.
+    #[cfg_attr(not(windows), allow(unused_mut))]
     let mut command = Command::new("git");
     #[cfg(windows)]
     {
