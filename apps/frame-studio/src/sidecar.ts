@@ -107,6 +107,21 @@ function listen(): void {
 export const sidecar = {
   /** Where the preview build writes, and the open repository, if there is one. */
   repo: () => json<RepoState>(sidecarFetch("/api/repo")),
+  /** The open repository's frame-kit, as a module for the window to draw with (`editor/kit.ts`). */
+  windowKit: async () => {
+    const answer = await sidecarFetch("/api/kit/window.js");
+    if (!answer.ok) {
+      const body = (await answer.json().catch(() => ({}))) as {
+        error?: unknown;
+      };
+      throw new Error(
+        typeof body.error === "string"
+          ? body.error
+          : `the sidecar answered ${String(answer.status)}`,
+      );
+    }
+    return answer.text();
+  },
   /** Opens the frames repository in `root`, closing any other. Resolves once its frames load. */
   openRepo: (root: string) => json<RepoState>(post("/api/repo", { root })),
   /** Makes a new repository in an empty folder, and opens it. */

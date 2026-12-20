@@ -15,6 +15,12 @@ import type {
 } from "../src/sidecarProtocol.ts";
 import frameKitManifest from "../../../packages/frame-kit/package.json" with { type: "json" };
 import { corepackScript, installEnv } from "./dependencies.ts";
+import {
+  type StudioApi,
+  apiSupport,
+  parseApi,
+  readInstalledKit,
+} from "./kit.ts";
 import { frameKitCli } from "./frameKitCli.ts";
 import { TEMPLATE_FILES } from "./scaffold/template.ts";
 
@@ -25,9 +31,9 @@ export function nextBreaking(version: string): string {
 }
 
 /**
- * The repository frame-kits this app edits: from the oldest whose frames it still loads, up to
- * the next breaking release after the frame-kit it is built with. Raise `from` when the app stops
- * loading an old line; `below` follows the build.
+ * The frame-kits from before `frameStudio.api` that this app edits with its own frame-kit: from
+ * the oldest whose frames it still loads, up to the next breaking release after the frame-kit it
+ * is built with. A frame-kit that declares its studio API is judged by that instead (`kit.ts`).
  */
 export const SUPPORTED_FRAME_KIT = {
   from: "0.11.0",
@@ -55,8 +61,17 @@ export function compareVersions(a: string, b: string): number {
   return a1 - b1 || a2 - b2 || a3 - b3;
 }
 
-/** Whether this app edits a repository with frame-kit `version`, or which side is behind. */
-export function support(version: string): FrameKitStatus["support"] {
+/**
+ * Whether this app edits a repository with frame-kit `version`, or which side is behind: by its
+ * studio API when it declares one, else by the versions the app's own frame-kit edits.
+ */
+export function support(
+  version: string,
+  api: StudioApi | null = null,
+): FrameKitStatus["support"] {
+  if (api !== null) {
+    return apiSupport(api);
+  }
   if (compareVersions(version, SUPPORTED_FRAME_KIT.from) < 0) {
     return "repo-behind";
   }
@@ -68,38 +83,42 @@ export function support(version: string): FrameKitStatus["support"] {
 
 /** The frame-kit installed in `root`, or null when none is. */
 export async function installedFrameKit(root: string): Promise<string | null> {
-  try {
-    const manifest = JSON.parse(
-      await readFile(
-        path.join(root, "node_modules/@cardanvil/frame-kit/package.json"),
-        "utf8",
-      ),
-    ) as { version?: unknown };
-    return typeof manifest.version === "string" ? manifest.version : null;
-  } catch {
-    return null;
-  }
+  return (await readInstalledKit(root))?.version ?? null;
 }
 
-let latest: { version: string | null; at: number } | undefined;
+/** The newest frame-kit on npm, with the studio API it declares. */
+export interface LatestKit {
+  readonly version: string;
+  readonly api: StudioApi | null;
+}
+
+let latest: { kit: LatestKit | null; at: number } | undefined;
 const LATEST_FOR_MS = 30 * 60 * 1000;
 
-/** The newest frame-kit on npm, asked at most every half hour; null offline. */
+/**
+ * The newest frame-kit on npm, asked at most every half hour; null offline. npm's answer is the
+ * version's package.json, `frameStudio.api` included.
+ */
 export async function latestFrameKit(
   fetchLatest: typeof fetch = fetch,
-): Promise<string | null> {
+): Promise<LatestKit | null> {
   if (latest && Date.now() - latest.at < LATEST_FOR_MS) {
-    return latest.version;
+    return latest.kit;
   }
   try {
     const response = await fetchLatest(NPM_LATEST, {
       signal: AbortSignal.timeout(10_000),
     });
-    const body = (await response.json()) as { version?: unknown };
-    const version =
-      response.ok && typeof body.version === "string" ? body.version : null;
-    latest = { version, at: Date.now() };
-    return version;
+    const body = (await response.json()) as {
+      version?: unknown;
+      frameStudio?: { api?: unknown };
+    };
+    const kit =
+      response.ok && typeof body.version === "string"
+        ? { version: body.version, api: parseApi(body.frameStudio?.api) }
+        : null;
+    latest = { kit, at: Date.now() };
+    return kit;
   } catch {
     return null;
   }
@@ -112,15 +131,17 @@ export function forgetLatest(): void {
 
 export async function frameKitStatus(root: string): Promise<FrameKitStatus> {
   const [installed, newest] = await Promise.all([
-    installedFrameKit(root),
+    readInstalledKit(root),
     latestFrameKit(),
   ]);
   return {
-    installed,
-    latest: newest,
-    notesUrl: newest === null ? null : notesUrl(newest),
-    support: installed === null ? "ok" : support(installed),
-    latestSupported: newest === null || support(newest) !== "app-behind",
+    installed: installed?.version ?? null,
+    latest: newest?.version ?? null,
+    notesUrl: newest === null ? null : notesUrl(newest.version),
+    support:
+      installed === null ? "ok" : support(installed.version, installed.api),
+    latestSupported:
+      newest === null || support(newest.version, newest.api) !== "app-behind",
   };
 }
 

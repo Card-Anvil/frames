@@ -10,14 +10,10 @@ import {
 } from "@chakra-ui/react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
-import {
-  type CardShape,
-  type OverrideState,
-  type TemplateSettingValues,
-  borderStateFor,
-  colorToken,
-  frameDetailsFor,
-  pinlineColors,
+import type {
+  CardShape,
+  OverrideState,
+  TemplateSettingValues,
 } from "@cardanvil/frame-kit/layout";
 
 import {
@@ -67,6 +63,7 @@ import { type PendingEdits, pathKey, withPending } from "./lib/optimistic.js";
 import { PRESETS, useSampleText } from "./state/useSampleText.js";
 import { AVAILABLE_FAMILIES } from "./text/fonts.js";
 import { isPreviewable } from "./text/singleLine.js";
+import { kitLayout } from "#/editor/kit";
 
 const noop = () => undefined;
 
@@ -248,9 +245,9 @@ export function Editor(): React.JSX.Element {
   const overrideState = useMemo<OverrideState>(() => {
     // The card's colors as Card Anvil matches them: its background as
     // `frameColor`, its pinlines left to right as `pinlines`.
-    const details = frameDetailsFor(shape);
+    const details = kitLayout.frameDetailsFor(shape);
     return {
-      border: borderStateFor({
+      border: kitLayout.borderStateFor({
         borderColor,
         masks: view ? masksIn(view, maskSlot) : undefined,
         useNoBorder,
@@ -263,8 +260,8 @@ export function Editor(): React.JSX.Element {
         useUBCrowns,
         ...(variant === null ? {} : { frameVariant: variant }),
       },
-      frameColor: colorToken(details.background),
-      pinlines: pinlineColors(details.pinlines),
+      frameColor: kitLayout.colorToken(details.background),
+      pinlines: kitLayout.pinlineColors(details.pinlines),
     };
   }, [
     shape,

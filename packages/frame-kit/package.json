@@ -49,6 +49,9 @@
     "build": "tsc -p tsconfig.build.json && node dist/cli/emitSchemas.js",
     "prepublishOnly": "pnpm run build"
   },
+  "frameStudio": {
+    "api": "1.0"
+  },
   "publishConfig": {
     "access": "public",
     "exports": {

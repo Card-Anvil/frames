@@ -2,14 +2,6 @@ import { Box } from "@chakra-ui/react";
 import Konva from "konva";
 import { useCallback, useEffect, useRef } from "react";
 
-import {
-  placementOrigin,
-  sheetVectorInTurned,
-  turnPlacement,
-  turnedSheetSize,
-  turnedVectorOnSheet,
-} from "@cardanvil/frame-kit/layout";
-
 import type { Bounds, FramePayload, FrameSlot, TextBox } from "../api/types.js";
 import type { ArtLayer, CompositeResult } from "../lib/composite.js";
 import { boxesIn, isTurnedWithSet, rotationOf } from "../lib/frameModel.js";
@@ -18,6 +10,7 @@ import { CARD_INSET, type Guide, snapBounds } from "../lib/snapping.js";
 import { buildCollectorPreview } from "../text/collector.js";
 import { type FrameFace, loadFonts, loadFrameFonts } from "../text/fonts.js";
 import { buildPreviewText, isPreviewable } from "../text/singleLine.js";
+import { kitLayout } from "#/editor/kit";
 
 export interface CanvasPanelProps {
   payload: FramePayload;
@@ -379,7 +372,11 @@ export function CanvasPanel(props: CanvasPanelProps): React.JSX.Element {
             width: image.naturalWidth,
             height: image.naturalHeight,
           };
-          const origin = placementOrigin(item.placement, size, canvas);
+          const origin = kitLayout.placementOrigin(
+            item.placement,
+            size,
+            canvas,
+          );
           if (!origin) {
             continue; // laid out dynamically by the renderer; nothing to draw
           }
@@ -507,7 +504,7 @@ export function CanvasPanel(props: CanvasPanelProps): React.JSX.Element {
       // group carrying its turn.
       const turned = rotation
         ? new Konva.Group({
-            ...turnPlacement({ width, height }, rotation),
+            ...kitLayout.turnPlacement({ width, height }, rotation),
             listening: false,
           })
         : undefined;
@@ -545,7 +542,7 @@ export function CanvasPanel(props: CanvasPanelProps): React.JSX.Element {
           // A canvas shadow is offset on the sheet whatever turn is in
           // effect, so it is turned back to fall the way the text reads.
           preview.node.shadowOffset(
-            turnedVectorOnSheet(
+            kitLayout.turnedVectorOnSheet(
               {
                 x: preview.node.shadowOffsetX(),
                 y: preview.node.shadowOffsetY(),
@@ -633,12 +630,12 @@ export function CanvasPanel(props: CanvasPanelProps): React.JSX.Element {
     let turnedSpace: Space | undefined;
     if (rotation) {
       const turnedGroup = new Konva.Group(
-        turnPlacement({ width, height }, rotation),
+        kitLayout.turnPlacement({ width, height }, rotation),
       );
       overlay.add(turnedGroup);
       turnedSpace = spaceIn(
         turnedGroup,
-        turnedSheetSize({ width, height }, rotation),
+        kitLayout.turnedSheetSize({ width, height }, rotation),
       );
     }
     const spaceOf = (key: string): Space =>
@@ -797,7 +794,7 @@ export function CanvasPanel(props: CanvasPanelProps): React.JSX.Element {
         return;
       }
       const box: TextBox = found.box;
-      const nudge = sheetVectorInTurned(
+      const nudge = kitLayout.sheetVectorInTurned(
         { x: delta[0] * step, y: delta[1] * step },
         isTurnedWithSet(selected) ? rotation : undefined,
       );

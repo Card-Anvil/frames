@@ -1,10 +1,9 @@
 import Konva from "konva";
 
-import { textOutlineFor, textShadowFor } from "@cardanvil/frame-kit/layout";
-
 import type { TextBox } from "../api/types.js";
 import { resolveFamily } from "./fonts.js";
 import { type PreviewableBox, ptToPx } from "./metrics.js";
+import { kitLayout } from "#/editor/kit";
 
 /**
  * The outline and drop shadow a text box is drawn with — Card Anvil's own
@@ -13,8 +12,8 @@ import { type PreviewableBox, ptToPx } from "./metrics.js";
  */
 export function outlineAndShadow(box: TextBox): Konva.TextConfig {
   const style = { ...box, fontSize: box.fontSize ?? 0 };
-  const outline = textOutlineFor(style);
-  const shadow = textShadowFor(style);
+  const outline = kitLayout.textOutlineFor(style);
+  const shadow = kitLayout.textShadowFor(style);
   return {
     ...(outline
       ? {

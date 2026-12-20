@@ -185,8 +185,20 @@ Rules for the app:
   pins with the app's template, and reads the scaffold's migrations; Rust lists Dependabot's pull
   requests. Update everything runs them all on a branch, checks every frame, draws each layout
   before and after (`src/editor/lib/renderLayout.ts`), and is then kept as a pull request or
-  undone. The app edits repository frame-kits in `SUPPORTED_FRAME_KIT`: from a fixed oldest up to
-  the next breaking release after the one it is built with.
+  undone. Which frame-kits the app edits is `kit.ts`'s, below.
+- **The studio runs each repository's own frame-kit** (`sidecar/kit.ts`), so a repository is
+  loaded, edited, previewed and drawn by the frame-kit its frames are written for, and a frame-kit
+  release reaches Frame Studio without a Frame Studio release. frame-kit declares a studio API in
+  its `package.json`, `frameStudio.api` (`major.minor`); the app runs a repository's frame-kit
+  when it shares the app's major from `APP_API.minor` on. The sidecar loads its `./studio` and
+  `./packaging` through Vite, and builds its `./layout` and main entry into one module the window
+  loads (`/api/kit/window.js`). **The window never imports frame-kit's values**: it calls them
+  through `kitLayout` and `frameKit` in `src/editor/kit.ts`, which hold the repository's once
+  `useRepoKit` has loaded it, and the app's otherwise; type imports are fine. Anything an older
+  frame-kit lacks is drawn with the app's. A frame-kit from before `frameStudio.api`, or one the
+  app can't work with, runs on the app's own frame-kit, as every repository once did, within
+  `SUPPORTED_FRAME_KIT`; the Updates drawer says which side to update. Raise `APP_API.minor` when
+  the app starts using something frame-kit added.
 - **`docs/screenshots/frame-studio` follows the UI.** `pnpm --filter frame-studio screenshots`
   photographs every story tagged `screenshot`, in light and dark; the `screenshots-frame-studio`
   skill says when and how.
@@ -334,12 +346,17 @@ around that.
      installers into the draft `frame-studio@v<version>`. **Publish the draft** once they're
      checked: that's what reaches installed copies, through `frame-studio-updater`.
 
-**Frame Studio's `auto`** releases it as a patch when frame-kit's bump is breaking: any major, or a
-minor while frame-kit is 0.x. Frame Studio is built from frame-kit's source and edits repositories
-on frame-kit only up to the next breaking release (`SUPPORTED_FRAME_KIT`), so without it,
-repositories that upgrade are told to update the app. A frame-kit patch needs no Frame Studio
-release. Choosing `none` for Frame Studio beside a breaking frame-kit bump is allowed, with a
-warning.
+**Frame Studio's `auto`** releases it as a patch when frame-kit's studio API major
+(`frameStudio.api`) has moved past the one the last published Frame Studio was built with: installed
+copies run a repository's own frame-kit only within their major, so without it they couldn't run
+repositories that upgrade. Any other frame-kit release, breaking for frames or not, needs no Frame
+Studio release. Choosing `none` beside a moved major is allowed, with a warning.
+
+**Raise `frameStudio.api`** in `packages/frame-kit/package.json` in the pull request that changes
+what Frame Studio uses from frame-kit: the studio's routes and what they send or take,
+`./studio`, `./packaging`, `./layout` and the main entry's exports the window calls, and the shape
+of the frame source Frame Studio writes (its new-frame templates). Adding to them raises the minor;
+changing or removing anything raises the major, which needs a Frame Studio release beside it.
 
 The version comes from the one in `packages/frame-kit/package.json`, not from tags: 0.2.0 was
 published before this repository tagged anything, so tags are not a complete history of the

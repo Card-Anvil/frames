@@ -15,6 +15,7 @@ import {
   templatePins,
   updatePins,
 } from "./updates.ts";
+import { APP_API } from "./kit.ts";
 
 let root: string;
 
@@ -81,20 +82,34 @@ describe("frame-kit versions", () => {
     expect(nextBreaking("2.3.1")).toBe("3.0.0");
   });
 
-  it("says which side is behind", () => {
+  it("says which side is behind, for a frame-kit from before the studio API", () => {
     expect(support(SUPPORTED_FRAME_KIT.from)).toBe("ok");
     expect(support("0.1.0")).toBe("repo-behind");
     expect(support(SUPPORTED_FRAME_KIT.below)).toBe("app-behind");
+  });
+
+  it("judges a frame-kit that declares its studio API by that, not its version", () => {
+    // Far past the versions the app's own frame-kit edits, but the same API: the app runs it.
+    expect(support("9.0.0", { major: APP_API.major, minor: 7 })).toBe("ok");
+    expect(support("9.0.0", { major: APP_API.major + 1, minor: 0 })).toBe(
+      "app-behind",
+    );
+    expect(support("0.12.0", { major: APP_API.major - 1, minor: 9 })).toBe(
+      "repo-behind",
+    );
   });
 
   it("asks npm for the newest, once, and gives up quietly offline", async () => {
     let asked = 0;
     const answer = (() => {
       asked++;
-      return Promise.resolve(Response.json({ version: "0.11.4" }));
+      return Promise.resolve(
+        Response.json({ version: "0.12.0", frameStudio: { api: "1.2" } }),
+      );
     }) as typeof fetch;
-    expect(await latestFrameKit(answer)).toBe("0.11.4");
-    expect(await latestFrameKit(answer)).toBe("0.11.4");
+    const newest = { version: "0.12.0", api: { major: 1, minor: 2 } };
+    expect(await latestFrameKit(answer)).toEqual(newest);
+    expect(await latestFrameKit(answer)).toEqual(newest);
     expect(asked).toBe(1);
     forgetLatest();
     const offline = (() =>

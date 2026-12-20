@@ -1,10 +1,8 @@
 import type { CardBoxes, LayoutMasks, Rotation } from "@cardanvil/frame-kit";
-import {
-  type OverrideState,
-  resolveBoxOverrides,
-} from "@cardanvil/frame-kit/layout";
+import type { OverrideState } from "@cardanvil/frame-kit/layout";
 
 import type { Bounds, FramePayload, FrameSlot, TextBox } from "../api/types.js";
+import { kitLayout } from "#/editor/kit";
 
 /** Reads the value at a dotted path, like the server's `getAtPath`. */
 export function atPath(
@@ -84,7 +82,7 @@ export function resolvedBoxesIn(
   }
   // The payload is the schema-validated frame, so a box-set slot really does
   // hold a `CardBoxes`.
-  const resolved = resolveBoxOverrides(set as CardBoxes, state);
+  const resolved = kitLayout.resolveBoxOverrides(set as CardBoxes, state);
   return Object.entries(resolved)
     .filter(([, value]) => isBounds(value))
     .map(([key, value]) => ({ key, box: value as TextBox }));

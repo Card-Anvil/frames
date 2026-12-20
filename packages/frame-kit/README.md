@@ -200,6 +200,12 @@ The visual box editor is Frame Studio, a desktop app in this repository
 (`apps/frame-studio`). It was `frame-kit studio` until 0.12; that command is
 gone. The app runs frame-kit's `./studio` export in a Node process of its own.
 
+It runs the frame-kit your repository has installed, so the studio loads, edits and draws your
+frames with the version they're written for, and a frame-kit update reaches it without an app
+update. `frameStudio.api` in this package's `package.json` says which version of what the app uses
+from frame-kit this release provides; the app runs it when it shares the app's major, and its own
+otherwise.
+
 ### `frame-kit psd`
 
 ```bash

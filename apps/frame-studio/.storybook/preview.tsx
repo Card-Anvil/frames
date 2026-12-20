@@ -55,6 +55,7 @@ const NO_REPO = {
   previewDir: PREVIEW_DIR,
   preview: null,
   install: null,
+  kit: null,
 };
 
 const preview: Preview = {

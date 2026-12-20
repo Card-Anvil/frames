@@ -13,11 +13,11 @@ name: Release
 #   Publishing that draft, once its installers are checked, is what ships it to
 #   installed copies, so it stays a step of its own.
 #
-# Frame Studio is built with frame-kit's source and edits repositories on
-# frame-kit up to its next breaking release. A breaking frame-kit release (any
-# major, or a minor while it is 0.x) therefore needs a Frame Studio release
-# beside it, or repositories that upgrade are told to update the app: `auto`,
-# the default, releases Frame Studio as a patch exactly then.
+# Frame Studio runs each repository's own frame-kit, so a frame-kit release
+# reaches it without a Frame Studio release, unless it moves the studio API's
+# major (`frameStudio.api` in frame-kit's package.json) past the one the last
+# published Frame Studio was built with. Then installed copies can't run it, and
+# `auto`, the default, releases Frame Studio as a patch beside it.
 #
 # It opens a pull request rather than pushing to the default branch because
 # `trunk` is protected and locked, which is a deliberate property of this
@@ -42,7 +42,7 @@ on:
           - minor
           - major
       frame_studio:
-        description: "Frame Studio: how much to raise its version (auto: a patch when frame-kit's bump is breaking)"
+        description: "Frame Studio: how much to raise its version (auto: a patch when frame-kit's studio API major has moved past the last release's)"
         required: true
         default: auto
         type: choice
@@ -140,17 +140,26 @@ jobs:
           KIT_BASE="$(node -p "require('./packages/frame-kit/package.json').version")"
           STUDIO_BASE="$(jq -r .version apps/frame-studio/src-tauri/tauri.conf.json)"
 
-          # Breaking for Frame Studio's supported range (nextBreaking in
-          # apps/frame-studio/sidecar/updates.ts): any major, and a minor while
-          # frame-kit is 0.x.
-          kit_breaking=false
-          if [ "$KIT_BUMP" = major ] || { [ "$KIT_BUMP" = minor ] && [ "${KIT_BASE%%.*}" = 0 ]; }; then
-            kit_breaking=true
+          # Frame Studio runs a repository's frame-kit when it shares its studio
+          # API's major (apps/frame-studio/sidecar/kit.ts). Installed copies are
+          # the last published release, built with the frame-kit on trunk then.
+          API_NOW="$(jq -r '.frameStudio.api // ""' packages/frame-kit/package.json)"
+          LAST_STUDIO="$(gh api 'repos/{owner}/{repo}/releases?per_page=100' \
+            --jq '[.[] | select((.tag_name | startswith("frame-studio@v")) and (.draft | not))][0].tag_name // ""')"
+          API_RELEASED=""
+          if [ -n "$LAST_STUDIO" ]; then
+            API_RELEASED="$(gh api "repos/{owner}/{repo}/contents/packages/frame-kit/package.json?ref=${LAST_STUDIO}" \
+              --jq .content | base64 -d | jq -r '.frameStudio.api // ""')"
+          fi
+          api_moved=false
+          if [ "$KIT_BUMP" != none ] && [ -n "$LAST_STUDIO" ] && [ "${API_NOW%%.*}" != "${API_RELEASED%%.*}" ]; then
+            api_moved=true
+            echo "frame-kit's studio API is ${API_NOW}; ${LAST_STUDIO} was built with ${API_RELEASED:-none}."
           fi
           if [ "$STUDIO_BUMP" = auto ]; then
-            STUDIO_BUMP=$([ "$kit_breaking" = true ] && echo patch || echo none)
-          elif [ "$STUDIO_BUMP" = none ] && [ "$kit_breaking" = true ]; then
-            echo "::warning::frame-kit's $KIT_BUMP bump is breaking, and Frame Studio isn't released with it: repositories that upgrade will be told to update the app until it is."
+            STUDIO_BUMP=$([ "$api_moved" = true ] && echo patch || echo none)
+          elif [ "$STUDIO_BUMP" = none ] && [ "$api_moved" = true ]; then
+            echo "::warning::frame-kit's studio API major has moved past ${LAST_STUDIO}'s, and Frame Studio isn't released with it: installed copies can't run repositories that upgrade until it is."
           fi
           if [ "$KIT_BUMP" = none ] && [ "$STUDIO_BUMP" = none ]; then
             echo "::error::Nothing to release: pick a bump for frame-kit, Frame Studio, or both." >&2
