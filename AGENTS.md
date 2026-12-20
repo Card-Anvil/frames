@@ -117,8 +117,17 @@ Rules for the app:
   never the UI package's (oxlint enforces it).
 - **Git and GitHub are set up on the first run** (`src/components/setup`). Git is the one tool the
   app doesn't carry. GitHub sign-in is the device flow (`src-tauri/src/github.rs`), with the token
-  in the system keychain; it never reaches the window. It needs the OAuth app's client id at build
-  time, from the `FRAME_STUDIO_GITHUB_CLIENT_ID` variable; a build without one says it can't sign in.
+  in the system keychain; it never reaches the window. **Frame Studio is a GitHub App, not an
+  OAuth app**, so it reaches only the repositories a user picks when they install it, and only
+  with the app's permissions (contents, workflows, actions and pull requests, all read and write).
+  Never ask for more: no Administration, so the app can't make or delete a repository. A user makes
+  one on github.com from a filled-in link (`github_new_repo_url`) and gives Frame Studio access to
+  it; `github_repo_access` says whether the open repository was given, and `RepoAccessNotice`
+  offers the install page when it wasn't. Its tokens expire after eight hours and are renewed with
+  the refresh token (`saved_token`, one renewal at a time, since a refresh token works once). A
+  build needs the app's client id and its github.com/apps name, from the
+  `FRAME_STUDIO_GITHUB_CLIENT_ID` and `FRAME_STUDIO_GITHUB_APP_SLUG` variables; a build without
+  the id says it can't sign in.
 - **Frame Studio makes frames repositories; frame-template is retired.** The template it writes is
   `apps/frame-studio/sidecar/scaffold/template` (`.tmpl` files, so no tool here reads them as this
   repo's own), with an example frame whose art `sidecar/scaffold/art.ts` draws: no binary is

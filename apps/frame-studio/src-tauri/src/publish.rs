@@ -6,19 +6,21 @@ use std::path::{Path, PathBuf};
 use std::process::Output;
 use std::sync::Arc;
 
+use frame_studio_core::github::is_granted;
 use frame_studio_core::publish::{
-    CreatedRepo, NewGitHubRepo, PublishedRepo, git_auth_env, noreply_email, parse_github_repo, repo_name_problem,
+    NewGitHubRepo, PublishedRepo, git_auth_env, new_repo_url, noreply_email, parse_github_repo, repo_name_problem,
 };
-use reqwest::header::{ACCEPT, AUTHORIZATION};
 use tauri::State;
 
 use crate::git::git;
-use crate::github::{client, saved_token, user_for};
+use crate::github::{granted_repos, saved_token, user_for};
 use crate::sidecar::Sidecar;
 
 /// The saved token, or the sentence that says to sign in.
-pub(crate) fn token() -> Result<String, String> {
-    saved_token()?.ok_or_else(|| "Sign in to GitHub first, from the setup.".into())
+pub(crate) async fn token() -> Result<String, String> {
+    saved_token()
+        .await?
+        .ok_or_else(|| "Sign in to GitHub first, from the setup.".into())
 }
 
 /// Runs `git args` in `dir`, with the sidecar's `node` and `pnpm` first on the path for the
@@ -82,8 +84,17 @@ pub async fn git_remote(dir: String) -> Result<Option<String>, String> {
     .map_err(|error| error.to_string())?
 }
 
-/// Makes `repo` on GitHub for the signed-in account, commits everything in `dir` as its first
-/// commit, and pushes it to `main`.
+/// GitHub's page for making `repo`, filled in: Frame Studio can't make one itself.
+#[tauri::command]
+pub fn github_new_repo_url(repo: NewGitHubRepo) -> Result<String, String> {
+    if let Some(problem) = repo_name_problem(&repo.name) {
+        return Err(problem);
+    }
+    Ok(new_repo_url(&repo))
+}
+
+/// Commits everything in `dir` as the first commit, and pushes it to `main` of `repo`, which the
+/// user made on GitHub (`github_new_repo_url`) and gave Frame Studio.
 #[tauri::command]
 pub async fn github_publish(
     dir: String,
@@ -96,34 +107,22 @@ pub async fn github_publish(
     if git_remote(dir.clone()).await?.is_some() {
         return Err("This repository is already on GitHub.".into());
     }
-    let token = token()?;
+    let token = token().await?;
     let user = user_for(&token)
         .await?
         .ok_or("GitHub no longer accepts your sign-in. Sign in again, from the setup.")?;
-    let response = client()?
-        .post("https://api.github.com/user/repos")
-        .header(ACCEPT, "application/vnd.github+json")
-        .header(AUTHORIZATION, format!("Bearer {token}"))
-        .json(&serde_json::json!({
-            "name": repo.name,
-            "description": repo.description,
-            "private": repo.private,
-        }))
-        .send()
-        .await
-        .map_err(|error| format!("couldn't reach GitHub: {error}"))?;
-    if response.status() == reqwest::StatusCode::UNPROCESSABLE_ENTITY {
+    if !is_granted(&granted_repos(&token).await?, &user.login, &repo.name) {
         return Err(format!(
-            "You already have a repository called {} on GitHub. Pick another name.",
-            repo.name
+            "Frame Studio can't reach {}/{} yet. Make it on GitHub, then give Frame Studio access to it.",
+            user.login, repo.name
         ));
     }
-    let created: CreatedRepo = response
-        .error_for_status()
-        .map_err(|error| error.to_string())?
-        .json()
-        .await
-        .map_err(|error| error.to_string())?;
+    let published = PublishedRepo {
+        owner: user.login.clone(),
+        name: repo.name.clone(),
+        html_url: format!("https://github.com/{}/{}", user.login, repo.name),
+    };
+    let clone_url = format!("{}.git", published.html_url);
 
     let bin_dir = {
         let sidecar = Arc::clone(&sidecar);
@@ -132,7 +131,6 @@ pub async fn github_publish(
             .map_err(|error| error.to_string())??
             .bin_dir
     };
-    let published = PublishedRepo::from(&created);
     let email = noreply_email(user.id, &user.login);
     let name = user
         .name
@@ -153,7 +151,7 @@ pub async fn github_publish(
             &identity,
         )?;
         run_git(dir, &bin_dir, &["branch", "--move", "main"], &[])?;
-        run_git(dir, &bin_dir, &["remote", "add", "origin", &created.clone_url], &[])?;
+        run_git(dir, &bin_dir, &["remote", "add", "origin", &clone_url], &[])?;
         run_git(
             dir,
             &bin_dir,
@@ -178,7 +176,10 @@ pub async fn github_clone(source: String, parent: String, sidecar: State<'_, Arc
         return Err(format!("There's already a folder at {}.", target.display()));
     }
     // A private repository needs the token; a public one doesn't, so signing in is optional.
-    let env = saved_token()?.map(|token| git_auth_env(&token)).unwrap_or_default();
+    let env = saved_token()
+        .await?
+        .map(|token| git_auth_env(&token))
+        .unwrap_or_default();
     let bin_dir = {
         let sidecar = Arc::clone(&sidecar);
         tauri::async_runtime::spawn_blocking(move || sidecar.wait_ready())

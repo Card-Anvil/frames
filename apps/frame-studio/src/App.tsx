@@ -9,6 +9,7 @@ import { UpdatesDrawer } from "#/components/updates/UpdatesDrawer";
 import { InstallScreen } from "#/components/InstallScreen";
 import { NewFrameDialog } from "#/components/NewFrameDialog";
 import { PublishButton } from "#/components/PublishButton";
+import { RepoAccessNotice } from "#/components/RepoAccessNotice";
 import { ScaffoldNotice } from "#/components/ScaffoldNotice";
 import { PreviewDrawer } from "#/components/PreviewDrawer";
 import { SetupScreen } from "#/components/setup/SetupScreen";
@@ -82,6 +83,7 @@ export function App() {
           // Keyed by folder: another repository starts the editor afresh.
           <Flex key={root} direction="column" h="full">
             {repo.state.preview !== null && <ScaffoldNotice />}
+            <RepoAccessNotice root={root} />
             <Box flex="1" minH="0">
               <Editor />
             </Box>

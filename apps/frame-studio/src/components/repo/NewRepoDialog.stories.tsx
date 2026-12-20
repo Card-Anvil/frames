@@ -12,6 +12,7 @@ const meta = {
     mocked(api.githubStatus).mockResolvedValue({
       available: true,
       account: { login: "ada", name: "Ada Lovelace", avatarUrl: "" },
+      installUrl: "https://github.com/apps/frame-studio/installations/new",
     });
     mocked(api.chooseFolder).mockResolvedValue("C:\\Users\\ada\\Documents");
   },

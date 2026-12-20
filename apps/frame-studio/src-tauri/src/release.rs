@@ -69,7 +69,7 @@ async fn asset_text(url: &str, token: &str) -> Result<String, String> {
 #[tauri::command]
 pub async fn github_release_status(dir: String) -> Result<ReleaseStatus, String> {
     let (owner, name) = github_repo(&dir).await?;
-    let token = token()?;
+    let token = token().await?;
     let base = format!("/repos/{owner}/{name}");
     let repository: Repository = get_json(&base, &token)
         .await?
@@ -124,7 +124,7 @@ pub async fn github_release_status(dir: String) -> Result<ReleaseStatus, String>
 #[tauri::command]
 pub async fn github_release(dir: String, bump: Bump, notes: String) -> Result<(), String> {
     let (owner, name) = github_repo(&dir).await?;
-    let token = token()?;
+    let token = token().await?;
     let repository: Repository = get_json(&format!("/repos/{owner}/{name}"), &token)
         .await?
         .ok_or("GitHub can't find this repository, or your sign-in can't see it.")?;
@@ -165,7 +165,7 @@ pub async fn gallery_listing_url(dir: String) -> Result<String, String> {
 #[tauri::command]
 pub async fn github_dependabot_pulls(dir: String) -> Result<Vec<PullRequest>, String> {
     let (owner, name) = github_repo(&dir).await?;
-    let token = token()?;
+    let token = token().await?;
     let pulls: Vec<GitHubPull> = get_json(&format!("/repos/{owner}/{name}/pulls?state=open&per_page=100"), &token)
         .await?
         .unwrap_or_default();
@@ -176,7 +176,7 @@ pub async fn github_dependabot_pulls(dir: String) -> Result<Vec<PullRequest>, St
 #[tauri::command]
 pub async fn github_open_pull(dir: String, branch: String, title: String, body: String) -> Result<String, String> {
     let (owner, name) = github_repo(&dir).await?;
-    let token = token()?;
+    let token = token().await?;
     let repository: Repository = get_json(&format!("/repos/{owner}/{name}"), &token)
         .await?
         .ok_or("GitHub can't find this repository, or your sign-in can't see it.")?;

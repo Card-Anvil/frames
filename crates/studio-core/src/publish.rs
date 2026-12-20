@@ -26,28 +26,31 @@ pub struct PublishedRepo {
     pub html_url: String,
 }
 
-/// GitHub's answer to making a repository, the parts the app uses.
-#[derive(Debug, Clone, Deserialize)]
-pub struct CreatedRepo {
-    pub name: String,
-    pub html_url: String,
-    pub clone_url: String,
-    pub owner: Owner,
-}
-
-#[derive(Debug, Clone, Deserialize)]
-pub struct Owner {
-    pub login: String,
-}
-
-impl From<&CreatedRepo> for PublishedRepo {
-    fn from(repo: &CreatedRepo) -> Self {
-        Self {
-            owner: repo.owner.login.clone(),
-            name: repo.name.clone(),
-            html_url: repo.html_url.clone(),
-        }
+/// GitHub's page for making `repo`, filled in. The user makes it there: Frame Studio can't make
+/// a repository, since that permission would also let it delete one. GitHub's form takes `name`,
+/// `description` and `visibility` from the address.
+pub fn new_repo_url(repo: &NewGitHubRepo) -> String {
+    let mut url = format!("https://github.com/new?name={}", encode(&repo.name));
+    if !repo.description.is_empty() {
+        url.push_str("&description=");
+        url.push_str(&encode(&repo.description));
     }
+    url.push_str(if repo.private {
+        "&visibility=private"
+    } else {
+        "&visibility=public"
+    });
+    url
+}
+
+/// Percent-encodes all but the characters a URL query leaves alone.
+fn encode(text: &str) -> String {
+    text.bytes()
+        .map(|byte| match byte {
+            b'A'..=b'Z' | b'a'..=b'z' | b'0'..=b'9' | b'-' | b'_' | b'.' | b'~' => (byte as char).to_string(),
+            _ => format!("%{byte:02X}"),
+        })
+        .collect()
 }
 
 /// Why GitHub would refuse `name` for a repository, in a sentence for its form; `None` if it
@@ -142,6 +145,26 @@ mod tests {
             "GIT_CONFIG_VALUE_0".into(),
             format!("AUTHORIZATION: basic {}", STANDARD.encode("x-access-token:gho_x"))
         )));
+    }
+
+    #[test]
+    fn fills_in_githubs_new_repository_form() {
+        assert_eq!(
+            new_repo_url(&NewGitHubRepo {
+                name: "my-frames".into(),
+                description: "Frames & more".into(),
+                private: true,
+            }),
+            "https://github.com/new?name=my-frames&description=Frames%20%26%20more&visibility=private"
+        );
+        assert_eq!(
+            new_repo_url(&NewGitHubRepo {
+                name: "frames".into(),
+                description: String::new(),
+                private: false,
+            }),
+            "https://github.com/new?name=frames&visibility=public"
+        );
     }
 
     #[test]

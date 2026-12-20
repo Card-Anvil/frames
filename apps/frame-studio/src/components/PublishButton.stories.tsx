@@ -23,10 +23,17 @@ export const AlreadyOnGitHub: Story = {
   },
 };
 
-/** A folder that isn't: named for the folder, public unless switched, and gone once published. */
+const NEW_REPO = "https://github.com/new?name=ada-s-frames&visibility=private";
+const INSTALL = "https://github.com/apps/frame-studio/installations/new";
+
+/**
+ * A folder that isn't: named for the folder, public unless switched. The user makes it on GitHub
+ * from a filled-in page and gives Frame Studio access; then it's pushed, and the button goes.
+ */
 export const Publishes: Story = {
   beforeEach: () => {
     mocked(api.gitRemote).mockResolvedValue(null);
+    mocked(api.githubNewRepoUrl).mockResolvedValue(NEW_REPO);
   },
   play: async ({ canvas, userEvent }) => {
     await userEvent.click(
@@ -36,6 +43,19 @@ export const Publishes: Story = {
       await screen.findByRole("textbox", { name: "Repository name" }),
     ).toHaveValue("ada-s-frames");
     await userEvent.click(screen.getByRole("checkbox", { name: /Private/ }));
+    await userEvent.click(
+      screen.getByRole("button", { name: "Make it on GitHub" }),
+    );
+    await expect(api.githubNewRepoUrl).toHaveBeenCalledWith({
+      name: "ada-s-frames",
+      description: "",
+      private: true,
+    });
+    await expect(api.openInBrowser).toHaveBeenCalledWith(NEW_REPO);
+    await userEvent.click(
+      await screen.findByRole("button", { name: "Give Frame Studio access" }),
+    );
+    await expect(api.openInBrowser).toHaveBeenCalledWith(INSTALL);
     await userEvent.click(screen.getByRole("button", { name: "Publish" }));
     await expect(api.githubPublish).toHaveBeenCalledWith(ROOT, {
       name: "ada-s-frames",
@@ -48,5 +68,33 @@ export const Publishes: Story = {
     await expect(
       canvas.queryByRole("button", { name: "Publish to GitHub" }),
     ).toBeNull();
+  },
+};
+
+/** Published before access was given: says so, and the steps stay to finish. */
+export const NotGivenYet: Story = {
+  beforeEach: () => {
+    mocked(api.gitRemote).mockResolvedValue(null);
+    mocked(api.githubNewRepoUrl).mockResolvedValue(NEW_REPO);
+    mocked(api.githubPublish).mockRejectedValue(
+      "Frame Studio can't reach ada/ada-s-frames yet. Make it on GitHub, then give Frame Studio access to it.",
+    );
+  },
+  play: async ({ canvas, userEvent }) => {
+    await userEvent.click(
+      await canvas.findByRole("button", { name: "Publish to GitHub" }),
+    );
+    await userEvent.click(
+      await screen.findByRole("button", { name: "Make it on GitHub" }),
+    );
+    await userEvent.click(
+      await screen.findByRole("button", { name: "Publish" }),
+    );
+    await expect(
+      await screen.findByText(/can't reach ada\/ada-s-frames yet/),
+    ).toBeVisible();
+    await expect(
+      screen.getByRole("button", { name: "Give Frame Studio access" }),
+    ).toBeVisible();
   },
 };

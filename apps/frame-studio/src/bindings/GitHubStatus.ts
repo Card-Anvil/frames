@@ -6,8 +6,12 @@ import type { GitHubAccount } from "./GitHubAccount";
  */
 export type GitHubStatus = {
   /**
-   * False in a build made without an OAuth app's client id, such as a development build.
+   * False in a build made without the GitHub App's client id, such as a development build.
    */
   available: boolean;
   account: GitHubAccount | null;
+  /**
+   * Where to choose the repositories Frame Studio reaches.
+   */
+  installUrl: string;
 };

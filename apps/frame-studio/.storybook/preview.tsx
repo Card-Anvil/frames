@@ -71,9 +71,20 @@ const preview: Preview = {
     mocked(api.linkInCardAnvil).mockResolvedValue();
     // Git installed, and GitHub able to sign in but signed out.
     mocked(api.gitStatus).mockResolvedValue({ version: "2.47.1" });
+    mocked(api.githubRepositories).mockResolvedValue([]);
+    mocked(api.githubRepoAccess).mockResolvedValue({
+      repo: "ada/frames",
+      signedIn: true,
+      granted: true,
+      installUrl: "https://github.com/apps/frame-studio/installations/new",
+    });
+    mocked(api.githubNewRepoUrl).mockResolvedValue(
+      "https://github.com/new?name=frames&visibility=public",
+    );
     mocked(api.githubStatus).mockResolvedValue({
       available: true,
       account: null,
+      installUrl: "https://github.com/apps/frame-studio/installations/new",
     });
     mocked(api.githubSignInStart).mockResolvedValue({
       userCode: "WDJB-MJHT",

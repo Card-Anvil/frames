@@ -34,8 +34,11 @@ async fn blocking<T: Send + 'static>(work: impl FnOnce() -> Result<T, String> + 
 }
 
 /// The saved token's Git environment, or none: a public repository's fetch needs no sign-in.
-fn auth_env() -> Result<Vec<(String, String)>, String> {
-    Ok(saved_token()?.map(|token| git_auth_env(&token)).unwrap_or_default())
+async fn auth_env() -> Result<Vec<(String, String)>, String> {
+    Ok(saved_token()
+        .await?
+        .map(|token| git_auth_env(&token))
+        .unwrap_or_default())
 }
 
 fn has_origin(dir: &Path, bin_dir: &str) -> bool {
@@ -47,7 +50,7 @@ fn has_origin(dir: &Path, bin_dir: &str) -> bool {
 #[tauri::command]
 pub async fn git_changes(dir: String, fetch: bool, sidecar: State<'_, Arc<Sidecar>>) -> Result<RepoChanges, String> {
     let bin_dir = bin_dir(&sidecar).await?;
-    let env = if fetch { auth_env()? } else { vec![] };
+    let env = if fetch { auth_env().await? } else { vec![] };
     blocking(move || {
         let dir = Path::new(&dir);
         if fetch && has_origin(dir, &bin_dir) {
@@ -149,7 +152,7 @@ pub async fn git_commit(dir: String, message: String, sidecar: State<'_, Arc<Sid
     }
     let bin_dir = bin_dir(&sidecar).await?;
     // Someone who never set up Git commits as their GitHub account, if they're signed in.
-    let account = match saved_token()? {
+    let account = match saved_token().await? {
         Some(token) => user_for(&token).await.ok().flatten(),
         None => None,
     };
@@ -176,7 +179,7 @@ pub async fn git_commit(dir: String, message: String, sidecar: State<'_, Arc<Sid
 #[tauri::command]
 pub async fn git_pull(dir: String, sidecar: State<'_, Arc<Sidecar>>) -> Result<(), String> {
     let bin_dir = bin_dir(&sidecar).await?;
-    let env = auth_env()?;
+    let env = auth_env().await?;
     blocking(move || {
         run_git(Path::new(&dir), &bin_dir, &["pull", "--ff-only", "--quiet"], &env)
             .map(|_| ())
@@ -197,7 +200,7 @@ pub async fn git_pull(dir: String, sidecar: State<'_, Arc<Sidecar>>) -> Result<(
 #[tauri::command]
 pub async fn git_push(dir: String, sidecar: State<'_, Arc<Sidecar>>) -> Result<(), String> {
     let bin_dir = bin_dir(&sidecar).await?;
-    let env = git_auth_env(&token()?);
+    let env = git_auth_env(&token().await?);
     blocking(move || {
         let dir = Path::new(&dir);
         if !has_origin(dir, &bin_dir) {

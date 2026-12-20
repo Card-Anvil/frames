@@ -53,3 +53,44 @@ export const Fails: Story = {
     await expect(args.onCloned).not.toHaveBeenCalled();
   },
 };
+
+/** Signed in: the repositories given to Frame Studio are a click away, and more can be given. */
+export const PicksAGivenRepository: Story = {
+  beforeEach: () => {
+    mocked(api.githubStatus).mockResolvedValue({
+      available: true,
+      account: { login: "ada", name: "Ada", avatarUrl: "" },
+      installUrl: "https://github.com/apps/frame-studio/installations/new",
+    });
+    mocked(api.githubRepositories).mockResolvedValue([
+      {
+        owner: "ada",
+        name: "frames",
+        private: false,
+        htmlUrl: "https://github.com/ada/frames",
+      },
+      {
+        owner: "ada",
+        name: "secret-frames",
+        private: true,
+        htmlUrl: "https://github.com/ada/secret-frames",
+      },
+    ]);
+  },
+  play: async ({ userEvent }) => {
+    await userEvent.click(
+      await screen.findByRole("button", { name: /ada\/secret-frames/ }),
+    );
+    await expect(
+      screen.getByRole("textbox", { name: "Repository" }),
+    ).toHaveValue("github.com/ada/secret-frames");
+    await userEvent.click(
+      screen.getByRole("button", {
+        name: /Not listed\? Give Frame Studio access/,
+      }),
+    );
+    await expect(api.openInBrowser).toHaveBeenCalledWith(
+      "https://github.com/apps/frame-studio/installations/new",
+    );
+  },
+};
