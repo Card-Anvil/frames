@@ -7,7 +7,7 @@ import {
   SelectRoot,
   SelectTrigger,
   SelectValueText,
-} from "./ui/select.js";
+} from "@cardanvil/studio-ui/select";
 
 export interface ToolbarSelectOption {
   readonly value: string;

@@ -1,3 +1,6 @@
+/** The studio's routes, which the sidecar answers once a repository is open. */
+import { sidecar, sidecarFetch, sidecarUrl } from "#/sidecar";
+
 import type {
   Edit,
   EditRejection,
@@ -8,10 +11,10 @@ import type {
   StudioInfo,
 } from "./types.js";
 
-async function get<T>(url: string): Promise<T> {
-  const response = await fetch(url);
+async function get<T>(path: string): Promise<T> {
+  const response = await sidecarFetch(path);
   if (!response.ok) {
-    throw new Error(`${url} → ${String(response.status)}`);
+    throw new Error(`${path} → ${String(response.status)}`);
   }
   return (await response.json()) as T;
 }
@@ -21,8 +24,36 @@ export const getInfo = () => get<StudioInfo>("/api/studio");
 export const getFrames = () =>
   get<{ frames: FrameSummary[] }>("/api/frames").then((body) => body.frames);
 
-export const getFrame = (slug: string) =>
-  get<FramePayload>(`/api/frame?frame=${encodeURIComponent(slug)}`);
+const ASSET_ROUTE = "/api/asset?";
+
+/**
+ * Every asset URL in a payload, made absolute and given the token: the studio writes them as
+ * `/api/asset?u=…` for its own origin, and the window's origin is the app's, not the sidecar's.
+ */
+async function withAssetUrls(value: unknown): Promise<unknown> {
+  if (typeof value === "string") {
+    return value.startsWith(ASSET_ROUTE) ? sidecarUrl(value) : value;
+  }
+  if (Array.isArray(value)) {
+    return Promise.all(value.map(withAssetUrls));
+  }
+  if (typeof value === "object" && value !== null) {
+    const entries = await Promise.all(
+      Object.entries(value).map(
+        async ([key, item]) => [key, await withAssetUrls(item)] as const,
+      ),
+    );
+    return Object.fromEntries(entries);
+  }
+  return value;
+}
+
+export const getFrame = async (slug: string): Promise<FramePayload> => {
+  const payload = await get<FramePayload>(
+    `/api/frame?frame=${encodeURIComponent(slug)}`,
+  );
+  return { ...payload, frame: await withAssetUrls(payload.frame) };
+};
 
 export const getSource = (
   slug: string,
@@ -47,7 +78,7 @@ export async function postEdits(
   edits: readonly Edit[],
   options: { confirmShared?: boolean } = {},
 ): Promise<EditResult> {
-  const response = await fetch("/api/edit", {
+  const response = await sidecarFetch("/api/edit", {
     method: "POST",
     headers: { "content-type": "application/json" },
     body: JSON.stringify({
@@ -73,19 +104,17 @@ export async function postEdits(
     : { ok: false, rejected: body.rejected ?? [] };
 }
 
-/** Live reload channel. Returns an unsubscribe. */
+/** Live reload: the studio's frame events. Returns an unsubscribe. */
 export function subscribe(
   onEvent: (event: { type: string; slug?: string; cause?: string }) => void,
 ): () => void {
-  const source = new EventSource("/api/events");
-  source.onmessage = (message) => {
-    try {
-      onEvent(JSON.parse(message.data as string) as { type: string });
-    } catch {
-      /* a ping or a partial frame */
+  return sidecar.subscribe((event) => {
+    if (
+      event.type === "frame" ||
+      event.type === "frame-error" ||
+      event.type === "frames"
+    ) {
+      onEvent(event);
     }
-  };
-  return () => {
-    source.close();
-  };
+  });
 }

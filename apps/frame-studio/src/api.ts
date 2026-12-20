@@ -6,13 +6,15 @@ import { invoke } from "@tauri-apps/api/core";
 import { open } from "@tauri-apps/plugin-dialog";
 import { openUrl } from "@tauri-apps/plugin-opener";
 
-import type { Greeting } from "#/bindings/Greeting";
+import type { SidecarInfo } from "#/bindings/SidecarInfo";
 
 export const api = {
-  /** `greet` in `src-tauri/src/lib.rs`. */
-  greet: (name: string) => invoke<Greeting>("greet", { name }),
-  /** Asks the user for one file with the system's picker: its path, or null if they cancel. */
-  chooseFile: () => open({ multiple: false, directory: false }),
+  /** Where the sidecar listens: `sidecar_info` in `src-tauri/src/sidecar.rs`. Waits for it. */
+  sidecarInfo: () => invoke<SidecarInfo>("sidecar_info"),
+  /** Asks the user for a folder with the system's picker: its path, or null if they cancel. */
+  chooseFolder: (title: string) => open({ directory: true, title }),
   /** Opens a web page in the user's browser, not the app's window. */
   openInBrowser: (url: string) => openUrl(url),
+  /** Puts `text` on the clipboard. */
+  copyText: (text: string) => navigator.clipboard.writeText(text),
 };

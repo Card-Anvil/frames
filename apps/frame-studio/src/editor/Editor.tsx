@@ -44,7 +44,6 @@ import { MaskPanel } from "./components/MaskPanel.js";
 import { SettingsPanel } from "./components/SettingsPanel.js";
 import { SharedEditDialog } from "./components/SharedEditDialog.js";
 import { ToolbarSelect } from "./components/ToolbarSelect.js";
-import { ColorModeButton } from "./components/ui/color-mode.js";
 import { DEFAULT_SHAPE, describeSelection } from "./lib/cardShape.js";
 import { composite } from "./lib/composite.js";
 import {
@@ -68,17 +67,26 @@ import { isPreviewable } from "./text/singleLine.js";
 
 const noop = () => undefined;
 
+const NO_MASKS: ReadonlySet<string> = new Set();
+const NO_SETTINGS: TemplateSettingValues = {};
+
 /** Stands in for `null` — the base `config.layouts` — in the variant picker. */
 const BASE_VARIANT = "__base__";
 
-export function App(): React.JSX.Element {
+/**
+ * The studio: one frame on the canvas, its boxes, masks, knobs and settings around it. Every
+ * change is written to the frame's source by the sidecar, and comes back as a reload.
+ */
+export function Editor(): React.JSX.Element {
   const [info, setInfo] = useState<StudioInfo | undefined>();
   const [frames, setFrames] = useState<FrameSummary[]>([]);
   const [slug, setSlug] = useState<string | undefined>();
   const [payload, setPayload] = useState<FramePayload | undefined>();
   const [variant, setVariant] = useState<string | null>(null);
-  const [layout, setLayout] = useState<string>("normal");
-  const [slotKey, setSlotKey] = useState<string>("boxes");
+  // What was picked. The layout and box set in use are derived from these below, falling back to
+  // the first there is when the frame underneath no longer has the one picked.
+  const [layoutChoice, setLayout] = useState<string>("normal");
+  const [slotChoice, setSlotKey] = useState<string>("boxes");
   const [shape, setShape] = useState<CardShape>(DEFAULT_SHAPE);
   const [useNyxBorder, setUseNyxBorder] = useState(true);
   const [selected, setSelected] = useState<string | undefined>();
@@ -100,11 +108,16 @@ export function App(): React.JSX.Element {
   const [preset, setPreset] = useState("typical");
   const [useNyxInsert, setUseNyxInsert] = useState(false);
   const [useUBCrowns, setUseUBCrowns] = useState(false);
-  const [maskOverride, setMaskOverride] = useState<ReadonlySet<string>>(
-    new Set(),
-  );
-  /** Template settings changed here, in the shape Card Anvil stores them. */
-  const [settingValues, setSettingValues] = useState<TemplateSettingValues>({});
+  /** Masks turned on by hand, for the frame, variant and layout they were turned on in. */
+  const [maskChoice, setMaskChoice] = useState<{
+    key: string;
+    ids: ReadonlySet<string>;
+  }>({ key: "", ids: NO_MASKS });
+  /** Template settings changed here, in the shape Card Anvil stores them, for one frame. */
+  const [settingChoice, setSettingChoice] = useState<{
+    slug: string | undefined;
+    values: TemplateSettingValues;
+  }>({ slug: undefined, values: {} });
   /** Card Anvil's border color setting — app-wide, not part of the frame. */
   const [borderColor, setBorderColor] = useState<string | null>(null);
 
@@ -157,6 +170,16 @@ export function App(): React.JSX.Element {
     () => variants.find((entry) => entry.variant === variant)?.layouts ?? [],
     [variants, variant],
   );
+  const layout = layouts.includes(layoutChoice)
+    ? layoutChoice
+    : (layouts[0] ?? layoutChoice);
+
+  // A different frame or layout ships different masks, and another frame declares its own
+  // settings: what was chosen for one doesn't carry to the next.
+  const maskKey = `${slug ?? ""}|${variant ?? BASE_VARIANT}|${layout}`;
+  const maskOverride = maskChoice.key === maskKey ? maskChoice.ids : NO_MASKS;
+  const settingValues =
+    settingChoice.slug === slug ? settingChoice.values : NO_SETTINGS;
   const slotsHere = useMemo(
     () =>
       payload?.slots.filter(
@@ -164,9 +187,11 @@ export function App(): React.JSX.Element {
       ) ?? [],
     [payload, variant, layout],
   );
-  const boxSlot = slotsHere.find(
-    (slot) => slot.kind === "boxes" && slot.key === slotKey,
-  );
+  const boxSlots = slotsHere.filter((slot) => slot.kind === "boxes");
+  const slotKey = boxSlots.some((slot) => slot.key === slotChoice)
+    ? slotChoice
+    : (boxSlots[0]?.key ?? slotChoice);
+  const boxSlot = boxSlots.find((slot) => slot.key === slotKey);
   const assetSlot = slotsHere.find((slot) => slot.kind === "assets");
   const maskSlot = slotsHere.find((slot) => slot.kind === "masks");
   const knobSlots = useMemo(
@@ -283,31 +308,6 @@ export function App(): React.JSX.Element {
     ],
   );
 
-  // A different frame or layout ships different masks.
-  useEffect(() => {
-    setMaskOverride(new Set());
-  }, [slug, variant, layout]);
-
-  // Settings belong to a frame; another frame declares its own.
-  useEffect(() => {
-    setSettingValues({});
-  }, [slug]);
-
-  // Keep the layout/slot selection valid as the frame changes underneath.
-  useEffect(() => {
-    const first = layouts[0];
-    if (first !== undefined && !layouts.includes(layout)) {
-      setLayout(first);
-    }
-  }, [layouts, layout]);
-  useEffect(() => {
-    const boxSlots = slotsHere.filter((slot) => slot.kind === "boxes");
-    const first = boxSlots[0];
-    if (first !== undefined && !boxSlots.some((slot) => slot.key === slotKey)) {
-      setSlotKey(first.key);
-    }
-  }, [slotsHere, slotKey]);
-
   /** Sends a batch, recording how to undo it. `shared` is confirmed first. */
   const send = useCallback(
     async (
@@ -319,9 +319,11 @@ export function App(): React.JSX.Element {
         return;
       }
       setStatus("saving…");
-      const result = await postEdits(slug, edits, {
-        ...(options.confirmShared === true ? { confirmShared: true } : {}),
-      });
+      const result = await postEdits(
+        slug,
+        edits,
+        options.confirmShared === true ? { confirmShared: true } : {},
+      );
 
       if (result.shared) {
         setPendingShared({ edits, shared: result.shared });
@@ -439,9 +441,8 @@ export function App(): React.JSX.Element {
   const editable = info?.writeEnabled === true;
 
   return (
-    <Grid templateRows="auto 1fr" h="100vh">
+    <Grid templateRows="auto 1fr" h="full" minH="0">
       <HStack gap="3" px="3" py="2" borderBottomWidth="1px" flexWrap="wrap">
-        <Text fontWeight="bold">Frame Studio</Text>
         <ToolbarSelect
           label="Frame"
           width="200px"
@@ -518,8 +519,6 @@ export function App(): React.JSX.Element {
           }}
         />
 
-        <ColorModeButton size="xs" />
-
         {!editable && <Badge colorPalette="yellow">read-only</Badge>}
         {composed.fallbackNote !== undefined && (
           <Badge colorPalette="yellow" title={composed.fallbackNote}>
@@ -563,13 +562,11 @@ export function App(): React.JSX.Element {
             masks={masks}
             enabled={maskOverride}
             onToggle={(id) => {
-              setMaskOverride((current) => {
-                const next = new Set(current);
-                if (!next.delete(id)) {
-                  next.add(id);
-                }
-                return next;
-              });
+              const next = new Set(maskOverride);
+              if (!next.delete(id)) {
+                next.add(id);
+              }
+              setMaskChoice({ key: maskKey, ids: next });
             }}
           />
         </VStack>
@@ -642,9 +639,10 @@ export function App(): React.JSX.Element {
             borderState={overrideState.border}
             onBorderColorChange={setBorderColor}
             onChange={(entry, value) => {
-              setSettingValues((current) =>
-                withSetting(current, entry, layout, value),
-              );
+              setSettingChoice({
+                slug,
+                values: withSetting(settingValues, entry, layout, value),
+              });
             }}
           />
           <VStack align="stretch" gap="1" p="3" borderBottomWidth="1px">

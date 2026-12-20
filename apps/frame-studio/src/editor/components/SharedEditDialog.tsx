@@ -11,7 +11,7 @@ import {
   DialogHeader,
   DialogRoot,
   DialogTitle,
-} from "./ui/dialog.js";
+} from "#/components/ui/dialog";
 
 export interface SharedEditDialogProps {
   shared: readonly Impact[];

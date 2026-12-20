@@ -87,8 +87,13 @@ The desktop app for making and managing a frames repository, scaffolded from
   `@cardanvil/studio-ui/theme`. Never published.
 - `crates/studio-core` (`frame-studio-core`) — the Rust logic the app's commands call, tested on its
   own. The root `Cargo.toml` is the workspace: `crates/*` and `apps/*/src-tauri`.
-- `packages/frame-studio` (`@cardanvil/frame-studio-web`) — the browser studio `frame-kit studio`
-  serves. It is being ported into the app, and goes when it is.
+- `apps/frame-studio/sidecar` — the Node process the app starts beside its window
+  (`src-tauri/src/sidecar.rs`). It hosts what needs Node: frame-kit's `./studio` (the loaded frames
+  and the edit engine) and the preview build Card Anvil links. The window reaches it over HTTP on
+  127.0.0.1 with a token, through `src/sidecar.ts` only, which Storybook mocks. `pnpm sidecar:build`
+  bundles it to `sidecar/dist/main.js`; `tauri dev` runs that first. Types both sides share are in
+  `src/sidecarProtocol.ts`.
+- `apps/frame-studio/src/editor` — the studio itself: canvas, boxes, masks, knobs and settings.
 
 Rules for the app:
 

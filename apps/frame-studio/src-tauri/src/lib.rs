@@ -1,13 +1,12 @@
-//! The desktop app: Tauri commands over `frame-studio-core`. The window only shows what these answer; the
-//! work happens in the core.
+//! The desktop app: Tauri commands over `frame-studio-core`, and the sidecar that hosts frame-kit.
+//! The window only shows what these answer; the work happens in the core and the sidecar.
 
-use frame_studio_core::Greeting;
+mod sidecar;
 
-/// Greets `name`. A command converts between the core and the front end, and does nothing else.
-#[tauri::command]
-fn greet(name: &str) -> Greeting {
-    frame_studio_core::greet(name)
-}
+use std::sync::Arc;
+
+use sidecar::Sidecar;
+use tauri::Manager;
 
 /// Opens the main window from its entry in `tauri.conf.json`, which leaves that to this
 /// (`"create": false`), so the window can be shaped in code as it opens.
@@ -51,11 +50,21 @@ pub fn run() {
         builder.plugin(tauri_plugin_process::init()).plugin(updater)
     };
     builder
+        .manage(Arc::new(Sidecar::new()))
         .setup(|app| {
+            // A sidecar that won't start is reported by `sidecar_info`, in the window.
+            if let Err(error) = sidecar::start(app.handle()) {
+                eprintln!("{error}");
+            }
             open_main_window(app)?;
             Ok(())
         })
-        .invoke_handler(tauri::generate_handler![greet])
-        .run(tauri::generate_context!())
-        .expect("the app failed to start");
+        .invoke_handler(tauri::generate_handler![sidecar::sidecar_info])
+        .build(tauri::generate_context!())
+        .expect("the app failed to start")
+        .run(|app, event| {
+            if let tauri::RunEvent::Exit = event {
+                app.state::<Arc<Sidecar>>().stop();
+            }
+        });
 }
