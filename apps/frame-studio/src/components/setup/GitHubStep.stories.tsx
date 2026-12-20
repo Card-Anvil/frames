@@ -1,0 +1,117 @@
+import type { Meta, StoryObj } from "@storybook/react-vite";
+import { expect, mocked } from "storybook/test";
+
+import { api } from "#/api";
+import type { GitHubAccount } from "#/bindings/GitHubAccount";
+
+import { GitHubStep } from "./GitHubStep";
+
+const ADA: GitHubAccount = {
+  login: "ada",
+  name: "Ada Lovelace",
+  avatarUrl: "data:image/gif;base64,R0lGODlhAQABAAAAACw=",
+};
+
+/** GitHub approving the sign-in under way, in a story that waits on it. */
+let approve: (account: GitHubAccount) => void = () => undefined;
+
+const meta = {
+  component: GitHubStep,
+} satisfies Meta<typeof GitHubStep>;
+
+export default meta;
+type Story = StoryObj<typeof meta>;
+
+/**
+ * Signing in: the code to enter, which the button copies before opening GitHub, then who signed
+ * in once GitHub says so.
+ */
+export const SignsIn: Story = {
+  beforeEach: () => {
+    mocked(api.githubSignInFinish).mockReturnValue(
+      new Promise((resolve) => {
+        approve = resolve;
+      }),
+    );
+  },
+  play: async ({ canvas, userEvent }) => {
+    await userEvent.click(
+      await canvas.findByRole("button", { name: "Sign in with GitHub" }),
+    );
+    await expect(await canvas.findByLabelText("Your code")).toHaveTextContent(
+      "WDJB-MJHT",
+    );
+    await userEvent.click(
+      canvas.getByRole("button", { name: "Copy the code and open GitHub" }),
+    );
+    await expect(api.copyText).toHaveBeenCalledWith("WDJB-MJHT");
+    await expect(api.openInBrowser).toHaveBeenCalledWith(
+      "https://github.com/login/device",
+    );
+    approve(ADA);
+    await expect(await canvas.findByText(/Signed in as/)).toHaveTextContent(
+      "Signed in as ada.",
+    );
+  },
+};
+
+/** Signed in already: who, and a way out. */
+export const SignedIn: Story = {
+  beforeEach: () => {
+    mocked(api.githubStatus).mockResolvedValue({
+      available: true,
+      account: ADA,
+    });
+  },
+  play: async ({ canvas, userEvent }) => {
+    await expect(await canvas.findByText(/Signed in as/)).toBeVisible();
+    await userEvent.click(canvas.getByRole("button", { name: "Sign out" }));
+    await expect(api.githubSignOut).toHaveBeenCalled();
+    await expect(
+      await canvas.findByRole("button", { name: "Sign in with GitHub" }),
+    ).toBeVisible();
+  },
+};
+
+/** Cancelling stops the wait, and offers signing in again. */
+export const CancelsSigningIn: Story = {
+  beforeEach: () => {
+    mocked(api.githubSignInFinish).mockReturnValue(
+      new Promise((_, reject) => {
+        // What Rust answers once the wait is cancelled.
+        mocked(api.githubSignInCancel).mockImplementation(async () => {
+          reject(new Error("The sign-in was cancelled."));
+          return undefined;
+        });
+      }),
+    );
+  },
+  play: async ({ canvas, userEvent }) => {
+    await userEvent.click(
+      await canvas.findByRole("button", { name: "Sign in with GitHub" }),
+    );
+    await userEvent.click(
+      await canvas.findByRole("button", { name: "Cancel" }),
+    );
+    await expect(api.githubSignInCancel).toHaveBeenCalled();
+    await expect(
+      await canvas.findByRole("button", { name: "Sign in with GitHub" }),
+    ).toBeVisible();
+  },
+};
+
+/** A build with no OAuth app, such as a development build: it says so, with nothing to press. */
+export const Unavailable: Story = {
+  beforeEach: () => {
+    mocked(api.githubStatus).mockResolvedValue({
+      available: false,
+      account: null,
+    });
+  },
+  play: async ({ canvas }) => {
+    await expect(
+      await canvas.findByText(/can't sign in to GitHub/),
+    ).toBeVisible();
+    await expect(canvas.queryByRole("button")).toBeNull();
+  },
+};

@@ -35,7 +35,12 @@ sb.mock(import("@tauri-apps/api/window"));
 const PREVIEW_DIR =
   "C:\\Users\\ada\\AppData\\Roaming\\io.github.card-anvil.frames.frame-studio\\preview";
 
-const NO_REPO = { root: null, previewDir: PREVIEW_DIR, preview: null };
+const NO_REPO = {
+  root: null,
+  previewDir: PREVIEW_DIR,
+  preview: null,
+  install: null,
+};
 
 const preview: Preview = {
   // The app's own system: the shared theme, and its layer over it (`src/theme.ts`).
@@ -49,6 +54,21 @@ const preview: Preview = {
     mocked(api.chooseFolder).mockResolvedValue(null);
     mocked(api.copyText).mockResolvedValue();
     mocked(api.linkInCardAnvil).mockResolvedValue();
+    // Git installed, and GitHub able to sign in but signed out.
+    mocked(api.gitStatus).mockResolvedValue({ version: "2.47.1" });
+    mocked(api.githubStatus).mockResolvedValue({
+      available: true,
+      account: null,
+    });
+    mocked(api.githubSignInStart).mockResolvedValue({
+      userCode: "WDJB-MJHT",
+      verificationUri: "https://github.com/login/device",
+      expiresIn: 899,
+    });
+    // Waiting on the user, until a story says otherwise.
+    mocked(api.githubSignInFinish).mockReturnValue(new Promise(() => {}));
+    mocked(api.githubSignInCancel).mockResolvedValue(undefined);
+    mocked(api.githubSignOut).mockResolvedValue(undefined);
     // The sidecar with no repository open; a story opens one with `mocked(sidecar.repo)`.
     mocked(sidecar.repo).mockResolvedValue(NO_REPO);
     mocked(sidecar.openRepo).mockImplementation(async (root) => ({
@@ -62,6 +82,7 @@ const preview: Preview = {
       },
     }));
     mocked(sidecar.closeRepo).mockResolvedValue(NO_REPO);
+    mocked(sidecar.retryInstall).mockResolvedValue(NO_REPO);
     mocked(sidecar.subscribe).mockReturnValue(() => {});
     mocked(api.openInBrowser).mockResolvedValue();
     mocked(check).mockResolvedValue(null);

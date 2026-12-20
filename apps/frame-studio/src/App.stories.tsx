@@ -3,8 +3,9 @@ import { expect, mocked, screen, waitFor } from "storybook/test";
 
 import { api } from "#/api";
 import { sidecar } from "#/sidecar";
-import type { RepoState } from "#/sidecarProtocol";
+import type { RepoState, SidecarEvent } from "#/sidecarProtocol";
 import { useRecentRepos } from "#/stores/recentRepos";
+import { useSetup } from "#/stores/setup";
 
 import { App } from "./App";
 
@@ -25,6 +26,7 @@ const OPEN: RepoState = {
     },
     error: null,
   },
+  install: null,
 };
 
 const meta = {
@@ -32,11 +34,37 @@ const meta = {
   parameters: { layout: "fullscreen" },
   beforeEach: () => {
     useRecentRepos.getState().reset();
+    // Past the first run's setup, but for the story that shows it.
+    useSetup.getState().finish();
   },
 } satisfies Meta<typeof App>;
 
 export default meta;
 type Story = StoryObj<typeof meta>;
+
+/** The first run: the setup comes first, then the start screen. */
+export const FirstRun: Story = {
+  beforeEach: () => {
+    useSetup.getState().reopen();
+  },
+  play: async ({ canvas, userEvent }) => {
+    await expect(
+      await canvas.findByRole("heading", { name: "Set up Frame Studio" }),
+    ).toBeVisible();
+    await userEvent.click(canvas.getByRole("button", { name: "Continue" }));
+    await expect(
+      await canvas.findByRole("button", { name: "Open a folder…" }),
+    ).toBeVisible();
+    await expect(useSetup.getState().done).toBe(true);
+    // And back again.
+    await userEvent.click(
+      canvas.getByRole("button", { name: "Git and GitHub setup" }),
+    );
+    await expect(
+      await canvas.findByRole("heading", { name: "Set up Frame Studio" }),
+    ).toBeVisible();
+  },
+};
 
 /** The start screen: nothing open yet, and a folder opened before. */
 export const Start: Story = {
@@ -72,6 +100,50 @@ export const OpensAFolder: Story = {
       "frames",
     );
     await expect(useRecentRepos.getState().roots).toEqual([ROOT]);
+  },
+};
+
+/**
+ * A repository fresh from GitHub has no dependencies: the sidecar installs them, and the editor
+ * opens once it has.
+ */
+export const InstallsThenOpens: Story = {
+  beforeEach: () => {
+    mocked(api.chooseFolder).mockResolvedValue(ROOT);
+    mocked(sidecar.openRepo).mockResolvedValue({
+      ...OPEN,
+      preview: null,
+      install: { state: "running", log: [], error: null },
+    });
+  },
+  play: async ({ canvas, userEvent }) => {
+    await userEvent.click(
+      await canvas.findByRole("button", { name: "Open a folder…" }),
+    );
+    await expect(
+      await canvas.findByText("Getting this repository ready"),
+    ).toBeVisible();
+    // What the sidecar says next: some output, then that the repository is open.
+    const send = (event: SidecarEvent) => {
+      for (const [listener] of mocked(sidecar.subscribe).mock.calls) {
+        listener(event);
+      }
+    };
+    send({
+      type: "install",
+      status: { state: "running", log: ["Packages: +96"], error: null },
+    });
+    await expect(await canvas.findByRole("log")).toHaveTextContent(
+      "Packages: +96",
+    );
+    mocked(sidecar.repo).mockResolvedValue(OPEN);
+    send({ type: "repo", root: ROOT });
+    await expect(
+      await canvas.findByRole("button", { name: "Close repository" }),
+    ).toBeVisible();
+    await expect(
+      canvas.queryByText("Getting this repository ready"),
+    ).toBeNull();
   },
 };
 

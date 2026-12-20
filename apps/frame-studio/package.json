@@ -7,6 +7,7 @@
     "dev": "pnpm --filter @cardanvil/studio-ui typegen && vite",
     "build": "pnpm --filter @cardanvil/studio-ui typegen && tsc --noEmit && vite build",
     "sidecar:build": "vite build -c sidecar/vite.config.ts sidecar",
+    "sidecar:stage": "node scripts/stage-sidecar.ts",
     "tauri": "tauri",
     "icons": "node scripts/icons.ts",
     "typecheck": "pnpm --filter @cardanvil/studio-ui typegen && tsc --noEmit && tsc --noEmit -p sidecar",
