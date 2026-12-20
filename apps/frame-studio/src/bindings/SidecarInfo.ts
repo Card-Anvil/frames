@@ -17,4 +17,9 @@ export type SidecarInfo = {
    * The folder the preview build writes to, for Card Anvil's linked folder.
    */
   previewDir: string;
+  /**
+   * Where the sidecar wrote `node` and `pnpm` shims, for the Git commands the app runs: a
+   * repository's hooks call them.
+   */
+  binDir: string;
 };

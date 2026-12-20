@@ -91,6 +91,7 @@ pub fn read_poll(body: &str) -> Poll {
 /// GitHub's `GET /user`, the parts the app keeps.
 #[derive(Debug, Clone, Deserialize)]
 pub struct GitHubUser {
+    pub id: u64,
     pub login: String,
     #[serde(default)]
     pub name: Option<String>,
@@ -168,7 +169,7 @@ mod tests {
     #[test]
     fn reads_an_account_without_a_name() {
         let user: GitHubUser = serde_json::from_str(
-            r#"{"login":"ada","name":null,"avatar_url":"https://avatars.githubusercontent.com/u/1"}"#,
+            r#"{"id":1,"login":"ada","name":null,"avatar_url":"https://avatars.githubusercontent.com/u/1"}"#,
         )
         .unwrap();
         assert_eq!(

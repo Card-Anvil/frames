@@ -6,7 +6,7 @@ measured rather than assumed, and it decides the shape of anything built on top.
 
 ## The path today
 
-A frame author works in a repository — [frame-template] is one set up for it —
+A frame author works in a repository — [Frame Studio] makes one set up for it —
 and presses **Release**. That builds a `.cardframe` per frame and publishes them
 to a GitHub release, together with `frame-index.json` describing the set.
 
@@ -113,8 +113,9 @@ minor mean.
 
 - [`README.md`](../README.md) — authoring a frame, and the bundle format
 - [`packages/frame-kit/README.md`](../packages/frame-kit/README.md) — the contract package
-- [frame-template] — a repository set up to build and release frames
+- [Frame Studio] — the desktop app that makes a repository set up to build and
+  release frames, and edits the frames in it
 - Card Anvil's `docs/third-party-frames.md` — what happens once a bundle reaches
   the app: installing, linking a folder, and every check a bundle goes through
 
-[frame-template]: https://github.com/Card-Anvil/frame-template
+[Frame Studio]: ../apps/frame-studio

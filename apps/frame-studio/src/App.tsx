@@ -1,8 +1,11 @@
-import { Box, Button, Center, Grid, Spinner } from "@chakra-ui/react";
+import { Box, Button, Center, Flex, Grid, Spinner } from "@chakra-ui/react";
 import { LuFolderClosed } from "react-icons/lu";
 
 import { AppHeader } from "#/components/AppHeader";
 import { InstallScreen } from "#/components/InstallScreen";
+import { NewFrameDialog } from "#/components/NewFrameDialog";
+import { PublishButton } from "#/components/PublishButton";
+import { ScaffoldNotice } from "#/components/ScaffoldNotice";
 import { PreviewDrawer } from "#/components/PreviewDrawer";
 import { SetupScreen } from "#/components/setup/SetupScreen";
 import { StartScreen } from "#/components/StartScreen";
@@ -29,6 +32,13 @@ export function App() {
             status={repo.state.preview}
           />
         )}
+        {/* Once its frames have loaded: until then the sidecar has no repository to change. */}
+        {root !== null && repo.state?.preview != null && (
+          <>
+            <NewFrameDialog />
+            <PublishButton key={root} root={root} />
+          </>
+        )}
         {root !== null && (
           <Button size="sm" variant="ghost" onClick={() => void repo.close()}>
             <LuFolderClosed />
@@ -46,6 +56,7 @@ export function App() {
         ) : root === null ? (
           <StartScreen
             onSetup={setup.reopen}
+            onCreate={repo.create}
             opening={repo.opening}
             onOpen={(next) => void repo.open(next)}
           />
@@ -57,7 +68,12 @@ export function App() {
           />
         ) : (
           // Keyed by folder: another repository starts the editor afresh.
-          <Editor key={root} />
+          <Flex key={root} direction="column" h="full">
+            {repo.state.preview !== null && <ScaffoldNotice />}
+            <Box flex="1" minH="0">
+              <Editor />
+            </Box>
+          </Flex>
         )}
       </Box>
     </Grid>

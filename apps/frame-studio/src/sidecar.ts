@@ -5,7 +5,14 @@
  */
 import { api } from "#/api";
 import type { SidecarInfo } from "#/bindings/SidecarInfo";
-import type { RepoState, SidecarEvent } from "#/sidecarProtocol";
+import type {
+  NewFrameOptions,
+  NewFrameRequest,
+  NewRepoRequest,
+  RepoState,
+  ScaffoldStatus,
+  SidecarEvent,
+} from "#/sidecarProtocol";
 
 let connecting: Promise<SidecarInfo> | undefined;
 
@@ -96,6 +103,19 @@ export const sidecar = {
   repo: () => json<RepoState>(sidecarFetch("/api/repo")),
   /** Opens the frames repository in `root`, closing any other. Resolves once its frames load. */
   openRepo: (root: string) => json<RepoState>(post("/api/repo", { root })),
+  /** Makes a new repository in an empty folder, and opens it. */
+  createRepo: (request: NewRepoRequest) =>
+    json<RepoState>(post("/api/repos/new", request)),
+  /** What the new-frame form offers for the open repository. */
+  newFrameOptions: () => json<NewFrameOptions>(sidecarFetch("/api/frames/new")),
+  /** Writes a new frame into the open repository. */
+  createFrame: (request: NewFrameRequest) =>
+    json<{ slug: string }>(post("/api/frames/new", request)),
+  /** How the open repository's template compares with the app's. */
+  scaffoldStatus: () => json<ScaffoldStatus>(sidecarFetch("/api/scaffold")),
+  /** Brings the open repository's template up to date. */
+  migrateScaffold: () =>
+    json<ScaffoldStatus>(post("/api/scaffold/migrate", {})),
   /** Installs the chosen repository's dependencies again, after an install that failed. */
   retryInstall: () => json<RepoState>(post("/api/repo/install", {})),
   /** Closes the open repository and empties the preview folder. */

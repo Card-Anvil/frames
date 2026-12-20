@@ -19,6 +19,9 @@ pub struct SidecarInfo {
     pub token: String,
     /// The folder the preview build writes to, for Card Anvil's linked folder.
     pub preview_dir: String,
+    /// Where the sidecar wrote `node` and `pnpm` shims, for the Git commands the app runs: a
+    /// repository's hooks call them.
+    pub bin_dir: String,
 }
 
 /// The sidecar's address, if `line` is its ready line; `None` for any other output.
@@ -33,13 +36,14 @@ mod tests {
 
     #[test]
     fn reads_the_ready_line() {
-        let line = "frame-studio-sidecar ready {\"port\":4620,\"token\":\"abc\",\"previewDir\":\"C:/p\"}\r\n";
+        let line = "frame-studio-sidecar ready {\"port\":4620,\"token\":\"abc\",\"previewDir\":\"C:/p\",\"binDir\":\"C:/bin\"}\r\n";
         assert_eq!(
             parse_ready_line(line),
             Some(SidecarInfo {
                 port: 4620,
                 token: "abc".into(),
-                preview_dir: "C:/p".into()
+                preview_dir: "C:/p".into(),
+                bin_dir: "C:/bin".into()
             })
         );
     }
@@ -56,8 +60,12 @@ mod tests {
             port: 1,
             token: "t".into(),
             preview_dir: "d".into(),
+            bin_dir: "b".into(),
         };
         let json = serde_json::to_value(info).unwrap();
-        assert_eq!(json, serde_json::json!({ "port": 1, "token": "t", "previewDir": "d" }));
+        assert_eq!(
+            json,
+            serde_json::json!({ "port": 1, "token": "t", "previewDir": "d", "binDir": "b" })
+        );
     }
 }

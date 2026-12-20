@@ -9,6 +9,8 @@ import { openUrl } from "@tauri-apps/plugin-opener";
 import type { GitHubAccount } from "#/bindings/GitHubAccount";
 import type { GitHubStatus } from "#/bindings/GitHubStatus";
 import type { GitStatus } from "#/bindings/GitStatus";
+import type { NewGitHubRepo } from "#/bindings/NewGitHubRepo";
+import type { PublishedRepo } from "#/bindings/PublishedRepo";
 import type { SidecarInfo } from "#/bindings/SidecarInfo";
 import type { SignInCode } from "#/bindings/SignInCode";
 
@@ -37,6 +39,14 @@ export const api = {
   githubSignInCancel: () => invoke<undefined>("github_sign_in_cancel"),
   /** Forgets the GitHub token. */
   githubSignOut: () => invoke<undefined>("github_sign_out"),
+  /** `dir`'s `origin` URL, or null for a folder that isn't on GitHub yet. */
+  gitRemote: (dir: string) => invoke<string | null>("git_remote", { dir }),
+  /** Makes `repo` on GitHub, commits everything in `dir` and pushes it (`src-tauri/src/publish.rs`). */
+  githubPublish: (dir: string, repo: NewGitHubRepo) =>
+    invoke<PublishedRepo>("github_publish", { dir, repo }),
+  /** Clones a GitHub repository into a new folder under `parent`; resolves to that folder. */
+  githubClone: (source: string, parent: string) =>
+    invoke<string>("github_clone", { source, parent }),
   /** Puts `text` on the clipboard. */
   copyText: (text: string) => navigator.clipboard.writeText(text),
 };

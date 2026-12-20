@@ -10,9 +10,10 @@ pnpm add -D @cardanvil/frame-kit zod
 `zod` is a peer dependency — the frame types are inferred from zod schemas, so you and this package
 must share one copy.
 
-> **Building a frame?** Start from
-> [Card-Anvil/frame-template](https://github.com/Card-Anvil/frame-template) instead of wiring this up
-> by hand. This package is the contract underneath it.
+> **Building a frame?** Start with
+> [Frame Studio](https://github.com/Card-Anvil/frames/tree/trunk/apps/frame-studio), which makes a
+> repository set up for it, instead of wiring this up by hand. This package is the contract
+> underneath it.
 
 ## A frame is data
 

@@ -62,3 +62,68 @@ export type SidecarEvent =
       readonly cause: "self" | "external";
     }
   | { readonly type: "frames"; readonly frames: readonly unknown[] };
+
+/** The layouts a new frame can start with (`sidecar/scaffold/layouts.ts`). */
+export type NewFrameLayout =
+  | "normal"
+  | "token"
+  | "saga"
+  | "normal_planeswalker"
+  | "normal_station";
+
+/** `POST /api/frames/new`: a frame for the open repository. */
+export interface NewFrameRequest {
+  readonly name: string;
+  /** Its folder and file name: lower-case kebab. */
+  readonly slug: string;
+  /** Reverse-DNS, and never changed once released: `io.github.ada.parchment`. */
+  readonly id: string;
+  readonly description: string;
+  readonly author: string;
+  /** An SPDX licence, such as `CC-BY-4.0`. */
+  readonly license: string;
+  readonly layouts: readonly NewFrameLayout[];
+  /** Checked on every run but never released: an example to read. */
+  readonly private?: boolean;
+}
+
+/** A layout the new-frame form offers. */
+export interface LayoutChoice {
+  readonly key: NewFrameLayout;
+  readonly label: string;
+  readonly description: string;
+  /** False when the repository's frame-kit is too old for it. */
+  readonly available: boolean;
+}
+
+/** `GET /api/frames/new`: what the new-frame form starts from. */
+export interface NewFrameOptions {
+  readonly layouts: readonly LayoutChoice[];
+  /** The GitHub owner of the repository's `origin`, for a suggested id. */
+  readonly owner: string | null;
+  /** Git's `user.name`, for the author. */
+  readonly author: string | null;
+}
+
+/** `POST /api/repos/new`: a new frames repository, made in an empty folder and opened. */
+export interface NewRepoRequest {
+  /** An empty folder, or one to make. */
+  readonly dir: string;
+  readonly name: string;
+  readonly description: string;
+  /** Who the licence names. */
+  readonly author: string;
+}
+
+/** `GET /api/scaffold`: how the open repository's template compares with the app's. */
+export interface ScaffoldStatus {
+  /** False for a repository Frame Studio didn't make and the template didn't either. */
+  readonly managed: boolean;
+  readonly version: number;
+  readonly latest: number;
+  /** What bringing it up to date would change, oldest first. */
+  readonly pending: readonly {
+    readonly to: number;
+    readonly summary: string;
+  }[];
+}

@@ -119,6 +119,20 @@ Rules for the app:
   app doesn't carry. GitHub sign-in is the device flow (`src-tauri/src/github.rs`), with the token
   in the system keychain; it never reaches the window. It needs the OAuth app's client id at build
   time, from the `FRAME_STUDIO_GITHUB_CLIENT_ID` variable; a build without one says it can't sign in.
+- **Frame Studio makes frames repositories; frame-template is retired.** The template it writes is
+  `apps/frame-studio/sidecar/scaffold/template` (`.tmpl` files, so no tool here reads them as this
+  repo's own), with an example frame whose art `sidecar/scaffold/art.ts` draws: no binary is
+  checked in. The new-frame form (`sidecar/scaffold/newFrame.ts`) writes a frame per layout in
+  `sidecar/scaffold/layouts.ts`, offering only those the repository's frame-kit knows. **A change
+  to the template that an existing repository needs is a migration**: raise `SCAFFOLD_VERSION`
+  and add a step to `MIGRATIONS` (`sidecar/scaffold/migrations.ts`); a repository records its
+  version in `package.json`'s `frameStudio.scaffold`, and the window offers what it is missing.
+- **Publishing and cloning are Rust's** (`src-tauri/src/publish.rs`), since they need the token:
+  GitHub's API is called with it, and Git is handed it in `GIT_CONFIG_*` variables, never on its
+  command line. Git runs with the sidecar's `node` and `pnpm` shims first on the path
+  (`sidecar/shims.ts`), because a repository's pre-commit hook runs pnpm and users have neither.
+  A first commit from someone with no Git identity uses their GitHub name and private noreply
+  address.
 - **Shared state lives in a Zustand store** in `src/stores/` (`recentRepos.ts` is the pattern):
   select the slice a component needs, never the whole store.
 - **Imports inside the app use `#/`** (`#/components/AppHeader`).

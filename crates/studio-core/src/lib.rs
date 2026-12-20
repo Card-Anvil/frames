@@ -2,4 +2,5 @@
 
 pub mod git;
 pub mod github;
+pub mod publish;
 pub mod sidecar;
