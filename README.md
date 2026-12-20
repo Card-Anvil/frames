@@ -620,10 +620,11 @@ one place to change each of them.
 ## Designing boxes visually
 
 ```bash
-pnpm studio
+pnpm tauri-dev
 ```
 
-Serves a visual editor at <http://localhost:4620>: every frame in the workspace,
+Opens Frame Studio, the desktop app in `apps/frame-studio`. Open this folder (or any frames
+repository) and it shows every frame in it,
 every layout, every box drawn over the real frame art. Drag or resize a box, or
 type in the inspector, and the literal in the source is rewritten — just that
 number, with comments and formatting untouched.
@@ -682,11 +683,9 @@ into a dozen layouts — so a field shows `shared ×N` when other box sets read 
 same literal, and an edit to one asks for confirmation, listing every layout it
 moves.
 
-`--no-write` opens it read-only, `--port` moves it, `--frame <slug>` narrows it. To
-work on the studio's own UI, `pnpm studio:dev` serves it from source with hot
-reloading on the same port as the API.
-It needs TypeScript installed, and it writes to your working tree, so run it on
-a clean one.
+It writes to your working tree, so open a clean one. While a repository is open,
+the app also builds its frames into a preview folder; **Preview in Card Anvil**
+in its header shows that folder, to link in Card Anvil's Frame Gallery once.
 
 ## Validate your frame
 

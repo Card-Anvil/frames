@@ -1,4 +1,4 @@
-import type { FramePath } from "../../../manifest/walk.js";
+import type { FramePath } from "../../manifest/walk.js";
 import { type ResolveContext, resolveFramePath } from "./resolvePath.js";
 
 /** A box set the studio can address, as `session.ts` enumerates them. */

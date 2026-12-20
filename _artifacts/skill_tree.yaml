@@ -18,7 +18,7 @@ skills:
       two-colour blend, reading report.json failures, turning boxes.draft.ts
       into the frame's boxes, or colouring a template whose shapes are coloured
       in code, such as Proxyshop's vector templates. Not for hand-drawn art,
-      tuning boxes visually (frame-kit studio), or packaging frames (frame-kit
+      tuning boxes visually (Frame Studio), or packaging frames (frame-kit
       validate/build).
     sources:
       - Card-Anvil/frames:packages/frame-kit/src/cli/psd/*.ts

@@ -4,11 +4,8 @@ import {
   CardBoxesSchema,
   LayoutConfigSchema,
   SecondFaceBoxesSchema,
-} from "../../schema/frame.js";
-import {
-  FrameAssetsSchema,
-  LayoutMasksSchema,
-} from "../../schema/frameAssets.js";
+} from "../schema/frame.js";
+import { FrameAssetsSchema, LayoutMasksSchema } from "../schema/frameAssets.js";
 
 /**
  * What a `LayoutConfig` slot holds.

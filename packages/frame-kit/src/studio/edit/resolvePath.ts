@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import type ts from "typescript";
 
-import { type FramePath, formatPath } from "../../../manifest/walk.js";
+import { type FramePath, formatPath } from "../../manifest/walk.js";
 import { resolveModuleFile } from "./resolveModule.js";
 import { type SourceIndex, isUnderRoot, normalizeFile } from "./sourceIndex.js";
 import type { TypeScriptApi } from "./ts.js";

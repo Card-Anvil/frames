@@ -61,7 +61,7 @@ export interface SourceWatcher {
 /**
  * Watches directories and delivers debounced, non-overlapping change batches.
  *
- * Shared by `frame-kit build --watch` and `frame-kit studio`, which need the
+ * Shared by `frame-kit build --watch` and the studio (`./studio`), which need the
  * same three things and get them wrong in the same three ways otherwise:
  * coalescing a burst of events from one save, never running two handlers at
  * once, and surviving a handler that throws.

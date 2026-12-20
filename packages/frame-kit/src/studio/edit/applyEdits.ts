@@ -1,8 +1,8 @@
 import { createHash } from "node:crypto";
 
-import type { FramePath } from "../../../manifest/walk.js";
-import { formatPath, getAtPath } from "../../../manifest/walk.js";
-import { writeFileAtomic } from "../../atomic.js";
+import type { FramePath } from "../../manifest/walk.js";
+import { formatPath, getAtPath } from "../../manifest/walk.js";
+import { writeFileAtomic } from "../../cli/atomic.js";
 import {
   type ResolveContext,
   type SourceLocation,

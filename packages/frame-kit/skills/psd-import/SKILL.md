@@ -1,7 +1,7 @@
 ---
 name: psd-import
 description: >
-  Use when building a Card Anvil frame's art from a layered Photoshop template (.psd), such as a Proxyshop template: writing or fixing a `frame-kit psd` recipe, exporting layer combinations from Photoshop, generating the frame's sheets, crops, crowns and masks, checking the two-colour blend, reading report.json failures, turning boxes.draft.ts into the frame's boxes, or colouring a template whose shapes are coloured in code, such as Proxyshop's vector templates. Not for hand-drawn art, tuning boxes visually (frame-kit studio), or packaging frames (frame-kit validate/build).
+  Use when building a Card Anvil frame's art from a layered Photoshop template (.psd), such as a Proxyshop template: writing or fixing a `frame-kit psd` recipe, exporting layer combinations from Photoshop, generating the frame's sheets, crops, crowns and masks, checking the two-colour blend, reading report.json failures, turning boxes.draft.ts into the frame's boxes, or colouring a template whose shapes are coloured in code, such as Proxyshop's vector templates. Not for hand-drawn art, tuning boxes visually (Frame Studio), or packaging frames (frame-kit validate/build).
 metadata:
   purpose: >
     Convert a layered Photoshop or Proxyshop template into a Card Anvil frame's assets and starting boxes with `frame-kit psd export` and `frame-kit psd assets`, driven by a JSON recipe.
@@ -83,7 +83,7 @@ Then:
    `export { default as w } from "./w.png";`. The command never writes code.
 8. Copy values from `.psd-export/<frame>/boxes.draft.ts` into the frame's
    `boxes.ts`, using `report.placements` for crop groups such as the p/t plate.
-   Then the user tunes the boxes in `frame-kit studio` and against real
+   Then the user tunes the boxes in Frame Studio and against real
    renders.
 9. Run `frame-kit validate`.
 

@@ -326,7 +326,7 @@ export function draftBoxesSource(
 ): string {
   const lines = [
     "// Drafted by `frame-kit psd assets` from layers.json. Starting values only:",
-    "// curate them into the frame's boxes.ts, then tune in `frame-kit studio`.",
+    "// curate them into the frame's boxes.ts, then tune in Frame Studio.",
     "// fontSize is the PSD's effective type size: px x 0.75 (frame-kit px = pt x 4/3).",
     "",
     "export const draft = {",

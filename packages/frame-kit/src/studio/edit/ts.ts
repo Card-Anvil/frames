@@ -1,4 +1,4 @@
-import { PackagingError } from "../../errors.js";
+import { PackagingError } from "../../cli/errors.js";
 
 export type TypeScriptApi = typeof import("typescript");
 
