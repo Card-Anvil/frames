@@ -1,4 +1,12 @@
-import { Box, Button, Center, Flex, Grid, Spinner } from "@chakra-ui/react";
+import {
+  Box,
+  Button,
+  Center,
+  Flex,
+  Grid,
+  Spinner,
+  Text,
+} from "@chakra-ui/react";
 import { LuFolderClosed } from "react-icons/lu";
 
 import { AppHeader } from "#/components/AppHeader";
@@ -16,6 +24,7 @@ import { SetupScreen } from "#/components/setup/SetupScreen";
 import { StartScreen } from "#/components/StartScreen";
 import { Editor } from "#/editor/Editor";
 import { useRepo } from "#/hooks/useRepo";
+import { useRepoKit } from "#/hooks/useRepoKit";
 import { useSetup } from "#/stores/setup";
 
 /** The last part of a folder's path: what a repository is called in the header. */
@@ -26,6 +35,7 @@ export function App() {
   const repo = useRepo();
   const setup = useSetup();
   const root = repo.state?.root ?? null;
+  const kitReady = useRepoKit(root, repo.state?.kit ?? null);
 
   return (
     // The header stays put; the rest fills the window under it.
@@ -79,6 +89,11 @@ export function App() {
             status={repo.state.install}
             onRetry={() => void repo.retryInstall()}
           />
+        ) : !kitReady ? (
+          <Center h="full" gap="3">
+            <Spinner size="sm" />
+            <Text>Loading the repository&apos;s frame-kit…</Text>
+          </Center>
         ) : (
           // Keyed by folder: another repository starts the editor afresh.
           <Flex key={root} direction="column" h="full">

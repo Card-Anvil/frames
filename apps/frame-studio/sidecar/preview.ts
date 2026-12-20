@@ -1,9 +1,10 @@
 import { mkdir, readdir, rm } from "node:fs/promises";
 import path from "node:path";
 
-import { type WatchHandle, startWatch } from "@cardanvil/frame-kit/packaging";
+import type { WatchHandle } from "@cardanvil/frame-kit/packaging";
 
 import type { PreviewStatus } from "../src/sidecarProtocol.ts";
+import type { PackagingModule } from "./kit.ts";
 
 /**
  * Stamped into every preview bundle. A pre-release, so Card Anvil never
@@ -47,6 +48,8 @@ export interface Preview {
 export async function startPreview(options: {
   root: string;
   dir: string;
+  /** The repository's frame-kit, or the app's (`kit.ts`), whose packaging builds it. */
+  packaging: PackagingModule;
   onChange: (status: PreviewStatus) => void;
 }): Promise<Preview> {
   let status: PreviewStatus = {
@@ -62,27 +65,29 @@ export async function startPreview(options: {
 
   await clearPreview(options.dir);
   let closed = false;
-  const started: Promise<WatchHandle | undefined> = startWatch({
-    root: options.root,
-    outDir: options.dir,
-    version: PREVIEW_VERSION,
-    generator: "Frame Studio preview",
-    onBuild: (build) => {
-      if (!closed) {
-        update({ building: false, lastBuild: build, error: null });
-      }
-    },
-    onError: (error) => {
+  const started: Promise<WatchHandle | undefined> = options.packaging
+    .startWatch({
+      root: options.root,
+      outDir: options.dir,
+      version: PREVIEW_VERSION,
+      generator: "Frame Studio preview",
+      onBuild: (build) => {
+        if (!closed) {
+          update({ building: false, lastBuild: build, error: null });
+        }
+      },
+      onError: (error) => {
+        if (!closed) {
+          update({ building: false, error: describe(error) });
+        }
+      },
+    })
+    .catch((error: unknown) => {
       if (!closed) {
         update({ building: false, error: describe(error) });
       }
-    },
-  }).catch((error: unknown) => {
-    if (!closed) {
-      update({ building: false, error: describe(error) });
-    }
-    return undefined;
-  });
+      return undefined;
+    });
 
   return {
     status: () => status,

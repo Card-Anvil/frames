@@ -1,40 +1,19 @@
-import {
-  type FrameAssets,
-  type FrameColor as FrameColorToken,
-  SectionColorsSchema,
+import type {
+  FrameAssets,
+  FrameColor as FrameColorToken,
 } from "@cardanvil/frame-kit";
-import {
-  type BannerColors,
-  type CardShape,
-  type DecorationCard,
-  type OverrideState,
-  type Placement,
-  type PlacementConfig,
-  colorToken,
-  crownColors,
-  decorationsFor,
-  familyFor,
-  frameCutoutMasks,
-  frameDetailsFor,
-  nicknameColors,
-  pinlineColors,
-  placeAsset,
-  ptBoxColor,
-  resolveBaseFrame,
-  resolveCrownAsset,
-  resolveFrameAsset,
-  resolveNicknameAsset,
-  resolveNyxInsertAsset,
-  resolvePtBoxAsset,
-  ringMaskFor,
-  sectionColorsFor,
-  selectFrameLayers,
-  selectStorybookFrameLayers,
-  singleSectionColor,
+import type {
+  BannerColors,
+  CardShape,
+  DecorationCard,
+  OverrideState,
+  Placement,
+  PlacementConfig,
 } from "@cardanvil/frame-kit/layout";
 
 import type { FramePayload, FrameSlot } from "../api/types.js";
 import { atPath, masksIn } from "./frameModel.js";
+import { kitLayout, frameKit } from "#/editor/kit";
 
 /** One image to draw, with whatever masks clip it. */
 export interface ArtLayer {
@@ -153,8 +132,8 @@ export function composite(input: CompositeInput): CompositeResult {
     return typeof url === "string" ? url : undefined;
   };
 
-  const family = familyFor(shape, useNyxBorder);
-  const details = frameDetailsFor(shape);
+  const family = kitLayout.familyFor(shape, useNyxBorder);
+  const details = kitLayout.frameDetailsFor(shape);
   const layoutPath = boxSlot?.path.slice(0, -1) ?? [];
   const hybridTitleMask = atPath(payload.frame, [
     ...layoutPath,
@@ -162,17 +141,17 @@ export function composite(input: CompositeInput): CompositeResult {
   ]);
   // The colours the layout's `sectionColors` rules decide for this card, as
   // the renderer decides them; every other section keeps its usual colour.
-  const rules = SectionColorsSchema.safeParse(
+  const rules = frameKit.SectionColorsSchema.safeParse(
     atPath(payload.frame, [...layoutPath, "sectionColors"]),
   );
-  const decided = sectionColorsFor(
+  const decided = kitLayout.sectionColorsFor(
     details,
     rules.success ? rules.data : undefined,
     renderState ?? {
       border: "default",
       settings: {},
-      frameColor: colorToken(details.background),
-      pinlines: pinlineColors(details.pinlines),
+      frameColor: kitLayout.colorToken(details.background),
+      pinlines: kitLayout.pinlineColors(details.pinlines),
     },
     shape,
   );
@@ -188,20 +167,20 @@ export function composite(input: CompositeInput): CompositeResult {
   // of its own, so the left page takes the card's colours.
   const selected =
     maskUrl("adventureRules") !== undefined
-      ? selectStorybookFrameLayers(details, "", selectOptions)
-      : selectFrameLayers(details, {
+      ? kitLayout.selectStorybookFrameLayers(details, "", selectOptions)
+      : kitLayout.selectFrameLayers(details, {
           ...selectOptions,
           hasPinlineMask: maskUrl("pinlines") !== undefined,
         });
 
   const layers: ArtLayer[] = [];
 
-  const resolvedBase = resolveBaseFrame(assets, selected.baseFrame);
+  const resolvedBase = kitLayout.resolveBaseFrame(assets, selected.baseFrame);
   if (resolvedBase) {
     layers.push({
       id: `${selected.baseFrame.family}.${selected.baseFrame.color}`,
       url: resolvedBase.url,
-      placement: placeAsset(
+      placement: kitLayout.placeAsset(
         `${resolvedBase.ref.family}.${resolvedBase.ref.color}`,
       ),
       part: "frame",
@@ -213,7 +192,7 @@ export function composite(input: CompositeInput): CompositeResult {
   const usedFallback = resolvedBase?.usedFallback === true;
   if (!usedFallback) {
     for (const overlay of selected.overlays ?? []) {
-      const url = resolveFrameAsset(assets, overlay.frame);
+      const url = kitLayout.resolveFrameAsset(assets, overlay.frame);
       const primary = maskUrl(overlay.mask);
       if (url === undefined || primary === undefined) {
         continue; // a frame without that art or that mask simply skips it
@@ -221,7 +200,9 @@ export function composite(input: CompositeInput): CompositeResult {
       layers.push({
         id: `${overlay.frame.family}.${overlay.frame.color}/${overlay.mask}`,
         url,
-        placement: placeAsset(`${overlay.frame.family}.${overlay.frame.color}`),
+        placement: kitLayout.placeAsset(
+          `${overlay.frame.family}.${overlay.frame.color}`,
+        ),
         part: "frame",
         maskUrl: primary,
         ...(overlay.secondaryMask
@@ -247,7 +228,10 @@ export function composite(input: CompositeInput): CompositeResult {
 
   // `isLegendary` is a type-line switch, so it lives with the other type
   // switches in the shape rather than being restated here.
-  const wanted = decorationsFor({ ...card, isLegendary: shape.isLegendary });
+  const wanted = kitLayout.decorationsFor({
+    ...card,
+    isLegendary: shape.isLegendary,
+  });
   const hasNickname = wanted.nickname;
   const placement: PlacementConfig = {
     crownConfig: asRecord(
@@ -271,7 +255,7 @@ export function composite(input: CompositeInput): CompositeResult {
       layers.push({
         id,
         url,
-        placement: placeAsset(id, placement),
+        placement: kitLayout.placeAsset(id, placement),
         part: "decoration",
         ...(recolor === undefined ? {} : { recolor }),
       });
@@ -284,12 +268,12 @@ export function composite(input: CompositeInput): CompositeResult {
     addDecoration("black", assets.black, borderColor ?? undefined);
   }
 
-  const crown = decided.crown ?? crownColors(details, shape);
+  const crown = decided.crown ?? kitLayout.crownColors(details, shape);
   if (wanted.crown) {
     for (const color of halves(crown)) {
       addDecoration(
         `crown.${color}`,
-        resolveCrownAsset(assets, color, {
+        kitLayout.resolveCrownAsset(assets, color, {
           nickname: hasNickname,
           useUBCrowns,
         }),
@@ -299,7 +283,7 @@ export function composite(input: CompositeInput): CompositeResult {
       for (const color of halves(crown)) {
         addDecoration(
           `crown.nyxInsert.${color}`,
-          resolveNyxInsertAsset(assets, color, useUBCrowns),
+          kitLayout.resolveNyxInsertAsset(assets, color, useUBCrowns),
         );
       }
     }
@@ -311,29 +295,38 @@ export function composite(input: CompositeInput): CompositeResult {
     wanted.crown &&
     halves(crown).some(
       (color) =>
-        resolveCrownAsset(assets, color, { nickname: true, useUBCrowns }) !==
-        resolveCrownAsset(assets, color, { nickname: false, useUBCrowns }),
+        kitLayout.resolveCrownAsset(assets, color, {
+          nickname: true,
+          useUBCrowns,
+        }) !==
+        kitLayout.resolveCrownAsset(assets, color, {
+          nickname: false,
+          useUBCrowns,
+        }),
     );
 
   if (hasNickname && !crownCarriesNickname) {
     for (const color of halves(
-      decided.nickname ?? nicknameColors(details, shape),
+      decided.nickname ?? kitLayout.nicknameColors(details, shape),
     )) {
-      addDecoration(`nickname.${color}`, resolveNicknameAsset(assets, color));
+      addDecoration(
+        `nickname.${color}`,
+        kitLayout.resolveNicknameAsset(assets, color),
+      );
     }
   }
 
   if (wanted.ptBox) {
     const color =
       decided.pt === undefined
-        ? ptBoxColor(details, shape)
-        : singleSectionColor(decided.pt);
-    addDecoration(`pt.${color}`, resolvePtBoxAsset(assets, color));
+        ? kitLayout.ptBoxColor(details, shape)
+        : kitLayout.singleSectionColor(decided.pt);
+    addDecoration(`pt.${color}`, kitLayout.resolvePtBoxAsset(assets, color));
   }
 
   // What the renderer does to the frame body for these settings: the same
   // cutouts in the same order, then the ring recolor over what is left.
-  const frameCutoutUrls = frameCutoutMasks({
+  const frameCutoutUrls = kitLayout.frameCutoutMasks({
     masks,
     frameAssets: assets,
     useNoBorder,
@@ -342,7 +335,7 @@ export function composite(input: CompositeInput): CompositeResult {
     frameColor: resolvedBase?.ref.color ?? selected.baseFrame.color,
     isTallFrame: selected.baseFrame.family === "tall",
   });
-  const ringMask = ringMaskFor(masks, useFullBorder);
+  const ringMask = kitLayout.ringMaskFor(masks, useFullBorder);
 
   const cutoutUrls = [...inspectMasks]
     .map((name) => maskUrl(name))

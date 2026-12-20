@@ -71,11 +71,11 @@ Pick it with the user if they didn't give one: `MAJOR.MINOR.PATCH`, a minor bump
 a patch bump for fixes only. The Release workflow raises `tauri.conf.json`'s version by the bump
 picked, so the version follows from that; it refuses one that already has a release.
 
-**Ask whether frame-kit goes out with it.** Frame Studio is built from frame-kit's source. If
-`packages/frame-kit` changed since frame-kit's last release (`git describe --tags --abbrev=0 --match
-'frame-kit-v*' origin/trunk`), the user may want both in one run. A breaking frame-kit release (any
-major, or a minor while it's 0.x) needs a Frame Studio release beside it; the workflow's `auto` adds
-one as a patch.
+**Ask whether frame-kit goes out with it.** If `packages/frame-kit` changed since frame-kit's last
+release (`git describe --tags --abbrev=0 --match 'frame-kit-v*' origin/trunk`), the user may want
+both in one run. Frame Studio runs each repository's own frame-kit within its studio API major
+(`frameStudio.api`), so a frame-kit release needs a Frame Studio release beside it only when that
+major has moved since the last one; the workflow's `auto` adds one as a patch then.
 
 ## 3. Release notes
 

@@ -5,7 +5,6 @@ import path from "node:path";
 import {
   type EventStream,
   type Studio,
-  openStudio,
   readJsonBody,
   sendJson,
 } from "@cardanvil/frame-kit/studio";
@@ -20,6 +19,7 @@ import type {
   RepoState,
 } from "../src/sidecarProtocol.ts";
 import { hasDependencies, installDependencies } from "./dependencies.ts";
+import { type Kit, buildWindowKit, loadKit } from "./kit.ts";
 import { gitUserName, repoOwner } from "./gitInfo.ts";
 import { LAYOUTS, supportedLayouts } from "./scaffold/layouts.ts";
 import { migrateScaffold, scaffoldStatus } from "./scaffold/migrations.ts";
@@ -47,8 +47,11 @@ export interface Routes {
 
 interface OpenRepo {
   readonly root: string;
+  readonly kit: Kit;
   readonly studio: Studio;
   readonly preview: Preview;
+  /** The window's frame-kit module, built the first time the window asks. */
+  windowKit?: Promise<string>;
 }
 
 /** A repository chosen, whose dependencies are installing before it opens. */
@@ -84,6 +87,7 @@ export function createRoutes(options: {
     installing = undefined;
     if (current) {
       await Promise.all([current.studio.close(), current.preview.close()]);
+      await current.kit.close();
     }
   }
 
@@ -149,15 +153,22 @@ export function createRoutes(options: {
     }
     starting = root;
     try {
-      const studio = await openStudio({ root, events });
-      const preview = await startPreview({
-        root,
-        dir: previewDir,
-        onChange: (status) => {
-          events.send({ type: "preview", status });
-        },
-      });
-      repo = { root, studio, preview };
+      const kit = await loadKit(root);
+      try {
+        const studio = await kit.studio.openStudio({ root, events });
+        const preview = await startPreview({
+          root,
+          dir: previewDir,
+          packaging: kit.packaging,
+          onChange: (status) => {
+            events.send({ type: "preview", status });
+          },
+        });
+        repo = { root, kit, studio, preview };
+      } catch (error) {
+        await kit.close();
+        throw error;
+      }
     } finally {
       starting = undefined;
     }
@@ -176,6 +187,7 @@ export function createRoutes(options: {
     previewDir,
     preview: repo?.preview.status() ?? null,
     install: installing?.status ?? null,
+    kit: repo?.kit.state ?? null,
   });
 
   /** The open repository's folder, once it has loaded; null with a 409 sent if none has. */
@@ -365,6 +377,34 @@ export function createRoutes(options: {
           if (root !== null && req.method === "POST") {
             sendJson(res, 200, await validate(root));
           }
+          return true;
+        }
+        case "/api/kit/window.js": {
+          // The open repository's frame-kit, for the window to draw with; only when the studio
+          // runs it; the window's own is the app's.
+          const current = repo;
+          if (current?.kit.state.source !== "repository") {
+            sendJson(res, 404, {
+              error: "the studio runs the app's frame-kit",
+            });
+            return true;
+          }
+          current.windowKit ??= buildWindowKit(current.root);
+          let code: string;
+          try {
+            code = await current.windowKit;
+          } catch (error) {
+            current.windowKit = undefined;
+            sendJson(res, 500, {
+              error: error instanceof Error ? error.message : String(error),
+            });
+            return true;
+          }
+          res.writeHead(200, {
+            "Content-Type": "text/javascript; charset=utf-8",
+            "Cache-Control": "no-store",
+          });
+          res.end(code);
           return true;
         }
         case "/api/repo":

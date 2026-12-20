@@ -1,9 +1,5 @@
-import {
-  type CardShape,
-  familyFor,
-  frameDetailsFor,
-  selectFrameLayers,
-} from "@cardanvil/frame-kit/layout";
+import type { CardShape } from "@cardanvil/frame-kit/layout";
+import { kitLayout } from "#/editor/kit";
 
 /** The five frame colours a card's identity is picked from. */
 export type FrameColor = "w" | "u" | "b" | "r" | "g";
@@ -21,9 +17,9 @@ export function describeSelection(
   shape: CardShape,
   useNyxBorder: boolean,
 ): string {
-  const family = familyFor(shape, useNyxBorder);
-  const details = frameDetailsFor(shape);
-  const layers = selectFrameLayers(details, { family });
+  const family = kitLayout.familyFor(shape, useNyxBorder);
+  const details = kitLayout.frameDetailsFor(shape);
+  const layers = kitLayout.selectFrameLayers(details, { family });
   const base = `${layers.baseFrame.family}/${layers.baseFrame.color}`;
   const overlays = layers.overlays ?? [];
 

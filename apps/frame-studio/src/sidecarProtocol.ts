@@ -48,6 +48,20 @@ export interface RepoState {
   readonly preview: PreviewStatus | null;
   /** Its dependencies being installed, before its frames load; null once they have. */
   readonly install: InstallStatus | null;
+  /** The frame-kit its studio runs, once it has loaded (`sidecar/kit.ts`). */
+  readonly kit: KitState | null;
+}
+
+/**
+ * The frame-kit a repository's studio runs: its own (`repository`), when the app works with its
+ * studio API, else the app's own (`app`). The window draws with the same one: for `repository`, it
+ * loads frame-kit's layout code from `/api/kit/window.js`.
+ */
+export interface KitState {
+  readonly source: "repository" | "app";
+  readonly version: string;
+  /** Its `frameStudio.api`, `major.minor`; null for one from before it. */
+  readonly api: string | null;
 }
 
 /** What `/api/events` sends. */

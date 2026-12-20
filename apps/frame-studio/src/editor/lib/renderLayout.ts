@@ -4,11 +4,11 @@
  * the frame body is cut, the decorations go over it). Used to show a layout before and after an
  * update, side by side.
  */
-import { placementOrigin } from "@cardanvil/frame-kit/layout";
 
 import type { FramePayload } from "../api/types.js";
 import { DEFAULT_SHAPE } from "./cardShape.js";
 import { composite } from "./composite.js";
+import { kitLayout } from "#/editor/kit";
 
 function loadImage(url: string): Promise<HTMLImageElement> {
   return new Promise((resolve, reject) => {
@@ -94,7 +94,10 @@ export async function renderLayout(
   for (const item of composed.layers) {
     const image = await loadImage(item.url);
     const size = { width: image.naturalWidth, height: image.naturalHeight };
-    const origin = placementOrigin(item.placement, size, { width, height });
+    const origin = kitLayout.placementOrigin(item.placement, size, {
+      width,
+      height,
+    });
     if (!origin) {
       continue; // laid out by the renderer at render time
     }

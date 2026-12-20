@@ -3,13 +3,11 @@ import type {
   LayoutConfig,
   TemplateSettingConfig,
 } from "@cardanvil/frame-kit";
-import {
-  type SettingValue,
-  type TemplateSettingValues,
-  layoutTemplateSettings,
-  mergeTemplateSettings,
-  templateSettingDefaults,
+import type {
+  SettingValue,
+  TemplateSettingValues,
 } from "@cardanvil/frame-kit/layout";
+import { kitLayout } from "#/editor/kit";
 
 /**
  * Settings the studio already controls elsewhere: `frameVariant` is the
@@ -71,7 +69,7 @@ export function withSetting(
     entry.scope === "frame"
       ? { [entry.key]: value }
       : { [layout]: { [entry.key]: value } };
-  return mergeTemplateSettings(values, change) ?? change;
+  return kitLayout.mergeTemplateSettings(values, change) ?? change;
 }
 
 export interface SettingsInEffect {
@@ -88,6 +86,12 @@ export function settingsInEffect(
   layout: string,
 ): SettingsInEffect {
   const merged =
-    mergeTemplateSettings(templateSettingDefaults(frame), values) ?? {};
-  return { frame: merged, layout: layoutTemplateSettings(merged, layout) };
+    kitLayout.mergeTemplateSettings(
+      kitLayout.templateSettingDefaults(frame),
+      values,
+    ) ?? {};
+  return {
+    frame: merged,
+    layout: kitLayout.layoutTemplateSettings(merged, layout),
+  };
 }

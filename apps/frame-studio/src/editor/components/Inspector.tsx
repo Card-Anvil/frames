@@ -17,10 +17,7 @@ import { LuPlus, LuTrash2 } from "react-icons/lu";
 import { useEffect, useState } from "react";
 
 import type { TextBoxOverride } from "@cardanvil/frame-kit";
-import {
-  type OverrideState,
-  overrideMatches,
-} from "@cardanvil/frame-kit/layout";
+import type { OverrideState } from "@cardanvil/frame-kit/layout";
 
 import { getSchema, getSource } from "../api/client.js";
 import { applyChange } from "../frame/writes.js";
@@ -33,6 +30,7 @@ import {
   starterValue,
 } from "../lib/schema.js";
 import type { Provenance, TextBox } from "../api/types.js";
+import { kitLayout } from "#/editor/kit";
 
 export interface InspectorProps {
   slug: string;
@@ -207,7 +205,7 @@ function OverrideList(props: {
         </Text>
       )}
       {overrides.map((override, index) => {
-        const active = overrideMatches(override.when, state);
+        const active = kitLayout.overrideMatches(override.when, state);
         return (
           <HStack
             // Rules have no identity beyond their position in the list.

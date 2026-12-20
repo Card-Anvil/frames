@@ -2,6 +2,7 @@ import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect, mocked, screen, waitFor } from "storybook/test";
 
 import { api } from "#/api";
+import { drawWith, kitLayout } from "#/editor/kit";
 import { sidecar } from "#/sidecar";
 import type { RepoState, SidecarEvent } from "#/sidecarProtocol";
 import { useRecentRepos } from "#/stores/recentRepos";
@@ -27,6 +28,7 @@ const OPEN: RepoState = {
     error: null,
   },
   install: null,
+  kit: { source: "app", version: "0.11.0", api: "1.0" },
 };
 
 const meta = {
@@ -198,5 +200,73 @@ export const WhenTheHelperFails: Story = {
         screen.getByText("Frame Studio's helper didn't start"),
       ).toBeVisible(),
     );
+  },
+};
+
+/** Any arguments: the repository's placementOrigin below ignores them. */
+const PLACEMENT_ARGS: Parameters<typeof kitLayout.placementOrigin> = [
+  { kind: "center" },
+  { width: 1, height: 1 },
+  { width: 1, height: 1 },
+];
+
+/** The module the sidecar builds from a repository's frame-kit, cut down to one function. */
+const REPO_KIT = [
+  "export const layout = { placementOrigin: () => ({ x: 7, y: 7 }) };",
+  "export const root = {};",
+].join("\n");
+
+/**
+ * A repository whose studio runs its own frame-kit: the window loads it before the editor shows,
+ * draws with it, and draws whatever it lacks with Frame Studio's own.
+ */
+export const DrawsWithTheRepositorysFrameKit: Story = {
+  beforeEach: () => {
+    mocked(sidecar.repo).mockResolvedValue({
+      ...OPEN,
+      kit: { source: "repository", version: "0.12.0", api: "1.0" },
+    });
+    mocked(sidecar.windowKit).mockResolvedValue(REPO_KIT);
+    return () => {
+      drawWith(null);
+    };
+  },
+  play: async ({ canvas }) => {
+    await waitFor(() => expect(sidecar.windowKit).toHaveBeenCalled());
+    await waitFor(() =>
+      expect(
+        canvas.queryByText(/Loading the repository's frame-kit/),
+      ).toBeNull(),
+    );
+    await expect(kitLayout.placementOrigin(...PLACEMENT_ARGS)).toEqual({
+      x: 7,
+      y: 7,
+    });
+    // What it lacks, Frame Studio's own draws.
+    await expect(typeof kitLayout.selectFrameLayers).toBe("function");
+  },
+};
+
+/** A repository's frame-kit that won't load: the window says so and draws with its own. */
+export const WhenTheRepositorysFrameKitWontLoad: Story = {
+  beforeEach: () => {
+    mocked(sidecar.repo).mockResolvedValue({
+      ...OPEN,
+      kit: { source: "repository", version: "0.12.0", api: "1.0" },
+    });
+    mocked(sidecar.windowKit).mockRejectedValue(
+      new Error("Vite couldn't build it"),
+    );
+  },
+  play: async ({ canvas }) => {
+    await waitFor(() =>
+      expect(
+        screen.getByText("Drawing with Frame Studio's own frame-kit"),
+      ).toBeVisible(),
+    );
+    await expect(
+      canvas.queryByText(/Loading the repository's frame-kit/),
+    ).toBeNull();
+    await expect(screen.getByText(/Vite couldn't build it/)).toBeVisible();
   },
 };
