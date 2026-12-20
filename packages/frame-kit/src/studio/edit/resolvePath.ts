@@ -839,6 +839,121 @@ function descend(
   return winner;
 }
 
+/** An object or array literal a frame path is written as, for structural edits. */
+export interface ResolvedContainer {
+  readonly editable: true;
+  /** Absolute, normalized. */
+  readonly file: string;
+  readonly node: ts.ObjectLiteralExpression | ts.ArrayLiteralExpression;
+  readonly sourceFile: ts.SourceFile;
+  /** Keys an `omit(…)` around this object removes: writing one there changes nothing. */
+  readonly omitted: ReadonlySet<string>;
+}
+
+/**
+ * The object or array literal the value at `framePath` is written as, so a
+ * property or element can be added to it or taken out of it.
+ *
+ * Follows the same references `resolveFramePath` does, and refuses what it
+ * refuses: a value built by a call the studio cannot follow, a literal outside
+ * the root, and a helper default other box sets also read.
+ */
+export function resolveFrameContainer(
+  ctx: ResolveContext,
+  entryFile: string,
+  exportName: string,
+  framePath: FramePath,
+): ResolvedContainer | UnresolvedValue {
+  let step = exportTarget(ctx, normalizeFile(entryFile), exportName, 0);
+  let shared = false;
+  for (const segment of framePath) {
+    if (!step.ok) {
+      return step.problem;
+    }
+    step = descend(ctx, step.target, String(segment), 0);
+    shared ||= step.ok && step.shared === true;
+  }
+  if (!step.ok) {
+    return step.problem;
+  }
+  if (shared) {
+    return {
+      editable: false,
+      reason: "helper-call",
+      detail: `${formatPath(framePath)} is a default other box sets read too; change it in the source.`,
+    };
+  }
+
+  // A helper's result is still written somewhere: its own config, or the
+  // object `omit(…)` takes keys from.
+  const omitted = new Set<string>();
+  let current = deref(ctx, step.target, 0);
+  for (;;) {
+    if (!current.ok) {
+      return current.problem;
+    }
+    const { target } = current;
+    if (target.kind === "helperConfig") {
+      current = deref(ctx, target.config, 0);
+    } else if (target.kind === "helperBoxSet") {
+      current = deref(ctx, target.base, 0);
+    } else if (target.kind === "omitResult") {
+      for (const key of target.removed) {
+        omitted.add(key);
+      }
+      current = deref(ctx, target.source, 0);
+    } else {
+      break;
+    }
+  }
+  const { target } = current;
+  if (target.kind !== "expr") {
+    return {
+      editable: false,
+      reason: "not-a-literal",
+      detail: `${formatPath(framePath)} is built by a helper, not written as an object.`,
+    };
+  }
+
+  const { api } = ctx;
+  const sourceFile = ctx.index.get(target.file);
+  if (!sourceFile) {
+    return {
+      editable: false,
+      reason: "unreadable",
+      detail: `Could not read ${target.file}.`,
+    };
+  }
+  const node = unwrapExpr(api, target.node);
+  const location = locationOf(api, sourceFile, node);
+  if (
+    !api.isObjectLiteralExpression(node) &&
+    !api.isArrayLiteralExpression(node)
+  ) {
+    return {
+      editable: false,
+      reason: "not-a-literal",
+      detail: `${formatPath(framePath)} is written as ${api.SyntaxKind[node.kind]}, not an object or a list.`,
+      source: location,
+    };
+  }
+  if (!isUnderRoot(target.file, ctx.root)) {
+    return {
+      editable: false,
+      reason: "outside-root",
+      detail: `This value lives in ${path.basename(target.file)}, outside the project the studio was pointed at.`,
+      source: location,
+    };
+  }
+  return {
+    editable: true,
+    file: normalizeFile(target.file),
+    node,
+    sourceFile,
+    omitted,
+  };
+}
+
 /**
  * Where the value at `framePath` is written in source, if it is written as a
  * literal at all.
