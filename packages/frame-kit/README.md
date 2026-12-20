@@ -86,6 +86,7 @@ frame-kit build --out dist --watch  # …and repack whenever a source changes
 frame-kit schema meta             # a format as JSON Schema
 frame-kit trim --shared a.png b.png  # cut art down to what is visible
 frame-kit psd assets recipe.json  # build frame art from a Photoshop template
+frame-kit migrate --from 0.11.0   # rewrite the frames for this frame-kit
 frame-kit --help
 ```
 
@@ -181,6 +182,17 @@ draws exactly as before. Each trimmed image also records its position in an
 `oFFs` chunk, so trimming it again reports where it sits on the sheet rather
 than in itself. Without `--out` each image replaces its original. Only 8-bit
 PNGs are trimmed: decoding 16 bits a channel would lose detail.
+
+### `frame-kit migrate`
+
+```bash
+frame-kit migrate --from <x.y.z> [--dry-run] [--json] [--root <dir>]
+```
+
+After upgrading frame-kit, rewrites the frames for it: each release that breaks a frame ships a
+codemod, and `migrate` runs every one between the version the frames were written for
+(`--from`) and the installed one. `--dry-run` lists the files it would change. Frame Studio's
+Update everything runs it for you, on a branch, and shows each layout before and after.
 
 ### The studio
 
