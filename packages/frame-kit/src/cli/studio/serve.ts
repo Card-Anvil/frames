@@ -256,7 +256,7 @@ export async function serveStudio(options: StudioOptions): Promise<void> {
       } catch {
         res.writeHead(500, { "content-type": HTML_TYPE });
         res.end(
-          "<h1>The studio UI is not built.</h1><p>Run <code>pnpm --filter @cardanvil/frame-studio build</code>.</p>",
+          "<h1>The studio UI is not built.</h1><p>Run <code>pnpm --filter @cardanvil/frame-studio-web build</code>.</p>",
         );
       }
     }

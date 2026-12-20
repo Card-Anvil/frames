@@ -43,7 +43,7 @@
   },
   "scripts": {
     "build:lib": "tsc -p tsconfig.build.json && node dist/cli/emitSchemas.js",
-    "build": "pnpm run build:lib && pnpm --filter @cardanvil/frame-studio build",
+    "build": "pnpm run build:lib && pnpm --filter @cardanvil/frame-studio-web build",
     "prepublishOnly": "pnpm run build"
   },
   "publishConfig": {

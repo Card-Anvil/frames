@@ -5,9 +5,10 @@ authoring reference and this file does not repeat it.
 
 ## What this is
 
-Frame templates for [Card Anvil](https://github.com/Card-Anvil), and `@cardanvil/frame-kit`, the
-contract they are authored against. A pnpm workspace: one package per frame, plus the kit. Card
-Anvil consumes this repo as a git submodule and compiles it from source.
+Frame templates for [Card Anvil](https://github.com/Card-Anvil), `@cardanvil/frame-kit`, the
+contract they are authored against, and Frame Studio, the desktop app for making frames. A pnpm
+workspace: one package per frame, plus the kit, plus the app in `apps/frame-studio`. Card Anvil
+consumes this repo as a git submodule and compiles the frames and the kit from source.
 
 | Task         | Command                |
 | ------------ | ---------------------- |
@@ -20,6 +21,10 @@ Anvil consumes this repo as a git submodule and compiles it from source.
 | Check frames | `pnpm frames:validate` |
 | Pack frames  | `pnpm frames:build`    |
 | Watch frames | `pnpm frames:watch`    |
+| Frame Studio | `pnpm tauri-dev`       |
+| App tests    | `pnpm test:apps`       |
+| Storybooks   | `pnpm storybook`       |
+| TS bindings  | `pnpm bindings`        |
 
 Node 24+, pnpm (both pinned).
 
@@ -67,30 +72,103 @@ the kind of error that silently propagates into layout maths and documentation.
 - Frame packages are **not** built. Vite must own the asset pipeline — asset URLs depend on the
   consuming app's base path and inline threshold, and emitted filenames are content hashes.
 
-## The studio's UI
+## Frame Studio
 
-`packages/frame-studio` is a React + Chakra UI v3 app, built into
-`frame-kit/dist/studio` and served by `frame-kit studio`. It is the only UI in
-this repo, and the conventions are the app's:
+The desktop app for making and managing a frames repository, scaffolded from
+[stacks](https://github.com/alex-taxiera/stacks)' `tauri` stack (with its `updater`, `titlebar`,
+`zustand` and `screenshots` add-ons) and moved in. This repo is not a stacks repo, so
+`stacks update` does not reach it; keep it in step with stacks by hand.
 
-- **Chakra v3 only.** v2 patterns do not apply — no `extendTheme`, no
-  `useColorModeValue`, no `sx`, no `colorScheme`. The `chakra-ui-builder` and
-  `chakra-ui-refactor` skills and the `chakra-ui` MCP server are the sources of
-  truth.
-- **Semantic tokens, never hex.** `bg`, `bg.panel`, `bg.muted`, `fg`,
-  `fg.muted`, `border`, `fg.error`. A raw hex bypasses the theme and breaks one
-  of the two colour modes — both of which the studio ships.
-- **Components come from the CLI.** `npx @chakra-ui/cli snippet add <name>`
-  writes into `src/components/ui/`. Those files are generated: do not hand-edit
-  them, and do not hold them to this repo's lint style — `.oxlintrc.json`
-  exempts them for exactly that reason. The CLI installs their dependencies
-  into a nested `node_modules` under `src/`; move those to the package's own
-  `devDependencies` and delete the nested copy, because a `package.json` inside
-  `src` decides CJS/ESM for that subtree under `nodenext`.
+- `apps/frame-studio` (`@cardanvil/frame-studio`) — the Tauri 2 app. The window is Vite, React and
+  Chakra (`src/`); its commands are Rust (`src-tauri/src/lib.rs`), over `crates/studio-core`.
+  `pnpm tauri-dev` opens it (Vite on 3000).
+- `packages/studio-ui` (`@cardanvil/studio-ui`) — the Chakra UI v3 snippets, theme, provider and
+  shared Storybook preview. Source only: import `@cardanvil/studio-ui/<snippet>`,
+  `@cardanvil/studio-ui/theme`. Never published.
+- `crates/studio-core` (`frame-studio-core`) — the Rust logic the app's commands call, tested on its
+  own. The root `Cargo.toml` is the workspace: `crates/*` and `apps/*/src-tauri`.
+- `packages/frame-studio` (`@cardanvil/frame-studio-web`) — the browser studio `frame-kit studio`
+  serves. It is being ported into the app, and goes when it is.
 
-Two things genuinely cannot use tokens, and both are commented where they
-appear: Konva paints to a canvas and cannot read the CSS variables tokens
-compile to, and the WUBRG swatches are Magic's colours rather than the theme's.
+Rules for the app:
+
+- **The front end calls Rust only through `src/api.ts`**, which Storybook mocks
+  (`.storybook/preview.tsx`), as it does every `@tauri-apps/*` module the app uses. What the
+  window may do is in `src-tauri/capabilities/`: grant a command or plugin there, narrowly,
+  before using it. The content security policy is in `tauri.conf.json`.
+- **Rust:** `cargo fmt`, and `cargo clippy --workspace --all-targets -- -D warnings` clean. Work
+  goes in `crates/studio-core`; a Tauri command only converts between it and the front end. A type
+  the front end sees derives `TS` with `#[ts(export)]`; `pnpm bindings` writes it to
+  `apps/frame-studio/src/bindings` (never edit those by hand), and CI fails when it's out of date.
+- **The title bar is the app's own.** On Windows and Linux the native one is off
+  (`open_main_window` in `src-tauri/src/lib.rs`) and `AppHeader` draws it, with
+  `WindowControls`; on macOS the native traffic lights sit over the header. `src/appWindow.ts`
+  says which, and Storybook mocks it as Windows. **Dialogs and drawers open below the header and
+  leave it usable:** import them from `#/components/ui/dialog` and `#/components/ui/drawer`,
+  never the UI package's (oxlint enforces it).
+- **Shared state lives in a Zustand store** in `src/stores/` (`preferences.ts` is the pattern):
+  select the slice a component needs, never the whole store.
+- **Imports inside the app use `#/`** (`#/components/AppHeader`).
+- **It updates itself** from the `frame-studio-updater` release, which
+  `.github/workflows/updater-frame-studio.yml` points at a release when its draft is published.
+  Release builds sign updates with the `FRAME_STUDIO_UPDATER_KEY` and
+  `FRAME_STUDIO_UPDATER_KEY_PASSWORD` secrets; `pnpm --filter frame-studio updater:keys --secrets`
+  sets them from the key in `~/.tauri`, which must never be lost or committed. A new key strands
+  every installed copy.
+- **It releases from `.github/workflows/release-frame-studio.yml`**: set the version in
+  `apps/frame-studio/src-tauri/tauri.conf.json`, push the tag `frame-studio@v<version>` (or run the
+  workflow by hand), then publish the draft release once its installers are attached. Load the
+  `release-frame-studio` skill to cut one. Its releases, like frame-kit's, must not take
+  `releases/latest`.
+- **`docs/screenshots/frame-studio` follows the UI.** `pnpm --filter frame-studio screenshots`
+  photographs every story tagged `screenshot`, in light and dark; the `screenshots-frame-studio`
+  skill says when and how.
+
+### UI
+
+- **Chakra v3 only.** v2 patterns do not apply — no `extendTheme`, no `useColorModeValue`, no
+  `sx`, no `colorScheme`. The `chakra-ui-builder` and `chakra-ui-refactor` skills and the
+  `chakra-ui` MCP server are the sources of truth.
+- **Reach for a snippet before a compound component.** `packages/studio-ui/src/components/ui`
+  holds Chakra's snippets, so a component writes `<Switch checked>Label</Switch>`, not the five
+  parts behind it. oxlint enforces it outside `packages/studio-ui/src` and `.storybook`. Check
+  what's there with the `storybook-ui` MCP's `docs-list`. Add a missing one with
+  `pnpm --filter @cardanvil/studio-ui exec chakra snippet add <name> --tsx --outdir src/components/ui`,
+  convert it to React 19 style (`ref` as a prop, no `forwardRef`, no `"use client"`), and give it
+  a story. Inside a drawer or dialog, give a `SelectContent` `portalled={false}`.
+- **Semantic tokens, never hex.** `bg`, `bg.panel`, `fg`, `fg.muted`, `border`, `accent.fg`…
+  Theme tokens and recipes live in `packages/studio-ui/src/theme.ts`; run
+  `pnpm --filter @cardanvil/studio-ui typegen` after changing it. Two things genuinely cannot use
+  tokens, and are commented where they appear: Konva paints to a canvas and cannot read the CSS
+  variables tokens compile to, and the WUBRG swatches are Magic's colours, not the theme's.
+- **Tell the user through a toast** from `@cardanvil/studio-ui/notify`: `showError(title, error)`
+  for anything that failed, `showSuccess`, `showInfo`, `showWarning`, and `showLoading`.
+- **A select, segmented control or tab list over a string union** narrows its value with
+  `findOption` (`@cardanvil/studio-ui/options`), not a cast.
+
+### Storybook
+
+Stories sit next to their component and every one runs as a test under `pnpm test:apps`, in
+headless Chromium. `packages/studio-ui` has its Storybook on 6008, the app on 6009; the app's
+composes the library's.
+
+- Use the `storybook-ui` / `storybook-frame-studio` MCP tools before answering questions about or
+  changing UI components. Never guess props: `docs-list`, then `docs-show`.
+- Call `get-storybook-story-instructions` before creating or updating stories, and `test-run` to
+  verify.
+- Cover each state a component can reach (empty, loading, error…), with a `play` function using
+  role- or label-based queries. Overlays render in a portal: query them with `screen`, and
+  `waitFor` them.
+- Don't wrap stories in a provider or add a `<Toaster />`, a `title` or `tags: ["autodocs"]`.
+- There is no Tauri in Storybook. Override a mocked `api` call in a story's `beforeEach`; if a
+  component starts importing another `@tauri-apps/*` module, add it to the preview's `sb.mock`.
+
+### Accessibility
+
+The a11y addon runs axe on every story; violations are reported, not failed. Fix structural issues
+yourself (labels, roles, `aria-label` on icon-only buttons, alt text, heading order). Ask before
+changing anything visual, such as contrast, sizes or focus styles. Don't turn rules off to make a
+report go away.
 
 ## Agent configuration
 
@@ -112,10 +190,12 @@ because Claude Code only reads that path).
 After editing `.mcp.json` or `.agents/skills/`, run `pnpm sync:agents` and
 commit the result. `pnpm sync:agents:check` fails if they have drifted.
 
-| Server                | Use it for                               |
-| --------------------- | ---------------------------------------- |
-| `chakra-ui`           | Chakra v3 component APIs, props, theming |
-| `konva-documentation` | Konva canvas APIs, used by the studio    |
+| Server                   | Use it for                               |
+| ------------------------ | ---------------------------------------- |
+| `chakra-ui`              | Chakra v3 component APIs, props, theming |
+| `konva-documentation`    | Konva canvas APIs, used by the studio    |
+| `storybook-ui`           | `packages/studio-ui`'s Storybook (6008)  |
+| `storybook-frame-studio` | The app's Storybook (6009)               |
 
 ### Skills frame-kit ships
 
@@ -232,6 +312,6 @@ unnecessary anyway, because trusted publishing generates attestations on its own
 [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/), matching Card Anvil:
 `<type>(<scope>): <description>`, imperative, lower case, no trailing period. Scopes follow the
 package or area touched — `frame-kit`, `m15`, `borderless`, `extended`, `manifest`, `cli`,
-`packaging`, `cicd`.
+`packaging`, `cicd`, `studio`, `studio-ui`.
 
 The default branch is **`trunk`**.
