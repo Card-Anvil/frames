@@ -45,6 +45,7 @@ import { SettingsPanel } from "./components/SettingsPanel.js";
 import { SharedEditDialog } from "./components/SharedEditDialog.js";
 import { ToolbarSelect } from "./components/ToolbarSelect.js";
 import { FrameDrawer } from "./frame/FrameDrawer.js";
+import { useOpenFrame } from "#/stores/openFrame";
 import { DEFAULT_SHAPE, describeSelection } from "./lib/cardShape.js";
 import { composite } from "./lib/composite.js";
 import {
@@ -82,7 +83,8 @@ const BASE_VARIANT = "__base__";
 export function Editor(): React.JSX.Element {
   const [info, setInfo] = useState<StudioInfo | undefined>();
   const [frames, setFrames] = useState<FrameSummary[]>([]);
-  const [slug, setSlug] = useState<string | undefined>();
+  const slug = useOpenFrame((state) => state.slug);
+  const setSlug = useOpenFrame((state) => state.open);
   const [payload, setPayload] = useState<FramePayload | undefined>();
   const [variant, setVariant] = useState<string | null>(null);
   // What was picked. The layout and box set in use are derived from these below, falling back to
@@ -127,7 +129,11 @@ export function Editor(): React.JSX.Element {
     void getInfo().then(setInfo);
     void getFrames().then((list) => {
       setFrames(list);
-      setSlug((current) => current ?? list[0]?.slug);
+      // The frame open before, if this repository has it; else its first.
+      const { slug: current, open } = useOpenFrame.getState();
+      open(
+        list.some((frame) => frame.slug === current) ? current : list[0]?.slug,
+      );
     });
   }, []);
 

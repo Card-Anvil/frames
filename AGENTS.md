@@ -159,6 +159,10 @@ Rules for the app:
   `src/hooks/fileDrop.ts`: give a drop target `useFileDropTarget`, not a DOM `drop` handler,
   since Tauri takes the drop before the page sees it. Building art from a PSD runs the
   repository's own `frame-kit psd` (`sidecar/psd.ts`).
+- **The Frames drawer is the repository's dashboard** (`src/components/FramesDrawer.tsx`): every
+  frame from the studio's list, with its layouts and its newest load's error and warning counts,
+  read again on each frame event. The editor's open frame is a store (`src/stores/openFrame.ts`),
+  so the drawer can open one.
 - **Changes and releases are Rust's too** (`src-tauri/src/changes.rs`, `src-tauri/src/release.rs`;
   their parsing and types in `crates/studio-core`). The Changes drawer stages, commits, pulls
   (fast-forward only, so a user never lands in a merge) and pushes; its commit message is drafted

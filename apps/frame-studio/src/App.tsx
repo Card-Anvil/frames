@@ -3,6 +3,7 @@ import { LuFolderClosed } from "react-icons/lu";
 
 import { AppHeader } from "#/components/AppHeader";
 import { ChangesDrawer } from "#/components/changes/ChangesDrawer";
+import { FramesDrawer } from "#/components/FramesDrawer";
 import { ReleaseDialog } from "#/components/release/ReleaseDialog";
 import { UpdatesDrawer } from "#/components/updates/UpdatesDrawer";
 import { InstallScreen } from "#/components/InstallScreen";
@@ -38,6 +39,7 @@ export function App() {
         {/* Once its frames have loaded: until then the sidecar has no repository to change. */}
         {root !== null && repo.state?.preview != null && (
           <>
+            <FramesDrawer key={`frames-${root}`} />
             <NewFrameDialog />
             <PublishButton key={root} root={root} />
             <ChangesDrawer key={`changes-${root}`} root={root} />

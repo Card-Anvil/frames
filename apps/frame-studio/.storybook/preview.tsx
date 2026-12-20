@@ -23,6 +23,7 @@ import {
   postEdits,
   postMeta,
   putAsset,
+  subscribe,
 } from "../src/editor/api/client.ts";
 import { STORY_META, STORY_SCHEMA } from "../src/editor/frame/fixtures.ts";
 import { sidecar } from "../src/sidecar.ts";
@@ -199,6 +200,8 @@ const preview: Preview = {
         stale: false,
         layouts: ["normal"],
         private: false,
+        errors: 0,
+        warnings: 0,
       },
     ]);
     mocked(api.galleryListingUrl).mockResolvedValue(
@@ -257,6 +260,7 @@ const preview: Preview = {
     mocked(sidecar.closeRepo).mockResolvedValue(NO_REPO);
     mocked(sidecar.retryInstall).mockResolvedValue(NO_REPO);
     mocked(sidecar.subscribe).mockReturnValue(() => {});
+    mocked(subscribe).mockReturnValue(() => undefined);
     mocked(api.openInBrowser).mockResolvedValue();
     mocked(check).mockResolvedValue(null);
     mocked(relaunch).mockResolvedValue();
