@@ -69,6 +69,53 @@ const preview: Preview = {
     mocked(api.githubSignInFinish).mockReturnValue(new Promise(() => {}));
     mocked(api.githubSignInCancel).mockResolvedValue(undefined);
     mocked(api.githubSignOut).mockResolvedValue(undefined);
+    // An open repository already on GitHub, unless a story says it isn't.
+    mocked(api.gitRemote).mockResolvedValue(
+      "https://github.com/ada/frames.git",
+    );
+    mocked(api.githubPublish).mockResolvedValue({
+      owner: "ada",
+      name: "frames",
+      htmlUrl: "https://github.com/ada/frames",
+    });
+    mocked(api.githubClone).mockImplementation(
+      async (_source, parent) => `${parent}\\frames`,
+    );
+    mocked(sidecar.newFrameOptions).mockResolvedValue({
+      layouts: [
+        {
+          key: "normal",
+          label: "Normal",
+          description: "Most cards.",
+          available: true,
+        },
+        { key: "saga", label: "Saga", description: "Sagas.", available: true },
+        {
+          key: "normal_station",
+          label: "Station",
+          description: "Spacecraft and Planets.",
+          available: false,
+        },
+      ],
+      owner: "ada",
+      author: "Ada Lovelace",
+    });
+    mocked(sidecar.createFrame).mockImplementation(async (request) => ({
+      slug: request.slug,
+    }));
+    mocked(sidecar.createRepo).mockResolvedValue(NO_REPO);
+    mocked(sidecar.scaffoldStatus).mockResolvedValue({
+      managed: true,
+      version: 1,
+      latest: 1,
+      pending: [],
+    });
+    mocked(sidecar.migrateScaffold).mockResolvedValue({
+      managed: true,
+      version: 1,
+      latest: 1,
+      pending: [],
+    });
     // The sidecar with no repository open; a story opens one with `mocked(sidecar.repo)`.
     mocked(sidecar.repo).mockResolvedValue(NO_REPO);
     mocked(sidecar.openRepo).mockImplementation(async (root) => ({

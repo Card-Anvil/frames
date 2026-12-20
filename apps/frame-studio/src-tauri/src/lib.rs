@@ -3,6 +3,7 @@
 
 mod git;
 mod github;
+mod publish;
 mod sidecar;
 
 use std::sync::Arc;
@@ -75,6 +76,9 @@ pub fn run() {
             github::github_sign_in_finish,
             github::github_sign_in_cancel,
             github::github_sign_out,
+            publish::git_remote,
+            publish::github_publish,
+            publish::github_clone,
         ])
         .build(tauri::generate_context!())
         .expect("the app failed to start")

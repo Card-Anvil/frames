@@ -14,17 +14,23 @@ import {
   type ServerResponse,
   createServer,
 } from "node:http";
+import path from "node:path";
 import { parseArgs } from "node:util";
 
 import { EventStream, sendJson } from "@cardanvil/frame-kit/studio";
 
 import { type Routes, createRoutes } from "./routes.ts";
+import { writeShims } from "./shims.ts";
 
 /** The line the app waits for. Kept in step with `crates/studio-core`. */
 export const READY_PREFIX = "frame-studio-sidecar ready ";
 
 const { values } = parseArgs({
-  options: { "preview-dir": { type: "string" } },
+  options: {
+    "preview-dir": { type: "string" },
+    // Where the `node` and `pnpm` shims go; beside the preview folder by default.
+    "bin-dir": { type: "string" },
+  },
   strict: true,
 });
 const previewDir = values["preview-dir"];
@@ -32,6 +38,11 @@ if (previewDir === undefined || previewDir === "") {
   console.error("--preview-dir is required");
   process.exit(2);
 }
+const binDir = values["bin-dir"] ?? path.join(previewDir, "..", "bin");
+// Without them, a repository's Git hooks can't run; everything else still works.
+await writeShims(binDir).catch((error: unknown) => {
+  console.error("couldn't write the node and pnpm shims:", error);
+});
 
 const token = randomBytes(24).toString("base64url");
 const tokenBytes = Buffer.from(token);
@@ -101,7 +112,7 @@ server.listen(0, "127.0.0.1", () => {
     throw new Error("the sidecar's server has no port");
   }
   process.stdout.write(
-    `${READY_PREFIX}${JSON.stringify({ port: address.port, token, previewDir })}\n`,
+    `${READY_PREFIX}${JSON.stringify({ port: address.port, token, previewDir, binDir })}\n`,
   );
 });
 

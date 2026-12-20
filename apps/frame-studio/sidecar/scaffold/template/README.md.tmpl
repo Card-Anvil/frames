@@ -1,0 +1,282 @@
+# Card Anvil frames
+
+Your own [Card Anvil](https://cardanvil.com) card frames, made with Frame Studio.
+
+Open this folder in **Frame Studio** to design your frames, preview them in Card Anvil, and
+release them. Everything below the first sections is for working without it, from a terminal.
+
+---
+
+## What you are making
+
+A frame is **data, not code**: where the title sits, where the art shows through, and the images
+that get drawn. Nothing in a frame runs — which is exactly why a frame can be handed to an app
+that never compiled it.
+
+This repository already contains one working frame, so you can replace one piece at a time and
+check your work after each change rather than starting from nothing. That frame is marked
+`"private": true`, which means it is checked on every run but never packed and never published —
+it is there to be read and copied, not shipped.
+
+## Make your frame
+
+In Frame Studio, choose **New frame**: name it, pick the layouts it covers — normal, token, saga,
+planeswalker, station — and you get a folder under `frames/` that already works, with placeholder
+art for every colour. Replace the images one at a time, checking your work as you go.
+
+## Work from a terminal
+
+You need **Node.js 24+** and **pnpm** (Frame Studio carries its own, and needs neither). Then:
+
+```bash
+pnpm install
+pnpm validate
+```
+
+**Code → Codespaces → Create codespace** gives you the same in your browser, with nothing to set
+up.
+
+## The coordinate space
+
+Every position in `boxes.ts` is **absolute pixels** on a **3264 × 4440** canvas.
+
+> ⚠ **A Magic card face is 63 × 88 mm.** Not 2.5 × 3.5 inches — that is the poker-card size, and
+> the difference is 0.5 mm across and 0.9 mm tall, roughly 24 × 43 pixels at the resolution frames
+> are drawn at. In inches the card is 2.48 × 3.46. Prefer millimetres.
+
+The canvas is **not** the card face. It is the full printed sheet **including bleed** — 2.72 × 3.7 in
+(69.09 × 93.98 mm) at 1200 DPI, with about 3 mm of bleed on every edge. So `y: 0` sits _above_ the
+top of the card, in the part that gets trimmed off.
+
+`fontSize` is in **points**, not pixels. The renderer converts.
+
+## Design your boxes visually
+
+Typing coordinates and guessing is the slow way. Open this folder in Frame Studio: you get every
+frame in this repo, every layout, and every box drawn on top of the real frame art. Drag a box or resize it with
+its handles, or type into the inspector on the right, and **`boxes.ts` is edited
+for you** — just the number, with your comments and formatting untouched. Arrow
+keys nudge by one pixel, shift-arrow by ten.
+
+Because it writes to your source, start from a clean working tree so `git diff` shows you exactly
+what changed.
+
+Getting around: scroll to zoom, drag the background to pan, `0` fits the sheet
+and `1` is 100%. Boxes snap to the card edges, the centre lines and each other;
+hold `alt` while dragging to ignore that. `ctrl+z` undoes, `ctrl+shift+z` redoes.
+
+The **Card** panel on the right is the colour picker: choose an identity and
+tick what the card is — artifact, vehicle, land, enchantment, hybrid, devoid,
+colourless. The studio then picks the frame art the app would pick, including
+the awkward combinations: a two-colour gold card gets split pinlines, a hybrid
+pair renders as two halves under a colourless wash, a coloured artifact keeps
+the artifact body, and devoid stays coloured underneath a colourless frame. The
+line beneath tells you which base frame and overlays it chose.
+
+Crowns, nicknames and PT plates are toggles in **Decorations**, drawn where the
+layout's `crownConfig`, `nicknameConfig` and `ptImage` put them — so if a crown
+looks wrong, it is your numbers, not the preview.
+
+**Layout knobs** on the right edits the numbers with no box to drag: ability
+spacing, padding, crown and nickname offsets. Switching on a mask shows the
+silhouette the renderer cuts.
+
+If a value is shared — frames commonly spread one box set into several layouts —
+the studio says so on the field (`shared ×12`) and asks before saving, listing
+every layout that moves with it.
+
+Each field shows where it comes from, like `boxes.ts:24`. A field can also come
+out locked — that happens when the value is not written as a plain number, for
+example when a layout is built by a function or computed from another value.
+The studio says which, and points at the line that really produces it, rather
+than guessing and editing the wrong thing.
+
+It draws the card name and type line in the real font at the size you set, so
+you can see whether they fit — pick `typical`, `long` or `worst text` from the
+toolbar, or type your own on the right. A line too wide for its box is flagged
+`overflows by Npx`.
+
+That preview is one line only. There is no rules text, no mana symbols and no
+automatic font shrinking — Card Anvil shrinks the title around the mana cost and
+the type line around the set symbol, and none of that runs here. It is for
+getting the geometry right; the app is still what tells you the frame really
+renders.
+
+## Art comes in barrels
+
+An `index.ts` beside your images exports them by name, and that file _is_ an asset set:
+
+```ts
+// base/index.ts
+export { default as w } from "./w.png";
+export { default as u } from "./u.png";
+```
+
+```ts
+import * as base from "./base";
+
+frameAssets: {
+  base;
+}
+```
+
+The colour keys are `w u b r g m a c l v` — white, blue, black, red, green, gold, artifact,
+colourless, land, vehicle.
+
+> ⚠ **Export only keys the field accepts.** Passing a barrel with extra exports still type-checks,
+> because TypeScript does not check for excess properties on a whole module — and those extra keys
+> then end up in your frame where nothing can use them.
+
+## Check your work
+
+```bash
+pnpm validate
+```
+
+This loads every frame, checks it against the frame contract, makes sure every image it names is
+really there, and packs it in memory to prove it could be loaded back. It reports **everything**
+wrong in one run, not the first thing.
+
+Common messages:
+
+| It says                      | It means                                                               |
+| ---------------------------- | ---------------------------------------------------------------------- |
+| `file not found: …`          | An image was renamed or moved; the import still points at the old path |
+| `has no export named "…"`    | `export` in `frame.meta.json` does not match the name in `index.ts`    |
+| `ship its own art`           | An asset points at a URL. A frame has to carry its own images          |
+| `Invalid option` on a colour | A barrel exports a key that is not a frame colour                      |
+
+## See it in Card Anvil
+
+`pnpm validate` proves your frame is well formed. It cannot tell you whether it looks right — for
+that, put it in the app.
+
+### Once, to look at it
+
+```bash
+pnpm build
+```
+
+That writes a `.cardframe` file per frame into `dist/` — every frame except the private example.
+**Drag one onto Card Anvil** — the web app or the desktop app, either works — and it installs. Your
+frame then appears in the frame picker beside the built-in ones, and stays there until you remove
+it.
+
+### While you work on it
+
+The desktop app can watch a folder instead, so a save shows up without reinstalling anything.
+
+1. Leave a build running:
+
+   ```bash
+   pnpm watch
+   ```
+
+2. In Card Anvil: **Settings → Frames → Frame folder**, and choose this repository's `dist/` folder —
+   the one `pnpm watch` is writing into.
+
+Now every save repacks the frames that changed, and the app picks them up. Edit a coordinate, watch
+the box move.
+
+(If you would rather keep the app pointed somewhere tidier, build into it instead:
+`pnpm exec frame-kit build --watch --out "<that folder>"`.)
+
+A few things worth knowing:
+
+- **A broken save keeps the last good frame.** If the build fails, the previous bundle stays in
+  place and the error prints in your terminal — you do not lose the frame mid-edit.
+- **A save that changes nothing does nothing.** Bundles are byte-for-byte deterministic, so
+  reformatting a file or saving without an edit produces an identical bundle and the app has no
+  reason to redraw.
+- **A linked folder is not an install.** Nothing is copied. Stop the watch and unlink the folder and
+  the frames are simply gone from the app — which is what you want while iterating, and not what you
+  want for a frame you actually use.
+- **Web browsers cannot watch a folder**, so this loop is desktop-only. Dragging a `.cardframe` in
+  works everywhere.
+
+## Publish
+
+**Actions → Release frames → Run workflow → pick `patch`, `minor` or `major` → Run.**
+
+That is the whole process. You never type a version number and never touch git. Every frame in the
+repository is published together under one version.
+
+You get a release containing a `.cardframe` file per frame, a preview image for each, and a
+`frame-index.json` describing the lot.
+
+> If your default branch is protected, the release cannot push its version commit. Either leave
+> `main` unprotected or allow `github-actions[bot]` to bypass the rules.
+
+> **No "Release frames" in the Actions list?** GitHub only lists a workflow once something has run
+> it or a push has touched its file, and a repository made from a template can land in that gap.
+> This template registers the workflow on the commit that creates your repository, but a copy made
+> before that was added will not have it. Any push that changes
+> `.github/workflows/release.yml` fixes it permanently — an edit, a rename, or merging one of
+> Dependabot's action bumps.
+
+## Share it
+
+Give people this link — it always points at your newest release:
+
+```
+https://github.com/<you>/<your-repo>/releases/latest/download/frame-index.json
+```
+
+Or point them at the Releases page to download a `.cardframe` directly.
+
+## Before you publish art
+
+GitHub refuses files over 100 MB and release assets over 2 GiB. Full-size frame art is large, so
+keep individual images well under 100 MB — `pnpm validate` will tell you if one is too big.
+
+You are responsible for the rights to the art you publish. Put an honest value in your frame's
+`license` field; it travels into the index where anyone installing your frame can read it.
+
+## Layouts beyond `normal`
+
+The example handles `normal` — ordinary creatures, spells and artifacts. A frame can declare more:
+`saga`, `transform`, `modal_dfc`, `normal_planeswalker` and others, each with its own boxes and art.
+A frame only has to declare the layouts it supports; the rest show as unavailable in the app.
+
+The commented schema in
+[`@cardanvil/frame-kit`](https://github.com/Card-Anvil/frames/blob/trunk/packages/frame-kit/src/schema/frame.ts)
+is the reference for what every field does, and
+[Card Anvil's own frames](https://github.com/Card-Anvil/frames) are worked examples of the harder
+ones.
+
+## Starting from a Photoshop template
+
+If your frame already exists as a layered Photoshop file, such as a
+[Proxyshop](https://github.com/Investigamer/Proxyshop) template, frame-kit can build its art for
+you. A JSON recipe says which layers make which piece of art:
+
+```sh
+pnpm psd export frames/<slug>/psd-recipe.json --psd <file.psd> --dump   # Photoshop renders the layers
+pnpm psd assets frames/<slug>/psd-recipe.json                         # build and check the frame's art
+```
+
+`export` needs Windows with Photoshop and the template's fonts installed; `assets` runs anywhere.
+Renders and reports go to `.psd-export/`, which is git-ignored. Commit the recipe and the art,
+but not the PSD. `pnpm exec frame-kit psd --help` lists every option, and the
+[frame-kit README](https://github.com/Card-Anvil/frames/tree/trunk/packages/frame-kit#frame-kit-psd)
+describes the recipe.
+
+### With an AI agent
+
+frame-kit ships agent skills, and this repository is set up to use them through
+[TanStack Intent](https://tanstack.com/intent): `AGENTS.md` tells your agent to run
+`pnpm exec intent list` and load the skill that matches the task. The `psd-import` skill walks an
+agent through writing a recipe, exporting, reading the report, and turning the draft boxes into
+`boxes.ts`. After upgrading `@cardanvil/frame-kit`, the skills update with it. Nothing needs
+re-running.
+
+## Commands
+
+| Command                               | What it does                        |
+| ------------------------------------- | ----------------------------------- |
+| `pnpm validate`                       | Check every frame                   |
+| `pnpm build`                          | Pack every frame into `dist/`       |
+| `pnpm watch`                          | Repack into `dist/` on save         |
+| `pnpm psd export` / `pnpm psd assets` | Build art from a Photoshop template |
+| `pnpm typecheck`                      | Type-check                          |
+| `pnpm lint` / `pnpm format`           | Tidy the code                       |

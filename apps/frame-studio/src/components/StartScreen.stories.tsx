@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import { expect, fn, mocked } from "storybook/test";
+import { expect, fn, mocked, screen, waitFor } from "storybook/test";
 
 import { api } from "#/api";
 import { useRecentRepos } from "#/stores/recentRepos";
@@ -8,7 +8,12 @@ import { StartScreen } from "./StartScreen";
 
 const meta = {
   component: StartScreen,
-  args: { opening: undefined, onOpen: fn(), onSetup: fn() },
+  args: {
+    opening: undefined,
+    onOpen: fn(),
+    onCreate: fn(async () => {}),
+    onSetup: fn(),
+  },
   parameters: { layout: "fullscreen" },
   beforeEach: () => {
     useRecentRepos.getState().reset();
@@ -67,5 +72,28 @@ export const Opening: Story = {
     await expect(
       canvas.getByText("Loading the frames in C:\\Users\\ada\\frames…"),
     ).toBeVisible();
+  },
+};
+
+/** New repository and Clone open their dialogs. */
+export const MakesOrClones: Story = {
+  play: async ({ canvas, userEvent }) => {
+    await userEvent.click(
+      canvas.getByRole("button", { name: "New repository…" }),
+    );
+    // It fades in.
+    const made = await screen.findByRole("dialog", {
+      name: "New frames repository",
+    });
+    await waitFor(() => expect(made).toBeVisible());
+    await userEvent.click(screen.getByRole("button", { name: "Cancel" }));
+    await userEvent.click(
+      canvas.getByRole("button", { name: "Clone from GitHub…" }),
+    );
+    // It fades in.
+    const cloned = await screen.findByRole("dialog", {
+      name: "Clone from GitHub",
+    });
+    await waitFor(() => expect(cloned).toBeVisible());
   },
 };

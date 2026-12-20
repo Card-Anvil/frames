@@ -28,7 +28,7 @@ pub struct SignIn {
     attempts: Mutex<u64>,
 }
 
-fn client() -> Result<reqwest::Client, String> {
+pub fn client() -> Result<reqwest::Client, String> {
     reqwest::Client::builder()
         .user_agent(USER_AGENT)
         .timeout(Duration::from_secs(30))
@@ -56,8 +56,8 @@ fn forget_token() -> Result<(), String> {
     }
 }
 
-/// Who `token` belongs to; `None` if GitHub no longer accepts it (revoked, or expired).
-async fn account_for(token: &str) -> Result<Option<GitHubAccount>, String> {
+/// GitHub's `GET /user` for `token`; `None` if GitHub no longer accepts it (revoked, or expired).
+pub async fn user_for(token: &str) -> Result<Option<GitHubUser>, String> {
     let response = client()?
         .get("https://api.github.com/user")
         .header(ACCEPT, "application/vnd.github+json")
@@ -69,8 +69,12 @@ async fn account_for(token: &str) -> Result<Option<GitHubAccount>, String> {
         return Ok(None);
     }
     let response = response.error_for_status().map_err(|error| error.to_string())?;
-    let user: GitHubUser = response.json().await.map_err(|error| error.to_string())?;
-    Ok(Some(user.into()))
+    response.json().await.map(Some).map_err(|error| error.to_string())
+}
+
+/// Who `token` belongs to; `None` if GitHub no longer accepts it.
+async fn account_for(token: &str) -> Result<Option<GitHubAccount>, String> {
+    Ok(user_for(token).await?.map(GitHubAccount::from))
 }
 
 /// Whether this build can sign in, and who is signed in. A token GitHub no longer accepts is

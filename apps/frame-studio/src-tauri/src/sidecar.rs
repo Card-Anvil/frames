@@ -44,7 +44,7 @@ impl Sidecar {
     }
 
     /// Waits for the sidecar to be ready, up to `READY_TIMEOUT`.
-    fn wait_ready(&self) -> Result<SidecarInfo, String> {
+    pub fn wait_ready(&self) -> Result<SidecarInfo, String> {
         let status = self.status.lock().map_err(|error| error.to_string())?;
         let (status, _) = self
             .changed
@@ -117,6 +117,8 @@ pub fn start(app: &AppHandle) -> Result<(), String> {
         .arg(&script)
         .arg("--preview-dir")
         .arg(&preview_dir)
+        .arg("--bin-dir")
+        .arg(preview_dir.with_file_name("bin"))
         .stdin(Stdio::piped())
         .stdout(Stdio::piped())
         .stderr(Stdio::inherit());

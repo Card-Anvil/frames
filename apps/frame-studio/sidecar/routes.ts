@@ -10,8 +10,19 @@ import {
   sendJson,
 } from "@cardanvil/frame-kit/studio";
 
-import type { InstallStatus, RepoState } from "../src/sidecarProtocol.ts";
+import type {
+  InstallStatus,
+  NewFrameOptions,
+  NewFrameRequest,
+  NewRepoRequest,
+  RepoState,
+} from "../src/sidecarProtocol.ts";
 import { hasDependencies, installDependencies } from "./dependencies.ts";
+import { gitUserName, repoOwner } from "./gitInfo.ts";
+import { LAYOUTS, supportedLayouts } from "./scaffold/layouts.ts";
+import { migrateScaffold, scaffoldStatus } from "./scaffold/migrations.ts";
+import { checkNewFrame, writeNewFrame } from "./scaffold/newFrame.ts";
+import { createRepository } from "./scaffold/repo.ts";
 import { type Preview, clearPreview, startPreview } from "./preview.ts";
 
 export interface Routes {
@@ -157,9 +168,95 @@ export function createRoutes(options: {
     install: installing?.status ?? null,
   });
 
+  /** The open repository's folder, once it has loaded; null with a 409 sent if none has. */
+  const openRoot = (res: ServerResponse): string | null => {
+    if (repo === undefined) {
+      sendJson(res, 409, { error: "no repository is open" });
+      return null;
+    }
+    return repo.root;
+  };
+
   return {
     handle: async (req, res, url) => {
       switch (url.pathname) {
+        case "/api/repos/new": {
+          if (req.method !== "POST") {
+            return false;
+          }
+          // Shapes the form sends; the checks that matter are createRepository's.
+          const body = (await readJsonBody(req)) as Partial<NewRepoRequest>;
+          if (typeof body.dir !== "string" || typeof body.name !== "string") {
+            sendJson(res, 400, { error: "dir and name are required" });
+            return true;
+          }
+          const request: NewRepoRequest = {
+            dir: path.resolve(body.dir),
+            name: body.name,
+            description: body.description ?? "",
+            author: body.author ?? "",
+          };
+          try {
+            await createRepository(request);
+          } catch (error) {
+            sendJson(res, 400, {
+              error: error instanceof Error ? error.message : String(error),
+            });
+            return true;
+          }
+          await queueOpen(request.dir);
+          sendJson(res, 200, describe());
+          return true;
+        }
+        case "/api/frames/new": {
+          const root = openRoot(res);
+          if (root === null) {
+            return true;
+          }
+          if (req.method !== "POST") {
+            const supported = await supportedLayouts(root);
+            const options: NewFrameOptions = {
+              layouts: LAYOUTS.map((layout) => ({
+                key: layout.key,
+                label: layout.label,
+                description: layout.description,
+                available: supported.has(layout.key),
+              })),
+              owner: await repoOwner(root),
+              author: await gitUserName(root),
+            };
+            sendJson(res, 200, options);
+            return true;
+          }
+          const request = (await readJsonBody(req)) as NewFrameRequest;
+          const supported = await supportedLayouts(root);
+          const missing = request.layouts.filter((key) => !supported.has(key));
+          const problem =
+            missing.length > 0
+              ? `This repository's frame-kit has no ${missing.map((key) => LAYOUTS.find((layout) => layout.key === key)?.label ?? key).join(" or ")} layout. Update frame-kit first.`
+              : await checkNewFrame(root, request);
+          if (problem !== null) {
+            sendJson(res, 400, { error: problem });
+            return true;
+          }
+          await writeNewFrame(root, request);
+          sendJson(res, 200, { slug: request.slug });
+          return true;
+        }
+        case "/api/scaffold": {
+          const root = openRoot(res);
+          if (root !== null) {
+            sendJson(res, 200, await scaffoldStatus(root));
+          }
+          return true;
+        }
+        case "/api/scaffold/migrate": {
+          const root = openRoot(res);
+          if (root !== null && req.method === "POST") {
+            sendJson(res, 200, await migrateScaffold(root));
+          }
+          return true;
+        }
         case "/api/repo":
           if (req.method === "POST") {
             const body = await readJsonBody(req);

@@ -2,7 +2,7 @@ import { showError } from "@cardanvil/studio-ui/notify";
 import { useEffect, useState } from "react";
 
 import { sidecar } from "#/sidecar";
-import type { RepoState } from "#/sidecarProtocol";
+import type { NewRepoRequest, RepoState } from "#/sidecarProtocol";
 import { useRecentRepos } from "#/stores/recentRepos";
 
 export interface UseRepo {
@@ -11,6 +11,8 @@ export interface UseRepo {
   /** The folder being opened, while it loads. */
   readonly opening: string | undefined;
   readonly open: (root: string) => Promise<void>;
+  /** Makes a new repository and opens it. Rejects, for its form to show, when it can't. */
+  readonly create: (request: NewRepoRequest) => Promise<void>;
   readonly close: () => Promise<void>;
   readonly retryInstall: () => Promise<void>;
 }
@@ -77,6 +79,11 @@ export function useRepo(): UseRepo {
     }
   };
 
+  const create = async (request: NewRepoRequest) => {
+    setState(await sidecar.createRepo(request));
+    remember(request.dir);
+  };
+
   const close = async () => {
     try {
       setState(await sidecar.closeRepo());
@@ -93,5 +100,5 @@ export function useRepo(): UseRepo {
     }
   };
 
-  return { state, opening, open, close, retryInstall };
+  return { state, opening, open, create, close, retryInstall };
 }
