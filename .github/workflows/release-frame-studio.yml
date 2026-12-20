@@ -1,11 +1,16 @@
-# Builds apps/frame-studio's installers for Windows, macOS and Linux when a version tag
-# (`frame-studio@v1.2.3`) is pushed, or when run by hand for one platform or all, and attaches them
-# to a draft release named for the version in tauri.conf.json. Publishing the draft is up to you;
-# when that makes the tag, there's nothing left to build.
+# Builds apps/frame-studio's installers for Windows, macOS and Linux into a draft release named for
+# the version in tauri.conf.json. It starts when that version changes on trunk, as merging a pull
+# request from the Release workflow (release-kit-and-studio.yml) does, and builds nothing for a
+# version that already has a release. Run it by hand to build one platform or all again, into the
+# same draft. Publishing the draft is up to you; that makes its tag, and the tag's push finds the
+# release published and builds nothing.
 name: Release frame-studio
 
 on:
   push:
+    branches: [trunk]
+    paths:
+      - apps/frame-studio/src-tauri/tauri.conf.json
     tags: ["frame-studio@v*"]
   workflow_dispatch:
     inputs:
@@ -18,6 +23,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: release-frame-studio
+  cancel-in-progress: false
+
 env:
   HUSKY: 0
 
@@ -29,15 +38,33 @@ jobs:
       matrix: ${{ steps.pick.outputs.matrix }}
       published: ${{ steps.published.outputs.published }}
     steps:
-      # Publishing a draft made by hand creates its tag, which is a tag push; that release is done.
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: apps/frame-studio/src-tauri/tauri.conf.json
+          sparse-checkout-cone-mode: false
+
+      # A push builds only a version with no release yet. On trunk, tauri.conf.json changes for more
+      # than its version, and a version already built has its draft: run this by hand to rebuild.
+      # Publishing a draft creates its tag, which is a tag push; that release is done.
       - id: published
         if: github.event_name == 'push'
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
-          draft=$(gh release view "$GITHUB_REF_NAME" --json isDraft --jq .isDraft 2>/dev/null || echo none)
-          echo "published=$([ "$draft" = false ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+          if [ "$GITHUB_REF_TYPE" = tag ]; then
+            tag="$GITHUB_REF_NAME"
+          else
+            tag="frame-studio@v$(jq -r .version apps/frame-studio/src-tauri/tauri.conf.json)"
+          fi
+          draft=$(gh release view "$tag" --json isDraft --jq .isDraft 2>/dev/null || echo none)
+          if [ "$GITHUB_REF_TYPE" = tag ]; then
+            done=$([ "$draft" = false ] && echo true || echo false)
+          else
+            done=$([ "$draft" = none ] && echo false || echo true)
+          fi
+          [ "$done" = true ] && echo "$tag already has a release; nothing to build."
+          echo "published=$done" >> "$GITHUB_OUTPUT"
 
       # macOS is built once for each processor, not as one universal app: the Node the sidecar runs
       # on, and Vite's native parts, are made for one processor each.

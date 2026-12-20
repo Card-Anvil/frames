@@ -1,28 +1,30 @@
 ---
 name: release-frame-studio
-description: Cut a release of Frame Studio (apps/frame-studio) - the version bump PR, the release notes, the frame-studio@v* tag, the draft GitHub release the release-frame-studio workflow builds, checking its installers, and publishing it. Use whenever the user wants to release, ship, publish, tag or cut a new version of Frame Studio, bump its version, write its release notes, or finish or fix a release of it that is still a draft or whose build failed, even if they do not say "release".
+description: Cut a release of Frame Studio (apps/frame-studio) - the Release workflow's version bump PR (alone or with frame-kit), the release notes, the draft GitHub release the release-frame-studio workflow builds once that PR merges, checking its installers, and publishing it. Use whenever the user wants to release, ship, publish, tag or cut a new version of Frame Studio, bump its version, write its release notes, or finish or fix a release of it that is still a draft or whose build failed, even if they do not say "release".
 ---
 
 # Releasing Frame Studio
 
 A release is a GitHub release named **Frame Studio v<version>**, tagged `frame-studio@v<version>`,
-holding the Windows, macOS and Linux installers. Pushing the tag makes
+holding the Windows, macOS and Linux installers. The **Release** workflow
+(`.github/workflows/release-kit-and-studio.yml`) opens a pull request that sets the version in
+`apps/frame-studio/src-tauri/tauri.conf.json`, alone or beside a frame-kit release. Merging it makes
 `.github/workflows/release-frame-studio.yml` build all three platforms and attach them to a draft.
-Publishing the draft is what ships it.
+Publishing the draft is what ships it, and makes its tag.
 
 Hold on to these throughout:
 
-- **Publishing is the release, and pushing the tag is public too.** Show the user the version and
-  notes and get a yes before pushing the tag, and ask again before publishing. Everything before
-  the tag push is local or a PR and can be redone freely.
+- **Publishing is the release.** Show the user the version and notes and get a yes before running
+  the Release workflow, and ask again before publishing. Until the draft is published, nothing
+  reaches anyone: a PR can be closed, and a draft deleted.
 - **Publishing is also the update.** Publishing makes
   `.github/workflows/updater-frame-studio.yml` copy the release's `latest.json` to the
   `frame-studio-updater` release, and every installed copy offers the update the next time it starts.
   Setting the release back to a draft doesn't undo that: see step 8.
-- **The tag must match `tauri.conf.json`.** The workflow names the release from
-  `apps/frame-studio/src-tauri/tauri.conf.json`'s version (`tagName: frame-studio@v__VERSION__`),
-  not from the tag. A tag pushed on a commit that still has the old version builds into the old
-  version's release, which is already published. Check before tagging, every time.
+- **The version is `tauri.conf.json`'s, and only the Release workflow changes it.** The build
+  names the draft from it (`tagName: frame-studio@v__VERSION__`), and starts when a push to trunk
+  changes it to a version with no release yet. Don't push `frame-studio@v*` tags by hand: publishing
+  the draft makes the tag.
 - **Only this app's tags.** Other apps in the repo release under their own `<name>@v*` tags; never
   touch them. Never create one of this app's releases by hand (`gh release create`): the workflow
   makes the draft.
@@ -30,7 +32,8 @@ Hold on to these throughout:
   rejects versions like `0.3.0-rc1`. If the user wants one, say so; it needs workflow changes first.
 
 The remote is `origin` and the default branch is `trunk`. Commit messages and PR titles follow
-Conventional Commits, scoped to the app: `chore(frame-studio): release <version>`.
+Conventional Commits; the Release workflow writes its own: `chore(release): Frame Studio <version>`,
+or `chore(release): frame-kit <x> and Frame Studio <version>`.
 
 `gh`'s subcommands differ a lot between versions, so the steps below use `gh api` and
 `--json`/`--jq`, which work with any version. `gh api` fills `{owner}/{repo}` in itself. A draft
@@ -65,12 +68,19 @@ changes, don't stash or touch them: do the release in a worktree
 ## 2. Version
 
 Pick it with the user if they didn't give one: `MAJOR.MINOR.PATCH`, a minor bump for new features,
-a patch bump for fixes only. The tag is `frame-studio@v<version>`; check it doesn't exist yet
-(`git ls-remote --tags origin 'frame-studio@v<version>'`).
+a patch bump for fixes only. The Release workflow raises `tauri.conf.json`'s version by the bump
+picked, so the version follows from that; it refuses one that already has a release.
+
+**Ask whether frame-kit goes out with it.** Frame Studio is built from frame-kit's source. If
+`packages/frame-kit` changed since frame-kit's last release (`git describe --tags --abbrev=0 --match
+'frame-kit-v*' origin/trunk`), the user may want both in one run. A breaking frame-kit release (any
+major, or a minor while it's 0.x) needs a Frame Studio release beside it; the workflow's `auto` adds
+one as a patch.
 
 ## 3. Release notes
 
-There is no changelog file. The notes go in the release PR's body and then on the release. Write
+There is no changelog file. The notes go on the release in step 7; the Release workflow's `notes`
+input can carry a line for the PR. Write
 them for someone who uses the app, not for a developer: what they can now do, what was fixed. No
 commit subjects, crate names, refactors, CI, Storybook or agent changes. Work out what changed from
 `git log <last-tag>..origin/trunk -- apps/frame-studio crates packages/studio-ui` and the merged PRs'
@@ -99,49 +109,40 @@ To install it fresh, download the installer for your system below.
 
 Drop a section that would be empty. Write the notes to a scratch file and show them to the user.
 
-## 4. The version bump PR
+## 4. Run the Release workflow
 
-On a branch `chore/release-frame-studio-<version>` from `origin/trunk`, set `"version"` in
-`apps/frame-studio/src-tauri/tauri.conf.json`. That's the app's version, the one the release is
-named for and the installed app reports. The Cargo workspace's version is shared by every crate and
-stays as it is. `git diff` should show that one line.
-
-Commit as `chore(frame-studio): release <version>`. Once the user agrees to the version and notes,
-push the branch and open the PR: a summary of the bump, the commands in step 5 under **After
-merging**, and the release notes inside `<details><summary>Draft release notes</summary>`.
-
-Wait for CI on the PR:
+Once the user agrees to the version and notes:
 
 ```bash
-gh run watch $(gh run list --workflow ci.yml --limit 20 --json databaseId,headBranch --jq '[.[] | select(.headBranch=="chore/release-frame-studio-<version>")][0].databaseId') --exit-status
+gh workflow run release-kit-and-studio.yml --ref trunk -f frame_kit=<none|patch|minor|major> -f frame_studio=<patch|minor|major>
 ```
+
+It checks the frames still pack and opens one PR, on a branch named `release/…` for the versions,
+with the bumps. Find it and wait for CI:
+
+```bash
+gh pr list --state open --json number,title,url,headRefName --jq '.[] | select(.headRefName | startswith("release/"))'
+gh pr checks <n> --watch
+```
+
+If the run failed before opening the PR, read its log (`gh run view <run-id> --log-failed`); it
+says what to fix. A failure at the push or the PR is the release app (see AGENTS.md, **Releasing**).
 
 Merging is the user's call: ask whether they want you to merge it or will do it themselves.
 
-## 5. Tag
+## 5. The build
 
-After the PR is merged:
-
-```bash
-git switch trunk && git pull --ff-only origin trunk
-jq -r .version apps/frame-studio/src-tauri/tauri.conf.json   # must print <version>
-git log -1 --format=%s                                        # the release PR's merge
-```
-
-If the version doesn't match, stop: see the second rule above. Ask the user, then:
+Merging the PR starts `release-frame-studio.yml` on trunk. It takes a while (macOS builds once for
+each processor), so watch it in the background:
 
 ```bash
-git tag frame-studio@v<version>
-git push origin frame-studio@v<version>
+gh run watch $(gh run list --workflow release-frame-studio.yml --limit 20 --json databaseId,headBranch,event --jq '[.[] | select(.headBranch=="trunk" and .event=="push")][0].databaseId') --exit-status
 ```
 
-Watch the build. It takes a while (macOS builds a universal binary), so watch it in the background:
+If its Plan job says the version already has a release, the merge didn't change the version:
+check `jq -r .version apps/frame-studio/src-tauri/tauri.conf.json` on trunk.
 
-```bash
-gh run watch $(gh run list --workflow release-frame-studio.yml --limit 20 --json databaseId,headBranch,event --jq '[.[] | select(.headBranch=="frame-studio@v<version>" and .event=="push")][0].databaseId') --exit-status
-```
-
-The three platforms build independently (`fail-fast: false`). If one fails:
+The platforms build independently (`fail-fast: false`). If one fails:
 
 - A flaky step: `gh api -X POST 'repos/{owner}/{repo}/actions/runs/<run-id>/rerun-failed-jobs'`.
 - Signing errors mean the `FRAME_STUDIO_UPDATER_KEY` and `FRAME_STUDIO_UPDATER_KEY_PASSWORD`
@@ -149,9 +150,8 @@ The three platforms build independently (`fail-fast: false`). If one fails:
   the key in `~/.tauri`, on the machine that has it. Only its owner can; tell the user.
 - A real build failure: fix it on trunk through a PR, then build just that platform into the same
   draft with `gh workflow run release-frame-studio.yml --ref trunk -f platform=<windows|macos|linux>`.
-  This works because the draft is found by `tauri.conf.json`'s version. Don't move the tag unless
-  the fix changes what the other platforms built; if it does, delete the draft and the tag and start
-  step 5 again.
+  This works because the draft is found by `tauri.conf.json`'s version. If the fix changes what the
+  other platforms built, build them all again (`-f platform=all`).
 
 ## 6. Check the draft
 
@@ -161,10 +161,10 @@ gh api 'repos/{owner}/{repo}/releases?per_page=30' --jq '.[] | select(.tag_name=
 
 It should be a draft named `Frame Studio v<version>`, with the same kinds of files as the last
 release under the new version: Windows `_x64-setup.exe` and `_x64_en-US.msi`; macOS
-`_universal.dmg`; Linux `.AppImage`, `.deb` and `.rpm`.
+`_aarch64.dmg` and `_x64.dmg`; Linux `.AppImage`, `.deb` and `.rpm`.
 
-The updater adds `latest.json`, macOS `_universal.app.tar.gz`, and a `.sig` beside every file but
-the `.dmg`. Check the manifest, which is what installed copies read:
+The updater adds `latest.json`, a macOS `.app.tar.gz` for each processor, and a `.sig` beside
+every file but the `.dmg`s. Check the manifest, which is what installed copies read:
 
 ```bash
 gh api 'repos/{owner}/{repo}/releases/<release-id>' --jq '.assets[] | select(.name=="latest.json") | .id'

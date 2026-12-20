@@ -1,7 +1,7 @@
 name: Publish frame-kit
 
 # Step two of two, and not something you start by hand. Merging a release pull
-# request from release-frame-kit.yml changes the package's version on trunk,
+# request from release-kit-and-studio.yml changes the package's version on trunk,
 # which is what this watches for. It then tags, cuts the GitHub release, and
 # publishes to npm.
 #
