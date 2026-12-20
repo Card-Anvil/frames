@@ -1132,15 +1132,15 @@
       ]
     },
     "source:apps/frame-studio/.storybook/preview.tsx": {
-      "fingerprint": "b70a130cda27b88af1560a2c5737461d495ec689a99ab95b7aba12aa98592440",
+      "fingerprint": "bf6ead0874ce9d9e13ad92e933a57cc9c8f1b36eed96d7b028d9264f1637b583",
       "snapshot": {
-        "apps/frame-studio/.storybook/preview.tsx": "30a003026aab6dd3b2adc6b440ef76e5a2660fc9c7bd38edce7f2cdfc1c54d4b"
+        "apps/frame-studio/.storybook/preview.tsx": "83113e960b58173c24811fe2a5a59639b709103e864cbe7f5ee28c5799fbdc48"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "edb25920e559f1ef4bf02c00ba989388bacb7090",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's preview drawer and capability; not a source of the psd-import skill.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/.storybook/preview.tsx at edb25920e559f1ef4bf02c00ba989388bacb7090"
       ]
     },
     "source:apps/frame-studio/.storybook/storybook.lock": {
@@ -1240,15 +1240,15 @@
       ]
     },
     "source:apps/frame-studio/src-tauri/capabilities/default.json": {
-      "fingerprint": "940c7954bbce35eec408e4eaba06df335f249e46eb57fdb477b7bfcd7195274b",
+      "fingerprint": "729ecd3564d958acf8f1cbd777e2f080c84d24a5d4a6fe145e3f16d0c4f0102a",
       "snapshot": {
-        "apps/frame-studio/src-tauri/capabilities/default.json": "817701d7759a66db395ad4f9fb2216741e8ba43ec4ad2802fc2e97f8608973e7"
+        "apps/frame-studio/src-tauri/capabilities/default.json": "e5a77f942b1635a4ceee61abc460d4e6ea0cb6ac3d68f4f5e9eeca7ac3c2aa35"
       },
-      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "head": "edb25920e559f1ef4bf02c00ba989388bacb7090",
       "outcome": "no-change",
-      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "reason": "Frame Studio's preview drawer and capability; not a source of the psd-import skill.",
       "evidence": [
-        "Changed: apps/frame-studio/src-tauri/capabilities/default.json at b1bf0b29b959ce03e51111b752594979154378f1"
+        "Changed: apps/frame-studio/src-tauri/capabilities/default.json at edb25920e559f1ef4bf02c00ba989388bacb7090"
       ]
     },
     "source:apps/frame-studio/src-tauri/icons/128x128.png": {
@@ -1528,15 +1528,15 @@
       ]
     },
     "source:apps/frame-studio/src/api.ts": {
-      "fingerprint": "8969e67dd84f818b98cf089baf4a3f904a3372526d7eb7882bba0f30db96ff4c",
+      "fingerprint": "ef01286e7179f4f3760008d5df2037c56d55654968a43f05f7004a7a6acdc740",
       "snapshot": {
-        "apps/frame-studio/src/api.ts": "e3e4f1db6202f454c4ba54188db1f5b266568d71c702d697a1bc545e83d0e09f"
+        "apps/frame-studio/src/api.ts": "e2a4e7e1c0480b7fbde3eab06707e6864b6fc6b95037eddd0c0d5164fa07ca7e"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "edb25920e559f1ef4bf02c00ba989388bacb7090",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's preview drawer and capability; not a source of the psd-import skill.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/src/api.ts at edb25920e559f1ef4bf02c00ba989388bacb7090"
       ]
     },
     "source:apps/frame-studio/src/appWindow.ts": {
@@ -2500,27 +2500,27 @@
       ]
     },
     "source:apps/frame-studio/src/components/PreviewDrawer.stories.tsx": {
-      "fingerprint": "f4021fd18dd89da8107bd854dacaa4ecf169b866dca4207bb24ceb3936acdac2",
+      "fingerprint": "07beff87d436725168785332aa3bd13e957d67d5c9113213cd12c7dbecb8125d",
       "snapshot": {
-        "apps/frame-studio/src/components/PreviewDrawer.stories.tsx": "1bfb9e960ff553c00ceac514d96601cac254e469f30f1a7fdf6c9d49acaf51f7"
+        "apps/frame-studio/src/components/PreviewDrawer.stories.tsx": "f7e05b46f15bf6852e8d16a14253d747d85192a276932f87e88d98e05b903b7e"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "edb25920e559f1ef4bf02c00ba989388bacb7090",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's preview drawer and capability; not a source of the psd-import skill.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/src/components/PreviewDrawer.stories.tsx at edb25920e559f1ef4bf02c00ba989388bacb7090"
       ]
     },
     "source:apps/frame-studio/src/components/PreviewDrawer.tsx": {
-      "fingerprint": "0834e94cf2cbd8f110bff0377c93a27b9a5ab575c003f8cb5061a1a69b82cca5",
+      "fingerprint": "84bfe74a43856b096501297931ef33f3a54c9a8a032c74fb6a0175beb8ceb8f7",
       "snapshot": {
-        "apps/frame-studio/src/components/PreviewDrawer.tsx": "7c400731cfdeb0820f2893b5528b43be76afed987808dbca67de40f5ebbe5cf5"
+        "apps/frame-studio/src/components/PreviewDrawer.tsx": "56ca03eed9f5dcb109baed00c62779061710cd54feed4f3f73ee2ffed8aff738"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "edb25920e559f1ef4bf02c00ba989388bacb7090",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's preview drawer and capability; not a source of the psd-import skill.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/src/components/PreviewDrawer.tsx at edb25920e559f1ef4bf02c00ba989388bacb7090"
       ]
     },
     "source:apps/frame-studio/src/components/StartScreen.stories.tsx": {
