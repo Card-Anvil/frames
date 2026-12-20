@@ -880,15 +880,15 @@
       ]
     },
     "source:.oxlintrc.json": {
-      "fingerprint": "d49f33e3e7a3d92db976978350ce19a1c1229a2e0332d8319efe8798bb8485d6",
+      "fingerprint": "d5756848f77967ddcb03fe47213219097cbaf8776413c7c5b102d7a65c6857a1",
       "snapshot": {
-        ".oxlintrc.json": "329373b7a009aceb5f8cc91a73956fc3b2cb77d82906b10f7e1a0b36568821eb"
+        ".oxlintrc.json": "35b4d4eb6d06a9a691d71fe1e76f3358e2fa5ea9b720b35d46a0e4ba55b6f544"
       },
-      "head": "8b0af49b3d4c482b769ce2151594309f5a5df3c5",
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
       "outcome": "no-change",
-      "reason": "Tooling switch from eslint/prettier to oxlint/oxfmt: recipe.md is re-wrapped only, and the other files are lint config and comments. The skill's guidance is unchanged.",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
       "evidence": [
-        "Changed: .oxlintrc.json at 8b0af49b3d4c482b769ce2151594309f5a5df3c5"
+        "Changed: .oxlintrc.json at b1bf0b29b959ce03e51111b752594979154378f1"
       ]
     },
     "source:eslint.config.js": {
@@ -913,6 +913,1494 @@
       "reason": "Tooling switch from eslint/prettier to oxlint/oxfmt: recipe.md is re-wrapped only, and the other files are lint config and comments. The skill's guidance is unchanged.",
       "evidence": [
         "Changed: packages/frame-kit/src/cli/studio/edit/applyEdits.ts at 8b0af49b3d4c482b769ce2151594309f5a5df3c5"
+      ]
+    },
+    "source:.agents/skills/release-frame-studio/SKILL.md": {
+      "fingerprint": "c54a95085b51903c50fc6156f4a5ca3dc2d4f40e4088ccc2e094c4512945c69b",
+      "snapshot": {
+        ".agents/skills/release-frame-studio/SKILL.md": "627521894c05663058806ac0c9b021009ab0af95866757142f992c9e49f916b4"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: .agents/skills/release-frame-studio/SKILL.md at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:.agents/skills/screenshots-frame-studio/SKILL.md": {
+      "fingerprint": "3c8d80fa3c3e471d56d5d6bd2e08e24e064e2fe1dfe4bec997dafbf73cafaefb",
+      "snapshot": {
+        ".agents/skills/screenshots-frame-studio/SKILL.md": "fb1f331bd52c82dd483aafa4c9acb1241db2084d57475361a71e777a973cedcd"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: .agents/skills/screenshots-frame-studio/SKILL.md at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:.cargo/config.toml": {
+      "fingerprint": "b6dad9ced85361b4f4b04d42659f51b1d3c52914953450636f30715acd4c573f",
+      "snapshot": {
+        ".cargo/config.toml": "f8303193ba6a89031f2bb0851ebe84e3dd149985befebb0f2c4e5e9b8545d871"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: .cargo/config.toml at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:.codex/config.toml": {
+      "fingerprint": "4e00bc4a35669905ca99a5beb6058daab95801b8759f1edd5afaca5cd01a31f1",
+      "snapshot": {
+        ".codex/config.toml": "af075ba4b76b6e436b8ef6a92aabab306df09a3d0b9fe715e7bdbded256685b5"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: .codex/config.toml at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:.cursor/mcp.json": {
+      "fingerprint": "ff2405057d4a779f17f1c15a6bac5f1637d19a898347f49ef33d0d52f1da8de8",
+      "snapshot": {
+        ".cursor/mcp.json": "5893d572d8dbba3b9d9b5d447c22c6e969cd036dcefdb487bf544918330d2953"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: .cursor/mcp.json at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:.gitattributes": {
+      "fingerprint": "5f76832fd2db19341d71357318542557bcda7ac80e43e8721e2e8ce1e010b8ef",
+      "snapshot": {
+        ".gitattributes": "23aa03aa91bfb11fff910068b5e5a897d3584674e2a027d7ff2e125661290d89"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: .gitattributes at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:.github/workflows/ci.yml": {
+      "fingerprint": "f72883f0b2d07559195a653c46858860a0215a499de09dfad0966ab4e4a0276a",
+      "snapshot": {
+        ".github/workflows/ci.yml": "2d10bd6110f020e78ee46472e4e94c7666cab52c83252020013519ce6d19633c"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: .github/workflows/ci.yml at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:.github/workflows/release-frame-studio.yml": {
+      "fingerprint": "f93a0262855125ac20593deaf9ebbbb23fc0c1ac2e408f201c0e6376f98dfb3b",
+      "snapshot": {
+        ".github/workflows/release-frame-studio.yml": "4ec953ac0d71075700922b6ce9c52b3808c26baeab87e45532539651efa2d2b2"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: .github/workflows/release-frame-studio.yml at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:.github/workflows/updater-frame-studio.yml": {
+      "fingerprint": "871b52275b29d142148d3c23906e4db2e0cea9baec9dca20480a5c514787e61f",
+      "snapshot": {
+        ".github/workflows/updater-frame-studio.yml": "253ca366b09ea16e606ed0ba8946f610b7534fcd3eb87f39768219a107d0e945"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: .github/workflows/updater-frame-studio.yml at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:.gitignore": {
+      "fingerprint": "a455801ba880b42f5faf9ddc278d922d4f0c0da183b294250342a6e0d98a433d",
+      "snapshot": {
+        ".gitignore": "0f00461a38b66dc654e3f3f66db3ecb64cf80901e41a69fa14e27f058d31b8c7"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: .gitignore at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:.husky/pre-commit": {
+      "fingerprint": "a2a29059285bdae06ecefc9eea6f13eec5b79143b66c31e9bc93dbf57cb39ba7",
+      "snapshot": {
+        ".husky/pre-commit": "aad3507759b5b03c40f17cb27ca0e2203edebcd8820c48addadc16104b1e011c"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: .husky/pre-commit at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:.mcp.json": {
+      "fingerprint": "aeddb9e915f6dac2ada3efc70ee6755c0f3966dc5e88d8a0541246218c219cfe",
+      "snapshot": {
+        ".mcp.json": "c0b6d26099dd8f5f7cd7e5d24383bafe42199342498d309cd0a5877e44bcd195"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: .mcp.json at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:.nvmrc": {
+      "fingerprint": "fe3aa3b46ce0a46f6cd491af071e2c9b60ef181c14d5fe562044c0a2cb96990a",
+      "snapshot": {
+        ".nvmrc": "68ca3fba3b7e864770cb61aeb306d4bd4354b68ab4dd38450860c5d823e42a53"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: .nvmrc at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:.vscode/mcp.json": {
+      "fingerprint": "df4b0a814cd4474c3aab6950007b427221985a1179a4beee3ead7d705662a684",
+      "snapshot": {
+        ".vscode/mcp.json": "09260f14f15353c63607f9dbb7718c92fb510b204db7b9d8ac599b698b20393a"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: .vscode/mcp.json at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:Cargo.lock": {
+      "fingerprint": "c82f607c3c775f68365e019662c46bcf8a105b46d733039310e82661d66a282a",
+      "snapshot": {
+        "Cargo.lock": "fc1e8314cc752a076217051a0e7b052c13091d373bc56bfea5ceeb0c5427278e"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: Cargo.lock at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:Cargo.toml": {
+      "fingerprint": "12c4a280beb7224ead38c3f47e39a167de8a3168237273c43bb9d1bc5c488b30",
+      "snapshot": {
+        "Cargo.toml": "ca0711a5c40d436d844a424e4c2cd7053c3375091bf783fcd71690d80efd6aad"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: Cargo.toml at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/.oxlintrc.json": {
+      "fingerprint": "f60a9ba89610c95ed4840e778e25464b786efeda7a8fbe1c330ef8564dae722b",
+      "snapshot": {
+        "apps/frame-studio/.oxlintrc.json": "2358d14f925919f3c3a5da65064263fc734999a13b1a3ba9ebf08a66dbb927a6"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/.oxlintrc.json at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/.storybook/main.ts": {
+      "fingerprint": "04fdc6628f931c9bb5cd6cabcf395bd4af2d0a11c1445bc7519c79ef0b427893",
+      "snapshot": {
+        "apps/frame-studio/.storybook/main.ts": "51ca9d1d4388acbeb92717024e6c37884f73bb8e74846828bba9aad7e048033c"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/.storybook/main.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/.storybook/preview.tsx": {
+      "fingerprint": "a04afc05f2c1c8993d4d7c6daf7d2ba51f5ba7dc793b7528713e294453938335",
+      "snapshot": {
+        "apps/frame-studio/.storybook/preview.tsx": "1061fe56990d02c44fc1942e4ad3545592e4eb5d417831e7dc9b5c8a79f6e6aa"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/.storybook/preview.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/.storybook/storybook.lock": {
+      "fingerprint": "bc0c00c269a1e9b71d3abc219394ed03500dee04df0b43a352fd477eedc67872",
+      "snapshot": {
+        "apps/frame-studio/.storybook/storybook.lock": "5a1dc1489623b0bd8784ea81938da74135e73dde3c42cae4e8b2991493c0354c"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/.storybook/storybook.lock at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/app-icon.svg": {
+      "fingerprint": "a1f7e4520d5221232cb336c68bc63bea13ca735e2b81e60c0da5b017e3fc560b",
+      "snapshot": {
+        "apps/frame-studio/app-icon.svg": "eeefa28b46d30341cb38048d3b354be9582438a8f92bc02c6348db0b70e216a1"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/app-icon.svg at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/index.html": {
+      "fingerprint": "5420782f019b54ce2ac7f6c2732aa50d19d4f08ac958cc2d35ac756730c412dc",
+      "snapshot": {
+        "apps/frame-studio/index.html": "3051ac47b62f5777740d6758fab2dcd05c8a7bc404bd28a885a6c64b73383ce4"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/index.html at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/scripts/icons.ts": {
+      "fingerprint": "b216b0bb4f64042aab2803708e3475f52af1b8d0ca5961985f92900a156e4fcd",
+      "snapshot": {
+        "apps/frame-studio/scripts/icons.ts": "e5aca02fd3c22e131ebeefe91d7a972242966ee4b70a0cb9044540907d922072"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/scripts/icons.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/scripts/screenshots.ts": {
+      "fingerprint": "b2175e0b6c2ab5d65f8c0d28480a8bdde7a80f02a13451ba643440a23a94f1c9",
+      "snapshot": {
+        "apps/frame-studio/scripts/screenshots.ts": "e3572f02636cb20f0ee5ea8b4e65b020929b31f556909263aa756c35cec4448a"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/scripts/screenshots.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/scripts/updater-keys.ts": {
+      "fingerprint": "475fe0f15e808eea8cf3730383fc7dd0ad44e9d614ed58bde42b4e1fba2e2d0c",
+      "snapshot": {
+        "apps/frame-studio/scripts/updater-keys.ts": "0772af31885a166e0addf0f0a7d7ac841e8205e07f287e4436e71a3259da6473"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/scripts/updater-keys.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src-tauri/Cargo.toml": {
+      "fingerprint": "ceb368bbb1cdbcec8fba4415145511b425bdbf7228f0df3e52ef44459d62034c",
+      "snapshot": {
+        "apps/frame-studio/src-tauri/Cargo.toml": "4ba870af43ea60668bb0aabac94d63b18823057c80f7880e9841927d3349e5df"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src-tauri/Cargo.toml at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src-tauri/build.rs": {
+      "fingerprint": "3f427fc3e7678ac756c5e1c0b65a8a71cc16f5e63fbabc55c02347d4c71dcfaa",
+      "snapshot": {
+        "apps/frame-studio/src-tauri/build.rs": "6d6e6eff9c2f75b6e1825d4ae16b8e797aff3e6fe7d74945e2d8d47148759bcc"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src-tauri/build.rs at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src-tauri/capabilities/default.json": {
+      "fingerprint": "940c7954bbce35eec408e4eaba06df335f249e46eb57fdb477b7bfcd7195274b",
+      "snapshot": {
+        "apps/frame-studio/src-tauri/capabilities/default.json": "817701d7759a66db395ad4f9fb2216741e8ba43ec4ad2802fc2e97f8608973e7"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src-tauri/capabilities/default.json at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src-tauri/icons/128x128.png": {
+      "fingerprint": "f6705b77f812b99dec1b4a857bcded67c8ae766d76d4efb397761aa9d87cf6bd",
+      "snapshot": {
+        "apps/frame-studio/src-tauri/icons/128x128.png": "6066d2de48ca066b18873a80b534e49380c5a0485c6f55c92d118eba6094a818"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src-tauri/icons/128x128.png at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src-tauri/icons/128x128@2x.png": {
+      "fingerprint": "1bd72e62d92ab8ee2dcecc19344fdab09200b25bcabaff3e857e60a11fec0636",
+      "snapshot": {
+        "apps/frame-studio/src-tauri/icons/128x128@2x.png": "fb1cfeee6f8da169f740a8582efca3d9b6f12e6a0a9683f87509f63b4ec28e35"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src-tauri/icons/128x128@2x.png at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src-tauri/icons/32x32.png": {
+      "fingerprint": "232d9bfef56528a7663314f4b23f7408b9e21bdb014b5e034d29c5a5ceca7f12",
+      "snapshot": {
+        "apps/frame-studio/src-tauri/icons/32x32.png": "5ce7b35eca7b3f04736dbb2cebde7be16d350442b04173fd3e99d4e2d97df756"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src-tauri/icons/32x32.png at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src-tauri/icons/64x64.png": {
+      "fingerprint": "6c5fad7d3afd8e93b77587ebafdbcce0e506f7ae843d166a3181f6dee0db43d9",
+      "snapshot": {
+        "apps/frame-studio/src-tauri/icons/64x64.png": "8fba7854917512cd51c9859b81957cdf5d8726f039aa8d1799f09817372f2f7b"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src-tauri/icons/64x64.png at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src-tauri/icons/Square107x107Logo.png": {
+      "fingerprint": "2f034abc3573eb8e71a875f30a00dc886aa080432d648032ca8cae2ba6609ca4",
+      "snapshot": {
+        "apps/frame-studio/src-tauri/icons/Square107x107Logo.png": "9d065b2b5d36efc94b88dda85e2ebc9b952ac2a480455fa309afbc40c8dbc207"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src-tauri/icons/Square107x107Logo.png at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src-tauri/icons/Square142x142Logo.png": {
+      "fingerprint": "d38a75161741c00e13888525fb17ac53a68431d00438166f893cad390c27524c",
+      "snapshot": {
+        "apps/frame-studio/src-tauri/icons/Square142x142Logo.png": "91e44501764a615a07be7526da4d8a220441fd61c3542a016862b3c5343fe75f"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src-tauri/icons/Square142x142Logo.png at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src-tauri/icons/Square150x150Logo.png": {
+      "fingerprint": "abd83f383f6fd646d2fd364be3ca6f8a841d2724fe462e2ca2292e263669f235",
+      "snapshot": {
+        "apps/frame-studio/src-tauri/icons/Square150x150Logo.png": "8aae0cece2d94527481ce7a85106f211dc6d948224bcc7d8d2e2a036866f594c"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src-tauri/icons/Square150x150Logo.png at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src-tauri/icons/Square284x284Logo.png": {
+      "fingerprint": "8e641f5fefe0426b65a32124bb85a6cae0b0703ec029f563ffdf7085895974be",
+      "snapshot": {
+        "apps/frame-studio/src-tauri/icons/Square284x284Logo.png": "9bf7ac248bafd71f26f9a44ebd1a28ea3dfc6876da68f4fbcacdf9ddc6b3a1f9"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src-tauri/icons/Square284x284Logo.png at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src-tauri/icons/Square30x30Logo.png": {
+      "fingerprint": "28f3f20eeb2e99f19d14da40a7ad558c8af14350bdf87bcb13c39c086af5b70b",
+      "snapshot": {
+        "apps/frame-studio/src-tauri/icons/Square30x30Logo.png": "9ae2a80bdc6635ccad75da936693dddbfa250fc01554fee7235d9c8a08fd86e9"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src-tauri/icons/Square30x30Logo.png at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src-tauri/icons/Square310x310Logo.png": {
+      "fingerprint": "185690303dfa009d0ca968965f01524efa291b529c11f13e4e38ea9cec249c2c",
+      "snapshot": {
+        "apps/frame-studio/src-tauri/icons/Square310x310Logo.png": "8dd3e5037be288aa9b68750ea1e52c9b1a637b61e6b5ac9f6c6ea4858ee753d5"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src-tauri/icons/Square310x310Logo.png at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src-tauri/icons/Square44x44Logo.png": {
+      "fingerprint": "eea6e83ec0ab5aa30e1385ea0cd24c9c63bb32764ceee8cc5d3479f35b7436ce",
+      "snapshot": {
+        "apps/frame-studio/src-tauri/icons/Square44x44Logo.png": "067690fa58d98fe3c2d2cde1332ea528a4bc14ce352b80d66ae7424baf80c219"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src-tauri/icons/Square44x44Logo.png at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src-tauri/icons/Square71x71Logo.png": {
+      "fingerprint": "d7cfc19c2b9caeeffd59b39441f8154d1c25224fd2f224ebb5e1d2bb229fb42f",
+      "snapshot": {
+        "apps/frame-studio/src-tauri/icons/Square71x71Logo.png": "023ea6a4c21eb6bb683ba5de6f30ec42b7000b521e81c573c555ed4a8291c103"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src-tauri/icons/Square71x71Logo.png at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src-tauri/icons/Square89x89Logo.png": {
+      "fingerprint": "e357a93f74d12551b09886513e54e905f7a8fc81607e37a77c0e1ac78f2d60e3",
+      "snapshot": {
+        "apps/frame-studio/src-tauri/icons/Square89x89Logo.png": "df0adf5592502b1c78fe9e1293b6c2b87e50736e4aff7bbc1ee100acdb6562e1"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src-tauri/icons/Square89x89Logo.png at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src-tauri/icons/StoreLogo.png": {
+      "fingerprint": "08c7e2241b20c381dc4d117f9edf4441e5f0337ce9f777139ea115891f49fac2",
+      "snapshot": {
+        "apps/frame-studio/src-tauri/icons/StoreLogo.png": "9cafa584ad8a43d72d3e73f40e2245690f5b73873082e6c80df3737e1d4d3166"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src-tauri/icons/StoreLogo.png at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src-tauri/icons/icon.icns": {
+      "fingerprint": "50f0f88b86fd95aa158f48945b1e9b8ae8e6990c85a4cb859e22d7e65fbd60e1",
+      "snapshot": {
+        "apps/frame-studio/src-tauri/icons/icon.icns": "a03853b3f804d080f38676bf2eb9b1df2b2fc89a6d0bb1e01554ed141256c0e6"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src-tauri/icons/icon.icns at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src-tauri/icons/icon.ico": {
+      "fingerprint": "0b3669ceda5b7de6eb65686206d181a64a08cdeb55d99f96b2663580dc2da7a0",
+      "snapshot": {
+        "apps/frame-studio/src-tauri/icons/icon.ico": "982736303179e1078c502cd4d1af2cbaba84e2c943b5e526e1b12f199f904168"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src-tauri/icons/icon.ico at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src-tauri/icons/icon.png": {
+      "fingerprint": "b10736812eceee9a7bf1d7cb276178697698c2a149031bfbf8fde9a22c3028ba",
+      "snapshot": {
+        "apps/frame-studio/src-tauri/icons/icon.png": "6869182a6545b69561aff58b599314c0ee652d21b67c038343c738b5269f4699"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src-tauri/icons/icon.png at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src-tauri/src/lib.rs": {
+      "fingerprint": "4c87202ab3294baabbd9804423b7a6a9b6463bd5d14927689e8c4a77d40f378f",
+      "snapshot": {
+        "apps/frame-studio/src-tauri/src/lib.rs": "04f0e3f0e313ffc2757f32ad5bede68cb19255b565e7e637bf56d21339aa3bdd"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src-tauri/src/lib.rs at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src-tauri/src/main.rs": {
+      "fingerprint": "bd2b4502e848a84762495164f6f44070ec313c7a3c804c993c0208cebc016cb3",
+      "snapshot": {
+        "apps/frame-studio/src-tauri/src/main.rs": "96c09db26b7deef48b3aa7bcb19ded3cab954e85e77cadd2ed5577b0b423476e"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src-tauri/src/main.rs at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src-tauri/tauri.conf.json": {
+      "fingerprint": "d94712a966312e464ebc78a7c2df389d5ace45b478e47a329484979c416e8286",
+      "snapshot": {
+        "apps/frame-studio/src-tauri/tauri.conf.json": "32a39bbd7f8f6692be19600a6a8d74547c0bb8e5a30d5c473ee94833f325be32"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src-tauri/tauri.conf.json at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src-tauri/tauri.release.conf.json": {
+      "fingerprint": "d7f31eacdd8f177e7d3f19b3b7e37642b7cabb7c361a5ac7d3874bfc1d12510a",
+      "snapshot": {
+        "apps/frame-studio/src-tauri/tauri.release.conf.json": "57c941500a2911f9d6bdccb90470b30b1950b69ae345bcafea60a52934e0a26e"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src-tauri/tauri.release.conf.json at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src/App.stories.tsx": {
+      "fingerprint": "e9efea610635cdfc46a656d5d138d62fc4ede1bb7ba5f17c3dfc0ee1fdb4f3b1",
+      "snapshot": {
+        "apps/frame-studio/src/App.stories.tsx": "bb8c6f99223e47d360df2a46658ab4175fab46ac7da46cbed4bcffeb2a512b2d"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/App.stories.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src/App.tsx": {
+      "fingerprint": "4d9374fa01ff5e2dee780e9c4de23b1d9c38e382eb0ace674a5cbf5ac84f31d2",
+      "snapshot": {
+        "apps/frame-studio/src/App.tsx": "429273eb265a31a2a0182671151be0843145d4cbfca70dbeb7d4a3e39ef0906d"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/App.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src/api.ts": {
+      "fingerprint": "798dd4d278d0786f1dc80f0ba3e842a36ff34e03dc44e06ed248f4ac9e1745b2",
+      "snapshot": {
+        "apps/frame-studio/src/api.ts": "2af04e36d3beb33d1ff15525714e847c8543c9ead3759162bbf957010445c98e"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/api.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src/appWindow.ts": {
+      "fingerprint": "0f78968a602929d0948e1fd7110d575d0295d68f340386d65256000c3e70af8f",
+      "snapshot": {
+        "apps/frame-studio/src/appWindow.ts": "4707385e6f03ecf6dca1790c5e3b9dbd01020ac502faefb8fa494b991bbd1563"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/appWindow.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src/bindings/Greeting.ts": {
+      "fingerprint": "16a00c4bec4cb8e841243bb40b551fbcd9a0626840f8cfed4620cbf1539c92b6",
+      "snapshot": {
+        "apps/frame-studio/src/bindings/Greeting.ts": "e0a96cdb02654a7d1a04d335ea6064df1cb2177da410479d957699660a9c66f6"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/bindings/Greeting.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src/components/AppHeader.stories.tsx": {
+      "fingerprint": "8c1f9dbfe1dbf5ff7ab31c9db556c18eea59bafe7c74f35c7669555588b83529",
+      "snapshot": {
+        "apps/frame-studio/src/components/AppHeader.stories.tsx": "f82a3adcfac855d7cfc3a49244dd7c7ca04b54861ead83163f2a687134f0f488"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/AppHeader.stories.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src/components/AppHeader.tsx": {
+      "fingerprint": "a8bdf56f7f3c15f87bc8925441149fa52d88ca907160ca88d428fd587111823e",
+      "snapshot": {
+        "apps/frame-studio/src/components/AppHeader.tsx": "9acae5905714544ad65df4624eb2398cbe7d58d0f82c7d5aba788cc786aba4e9"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/AppHeader.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src/components/UpdateButton.stories.tsx": {
+      "fingerprint": "3d06cc5df8ed3367808fd931eb87c671059a38bbe5ad623a0e995d4f863e0ae6",
+      "snapshot": {
+        "apps/frame-studio/src/components/UpdateButton.stories.tsx": "64205154c970919b39c29c0d8a9d0028dce00548e78e7cbb90d3403933f1c64d"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/UpdateButton.stories.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src/components/UpdateButton.tsx": {
+      "fingerprint": "ec2e2242bf55e0fdd55a19249533d00a950b21fbb1a70bfd4debc915f80e58fc",
+      "snapshot": {
+        "apps/frame-studio/src/components/UpdateButton.tsx": "29c559a2cdd55ed4f544f9d304ac94d568e2312b0e8936c192ab5fe2121a8766"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/UpdateButton.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src/components/WindowControls.stories.tsx": {
+      "fingerprint": "ded6bee8e31d487fa9e408a86be304479d4d7d88052b3bf4b7974c34a79b026a",
+      "snapshot": {
+        "apps/frame-studio/src/components/WindowControls.stories.tsx": "a3226db448c61f865bfa8392bcb6cf0161d9e0d3bdc624df6461c78751727c79"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/WindowControls.stories.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src/components/WindowControls.tsx": {
+      "fingerprint": "0c8e0f675e596ff54cb7ea4b620f0e72cc08060b5a3ee1b6deb6fc38dccd5a3f",
+      "snapshot": {
+        "apps/frame-studio/src/components/WindowControls.tsx": "5010e0dd90446190c1a5e8610c34b854bd2c7b6eda0c179825eca2d786a2dbe0"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/WindowControls.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src/components/ui/dialog.tsx": {
+      "fingerprint": "5ad3c79f872a72164796d1305937ba1c5eb52a2cd593eb303763898be7ee296e",
+      "snapshot": {
+        "apps/frame-studio/src/components/ui/dialog.tsx": "52cbe224f9c7c742e9db5462dc09763efa0deb43665cc276b77739eb4cbef5bc"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/ui/dialog.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src/components/ui/drawer.tsx": {
+      "fingerprint": "9ad3ea76fd556625e6328f4b0bf99ec8058f54793140f03d7b34cc07398cfe15",
+      "snapshot": {
+        "apps/frame-studio/src/components/ui/drawer.tsx": "4893cb776ef0d049ab27ae8db2637f0c7f36781761425791594fdabe764f6210"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/ui/drawer.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src/layout.ts": {
+      "fingerprint": "cc1e47ce41a5e92107349b37f03ac19d262297ab543b350034fce2ea9239cb37",
+      "snapshot": {
+        "apps/frame-studio/src/layout.ts": "119cf3d9fcdf6685018fec7e815dfb68e9c6b31037838e8b54e571e7bdc4639c"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/layout.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src/main.tsx": {
+      "fingerprint": "09a4e1608436695728b1327ee260e882effd75dc73faaa84737e99a6ef77d105",
+      "snapshot": {
+        "apps/frame-studio/src/main.tsx": "68f0dfe148546315d1613523fa1a8e44d82756cdf7edd240b28f7642f4c0346d"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/main.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src/sentry.ts": {
+      "fingerprint": "c9c866337cf57dbb6eee4ae9fec25d7f103b77ce06126f1a00f927c559801d87",
+      "snapshot": {
+        "apps/frame-studio/src/sentry.ts": "cd2ec703792eb095ced846aef53d684654e71383c83890229f448daaa4e436ae"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/sentry.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src/stores/preferences.test.ts": {
+      "fingerprint": "83ca8b8972dad496fb5c84629fce70273f6c1c601a542442736c3f3bd6442aad",
+      "snapshot": {
+        "apps/frame-studio/src/stores/preferences.test.ts": "6076ed7bcff195870022d94858439fa40f279e92ca0a60b8cd48f3708ba55352"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/stores/preferences.test.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src/stores/preferences.ts": {
+      "fingerprint": "3c9b7dc8b68f99c2e874be9b1cf1d13e9df05b42a456412c5aaf53e9eda0d903",
+      "snapshot": {
+        "apps/frame-studio/src/stores/preferences.ts": "5bbab06db4d4277cb6136de9920889723f957587aaaaed6eeb875455114abdf6"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/stores/preferences.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src/theme.ts": {
+      "fingerprint": "68928c1e81f781f5de260162a4af34849170d56c1a9b8d3631387c5bddab66d8",
+      "snapshot": {
+        "apps/frame-studio/src/theme.ts": "4c8240b38bed98d8161dc042d53ea2dd7491999c6630891b21400a60653ddc39"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/theme.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/src/vite-env.d.ts": {
+      "fingerprint": "a6cb75bf2e63fc91101620098b43b7be884dffd9690550aec901583558edaab4",
+      "snapshot": {
+        "apps/frame-studio/src/vite-env.d.ts": "dc0d13177ec11b0f2a53944694230d6c2106f52542b24c741f1e8cbbb81358ba"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/vite-env.d.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/tsconfig.json": {
+      "fingerprint": "e96db84936c231f7b746dc51c87055b072af5cc8ef017bcbc9ac59c60911bab6",
+      "snapshot": {
+        "apps/frame-studio/tsconfig.json": "a29686f58c2b2604955f143bb6915695e3a5e291d650f4f4df542514d853796f"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/tsconfig.json at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/vite.config.ts": {
+      "fingerprint": "472437490d6cd1d92261f84bc164d7f8587967c58f7da49065fbd1023c9fd0a6",
+      "snapshot": {
+        "apps/frame-studio/vite.config.ts": "00969b263a34c192652cd5ea21306a81bf01db353dbf66bcace6d5494db878ac"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/vite.config.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:apps/frame-studio/vitest.shims.d.ts": {
+      "fingerprint": "e6cda2a90fadaa1c39d1135d16975fe6496de476392b11e6d420bf70f36f6884",
+      "snapshot": {
+        "apps/frame-studio/vitest.shims.d.ts": "49641a5eaa0ab31c12d312d53b724213afccbbbcc8e43a1119479d5e71858e61"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: apps/frame-studio/vitest.shims.d.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:crates/studio-core/Cargo.toml": {
+      "fingerprint": "98567e665c6102941b790ef97bd52f8902537429bf89427fd904df961fc786d4",
+      "snapshot": {
+        "crates/studio-core/Cargo.toml": "633d93fb4082522077dea9d288d1a2833128738e88033c1c0df42aa5363eac8e"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: crates/studio-core/Cargo.toml at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:crates/studio-core/src/lib.rs": {
+      "fingerprint": "287eee2da512fd0df97e53a0483e212c38104f6f4b20600dd9f10a80d1cd31e2",
+      "snapshot": {
+        "crates/studio-core/src/lib.rs": "690154279ddd1388139f3d561665d5364191c7a97acf88a747041424d6c0272d"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: crates/studio-core/src/lib.rs at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/frame-kit/src/cli/studio/serve.ts": {
+      "fingerprint": "7cc7d4cb909ce210fca643ebfdba482e700ae47d9944fc1bd4fc5a002a60786d",
+      "snapshot": {
+        "packages/frame-kit/src/cli/studio/serve.ts": "284c585a2ac36c3fc21ffd58c1e4857e7e5c7cfa8b6d78e64d8849796ccf07c3"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/cli/studio/serve.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/.oxlintrc.json": {
+      "fingerprint": "933b2303c769ef505e9791388d6e9c0c80ef8bc036f3a045f5a3364c43e8ae52",
+      "snapshot": {
+        "packages/studio-ui/.oxlintrc.json": "519c0aa26a34352cf6647ce701cdcc9fda120e121505437acb54d922806d36af"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/.oxlintrc.json at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/.storybook/main.ts": {
+      "fingerprint": "6670eaa68cdb4fc722b6bf57beabbe601e22e9690c785f9f24c811689a51082d",
+      "snapshot": {
+        "packages/studio-ui/.storybook/main.ts": "57c02602cea24c56f16f2484288824d17ae8e831aedc41273d7426d94371185e"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/.storybook/main.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/.storybook/preview.tsx": {
+      "fingerprint": "e3ba98390178226cf77daf3963e12a269f3789855d8ec8be1c4bc9ccc2c73c59",
+      "snapshot": {
+        "packages/studio-ui/.storybook/preview.tsx": "c3dd768e3de3725f906e9a92706fbb5b6e3eb3bdc7db8fd647e43fef5d6dbbe5"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/.storybook/preview.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/.storybook/storybook.lock": {
+      "fingerprint": "f43ed2c3ddea763aafbe4fb3b4628efa82170e01b80bb8e330618c64bd625c62",
+      "snapshot": {
+        "packages/studio-ui/.storybook/storybook.lock": "da726501a752acc653839f58a3f466d5433835806851c0b1373ace23c46d063e"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/.storybook/storybook.lock at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/alert.stories.tsx": {
+      "fingerprint": "78131e18ad62d85947c5c79ca4e93432f609b2bd94d1acceb66c39ccb38ddd79",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/alert.stories.tsx": "baeb4087abc98458bd533a9d1c28085187e1924c571866dfffebb1da878254de"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/alert.stories.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/alert.tsx": {
+      "fingerprint": "d8fa4faf0dca3f51c82ad02dc9542a4c633e98815152eed7d03945465938fe86",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/alert.tsx": "fa27cb810e903112d4d55038cf3dc207ccf3342bf0852f91664ecda3ed4d4112"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/alert.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/card.stories.tsx": {
+      "fingerprint": "50a4d90626f686fe4179c496836a9d9b757e9eaef26d2d1c9f78d20ae154c50d",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/card.stories.tsx": "17701e415705685b4da19b76cb117c686db337b43293c232cd93652f31d456b0"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/card.stories.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/card.tsx": {
+      "fingerprint": "a7af08438da7475f92db904dcb77c212eae09199440925b3c89781f756f77833",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/card.tsx": "7cf67f23443f261941b733bfe8ffd7ba2fa586500c61791e5530867952470088"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/card.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/close-button.stories.tsx": {
+      "fingerprint": "5281c53e2f972ffbfe65d663b2cfdd003e8141719763e0d53e2075b887887f3a",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/close-button.stories.tsx": "316b59bf61216a5b4177eb896b7b76f183ace255808d55ca06bbef2b9a65f833"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/close-button.stories.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/close-button.tsx": {
+      "fingerprint": "3934c79616ab231e4dc86b14c2e3458311d4e40c831606a12e8cbda4656982ac",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/close-button.tsx": "2734bcd9d047db0bcd17ef07b7debf8788a2e64a4a8632b1f9a856e00e951089"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/close-button.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/color-mode.stories.tsx": {
+      "fingerprint": "111a63dcb672e224092194aca4e45e276d47118f7103c8a42151a77fc8ec4f51",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/color-mode.stories.tsx": "00fa6d15e7d1c7ce9906f3a2da2b919e125d2b3ae3b370c95d96a64dd5914ac9"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/color-mode.stories.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/color-mode.tsx": {
+      "fingerprint": "2ef9a24df956210458cb1b816ef85b8f79d105891d63b400a906f478afa15208",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/color-mode.tsx": "afd78ddd0cea247c8f9075ea8d0811b9b6e454b744c5f1e486d87767ea9cd798"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/color-mode.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/dialog.stories.tsx": {
+      "fingerprint": "5dee5f211ab7d01ed89d74d3540b8b4e9ef82716aea51ecf6796ee29b58b7fff",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/dialog.stories.tsx": "9825dfc1a942428b276b80a75f3ad98af67cdfebed3fde2db4aa29e3323c3d0d"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/dialog.stories.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/dialog.tsx": {
+      "fingerprint": "48d561d55275ab7b2185c85282f979dc9daf1fa51f219b40c657dbd5324420fc",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/dialog.tsx": "9704de9f88deb44efbadf7bd9874fb3ce505d633c85a77aa133b73ae9a9d6d2c"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/dialog.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/drawer.stories.tsx": {
+      "fingerprint": "4b9131fb9f520c34cf2de7917e43100e365642bb246753951f0e1a0744b18af6",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/drawer.stories.tsx": "e3d185a54b66042f2759dd9e364c14c66bf0fdd90be66ea5c505ac80e1e9c5ff"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/drawer.stories.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/drawer.tsx": {
+      "fingerprint": "3e81fcd0eaa982fa0cc117a45944dc2881afa4376b389d98fc61d18d8dd7b78e",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/drawer.tsx": "25c4767898bd74265e37852e157c990284daf26b4b61bfbbf03372102cf560eb"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/drawer.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/empty-state.stories.tsx": {
+      "fingerprint": "4db8f6e57657489c7dac6926e0d5b1a7b2f7c4274bc48b5729380015b9012d9d",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/empty-state.stories.tsx": "fe7383b454f002141c1ac49552bb019d4240dbe4acc6ad51cd932ae375e329fa"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/empty-state.stories.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/empty-state.tsx": {
+      "fingerprint": "ed4a322bf2cf0d89cff7bdbccaac1a27b805e214ef6460d445583bf186df5fe6",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/empty-state.tsx": "c8b78c954c7e4662f69b485d64ea465b87b38a3d3955dd84b2985b2ca0c7ac78"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/empty-state.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/field.stories.tsx": {
+      "fingerprint": "bba080b327ccea7a61c35d9714067131eee9a9abb4e57d1f6fc1e09f8cc1a34a",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/field.stories.tsx": "35521a096bfa84aeb638db65c783a746b4f0575cd5bd6d9c9a243356c2bc651e"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/field.stories.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/field.tsx": {
+      "fingerprint": "c543e0ace3a8a2f6a7322f838f2b4177db0437f476d125563aa597e89f332d61",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/field.tsx": "17cb8b14f76373a907970dc0c3910495c8856ecade9bc8dfd11c19e17df12edd"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/field.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/island.tsx": {
+      "fingerprint": "5ee7456a751ad0f8b15ac8be129b4c5fef2531b4d9149beec868a0d67dffeea5",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/island.tsx": "9713b3306072eb6da48a0b975373710dce8545b48c94bab1af61e5885ab43688"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/island.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/link-button.stories.tsx": {
+      "fingerprint": "203de549a091f6458a9f77cd73649cb8004405177715a774734a67d50f58186b",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/link-button.stories.tsx": "397acd4ac7516f275841508fbb01f55bd51658babf37863afea04e4a224da5d8"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/link-button.stories.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/link-button.tsx": {
+      "fingerprint": "09275f95d5513d29fa11f0d7c8a0d7d8972af05a34d7cc843deb39af48e6f426",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/link-button.tsx": "7115904b52fd2210bb8367b1099fdad0a813f7cd4854359fad7c5c5f1af98b91"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/link-button.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/provider.tsx": {
+      "fingerprint": "109d703d033f4e4707c3a334b497482c6b72fd22bfb0772a549385a8b0288568",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/provider.tsx": "95f0f08eff70c34799bdc4fe6b79e66d484a64cfc96feb0c161cfe37610e24b8"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/provider.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/scroll-area.stories.tsx": {
+      "fingerprint": "f152ba4615336f39e1458f2307b88ee5daa910e696a0b9e15a199bec4084102c",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/scroll-area.stories.tsx": "2cce7436d21b10cf72a9a96005d650be0b9bbdbf68e40da3deaadaf0c363b10c"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/scroll-area.stories.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/scroll-area.tsx": {
+      "fingerprint": "461914c5f046745d5d0219be00f23af4626f876506cfd04d828915bbd650c294",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/scroll-area.tsx": "2bf77794d88f39ed47c5c1e510dc5eba0e6affdf8e338657a308f6ebc7df0460"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/scroll-area.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/skeleton.stories.tsx": {
+      "fingerprint": "10bde9f1354cda5e4634a20b6d6c8ef1d801d0edd55fa53824358890f8081740",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/skeleton.stories.tsx": "c5c22a273448a9c71334b1ee943b88b0c5c26f7bf0235a6d48217145748aac32"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/skeleton.stories.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/skeleton.tsx": {
+      "fingerprint": "b8fbc4903a5cd8b901906dc302c900e6edc9691d908ec95be16eb2b344409ceb",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/skeleton.tsx": "dab18445b897216a2f1d7f534dbad3dc9b1bdc464bff5c8159a8a61d4d35e272"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/skeleton.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/switch.stories.tsx": {
+      "fingerprint": "9f843a9dd7da08ef452eba0709b78763096a630ab88834bc96affacab15f46c4",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/switch.stories.tsx": "0ab2d9354b469bd614f34a3ccf57d7d5e38104ecb680b066f6a23ccf38b09fe5"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/switch.stories.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/switch.tsx": {
+      "fingerprint": "769a8c714cdb7ba27106ccb6d6677ab597f72aae13fb606c6e4a410b938b35b1",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/switch.tsx": "76b507e1786279e92fa251da40fc3bd7e1013b1502d4a039e9ebda6032c6c634"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/switch.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/toaster.tsx": {
+      "fingerprint": "24f07f0b20ae64e90b2d13943e59fc1c54411c48ab91e6bdb1264435f96a9333",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/toaster.tsx": "51afd438ebd9425155cd7405be9d4accde8fcd0ee39139465354fad3b2e4581e"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/toaster.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/tooltip.stories.tsx": {
+      "fingerprint": "52d7d3d05a0eaf872fb04dc332cce63bfd0654427b72fcfd7c1aaded6d4c1196",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/tooltip.stories.tsx": "5701c6de7753b399e21a58fefa31e380d1bec7bd0bc09381d7ffeb099f24e687"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/tooltip.stories.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/components/ui/tooltip.tsx": {
+      "fingerprint": "384e2f7845294636939dd6c50a8204125db05f33e6947b511c94711c91ea179c",
+      "snapshot": {
+        "packages/studio-ui/src/components/ui/tooltip.tsx": "2c3b0c77429d9b6426e9580f849c959324d9376adde87361f4f66a84071c99dc"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/components/ui/tooltip.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/fonts.css": {
+      "fingerprint": "051551ccd2be500ba15b448d764493ba973bc7b605a756031448fc2cf4f03042",
+      "snapshot": {
+        "packages/studio-ui/src/fonts.css": "31b28d383647311bd30e83cde313b2f40217303008c9335faf633af9d89e7889"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/fonts.css at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/notify.test.ts": {
+      "fingerprint": "77b3054e3b9ee959c5d2e43733dda03cd5de22afe4e0aacd1c4df8633b6472d4",
+      "snapshot": {
+        "packages/studio-ui/src/notify.test.ts": "7403ec9e062334ec381fbdac98b7e9ecb137bde83c2f7f3c6d45f5a2306d5623"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/notify.test.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/notify.ts": {
+      "fingerprint": "53f1944925edfe8cc1f0f7556529cde681c6eb50a0fc33302c0f86ba3f443a65",
+      "snapshot": {
+        "packages/studio-ui/src/notify.ts": "0f017ed8dedb9fceaa8c370dcf42d7ce31ad030ed6e7100ed684d54439b28471"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/notify.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/options.test.ts": {
+      "fingerprint": "758e3249636e5e41224da501bdbcafa92a3fc6853f88b8268465675739be6c03",
+      "snapshot": {
+        "packages/studio-ui/src/options.test.ts": "c6281ce4c80b0d66adbf243344e9ff7296097c69731bb1525594440be435d3d2"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/options.test.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/options.ts": {
+      "fingerprint": "164f0d0620a81f4f9b175c16c8ab2c07ae579602b9707bd04e5ed8c6ae1fadaf",
+      "snapshot": {
+        "packages/studio-ui/src/options.ts": "7bf2f63fb55b2a7433b3744896c31e9614ae7d11b78e905f60708027269e7d1f"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/options.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/recipes/button.recipe.ts": {
+      "fingerprint": "144a10497070eb5b1b22ee34f593be2d2d4b3e4fa6cb414cc74c6e8809017f96",
+      "snapshot": {
+        "packages/studio-ui/src/recipes/button.recipe.ts": "a9abfedfea98b6001cca91a5cac445c5c4a7a67a1e3f4706822aa6d4b9ee1d50"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/recipes/button.recipe.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/storybook.tsx": {
+      "fingerprint": "177179ee4d0dd4e02e7ad3e83634584febb20237f810b0a7186a3543dcd56680",
+      "snapshot": {
+        "packages/studio-ui/src/storybook.tsx": "0304d53239a665d124f903200d1af68543dc8e2ec9f2c3d7504e99f210f8ca4b"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/storybook.tsx at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/src/theme.ts": {
+      "fingerprint": "021f703ea9b7fd8e95c0e1e2beeb9d4087c1089f42afb7a9970fa3e7d0477c9a",
+      "snapshot": {
+        "packages/studio-ui/src/theme.ts": "e6cd4b84a706232f9c340fd8e5e56b2a9aacad67ee3340980df64f421b735898"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/src/theme.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/tsconfig.json": {
+      "fingerprint": "6086e191757d988da8ee689fc563dd202e99ab8312875a6b2115d02e4c2a7d0b",
+      "snapshot": {
+        "packages/studio-ui/tsconfig.json": "c9ca1cc268d0a6c643270dd927210400e19c6021aad407b74a8aab864ff97249"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/tsconfig.json at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/vite.config.ts": {
+      "fingerprint": "d2bc24b98fd1b40af4b05cabf9efb22b940ca6b7408fc7620a36606ab80c7345",
+      "snapshot": {
+        "packages/studio-ui/vite.config.ts": "0c1ccd2ae2bb9f967568287654538e557bf62840e61cf5e9a435ebe4ef40691a"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/vite.config.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:packages/studio-ui/vitest.shims.d.ts": {
+      "fingerprint": "8391d3eb8f5a24108b45bd18dd002482600665f1a3298eb6b79cc3f899aa9b70",
+      "snapshot": {
+        "packages/studio-ui/vitest.shims.d.ts": "49641a5eaa0ab31c12d312d53b724213afccbbbcc8e43a1119479d5e71858e61"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/studio-ui/vitest.shims.d.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:pnpm-workspace.yaml": {
+      "fingerprint": "0de358e625e6225677c417ed4537180ce47206fc79697f2b73786fbbe17b2f7e",
+      "snapshot": {
+        "pnpm-workspace.yaml": "54c9f2260ed6c10ce06d5f8a9f2200e36a61734b3144d0a9c7f2540bc96da393"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: pnpm-workspace.yaml at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:rustfmt.toml": {
+      "fingerprint": "5d46f9e1ad38b5f8ab0c4106bd70d8b92b8c0e7a2aaaf083672133a893d1ed63",
+      "snapshot": {
+        "rustfmt.toml": "e090969e99df9360705680cc0097cfaddae10c22dc2e01470592cf3b9787fd36"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: rustfmt.toml at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:tsconfig.base.json": {
+      "fingerprint": "6b7124b05731a3baf58c42d7982935b2d70eae47e0053479b5ef3d124e915b9a",
+      "snapshot": {
+        "tsconfig.base.json": "a1a1a09995ba5579bbd17724ccd56a647539bc202fd6cb601ca85e3cfa1d30f0"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: tsconfig.base.json at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:tsconfig.json": {
+      "fingerprint": "6b3e480771e7b397977d95c848bcba21f09b4a09e1af4ba173ac07ba7b156cc6",
+      "snapshot": {
+        "tsconfig.json": "c466b5fa407a2eb7186acd111eb589df9106b1d633c8dda054b98b2bb7afefe8"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: tsconfig.json at b1bf0b29b959ce03e51111b752594979154378f1"
+      ]
+    },
+    "source:vitest.config.ts": {
+      "fingerprint": "66fbe63b9c499cfa024d21912dcd3039ec630f1c34027aa9d4e4b146798e47b7",
+      "snapshot": {
+        "vitest.config.ts": "acb9569beec1dbd578ab2906c6f2403c3becb0adb621eb567d3aef3e96261781"
+      },
+      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "outcome": "no-change",
+      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "evidence": [
+        "Changed: vitest.config.ts at b1bf0b29b959ce03e51111b752594979154378f1"
       ]
     }
   }
