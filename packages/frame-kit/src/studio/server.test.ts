@@ -158,6 +158,9 @@ describe("the studio's write routes", { timeout: 60_000 }, () => {
       expect.arrayContaining(["w", "u"]),
     );
 
+    const before = (await frameJson()).frame.previewImage;
+    // Long enough for the copy's modification time to differ from the original's.
+    await new Promise((resolve) => setTimeout(resolve, 20));
     expect(
       await post("/api/assets/put", {
         frame: "fixture",
@@ -165,6 +168,10 @@ describe("the studio's write routes", { timeout: 60_000 }, () => {
         from: path.join(root, "drop.png"),
       }),
     ).toMatchObject({ status: 200, body: { kind: "replace" } });
+    // Same file, new version: the window reloads the image.
+    const after = (await frameJson()).frame.previewImage;
+    expect(after).toMatch(/&v=/);
+    expect(after).not.toBe(before);
   });
 
   it("adds a font, importing its file", async () => {

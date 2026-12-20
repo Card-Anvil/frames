@@ -1,4 +1,7 @@
+import { statSync } from "node:fs";
 import path from "node:path";
+
+import { devUrlToFile } from "../cli/devUrl.js";
 
 import { walkAssets } from "../manifest/walk.js";
 import { setAtPath } from "../manifest/walk.js";
@@ -134,13 +137,22 @@ function slotsFor(frame: Frame): FrameSlot[] {
  * Driven by `walkAssets` rather than a field list, so an asset field added to
  * the contract is served without touching this.
  */
-function rewriteAssets(frame: Frame): unknown {
+function rewriteAssets(frame: Frame, fileOf: (url: string) => string): unknown {
   const plain: unknown = JSON.parse(JSON.stringify(frame));
   for (const occurrence of walkAssets(FrameSchema, plain)) {
+    // Versioned by the file's modification time, so an image replaced in
+    // place reloads, and one left alone stays cached however often the frame
+    // is edited.
+    let version = "";
+    try {
+      version = `&v=${statSync(fileOf(occurrence.url)).mtimeMs.toString(36)}`;
+    } catch {
+      // Not a file the studio can see: served, or refused, as before.
+    }
     setAtPath(
       plain,
       occurrence.path,
-      `/api/asset?u=${encodeURIComponent(occurrence.url)}`,
+      `/api/asset?u=${encodeURIComponent(occurrence.url)}${version}`,
     );
   }
   return plain;
@@ -203,7 +215,9 @@ export async function startSession(
           name: frame.name,
           revision,
           canvas,
-          frame: rewriteAssets(frame),
+          frame: rewriteAssets(frame, (url) =>
+            devUrlToFile(url, frameServer.root, frameServer.base),
+          ),
           slots: slotsFor(frame),
           sourceFiles,
           problems: reporter.problems.filter(
