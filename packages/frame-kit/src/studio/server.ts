@@ -1,5 +1,5 @@
 import { createReadStream } from "node:fs";
-import { copyFile, mkdir, readFile, rm, stat } from "node:fs/promises";
+import { copyFile, mkdir, readFile, rm, stat, utimes } from "node:fs/promises";
 import type { IncomingMessage, ServerResponse } from "node:http";
 import path from "node:path";
 
@@ -500,6 +500,10 @@ export async function openStudio(options: StudioOptions): Promise<Studio> {
     const existed = plan.kind === "replace";
     await mkdir(path.dirname(plan.file), { recursive: true });
     await copyFile(body.from, plan.file);
+    // Windows keeps the source's modification time on a copy, and the
+    // window's image URLs are versioned by it: stamp the copy as new.
+    const now = new Date();
+    await utimes(plan.file, now, now);
     const written = [plan.file];
     if (
       body.trim === true &&
