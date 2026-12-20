@@ -5394,15 +5394,15 @@
       ]
     },
     "source:crates/studio-core/src/changes.rs": {
-      "fingerprint": "409d4ce56f975c593d1c64d13bdee8de8aeeea1dae8b1139bf8c120291245c17",
+      "fingerprint": "ae767b7bd5ce978631a473201aad8ee14ba6984550f0ddfadfff44775f12f7e1",
       "snapshot": {
-        "crates/studio-core/src/changes.rs": "d7f64b038467f59ad3aaa4cc9dd96060bf66508d9140b22510399adc1221b596"
+        "crates/studio-core/src/changes.rs": "14580ba0ec848b671a03981c6ba84b1551dc69c4d0203abbd2771e68240c821e"
       },
-      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "head": "4a3ac1f747725305dc5a410136ee457ef1a21d88",
       "outcome": "no-change",
-      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "Frame Studio's Frames dashboard, the studio's frame list gaining problem counts, and a Rust test of Git status parsing; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
       "evidence": [
-        "Changed: crates/studio-core/src/changes.rs at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+        "Changed: crates/studio-core/src/changes.rs at 4a3ac1f747725305dc5a410136ee457ef1a21d88"
       ]
     },
     "source:crates/studio-core/src/release.rs": {
