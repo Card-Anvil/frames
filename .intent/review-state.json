@@ -1110,15 +1110,15 @@
       ]
     },
     "source:apps/frame-studio/.oxlintrc.json": {
-      "fingerprint": "f60a9ba89610c95ed4840e778e25464b786efeda7a8fbe1c330ef8564dae722b",
+      "fingerprint": "635a18b0accbf8d29b69c08cf836c35d910a3359e96cdc62e633656f69dd7e24",
       "snapshot": {
-        "apps/frame-studio/.oxlintrc.json": "2358d14f925919f3c3a5da65064263fc734999a13b1a3ba9ebf08a66dbb927a6"
+        "apps/frame-studio/.oxlintrc.json": "6d9bda04cddde39f031bb2c0105b638c5da26a3f0a4d14d39486a25f00401105"
       },
-      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
       "outcome": "no-change",
-      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
       "evidence": [
-        "Changed: apps/frame-studio/.oxlintrc.json at b1bf0b29b959ce03e51111b752594979154378f1"
+        "Changed: apps/frame-studio/.oxlintrc.json at 0dd51f334c90b67e1642b57042334e7648d9b81e"
       ]
     },
     "source:apps/frame-studio/.storybook/main.ts": {
@@ -1134,15 +1134,15 @@
       ]
     },
     "source:apps/frame-studio/.storybook/preview.tsx": {
-      "fingerprint": "13ba5c576d81ee7381fa4a6d18e105d8d581fc9adb116b86bcf4654394e7c79a",
+      "fingerprint": "ad5a03a1c68071467049374dafa6a56057d518c2d57d475b097b32e3c21da53b",
       "snapshot": {
-        "apps/frame-studio/.storybook/preview.tsx": "6652d4095266d275d875a26c645ccece9f2697ba970aaf005234bcf1bc2b39b0"
+        "apps/frame-studio/.storybook/preview.tsx": "78cfed8790b066ceeb03f1c8ede09739ca3cbddd4375ffa08dc9e135ea4619cf"
       },
-      "head": "45284494f3b5ac45178e06881dc574645a9e8375",
+      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
       "outcome": "no-change",
-      "reason": "Frame Studio's editing UI and the studio's write routes; no frame-kit command, schema or authoring rule the psd-import skill describes changed, and the app's PSD tab runs frame-kit psd exactly as the skill documents it.",
+      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
       "evidence": [
-        "Changed: apps/frame-studio/.storybook/preview.tsx at 45284494f3b5ac45178e06881dc574645a9e8375"
+        "Changed: apps/frame-studio/.storybook/preview.tsx at 0dd51f334c90b67e1642b57042334e7648d9b81e"
       ]
     },
     "source:apps/frame-studio/.storybook/storybook.lock": {
@@ -1458,15 +1458,15 @@
       ]
     },
     "source:apps/frame-studio/src-tauri/src/lib.rs": {
-      "fingerprint": "5d454b67b39a8523f04ee9c8129015675ab696ca085d9a19db46dbe6452f8064",
+      "fingerprint": "085577d92f8dadebbd84c5241bb607fd5fff3b68030273eaf54cf6a999db9587",
       "snapshot": {
-        "apps/frame-studio/src-tauri/src/lib.rs": "b715f748b5453f6ee2ff1849a9ca79ef1a201dd26ef3c4cfffc85b49b61709b3"
+        "apps/frame-studio/src-tauri/src/lib.rs": "e37cfd5be0631fe7378e051aa294c4fd929b19a12ab8ff296de3e0c16ebec0aa"
       },
-      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
       "evidence": [
-        "Changed: apps/frame-studio/src-tauri/src/lib.rs at 912ec4cf8af81371061e7d852da8f217164b52ef"
+        "Changed: apps/frame-studio/src-tauri/src/lib.rs at 0dd51f334c90b67e1642b57042334e7648d9b81e"
       ]
     },
     "source:apps/frame-studio/src-tauri/src/main.rs": {
@@ -1518,27 +1518,27 @@
       ]
     },
     "source:apps/frame-studio/src/App.tsx": {
-      "fingerprint": "f73d1b73faee80ba6a95ccfe168ade751c71deac05248ea7a437669334a4f938",
+      "fingerprint": "587e2d48191942a3aaea35a5a9dc70368a1f42486308e4eab59d0731b2e7df66",
       "snapshot": {
-        "apps/frame-studio/src/App.tsx": "73aa8c55a9134448ae74cf77d5a6106748c9b576db0a9cec9407194445b13d49"
+        "apps/frame-studio/src/App.tsx": "327d38b9ba963c9847450338458c11de1d00d0277642d19a907e61d234c63561"
       },
-      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
       "evidence": [
-        "Changed: apps/frame-studio/src/App.tsx at 912ec4cf8af81371061e7d852da8f217164b52ef"
+        "Changed: apps/frame-studio/src/App.tsx at 0dd51f334c90b67e1642b57042334e7648d9b81e"
       ]
     },
     "source:apps/frame-studio/src/api.ts": {
-      "fingerprint": "69eb1a984a5d09cb2e7f004f9baac17ac7d8bcecbd97328c884a556c02fd3d9e",
+      "fingerprint": "529d051bb6cd7cbd5dcb91541691c343c38cb6b10e7446b503f64f5cb6b30280",
       "snapshot": {
-        "apps/frame-studio/src/api.ts": "1c0d3bf6325fe327efd4357c91f30edf0f7654d475994bace62bca362172bc8c"
+        "apps/frame-studio/src/api.ts": "ef02951cf526f48a2e0072f2ab1886714726007922ea61a4234acc0bb1ece6a6"
       },
-      "head": "45284494f3b5ac45178e06881dc574645a9e8375",
+      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
       "outcome": "no-change",
-      "reason": "Frame Studio's editing UI and the studio's write routes; no frame-kit command, schema or authoring rule the psd-import skill describes changed, and the app's PSD tab runs frame-kit psd exactly as the skill documents it.",
+      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
       "evidence": [
-        "Changed: apps/frame-studio/src/api.ts at 45284494f3b5ac45178e06881dc574645a9e8375"
+        "Changed: apps/frame-studio/src/api.ts at 0dd51f334c90b67e1642b57042334e7648d9b81e"
       ]
     },
     "source:apps/frame-studio/src/appWindow.ts": {
@@ -1794,15 +1794,15 @@
       ]
     },
     "source:crates/studio-core/src/lib.rs": {
-      "fingerprint": "dae015550ba7ffd399befa970c39b9444e461a5612f0335b7d5382b2458136d5",
+      "fingerprint": "c75da8acdd3d53cc8266c451d9a992143be8bcb0ed20158fa317b539234eaaf2",
       "snapshot": {
-        "crates/studio-core/src/lib.rs": "d2cd9bd1b43639cf66a350e48de5d396cf3cf32e762b9be785bdecf1fe42b956"
+        "crates/studio-core/src/lib.rs": "74918584ca68819971ff9ce2f30962569d0d51adbc3bb4df0ac971e7aa4c31a7"
       },
-      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
       "evidence": [
-        "Changed: crates/studio-core/src/lib.rs at 912ec4cf8af81371061e7d852da8f217164b52ef"
+        "Changed: crates/studio-core/src/lib.rs at 0dd51f334c90b67e1642b57042334e7648d9b81e"
       ]
     },
     "source:packages/frame-kit/src/cli/studio/serve.ts": {
@@ -2574,15 +2574,15 @@
       ]
     },
     "source:apps/frame-studio/src/editor/api/types.ts": {
-      "fingerprint": "5386ea5a996060b1fc46eaced00bb8e6fb8256d537905f6839e21e821bd71c87",
+      "fingerprint": "23214143acb03e2b9be62264b238b3dda02b450fa27d63f5401df1b487754057",
       "snapshot": {
-        "apps/frame-studio/src/editor/api/types.ts": "a2eddfbad04b65ccdf951897a57e62af59c1a9488c64250ce1db92583c200668"
+        "apps/frame-studio/src/editor/api/types.ts": "63a73667c16e54e9f96c38aa339c6a2a3843f750e07cdd5eaee5c7255363b6ca"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/src/editor/api/types.ts at 0dd51f334c90b67e1642b57042334e7648d9b81e"
       ]
     },
     "source:apps/frame-studio/src/editor/components/BoxListbox.tsx": {
@@ -3486,27 +3486,27 @@
       ]
     },
     "source:packages/frame-kit/src/studio/session.test.ts": {
-      "fingerprint": "93093a86b0fcbdc9d6228ed6956e965d16e8186a21a166aeb9fd6f69a2f3d2d7",
+      "fingerprint": "c7eea76cc127df16a27a006b334cec5341ab20e952286f9dd49545c51576d655",
       "snapshot": {
-        "packages/frame-kit/src/studio/session.test.ts": "3e0aa253d5add2b5e88a68be44c385412281ed12fa5e52d22eb48c8b187bc99c"
+        "packages/frame-kit/src/studio/session.test.ts": "7531733703ef4f805890998f4474d8f30a56123b2c835ea29318d24fe21ee98b"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: packages/frame-kit/src/studio/session.test.ts at 0dd51f334c90b67e1642b57042334e7648d9b81e"
       ]
     },
     "source:packages/frame-kit/src/studio/session.ts": {
-      "fingerprint": "3609879a4b01eaba368d61ca5b4f3c6dcb16764cd9fb0c39f0f40bb29bc2c406",
+      "fingerprint": "5a05cb14af94e00ff4ac1605210b1c13633987ceef241a1ac1a771e6df4ab496",
       "snapshot": {
-        "packages/frame-kit/src/studio/session.ts": "f878f88730386dbea96c7f8737c3cdc9900f66f987a2953877c1003252830520"
+        "packages/frame-kit/src/studio/session.ts": "9a33b82021c6a835331c838ef07982c3317dc8aa6384fb0a030252b44a6852f2"
       },
-      "head": "45284494f3b5ac45178e06881dc574645a9e8375",
+      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
       "outcome": "no-change",
-      "reason": "Frame Studio's editing UI and the studio's write routes; no frame-kit command, schema or authoring rule the psd-import skill describes changed, and the app's PSD tab runs frame-kit psd exactly as the skill documents it.",
+      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
       "evidence": [
-        "Changed: packages/frame-kit/src/studio/session.ts at 45284494f3b5ac45178e06881dc574645a9e8375"
+        "Changed: packages/frame-kit/src/studio/session.ts at 0dd51f334c90b67e1642b57042334e7648d9b81e"
       ]
     },
     "source:packages/frame-studio/index.html": {
@@ -4698,15 +4698,15 @@
       ]
     },
     "source:apps/frame-studio/src-tauri/src/publish.rs": {
-      "fingerprint": "b404300918bb40b42fe471335f56527b56bd97e3e2123aaed3d20699f58e5afc",
+      "fingerprint": "0a1825040cd30db0f55cd2a7b2984c2de65501aa6a55c559101671c2ca00cf1c",
       "snapshot": {
-        "apps/frame-studio/src-tauri/src/publish.rs": "770e96ccb451959b45c597105ee5a8e64e06f3e2067c78cf324bbd0b92d0128a"
+        "apps/frame-studio/src-tauri/src/publish.rs": "5f71229f83cbeb62184fd43eb68907eac4ebe779c9d5696cb3982391ecc96aa6"
       },
-      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
       "evidence": [
-        "Changed: apps/frame-studio/src-tauri/src/publish.rs at 912ec4cf8af81371061e7d852da8f217164b52ef"
+        "Changed: apps/frame-studio/src-tauri/src/publish.rs at 0dd51f334c90b67e1642b57042334e7648d9b81e"
       ]
     },
     "source:apps/frame-studio/src/bindings/NewGitHubRepo.ts": {
@@ -5175,6 +5175,246 @@
       "reason": "Frame Studio's editing UI and the studio's write routes; no frame-kit command, schema or authoring rule the psd-import skill describes changed, and the app's PSD tab runs frame-kit psd exactly as the skill documents it.",
       "evidence": [
         "Changed: packages/frame-kit/src/studio/server.test.ts at 45284494f3b5ac45178e06881dc574645a9e8375"
+      ]
+    },
+    "source:apps/frame-studio/src-tauri/src/changes.rs": {
+      "fingerprint": "f54386e085febef97559c90d167c94bb8b907af024ad5ecf59029296b39b4a95",
+      "snapshot": {
+        "apps/frame-studio/src-tauri/src/changes.rs": "0193ca72976853b1e6d97e1188b4b572f1f5305a14966360f94cac94c0c552f7"
+      },
+      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "evidence": [
+        "Changed: apps/frame-studio/src-tauri/src/changes.rs at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+      ]
+    },
+    "source:apps/frame-studio/src-tauri/src/release.rs": {
+      "fingerprint": "15d50532d51208c8ab94c5c43cc88d7b287418b7232c872bc9f2a8a5f3b1b660",
+      "snapshot": {
+        "apps/frame-studio/src-tauri/src/release.rs": "6e90685cf3465987a677c5aeeffd2da971083458046c9dc67d05c121eb7cb020"
+      },
+      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "evidence": [
+        "Changed: apps/frame-studio/src-tauri/src/release.rs at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+      ]
+    },
+    "source:apps/frame-studio/src/bindings/Bump.ts": {
+      "fingerprint": "1a64ce929ca66cabf374acb4433bdbb6de91524748ebb9086be4c98d8e789d36",
+      "snapshot": {
+        "apps/frame-studio/src/bindings/Bump.ts": "1d5c1f88ab85993d3f72f3a8742a393fdb4310fe2ed3a5744f490fcdbafebc44"
+      },
+      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/bindings/Bump.ts at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+      ]
+    },
+    "source:apps/frame-studio/src/bindings/ChangeKind.ts": {
+      "fingerprint": "021c80070696862848c0f66950a5bb453d00eb4a980f15a2d912d47132b31acd",
+      "snapshot": {
+        "apps/frame-studio/src/bindings/ChangeKind.ts": "b19aa7b6270f02d85c7436d39b791c8a76d833f8d03f0666af483c6078de4c9c"
+      },
+      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/bindings/ChangeKind.ts at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+      ]
+    },
+    "source:apps/frame-studio/src/bindings/FileChange.ts": {
+      "fingerprint": "4e735173a27ffd83878e0518cd5a287b474fa8f20147c9a90d2bd7c32f8c0725",
+      "snapshot": {
+        "apps/frame-studio/src/bindings/FileChange.ts": "0b64ae99b4b749e257ad6d69601332444fc5172a31f482efeec19f2538d731b4"
+      },
+      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/bindings/FileChange.ts at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+      ]
+    },
+    "source:apps/frame-studio/src/bindings/ReleaseRun.ts": {
+      "fingerprint": "713655608d9eec20828ee2b5c62648752765b11d62c1258622af86d65dbbb6ed",
+      "snapshot": {
+        "apps/frame-studio/src/bindings/ReleaseRun.ts": "e5d4e22ba8a7676b1b9dfe2c758658c5cc8cb7fd9d116c02eeec4335370f69f1"
+      },
+      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/bindings/ReleaseRun.ts at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+      ]
+    },
+    "source:apps/frame-studio/src/bindings/ReleaseStatus.ts": {
+      "fingerprint": "967b4ba47aa231e02bc4e3da3bfd2ca701aa3a8b3cb7197b126f69fb889dcdd3",
+      "snapshot": {
+        "apps/frame-studio/src/bindings/ReleaseStatus.ts": "c201745f7ca4a2e4579feefe4cad593cd2453dbec2b50cac281bd8e474cb867d"
+      },
+      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/bindings/ReleaseStatus.ts at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+      ]
+    },
+    "source:apps/frame-studio/src/bindings/ReleaseSummary.ts": {
+      "fingerprint": "6dee48211df779c94a866daf4ac2f910f6c64b17be04777abb5c683ed7ed6481",
+      "snapshot": {
+        "apps/frame-studio/src/bindings/ReleaseSummary.ts": "c7f6e4dcf0e5ec61cc29d541e64e7ef35b63421e336d209f1a6b76c7d4cfe609"
+      },
+      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/bindings/ReleaseSummary.ts at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+      ]
+    },
+    "source:apps/frame-studio/src/bindings/ReleasedFrame.ts": {
+      "fingerprint": "569799ad57a1b8f9872410481e04a0db066c616a177cc277b2aea4d0fc90f3ee",
+      "snapshot": {
+        "apps/frame-studio/src/bindings/ReleasedFrame.ts": "0fca8c9672aaf12f64a88ae8dfb2b53f268e6c4acf48f309f4c499638ced0e08"
+      },
+      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/bindings/ReleasedFrame.ts at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+      ]
+    },
+    "source:apps/frame-studio/src/bindings/RepoChanges.ts": {
+      "fingerprint": "81f769d4aadf0c2959a680be79a9d84a3a7c370f0c9fb1d28c8f2965f9f8710f",
+      "snapshot": {
+        "apps/frame-studio/src/bindings/RepoChanges.ts": "dc5993e7eb99718f6ae8b9bcfb23df9efce93047a09a7dfb0c1676503094d5a8"
+      },
+      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/bindings/RepoChanges.ts at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+      ]
+    },
+    "source:apps/frame-studio/src/components/changes/ChangesDrawer.stories.tsx": {
+      "fingerprint": "3144296798679904cfbc9a788c52cbed00b5d7599b205a1a8149ce8063ce1093",
+      "snapshot": {
+        "apps/frame-studio/src/components/changes/ChangesDrawer.stories.tsx": "9612c7564927073ebbcbb39aa0dc5f99fbabd3929a6132ab6b19761f7d801fd9"
+      },
+      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/changes/ChangesDrawer.stories.tsx at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+      ]
+    },
+    "source:apps/frame-studio/src/components/changes/ChangesDrawer.tsx": {
+      "fingerprint": "7ba486edea176d5b24350c247766b34a1a8242e21637e0236a388efc1237d31e",
+      "snapshot": {
+        "apps/frame-studio/src/components/changes/ChangesDrawer.tsx": "b3acf0eaf8c6c69c1012aa2a54fe096efd4e70cde95bee3e8fc8aeab1897e531"
+      },
+      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/changes/ChangesDrawer.tsx at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+      ]
+    },
+    "source:apps/frame-studio/src/components/changes/DiffView.tsx": {
+      "fingerprint": "2210cd2674a1b5bbf3fd91956685922b6f73fa69f8473728b1b90a77423e0eed",
+      "snapshot": {
+        "apps/frame-studio/src/components/changes/DiffView.tsx": "d456d6013141c40f7ba80d3f62d0259c41ed13d0f7989f1df14da56104c71539"
+      },
+      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/changes/DiffView.tsx at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+      ]
+    },
+    "source:apps/frame-studio/src/components/release/ReleaseDialog.stories.tsx": {
+      "fingerprint": "c15957a3e652fd37e787b5565a999ba1913c929d051c611d0e720b7f46cb0499",
+      "snapshot": {
+        "apps/frame-studio/src/components/release/ReleaseDialog.stories.tsx": "051a2c26f00cc2dc6161675fb050a5cb11d3ab363530d8a8d0070d24694f101e"
+      },
+      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/release/ReleaseDialog.stories.tsx at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+      ]
+    },
+    "source:apps/frame-studio/src/components/release/ReleaseDialog.tsx": {
+      "fingerprint": "f7103444e5c1f32d99255272a5a998c86983b3c1bf64fa0ea645b4981df19949",
+      "snapshot": {
+        "apps/frame-studio/src/components/release/ReleaseDialog.tsx": "971d17017a49b4a46c060c8308b5e21212e82e05bc6a569367c2bc632f59dfbd"
+      },
+      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/release/ReleaseDialog.tsx at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+      ]
+    },
+    "source:apps/frame-studio/src/components/release/nextVersion.test.ts": {
+      "fingerprint": "680dfd57615a327172734cdb8574016969de17945589e093e121a4dec91d5b0b",
+      "snapshot": {
+        "apps/frame-studio/src/components/release/nextVersion.test.ts": "151cb8b16770a3327030ae89d2003cb058c51d1bd0ca09805bd1f4902cd1346d"
+      },
+      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/release/nextVersion.test.ts at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+      ]
+    },
+    "source:apps/frame-studio/src/lib/bump.test.ts": {
+      "fingerprint": "21e36860119add83f9768a86dfaf4c3d180cb44ed600b26decb96b7cc001c7be",
+      "snapshot": {
+        "apps/frame-studio/src/lib/bump.test.ts": "dac51f9e773cf7a4f65372da2772c7a3b34d4c303fe152a39f00556e2d4ae3ee"
+      },
+      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/lib/bump.test.ts at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+      ]
+    },
+    "source:apps/frame-studio/src/lib/bump.ts": {
+      "fingerprint": "cdcfabc9e924700d243e2785b38103f04508f0859dbee2ed87afd3dd044bf2d4",
+      "snapshot": {
+        "apps/frame-studio/src/lib/bump.ts": "b133a95432a09e4ad5e03dff4cc0ad5bda080a05f258440d43d33bf6dd8395b3"
+      },
+      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/lib/bump.ts at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+      ]
+    },
+    "source:crates/studio-core/src/changes.rs": {
+      "fingerprint": "409d4ce56f975c593d1c64d13bdee8de8aeeea1dae8b1139bf8c120291245c17",
+      "snapshot": {
+        "crates/studio-core/src/changes.rs": "d7f64b038467f59ad3aaa4cc9dd96060bf66508d9140b22510399adc1221b596"
+      },
+      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "evidence": [
+        "Changed: crates/studio-core/src/changes.rs at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+      ]
+    },
+    "source:crates/studio-core/src/release.rs": {
+      "fingerprint": "19096e6ca99fcb401911c7ce5493ec8e0f4dde7aa2338fba0eeb0fbe3802bc34",
+      "snapshot": {
+        "crates/studio-core/src/release.rs": "163a9e391794af07cc38a53e54b1d451ef1a4ec7308e359f04b6fec94ce579fe"
+      },
+      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "evidence": [
+        "Changed: crates/studio-core/src/release.rs at 0dd51f334c90b67e1642b57042334e7648d9b81e"
       ]
     }
   }
