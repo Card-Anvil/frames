@@ -4026,15 +4026,15 @@
       ]
     },
     "source:apps/frame-studio/src-tauri/src/git.rs": {
-      "fingerprint": "dd5e786e864863a9117b414fa3115e5f5c3c6fa4e01500b6bc6903778a3cbd81",
+      "fingerprint": "8fe120fa30844e98b8b7d2f4cd5c50e3753998eb4845a606cd128f886d0b881a",
       "snapshot": {
-        "apps/frame-studio/src-tauri/src/git.rs": "903c44a9b45045e5ac31d251e6bd12b08d965a34756dc8190b75638f682da4b3"
+        "apps/frame-studio/src-tauri/src/git.rs": "ee1da1c46439037d1bac6712a862e65a8edb568cb2fc53a64ed04115f5512a2b"
       },
-      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "head": "d84d9c37f493e5cbd8e8e8cafe48d62310ef9036",
       "outcome": "no-change",
-      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "reason": "The Git helper's lint allowance is app code with no skill guidance",
       "evidence": [
-        "Changed: apps/frame-studio/src-tauri/src/git.rs at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+        "Changed: apps/frame-studio/src-tauri/src/git.rs at d84d9c37f493e5cbd8e8e8cafe48d62310ef9036"
       ]
     },
     "source:apps/frame-studio/src-tauri/src/github.rs": {
