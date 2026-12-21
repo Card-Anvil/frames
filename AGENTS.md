@@ -177,7 +177,8 @@ Rules for the app:
 - **Changes and releases are Rust's too** (`src-tauri/src/changes.rs`, `src-tauri/src/release.rs`;
   their parsing and types in `crates/studio-core`). The Changes drawer stages, commits, pulls
   (fast-forward only, so a user never lands in a merge) and pushes; its commit message is drafted
-  from the frames a commit touches. It also switches and starts branches (`BranchPicker`): a
+  from the frames a commit touches. It discards what isn't staged, once the user confirms: a
+  changed file goes back to what's staged, a new one is deleted (`git_discard`). It also switches and starts branches (`BranchPicker`): a
   switch opens the repository again (`sidecar.openRepo`), or reinstalls first when the branches'
   dependencies differ, and `useRepo`'s `generation` restarts the editor on the reopened studio.
   The Release dialog runs the repository's `release.yml` with a bump `src/lib/bump.ts` suggests

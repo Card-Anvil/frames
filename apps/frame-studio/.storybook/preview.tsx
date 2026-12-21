@@ -144,6 +144,7 @@ const preview: Preview = {
     mocked(api.gitDiff).mockResolvedValue("");
     mocked(api.gitStage).mockResolvedValue(undefined);
     mocked(api.gitUnstage).mockResolvedValue(undefined);
+    mocked(api.gitDiscard).mockResolvedValue(undefined);
     mocked(api.gitCommit).mockResolvedValue(undefined);
     mocked(api.gitPull).mockResolvedValue(undefined);
     mocked(api.gitPush).mockResolvedValue(undefined);

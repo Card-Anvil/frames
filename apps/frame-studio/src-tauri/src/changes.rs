@@ -2,6 +2,7 @@
 //! and push. Git runs with the sidecar's shims first on the path, for the repository's hooks, and
 //! with the saved token in its environment when it talks to GitHub.
 
+use std::collections::HashSet;
 use std::path::Path;
 use std::sync::Arc;
 
@@ -142,6 +143,43 @@ pub async fn git_unstage(dir: String, paths: Vec<String>, sidecar: State<'_, Arc
         let mut args = vec!["rm", "--cached", "-r", "--quiet", "--"];
         args.extend(paths.iter().map(String::as_str));
         run_git(dir, &bin_dir, &args, &[]).map(|_| ())
+    })
+    .await
+}
+
+/// Throws away the changes to `paths` that aren't in the next commit: a changed or deleted file
+/// goes back to what's staged, or to the last commit when nothing is, and a file Git doesn't track
+/// yet is deleted. What's staged stays, and so do ignored files.
+#[tauri::command]
+pub async fn git_discard(dir: String, paths: Vec<String>, sidecar: State<'_, Arc<Sidecar>>) -> Result<(), String> {
+    if paths.is_empty() {
+        return Ok(());
+    }
+    let bin_dir = bin_dir(&sidecar).await?;
+    blocking(move || {
+        let dir = Path::new(&dir);
+        // The paths are file names, never patterns: `*.png` must not reach every PNG.
+        let literal = [("GIT_LITERAL_PATHSPECS".to_owned(), "1".to_owned())];
+        let mut args = vec!["ls-files", "-z", "--others", "--exclude-standard", "--"];
+        args.extend(paths.iter().map(String::as_str));
+        let output = run_git(dir, &bin_dir, &args, &literal)?;
+        let listed = String::from_utf8_lossy(&output.stdout);
+        let untracked: HashSet<&str> = listed.split('\0').filter(|path| !path.is_empty()).collect();
+        let (new, tracked): (Vec<&str>, Vec<&str>) = paths
+            .iter()
+            .map(String::as_str)
+            .partition(|path| untracked.contains(path));
+        if !tracked.is_empty() {
+            let mut args = vec!["restore", "--worktree", "--"];
+            args.extend(&tracked);
+            run_git(dir, &bin_dir, &args, &literal)?;
+        }
+        if !new.is_empty() {
+            let mut args = vec!["clean", "--force", "--quiet", "--"];
+            args.extend(&new);
+            run_git(dir, &bin_dir, &args, &literal)?;
+        }
+        Ok(())
     })
     .await
 }
