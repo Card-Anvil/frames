@@ -64,15 +64,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "aa01b5875d37a678142a53b70d3afc069b690b7e91c1ecd37752e7a4b880376c",
+      "fingerprint": "fee79e0662191d860e3815b0ca75aa0c3b66ceafd40650ed3dd962ed24df5b21",
       "snapshot": {
-        "README.md": "4420b93a4df06f52ba3ec9adc4f299527c04162826b94d8356d83ca2b4c17d47"
+        "README.md": "d118348f8ac7da6457eb5d181f3f66c71c081647a196597e2ecfd8db00d205fc"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "7a9f1c4a2da657143e622475485d7791fc57e3c6",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio editor fixes: the window's content security policy now allows a frame's fonts, the collector preview is laid out line by line as Card Anvil lays it out, and frame-kit's studio can fork a shared value into one box set and ask before adding to a shared box. All are studio tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: README.md at 7a9f1c4a2da657143e622475485d7791fc57e3c6"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -1484,15 +1484,15 @@
       ]
     },
     "source:apps/frame-studio/src-tauri/tauri.conf.json": {
-      "fingerprint": "ccd3685b68228c3f33d25e21f8985a127a20d008b3e9ae914c04f6238ffc5f8f",
+      "fingerprint": "9b7f9672a327a5b66b482ea42d9a012c84e50d4300cd57a75ad4c13855898c42",
       "snapshot": {
-        "apps/frame-studio/src-tauri/tauri.conf.json": "f804258ec4f7108ed70f8ac9576689e5781ed13cc57e08fc42aa59e3c1ee07a6"
+        "apps/frame-studio/src-tauri/tauri.conf.json": "278e3ff98ac15ebf96dab85dfeb5c8e222d29d794fbead6568ef6a00df3bbf93"
       },
-      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
+      "head": "7a9f1c4a2da657143e622475485d7791fc57e3c6",
       "outcome": "no-change",
-      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
+      "reason": "Frame Studio editor fixes: the window's content security policy now allows a frame's fonts, the collector preview is laid out line by line as Card Anvil lays it out, and frame-kit's studio can fork a shared value into one box set and ask before adding to a shared box. All are studio tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/src-tauri/tauri.conf.json at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
+        "Changed: apps/frame-studio/src-tauri/tauri.conf.json at 7a9f1c4a2da657143e622475485d7791fc57e3c6"
       ]
     },
     "source:apps/frame-studio/src-tauri/tauri.release.conf.json": {
@@ -2552,27 +2552,27 @@
       ]
     },
     "source:apps/frame-studio/src/editor/Editor.tsx": {
-      "fingerprint": "29fa4043dab248b2e3b56f6919c2f0174a1e88c4826322099a4efde4c35a88d2",
+      "fingerprint": "181b947da6fe596000703e9f5a6ad48633e3c770d9101be09ff0f914b2aea0c4",
       "snapshot": {
-        "apps/frame-studio/src/editor/Editor.tsx": "9561e13e12d6352b9503417d6e822ce2ee7ad09bf7184cb84e4e55d1243ab888"
+        "apps/frame-studio/src/editor/Editor.tsx": "08de94a27ca618d43fc7507c5105af3c488dd943443f581e0e3d42a6890fad1f"
       },
-      "head": "49785832bd86fdd9890bf7c30a741181902f5af5",
+      "head": "7a9f1c4a2da657143e622475485d7791fc57e3c6",
       "outcome": "no-change",
-      "reason": "Frame Studio's window layout changes nothing a frame author's skills tell them",
+      "reason": "Frame Studio editor fixes: the window's content security policy now allows a frame's fonts, the collector preview is laid out line by line as Card Anvil lays it out, and frame-kit's studio can fork a shared value into one box set and ask before adding to a shared box. All are studio tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/Editor.tsx at 49785832bd86fdd9890bf7c30a741181902f5af5"
+        "Changed: apps/frame-studio/src/editor/Editor.tsx at 7a9f1c4a2da657143e622475485d7791fc57e3c6"
       ]
     },
     "source:apps/frame-studio/src/editor/api/client.ts": {
-      "fingerprint": "e940acf3956a787755e86b1c2d978d6247caa18bb024c753010ebee5699794a5",
+      "fingerprint": "616e68336a4966b0c3012e00ba10a56a37f4f06c31ad712a631bd8c5fcae3b6f",
       "snapshot": {
-        "apps/frame-studio/src/editor/api/client.ts": "7cd24dd77ddc056281501779b164baed357cc14b5901203666966544724e145e"
+        "apps/frame-studio/src/editor/api/client.ts": "9848306f6add73710c1acf0df0c8fe647655a7bf564d869b5dc6d828fe19c9d8"
       },
-      "head": "45284494f3b5ac45178e06881dc574645a9e8375",
+      "head": "7a9f1c4a2da657143e622475485d7791fc57e3c6",
       "outcome": "no-change",
-      "reason": "Frame Studio's editing UI and the studio's write routes; no frame-kit command, schema or authoring rule the psd-import skill describes changed, and the app's PSD tab runs frame-kit psd exactly as the skill documents it.",
+      "reason": "Frame Studio editor fixes: the window's content security policy now allows a frame's fonts, the collector preview is laid out line by line as Card Anvil lays it out, and frame-kit's studio can fork a shared value into one box set and ask before adding to a shared box. All are studio tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/api/client.ts at 45284494f3b5ac45178e06881dc574645a9e8375"
+        "Changed: apps/frame-studio/src/editor/api/client.ts at 7a9f1c4a2da657143e622475485d7791fc57e3c6"
       ]
     },
     "source:apps/frame-studio/src/editor/api/types.ts": {
@@ -2600,15 +2600,15 @@
       ]
     },
     "source:apps/frame-studio/src/editor/components/CanvasPanel.tsx": {
-      "fingerprint": "4306a2da6f66dc46ecf9a6de62cca383edcd96a6a504f903732514ec1a70e8b6",
+      "fingerprint": "943c9258f2287639c03f77c2d5452a6343de8fe5ca4a66a59f5ef45b6de91bd7",
       "snapshot": {
-        "apps/frame-studio/src/editor/components/CanvasPanel.tsx": "8b22a2f78fc38b188842fe8172b1005e4eddbac75147c19148f772707bcf68f5"
+        "apps/frame-studio/src/editor/components/CanvasPanel.tsx": "84f6d23da4a674ab68eb4413cd193173d435231a29e239a68185a671cb460351"
       },
-      "head": "49785832bd86fdd9890bf7c30a741181902f5af5",
+      "head": "7a9f1c4a2da657143e622475485d7791fc57e3c6",
       "outcome": "no-change",
-      "reason": "Frame Studio's window layout changes nothing a frame author's skills tell them",
+      "reason": "Frame Studio editor fixes: the window's content security policy now allows a frame's fonts, the collector preview is laid out line by line as Card Anvil lays it out, and frame-kit's studio can fork a shared value into one box set and ask before adding to a shared box. All are studio tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/components/CanvasPanel.tsx at 49785832bd86fdd9890bf7c30a741181902f5af5"
+        "Changed: apps/frame-studio/src/editor/components/CanvasPanel.tsx at 7a9f1c4a2da657143e622475485d7791fc57e3c6"
       ]
     },
     "source:apps/frame-studio/src/editor/components/CardShapePanel.tsx": {
@@ -2624,15 +2624,15 @@
       ]
     },
     "source:apps/frame-studio/src/editor/components/Inspector.tsx": {
-      "fingerprint": "b42740ca3b14f906d6ffd0d617d5262e4b5404d154c516b78b762cc68e072bc5",
+      "fingerprint": "aeef28eeec57cfe929bbe58fcb3bfb9dae386f48f3f9e9a0460d65e4454e97f2",
       "snapshot": {
-        "apps/frame-studio/src/editor/components/Inspector.tsx": "2c9b9a5b90b78cead7f925f73b953f54aeb424511d18bb3039ad38401b839658"
+        "apps/frame-studio/src/editor/components/Inspector.tsx": "223b481cbdd0fe80f780bdb88b5e66625ee4cb3b0ab2255e8148c38dfb8b5f3e"
       },
-      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
+      "head": "7a9f1c4a2da657143e622475485d7791fc57e3c6",
       "outcome": "no-change",
-      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
+      "reason": "Frame Studio editor fixes: the window's content security policy now allows a frame's fonts, the collector preview is laid out line by line as Card Anvil lays it out, and frame-kit's studio can fork a shared value into one box set and ask before adding to a shared box. All are studio tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/components/Inspector.tsx at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
+        "Changed: apps/frame-studio/src/editor/components/Inspector.tsx at 7a9f1c4a2da657143e622475485d7791fc57e3c6"
       ]
     },
     "source:apps/frame-studio/src/editor/components/KnobPanel.tsx": {
@@ -2672,15 +2672,15 @@
       ]
     },
     "source:apps/frame-studio/src/editor/components/SharedEditDialog.tsx": {
-      "fingerprint": "4384c71d8f8ffc0c844e1e4a4c7d09d57274fc2b0e90a8177bef061aa99db2aa",
+      "fingerprint": "c9073bf31757f9a49bc4eeb80dd24f826a8d4ad2123b22c3d74ae6d0abbd3a72",
       "snapshot": {
-        "apps/frame-studio/src/editor/components/SharedEditDialog.tsx": "5313fca2708c42a40f12380bb1bb4c03f19cd2a0b07ea2eb890ec353af784ce2"
+        "apps/frame-studio/src/editor/components/SharedEditDialog.tsx": "6286e0e8ef784f5c8cdf90e8c53ce0dcf3bf0278ffce47dd6e59f17789457540"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "7a9f1c4a2da657143e622475485d7791fc57e3c6",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio editor fixes: the window's content security policy now allows a frame's fonts, the collector preview is laid out line by line as Card Anvil lays it out, and frame-kit's studio can fork a shared value into one box set and ask before adding to a shared box. All are studio tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/src/editor/components/SharedEditDialog.tsx at 7a9f1c4a2da657143e622475485d7791fc57e3c6"
       ]
     },
     "source:apps/frame-studio/src/editor/components/ToolbarSelect.tsx": {
@@ -2852,27 +2852,27 @@
       ]
     },
     "source:apps/frame-studio/src/editor/state/useSampleText.ts": {
-      "fingerprint": "4c930d41a74e6fa7f8712022dff5eca20c98cc1844d2d1f3a54a0ad04dc6af99",
+      "fingerprint": "23cf9162ae7c69d0f795df48baf1a9e431b5dc9ff255d688b086bb9c211a7f0e",
       "snapshot": {
-        "apps/frame-studio/src/editor/state/useSampleText.ts": "88a71980dad3c930dad90e66e2b283eb57df62881a5dbb30f242bde309305ef3"
+        "apps/frame-studio/src/editor/state/useSampleText.ts": "c64bce2f51d12efde0d2ce70039a9bc7e139f4f1b2b09b9ecfc0815dc0013d1f"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "7a9f1c4a2da657143e622475485d7791fc57e3c6",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio editor fixes: the window's content security policy now allows a frame's fonts, the collector preview is laid out line by line as Card Anvil lays it out, and frame-kit's studio can fork a shared value into one box set and ask before adding to a shared box. All are studio tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/src/editor/state/useSampleText.ts at 7a9f1c4a2da657143e622475485d7791fc57e3c6"
       ]
     },
     "source:apps/frame-studio/src/editor/text/collector.ts": {
-      "fingerprint": "ac1546e8e7392b0c5cce28eb16260062563838ef3d5bf961259b30af13fb8998",
+      "fingerprint": "32436effcad0afd2f4efd5d0ff3018aa1d9709ab2ebf180914ea731aecbf2213",
       "snapshot": {
-        "apps/frame-studio/src/editor/text/collector.ts": "c31e74aa1e8075d5d0edb08c5eb04dea054a633b5d4172c07d9f956ea3165078"
+        "apps/frame-studio/src/editor/text/collector.ts": "f26753b7ff3e51ac3eed7ea74ec8170dcdfefe73968f6833b6687dc09be08139"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "7a9f1c4a2da657143e622475485d7791fc57e3c6",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio editor fixes: the window's content security policy now allows a frame's fonts, the collector preview is laid out line by line as Card Anvil lays it out, and frame-kit's studio can fork a shared value into one box set and ask before adding to a shared box. All are studio tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/src/editor/text/collector.ts at 7a9f1c4a2da657143e622475485d7791fc57e3c6"
       ]
     },
     "source:apps/frame-studio/src/editor/text/fonts.ts": {
@@ -3392,15 +3392,15 @@
       ]
     },
     "source:packages/frame-kit/src/studio/edit/impact.ts": {
-      "fingerprint": "f08af5805f4733972cd1e0a32b04814e438f47fbc1249ab3abcdb4d858bb4236",
+      "fingerprint": "fd02faf669ad5b486a0b6d9020c3a0cde33f66baac1f39696fb2647b37f5be74",
       "snapshot": {
-        "packages/frame-kit/src/studio/edit/impact.ts": "e602e61f6d2f7e979d3d7af337667fbc967ba97c47596208c595517faa75f915"
+        "packages/frame-kit/src/studio/edit/impact.ts": "4ecac9c30612886786a87eb5860b56156d05ac42f9771317ba6610df4344a36e"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "7a9f1c4a2da657143e622475485d7791fc57e3c6",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio editor fixes: the window's content security policy now allows a frame's fonts, the collector preview is laid out line by line as Card Anvil lays it out, and frame-kit's studio can fork a shared value into one box set and ask before adding to a shared box. All are studio tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: packages/frame-kit/src/studio/edit/impact.ts at 7a9f1c4a2da657143e622475485d7791fc57e3c6"
       ]
     },
     "source:packages/frame-kit/src/studio/edit/resolveModule.ts": {
@@ -3428,15 +3428,15 @@
       ]
     },
     "source:packages/frame-kit/src/studio/edit/resolvePath.ts": {
-      "fingerprint": "d440e1a9e87f95a5faaa7e5ac4b341cb91f7acd93a2f13babc9dcc21147e2441",
+      "fingerprint": "cd28ad6251d0ffa68aeeceec382a9ce1d3117fcc83a0944b0aa21be0af59e94b",
       "snapshot": {
-        "packages/frame-kit/src/studio/edit/resolvePath.ts": "2a96970cc9d43cbde91c0e0677b5ea69b35f61324e357542470d5f5d5dd59fcb"
+        "packages/frame-kit/src/studio/edit/resolvePath.ts": "1dd597e758adf64841587bd300cc0b67d8070d7b0460dc33b5c0db6907c0b7e3"
       },
-      "head": "45284494f3b5ac45178e06881dc574645a9e8375",
+      "head": "7a9f1c4a2da657143e622475485d7791fc57e3c6",
       "outcome": "no-change",
-      "reason": "Frame Studio's editing UI and the studio's write routes; no frame-kit command, schema or authoring rule the psd-import skill describes changed, and the app's PSD tab runs frame-kit psd exactly as the skill documents it.",
+      "reason": "Frame Studio editor fixes: the window's content security policy now allows a frame's fonts, the collector preview is laid out line by line as Card Anvil lays it out, and frame-kit's studio can fork a shared value into one box set and ask before adding to a shared box. All are studio tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
       "evidence": [
-        "Changed: packages/frame-kit/src/studio/edit/resolvePath.ts at 45284494f3b5ac45178e06881dc574645a9e8375"
+        "Changed: packages/frame-kit/src/studio/edit/resolvePath.ts at 7a9f1c4a2da657143e622475485d7791fc57e3c6"
       ]
     },
     "source:packages/frame-kit/src/studio/edit/sourceIndex.ts": {
@@ -3476,15 +3476,15 @@
       ]
     },
     "source:packages/frame-kit/src/studio/server.ts": {
-      "fingerprint": "d1caef4da00f0f61f383dfcc2772365b7a21654b2cec2f15ea4cd68ec6e071ef",
+      "fingerprint": "4585dc5e67f168c2dcda28616908d239c58099f9e0d73fd27e97c6eceabfd7c8",
       "snapshot": {
-        "packages/frame-kit/src/studio/server.ts": "b682f83409daa7640b7ac36fe5b668fc68663678e2204034299580034a163092"
+        "packages/frame-kit/src/studio/server.ts": "a63903a5e7ed3b681b933efeacd3f21891230223d32662ae24fd007537f4fd4b"
       },
-      "head": "45284494f3b5ac45178e06881dc574645a9e8375",
+      "head": "7a9f1c4a2da657143e622475485d7791fc57e3c6",
       "outcome": "no-change",
-      "reason": "Frame Studio's editing UI and the studio's write routes; no frame-kit command, schema or authoring rule the psd-import skill describes changed, and the app's PSD tab runs frame-kit psd exactly as the skill documents it.",
+      "reason": "Frame Studio editor fixes: the window's content security policy now allows a frame's fonts, the collector preview is laid out line by line as Card Anvil lays it out, and frame-kit's studio can fork a shared value into one box set and ask before adding to a shared box. All are studio tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
       "evidence": [
-        "Changed: packages/frame-kit/src/studio/server.ts at 45284494f3b5ac45178e06881dc574645a9e8375"
+        "Changed: packages/frame-kit/src/studio/server.ts at 7a9f1c4a2da657143e622475485d7791fc57e3c6"
       ]
     },
     "source:packages/frame-kit/src/studio/session.test.ts": {
@@ -5156,15 +5156,15 @@
       ]
     },
     "source:packages/frame-kit/src/studio/edit/structural.ts": {
-      "fingerprint": "9874537b9c201017f5635a1a73c3ae751fdd6d9fe5f6901e23806cefef103d0c",
+      "fingerprint": "5e0a9321ba7e86e009f4f8c69188400fb2d03af8533d876f3ccbdef87efb8392",
       "snapshot": {
-        "packages/frame-kit/src/studio/edit/structural.ts": "c4996e7556c25a9f8fa71f12dc1ba3db1c2425d69cad8e53f50a4b3c2614a821"
+        "packages/frame-kit/src/studio/edit/structural.ts": "881ca48c37eb83365532ca799788558be19cfcdb01848d868f57e2b52084c1ea"
       },
-      "head": "45284494f3b5ac45178e06881dc574645a9e8375",
+      "head": "7a9f1c4a2da657143e622475485d7791fc57e3c6",
       "outcome": "no-change",
-      "reason": "Frame Studio's editing UI and the studio's write routes; no frame-kit command, schema or authoring rule the psd-import skill describes changed, and the app's PSD tab runs frame-kit psd exactly as the skill documents it.",
+      "reason": "Frame Studio editor fixes: the window's content security policy now allows a frame's fonts, the collector preview is laid out line by line as Card Anvil lays it out, and frame-kit's studio can fork a shared value into one box set and ask before adding to a shared box. All are studio tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
       "evidence": [
-        "Changed: packages/frame-kit/src/studio/edit/structural.ts at 45284494f3b5ac45178e06881dc574645a9e8375"
+        "Changed: packages/frame-kit/src/studio/edit/structural.ts at 7a9f1c4a2da657143e622475485d7791fc57e3c6"
       ]
     },
     "source:packages/frame-kit/src/studio/server.test.ts": {
@@ -5696,15 +5696,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/kit.ts": {
-      "fingerprint": "c4ff2d7b50e1a8c110aca42c236e867b23317086e87f458d3307b610362c7799",
+      "fingerprint": "fd79c0777e749ffa1b19c63dcf3c4378ce1cf74cc5b3bd3f25d3d1b4448b8f0c",
       "snapshot": {
-        "apps/frame-studio/sidecar/kit.ts": "f6dd33bf1ab98eeed00384f8dc27e89e8cdab76c87f9154e759a4d92fa85cbdc"
+        "apps/frame-studio/sidecar/kit.ts": "58708afbb7040115f8b37e2928165fd2129f828ebd2380d11567eaef1c62f6a5"
       },
-      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
+      "head": "7a9f1c4a2da657143e622475485d7791fc57e3c6",
       "outcome": "no-change",
-      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
+      "reason": "Frame Studio editor fixes: the window's content security policy now allows a frame's fonts, the collector preview is laid out line by line as Card Anvil lays it out, and frame-kit's studio can fork a shared value into one box set and ask before adding to a shared box. All are studio tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/kit.ts at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
+        "Changed: apps/frame-studio/sidecar/kit.ts at 7a9f1c4a2da657143e622475485d7791fc57e3c6"
       ]
     },
     "source:apps/frame-studio/src/editor/kit.test.ts": {
@@ -5945,6 +5945,66 @@
       "reason": "Frame Studio's window layout changes nothing a frame author's skills tell them",
       "evidence": [
         "Changed: apps/frame-studio/src/editor/components/CanvasHost.tsx at 49785832bd86fdd9890bf7c30a741181902f5af5"
+      ]
+    },
+    "source:apps/frame-studio/src/editor/components/SharedEditDialog.stories.tsx": {
+      "fingerprint": "b65209d2516bfd1c1774abd87f1c6142efed930d3674bdc729db46f1a4fb2416",
+      "snapshot": {
+        "apps/frame-studio/src/editor/components/SharedEditDialog.stories.tsx": "6497f8b9cdba7d6c2ba6dab8a8f66077ad809c7dbda3624b7488a5ff09d0e3d6"
+      },
+      "head": "7a9f1c4a2da657143e622475485d7791fc57e3c6",
+      "outcome": "no-change",
+      "reason": "Frame Studio editor fixes: the window's content security policy now allows a frame's fonts, the collector preview is laid out line by line as Card Anvil lays it out, and frame-kit's studio can fork a shared value into one box set and ask before adding to a shared box. All are studio tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/editor/components/SharedEditDialog.stories.tsx at 7a9f1c4a2da657143e622475485d7791fc57e3c6"
+      ]
+    },
+    "source:apps/frame-studio/src/editor/text/collectorLayout.test.ts": {
+      "fingerprint": "db2ea3eb88f10939bae03c23d91b74e252b39b0457fa50e7727d643532f56f98",
+      "snapshot": {
+        "apps/frame-studio/src/editor/text/collectorLayout.test.ts": "68b7b9f55bc670ca4eca5cf49fb4e76c1e69efc174ac74156250363ddda8996e"
+      },
+      "head": "7a9f1c4a2da657143e622475485d7791fc57e3c6",
+      "outcome": "no-change",
+      "reason": "Frame Studio editor fixes: the window's content security policy now allows a frame's fonts, the collector preview is laid out line by line as Card Anvil lays it out, and frame-kit's studio can fork a shared value into one box set and ask before adding to a shared box. All are studio tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/editor/text/collectorLayout.test.ts at 7a9f1c4a2da657143e622475485d7791fc57e3c6"
+      ]
+    },
+    "source:apps/frame-studio/src/editor/text/collectorLayout.ts": {
+      "fingerprint": "cfec905aa69abee83e7ed3ede998ccd9ba08e075b6c007bb55874da3e08c0c0e",
+      "snapshot": {
+        "apps/frame-studio/src/editor/text/collectorLayout.ts": "9c8f4692c50bf4df55d10ca473f56e39f2b89d813dee6d3a4a6716f0ee8f77f1"
+      },
+      "head": "7a9f1c4a2da657143e622475485d7791fc57e3c6",
+      "outcome": "no-change",
+      "reason": "Frame Studio editor fixes: the window's content security policy now allows a frame's fonts, the collector preview is laid out line by line as Card Anvil lays it out, and frame-kit's studio can fork a shared value into one box set and ask before adding to a shared box. All are studio tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/editor/text/collectorLayout.ts at 7a9f1c4a2da657143e622475485d7791fc57e3c6"
+      ]
+    },
+    "source:packages/frame-kit/src/studio/edit/fork.ts": {
+      "fingerprint": "6adec1c5e281500bcd4cfc235826b1e5097c0e41dda965561dccf1064e034cc3",
+      "snapshot": {
+        "packages/frame-kit/src/studio/edit/fork.ts": "a147fbedde50628ade2e75746c4612ea42cb643dc254bd56d70c4836c9a0fe52"
+      },
+      "head": "7a9f1c4a2da657143e622475485d7791fc57e3c6",
+      "outcome": "no-change",
+      "reason": "Frame Studio editor fixes: the window's content security policy now allows a frame's fonts, the collector preview is laid out line by line as Card Anvil lays it out, and frame-kit's studio can fork a shared value into one box set and ask before adding to a shared box. All are studio tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/studio/edit/fork.ts at 7a9f1c4a2da657143e622475485d7791fc57e3c6"
+      ]
+    },
+    "source:packages/frame-kit/src/studio/fork.test.ts": {
+      "fingerprint": "1bfdad7b1f2e3382937136cd1b0a176f87bb9f70b8373ca6a942eb8f9af289d5",
+      "snapshot": {
+        "packages/frame-kit/src/studio/fork.test.ts": "5d9af110f12dbc8b568579eb06484cb367558134d79068f76c4207cb2ac47db9"
+      },
+      "head": "7a9f1c4a2da657143e622475485d7791fc57e3c6",
+      "outcome": "no-change",
+      "reason": "Frame Studio editor fixes: the window's content security policy now allows a frame's fonts, the collector preview is laid out line by line as Card Anvil lays it out, and frame-kit's studio can fork a shared value into one box set and ask before adding to a shared box. All are studio tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/studio/fork.test.ts at 7a9f1c4a2da657143e622475485d7791fc57e3c6"
       ]
     }
   }
