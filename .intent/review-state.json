@@ -1242,15 +1242,15 @@
       ]
     },
     "source:apps/frame-studio/src-tauri/capabilities/default.json": {
-      "fingerprint": "729ecd3564d958acf8f1cbd777e2f080c84d24a5d4a6fe145e3f16d0c4f0102a",
+      "fingerprint": "5d9d782a2db708a2e1983d878fde8bb48bb0ccc7d29a156df659691ba9ece5bd",
       "snapshot": {
-        "apps/frame-studio/src-tauri/capabilities/default.json": "e5a77f942b1635a4ceee61abc460d4e6ea0cb6ac3d68f4f5e9eeca7ac3c2aa35"
+        "apps/frame-studio/src-tauri/capabilities/default.json": "bcb9d127e5c417235ed6a288e96c5c67e1d513fc33e60ef48d31d638eadac4af"
       },
-      "head": "edb25920e559f1ef4bf02c00ba989388bacb7090",
+      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
       "outcome": "no-change",
-      "reason": "Frame Studio's preview drawer and capability; not a source of the psd-import skill.",
+      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src-tauri/capabilities/default.json at edb25920e559f1ef4bf02c00ba989388bacb7090"
+        "Changed: apps/frame-studio/src-tauri/capabilities/default.json at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
       ]
     },
     "source:apps/frame-studio/src-tauri/icons/128x128.png": {
@@ -1482,15 +1482,15 @@
       ]
     },
     "source:apps/frame-studio/src-tauri/tauri.conf.json": {
-      "fingerprint": "216d7f7fa403ea02d10b5183b48663cedd861b48aba0adebb7220b6ff33dde6f",
+      "fingerprint": "ccd3685b68228c3f33d25e21f8985a127a20d008b3e9ae914c04f6238ffc5f8f",
       "snapshot": {
-        "apps/frame-studio/src-tauri/tauri.conf.json": "96a446c82e9be87a48012b87422a19e484ce190f36837fa0cf709aa3a8e648ca"
+        "apps/frame-studio/src-tauri/tauri.conf.json": "f804258ec4f7108ed70f8ac9576689e5781ed13cc57e08fc42aa59e3c1ee07a6"
       },
-      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
+      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
       "outcome": "no-change",
-      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
+      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src-tauri/tauri.conf.json at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
+        "Changed: apps/frame-studio/src-tauri/tauri.conf.json at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
       ]
     },
     "source:apps/frame-studio/src-tauri/tauri.release.conf.json": {
@@ -1518,15 +1518,15 @@
       ]
     },
     "source:apps/frame-studio/src/App.tsx": {
-      "fingerprint": "f54c9e9debc4659f9bef5b3c37b4f84c8de6d6e83a5eb635e47ff85b5a1deea0",
+      "fingerprint": "516575bba607f62ecc6e0e90f32d1eac5539d1c7004628369c2a218efbc5986e",
       "snapshot": {
-        "apps/frame-studio/src/App.tsx": "ce65a86d919f012904cea636802d42d4f087463f1ac378b8fbe2ff855343c4a0"
+        "apps/frame-studio/src/App.tsx": "83bcd90b4185239ce0b9d74c232a0900bd3579a8d2dbad2cf8f69d1b54322427"
       },
-      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
+      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
       "outcome": "no-change",
-      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
+      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/App.tsx at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
+        "Changed: apps/frame-studio/src/App.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
       ]
     },
     "source:apps/frame-studio/src/api.ts": {
@@ -1578,15 +1578,15 @@
       ]
     },
     "source:apps/frame-studio/src/components/AppHeader.tsx": {
-      "fingerprint": "fc25d76da96b9391db854924b817a7bc9713b663741559631d92a112a22bc847",
+      "fingerprint": "026a80131654c201c3b85dcafdb867a10ed86eddb3010a1374bcf8d07938ef99",
       "snapshot": {
-        "apps/frame-studio/src/components/AppHeader.tsx": "d7a63c2bbfeaae1bab998c2c98c6034448451ed69961695136af1f82fc5b0717"
+        "apps/frame-studio/src/components/AppHeader.tsx": "f62e37b26fe80305c6011c5b061373e0afd85acec2ad55e41e7142b46cb6e5bf"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/src/components/AppHeader.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
       ]
     },
     "source:apps/frame-studio/src/components/UpdateButton.stories.tsx": {
@@ -1602,15 +1602,15 @@
       ]
     },
     "source:apps/frame-studio/src/components/UpdateButton.tsx": {
-      "fingerprint": "7a87ded2e533e42dd91a6dd927b1fcf381b3092cdb17311a6138ae61d3ab9735",
+      "fingerprint": "533954b4bd27ebf3972c1274cb0691f5160ae2ef50e4d4e2203bbbea42b1a676",
       "snapshot": {
-        "apps/frame-studio/src/components/UpdateButton.tsx": "a0d4595d5a7423ce02015a8d875a2f06bdbaab1ef98ca889e8002cc7364d980f"
+        "apps/frame-studio/src/components/UpdateButton.tsx": "5c5f7e0510c0bbb170d38952696c89ae1e1f717472819a0a0271d8cb96c7bc11"
       },
-      "head": "5f60a33f4e53daab9db6e845901a224d9fb87ad1",
+      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
       "outcome": "no-change",
-      "reason": "Frame Studio's update checks; not a source of the psd-import skill.",
+      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/UpdateButton.tsx at 5f60a33f4e53daab9db6e845901a224d9fb87ad1"
+        "Changed: apps/frame-studio/src/components/UpdateButton.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
       ]
     },
     "source:apps/frame-studio/src/components/WindowControls.stories.tsx": {
@@ -2514,15 +2514,15 @@
       ]
     },
     "source:apps/frame-studio/src/components/PreviewDrawer.tsx": {
-      "fingerprint": "84bfe74a43856b096501297931ef33f3a54c9a8a032c74fb6a0175beb8ceb8f7",
+      "fingerprint": "7c9fdeb9dabd25f0bc76d1475fc1b4309bf1a35858bbdfbda2b29fc41ff4d211",
       "snapshot": {
-        "apps/frame-studio/src/components/PreviewDrawer.tsx": "56ca03eed9f5dcb109baed00c62779061710cd54feed4f3f73ee2ffed8aff738"
+        "apps/frame-studio/src/components/PreviewDrawer.tsx": "5d3bc69b271061ea1fd5eac5f85e5b3856cdf98d376129ebf3068305fd6adfc6"
       },
-      "head": "edb25920e559f1ef4bf02c00ba989388bacb7090",
+      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
       "outcome": "no-change",
-      "reason": "Frame Studio's preview drawer and capability; not a source of the psd-import skill.",
+      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/PreviewDrawer.tsx at edb25920e559f1ef4bf02c00ba989388bacb7090"
+        "Changed: apps/frame-studio/src/components/PreviewDrawer.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
       ]
     },
     "source:apps/frame-studio/src/components/StartScreen.stories.tsx": {
@@ -2550,15 +2550,15 @@
       ]
     },
     "source:apps/frame-studio/src/editor/Editor.tsx": {
-      "fingerprint": "7aea3e9f8355638ac08cb3c0d7f92663aa0ba5e05027945fa3a2c849d27ae406",
+      "fingerprint": "95a04d7287a448492a1f52430cca147d4188f498a134383b7007cca34d7df152",
       "snapshot": {
-        "apps/frame-studio/src/editor/Editor.tsx": "14f6a74c8d932f511a8a588606f67f183ee5e3a220fd6934c20246820189849a"
+        "apps/frame-studio/src/editor/Editor.tsx": "15214afe34ba0a903ae42dc5cb188b0bd9314a22734d10f3ffcb36f9b3b41388"
       },
-      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
+      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
       "outcome": "no-change",
-      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
+      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/Editor.tsx at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
+        "Changed: apps/frame-studio/src/editor/Editor.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
       ]
     },
     "source:apps/frame-studio/src/editor/api/client.ts": {
@@ -4122,27 +4122,27 @@
       ]
     },
     "source:apps/frame-studio/src/components/setup/GitHubStep.stories.tsx": {
-      "fingerprint": "3d7ecf87d62693e7a829df7513f56a7e1274ef722c6e2a8ce73e2e50409473ff",
+      "fingerprint": "10ca0e9b6520a50fc71e87371bf37b038448640e8cf0eab1cfbbd8f3d1a1534c",
       "snapshot": {
-        "apps/frame-studio/src/components/setup/GitHubStep.stories.tsx": "48046accbe2e6bda906355256ee22b24b851c9d0f93f88178bb9de4f4edc63ba"
+        "apps/frame-studio/src/components/setup/GitHubStep.stories.tsx": "3a171f87ed4f49391b3cc8d6146c26ca08432d9fbbae179306604022d80d12c9"
       },
-      "head": "41753b5243275373bc18b21e3f2cf989884bcede",
+      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
       "outcome": "no-change",
-      "reason": "Frame Studio's GitHub sign-in moving to a GitHub App, in the app's Rust and window only; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/setup/GitHubStep.stories.tsx at 41753b5243275373bc18b21e3f2cf989884bcede"
+        "Changed: apps/frame-studio/src/components/setup/GitHubStep.stories.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
       ]
     },
     "source:apps/frame-studio/src/components/setup/GitHubStep.tsx": {
-      "fingerprint": "6485ae03a1002c49ade117bf8714d61efbe6c43cf8b905220c1b5d5d8d084d57",
+      "fingerprint": "f9674dff9acedf0d2aca4eceb8815de06a019382fff957718c6e3762354afa75",
       "snapshot": {
-        "apps/frame-studio/src/components/setup/GitHubStep.tsx": "65165747d7cca4753ddf202ecefd681848e80975b33f070dfb5d614b66ac4afb"
+        "apps/frame-studio/src/components/setup/GitHubStep.tsx": "bcd26186607815eaf3c690f7c6ce801cde35f3037865686ebd886c237360cc33"
       },
-      "head": "41753b5243275373bc18b21e3f2cf989884bcede",
+      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
       "outcome": "no-change",
-      "reason": "Frame Studio's GitHub sign-in moving to a GitHub App, in the app's Rust and window only; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/setup/GitHubStep.tsx at 41753b5243275373bc18b21e3f2cf989884bcede"
+        "Changed: apps/frame-studio/src/components/setup/GitHubStep.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
       ]
     },
     "source:apps/frame-studio/src/components/setup/GitStep.stories.tsx": {
@@ -4158,15 +4158,15 @@
       ]
     },
     "source:apps/frame-studio/src/components/setup/GitStep.tsx": {
-      "fingerprint": "f4bd232cc35d1d0385e7fde0e22ff25cbfd35711f479437c1bec7d1c85e0878c",
+      "fingerprint": "1b18088ac6e4046439807c475961456b9c76f7b50b552a35a9671d5e22cedb11",
       "snapshot": {
-        "apps/frame-studio/src/components/setup/GitStep.tsx": "dea01e4110460ade1571bf2aafbbd3bd5d538e3a544405b11f20ec7252731989"
+        "apps/frame-studio/src/components/setup/GitStep.tsx": "54baa2939f2fb86846c81e49edd25190893ad8ac110b8a0395575666758cd81d"
       },
-      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
       "outcome": "no-change",
-      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/setup/GitStep.tsx at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+        "Changed: apps/frame-studio/src/components/setup/GitStep.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
       ]
     },
     "source:apps/frame-studio/src/components/setup/SetupScreen.tsx": {
@@ -4746,15 +4746,15 @@
       ]
     },
     "source:apps/frame-studio/src/components/NewFrameDialog.tsx": {
-      "fingerprint": "c213da6d4a9a3d5625361664aa9155c6eba74541f41e1bdb8f25f587d702edbd",
+      "fingerprint": "461af65adc3cfb92d0d33b9bd2a2ff3c4ce2c610b8b1610635aa37168d745ef0",
       "snapshot": {
-        "apps/frame-studio/src/components/NewFrameDialog.tsx": "eeb12367bc9452ce2b2a02c20f8054769fbf0ae71bd21679e2d741b818702828"
+        "apps/frame-studio/src/components/NewFrameDialog.tsx": "e0a5c5654d7ed465a8ce20cbc07b585c2306951fa6d6a595b51d9b786386214f"
       },
-      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/NewFrameDialog.tsx at 912ec4cf8af81371061e7d852da8f217164b52ef"
+        "Changed: apps/frame-studio/src/components/NewFrameDialog.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
       ]
     },
     "source:apps/frame-studio/src/components/PublishButton.stories.tsx": {
@@ -4770,15 +4770,15 @@
       ]
     },
     "source:apps/frame-studio/src/components/PublishButton.tsx": {
-      "fingerprint": "c2ea6a37dc6b737506b306d141ad9ea3bb168fb7f0a0a0cab07a511a62a3786b",
+      "fingerprint": "57199160982bfda0d5b9a95a05167e0005a609fe9896c41c21eabc44d3a3a5c8",
       "snapshot": {
-        "apps/frame-studio/src/components/PublishButton.tsx": "e05cfa3ebfaaf7a2c998939fb3eabd4084e57e425f11ec4e3bd2405d603c1523"
+        "apps/frame-studio/src/components/PublishButton.tsx": "cf4777194be6c4fec578b922028e40f4177f17ffed9df6873d800ec3ae244209"
       },
-      "head": "41753b5243275373bc18b21e3f2cf989884bcede",
+      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
       "outcome": "no-change",
-      "reason": "Frame Studio's GitHub sign-in moving to a GitHub App, in the app's Rust and window only; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/PublishButton.tsx at 41753b5243275373bc18b21e3f2cf989884bcede"
+        "Changed: apps/frame-studio/src/components/PublishButton.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
       ]
     },
     "source:apps/frame-studio/src/components/ScaffoldNotice.stories.tsx": {
@@ -4818,15 +4818,15 @@
       ]
     },
     "source:apps/frame-studio/src/components/repo/CloneDialog.tsx": {
-      "fingerprint": "f3989955354b186a2ff304a3a461a5cad7289032e9cf56c3cf41e64817c2132a",
+      "fingerprint": "15bfe403f1ea7b3f6fb77e0e710c84afc2aca577819dbe69e7a36f00daaaac0f",
       "snapshot": {
-        "apps/frame-studio/src/components/repo/CloneDialog.tsx": "ec39e1633780c66b1e358223a071e4eb314399150e6e057bd2ae40eb980a0b4f"
+        "apps/frame-studio/src/components/repo/CloneDialog.tsx": "0e09f8f3360ad0f9e5402a14f7abe6f94c618d7931bcfaffdeabc871a10744db"
       },
-      "head": "41753b5243275373bc18b21e3f2cf989884bcede",
+      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
       "outcome": "no-change",
-      "reason": "Frame Studio's GitHub sign-in moving to a GitHub App, in the app's Rust and window only; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/repo/CloneDialog.tsx at 41753b5243275373bc18b21e3f2cf989884bcede"
+        "Changed: apps/frame-studio/src/components/repo/CloneDialog.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
       ]
     },
     "source:apps/frame-studio/src/components/repo/FolderField.tsx": {
@@ -5310,15 +5310,15 @@
       ]
     },
     "source:apps/frame-studio/src/components/changes/ChangesDrawer.tsx": {
-      "fingerprint": "7ba486edea176d5b24350c247766b34a1a8242e21637e0236a388efc1237d31e",
+      "fingerprint": "d4c1bb8fa7cf061ed7b49762162e75b70e7fb39358a4757594e541a12552bbed",
       "snapshot": {
-        "apps/frame-studio/src/components/changes/ChangesDrawer.tsx": "b3acf0eaf8c6c69c1012aa2a54fe096efd4e70cde95bee3e8fc8aeab1897e531"
+        "apps/frame-studio/src/components/changes/ChangesDrawer.tsx": "5fcc19a535b700c4523003e6e9cda187b22714759498d438db1f6764be6ebe7f"
       },
-      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
       "outcome": "no-change",
-      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/changes/ChangesDrawer.tsx at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+        "Changed: apps/frame-studio/src/components/changes/ChangesDrawer.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
       ]
     },
     "source:apps/frame-studio/src/components/changes/DiffView.tsx": {
@@ -5346,15 +5346,15 @@
       ]
     },
     "source:apps/frame-studio/src/components/release/ReleaseDialog.tsx": {
-      "fingerprint": "f7103444e5c1f32d99255272a5a998c86983b3c1bf64fa0ea645b4981df19949",
+      "fingerprint": "66d3b491f1ddec818749e4aefd8ff04c367bdc54d91d1c9a66f57c96eb622253",
       "snapshot": {
-        "apps/frame-studio/src/components/release/ReleaseDialog.tsx": "971d17017a49b4a46c060c8308b5e21212e82e05bc6a569367c2bc632f59dfbd"
+        "apps/frame-studio/src/components/release/ReleaseDialog.tsx": "9be43e29a9b618b4b464268a111255d34ff8e90b8b554e5ad44baf04275a042d"
       },
-      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
       "outcome": "no-change",
-      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/release/ReleaseDialog.tsx at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+        "Changed: apps/frame-studio/src/components/release/ReleaseDialog.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
       ]
     },
     "source:apps/frame-studio/src/components/release/nextVersion.test.ts": {
@@ -5466,15 +5466,15 @@
       ]
     },
     "source:apps/frame-studio/src/components/updates/UpdateEverything.tsx": {
-      "fingerprint": "7f65d61b1e267843e74b10d5920374bc3dc3e0b70559034fab67b6730579cf19",
+      "fingerprint": "581668b9f024c0f36f5cf8734bffdd66ed17b1ea3d03013612880a89b7124f40",
       "snapshot": {
-        "apps/frame-studio/src/components/updates/UpdateEverything.tsx": "bae303fdc1192fe5993bfbf79677fca823034894f089a36e676f9cf3435c88f9"
+        "apps/frame-studio/src/components/updates/UpdateEverything.tsx": "a3cf5321fdd79dc318d01a8ae156cf1af5c2558112e507b0c6dfeb47c6fb741e"
       },
-      "head": "8a6cbd5a32877df3edb193955fdde63456d16ae7",
+      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
       "outcome": "no-change",
-      "reason": "Frame Studio's Updates panel, and a new frame-kit migrate command for codemods (none yet); the psd-import skill's commands and the frames' authoring rules are unchanged.",
+      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/updates/UpdateEverything.tsx at 8a6cbd5a32877df3edb193955fdde63456d16ae7"
+        "Changed: apps/frame-studio/src/components/updates/UpdateEverything.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
       ]
     },
     "source:apps/frame-studio/src/components/updates/UpdatesDrawer.stories.tsx": {
@@ -5490,15 +5490,15 @@
       ]
     },
     "source:apps/frame-studio/src/components/updates/UpdatesDrawer.tsx": {
-      "fingerprint": "71e681996814b78361bff3e94b8b86b986a0d0ee15225d8cba4f83346f08bab4",
+      "fingerprint": "8cacf714c49e3d4017b507c6d786fcf3f20561164f364e62be19057078adda03",
       "snapshot": {
-        "apps/frame-studio/src/components/updates/UpdatesDrawer.tsx": "4e38fe79b84a3e8e6b00b5a6c8046730d83c040eb3139d03509cd6ecb23cbe49"
+        "apps/frame-studio/src/components/updates/UpdatesDrawer.tsx": "e5e15a138fdc633bc88648650213d3ad4caf90d265513b93b57096bb1e319d74"
       },
-      "head": "8a6cbd5a32877df3edb193955fdde63456d16ae7",
+      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
       "outcome": "no-change",
-      "reason": "Frame Studio's Updates panel, and a new frame-kit migrate command for codemods (none yet); the psd-import skill's commands and the frames' authoring rules are unchanged.",
+      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/updates/UpdatesDrawer.tsx at 8a6cbd5a32877df3edb193955fdde63456d16ae7"
+        "Changed: apps/frame-studio/src/components/updates/UpdatesDrawer.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
       ]
     },
     "source:apps/frame-studio/src/components/updates/renders.ts": {
@@ -5586,15 +5586,15 @@
       ]
     },
     "source:apps/frame-studio/src/components/FramesDrawer.tsx": {
-      "fingerprint": "6eb084938a27e3f8edf94a8e7b6a273efad9863e85c9a2c08f898c2c26f246c7",
+      "fingerprint": "76e863c339a230eecb082d73af11ea1636567c8a4f02a337345622a9a17c343e",
       "snapshot": {
-        "apps/frame-studio/src/components/FramesDrawer.tsx": "09d8c3ec2b9f69860586fb8b55985d0d3e01f580afdf716dc53361fa486004f3"
+        "apps/frame-studio/src/components/FramesDrawer.tsx": "665a33c289dc5ca28c8be7313b6e43f72b0f61c299cb7e68ac4901695c9a3287"
       },
-      "head": "0d0d8a34c8a7f263678e2b808e6aeb2a163339b4",
+      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
       "outcome": "no-change",
-      "reason": "Frame Studio's Frames dashboard, and the studio's frame list gaining problem counts; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/FramesDrawer.tsx at 0d0d8a34c8a7f263678e2b808e6aeb2a163339b4"
+        "Changed: apps/frame-studio/src/components/FramesDrawer.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
       ]
     },
     "source:apps/frame-studio/src/components/framesStatus.test.ts": {
@@ -5658,15 +5658,15 @@
       ]
     },
     "source:apps/frame-studio/src/components/RepoAccessNotice.tsx": {
-      "fingerprint": "0a774fac5a5ef9fe6094fd3e1803b50c27cc4e47353c6d26456f283170b18aee",
+      "fingerprint": "5e34672758ec1f89eb0c47e0d60911978946dd5f3222ce7e83ab8ba0f5e7d028",
       "snapshot": {
-        "apps/frame-studio/src/components/RepoAccessNotice.tsx": "9fe0b25feb7a1fc6416457a021dce45e45398b9b6d9ecbe0178db69d945fd758"
+        "apps/frame-studio/src/components/RepoAccessNotice.tsx": "6973a3a162831e873ab4b2f44b69bb3676fbb62a29aeac92043f2470dbfd21e2"
       },
-      "head": "41753b5243275373bc18b21e3f2cf989884bcede",
+      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
       "outcome": "no-change",
-      "reason": "Frame Studio's GitHub sign-in moving to a GitHub App, in the app's Rust and window only; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/RepoAccessNotice.tsx at 41753b5243275373bc18b21e3f2cf989884bcede"
+        "Changed: apps/frame-studio/src/components/RepoAccessNotice.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
       ]
     },
     "source:.github/workflows/release-kit-and-studio.yml": {
@@ -5739,6 +5739,90 @@
       "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
       "evidence": [
         "Changed: apps/frame-studio/src/hooks/useRepoKit.ts at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
+      ]
+    },
+    "source:apps/frame-studio/src/capabilities.test.ts": {
+      "fingerprint": "fa1afaf58e516c111f2f75b578702a0aac464891e0276cdeee4ba74b198ae4fc",
+      "snapshot": {
+        "apps/frame-studio/src/capabilities.test.ts": "60a2fb5a169dc75aaa0726886b99de833622c9c390c25ddbb62b57ec8d1065ae"
+      },
+      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
+      "outcome": "no-change",
+      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
+      "evidence": [
+        "Changed: apps/frame-studio/src/capabilities.test.ts at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
+      ]
+    },
+    "source:apps/frame-studio/src/components/BarButton.tsx": {
+      "fingerprint": "9d47046132a79fff3600f59b3ce06821819e8ceec484acdb85f80766bcd03bbb",
+      "snapshot": {
+        "apps/frame-studio/src/components/BarButton.tsx": "39490622114a4f09070ee85c4ba3ae0d6e1cea9c9478c987a5f043cebc1dd844"
+      },
+      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
+      "outcome": "no-change",
+      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/BarButton.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
+      ]
+    },
+    "source:apps/frame-studio/src/components/RepoBar.stories.tsx": {
+      "fingerprint": "f540f2a897c0352236723a807d5990dd417a1bc351f45aade5b9b1562bab0fc5",
+      "snapshot": {
+        "apps/frame-studio/src/components/RepoBar.stories.tsx": "faaee3dfab22c4f8b9257afcd4c054f654156fef603cb54e1327508b1478b716"
+      },
+      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
+      "outcome": "no-change",
+      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/RepoBar.stories.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
+      ]
+    },
+    "source:apps/frame-studio/src/components/RepoBar.tsx": {
+      "fingerprint": "7f9fac6c6f07fc8550d67ed30d945fc9c5db3531764b742f35427fd0e2a694ca",
+      "snapshot": {
+        "apps/frame-studio/src/components/RepoBar.tsx": "774a0ccca7e42b4746e5f5cd7d63459aba5d75f13afd7387cfea20871750a517"
+      },
+      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
+      "outcome": "no-change",
+      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/RepoBar.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
+      ]
+    },
+    "source:apps/frame-studio/src/editor/components/SidePanel.stories.tsx": {
+      "fingerprint": "94e4119eb53daf8446b521369d42bb78d9315efb1df57166bd150827d9a9ec83",
+      "snapshot": {
+        "apps/frame-studio/src/editor/components/SidePanel.stories.tsx": "57033f0983baa44043b70662b3a6b7fe3ea8d8ca37b016a92dc707da33f05db0"
+      },
+      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
+      "outcome": "no-change",
+      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
+      "evidence": [
+        "Changed: apps/frame-studio/src/editor/components/SidePanel.stories.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
+      ]
+    },
+    "source:apps/frame-studio/src/editor/components/SidePanel.tsx": {
+      "fingerprint": "7b2fc88d04a33d91a2275cc176d560bd43300d3fd2c1f246ce4793127134db93",
+      "snapshot": {
+        "apps/frame-studio/src/editor/components/SidePanel.tsx": "1de1a83c989239befce39091fb459cb3c5647ba3d58783a928cb7548c3a34183"
+      },
+      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
+      "outcome": "no-change",
+      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
+      "evidence": [
+        "Changed: apps/frame-studio/src/editor/components/SidePanel.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
+      ]
+    },
+    "source:apps/frame-studio/src/openLink.ts": {
+      "fingerprint": "0f8fced6d74284ab8c4c3a8c97377d0d95586fe77e00870910b6f1ba92c697b9",
+      "snapshot": {
+        "apps/frame-studio/src/openLink.ts": "1d913a972d826147b87c07b1a99b8563e402c38b67c9db065f5831686f3094fb"
+      },
+      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
+      "outcome": "no-change",
+      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
+      "evidence": [
+        "Changed: apps/frame-studio/src/openLink.ts at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
       ]
     }
   }
