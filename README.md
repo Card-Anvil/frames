@@ -669,8 +669,10 @@ applies them, through the same frame-kit functions: the frame body loses the
 same cutouts ("No Border", the legendary crown's space, the extended-art
 silhouette), a border color repaints the same ring, and each text box is drawn
 with its `overrides` resolved for the border state that results. The inspector
-lists a box's overrides and marks the ones in effect, and a sample collector
-line shows what they do to it.
+lists a box's overrides and marks the ones in effect. Collector info is laid out
+line by line from sample values, as Card Anvil lays it out, so you can see where
+each element lands and what the overrides do to it; its Gotham text and symbols
+are drawn in stand-in faces, so their widths are close rather than exact.
 
 Scroll zooms, dragging the background pans, `0` fits and `1` is 100%. Boxes snap
 to the card edges, the centre lines and each other (`alt` to override), and
