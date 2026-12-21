@@ -848,15 +848,15 @@
       "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
     },
     "source:packages/frame-kit/src/layout/colorIndicator.test.ts": {
-      "fingerprint": "af225c19c03a39a8a957004cb20a51f9d53a957d6685bf85f98e5c6d4eb9e647",
+      "fingerprint": "27188728fc7ae76f92accc3fd7f9e0289fad962fa3346881ab7f485eb60a831d",
       "snapshot": {
-        "packages/frame-kit/src/layout/colorIndicator.test.ts": "972730e8ace82c478c73ab1cc91f772accae7befebf97193d66a9a87593e348e"
+        "packages/frame-kit/src/layout/colorIndicator.test.ts": "268b127c6a0f222cb53ed59bf12e8d2259c832b9d9da7247e253dcc142ce4087"
       },
-      "head": "f6e167ce6e6d24c57768d74fdd5ecebcf531b063",
+      "head": "d525883f257ad6c344999924b1b9c2e82a270492",
       "outcome": "no-change",
-      "reason": "The outlined type box's color indicator gap now runs clear of both outlines. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no layout render options, so its guidance does not change; the README's authoring reference is updated alongside.",
+      "reason": "Lint fixes with no change in behaviour (a needless ?. in the watcher's close, a test's assertion rewritten); nothing a skill describes.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/colorIndicator.test.ts at f6e167ce6e6d24c57768d74fdd5ecebcf531b063"
+        "pnpm lint reports no errors; colorIndicator.test.ts passes; typecheck passes"
       ]
     },
     "source:packages/frame-kit/src/layout/colorIndicator.ts": {
@@ -884,15 +884,15 @@
       ]
     },
     "source:.oxlintrc.json": {
-      "fingerprint": "e771ec6a617eec0844fd57b9c58c56977a084226678e67125789afa2a3d29b0d",
+      "fingerprint": "7fe8aacf52b36ce1f687a9a9a96a429a45f27088ca823bfca5c2536523953c10",
       "snapshot": {
-        ".oxlintrc.json": "e9a060b2eadce233b0742abd6ece2bb2d22bd328d10c343eb51e69e46bcb86d9"
+        ".oxlintrc.json": "0506c851ff6fcafee1685f48a304ff2f1777751b08b466bdfe58154d0dc542b5"
       },
-      "head": "af2f7fe0acbca06fdd2e280dd5b067209c48c73c",
+      "head": "d525883f257ad6c344999924b1b9c2e82a270492",
       "outcome": "no-change",
-      "reason": "Frame Studio's sidecar packaging, dependency install and Git/GitHub setup, and a UI snippet; not a source of the psd-import skill.",
+      "reason": "Frame Studio's scaffold template and lint config moved from ESLint and Prettier to oxlint and oxfmt; frame-kit's shipped skill (psd-import) never mentions the linter, formatter or scaffold.",
       "evidence": [
-        "Changed: .oxlintrc.json at af2f7fe0acbca06fdd2e280dd5b067209c48c73c"
+        "grep -i for eslint and prettier in packages/frame-kit/skills finds nothing; scaffold tests pass (18)"
       ]
     },
     "source:eslint.config.js": {
@@ -3272,15 +3272,15 @@
       ]
     },
     "source:packages/frame-kit/src/cli/watch.ts": {
-      "fingerprint": "037449049149580a7b2983d412038c55ea75bb5a166540c83fb11ae4ab67ddbb",
+      "fingerprint": "2b842e124f989376b0417311ebd4dd6c8115b7e16a5c8bc58022ca0d8613a43b",
       "snapshot": {
-        "packages/frame-kit/src/cli/watch.ts": "5fda440d4a6f7b67be07471703255f46d7f6c87ab35c289836d63421419dc568"
+        "packages/frame-kit/src/cli/watch.ts": "5432e2ec1e2376a61471d47582233ee4cdd1c244e5a06638aa2fc2b63237e0fe"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "d525883f257ad6c344999924b1b9c2e82a270492",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Lint fixes with no change in behaviour (a needless ?. in the watcher's close, a test's assertion rewritten); nothing a skill describes.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "pnpm lint reports no errors; colorIndicator.test.ts passes; typecheck passes"
       ]
     },
     "source:packages/frame-kit/src/studio/boxSets.test.ts": {
@@ -3452,15 +3452,15 @@
       ]
     },
     "source:packages/frame-kit/src/studio/edit/ts.ts": {
-      "fingerprint": "5316e1decad528c341d4b48dcd1e5510011625762febc62900fcfae298d8c715",
+      "fingerprint": "8a94439470d2d6398571677d0493f7a004f2e8d3ca028af9812799a622be8218",
       "snapshot": {
-        "packages/frame-kit/src/studio/edit/ts.ts": "f8192bcffef9174f2fdb487a3b291042551b264951be3395f9301fe30f3f881d"
+        "packages/frame-kit/src/studio/edit/ts.ts": "b9fe3b9c0ef59c4f690a8d589efeaae3f3a7a934070c0593710da744f944c99e"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "d525883f257ad6c344999924b1b9c2e82a270492",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "The fork now writes . or ?. from the repository's types; the only shipped skill, psd-import, does not describe fork edits or how reads are written.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "grep for fork, optional chain and ?. in packages/frame-kit/skills finds nothing; fork.test.ts and reads.test.ts pass"
       ]
     },
     "source:packages/frame-kit/src/studio/index.ts": {
@@ -4352,15 +4352,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/migrations.ts": {
-      "fingerprint": "c2b6879a2979e0ebe363653ddb48c4e870eac2f3a64d0f6480202a73a33a8fbd",
+      "fingerprint": "724bb2fca6e85a986602e5bd9bfd7fed98c0d35daed268ddaad0bb72cfcb4adf",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/migrations.ts": "01c229c42017d2e5345e8b54ea03c572026cd9c1f52af382df844fafe56af7ce"
+        "apps/frame-studio/sidecar/scaffold/migrations.ts": "e3de6d5282a35a56e14f95a2e57d2095ebd6ac25320717dfdd8dc0f238a0bf9b"
       },
-      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "head": "d525883f257ad6c344999924b1b9c2e82a270492",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "reason": "Frame Studio's scaffold template and lint config moved from ESLint and Prettier to oxlint and oxfmt; frame-kit's shipped skill (psd-import) never mentions the linter, formatter or scaffold.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/migrations.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
+        "grep -i for eslint and prettier in packages/frame-kit/skills finds nothing; scaffold tests pass (18)"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/newFrame.test.ts": {
@@ -4376,15 +4376,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/newFrame.ts": {
-      "fingerprint": "6e284322886f9f533f79d7402cf54b6935d34e3e8b5306efa737941d21e5cba9",
+      "fingerprint": "e7ed23f04ee7b838c525d13a1f891354b9971c40b0fc26ceafd02b4f8c1eeb11",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/newFrame.ts": "3513122006ffcebacc1ce052ca2c6add548066d5b5f2b0fa9236f8e186b73582"
+        "apps/frame-studio/sidecar/scaffold/newFrame.ts": "1e8bcae2160234f221095dff23e12f064c35d93ca2b3d35f929d7fa0488cc156"
       },
-      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "head": "d525883f257ad6c344999924b1b9c2e82a270492",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "reason": "Frame Studio's scaffold template and lint config moved from ESLint and Prettier to oxlint and oxfmt; frame-kit's shipped skill (psd-import) never mentions the linter, formatter or scaffold.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/newFrame.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
+        "grep -i for eslint and prettier in packages/frame-kit/skills finds nothing; scaffold tests pass (18)"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/png.test.ts": {
@@ -4412,15 +4412,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/repo.test.ts": {
-      "fingerprint": "42306825df07586919431b8f8a8028cce26a3fc9f6d2f2c3237b86b29a577418",
+      "fingerprint": "f28af5aece1b888af99a34d699153e66d8ca1d6ae6430df9eaf115d0ccf92841",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/repo.test.ts": "928190885cae6a6090e278bf41c69b5048c8471bdd939134b562ebbb7661c447"
+        "apps/frame-studio/sidecar/scaffold/repo.test.ts": "c3cffe97036ec5612ebe32ad7d5f5f81cccefcefddb9416f2ca02ec9120f242c"
       },
-      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "head": "d525883f257ad6c344999924b1b9c2e82a270492",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "reason": "Frame Studio's scaffold template and lint config moved from ESLint and Prettier to oxlint and oxfmt; frame-kit's shipped skill (psd-import) never mentions the linter, formatter or scaffold.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/repo.test.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
+        "grep -i for eslint and prettier in packages/frame-kit/skills finds nothing; scaffold tests pass (18)"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/repo.ts": {
@@ -4436,27 +4436,27 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/template.ts": {
-      "fingerprint": "64246090dd78ef86785a34cfe7a05ef84ec60da8c9fde0ad759e1221b6720b69",
+      "fingerprint": "70b43f40889935710bf93cc50a2fd2c662c56292b72771c45e4daa33f2308fe4",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/template.ts": "944fbd777847797694ab6d4cb154ceab52613d63ed8415939c570605d2a77f8b"
+        "apps/frame-studio/sidecar/scaffold/template.ts": "ae877cc924718f3eaba7a1fa7daf91db0e5604a29b5108aeaff300a8207e11e2"
       },
-      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "head": "d525883f257ad6c344999924b1b9c2e82a270492",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "reason": "Frame Studio's scaffold template and lint config moved from ESLint and Prettier to oxlint and oxfmt; frame-kit's shipped skill (psd-import) never mentions the linter, formatter or scaffold.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/template.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
+        "grep -i for eslint and prettier in packages/frame-kit/skills finds nothing; scaffold tests pass (18)"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/template/.devcontainer/devcontainer.json.tmpl": {
-      "fingerprint": "4064cc33b3329bff30551c3a39fc3fe65f5ec5ec29f47711272334e05bdb47ec",
+      "fingerprint": "9a2618650b4dbba9fbabaa0d085c13e3c905c4b3892c4b3c11694533ad17d1ae",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/template/.devcontainer/devcontainer.json.tmpl": "3aa67cd9fa9035b5df573fb3a9398e36ee67da2ab7b9c89d5c51350826f6954a"
+        "apps/frame-studio/sidecar/scaffold/template/.devcontainer/devcontainer.json.tmpl": "275216dc1f266b132a0d30055bd1c1fc7842894bb440a97fa2428db85a65cc40"
       },
-      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "head": "d525883f257ad6c344999924b1b9c2e82a270492",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "reason": "Frame Studio's scaffold template and lint config moved from ESLint and Prettier to oxlint and oxfmt; frame-kit's shipped skill (psd-import) never mentions the linter, formatter or scaffold.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/template/.devcontainer/devcontainer.json.tmpl at 912ec4cf8af81371061e7d852da8f217164b52ef"
+        "grep -i for eslint and prettier in packages/frame-kit/skills finds nothing; scaffold tests pass (18)"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/template/.editorconfig.tmpl": {
@@ -4556,27 +4556,27 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/template/.prettierignore.tmpl": {
-      "fingerprint": "320cff3a3254211a2d14cfdd29158d2cd92ad68240d38b1374893effd0321860",
+      "fingerprint": "8ffd98bf87f15c50d7f8e2b87eb75ce6a539b7406175713135ae99c9c231b04a",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/template/.prettierignore.tmpl": "33d6de4ae0ac61763ca0f4313f174e536c3ad4fe79bba50cd5ee339fb708d497"
+        "apps/frame-studio/sidecar/scaffold/template/.prettierignore.tmpl": null
       },
-      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "head": "d525883f257ad6c344999924b1b9c2e82a270492",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "reason": "Frame Studio's scaffold template and lint config moved from ESLint and Prettier to oxlint and oxfmt; frame-kit's shipped skill (psd-import) never mentions the linter, formatter or scaffold.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/template/.prettierignore.tmpl at 912ec4cf8af81371061e7d852da8f217164b52ef"
+        "grep -i for eslint and prettier in packages/frame-kit/skills finds nothing; scaffold tests pass (18)"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/template/.vscode/extensions.json.tmpl": {
-      "fingerprint": "7a64fca6fba577da928b50ad3150821b1dc625baa6b2d5bcda86ff73105df555",
+      "fingerprint": "8273d2819bf8542e248d7717d41cef2ba6e096527331b9a1235a2576a3aefc67",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/template/.vscode/extensions.json.tmpl": "c971030b44200dac4ee24a92dd1b904712069c4484c2a151d74ab56912a7fb77"
+        "apps/frame-studio/sidecar/scaffold/template/.vscode/extensions.json.tmpl": "a73bd238f4222bec4d97657548acdec5fac0520f32ab509a7bbc99711b10cd65"
       },
-      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "head": "d525883f257ad6c344999924b1b9c2e82a270492",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "reason": "Frame Studio's scaffold template and lint config moved from ESLint and Prettier to oxlint and oxfmt; frame-kit's shipped skill (psd-import) never mentions the linter, formatter or scaffold.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/template/.vscode/extensions.json.tmpl at 912ec4cf8af81371061e7d852da8f217164b52ef"
+        "grep -i for eslint and prettier in packages/frame-kit/skills finds nothing; scaffold tests pass (18)"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/template/AGENTS.md.tmpl": {
@@ -4628,27 +4628,27 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/template/eslint.config.js.tmpl": {
-      "fingerprint": "a2bb0ae9d5d6bf5a75146821bd907172ed296a2c4048396af6d039bfac182adc",
+      "fingerprint": "9e1ffec95a63917c19aaa2d985d795b61d6d37d5a8a697faa6595443511b4498",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/template/eslint.config.js.tmpl": "fa3139b0f80609aa1d6fa53f4f50499598b013c1af02d77245af392040d669a4"
+        "apps/frame-studio/sidecar/scaffold/template/eslint.config.js.tmpl": null
       },
-      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "head": "d525883f257ad6c344999924b1b9c2e82a270492",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "reason": "Frame Studio's scaffold template and lint config moved from ESLint and Prettier to oxlint and oxfmt; frame-kit's shipped skill (psd-import) never mentions the linter, formatter or scaffold.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/template/eslint.config.js.tmpl at 912ec4cf8af81371061e7d852da8f217164b52ef"
+        "grep -i for eslint and prettier in packages/frame-kit/skills finds nothing; scaffold tests pass (18)"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/template/package.json.tmpl": {
-      "fingerprint": "7d0e36f2de512399c5417771af2ff42626f399c7f5ca296253797512bede6b5d",
+      "fingerprint": "336ef9b214ff9be9251b1e4a909d4576b12d00efd81642a9343dbb869d9c98d5",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/template/package.json.tmpl": "0c73a70dc3c41106e662cd829b8a256c2800a43d1157afbf1e16d4d84971540b"
+        "apps/frame-studio/sidecar/scaffold/template/package.json.tmpl": "a55e998e414769a5bc36a0f9176d8fb10bb8900c6412d952ff0363aedc17e861"
       },
-      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "head": "d525883f257ad6c344999924b1b9c2e82a270492",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "reason": "Frame Studio's scaffold template and lint config moved from ESLint and Prettier to oxlint and oxfmt; frame-kit's shipped skill (psd-import) never mentions the linter, formatter or scaffold.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/template/package.json.tmpl at 912ec4cf8af81371061e7d852da8f217164b52ef"
+        "grep -i for eslint and prettier in packages/frame-kit/skills finds nothing; scaffold tests pass (18)"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/template/pnpm-workspace.yaml.tmpl": {
@@ -5984,27 +5984,27 @@
       ]
     },
     "source:packages/frame-kit/src/studio/edit/fork.ts": {
-      "fingerprint": "6adec1c5e281500bcd4cfc235826b1e5097c0e41dda965561dccf1064e034cc3",
+      "fingerprint": "a62c4c1b5e3c7852fbe28675b1f72fc21e15bff27c81e5723129f74c46d47fef",
       "snapshot": {
-        "packages/frame-kit/src/studio/edit/fork.ts": "a147fbedde50628ade2e75746c4612ea42cb643dc254bd56d70c4836c9a0fe52"
+        "packages/frame-kit/src/studio/edit/fork.ts": "df620c7868a0955b432b9eacca5f10e9f25f5ca005d4a2bd2459a28a44d8e1c3"
       },
-      "head": "7a9f1c4a2da657143e622475485d7791fc57e3c6",
+      "head": "d525883f257ad6c344999924b1b9c2e82a270492",
       "outcome": "no-change",
-      "reason": "Frame Studio editor fixes: the window's content security policy now allows a frame's fonts, the collector preview is laid out line by line as Card Anvil lays it out, and frame-kit's studio can fork a shared value into one box set and ask before adding to a shared box. All are studio tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
+      "reason": "The fork now writes . or ?. from the repository's types; the only shipped skill, psd-import, does not describe fork edits or how reads are written.",
       "evidence": [
-        "Changed: packages/frame-kit/src/studio/edit/fork.ts at 7a9f1c4a2da657143e622475485d7791fc57e3c6"
+        "grep for fork, optional chain and ?. in packages/frame-kit/skills finds nothing; fork.test.ts and reads.test.ts pass"
       ]
     },
     "source:packages/frame-kit/src/studio/fork.test.ts": {
-      "fingerprint": "1bfdad7b1f2e3382937136cd1b0a176f87bb9f70b8373ca6a942eb8f9af289d5",
+      "fingerprint": "eca2910c2e60056df3a47ce612b3d57636d6a1bf4f9fe35aef34304c971acdc0",
       "snapshot": {
-        "packages/frame-kit/src/studio/fork.test.ts": "5d9af110f12dbc8b568579eb06484cb367558134d79068f76c4207cb2ac47db9"
+        "packages/frame-kit/src/studio/fork.test.ts": "53ca0816ac50ad339f5dca2e313ab2811af8e4584a9191bab058f40a63f0abdd"
       },
-      "head": "7a9f1c4a2da657143e622475485d7791fc57e3c6",
+      "head": "d525883f257ad6c344999924b1b9c2e82a270492",
       "outcome": "no-change",
-      "reason": "Frame Studio editor fixes: the window's content security policy now allows a frame's fonts, the collector preview is laid out line by line as Card Anvil lays it out, and frame-kit's studio can fork a shared value into one box set and ask before adding to a shared box. All are studio tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
+      "reason": "The fork now writes . or ?. from the repository's types; the only shipped skill, psd-import, does not describe fork edits or how reads are written.",
       "evidence": [
-        "Changed: packages/frame-kit/src/studio/fork.test.ts at 7a9f1c4a2da657143e622475485d7791fc57e3c6"
+        "grep for fork, optional chain and ?. in packages/frame-kit/skills finds nothing; fork.test.ts and reads.test.ts pass"
       ]
     },
     "source:apps/frame-studio/src/editor/text/faces.test.ts": {
@@ -6029,6 +6029,66 @@
       "reason": "Adds the optional italicFallback on a frame's font (contract 1.19), documented in the schema and the root README, and honoured by Frame Studio's canvas; the only shipped skill, psd-import, covers the fonts a PSD export needs installed in Photoshop, not the fonts a frame ships or how their italic is drawn.",
       "evidence": [
         "grep for font, italic and contract in packages/frame-kit/skills finds only Photoshop font installation and recipe fontSize; pnpm test passes (61 files, 631 tests); faces.test.ts passes"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/oxc.ts": {
+      "fingerprint": "dc0600f9bd7aebd831d90daa567513549a586cbb1759a7ee4106693793ea5345",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/oxc.ts": "4f97b84469ff8326ad3f627cb6b80034f9f9617b3c6faa9ddceeddd0e452026d"
+      },
+      "head": "d525883f257ad6c344999924b1b9c2e82a270492",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold template and lint config moved from ESLint and Prettier to oxlint and oxfmt; frame-kit's shipped skill (psd-import) never mentions the linter, formatter or scaffold.",
+      "evidence": [
+        "grep -i for eslint and prettier in packages/frame-kit/skills finds nothing; scaffold tests pass (18)"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/template/.oxfmtrc.json.tmpl": {
+      "fingerprint": "a5563555651b6651de9e39c479d89675dbee8757d408da9dec656b0a026447f9",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/template/.oxfmtrc.json.tmpl": "3c47724fc01de8fb64d7a5ea4664bc997cd17e66a09ba96915b1dd1a51fa98a0"
+      },
+      "head": "d525883f257ad6c344999924b1b9c2e82a270492",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold template and lint config moved from ESLint and Prettier to oxlint and oxfmt; frame-kit's shipped skill (psd-import) never mentions the linter, formatter or scaffold.",
+      "evidence": [
+        "grep -i for eslint and prettier in packages/frame-kit/skills finds nothing; scaffold tests pass (18)"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/template/.oxlintrc.json.tmpl": {
+      "fingerprint": "0aeb8e237b50cea2601b53d45f0cda51291a827cf103a44c555443adbb04752a",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/template/.oxlintrc.json.tmpl": "34c7776b017c47ecc80d95b46de67e4e5fadbdfae5684e6df492601f917c192d"
+      },
+      "head": "d525883f257ad6c344999924b1b9c2e82a270492",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold template and lint config moved from ESLint and Prettier to oxlint and oxfmt; frame-kit's shipped skill (psd-import) never mentions the linter, formatter or scaffold.",
+      "evidence": [
+        "grep -i for eslint and prettier in packages/frame-kit/skills finds nothing; scaffold tests pass (18)"
+      ]
+    },
+    "source:packages/frame-kit/src/studio/edit/reads.test.ts": {
+      "fingerprint": "726a9ce15d0a640c8b1498e69d8cacc65ef3f540a468c182314d1db80f7b525d",
+      "snapshot": {
+        "packages/frame-kit/src/studio/edit/reads.test.ts": "3ddc42d007836805c5dde0b6d8191fb587281cfe00e8d473633dc47f2e607bfa"
+      },
+      "head": "d525883f257ad6c344999924b1b9c2e82a270492",
+      "outcome": "no-change",
+      "reason": "The fork now writes . or ?. from the repository's types; the only shipped skill, psd-import, does not describe fork edits or how reads are written.",
+      "evidence": [
+        "grep for fork, optional chain and ?. in packages/frame-kit/skills finds nothing; fork.test.ts and reads.test.ts pass"
+      ]
+    },
+    "source:packages/frame-kit/src/studio/edit/reads.ts": {
+      "fingerprint": "5dbeabe470ff769b30aa44d08f1c31d9abf522da9a33cdeac15caff1012a7ce6",
+      "snapshot": {
+        "packages/frame-kit/src/studio/edit/reads.ts": "05e13c6e37208e007ef790e495d8b57d98180ebdcee7a7f975ae7d1a800bbb8a"
+      },
+      "head": "d525883f257ad6c344999924b1b9c2e82a270492",
+      "outcome": "no-change",
+      "reason": "The fork now writes . or ?. from the repository's types; the only shipped skill, psd-import, does not describe fork edits or how reads are written.",
+      "evidence": [
+        "grep for fork, optional chain and ?. in packages/frame-kit/skills finds nothing; fork.test.ts and reads.test.ts pass"
       ]
     }
   }
