@@ -2,6 +2,7 @@ import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect, mocked, screen, waitFor } from "storybook/test";
 
 import { api } from "#/api";
+import { getFrame, getFrames } from "#/editor/api/client";
 import { sidecar } from "#/sidecar";
 
 import { UpdatesDrawer } from "./UpdatesDrawer";
@@ -111,6 +112,77 @@ export const UpdatesEverything: Story = {
     );
     await expect(api.gitPush).toHaveBeenCalledWith(ROOT);
     await expect(api.openPull).toHaveBeenCalled();
+  },
+};
+
+/** A long review keeps its buttons in sight, at the drawer's foot. */
+export const LongReview: Story = {
+  beforeEach: () => {
+    const slugs = Array.from(
+      { length: 12 },
+      (_, index) => `frame-${String(index + 1)}`,
+    );
+    mocked(getFrames).mockResolvedValue(
+      slugs.map((slug) => ({
+        slug,
+        id: `ada/${slug}`,
+        name: slug,
+        stale: false,
+        layouts: ["normal", "saga"],
+        private: false,
+        errors: 0,
+        warnings: 0,
+      })),
+    );
+    mocked(getFrame).mockImplementation(async (slug) => ({
+      slug,
+      id: `ada/${slug}`,
+      name: slug,
+      revision: 1,
+      canvas: { width: 3264, height: 4440 },
+      frame: {},
+      slots: ["normal", "saga"].map((layout) => ({
+        key: "boxes",
+        kind: "boxes" as const,
+        required: true,
+        variant: null,
+        layout,
+        path: ["config", "layouts", layout, "boxes"],
+      })),
+      sourceFiles: [],
+      problems: [],
+      stale: false,
+    }));
+  },
+  play: async ({ userEvent }) => {
+    await userEvent.click(
+      await screen.findByRole("button", { name: /Updates/ }),
+    );
+    await userEvent.click(
+      await screen.findByRole("button", { name: "Update everything" }),
+    );
+    await userEvent.click(
+      await screen.findByRole("button", { name: "Start the update" }),
+    );
+    await waitFor(() =>
+      expect(screen.getByText(/Every frame passed its checks/)).toBeVisible(),
+    );
+    const keep = screen.getByRole("button", {
+      name: "Keep it: open a pull request",
+    });
+    // The drawer body scrolls in its scroll area's viewport.
+    const body = screen
+      .getByText(/Every frame passed its checks/)
+      .closest(".chakra-scroll-area__viewport");
+    await expect(body).not.toBeNull();
+    const view = body?.getBoundingClientRect();
+    // The review runs past the drawer, and the button is still inside what it shows.
+    await expect(body?.scrollHeight ?? 0).toBeGreaterThan(
+      body?.clientHeight ?? 0,
+    );
+    await expect(keep.getBoundingClientRect().bottom).toBeLessThanOrEqual(
+      view?.bottom ?? 0,
+    );
   },
 };
 
