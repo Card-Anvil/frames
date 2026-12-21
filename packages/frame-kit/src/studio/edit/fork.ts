@@ -5,6 +5,7 @@ import type { FramePath } from "../../manifest/walk.js";
 import { formatPath, getAtPath, setAtPath } from "../../manifest/walk.js";
 import { type Edit, renderLiteral } from "./applyEdits.js";
 import type { BoxSetRef } from "./impact.js";
+import { type ReadTypes, readTypes } from "./reads.js";
 import {
   type ResolveContext,
   type ResolvedContainer,
@@ -36,10 +37,14 @@ import {
  *   ...regular,
  *   boxes: {
  *     ...regular.boxes,
- *     title: { ...regular.boxes?.title, textAlign: "center" },
+ *     title: { ...regular.boxes.title, textAlign: "center" },
  *   },
  * },
  * ```
+ *
+ * Each read is written with `?.` only where its type can be `undefined`, as
+ * the frame's TypeScript settings say (`reads.ts`), so the result passes both
+ * `tsc` and a type-aware linter.
  *
  * "The same way" is the same object *and* the same rest of the path: the
  * `layouts` object is read by every layout, but writing its `token` entry
@@ -110,15 +115,21 @@ function boxSetOf(
   );
 }
 
+/** An expression to read from again: its text, and its node, for its type. */
+interface Origin {
+  readonly text: string;
+  readonly node: ts.Expression;
+}
+
 /**
  * An expression that is safe to write again where it stands: a name, or a
- * name's members read with fixed keys. Its text, or undefined.
+ * name's members read with fixed keys. Undefined when it isn't one.
  */
 function repeatable(
   api: ResolveContext["api"],
   node: ts.Expression,
   sourceFile: ts.SourceFile,
-): string | undefined {
+): Origin | undefined {
   let current: ts.Expression = node;
   while (
     api.isParenthesizedExpression(current) ||
@@ -131,7 +142,7 @@ function repeatable(
   const text = current.getText(sourceFile);
   for (let part: ts.Expression = current; ;) {
     if (api.isIdentifier(part)) {
-      return text;
+      return { text, node: current };
     }
     if (api.isPropertyAccessExpression(part)) {
       part = part.expression;
@@ -149,12 +160,26 @@ function repeatable(
   }
 }
 
-/** `base` read at `key`: the first read plain, later ones optional, so the types accept them. */
-function member(base: string, key: string, first: boolean): string {
-  const dot = first ? "." : "?.";
+/** `base` read at `key`, with `?.` when `base` may be missing. */
+function member(base: string, key: string, optional: boolean): string {
   return /^[A-Za-z_$][\w$]*$/.test(key)
-    ? `${base}${dot}${key}`
-    : `${base}${first ? "" : "?."}[${JSON.stringify(key)}]`;
+    ? `${base}${optional ? "?." : "."}${key}`
+    : `${base}${optional ? "?." : ""}[${JSON.stringify(key)}]`;
+}
+
+/**
+ * Whether each read from `origin` at `keys` needs `?.`. Where the types
+ * don't say, the first read is plain and later ones optional, which `tsc`
+ * always accepts.
+ */
+function readsFrom(
+  types: ReadTypes,
+  file: string,
+  origin: Origin,
+  keys: readonly string[],
+): (depth: number) => boolean {
+  const answers = types.optional(file, origin.node, keys);
+  return (depth) => answers[depth] ?? depth > 0;
 }
 
 /**
@@ -163,12 +188,13 @@ function member(base: string, key: string, first: boolean): string {
  * have is written without a spread, since there is nothing to keep.
  */
 function nested(
-  base: { readonly text: string; readonly first: boolean } | undefined,
+  base: { readonly text: string; readonly read: number } | undefined,
   rest: readonly string[],
   value: Edit["value"],
   indent: string,
   unit: string,
   exists: (depth: number) => boolean,
+  optional: (read: number) => boolean,
   depth = 0,
 ): string {
   const [key, ...deeper] = rest;
@@ -178,11 +204,14 @@ function nested(
   const inner = indent + unit;
   const child =
     base && exists(depth + 1)
-      ? { text: member(base.text, key, base.first), first: false }
+      ? {
+          text: member(base.text, key, optional(base.read)),
+          read: base.read + 1,
+        }
       : undefined;
   const entries = [
     ...(base ? [`...${base.text}`] : []),
-    `${renderKey(key)}: ${nested(child, deeper, value, inner, unit, exists, depth + 1)}`,
+    `${renderKey(key)}: ${nested(child, deeper, value, inner, unit, exists, optional, depth + 1)}`,
   ];
   return `{\n${entries.map((entry) => `${inner}${entry},`).join("\n")}\n${indent}}`;
 }
@@ -190,6 +219,7 @@ function nested(
 /** Writes one edit at the deepest object only its box set reaches, or says why it can't. */
 function forkOne(
   options: Omit<ForkOptions, "edits">,
+  types: ReadTypes,
   edit: Edit,
 ): { splices: Splice[]; file: string; at: FramePath } | ForkRejection {
   const { ctx, entryFile, exportName, frame, boxSets } = options;
@@ -236,7 +266,15 @@ function forkOne(
     if (shared) {
       continue;
     }
-    const written = writeAt(ctx, frame, target, i, container, edit.value);
+    const written = writeAt(
+      ctx,
+      types,
+      frame,
+      target,
+      i,
+      container,
+      edit.value,
+    );
     if ("splices" in written) {
       return { ...written, at: target.slice(0, i) };
     }
@@ -254,6 +292,7 @@ function forkOne(
 /** The splices writing `target` into `container`, the object at `target.slice(0, i)`. */
 function writeAt(
   ctx: ResolveContext,
+  types: ReadTypes,
   frame: unknown,
   target: FramePath,
   i: number,
@@ -329,12 +368,13 @@ function writeAt(
     }
     const indent = lineIndent(text, property.getStart(sourceFile));
     const replacement = nested(
-      exists(0) ? { text: base, first: true } : undefined,
+      exists(0) ? { text: base.text, read: 0 } : undefined,
       rest,
       value,
       indent,
       unit,
       exists,
+      readsFrom(types, container.file, base, rest),
     );
     const range = api.isShorthandPropertyAssignment(property)
       ? {
@@ -355,6 +395,7 @@ function writeAt(
     .slice(own ? own.index + 1 : 0)
     .filter((property) => api.isSpreadAssignment(property));
   let base: string | undefined;
+  let optional: (read: number) => boolean = (read) => read > 0;
   if (exists(0)) {
     if (spreads.length !== 1) {
       return {
@@ -375,7 +416,8 @@ function writeAt(
         detail: `${formatPath(target.slice(0, i + 1))} comes from a spread the studio won't copy; give this layout its own value in the source.`,
       };
     }
-    base = member(from, key, true);
+    optional = readsFrom(types, container.file, from, [key, ...rest]);
+    base = member(from.text, key, optional(0));
   }
   return {
     file: container.file,
@@ -384,12 +426,13 @@ function writeAt(
         container,
         (indent) =>
           `${renderKey(key)}: ${nested(
-            base === undefined ? undefined : { text: base, first: false },
+            base === undefined ? undefined : { text: base, read: 1 },
             rest,
             value,
             indent,
             unit,
             exists,
+            optional,
           )}`,
       ),
     ],
@@ -405,9 +448,10 @@ export async function forkEdits(options: ForkOptions): Promise<ForkResult> {
   const before = new Map<string, string>();
   const at: FramePath[] = [];
   let frame = structuredClone(options.frame);
+  const types = readTypes(ctx.api);
 
   for (const edit of edits) {
-    const result = forkOne({ ...options, frame }, edit);
+    const result = forkOne({ ...options, frame }, types, edit);
     if (!("splices" in result)) {
       await restoreFork(ctx, before);
       return { ok: false, ...result };
@@ -427,6 +471,7 @@ export async function forkEdits(options: ForkOptions): Promise<ForkResult> {
     }
     await writeFileAtomic(result.file, applySplices(text, result.splices));
     ctx.index.invalidate(result.file);
+    types.invalidate();
     at.push(result.at);
     frame = structuredClone(frame);
     setAtPath(frame, edit.path, edit.value);

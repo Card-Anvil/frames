@@ -67,6 +67,18 @@ export const transformBoxes = {
 };
 `;
 
+/** Strict, as a frames repository's is: a fork's reads are written for these types. */
+const TSCONFIG = JSON.stringify({
+  compilerOptions: {
+    strict: true,
+    noEmit: true,
+    target: "ESNext",
+    module: "ESNext",
+    moduleResolution: "bundler",
+  },
+  include: ["frames"],
+});
+
 // A 1×1 PNG.
 const PNG = Buffer.from(
   "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
@@ -90,6 +102,7 @@ beforeEach(async () => {
       2,
     )}\n`,
   );
+  await writeFile(path.join(root, "tsconfig.json"), TSCONFIG);
   await writeFile(path.join(dir, "index.ts"), INDEX);
   await writeFile(path.join(dir, "boxes.ts"), BOXES);
   await writeFile(path.join(dir, "preview.png"), PNG);
@@ -98,7 +111,11 @@ beforeEach(async () => {
     path.join(dir, "base", "index.ts"),
     `export { default as w } from "./w.png";\n`,
   );
+  await open();
+}, 60_000);
 
+/** Opens the studio on the fixture, and serves it. */
+async function open(): Promise<void> {
   const opened = await openStudio({ root, events: new EventStream() });
   studio = opened;
   server = createServer((req, res) => {
@@ -112,11 +129,15 @@ beforeEach(async () => {
   });
   await new Promise<void>((resolve) => server?.listen(0, "127.0.0.1", resolve));
   base = `http://127.0.0.1:${String((server.address() as AddressInfo).port)}`;
-}, 60_000);
+}
 
-afterEach(async () => {
+async function close(): Promise<void> {
   await new Promise((resolve) => server?.close(resolve));
   await studio?.close();
+}
+
+afterEach(async () => {
+  await close();
   await rm(root, { recursive: true, force: true });
 });
 
@@ -183,11 +204,36 @@ describe("forking a shared value", { timeout: 60_000 }, () => {
     const index = await readFile(path.join(dir, "index.ts"), "utf8");
     expect(index).toContain("token: {\n        ...regular,\n");
     expect(index).toContain("...regular.boxes,");
+    // Every read is there, so none is optional: a type-aware linter would refuse `?.`.
     expect(index).toContain(
-      '...regular.boxes?.title,\n            textAlign: "center",',
+      '...regular.boxes.title,\n            textAlign: "center",',
     );
     // The shared literal itself is untouched.
     expect(await readFile(path.join(dir, "boxes.ts"), "utf8")).toBe(BOXES);
+  });
+
+  it("reads with ?. where the types say a value may be missing", async () => {
+    await writeFile(
+      path.join(dir, "index.ts"),
+      INDEX.replace(
+        "const regular = {",
+        "const regular: {\n  boxes?: typeof boxes & { ptImage: typeof ptImage };\n  frameAssets: { base: typeof base };\n} = {",
+      ),
+    );
+    await close();
+    await open();
+    expect(
+      await post("/api/fork", {
+        frame: "fixture",
+        edits: [
+          { path: [...boxes("token"), "title", "textAlign"], value: "center" },
+        ],
+      }),
+    ).toMatchObject({ status: 200 });
+
+    const index = await readFile(path.join(dir, "index.ts"), "utf8");
+    expect(index).toContain("...regular.boxes,");
+    expect(index).toContain("...regular.boxes?.title,");
   });
 
   it("moves one layout's box and leaves the rest", async () => {

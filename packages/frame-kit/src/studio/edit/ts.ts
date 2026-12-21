@@ -12,9 +12,10 @@ let cached: TypeScriptApi | undefined;
  * under plain Node and in a browser, and nothing on those paths reaches here.
  *
  * The studio needs it because it edits a value by locating the exact text of
- * the literal that produced it, which means parsing the author's source. Only
- * the parser is used — no `Program`, no `CompilerHost`, no type checker — so
- * this stays on the oldest and most stable corner of the API.
+ * the literal that produced it, which means parsing the author's source. An
+ * edit uses only the parser, the oldest and most stable corner of the API. A
+ * fork also builds a `Program`, once per fork, to ask the type checker which
+ * of the reads it writes may be missing (`reads.ts`).
  */
 export async function loadTypeScript(): Promise<TypeScriptApi> {
   if (cached) {
