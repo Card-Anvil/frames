@@ -136,6 +136,11 @@ Rules for the app:
   to the template that an existing repository needs is a migration**: raise `SCAFFOLD_VERSION`
   and add a step to `MIGRATIONS` (`sidecar/scaffold/migrations.ts`); a repository records its
   version in `package.json`'s `frameStudio.scaffold`, and the window offers what it is missing.
+  A step rewrites `package.json`, and may write files of its own (`files`) and install the
+  dependencies again (`reinstall`), after which what it wrote is formatted. Template files are
+  stored as the repository's formatter, oxfmt, writes them, so a new repository passes
+  `format:ci`. Repositories lint with oxlint, type-aware, and format with oxfmt since scaffold 2
+  (`sidecar/scaffold/oxc.ts`).
 - **Publishing and cloning are Rust's** (`src-tauri/src/publish.rs`), since they need the token:
   GitHub's API is called with it, and Git is handed it in `GIT_CONFIG_*` variables, never on its
   command line. Git runs with the sidecar's `node` and `pnpm` shims first on the path

@@ -3,16 +3,23 @@
  * Studio writes today, in order. A repository records the version it is at in its package.json
  * (`frameStudio.scaffold`); one made from Card-Anvil/frame-template, before that, is at 0.
  *
- * Each migration changes files only. Reviewing and committing what it changed is the user's,
- * through the app's changes view.
+ * Each migration changes files, then installs the dependencies again when it changed them.
+ * Reviewing and committing what it changed is the user's, through the app's changes view.
  */
+import { spawn } from "node:child_process";
 import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 
 import type { ScaffoldStatus } from "../../src/sidecarProtocol.ts";
+import {
+  corepackScript,
+  installDependencies,
+  installEnv,
+} from "../dependencies.ts";
+import { oxcFiles, oxcManifest } from "./oxc.ts";
 
 /** The version a new repository is made at. */
-export const SCAFFOLD_VERSION = 1;
+export const SCAFFOLD_VERSION = 2;
 
 type Manifest = Record<string, unknown> & {
   scripts?: Record<string, string>;
@@ -25,6 +32,13 @@ interface Migration {
   /** What it changes, for the user to read before running it. */
   readonly summary: string;
   readonly apply: (manifest: Manifest) => Manifest;
+  /**
+   * The files it writes or takes out besides package.json, once that's written. Resolves to
+   * those it wrote, which are formatted once the dependencies are installed again.
+   */
+  readonly files?: (root: string) => Promise<readonly string[]>;
+  /** Whether it changes the dependencies, so they're installed again. */
+  readonly reinstall?: boolean;
 }
 
 const MIGRATIONS: readonly Migration[] = [
@@ -40,7 +54,59 @@ const MIGRATIONS: readonly Migration[] = [
       return { ...manifest, scripts };
     },
   },
+  {
+    to: 2,
+    summary:
+      "Lints with oxlint and formats with oxfmt, in place of ESLint and Prettier: the same rules and the same formatting, much faster. Replaces eslint.config.js and .prettierignore with .oxlintrc.json and .oxfmtrc.json; any rules of your own in eslint.config.js need adding to .oxlintrc.json by hand.",
+    apply: oxcManifest,
+    files: oxcFiles,
+    reinstall: true,
+  },
 ];
+
+/** What a migration runs besides writing files: the repository's own package manager. */
+export interface MigrationTools {
+  /** Installs `root`'s dependencies again. */
+  readonly install: (root: string) => Promise<void>;
+  /** Formats `files` with the repository's own formatter. */
+  readonly format: (root: string, files: readonly string[]) => Promise<void>;
+}
+
+const TOOLS: MigrationTools = {
+  install: (root) => installDependencies(root, () => undefined),
+  format: (root, files) =>
+    new Promise((resolve, reject) => {
+      const child = spawn(
+        process.execPath,
+        [
+          corepackScript(),
+          "pnpm",
+          "exec",
+          "oxfmt",
+          "--no-error-on-unmatched-pattern",
+          ...files,
+        ],
+        {
+          cwd: root,
+          env: installEnv(process.env),
+          stdio: "ignore",
+          windowsHide: true,
+        },
+      );
+      child.on("error", reject);
+      child.on("close", (code) => {
+        if (code === 0) {
+          resolve();
+        } else {
+          reject(
+            new Error(
+              `Formatting ${files.join(", ")} failed (exit code ${String(code)}).`,
+            ),
+          );
+        }
+      });
+    }),
+};
 
 async function readManifest(root: string): Promise<Manifest | null> {
   const text = await readFile(path.join(root, "package.json"), "utf8").catch(
@@ -93,23 +159,37 @@ export async function scaffoldStatus(root: string): Promise<ScaffoldStatus> {
 }
 
 /** Runs every pending migration on `root`, in order. */
-export async function migrateScaffold(root: string): Promise<ScaffoldStatus> {
+export async function migrateScaffold(
+  root: string,
+  tools: MigrationTools = TOOLS,
+): Promise<ScaffoldStatus> {
   let manifest = await readManifest(root);
   const status = statusOf(manifest);
   if (manifest === null || !status.managed || status.pending.length === 0) {
     return status;
   }
-  for (const migration of MIGRATIONS) {
-    if (migration.to > status.version) {
-      manifest = {
-        ...migration.apply(manifest),
-        frameStudio: { ...manifest.frameStudio, scaffold: migration.to },
-      };
-    }
+  const pending = MIGRATIONS.filter(
+    (migration) => migration.to > status.version,
+  );
+  for (const migration of pending) {
+    manifest = {
+      ...migration.apply(manifest),
+      frameStudio: { ...manifest.frameStudio, scaffold: migration.to },
+    };
   }
   await writeFile(
     path.join(root, "package.json"),
     `${JSON.stringify(manifest, null, 2)}\n`,
   );
+  const written = new Set<string>(["package.json"]);
+  for (const migration of pending) {
+    for (const file of (await migration.files?.(root)) ?? []) {
+      written.add(file);
+    }
+  }
+  if (pending.some((migration) => migration.reinstall === true)) {
+    await tools.install(root);
+    await tools.format(root, [...written]);
+  }
   return statusOf(manifest);
 }

@@ -1,0 +1,17 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "printWidth": 80,
+  "sortPackageJson": false,
+  "sortImports": {
+    "newlinesBetween": true,
+    "customGroups": [
+      { "groupName": "cardanvil", "elementNamePattern": ["@cardanvil/**"] }
+    ],
+    "groups": [
+      ["builtin", "external", "unknown"],
+      "cardanvil",
+      ["parent", "sibling", "index"]
+    ]
+  },
+  "ignorePatterns": ["*.png", "*.jpg", "*.jpeg", "dist", "pnpm-lock.yaml"]
+}
