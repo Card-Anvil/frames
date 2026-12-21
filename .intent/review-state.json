@@ -1506,27 +1506,27 @@
       ]
     },
     "source:apps/frame-studio/src/App.stories.tsx": {
-      "fingerprint": "a7974181ce6cdbe0c5e81edadfd67196d630912742867c026a6f074eeca04bdd",
+      "fingerprint": "e65683da16a446a3242c053aecab7717a1aa045d4653ff4b852f17462c4bc341",
       "snapshot": {
-        "apps/frame-studio/src/App.stories.tsx": "f6737a9811ee5951474bf46a901c3a9c87cb0211717b5f7f514af01dbbe0e94a"
+        "apps/frame-studio/src/App.stories.tsx": "10459e04b464b527b859c5afff877b555c809ac43f018ffabb5e478156a9c2dd"
       },
-      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
+      "head": "49785832bd86fdd9890bf7c30a741181902f5af5",
       "outcome": "no-change",
-      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
+      "reason": "Frame Studio's window layout changes nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/App.stories.tsx at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
+        "Changed: apps/frame-studio/src/App.stories.tsx at 49785832bd86fdd9890bf7c30a741181902f5af5"
       ]
     },
     "source:apps/frame-studio/src/App.tsx": {
-      "fingerprint": "e7b37574d36c02002c0154fd3d9ac409ced9d564cb7d3968bb15e0c74ac5b7f4",
+      "fingerprint": "5c5eabcd308abb17f2c3f6e10e61dd3183a1d17c6a94b9193a7c87034970834a",
       "snapshot": {
-        "apps/frame-studio/src/App.tsx": "a6546b12bf131cd54ca2c0556d484b7d1a07d4b6b891d99fed6ab2ebd93b6e7c"
+        "apps/frame-studio/src/App.tsx": "e9974792db8d2c313091dd7bbb956d4320ba34f798980fbd6ae6af0ff4aba68c"
       },
-      "head": "a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56",
+      "head": "49785832bd86fdd9890bf7c30a741181902f5af5",
       "outcome": "no-change",
-      "reason": "Frame Studio's branch picker and toolbar select names change nothing a frame author's skills tell them",
+      "reason": "Frame Studio's window layout changes nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/App.tsx at a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56"
+        "Changed: apps/frame-studio/src/App.tsx at 49785832bd86fdd9890bf7c30a741181902f5af5"
       ]
     },
     "source:apps/frame-studio/src/api.ts": {
@@ -2550,15 +2550,15 @@
       ]
     },
     "source:apps/frame-studio/src/editor/Editor.tsx": {
-      "fingerprint": "95a04d7287a448492a1f52430cca147d4188f498a134383b7007cca34d7df152",
+      "fingerprint": "29fa4043dab248b2e3b56f6919c2f0174a1e88c4826322099a4efde4c35a88d2",
       "snapshot": {
-        "apps/frame-studio/src/editor/Editor.tsx": "15214afe34ba0a903ae42dc5cb188b0bd9314a22734d10f3ffcb36f9b3b41388"
+        "apps/frame-studio/src/editor/Editor.tsx": "9561e13e12d6352b9503417d6e822ce2ee7ad09bf7184cb84e4e55d1243ab888"
       },
-      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
+      "head": "49785832bd86fdd9890bf7c30a741181902f5af5",
       "outcome": "no-change",
-      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
+      "reason": "Frame Studio's window layout changes nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/Editor.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
+        "Changed: apps/frame-studio/src/editor/Editor.tsx at 49785832bd86fdd9890bf7c30a741181902f5af5"
       ]
     },
     "source:apps/frame-studio/src/editor/api/client.ts": {
@@ -2598,15 +2598,15 @@
       ]
     },
     "source:apps/frame-studio/src/editor/components/CanvasPanel.tsx": {
-      "fingerprint": "56c354f091d9bfec8f8a18cbb43cc41749bad4124be0e5f4db7021e320693448",
+      "fingerprint": "4306a2da6f66dc46ecf9a6de62cca383edcd96a6a504f903732514ec1a70e8b6",
       "snapshot": {
-        "apps/frame-studio/src/editor/components/CanvasPanel.tsx": "58994abb9a4186ff2623246c4d5e167dafa1cce3ed685fa0ccff118b747954f5"
+        "apps/frame-studio/src/editor/components/CanvasPanel.tsx": "8b22a2f78fc38b188842fe8172b1005e4eddbac75147c19148f772707bcf68f5"
       },
-      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
+      "head": "49785832bd86fdd9890bf7c30a741181902f5af5",
       "outcome": "no-change",
-      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
+      "reason": "Frame Studio's window layout changes nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/components/CanvasPanel.tsx at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
+        "Changed: apps/frame-studio/src/editor/components/CanvasPanel.tsx at 49785832bd86fdd9890bf7c30a741181902f5af5"
       ]
     },
     "source:apps/frame-studio/src/editor/components/CardShapePanel.tsx": {
@@ -5754,63 +5754,63 @@
       ]
     },
     "source:apps/frame-studio/src/components/BarButton.tsx": {
-      "fingerprint": "9d47046132a79fff3600f59b3ce06821819e8ceec484acdb85f80766bcd03bbb",
+      "fingerprint": "fb4b4e6c463c1a6968164610017e44b7eedb31765fdd80792ac28b62efe27f65",
       "snapshot": {
-        "apps/frame-studio/src/components/BarButton.tsx": "39490622114a4f09070ee85c4ba3ae0d6e1cea9c9478c987a5f043cebc1dd844"
+        "apps/frame-studio/src/components/BarButton.tsx": "3136b1c17d96a590461e6a50cd61f2faff7b892dbca08df52da9790ddd3d1525"
       },
-      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
+      "head": "49785832bd86fdd9890bf7c30a741181902f5af5",
       "outcome": "no-change",
-      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
+      "reason": "Frame Studio's window layout changes nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/BarButton.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
+        "Changed: apps/frame-studio/src/components/BarButton.tsx at 49785832bd86fdd9890bf7c30a741181902f5af5"
       ]
     },
     "source:apps/frame-studio/src/components/RepoBar.stories.tsx": {
-      "fingerprint": "f540f2a897c0352236723a807d5990dd417a1bc351f45aade5b9b1562bab0fc5",
+      "fingerprint": "fbc2cf7edfb6bf138b8518f9ae3a21641fd4011a8e0d2aa99cad88e5e731a01c",
       "snapshot": {
-        "apps/frame-studio/src/components/RepoBar.stories.tsx": "faaee3dfab22c4f8b9257afcd4c054f654156fef603cb54e1327508b1478b716"
+        "apps/frame-studio/src/components/RepoBar.stories.tsx": "b0c2924b14e8df4efb187be7c8b3595204ab49829004118c13ceb7f06f263347"
       },
-      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
+      "head": "49785832bd86fdd9890bf7c30a741181902f5af5",
       "outcome": "no-change",
-      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
+      "reason": "Frame Studio's window layout changes nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/RepoBar.stories.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
+        "Changed: apps/frame-studio/src/components/RepoBar.stories.tsx at 49785832bd86fdd9890bf7c30a741181902f5af5"
       ]
     },
     "source:apps/frame-studio/src/components/RepoBar.tsx": {
-      "fingerprint": "7f9fac6c6f07fc8550d67ed30d945fc9c5db3531764b742f35427fd0e2a694ca",
+      "fingerprint": "02dfb9b6cb21f50a3e1c7a567ee4c73e243cd5348dc2e835abc93e381d3e5d6e",
       "snapshot": {
-        "apps/frame-studio/src/components/RepoBar.tsx": "774a0ccca7e42b4746e5f5cd7d63459aba5d75f13afd7387cfea20871750a517"
+        "apps/frame-studio/src/components/RepoBar.tsx": "54b111a2014e99210f6700145fe9123d264b05d3f9d788aa91330df3d8302c4c"
       },
-      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
+      "head": "49785832bd86fdd9890bf7c30a741181902f5af5",
       "outcome": "no-change",
-      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
+      "reason": "Frame Studio's window layout changes nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/RepoBar.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
+        "Changed: apps/frame-studio/src/components/RepoBar.tsx at 49785832bd86fdd9890bf7c30a741181902f5af5"
       ]
     },
     "source:apps/frame-studio/src/editor/components/SidePanel.stories.tsx": {
-      "fingerprint": "94e4119eb53daf8446b521369d42bb78d9315efb1df57166bd150827d9a9ec83",
+      "fingerprint": "bb82469a684ce09de527729d93306587f95739ba5525b4a1d3aa4cfccc4d42a5",
       "snapshot": {
-        "apps/frame-studio/src/editor/components/SidePanel.stories.tsx": "57033f0983baa44043b70662b3a6b7fe3ea8d8ca37b016a92dc707da33f05db0"
+        "apps/frame-studio/src/editor/components/SidePanel.stories.tsx": "b8f9259040991887595d684cae668112d33ad453968fe9eb5c9138d09fb20343"
       },
-      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
+      "head": "49785832bd86fdd9890bf7c30a741181902f5af5",
       "outcome": "no-change",
-      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
+      "reason": "Frame Studio's window layout changes nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/components/SidePanel.stories.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
+        "Changed: apps/frame-studio/src/editor/components/SidePanel.stories.tsx at 49785832bd86fdd9890bf7c30a741181902f5af5"
       ]
     },
     "source:apps/frame-studio/src/editor/components/SidePanel.tsx": {
-      "fingerprint": "7b2fc88d04a33d91a2275cc176d560bd43300d3fd2c1f246ce4793127134db93",
+      "fingerprint": "c8b33563438c2ebff48b082af82c704fd9e52072c368f609cd575108a4662821",
       "snapshot": {
-        "apps/frame-studio/src/editor/components/SidePanel.tsx": "1de1a83c989239befce39091fb459cb3c5647ba3d58783a928cb7548c3a34183"
+        "apps/frame-studio/src/editor/components/SidePanel.tsx": "485013863b6906a9d42d0c9cca2f65f6cacabf3dc8f70b85b0730b4ce78449e3"
       },
-      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
+      "head": "49785832bd86fdd9890bf7c30a741181902f5af5",
       "outcome": "no-change",
-      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
+      "reason": "Frame Studio's window layout changes nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/components/SidePanel.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
+        "Changed: apps/frame-studio/src/editor/components/SidePanel.tsx at 49785832bd86fdd9890bf7c30a741181902f5af5"
       ]
     },
     "source:apps/frame-studio/src/openLink.ts": {
@@ -5919,6 +5919,30 @@
       "reason": "Frame Studio's branch picker and toolbar select names change nothing a frame author's skills tell them",
       "evidence": [
         "Changed: crates/studio-core/src/branches.rs at a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56"
+      ]
+    },
+    "source:apps/frame-studio/src/editor/components/CanvasHost.stories.tsx": {
+      "fingerprint": "dd860e3194b91fdf87214bb6db93f7285d5d8a144401d45f5556ce48561f90e5",
+      "snapshot": {
+        "apps/frame-studio/src/editor/components/CanvasHost.stories.tsx": "87132b9ed864b2d1cc2f315a7bb362617ba4f5f3c9d5f6453d1b57f15935a2db"
+      },
+      "head": "49785832bd86fdd9890bf7c30a741181902f5af5",
+      "outcome": "no-change",
+      "reason": "Frame Studio's window layout changes nothing a frame author's skills tell them",
+      "evidence": [
+        "Changed: apps/frame-studio/src/editor/components/CanvasHost.stories.tsx at 49785832bd86fdd9890bf7c30a741181902f5af5"
+      ]
+    },
+    "source:apps/frame-studio/src/editor/components/CanvasHost.tsx": {
+      "fingerprint": "d2f0072c7117f695a56f17c15e266922987752f9a5782effd98028c90091cd1d",
+      "snapshot": {
+        "apps/frame-studio/src/editor/components/CanvasHost.tsx": "7e37a081df15c6857da123a7a5415215db9d4356f18976753e94e1f30939a5c3"
+      },
+      "head": "49785832bd86fdd9890bf7c30a741181902f5af5",
+      "outcome": "no-change",
+      "reason": "Frame Studio's window layout changes nothing a frame author's skills tell them",
+      "evidence": [
+        "Changed: apps/frame-studio/src/editor/components/CanvasHost.tsx at 49785832bd86fdd9890bf7c30a741181902f5af5"
       ]
     }
   }
