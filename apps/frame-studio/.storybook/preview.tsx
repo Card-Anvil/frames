@@ -146,7 +146,7 @@ const preview: Preview = {
     mocked(api.gitUnstage).mockResolvedValue(undefined);
     mocked(api.gitDiscard).mockResolvedValue(undefined);
     mocked(api.gitCommit).mockResolvedValue(undefined);
-    mocked(api.gitPull).mockResolvedValue(undefined);
+    mocked(api.gitPull).mockResolvedValue({ toPush: 0, alreadyOnGithub: 0 });
     mocked(api.gitPush).mockResolvedValue(undefined);
     mocked(api.releaseStatus).mockResolvedValue({
       owner: "ada",

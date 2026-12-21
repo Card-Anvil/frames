@@ -9,7 +9,9 @@ use std::sync::Arc;
 use frame_studio_core::branches::{
     BRANCH_FORMAT, BRANCH_REFS, Branch, SwitchedBranch, parse_branches, switch_error, touches_dependencies,
 };
-use frame_studio_core::changes::{FileChange, RepoChanges, parse_status, pull_blockers, pull_error, suggest_message};
+use frame_studio_core::changes::{
+    FileChange, Pulled, RepoChanges, parse_status, pull_blockers, pull_error, suggest_message,
+};
 use frame_studio_core::publish::{git_auth_env, noreply_email};
 use tauri::State;
 
@@ -227,8 +229,10 @@ fn rebasing(dir: &Path, bin_dir: &str) -> bool {
 /// (a rebase), so a branch with commits on both sides can still pull, then push, and never lands
 /// in a merge. Uncommitted changes are set aside and put back; when GitHub's commits change the
 /// same files, or the two sides' commits change the same lines, it changes nothing and says so.
+/// Says how many commits are left to push, and how many it dropped because GitHub already had
+/// their changes. It never pushes.
 #[tauri::command]
-pub async fn git_pull(dir: String, sidecar: State<'_, Arc<Sidecar>>) -> Result<(), String> {
+pub async fn git_pull(dir: String, sidecar: State<'_, Arc<Sidecar>>) -> Result<Pulled, String> {
     let bin_dir = bin_dir(&sidecar).await?;
     let env = auth_env().await?;
     // Putting commits after GitHub's makes them again, as whoever commits here.
@@ -280,14 +284,16 @@ pub async fn git_pull(dir: String, sidecar: State<'_, Arc<Sidecar>>) -> Result<(
             &["rebase", "--autostash", "--quiet", "@{upstream}"],
             &identity,
         )
-        .map(|_| ())
         .map_err(|error| {
             // Back to where it started, uncommitted changes and all.
             if rebasing(dir, &bin_dir) {
                 let _ = run_git(dir, &bin_dir, &["rebase", "--abort"], &[]);
             }
             pull_error(&error)
-        })
+        })?;
+        let left = run_git(dir, &bin_dir, &["rev-list", "--count", "@{upstream}..HEAD"], &[])?;
+        let to_push = String::from_utf8_lossy(&left.stdout).trim().parse().unwrap_or(0);
+        Ok(Pulled::from_counts(changes.ahead, to_push))
     })
     .await
 }
