@@ -212,6 +212,29 @@ pub fn suggest_message(files: &[FileChange]) -> String {
     message
 }
 
+/// What a pull did with this copy's commits. Putting them after GitHub's drops any whose changes
+/// GitHub already has, such as the same work pushed from another copy, so a branch that had
+/// commits to push can have none left without anything being pushed.
+#[derive(Debug, Clone, Copy, Default, PartialEq, Eq, Serialize, TS)]
+#[serde(rename_all = "camelCase")]
+#[ts(export)]
+pub struct Pulled {
+    /// Commits now after GitHub's, still to push.
+    pub to_push: u32,
+    /// Commits dropped because GitHub already had their changes.
+    pub already_on_github: u32,
+}
+
+impl Pulled {
+    /// From how many commits GitHub hadn't got before the pull, and after it.
+    pub fn from_counts(ahead_before: u32, ahead_after: u32) -> Self {
+        Self {
+            to_push: ahead_after,
+            already_on_github: ahead_before.saturating_sub(ahead_after),
+        }
+    }
+}
+
 /// The files a pull would trip over: uncommitted changes, new files included, to files GitHub's
 /// commits change too. `incoming` is `git diff --name-only -z HEAD...@{upstream}`: what GitHub's
 /// side changed since the two last matched. Every other change is set aside while this copy's
@@ -291,6 +314,31 @@ mod tests {
         );
         assert!(pull_error("error: cannot rebase: You have unmerged files.").contains("earlier pull"));
         assert_eq!(pull_error("fatal: unable to access"), "fatal: unable to access");
+    }
+
+    #[test]
+    fn counts_the_commits_a_pull_dropped() {
+        assert_eq!(
+            Pulled::from_counts(2, 0),
+            Pulled {
+                to_push: 0,
+                already_on_github: 2
+            }
+        );
+        assert_eq!(
+            Pulled::from_counts(3, 1),
+            Pulled {
+                to_push: 1,
+                already_on_github: 2
+            }
+        );
+        assert_eq!(
+            Pulled::from_counts(0, 0),
+            Pulled {
+                to_push: 0,
+                already_on_github: 0
+            }
+        );
     }
 
     fn change(path: &str, kind: ChangeKind) -> FileChange {

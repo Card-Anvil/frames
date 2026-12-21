@@ -17,6 +17,7 @@ import type { GitHubStatus } from "#/bindings/GitHubStatus";
 import type { GitStatus } from "#/bindings/GitStatus";
 import type { NewGitHubRepo } from "#/bindings/NewGitHubRepo";
 import type { PublishedRepo } from "#/bindings/PublishedRepo";
+import type { Pulled } from "#/bindings/Pulled";
 import type { PullRequest } from "#/bindings/PullRequest";
 import type { RepoAccess } from "#/bindings/RepoAccess";
 import type { ReleaseStatus } from "#/bindings/ReleaseStatus";
@@ -141,7 +142,8 @@ export const api = {
    * Brings in GitHub's commits, putting this copy's after them; refuses, changing nothing, when
    * both sides change the same lines or GitHub's commits change an uncommitted file.
    */
-  gitPull: (dir: string) => invoke<undefined>("git_pull", { dir }),
+  /** Never pushes: says what is left to push, and what GitHub already had. */
+  gitPull: (dir: string) => invoke<Pulled>("git_pull", { dir }),
   gitPush: (dir: string) => invoke<undefined>("git_push", { dir }),
   /** The repository's latest release, and its newest `release.yml` run (`src-tauri/src/release.rs`). */
   releaseStatus: (dir: string) =>

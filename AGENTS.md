@@ -192,7 +192,10 @@ Rules for the app:
   pushes. A pull rebases this copy's commits onto GitHub's, so a branch with commits on both sides
   can pull then push and a user never lands in a merge; it refuses, changing nothing, when an
   uncommitted change touches a file GitHub's commits change (`pull_blockers`) or the rebase
-  conflicts, which it aborts. Its commit message is drafted
+  conflicts, which it aborts. A pull never pushes, but the rebase drops commits whose changes
+  GitHub already has, so it reports what is left to push and what it dropped (`Pulled`), and
+  the toast says so. Otherwise a pull that leaves nothing to push looks as if it pushed. Its
+  commit message is drafted
   from the frames a commit touches. It discards what isn't staged, once the user confirms: a
   changed file goes back to what's staged, a new one is deleted (`git_discard`). It also switches and starts branches (`BranchPicker`): a
   switch opens the repository again (`sidecar.openRepo`), or reinstalls first when the branches'

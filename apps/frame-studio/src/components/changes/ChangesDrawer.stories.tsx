@@ -171,6 +171,42 @@ export const Behind: Story = {
   },
 };
 
+/**
+ * A pull that drops this copy's commits, because GitHub already had their changes, says so: it
+ * never pushed, though there's nothing left to push.
+ */
+export const PullDropsCommits: Story = {
+  beforeEach: () => {
+    mocked(api.gitChanges).mockResolvedValue({
+      branch: "main",
+      upstream: "origin/main",
+      ahead: 2,
+      behind: 2,
+      staged: [],
+      unstaged: [],
+      conflicted: [],
+    });
+    mocked(api.gitPull).mockResolvedValue({ toPush: 0, alreadyOnGithub: 2 });
+  },
+  play: async ({ userEvent }) => {
+    await userEvent.click(
+      await screen.findByRole("button", { name: "Changes" }),
+    );
+    await waitFor(() =>
+      expect(screen.getByRole("button", { name: "Pull" })).toBeEnabled(),
+    );
+    await userEvent.click(screen.getByRole("button", { name: "Pull" }));
+    await waitFor(() =>
+      expect(
+        screen.getByText(
+          "GitHub already had the changes in 2 commits of yours, so they were dropped: nothing is left to push.",
+        ),
+      ).toBeVisible(),
+    );
+    await expect(api.gitPush).not.toHaveBeenCalled();
+  },
+};
+
 /** A refused commit (here, the repository's pre-commit hook) says why, and keeps the message. */
 export const HookRefuses: Story = {
   beforeEach: () => {

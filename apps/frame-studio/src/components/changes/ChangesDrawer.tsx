@@ -27,6 +27,7 @@ import { BranchPicker } from "#/components/changes/BranchPicker";
 import { api } from "#/api";
 import type { ChangeKind } from "#/bindings/ChangeKind";
 import type { FileChange } from "#/bindings/FileChange";
+import type { Pulled } from "#/bindings/Pulled";
 import type { RepoChanges } from "#/bindings/RepoChanges";
 import {
   DialogActionTrigger,
@@ -62,6 +63,27 @@ const KIND: Record<
   deleted: { letter: "D", label: "deleted", palette: "red" },
   conflicted: { letter: "!", label: "in conflict", palette: "orange" },
 };
+
+const commits = (count: number) =>
+  count === 1 ? "1 commit" : `${String(count)} commits`;
+
+/**
+ * What a pull did with this copy's commits, for its toast. A pull never pushes, but commits whose
+ * changes GitHub already had are dropped, which can leave nothing to push: say so, or it looks
+ * as if the pull pushed them.
+ */
+function pulledText({ toPush, alreadyOnGithub }: Pulled) {
+  const left =
+    toPush === 0
+      ? "nothing is left to push"
+      : `${commits(toPush)} still to push`;
+  if (alreadyOnGithub > 0) {
+    return `GitHub already had the changes in ${commits(alreadyOnGithub)} of yours, so they were dropped: ${left}.`;
+  }
+  return toPush === 0
+    ? undefined
+    : `Your ${commits(toPush)} now come after GitHub's: push to send them.`;
+}
 
 /** The file a diff is shown for, and on which side. */
 interface Selected {
@@ -395,11 +417,12 @@ export function ChangesDrawer({ root }: ChangesDrawerProps) {
                   }
                   loading={busy === "pull"}
                   onClick={() =>
-                    void act(
-                      "pull",
-                      () => api.gitPull(root),
-                      "Pulled from GitHub",
-                    )
+                    void act("pull", async () => {
+                      const pulled = await api.gitPull(root);
+                      showSuccess("Pulled from GitHub", {
+                        description: pulledText(pulled),
+                      });
+                    })
                   }
                 >
                   <LuArrowDown /> Pull
@@ -430,8 +453,10 @@ export function ChangesDrawer({ root }: ChangesDrawerProps) {
                 status="warning"
                 title="GitHub has commits this copy doesn't"
               >
-                Pull them before you push: your commits are put after
-                GitHub&apos;s, then Push sends them.
+                Pull first. Pulling only brings GitHub&apos;s commits here and
+                puts yours after them; it never pushes. Then Push sends yours.
+                Any commit whose changes GitHub already has is dropped, so there
+                may be nothing left to push.
               </Alert>
             )}
             {changes && changes.conflicted.length > 0 && (
