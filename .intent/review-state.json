@@ -4134,15 +4134,15 @@
       ]
     },
     "source:apps/frame-studio/src/components/setup/GitHubStep.tsx": {
-      "fingerprint": "f9674dff9acedf0d2aca4eceb8815de06a019382fff957718c6e3762354afa75",
+      "fingerprint": "64c5c62ae83c25f1cfbbe30611dc225ef35f860a5ae72ce2f3805e07b6714886",
       "snapshot": {
-        "apps/frame-studio/src/components/setup/GitHubStep.tsx": "bcd26186607815eaf3c690f7c6ce801cde35f3037865686ebd886c237360cc33"
+        "apps/frame-studio/src/components/setup/GitHubStep.tsx": "f648144ebee87aa925115a96572954983d23037f0d4a38f300469f8ec9406883"
       },
-      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
+      "head": "955656d5154d8c6c5d76bfa9c24765de4d73a9ee",
       "outcome": "no-change",
-      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
+      "reason": "Frame Studio's GitHub card listing reachable repositories changes nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/setup/GitHubStep.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
+        "Changed: apps/frame-studio/src/components/setup/GitHubStep.tsx at 955656d5154d8c6c5d76bfa9c24765de4d73a9ee"
       ]
     },
     "source:apps/frame-studio/src/components/setup/GitStep.stories.tsx": {
@@ -5823,6 +5823,42 @@
       "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
       "evidence": [
         "Changed: apps/frame-studio/src/openLink.ts at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
+      ]
+    },
+    "source:apps/frame-studio/src/components/setup/GitHubRepos.stories.tsx": {
+      "fingerprint": "f619595ef726b7a451ec0b5cbee99aa0f3ffb8b5f71b1ac0fdf619571564cb93",
+      "snapshot": {
+        "apps/frame-studio/src/components/setup/GitHubRepos.stories.tsx": "2811764e84b93f3503fd3d7ab9e757007db48c213da2ba410f298aa2322fa264"
+      },
+      "head": "955656d5154d8c6c5d76bfa9c24765de4d73a9ee",
+      "outcome": "no-change",
+      "reason": "Frame Studio's GitHub card listing reachable repositories changes nothing a frame author's skills tell them",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/setup/GitHubRepos.stories.tsx at 955656d5154d8c6c5d76bfa9c24765de4d73a9ee"
+      ]
+    },
+    "source:apps/frame-studio/src/components/setup/GitHubRepos.tsx": {
+      "fingerprint": "4dd9e2db5655979be34259276e0f75b3eb2d4c6c2e53765fea868563d199a0b6",
+      "snapshot": {
+        "apps/frame-studio/src/components/setup/GitHubRepos.tsx": "2ff88d6b30169c1496811b88f508e543654497b95d1ee686d8dfe4b0806a5886"
+      },
+      "head": "955656d5154d8c6c5d76bfa9c24765de4d73a9ee",
+      "outcome": "no-change",
+      "reason": "Frame Studio's GitHub card listing reachable repositories changes nothing a frame author's skills tell them",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/setup/GitHubRepos.tsx at 955656d5154d8c6c5d76bfa9c24765de4d73a9ee"
+      ]
+    },
+    "source:apps/frame-studio/src/hooks/useOnFocus.ts": {
+      "fingerprint": "f9ec83825d2dab2a3f93a06b5c927d7a9f23309fc1c38d70186cd8d0e1175e48",
+      "snapshot": {
+        "apps/frame-studio/src/hooks/useOnFocus.ts": "b5af4a0fc616bdade34a6b9dbdde2ebb1b7e998542de4467da4b81d6eb2c6cdc"
+      },
+      "head": "955656d5154d8c6c5d76bfa9c24765de4d73a9ee",
+      "outcome": "no-change",
+      "reason": "Frame Studio's GitHub card listing reachable repositories changes nothing a frame author's skills tell them",
+      "evidence": [
+        "Changed: apps/frame-studio/src/hooks/useOnFocus.ts at 955656d5154d8c6c5d76bfa9c24765de4d73a9ee"
       ]
     }
   }
