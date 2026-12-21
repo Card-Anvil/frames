@@ -111,8 +111,8 @@ describe("layOutColorIndicator", () => {
 
   it("gives five colors a fifth each, white on top", () => {
     const placed = layOutColorIndicator(["W", "U", "B", "R", "G"], box);
-    const white = placed?.wedges[0];
-    expect(white && white.start + white.sweep / 2).toBe(270);
+    const middles = placed?.wedges.map(({ start, sweep }) => start + sweep / 2);
+    expect(middles?.[0]).toBe(270);
     expect(placed?.wedges.every(({ sweep }) => sweep === 72)).toBe(true);
   });
 

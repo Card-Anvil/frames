@@ -203,7 +203,10 @@
         "typescript/prefer-nullish-coalescing": "error",
         "typescript/prefer-regexp-exec": "error",
         "typescript/prefer-string-starts-ends-with": "error",
-        "curly": ["error", "all"]
+        "curly": ["error", "all"],
+        "no-useless-assignment": "error",
+        "typescript/no-unnecessary-condition": "error",
+        "typescript/prefer-optional-chain": "error"
       },
       "plugins": ["typescript"],
       "env": {
@@ -392,7 +395,10 @@
         "typescript/prefer-nullish-coalescing": "error",
         "typescript/prefer-regexp-exec": "error",
         "typescript/prefer-string-starts-ends-with": "error",
-        "curly": ["error", "all"]
+        "curly": ["error", "all"],
+        "no-useless-assignment": "error",
+        "typescript/no-unnecessary-condition": "error",
+        "typescript/prefer-optional-chain": "error"
       },
       "plugins": ["typescript"],
       "env": {
