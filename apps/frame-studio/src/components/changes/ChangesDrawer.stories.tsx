@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import { expect, mocked, screen, waitFor } from "storybook/test";
+import { expect, mocked, screen, waitFor, within } from "storybook/test";
 
 import { api } from "#/api";
 
@@ -101,6 +101,44 @@ export const Includes: Story = {
     );
     await expect(api.gitUnstage).toHaveBeenCalledWith(ROOT, [
       "frames/m15/index.ts",
+    ]);
+  },
+};
+
+/** Changes not in the commit can be thrown away, one file or all, once the user says so. */
+export const Discards: Story = {
+  play: async ({ userEvent }) => {
+    await userEvent.click(
+      await screen.findByRole("button", { name: /Changes/ }),
+    );
+    await userEvent.click(
+      await screen.findByRole("button", {
+        name: "Discard the changes to frames/m15/base/w.png",
+      }),
+    );
+    const one = await screen.findByRole("alertdialog");
+    await waitFor(() =>
+      expect(
+        within(one).getByText("Discard the changes to w.png?"),
+      ).toBeVisible(),
+    );
+    await userEvent.click(within(one).getByRole("button", { name: "Cancel" }));
+    await expect(api.gitDiscard).not.toHaveBeenCalled();
+
+    await waitFor(() =>
+      expect(screen.queryByRole("alertdialog")).not.toBeInTheDocument(),
+    );
+    await userEvent.click(screen.getByRole("button", { name: "Discard all" }));
+    const all = await screen.findByRole("alertdialog");
+    await waitFor(() =>
+      expect(
+        within(all).getByText("1 of them are new, so they're deleted."),
+      ).toBeVisible(),
+    );
+    await userEvent.click(within(all).getByRole("button", { name: "Discard" }));
+    await expect(api.gitDiscard).toHaveBeenCalledWith(ROOT, [
+      "frames/m15/base/w.png",
+      "frames/showcase/frame.meta.json",
     ]);
   },
 };

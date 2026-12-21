@@ -89,6 +89,7 @@ pub fn run() {
             changes::git_diff,
             changes::git_stage,
             changes::git_unstage,
+            changes::git_discard,
             changes::git_commit,
             changes::git_pull,
             changes::git_push,

@@ -19,6 +19,7 @@ import {
   LuMinus,
   LuPlus,
   LuRefreshCw,
+  LuUndo2,
 } from "react-icons/lu";
 
 import { BarButton } from "#/components/BarButton";
@@ -27,6 +28,16 @@ import { api } from "#/api";
 import type { ChangeKind } from "#/bindings/ChangeKind";
 import type { FileChange } from "#/bindings/FileChange";
 import type { RepoChanges } from "#/bindings/RepoChanges";
+import {
+  DialogActionTrigger,
+  DialogBody,
+  DialogCloseTrigger,
+  DialogContent,
+  DialogFooter,
+  DialogHeader,
+  DialogRoot,
+  DialogTitle,
+} from "#/components/ui/dialog";
 import {
   DrawerBody,
   DrawerCloseTrigger,
@@ -66,6 +77,7 @@ function FileRow({
   busy,
   onSelect,
   onMove,
+  onDiscard,
 }: {
   readonly file: FileChange;
   readonly staged: boolean;
@@ -73,6 +85,8 @@ function FileRow({
   readonly busy: boolean;
   readonly onSelect: () => void;
   readonly onMove: () => void;
+  /** Throws the file's changes away; offered only for changes not in the commit. */
+  readonly onDiscard?: () => void;
 }) {
   const kind = KIND[file.kind];
   const name = file.path.split("/").pop() ?? file.path;
@@ -112,6 +126,18 @@ function FileRow({
           {folder}
         </Text>
       </Button>
+      {onDiscard && (
+        <IconButton
+          size="2xs"
+          variant="ghost"
+          aria-label={`Discard the changes to ${file.path}`}
+          title="Discard the changes"
+          disabled={busy}
+          onClick={onDiscard}
+        >
+          <LuUndo2 />
+        </IconButton>
+      )}
       {file.kind !== "conflicted" && (
         <IconButton
           size="2xs"
@@ -149,8 +175,18 @@ export function ChangesDrawer({ root }: ChangesDrawerProps) {
   const [message, setMessage] = useState("");
   const [edited, setEdited] = useState(false);
   const [busy, setBusy] = useState<
-    "stage" | "commit" | "pull" | "push" | "load"
+    "stage" | "discard" | "commit" | "pull" | "push" | "load"
   >();
+  /**
+   * The files whose changes are about to be thrown away, once the user says so. Kept while the
+   * dialog closes, so it doesn't change as it fades.
+   */
+  const [discarding, setDiscarding] = useState<readonly FileChange[]>([]);
+  const [confirming, setConfirming] = useState(false);
+  const confirmDiscard = (files: readonly FileChange[]) => {
+    setDiscarding(files);
+    setConfirming(true);
+  };
 
   const load = async (fetch: boolean) => {
     setBusy("load");
@@ -194,7 +230,7 @@ export function ChangesDrawer({ root }: ChangesDrawerProps) {
   }, [root]);
 
   const act = async (
-    kind: "stage" | "commit" | "pull" | "push",
+    kind: "stage" | "discard" | "commit" | "pull" | "push",
     work: () => Promise<unknown>,
     done?: string,
   ) => {
@@ -213,6 +249,7 @@ export function ChangesDrawer({ root }: ChangesDrawerProps) {
       showError(
         {
           stage: "Couldn't change what's included",
+          discard: "Couldn't discard the changes",
           commit: "Couldn't commit",
           pull: "Couldn't pull",
           push: "Couldn't push",
@@ -229,6 +266,26 @@ export function ChangesDrawer({ root }: ChangesDrawerProps) {
     (changes?.staged.length ?? 0) +
     (changes?.unstaged.length ?? 0) +
     (changes?.conflicted.length ?? 0);
+
+  const discard = (files: readonly FileChange[]) => {
+    setConfirming(false);
+    if (
+      selected &&
+      !selected.staged &&
+      files.some((file) => file.path === selected.path)
+    ) {
+      setSelected(undefined);
+    }
+    void act(
+      "discard",
+      () =>
+        api.gitDiscard(
+          root,
+          files.map((file) => file.path),
+        ),
+      files.length === 1 ? "Changes discarded" : "All changes discarded",
+    );
+  };
 
   const list = (files: readonly FileChange[], staged: boolean) =>
     files.map((file) => (
@@ -252,8 +309,19 @@ export function ChangesDrawer({ root }: ChangesDrawerProps) {
               : api.gitStage(root, [file.path]),
           )
         }
+        onDiscard={
+          staged || file.kind === "conflicted"
+            ? undefined
+            : () => {
+                confirmDiscard([file]);
+              }
+        }
       />
     ));
+
+  const discardingNew = discarding.filter(
+    (file) => file.kind === "untracked",
+  ).length;
 
   return (
     <DrawerRoot
@@ -408,6 +476,19 @@ export function ChangesDrawer({ root }: ChangesDrawerProps) {
                   <Button
                     size="2xs"
                     variant="ghost"
+                    colorPalette="red"
+                    disabled={
+                      busy !== undefined || changes.unstaged.length === 0
+                    }
+                    onClick={() => {
+                      confirmDiscard(changes.unstaged);
+                    }}
+                  >
+                    Discard all
+                  </Button>
+                  <Button
+                    size="2xs"
+                    variant="ghost"
                     disabled={
                       busy !== undefined || changes.unstaged.length === 0
                     }
@@ -487,6 +568,61 @@ export function ChangesDrawer({ root }: ChangesDrawerProps) {
         </DrawerFooter>
         <DrawerCloseTrigger />
       </DrawerContent>
+      <DialogRoot
+        role="alertdialog"
+        open={confirming}
+        onOpenChange={(event) => {
+          if (!event.open) {
+            setConfirming(false);
+          }
+        }}
+      >
+        <DialogContent>
+          <DialogHeader>
+            <DialogTitle>
+              {discarding.length === 1
+                ? `Discard the changes to ${discarding[0]?.path.split("/").pop() ?? ""}?`
+                : `Discard the changes to ${String(discarding.length)} files?`}
+            </DialogTitle>
+          </DialogHeader>
+          <DialogBody>
+            <Stack gap="2">
+              <Text>
+                {discarding.length === 1
+                  ? discarding[0]?.path
+                  : "Everything not included in the next commit goes back to how it was."}
+              </Text>
+              {discardingNew > 0 && (
+                <Text>
+                  {discardingNew === discarding.length
+                    ? discardingNew === 1
+                      ? "It's a new file, so it's deleted."
+                      : "They're new files, so they're deleted."
+                    : `${String(discardingNew)} of them are new, so they're deleted.`}
+                </Text>
+              )}
+              <Text color="fg.muted">
+                What&apos;s already in the next commit stays. This can&apos;t be
+                undone.
+              </Text>
+            </Stack>
+          </DialogBody>
+          <DialogFooter>
+            <DialogActionTrigger asChild>
+              <Button variant="outline">Cancel</Button>
+            </DialogActionTrigger>
+            <Button
+              colorPalette="red"
+              onClick={() => {
+                discard(discarding);
+              }}
+            >
+              <LuUndo2 /> Discard
+            </Button>
+          </DialogFooter>
+          <DialogCloseTrigger />
+        </DialogContent>
+      </DialogRoot>
     </DrawerRoot>
   );
 }

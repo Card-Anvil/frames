@@ -128,6 +128,12 @@ export const api = {
     invoke<undefined>("git_stage", { dir, paths }),
   gitUnstage: (dir: string, paths: readonly string[]) =>
     invoke<undefined>("git_unstage", { dir, paths }),
+  /**
+   * Throws away the changes to `paths` not in the next commit: changed files go back to what's
+   * staged, or the last commit, and new files are deleted.
+   */
+  gitDiscard: (dir: string, paths: readonly string[]) =>
+    invoke<undefined>("git_discard", { dir, paths }),
   /** Commits what is staged; the repository's pre-commit hook runs, and its refusal is the error. */
   gitCommit: (dir: string, message: string) =>
     invoke<undefined>("git_commit", { dir, message }),
