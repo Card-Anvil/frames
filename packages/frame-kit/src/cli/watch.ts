@@ -103,7 +103,7 @@ export async function startWatch(
 
   return {
     close: async () => {
-      watcher?.close();
+      watcher.close();
       await frameServer.close();
     },
   };
