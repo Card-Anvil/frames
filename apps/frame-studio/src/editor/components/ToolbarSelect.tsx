@@ -4,6 +4,7 @@ import { useMemo } from "react";
 import {
   SelectContent,
   SelectItem,
+  SelectLabel,
   SelectRoot,
   SelectTrigger,
   SelectValueText,
@@ -59,7 +60,9 @@ export function ToolbarSelect(props: ToolbarSelectProps): React.JSX.Element {
         }
       }}
     >
-      <SelectTrigger aria-label={label}>
+      {/* Its name for screen readers: a label on the trigger names only its wrapper. */}
+      <SelectLabel srOnly>{label}</SelectLabel>
+      <SelectTrigger>
         <SelectValueText placeholder={placeholder ?? label} />
       </SelectTrigger>
       <SelectContent>
