@@ -22,6 +22,7 @@ import {
 } from "react-icons/lu";
 
 import { BarButton } from "#/components/BarButton";
+import { BranchPicker } from "#/components/changes/BranchPicker";
 import { api } from "#/api";
 import type { ChangeKind } from "#/bindings/ChangeKind";
 import type { FileChange } from "#/bindings/FileChange";
@@ -293,12 +294,17 @@ export function ChangesDrawer({ root }: ChangesDrawerProps) {
               </Alert>
             )}
             {changes && (
-              <HStack gap="2" wrap="wrap">
-                <Text fontSize="sm">
-                  On <b>{changes.branch ?? "no branch"}</b>
+              <HStack gap="2" wrap="wrap" align="start">
+                <BranchPicker
+                  root={root}
+                  current={changes.branch}
+                  disabled={busy !== undefined}
+                  onChanged={() => void load(false)}
+                />
+                <Text fontSize="sm" lineHeight="2rem">
                   {changes.upstream === null
-                    ? ", not on GitHub yet"
-                    : `, ${String(changes.ahead)} to push and ${String(changes.behind)} to pull`}
+                    ? "Not on GitHub yet"
+                    : `${String(changes.ahead)} to push and ${String(changes.behind)} to pull`}
                 </Text>
                 <Box flex="1" />
                 <IconButton

@@ -5,6 +5,9 @@
 use std::path::Path;
 use std::sync::Arc;
 
+use frame_studio_core::branches::{
+    BRANCH_FORMAT, BRANCH_REFS, Branch, SwitchedBranch, parse_branches, switch_error, touches_dependencies,
+};
 use frame_studio_core::changes::{FileChange, RepoChanges, parse_status, suggest_message};
 use frame_studio_core::publish::{git_auth_env, noreply_email};
 use tauri::State;
@@ -219,6 +222,86 @@ pub async fn git_push(dir: String, sidecar: State<'_, Arc<Sidecar>>) -> Result<(
                 error
             }
         })
+    })
+    .await
+}
+
+/// The repository's branches, and GitHub's it hasn't got, as of the last fetch: the Changes
+/// drawer fetches when it opens.
+#[tauri::command]
+pub async fn git_branches(dir: String, sidecar: State<'_, Arc<Sidecar>>) -> Result<Vec<Branch>, String> {
+    let bin_dir = bin_dir(&sidecar).await?;
+    blocking(move || {
+        let mut args = vec!["for-each-ref", BRANCH_FORMAT];
+        args.extend(BRANCH_REFS);
+        let output = run_git(Path::new(&dir), &bin_dir, &args, &[])?;
+        Ok(parse_branches(&String::from_utf8_lossy(&output.stdout)))
+    })
+    .await
+}
+
+/// The commit the repository is on; none before its first.
+fn head(dir: &Path, bin_dir: &str) -> Option<String> {
+    run_git(dir, bin_dir, &["rev-parse", "--verify", "--quiet", "HEAD"], &[])
+        .ok()
+        .map(|output| String::from_utf8_lossy(&output.stdout).trim().to_owned())
+}
+
+/// Switches to `name`: one of this copy's branches, or one only on GitHub, which is then made
+/// here following GitHub's. Uncommitted changes come along when Git can carry them; when they'd
+/// be lost, it refuses and says so. Says whether the dependencies differ, so the window installs
+/// them before the repository's frame-kit runs again.
+#[tauri::command]
+pub async fn git_switch_branch(
+    dir: String,
+    name: String,
+    sidecar: State<'_, Arc<Sidecar>>,
+) -> Result<SwitchedBranch, String> {
+    let bin_dir = bin_dir(&sidecar).await?;
+    blocking(move || {
+        let dir = Path::new(&dir);
+        let before = head(dir, &bin_dir)
+            .ok_or_else(|| "Commit something first: there's nothing to switch from yet.".to_owned())?;
+        // A branch can't start with a dash, so one that does could only be read as an option.
+        if name.starts_with('-') {
+            return Err(switch_error(&name, "invalid reference"));
+        }
+        // Git's guess makes a branch only on GitHub here, following it.
+        run_git(dir, &bin_dir, &["switch", "--guess", &name], &[]).map_err(|error| switch_error(&name, &error))?;
+        let after = head(dir, &bin_dir).unwrap_or_default();
+        let changed = run_git(dir, &bin_dir, &["diff", "--name-only", &before, &after], &[])?;
+        Ok(SwitchedBranch {
+            name,
+            dependencies_changed: touches_dependencies(&String::from_utf8_lossy(&changed.stdout)),
+        })
+    })
+    .await
+}
+
+/// Starts a branch `name` from where the repository is and switches to it, uncommitted changes
+/// and all. The first push puts it on GitHub.
+#[tauri::command]
+pub async fn git_create_branch(dir: String, name: String, sidecar: State<'_, Arc<Sidecar>>) -> Result<(), String> {
+    let name = name.trim().to_owned();
+    let bin_dir = bin_dir(&sidecar).await?;
+    blocking(move || {
+        let dir = Path::new(&dir);
+        if name.is_empty() || run_git(dir, &bin_dir, &["check-ref-format", "--branch", &name], &[]).is_err() {
+            return Err(format!(
+                "\"{name}\" can't be a branch's name: use letters, numbers, dashes and slashes, with no spaces."
+            ));
+        }
+        let taken = run_git(
+            dir,
+            &bin_dir,
+            &["rev-parse", "--verify", "--quiet", &format!("refs/heads/{name}")],
+            &[],
+        )
+        .is_ok();
+        if taken {
+            return Err(format!("There's already a branch called {name}: switch to it instead."));
+        }
+        run_git(dir, &bin_dir, &["switch", "--create", &name], &[]).map(|_| ())
     })
     .await
 }

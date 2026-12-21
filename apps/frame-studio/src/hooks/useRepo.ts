@@ -15,6 +15,11 @@ export interface UseRepo {
   readonly create: (request: NewRepoRequest) => Promise<void>;
   readonly close: () => Promise<void>;
   readonly retryInstall: () => Promise<void>;
+  /**
+   * Goes up each time the sidecar opens, reopens or closes a repository, as after switching
+   * branches: what reads the repository's studio starts again from the one now open.
+   */
+  readonly generation: number;
 }
 
 /**
@@ -24,6 +29,7 @@ export interface UseRepo {
 export function useRepo(): UseRepo {
   const [state, setState] = useState<RepoState>();
   const [opening, setOpening] = useState<string>();
+  const [generation, setGeneration] = useState(0);
   const remember = useRecentRepos((store) => store.remember);
 
   useEffect(() => {
@@ -48,6 +54,7 @@ export function useRepo(): UseRepo {
           current ? { ...current, install: event.status } : current,
         );
       } else if (event.type === "repo") {
+        setGeneration((current) => current + 1);
         // Opened once its dependencies installed, or opened or closed elsewhere: ask again.
         sidecar.repo().then(
           (next) => {
@@ -100,5 +107,5 @@ export function useRepo(): UseRepo {
     }
   };
 
-  return { state, opening, open, create, close, retryInstall };
+  return { state, opening, open, create, close, retryInstall, generation };
 }

@@ -164,6 +164,14 @@ const preview: Preview = {
     });
     mocked(api.release).mockResolvedValue(undefined);
     mocked(api.dependabotPulls).mockResolvedValue([]);
+    mocked(api.gitBranches).mockResolvedValue([
+      { name: "main", current: true, local: true, onGithub: true },
+    ]);
+    mocked(api.gitSwitchBranch).mockImplementation(async (_dir, name) => ({
+      name,
+      dependenciesChanged: false,
+    }));
+    mocked(api.gitCreateBranch).mockResolvedValue(undefined);
     mocked(api.gitStartBranch).mockResolvedValue("main");
     mocked(api.gitAbandonBranch).mockResolvedValue(undefined);
     mocked(api.openPull).mockResolvedValue(
