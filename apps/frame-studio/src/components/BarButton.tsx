@@ -10,7 +10,7 @@ import type { ReactNode, Ref } from "react";
 export interface BarButtonProps extends Omit<ButtonProps, "children"> {
   /** What the button shows when there's no room for its label. */
   readonly icon: ReactNode;
-  /** What it does: shown from `lg` up, and its name for screen readers at any width. */
+  /** What it does: shown from `xl` up, and its name for screen readers at any width. */
   readonly label: string;
   /** Shown after the label, as a count, at any width. */
   readonly badge?: ReactNode;
@@ -18,7 +18,7 @@ export interface BarButtonProps extends Omit<ButtonProps, "children"> {
 }
 
 /**
- * A button of the repository bar. From `lg` up there's room for every label; below, the button is
+ * A button of the repository bar. From `xl` up there's room for every label; below, the button is
  * its icon, with the label kept as its name and shown in a tooltip. Drawer and dialog triggers
  * wrap it with `asChild`, so it takes their props and ref.
  */
@@ -29,7 +29,7 @@ export function BarButton({
   ref,
   ...rest
 }: BarButtonProps) {
-  const iconOnly = useBreakpointValue({ base: true, lg: false }) ?? false;
+  const iconOnly = useBreakpointValue({ base: true, xl: false }) ?? false;
   return (
     <Tooltip content={label} disabled={!iconOnly} openDelay={400}>
       <Button
@@ -37,11 +37,11 @@ export function BarButton({
         size="sm"
         variant="ghost"
         flexShrink="0"
-        px={{ lgDown: "2" }}
+        px={{ xlDown: "2" }}
         {...rest}
       >
         {icon}
-        <Box as="span" srOnly={{ lgDown: true }}>
+        <Box as="span" srOnly={{ xlDown: true }}>
           {label}
         </Box>
         {badge}

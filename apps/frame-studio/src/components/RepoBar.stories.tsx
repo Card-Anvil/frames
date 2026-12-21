@@ -49,6 +49,17 @@ type Story = StoryObj<typeof meta>;
 
 /** Wide enough: every button says what it does. */
 export const Wide: Story = {
+  parameters: {
+    viewport: {
+      options: {
+        desktop: {
+          name: "Desktop",
+          styles: { width: "1400px", height: "900px" },
+        },
+      },
+    },
+  },
+  globals: { viewport: { value: "desktop" } },
   play: async ({ canvas, userEvent }) => {
     const label = canvas.getByText("Close repository");
     await expect(label.getBoundingClientRect().width).toBeGreaterThan(40);

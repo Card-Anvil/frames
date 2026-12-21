@@ -64,3 +64,25 @@ export const Docked: Story = {
     await expect(canvas.queryByRole("button", { name: /Close/ })).toBeNull();
   },
 };
+
+/**
+ * Docked, with something absolutely positioned far down it, as a select's hidden parts are in a
+ * long settings panel: it scrolls within the panel, not the page.
+ */
+export const DockedHoldsWhatsPositioned: Story = {
+  args: {
+    docked: true,
+    open: false,
+    children: (
+      <Box h="10rem" data-testid="content">
+        <Box position="absolute" top="2000px" w="1px" h="1px" />
+      </Box>
+    ),
+  },
+  play: async ({ canvas }) => {
+    const panel = canvas.getByTestId("content").parentElement;
+    await expect(panel?.scrollHeight).toBeGreaterThanOrEqual(2000);
+    const page = document.scrollingElement ?? document.documentElement;
+    await expect(page.scrollHeight).toBeLessThanOrEqual(window.innerHeight);
+  },
+};

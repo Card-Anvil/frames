@@ -2,6 +2,7 @@ import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect, mocked, screen, waitFor } from "storybook/test";
 
 import { api } from "#/api";
+import { Editor } from "#/editor/Editor";
 import { drawWith, kitLayout } from "#/editor/kit";
 import { sidecar } from "#/sidecar";
 import type { RepoState, SidecarEvent } from "#/sidecarProtocol";
@@ -268,5 +269,38 @@ export const WhenTheRepositorysFrameKitWontLoad: Story = {
       canvas.queryByText(/Loading the repository's frame-kit/),
     ).toBeNull();
     await expect(screen.getByText(/Vite couldn't build it/)).toBeVisible();
+  },
+};
+
+/**
+ * An editor whose scroll area holds something absolutely positioned far past the window, as a
+ * select's hidden parts are once scrolled away: the app stays the window's size, nothing scrolls
+ * the page, and the header stays where it is.
+ */
+export const KeepsTheHeaderWhateverTheEditor: Story = {
+  globals: { viewport: { value: "mobile1" } },
+  beforeEach: () => {
+    mocked(sidecar.repo).mockResolvedValue(OPEN);
+    mocked(Editor).mockImplementation(() => (
+      <div data-testid="editor" style={{ height: "100%", overflow: "auto" }}>
+        <div
+          style={{
+            position: "absolute",
+            left: 2000,
+            top: 3000,
+            width: 1,
+            height: 1,
+          }}
+        />
+      </div>
+    ));
+  },
+  play: async ({ canvas }) => {
+    await canvas.findByTestId("editor");
+    const page = document.scrollingElement ?? document.documentElement;
+    await expect(page.scrollHeight).toBeLessThanOrEqual(window.innerHeight);
+    await expect(page.scrollWidth).toBeLessThanOrEqual(window.innerWidth);
+    const header = canvas.getByRole("banner");
+    await expect(header.getBoundingClientRect().top).toBe(0);
   },
 };
