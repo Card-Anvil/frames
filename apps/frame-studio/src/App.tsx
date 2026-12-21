@@ -54,9 +54,10 @@ export function App() {
             }
             end={
               <>
+                {/* Only Git's: there from the start, and through a switch of branches. */}
+                <ChangesDrawer key={`changes-${root}`} root={root} />
                 {repo.state.preview != null && (
                   <>
-                    <ChangesDrawer key={`changes-${root}`} root={root} />
                     <PublishButton key={root} root={root} />
                     <ReleaseDialog key={`release-${root}`} root={root} />
                     <UpdatesDrawer
@@ -101,8 +102,13 @@ export function App() {
               <Text>Loading the repository&apos;s frame-kit…</Text>
             </Center>
           ) : (
-            // Keyed by folder: another repository starts the editor afresh.
-            <Flex key={root} direction="column" h="full">
+            // Keyed by folder and opening: another repository, or this one opened again on
+            // another branch, starts the editor afresh.
+            <Flex
+              key={`${root}#${String(repo.generation)}`}
+              direction="column"
+              h="full"
+            >
               {repo.state.preview !== null && <ScaffoldNotice />}
               <RepoAccessNotice root={root} />
               <Box flex="1" minH="0">

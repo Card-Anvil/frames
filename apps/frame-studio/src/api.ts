@@ -9,6 +9,7 @@ import { open } from "@tauri-apps/plugin-dialog";
 import { openUrl } from "@tauri-apps/plugin-opener";
 
 import type { AccessibleRepo } from "#/bindings/AccessibleRepo";
+import type { Branch } from "#/bindings/Branch";
 import type { Bump } from "#/bindings/Bump";
 import type { FileChange } from "#/bindings/FileChange";
 import type { GitHubAccount } from "#/bindings/GitHubAccount";
@@ -22,6 +23,7 @@ import type { ReleaseStatus } from "#/bindings/ReleaseStatus";
 import type { RepoChanges } from "#/bindings/RepoChanges";
 import type { SidecarInfo } from "#/bindings/SidecarInfo";
 import type { SignInCode } from "#/bindings/SignInCode";
+import type { SwitchedBranch } from "#/bindings/SwitchedBranch";
 
 /** Files dragged over the window, or dropped on it. */
 export interface FileDrop {
@@ -140,6 +142,17 @@ export const api = {
   /** The gallery's "List my frames" form, filled in for the repository. */
   galleryListingUrl: (dir: string) =>
     invoke<string>("gallery_listing_url", { dir }),
+  /** The repository's branches, and GitHub's it hasn't got, as of the last fetch. */
+  gitBranches: (dir: string) => invoke<Branch[]>("git_branches", { dir }),
+  /**
+   * Switches to `name`, made here when only GitHub has it. Uncommitted changes come along, or it
+   * refuses when they'd be lost. Says whether the dependencies must be installed again.
+   */
+  gitSwitchBranch: (dir: string, name: string) =>
+    invoke<SwitchedBranch>("git_switch_branch", { dir, name }),
+  /** Starts a branch `name` from where the repository is, changes and all, and switches to it. */
+  gitCreateBranch: (dir: string, name: string) =>
+    invoke<undefined>("git_create_branch", { dir, name }),
   /**
    * Starts branch `name` and switches to it; resolves to the branch it was on. Refuses with
    * changes not yet committed.
