@@ -5672,15 +5672,15 @@
       ]
     },
     "source:.github/workflows/release-kit-and-studio.yml": {
-      "fingerprint": "135e1ec23e81ee66661c2ca96c88e49cd8fa1eabbf245ac5ec0d167124bfaf8f",
+      "fingerprint": "3dd99c7f8296963ef2f8d3dd1ee6dadaf713cabb5cfc0beb9f4a84c53940004d",
       "snapshot": {
-        ".github/workflows/release-kit-and-studio.yml": "a18310d3c4d78e4d28a64900fc26f3c545e0fe8a7411cabc2f7931a00a0aaefc"
+        ".github/workflows/release-kit-and-studio.yml": "c621dc663483445324997db455177ea34b86275a123bd6d6e70f2656524b9809"
       },
-      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
-      "outcome": "no-change",
-      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
+      "head": "a9d1c3ffa53a19c8bad6f1ec012be007e08d4fee",
+      "outcome": "out-of-scope",
+      "reason": "A CI-only fix to how the Release workflow builds its pull request title; it ships nothing in @cardanvil/frame-kit, and the only shipped skill, psd-import, covers building frames from PSD layers, not releasing frame-kit.",
       "evidence": [
-        "Changed: .github/workflows/release-kit-and-studio.yml at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
+        "Changed: .github/workflows/release-kit-and-studio.yml at a9d1c3ffa53a19c8bad6f1ec012be007e08d4fee"
       ]
     },
     "source:apps/frame-studio/sidecar/kit.test.ts": {
