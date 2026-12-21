@@ -56,7 +56,7 @@ if (builtWith === null) {
  * minor that has everything it uses. Raise `minor` when the app starts using something frame-kit
  * added; the major follows the build.
  */
-export const APP_API = { major: builtWith.major, minor: 0 } as const;
+export const APP_API = { major: builtWith.major, minor: 1 } as const;
 
 /** What a repository has installed. */
 export interface InstalledKit {

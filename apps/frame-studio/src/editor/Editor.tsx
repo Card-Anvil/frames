@@ -11,24 +11,29 @@ import {
 } from "@chakra-ui/react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { LuListTree, LuSlidersHorizontal } from "react-icons/lu";
+import { showError } from "@cardanvil/studio-ui/notify";
 
 import type {
   CardShape,
   OverrideState,
   TemplateSettingValues,
 } from "@cardanvil/frame-kit/layout";
+import type { InsertValue } from "@cardanvil/frame-kit/studio";
 
 import {
   getFrame,
   getFrames,
   getInfo,
   postEdits,
+  postFork,
+  postInsert,
   subscribe,
 } from "./api/client.js";
 import type {
   Bounds,
   Edit,
   FramePayload,
+  FrameSlot,
   FrameSummary,
   Impact,
   StudioInfo,
@@ -44,6 +49,7 @@ import { SharedEditDialog } from "./components/SharedEditDialog.js";
 import { SidePanel } from "./components/SidePanel.js";
 import { ToolbarSelect } from "./components/ToolbarSelect.js";
 import { FrameDrawer } from "./frame/FrameDrawer.js";
+import { applyChange } from "./frame/writes.js";
 import { useOpenFrame } from "#/stores/openFrame";
 import { DEFAULT_SHAPE, describeSelection } from "./lib/cardShape.js";
 import { composite } from "./lib/composite.js";
@@ -80,6 +86,14 @@ const NO_SETTINGS: TemplateSettingValues = {};
 /** Stands in for `null` — the base `config.layouts` — in the variant picker. */
 const BASE_VARIANT = "__base__";
 
+/** A box set as the shared-value dialog names it: `token · boxes`. */
+const boxSetName = (slot: FrameSlot | undefined): string =>
+  slot
+    ? [slot.variant, slot.layout, slot.key]
+        .filter((part) => part !== null)
+        .join(" · ")
+    : "this box set";
+
 /**
  * The studio: one frame on the canvas, its boxes, masks, knobs and settings around it. Every
  * change is written to the frame's source by the sidecar, and comes back as a reload.
@@ -105,8 +119,19 @@ export function Editor(): React.JSX.Element {
     {},
   );
   const { sampleText, setField, applyPreset } = useSampleText();
+  /**
+   * A write waiting on the shared-value question: an edit, with its undo, or a
+   * field being added (`insert`), which has none. `edits` is what a fork
+   * writes, so an added field whose value is an object can't be forked.
+   */
   const [pendingShared, setPendingShared] = useState<
-    { edits: Edit[]; shared: Impact[] } | undefined
+    | {
+        edits: Edit[];
+        inverse: Edit[];
+        shared: Impact[];
+        insert?: { path: string[]; value: InsertValue };
+      }
+    | undefined
   >();
   const undoRef = useRef<{ edits: Edit[]; inverse: Edit[] }[]>([]);
   const redoRef = useRef<{ edits: Edit[]; inverse: Edit[] }[]>([]);
@@ -330,25 +355,35 @@ export function Editor(): React.JSX.Element {
     ],
   );
 
-  /** Sends a batch, recording how to undo it. `shared` is confirmed first. */
+  /**
+   * Sends a batch, recording how to undo it. `shared` is confirmed first;
+   * `fork` gives the box set its own values instead of changing the shared ones.
+   */
   const send = useCallback(
     async (
       edits: Edit[],
       inverse: Edit[],
-      options: { confirmShared?: boolean; track?: boolean } = {},
+      options: {
+        confirmShared?: boolean;
+        track?: boolean;
+        fork?: boolean;
+      } = {},
     ) => {
       if (!slug) {
         return;
       }
       setStatus("saving…");
-      const result = await postEdits(
-        slug,
-        edits,
-        options.confirmShared === true ? { confirmShared: true } : {},
-      );
+      const result =
+        options.fork === true
+          ? await postFork(slug, edits)
+          : await postEdits(
+              slug,
+              edits,
+              options.confirmShared === true ? { confirmShared: true } : {},
+            );
 
       if (result.shared) {
-        setPendingShared({ edits, shared: result.shared });
+        setPendingShared({ edits, inverse, shared: result.shared });
         setStatus("shared — confirm");
         return;
       }
@@ -705,6 +740,8 @@ export function Editor(): React.JSX.Element {
         {pendingShared && (
           <SharedEditDialog
             shared={pendingShared.shared}
+            owner={boxSetName(boxSlot)}
+            action={pendingShared.insert ? "add" : "change"}
             onCancel={() => {
               setPendingShared(undefined);
               // The refusal left the overlay showing a value no file has, so
@@ -717,10 +754,28 @@ export function Editor(): React.JSX.Element {
               }
             }}
             onConfirm={() => {
-              const { edits } = pendingShared;
+              const { edits, inverse, insert } = pendingShared;
               setPendingShared(undefined);
-              void send(edits, [], { confirmShared: true });
+              if (insert && slug) {
+                setStatus("saving…");
+                void applyChange(slug, { op: "insert", ...insert }).then(
+                  (ok) => {
+                    setStatus(ok ? "saved" : "refused");
+                  },
+                );
+                return;
+              }
+              void send(edits, inverse, { confirmShared: true });
             }}
+            onFork={
+              pendingShared.edits.length > 0
+                ? () => {
+                    const { edits, inverse } = pendingShared;
+                    setPendingShared(undefined);
+                    void send(edits, inverse, { fork: true });
+                  }
+                : undefined
+            }
           />
         )}
 
@@ -843,6 +898,35 @@ export function Editor(): React.JSX.Element {
                 if (selected) {
                   commit(selected, { [field]: value });
                 }
+              }}
+              onAdd={async (field, value) => {
+                if (!slug || !selected) {
+                  return false;
+                }
+                const insert = {
+                  path: [...boxSlot.path, selected, field],
+                  value,
+                };
+                const result = await postInsert(slug, insert);
+                if (result.shared) {
+                  setPendingShared({
+                    // Only a plain value can be forked; an object is added or not.
+                    edits:
+                      typeof value === "object" ? [] : [{ ...insert, value }],
+                    inverse: [],
+                    shared: result.shared,
+                    insert,
+                  });
+                  setStatus("shared — confirm");
+                  return true;
+                }
+                if (!result.ok) {
+                  showError(
+                    `Couldn't add ${field}`,
+                    result.rejected?.[0]?.detail ?? "The studio refused it.",
+                  );
+                }
+                return result.ok;
               }}
               frame={payload?.frame}
               fontFamilies={fontFamilies}

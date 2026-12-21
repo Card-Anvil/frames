@@ -17,6 +17,7 @@ import { LuPlus, LuTrash2 } from "react-icons/lu";
 import { useEffect, useState } from "react";
 
 import type { TextBoxOverride } from "@cardanvil/frame-kit";
+import type { InsertValue } from "@cardanvil/frame-kit/studio";
 import type { OverrideState } from "@cardanvil/frame-kit/layout";
 
 import { getSchema, getSource } from "../api/client.js";
@@ -41,6 +42,12 @@ export interface InspectorProps {
   state: OverrideState;
   editable: boolean;
   onChange: (field: string, value: number | string | boolean) => void;
+  /**
+   * Adds a field the box doesn't write, resolving to whether it was taken up:
+   * written, or waiting on the shared-value question. Without it, a field is
+   * added straight to the source.
+   */
+  onAdd?: (field: string, value: InsertValue) => Promise<boolean>;
   /** The frame as loaded, for the fields its schema lets a box add. */
   frame?: unknown;
   /** The families a box can name: the frame's own fonts, then the studio's. */
@@ -76,6 +83,7 @@ function AddBoxField({
   root,
   boxSchema,
   editable,
+  onAdd,
 }: {
   slug: string;
   path: readonly string[];
@@ -83,6 +91,7 @@ function AddBoxField({
   root: JsonSchema;
   boxSchema: JsonSchema;
   editable: boolean;
+  onAdd: InspectorProps["onAdd"];
 }) {
   const [picked, setPicked] = useState("");
   const [busy, setBusy] = useState(false);
@@ -117,11 +126,15 @@ function AddBoxField({
             return;
           }
           setBusy(true);
-          void applyChange(slug, {
-            op: "insert",
-            path: [...path, picked],
-            value: start,
-          }).then((ok) => {
+          void (
+            onAdd
+              ? onAdd(picked, start)
+              : applyChange(slug, {
+                  op: "insert",
+                  path: [...path, picked],
+                  value: start,
+                })
+          ).then((ok) => {
             setBusy(false);
             if (ok) {
               setPicked("");
@@ -295,6 +308,7 @@ export function Inspector(props: InspectorProps): React.JSX.Element {
     state,
     editable,
     onChange,
+    onAdd,
     frame,
     fontFamilies = [],
   } = props;
@@ -462,6 +476,7 @@ export function Inspector(props: InspectorProps): React.JSX.Element {
           root={schema}
           boxSchema={boxSchema}
           editable={editable}
+          onAdd={onAdd}
         />
       )}
 
