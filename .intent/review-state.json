@@ -1484,15 +1484,15 @@
       ]
     },
     "source:apps/frame-studio/src-tauri/tauri.conf.json": {
-      "fingerprint": "e65e2c7d7bb7655ed7d1c65646a8e7d588c0028ed6715458ef41b800b2c710ba",
+      "fingerprint": "85a9f8716b6a1bee0510a2c01e3fa5c7b7956847dfa06f917780bde292ffbd65",
       "snapshot": {
-        "apps/frame-studio/src-tauri/tauri.conf.json": "f8017226961b78fce6b23ce31c55e598722967cdf0ff439bcf28d16a572958a4"
+        "apps/frame-studio/src-tauri/tauri.conf.json": "5b9091f350b36f25d7720a99a209356c3df9a6feb954cd8c5e1ff6fda995c957"
       },
-      "head": "262894cf868f5a099c8a1fe107c393679e572e58",
+      "head": "2690099fe022a2e17fbc02fa2da6577f0d699174",
       "outcome": "no-change",
-      "reason": "Release 0.14.0: library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
+      "reason": "Release Frame Studio 0.3.0: tauri.conf.json's version raised. No skill describes Frame Studio's version.",
       "evidence": [
-        "Changed: apps/frame-studio/src-tauri/tauri.conf.json at 262894cf868f5a099c8a1fe107c393679e572e58"
+        "Changed: apps/frame-studio/src-tauri/tauri.conf.json at 2690099fe022a2e17fbc02fa2da6577f0d699174"
       ]
     },
     "source:apps/frame-studio/src-tauri/tauri.release.conf.json": {
