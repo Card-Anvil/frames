@@ -1136,15 +1136,15 @@
       ]
     },
     "source:apps/frame-studio/.storybook/preview.tsx": {
-      "fingerprint": "c61391ba2d882bcb05b0bfb2f1d13bb13f45f5ce9a085f3cab819d732b4f992c",
+      "fingerprint": "f8b2bd186ef49706208dc3d53ec399e4deac2bba0658cbd6f55f62869c2de614",
       "snapshot": {
-        "apps/frame-studio/.storybook/preview.tsx": "8becd87767078cbd412d31bb3b081f3028838227606adb6578e882916ec3fa87"
+        "apps/frame-studio/.storybook/preview.tsx": "21c2956e2d230d3ec16c36cd3ce51ea3521999b3a75dbfb513023a63e900d3fc"
       },
-      "head": "a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56",
+      "head": "34e83aa99640f1de5b2b8cfba8d8065d7e201036",
       "outcome": "no-change",
-      "reason": "Frame Studio's branch picker and toolbar select names change nothing a frame author's skills tell them",
+      "reason": "Frame Studio app fixes: the Changes drawer can discard what is not staged (git_discard), Update everything names its branch for what it updates and numbers it past names already taken, and its keep and undo buttons stick to the drawer's foot. tauri.conf.json is the Frame Studio 0.1.1 version bump. All are app tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/.storybook/preview.tsx at a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56"
+        "Changed: apps/frame-studio/.storybook/preview.tsx at 34e83aa99640f1de5b2b8cfba8d8065d7e201036"
       ]
     },
     "source:apps/frame-studio/.storybook/storybook.lock": {
@@ -1460,15 +1460,15 @@
       ]
     },
     "source:apps/frame-studio/src-tauri/src/lib.rs": {
-      "fingerprint": "dea7b05548037735a1b3b231f1c70e1149a76434e6ceda08950e21b61909b70e",
+      "fingerprint": "20a44ad486ef5a58e95759e215147a33894d42c48efe3a65bf32f25ada116cec",
       "snapshot": {
-        "apps/frame-studio/src-tauri/src/lib.rs": "4f9e6c87bc3bf82d80a7c2d49c3b98d2d7291511128f2523f01645703ae3fa2f"
+        "apps/frame-studio/src-tauri/src/lib.rs": "12c7e3d179ee4cb3863b1405e6de4a436a743fddec24cf7aee8ea5442081ca7c"
       },
-      "head": "a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56",
+      "head": "34e83aa99640f1de5b2b8cfba8d8065d7e201036",
       "outcome": "no-change",
-      "reason": "Frame Studio's branch picker and toolbar select names change nothing a frame author's skills tell them",
+      "reason": "Frame Studio app fixes: the Changes drawer can discard what is not staged (git_discard), Update everything names its branch for what it updates and numbers it past names already taken, and its keep and undo buttons stick to the drawer's foot. tauri.conf.json is the Frame Studio 0.1.1 version bump. All are app tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/src-tauri/src/lib.rs at a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56"
+        "Changed: apps/frame-studio/src-tauri/src/lib.rs at 34e83aa99640f1de5b2b8cfba8d8065d7e201036"
       ]
     },
     "source:apps/frame-studio/src-tauri/src/main.rs": {
@@ -1484,15 +1484,15 @@
       ]
     },
     "source:apps/frame-studio/src-tauri/tauri.conf.json": {
-      "fingerprint": "9b7f9672a327a5b66b482ea42d9a012c84e50d4300cd57a75ad4c13855898c42",
+      "fingerprint": "08eaa221dab77b33c3c517e15bfff27847940458a1f44cccfa7c603ce4cf2b0b",
       "snapshot": {
-        "apps/frame-studio/src-tauri/tauri.conf.json": "278e3ff98ac15ebf96dab85dfeb5c8e222d29d794fbead6568ef6a00df3bbf93"
+        "apps/frame-studio/src-tauri/tauri.conf.json": "d19a2583150d9cd3af11d4f6cb24c3d179809befe08c47d30c4aa70ae87fae75"
       },
-      "head": "7a9f1c4a2da657143e622475485d7791fc57e3c6",
+      "head": "34e83aa99640f1de5b2b8cfba8d8065d7e201036",
       "outcome": "no-change",
-      "reason": "Frame Studio editor fixes: the window's content security policy now allows a frame's fonts, the collector preview is laid out line by line as Card Anvil lays it out, and frame-kit's studio can fork a shared value into one box set and ask before adding to a shared box. All are studio tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
+      "reason": "Frame Studio app fixes: the Changes drawer can discard what is not staged (git_discard), Update everything names its branch for what it updates and numbers it past names already taken, and its keep and undo buttons stick to the drawer's foot. tauri.conf.json is the Frame Studio 0.1.1 version bump. All are app tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/src-tauri/tauri.conf.json at 7a9f1c4a2da657143e622475485d7791fc57e3c6"
+        "Changed: apps/frame-studio/src-tauri/tauri.conf.json at 34e83aa99640f1de5b2b8cfba8d8065d7e201036"
       ]
     },
     "source:apps/frame-studio/src-tauri/tauri.release.conf.json": {
@@ -1532,15 +1532,15 @@
       ]
     },
     "source:apps/frame-studio/src/api.ts": {
-      "fingerprint": "95fcfa80eb92e790f845ae0ae262f816468e0cbe4bf916f06fe494cca1e5a97c",
+      "fingerprint": "c4f5ae90f8bd734e6e27b2253f7afb1af23afeb59ffaa1fd8e11a27b5bf7c896",
       "snapshot": {
-        "apps/frame-studio/src/api.ts": "9e61c909fb73bfd65f241688945a24b357525fcc59ec2485f50ddf1e70a473bc"
+        "apps/frame-studio/src/api.ts": "537a7d86250607583793529ba86b7b56be111326e29975ee7c3f3a6a6fbae949"
       },
-      "head": "a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56",
+      "head": "34e83aa99640f1de5b2b8cfba8d8065d7e201036",
       "outcome": "no-change",
-      "reason": "Frame Studio's branch picker and toolbar select names change nothing a frame author's skills tell them",
+      "reason": "Frame Studio app fixes: the Changes drawer can discard what is not staged (git_discard), Update everything names its branch for what it updates and numbers it past names already taken, and its keep and undo buttons stick to the drawer's foot. tauri.conf.json is the Frame Studio 0.1.1 version bump. All are app tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/src/api.ts at a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56"
+        "Changed: apps/frame-studio/src/api.ts at 34e83aa99640f1de5b2b8cfba8d8065d7e201036"
       ]
     },
     "source:apps/frame-studio/src/appWindow.ts": {
@@ -5180,15 +5180,15 @@
       ]
     },
     "source:apps/frame-studio/src-tauri/src/changes.rs": {
-      "fingerprint": "58a02dc825415aaf6c873d574ce4704aa26601a36d925a2bd749e9c15c2e7262",
+      "fingerprint": "5806d7c33fc79692d08749edb6c1787c6c0a6cc813bc4d3b5f21dda1f05653db",
       "snapshot": {
-        "apps/frame-studio/src-tauri/src/changes.rs": "3ca0d0297b22939fec11ce006c106d097489bcd428ff33e88a0e1e77905dcdbf"
+        "apps/frame-studio/src-tauri/src/changes.rs": "9790e3e514e537db88a9ff434d7f546a94e53357a03bd20d1c90bba269ba6a12"
       },
-      "head": "a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56",
+      "head": "34e83aa99640f1de5b2b8cfba8d8065d7e201036",
       "outcome": "no-change",
-      "reason": "Frame Studio's branch picker and toolbar select names change nothing a frame author's skills tell them",
+      "reason": "Frame Studio app fixes: the Changes drawer can discard what is not staged (git_discard), Update everything names its branch for what it updates and numbers it past names already taken, and its keep and undo buttons stick to the drawer's foot. tauri.conf.json is the Frame Studio 0.1.1 version bump. All are app tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/src-tauri/src/changes.rs at a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56"
+        "Changed: apps/frame-studio/src-tauri/src/changes.rs at 34e83aa99640f1de5b2b8cfba8d8065d7e201036"
       ]
     },
     "source:apps/frame-studio/src-tauri/src/release.rs": {
@@ -5300,27 +5300,27 @@
       ]
     },
     "source:apps/frame-studio/src/components/changes/ChangesDrawer.stories.tsx": {
-      "fingerprint": "3144296798679904cfbc9a788c52cbed00b5d7599b205a1a8149ce8063ce1093",
+      "fingerprint": "5155dc7d8453ccfeeadce7c8f7b67e297192d2ee51da5f90b2578c9d181ef27e",
       "snapshot": {
-        "apps/frame-studio/src/components/changes/ChangesDrawer.stories.tsx": "9612c7564927073ebbcbb39aa0dc5f99fbabd3929a6132ab6b19761f7d801fd9"
+        "apps/frame-studio/src/components/changes/ChangesDrawer.stories.tsx": "09d7d9eacdbbab0091ce0492796c202fb35f9655580f216d4d36ff1b855af0c9"
       },
-      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "head": "34e83aa99640f1de5b2b8cfba8d8065d7e201036",
       "outcome": "no-change",
-      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "Frame Studio app fixes: the Changes drawer can discard what is not staged (git_discard), Update everything names its branch for what it updates and numbers it past names already taken, and its keep and undo buttons stick to the drawer's foot. tauri.conf.json is the Frame Studio 0.1.1 version bump. All are app tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/changes/ChangesDrawer.stories.tsx at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+        "Changed: apps/frame-studio/src/components/changes/ChangesDrawer.stories.tsx at 34e83aa99640f1de5b2b8cfba8d8065d7e201036"
       ]
     },
     "source:apps/frame-studio/src/components/changes/ChangesDrawer.tsx": {
-      "fingerprint": "61998bdce075bffdffb85179d5917cca8a250c46fe8d42f38bf9a7a69b4be44d",
+      "fingerprint": "68a93edeae7dc1f20b69c14d7e7c53c24fb9bcf94e6969c8b52fd8f2954e066a",
       "snapshot": {
-        "apps/frame-studio/src/components/changes/ChangesDrawer.tsx": "a79d56fd2aba034a640bdf3651d10cc24209eb20559a1b6f90fa69f4a25f164d"
+        "apps/frame-studio/src/components/changes/ChangesDrawer.tsx": "5b089693cb129efaa7dca26cee533818bd06c23abefa1710d9b296c98b5a4015"
       },
-      "head": "a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56",
+      "head": "34e83aa99640f1de5b2b8cfba8d8065d7e201036",
       "outcome": "no-change",
-      "reason": "Frame Studio's branch picker and toolbar select names change nothing a frame author's skills tell them",
+      "reason": "Frame Studio app fixes: the Changes drawer can discard what is not staged (git_discard), Update everything names its branch for what it updates and numbers it past names already taken, and its keep and undo buttons stick to the drawer's foot. tauri.conf.json is the Frame Studio 0.1.1 version bump. All are app tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/changes/ChangesDrawer.tsx at a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56"
+        "Changed: apps/frame-studio/src/components/changes/ChangesDrawer.tsx at 34e83aa99640f1de5b2b8cfba8d8065d7e201036"
       ]
     },
     "source:apps/frame-studio/src/components/changes/DiffView.tsx": {
@@ -5468,27 +5468,27 @@
       ]
     },
     "source:apps/frame-studio/src/components/updates/UpdateEverything.tsx": {
-      "fingerprint": "581668b9f024c0f36f5cf8734bffdd66ed17b1ea3d03013612880a89b7124f40",
+      "fingerprint": "1da249a1c3b2823dc4079d7b40c2c03efbe4334425175fd63ecca09164025e3e",
       "snapshot": {
-        "apps/frame-studio/src/components/updates/UpdateEverything.tsx": "a3cf5321fdd79dc318d01a8ae156cf1af5c2558112e507b0c6dfeb47c6fb741e"
+        "apps/frame-studio/src/components/updates/UpdateEverything.tsx": "7f03774d74f67da960c4881107f61f6624906614c83c1abb821d1c917e8135e1"
       },
-      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
+      "head": "34e83aa99640f1de5b2b8cfba8d8065d7e201036",
       "outcome": "no-change",
-      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
+      "reason": "Frame Studio app fixes: the Changes drawer can discard what is not staged (git_discard), Update everything names its branch for what it updates and numbers it past names already taken, and its keep and undo buttons stick to the drawer's foot. tauri.conf.json is the Frame Studio 0.1.1 version bump. All are app tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/updates/UpdateEverything.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
+        "Changed: apps/frame-studio/src/components/updates/UpdateEverything.tsx at 34e83aa99640f1de5b2b8cfba8d8065d7e201036"
       ]
     },
     "source:apps/frame-studio/src/components/updates/UpdatesDrawer.stories.tsx": {
-      "fingerprint": "b4543b1febd3b38ce4503c4719c18a51190ccaea377648ad605a7a20c9bfd51f",
+      "fingerprint": "7dfc1457b21dddbbad79e64e36db77a16e897a7e00debde30e26b93555b68cba",
       "snapshot": {
-        "apps/frame-studio/src/components/updates/UpdatesDrawer.stories.tsx": "8b29b66b284fe8663915e268391ba3695dfdf47b045c82f38aa2ccb45b55c2f9"
+        "apps/frame-studio/src/components/updates/UpdatesDrawer.stories.tsx": "f62d5753b9a0e47c8c89bbded85a6456155b9c9826ba635d6d663b6613bc5fea"
       },
-      "head": "8a6cbd5a32877df3edb193955fdde63456d16ae7",
+      "head": "34e83aa99640f1de5b2b8cfba8d8065d7e201036",
       "outcome": "no-change",
-      "reason": "Frame Studio's Updates panel, and a new frame-kit migrate command for codemods (none yet); the psd-import skill's commands and the frames' authoring rules are unchanged.",
+      "reason": "Frame Studio app fixes: the Changes drawer can discard what is not staged (git_discard), Update everything names its branch for what it updates and numbers it past names already taken, and its keep and undo buttons stick to the drawer's foot. tauri.conf.json is the Frame Studio 0.1.1 version bump. All are app tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/updates/UpdatesDrawer.stories.tsx at 8a6cbd5a32877df3edb193955fdde63456d16ae7"
+        "Changed: apps/frame-studio/src/components/updates/UpdatesDrawer.stories.tsx at 34e83aa99640f1de5b2b8cfba8d8065d7e201036"
       ]
     },
     "source:apps/frame-studio/src/components/updates/UpdatesDrawer.tsx": {
@@ -5528,27 +5528,27 @@
       ]
     },
     "source:apps/frame-studio/src/lib/updates.test.ts": {
-      "fingerprint": "694ab87e955f56f88eea6abf817240fa9d4c87ac2870793d53f5749308415643",
+      "fingerprint": "255c74697685e9a3bcc1ef5be660a545ea2564ea5396c07a8e5b2cba6696f264",
       "snapshot": {
-        "apps/frame-studio/src/lib/updates.test.ts": "7faa25ac17e704393f7209fc0310a8888d48299806c6a594f8a8be0b79721481"
+        "apps/frame-studio/src/lib/updates.test.ts": "a93e6e7d937eeb37758224cab1c641c5266619f2f3ce415242409560c7fcb2cf"
       },
-      "head": "8a6cbd5a32877df3edb193955fdde63456d16ae7",
+      "head": "34e83aa99640f1de5b2b8cfba8d8065d7e201036",
       "outcome": "no-change",
-      "reason": "Frame Studio's Updates panel, and a new frame-kit migrate command for codemods (none yet); the psd-import skill's commands and the frames' authoring rules are unchanged.",
+      "reason": "Frame Studio app fixes: the Changes drawer can discard what is not staged (git_discard), Update everything names its branch for what it updates and numbers it past names already taken, and its keep and undo buttons stick to the drawer's foot. tauri.conf.json is the Frame Studio 0.1.1 version bump. All are app tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/src/lib/updates.test.ts at 8a6cbd5a32877df3edb193955fdde63456d16ae7"
+        "Changed: apps/frame-studio/src/lib/updates.test.ts at 34e83aa99640f1de5b2b8cfba8d8065d7e201036"
       ]
     },
     "source:apps/frame-studio/src/lib/updates.ts": {
-      "fingerprint": "7f35ac2fe1ae5a1d1e134c69a51e76ed2d9cef5c29b44347dfaea1f4cbbd7602",
+      "fingerprint": "b4791a0843d1394df517d6870493879e77b4b4e4ff273322ccd5333d27bb8b95",
       "snapshot": {
-        "apps/frame-studio/src/lib/updates.ts": "2b1ed7a5c526f51bda4185ec058e644215bc43d67f0bec369d50e6528fa16ca1"
+        "apps/frame-studio/src/lib/updates.ts": "afb1cf48be2ee61929755d2546946b850bac4c1b9c01b09ad1861ea661eba165"
       },
-      "head": "8a6cbd5a32877df3edb193955fdde63456d16ae7",
+      "head": "34e83aa99640f1de5b2b8cfba8d8065d7e201036",
       "outcome": "no-change",
-      "reason": "Frame Studio's Updates panel, and a new frame-kit migrate command for codemods (none yet); the psd-import skill's commands and the frames' authoring rules are unchanged.",
+      "reason": "Frame Studio app fixes: the Changes drawer can discard what is not staged (git_discard), Update everything names its branch for what it updates and numbers it past names already taken, and its keep and undo buttons stick to the drawer's foot. tauri.conf.json is the Frame Studio 0.1.1 version bump. All are app tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/src/lib/updates.ts at 8a6cbd5a32877df3edb193955fdde63456d16ae7"
+        "Changed: apps/frame-studio/src/lib/updates.ts at 34e83aa99640f1de5b2b8cfba8d8065d7e201036"
       ]
     },
     "source:packages/frame-kit/src/cli/migrate.test.ts": {
