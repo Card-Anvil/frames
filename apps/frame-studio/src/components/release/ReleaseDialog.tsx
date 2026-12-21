@@ -17,6 +17,7 @@ import { LuExternalLink, LuRocket } from "react-icons/lu";
 
 import { BarButton } from "#/components/BarButton";
 import { api } from "#/api";
+import { openLink } from "#/openLink";
 import type { Bump } from "#/bindings/Bump";
 import type { ReleaseStatus } from "#/bindings/ReleaseStatus";
 import type { RepoChanges } from "#/bindings/RepoChanges";
@@ -168,7 +169,7 @@ export function ReleaseDialog({ root }: ReleaseDialogProps) {
 
   const listInGallery = async () => {
     try {
-      await api.openInBrowser(await api.galleryListingUrl(root));
+      await openLink(await api.galleryListingUrl(root));
     } catch (error) {
       showError("Couldn't open the gallery's form", error);
     }

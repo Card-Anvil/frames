@@ -16,6 +16,7 @@ import { useState } from "react";
 import { LuCheck, LuCircle, LuCircleX, LuMinus } from "react-icons/lu";
 
 import { api } from "#/api";
+import { openLink } from "#/openLink";
 import { difference } from "#/editor/lib/renderLayout";
 import { type UpdatePlan, updateMessage } from "#/lib/updates";
 import { sidecar } from "#/sidecar";
@@ -248,7 +249,7 @@ export function UpdateEverything({
           "Made by Frame Studio's Update everything. Every frame passed its checks.",
         );
         showSuccess("The update is a pull request", { description: url });
-        await api.openInBrowser(url);
+        await openLink(url);
       } else {
         showSuccess("The update is committed", {
           description: `On the branch ${branch.name}.`,

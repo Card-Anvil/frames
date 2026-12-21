@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { LuFolderGit2, LuRefreshCw } from "react-icons/lu";
 
 import { api } from "#/api";
+import { openLink } from "#/openLink";
 import type { RepoAccess } from "#/bindings/RepoAccess";
 
 /**
@@ -57,10 +58,7 @@ export function RepoAccessNotice({ root }: { readonly root: string }) {
       title={`Frame Studio can't reach ${access.repo} on GitHub`}
       endElement={
         <>
-          <Button
-            size="sm"
-            onClick={() => void api.openInBrowser(access.installUrl)}
-          >
+          <Button size="sm" onClick={() => void openLink(access.installUrl)}>
             <LuFolderGit2 />
             Give it access
           </Button>

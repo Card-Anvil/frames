@@ -6,6 +6,7 @@ import { useEffect, useState } from "react";
 import { LuFolderGit2, LuLock } from "react-icons/lu";
 
 import { api } from "#/api";
+import { openLink } from "#/openLink";
 import type { AccessibleRepo } from "#/bindings/AccessibleRepo";
 import {
   DialogActionTrigger,
@@ -123,7 +124,7 @@ export function CloneDialog({
                 size="xs"
                 variant="ghost"
                 alignSelf="start"
-                onClick={() => void api.openInBrowser(installUrl)}
+                onClick={() => void openLink(installUrl)}
               >
                 <LuFolderGit2 />
                 {repos.length > 0

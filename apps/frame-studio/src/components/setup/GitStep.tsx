@@ -10,6 +10,7 @@ import {
 } from "react-icons/lu";
 
 import { api } from "#/api";
+import { openLink } from "#/openLink";
 import type { GitStatus } from "#/bindings/GitStatus";
 
 const DOWNLOAD = "https://git-scm.com/downloads";
@@ -46,7 +47,7 @@ export function GitStep() {
         status !== undefined &&
         found === null && (
           <HStack>
-            <Button size="sm" onClick={() => void api.openInBrowser(DOWNLOAD)}>
+            <Button size="sm" onClick={() => void openLink(DOWNLOAD)}>
               <LuDownload />
               Download Git
             </Button>
