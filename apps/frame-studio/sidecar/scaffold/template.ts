@@ -12,13 +12,13 @@ import file5 from "./template/.github/workflows/release.yml.tmpl?raw";
 import file6 from "./template/.github/workflows/validate.yml.tmpl?raw";
 import file7 from "./template/.gitignore.tmpl?raw";
 import file8 from "./template/.husky/pre-commit.tmpl?raw";
-import file9 from "./template/.prettierignore.tmpl?raw";
-import file10 from "./template/.vscode/extensions.json.tmpl?raw";
-import file11 from "./template/AGENTS.md.tmpl?raw";
-import file12 from "./template/CLAUDE.md.tmpl?raw";
-import file13 from "./template/LICENSE.tmpl?raw";
-import file14 from "./template/README.md.tmpl?raw";
-import file15 from "./template/eslint.config.js.tmpl?raw";
+import file9 from "./template/.oxfmtrc.json.tmpl?raw";
+import file10 from "./template/.oxlintrc.json.tmpl?raw";
+import file11 from "./template/.vscode/extensions.json.tmpl?raw";
+import file12 from "./template/AGENTS.md.tmpl?raw";
+import file13 from "./template/CLAUDE.md.tmpl?raw";
+import file14 from "./template/LICENSE.tmpl?raw";
+import file15 from "./template/README.md.tmpl?raw";
 import file16 from "./template/package.json.tmpl?raw";
 import file17 from "./template/pnpm-workspace.yaml.tmpl?raw";
 import file18 from "./template/tsconfig.json.tmpl?raw";
@@ -34,13 +34,13 @@ export const TEMPLATE_FILES: Readonly<Record<string, string>> = {
   ".github/workflows/validate.yml": file6,
   ".gitignore": file7,
   ".husky/pre-commit": file8,
-  ".prettierignore": file9,
-  ".vscode/extensions.json": file10,
-  "AGENTS.md": file11,
-  "CLAUDE.md": file12,
-  LICENSE: file13,
-  "README.md": file14,
-  "eslint.config.js": file15,
+  ".oxfmtrc.json": file9,
+  ".oxlintrc.json": file10,
+  ".vscode/extensions.json": file11,
+  "AGENTS.md": file12,
+  "CLAUDE.md": file13,
+  LICENSE: file14,
+  "README.md": file15,
   "package.json": file16,
   "pnpm-workspace.yaml": file17,
   "tsconfig.json": file18,

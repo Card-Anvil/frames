@@ -3,8 +3,8 @@
  * its layouts together, and for each layout its boxes and placeholder art. What
  * `scripts/new-frame.js` did by copying `frames/example`, made from the layouts chosen instead.
  *
- * The source is written as Prettier writes it — expanded objects, trailing commas — so a
- * repository's format check passes without running a formatter.
+ * The source is written as oxfmt writes it, the way Prettier does: expanded objects, trailing
+ * commas. So a repository's format check passes without running a formatter.
  */
 import { mkdir, stat, writeFile } from "node:fs/promises";
 import path from "node:path";
@@ -40,7 +40,7 @@ export function exportNameFor(slug: string): string {
   return /frame$/i.test(safe) ? safe : `${safe}Frame`;
 }
 
-/** A value as TypeScript source, the way Prettier lays it out: objects expanded, trailing commas. */
+/** A value as TypeScript source, the way oxfmt lays it out: objects expanded, trailing commas. */
 export function tsLiteral(value: unknown, indent = ""): string {
   if (typeof value === "string") {
     return JSON.stringify(value);
