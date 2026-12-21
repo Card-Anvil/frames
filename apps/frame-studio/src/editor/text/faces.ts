@@ -4,19 +4,19 @@ export interface FrameFace {
   readonly src: string;
   readonly weight?: "normal" | "bold";
   readonly style?: "normal" | "italic";
-  /** `"slant"` when the family, with no italic face, is slanted rather than drawn upright. */
+  /** `"upright"` when the family, with no italic face, is drawn upright rather than slanted. */
   readonly italicFallback?: "upright" | "slant";
 }
 
 /**
  * `fonts` with the stand-ins Card Anvil registers a frame's fonts with
- * (`loadFrameFonts` in its `konva/renderFonts.ts`), so a box drawn bold or
- * italic only because of its field draws the font as it is, not a face the
- * browser makes up by thickening or slanting it:
+ * (`loadFrameFonts` in its `konva/renderFonts.ts`), so a box drawn bold only
+ * because of its field draws the font as it is, not a face the browser makes
+ * up by thickening it, and one drawn italic does too if its font asks:
  *
- * - a family with no italic face at all has each upright face again as
- *   italic, as a true name is italic, unless one of its entries asks for the
- *   slant (`italicFallback`);
+ * - a family with no italic face at all that asks to stay upright
+ *   (`italicFallback: "upright"`) has each upright face again as italic, as
+ *   a true name is italic; any other is left to the browser's slant;
  * - then a family and style with no bold face has its regular face again as
  *   bold, as a title, type line and P/T are bold.
  *
@@ -26,15 +26,15 @@ export interface FrameFace {
  */
 export function faceStandIns(fonts: readonly FrameFace[]): FrameFace[] {
   const styleOf = (font: FrameFace) => font.style ?? "normal";
-  const slanted = new Set(
+  const upright = new Set(
     fonts
-      .filter((font) => font.italicFallback === "slant")
+      .filter((font) => font.italicFallback === "upright")
       .map((font) => font.family),
   );
   const italics = fonts
     .filter(
       (font) =>
-        !slanted.has(font.family) &&
+        upright.has(font.family) &&
         !fonts.some(
           (other) =>
             other.family === font.family && styleOf(other) === "italic",

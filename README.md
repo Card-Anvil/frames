@@ -573,9 +573,10 @@ the layout paints whatever else it wants over it.
   `flavorFontFamily` for a box's flavor text, which otherwise keeps the app's
   flavor font. A frame's fonts are its own: naming one the app also has, such as "Beleren", still draws the
   frame's file. A font that ships no italic face draws italic text (flavor
-  text, the true name under a nickname) upright in its own faces, rather than
-  in a slant the browser fakes; give one of its entries
-  `italicFallback: "slant"` for the slant instead. Ship only fonts whose
+  text, the true name under a nickname) slanted, as the browser makes up an
+  italic; give one of its entries `italicFallback: "upright"` to draw it in
+  its upright faces instead, for a pixel or display font that was never drawn
+  to be slanted. Ship only fonts whose
   license allows redistribution.
 
 ## Extending another frame

@@ -15,6 +15,9 @@ import { FrameSchema } from "../schema/frame.js";
  *   render with reduced fidelity.
  *
  * Version history:
+ * - 1.20: `italicFallback` defaults to `"slant"`, as the app's own fonts
+ *   with no italic are drawn; a frame that wants such a family upright says
+ *   `"upright"`, which a 1.19 app honours too.
  * - 1.19: added the optional `italicFallback` on a frame's font, which lets
  *   a family with no italic face be slanted rather than drawn upright.
  * - 1.18: added the optional `colorIndicator` on a layout, which sizes,
@@ -99,7 +102,7 @@ import { FrameSchema } from "../schema/frame.js";
  * - 1.2: added the optional `mask` asset URL on text boxes (shaped text).
  * - 1.1: added the optional `license` field on the manifest.
  */
-export const CONTRACT_VERSION = "1.19";
+export const CONTRACT_VERSION = "1.20";
 
 /** The only manifest kind any loader understands today. */
 export const DECLARATIVE_KIND = "declarative";
