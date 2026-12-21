@@ -141,12 +141,14 @@ export const InstallsThenOpens: Story = {
     );
     mocked(sidecar.repo).mockResolvedValue(OPEN);
     send({ type: "repo", root: ROOT });
+    // Not "Close repository": the header shows it through the install too, so finding it
+    // proves nothing. The install screen goes once the state is fetched again, a render later.
+    await waitFor(() =>
+      expect(canvas.queryByText("Getting this repository ready")).toBeNull(),
+    );
     await expect(
-      await canvas.findByRole("button", { name: "Close repository" }),
+      canvas.getByRole("button", { name: "Close repository" }),
     ).toBeVisible();
-    await expect(
-      canvas.queryByText("Getting this repository ready"),
-    ).toBeNull();
   },
 };
 
