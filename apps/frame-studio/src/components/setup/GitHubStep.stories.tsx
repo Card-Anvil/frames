@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import { expect, mocked } from "storybook/test";
+import { expect, mocked, screen, waitFor } from "storybook/test";
 
 import { api } from "#/api";
 import type { GitHubAccount } from "#/bindings/GitHubAccount";
@@ -51,6 +51,45 @@ export const SignsIn: Story = {
     approve(ADA);
     await expect(await canvas.findByText(/Signed in as/)).toHaveTextContent(
       "Signed in as ada.",
+    );
+  },
+};
+
+/**
+ * No browser opens (the window may not open the link, or nothing handles it): the address is
+ * on the page beside the code, and a toast says so, with the link to copy.
+ */
+export const WhenTheBrowserWontOpen: Story = {
+  beforeEach: () => {
+    mocked(api.githubSignInFinish).mockReturnValue(
+      new Promise(() => undefined),
+    );
+    mocked(api.openInBrowser).mockRejectedValue(
+      new Error("Not allowed to open url https://github.com/login/device"),
+    );
+  },
+  play: async ({ canvas, userEvent }) => {
+    await userEvent.click(
+      await canvas.findByRole("button", { name: "Sign in with GitHub" }),
+    );
+    await expect(
+      await canvas.findByText("https://github.com/login/device"),
+    ).toBeVisible();
+    await userEvent.click(
+      canvas.getByRole("button", { name: "Copy the code and open GitHub" }),
+    );
+    await waitFor(() =>
+      expect(
+        screen.getByText(
+          "Couldn't open your browser at https://github.com/login/device",
+        ),
+      ).toBeVisible(),
+    );
+    await userEvent.click(
+      screen.getByRole("button", { name: "Copy the link" }),
+    );
+    await expect(api.copyText).toHaveBeenLastCalledWith(
+      "https://github.com/login/device",
     );
   },
 };

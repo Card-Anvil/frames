@@ -14,6 +14,7 @@ import { LuCircleArrowUp, LuExternalLink } from "react-icons/lu";
 
 import { BarButton } from "#/components/BarButton";
 import { api } from "#/api";
+import { openLink } from "#/openLink";
 import type { PullRequest } from "#/bindings/PullRequest";
 import {
   DrawerBody,
@@ -207,7 +208,7 @@ export function UpdatesDrawer({ root, previewDir }: UpdatesDrawerProps) {
                     <Link
                       as="button"
                       onClick={() => {
-                        void api.openInBrowser(frameKit.notesUrl ?? "");
+                        void openLink(frameKit.notesUrl ?? "");
                       }}
                     >
                       What changed <LuExternalLink />
@@ -271,7 +272,7 @@ export function UpdatesDrawer({ root, previewDir }: UpdatesDrawerProps) {
                             as="button"
                             textAlign="start"
                             onClick={() => {
-                              void api.openInBrowser(pull.htmlUrl);
+                              void openLink(pull.htmlUrl);
                             }}
                           >
                             #{pull.number} {pull.title} <LuExternalLink />

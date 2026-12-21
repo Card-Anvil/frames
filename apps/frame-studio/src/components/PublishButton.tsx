@@ -8,6 +8,7 @@ import { LuExternalLink, LuFolderGit2, LuUpload } from "react-icons/lu";
 
 import { BarButton } from "#/components/BarButton";
 import { api } from "#/api";
+import { openLink } from "#/openLink";
 import { folderNameFor } from "#/components/repo/NewRepoDialog";
 import {
   DialogActionTrigger,
@@ -66,7 +67,7 @@ export function PublishButton({ root }: { readonly root: string }) {
   const makeOnGitHub = async () => {
     setFailure(undefined);
     try {
-      await api.openInBrowser(
+      await openLink(
         await api.githubNewRepoUrl({ name, description, private: isPrivate }),
       );
       setMade(true);
@@ -134,9 +135,7 @@ export function PublishButton({ root }: { readonly root: string }) {
                       size="sm"
                       variant="outline"
                       disabled={installUrl === undefined}
-                      onClick={() =>
-                        installUrl && void api.openInBrowser(installUrl)
-                      }
+                      onClick={() => installUrl && void openLink(installUrl)}
                     >
                       <LuFolderGit2 />
                       Give Frame Studio access

@@ -11,6 +11,7 @@ import {
 } from "react-icons/lu";
 
 import { api } from "#/api";
+import { openLink } from "#/openLink";
 import type { GitHubStatus } from "#/bindings/GitHubStatus";
 import type { SignInCode } from "#/bindings/SignInCode";
 
@@ -79,7 +80,7 @@ export function GitHubStep() {
 
   const openGitHub = async (signInCode: SignInCode) => {
     await api.copyText(signInCode.userCode).catch(() => undefined);
-    await api.openInBrowser(signInCode.verificationUri);
+    await openLink(signInCode.verificationUri);
   };
 
   const signOut = async () => {
@@ -100,10 +101,7 @@ export function GitHubStep() {
       footer={
         status?.available !== true ? null : account ? (
           <HStack>
-            <Button
-              size="sm"
-              onClick={() => void api.openInBrowser(status.installUrl)}
-            >
+            <Button size="sm" onClick={() => void openLink(status.installUrl)}>
               <LuFolderGit2 />
               Choose repositories
             </Button>
@@ -164,7 +162,10 @@ export function GitHubStep() {
         </Stack>
       ) : code ? (
         <Stack gap="2">
-          <Text>Enter this code on GitHub, then approve Frame Studio:</Text>
+          <Text>
+            Enter this code at <b>{code.verificationUri}</b>, then approve Frame
+            Studio:
+          </Text>
           <Code
             aria-label="Your code"
             fontSize="2xl"

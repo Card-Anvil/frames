@@ -1,7 +1,7 @@
 {
   "$schema": "../gen/schemas/desktop-schema.json",
   "identifier": "default",
-  "description": "What the main window may do: the app's own commands, the file picker, opening web links in the browser and Card Anvil's own links (`cardanvil://`), and its own title bar's work (dragging, minimizing, maximizing and closing the window), the native one being turned off. Only the main window: a window that shows pages from elsewhere gets its own, narrower capability.",
+  "description": "What the main window may do: the app's own commands, the file picker, opening web links (`https://`, and nothing else) in the browser and Card Anvil's own links (`cardanvil://`): granting `opener:allow-open-url` alone allows no link at all, and the plugin's `opener:default` would add http, mailto and tel, and its own title bar's work (dragging, minimizing, maximizing and closing the window), the native one being turned off. Only the main window: a window that shows pages from elsewhere gets its own, narrower capability.",
   "windows": ["main"],
   "permissions": [
     "core:default",
@@ -12,6 +12,9 @@
       "allow": [
         {
           "url": "cardanvil://*"
+        },
+        {
+          "url": "https://*"
         }
       ]
     },
