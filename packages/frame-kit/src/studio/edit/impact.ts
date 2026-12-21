@@ -1,5 +1,9 @@
 import type { FramePath } from "../../manifest/walk.js";
-import { type ResolveContext, resolveFramePath } from "./resolvePath.js";
+import {
+  type ResolveContext,
+  resolveFrameContainer,
+  resolveFramePath,
+} from "./resolvePath.js";
 
 /** A box set the studio can address, as `session.ts` enumerates them. */
 export interface BoxSetRef {
@@ -86,6 +90,50 @@ export function impactOf(options: ImpactOptions): Impact[] {
       resolution.file === anchor.file &&
       resolution.start === anchor.start &&
       resolution.end === anchor.end
+    ) {
+      shared.push({
+        variant: set.variant,
+        layout: set.layout,
+        boxSet: set.key,
+        path,
+      });
+    }
+  }
+  return shared;
+}
+
+/**
+ * Every box set that reads the same object as the one `target` would be added
+ * to: adding a property there adds it to them all.
+ *
+ * Identity is the object literal's place in the source, as `impactOf`'s is the
+ * literal's. `target` is the property's full path; it needn't exist yet.
+ */
+export function containerImpactOf(options: ImpactOptions): Impact[] {
+  const { ctx, entryFile, exportName, boxSets, target } = options;
+  const split = splitTarget(target, boxSets);
+  if (!split) {
+    return [];
+  }
+  const parentOf = (path: FramePath) =>
+    resolveFrameContainer(ctx, entryFile, exportName, path.slice(0, -1));
+  const anchor = parentOf(target);
+  if (!anchor.editable) {
+    return [];
+  }
+  const start = anchor.node.getStart(anchor.sourceFile);
+
+  const shared: Impact[] = [];
+  for (const set of boxSets) {
+    if (set === split.set) {
+      continue;
+    }
+    const path = [...set.path, ...split.tail];
+    const container = parentOf(path);
+    if (
+      container.editable &&
+      container.file === anchor.file &&
+      container.node.getStart(container.sourceFile) === start
     ) {
       shared.push({
         variant: set.variant,

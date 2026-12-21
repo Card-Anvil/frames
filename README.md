@@ -682,8 +682,12 @@ stack and applies masks as cutouts; the knob panel edits `planeswalkerConfig`,
 
 Frames share geometry heavily — `frame-borderless` spreads `borderlessNormalBoxes`
 into a dozen layouts — so a field shows `shared ×N` when other box sets read the
-same literal, and an edit to one asks for confirmation, listing every layout it
-moves.
+same literal, and an edit to one asks first, listing every layout it moves. Apply
+it to them all, or to the one box set you're editing: the studio then rewrites
+the source so that set reads a value of its own, spreading what it read before
+(`token: { ...regular, boxes: { ...regular.boxes, title: { … } } }`), loads the
+frame again, and keeps the change only if nothing but that box set moved. Adding
+a field to a shared box asks the same way.
 
 It writes to your working tree, so open a clean one. While a repository is open,
 the app also builds its frames into a preview folder; **Preview in Card Anvil**

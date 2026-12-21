@@ -105,7 +105,7 @@ export function renderKey(key: string): string {
 }
 
 /** One text change: `[start, end)` replaced by `text`. */
-interface Splice {
+export interface Splice {
   readonly start: number;
   readonly end: number;
   readonly text: string;
@@ -207,13 +207,13 @@ class Imports {
 }
 
 /** The indentation of the line `position` is on. */
-function lineIndent(text: string, position: number): string {
+export function lineIndent(text: string, position: number): string {
   const lineStart = text.lastIndexOf("\n", position - 1) + 1;
   return /^[ \t]*/.exec(text.slice(lineStart))?.[0] ?? "";
 }
 
 /** The file's indent step: what its first indented line uses, or two spaces. */
-function indentUnit(text: string): string {
+export function indentUnit(text: string): string {
   const found = /\n([ \t]+)\S/.exec(text);
   return found?.[1]?.startsWith("\t") ? "\t" : "  ";
 }
@@ -265,7 +265,7 @@ function isMultiline(
 }
 
 /** The splice adding `entry` (already rendered) as the container's last entry. */
-function appendEntry(
+export function appendEntry(
   container: ResolvedContainer,
   render: (indent: string) => string,
 ): Splice {
@@ -348,7 +348,7 @@ function removeEntry(container: ResolvedContainer, index: number): Splice {
 }
 
 /** The index of the property that writes `key` last in `node`, and whether a spread follows it. */
-function ownProperty(
+export function ownProperty(
   api: ResolveContext["api"],
   node: ts.ObjectLiteralExpression,
   key: string,
@@ -416,7 +416,7 @@ function unusedImports(
   return splices;
 }
 
-function applySplices(text: string, splices: readonly Splice[]): string {
+export function applySplices(text: string, splices: readonly Splice[]): string {
   let next = text;
   for (const splice of [...splices].sort((a, b) => b.start - a.start)) {
     next = next.slice(0, splice.start) + splice.text + next.slice(splice.end);
