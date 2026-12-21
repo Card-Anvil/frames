@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "baseline": "3ddf88af1b3ad66b73688ab045957fbedc3dc7e9",
+  "baseline": "262894cf868f5a099c8a1fe107c393679e572e58",
   "items": {
     "skill:packages/frame-kit/skills/psd-import/SKILL.md": {
-      "fingerprint": "a0d864b088ff067f1573b75c1aa4ec02973a8a53d3af8c262d0bdad257fad329",
+      "fingerprint": "51c15612a151675b54a6dcc79fa6718b0e805b3373035d638752edc6c5f4225f",
       "snapshot": {
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
-        "packages/frame-kit/skills/psd-import/SKILL.md": "edfe460411736a2b92a53e5589261b8459f28eac05581a7097ff2250cd038166",
+        "packages/frame-kit/skills/psd-import/SKILL.md": "dc89d8e83b732a788d3d37c9a9a220a6e6eb7f8176b7be71335b1028cca239f2",
         "packages/frame-kit/skills/psd-import/references/recipe.md": "37f939d1bee12d62d1b556136e0f3f6670b95c7b13cb9cfc316240046172956b",
         "packages/frame-kit/src/cli/psd/assets.test.ts": "e444ed1289a0c41a2f08ccdb9a60313be2e54c8c920755595bf976d2f049ae59",
         "packages/frame-kit/src/cli/psd/assets.ts": "063e380ab07e0a28b530f7ce2355e62f0ea0b10cc43465e57ac54db58471364f",
@@ -18,21 +18,21 @@
         "packages/frame-kit/src/cli/psd/recipe.ts": "4cd5cc35281efc58eda5f2ab500aafc32eb42588a270e77bac082a6e8e762add",
         "packages/frame-kit/src/layout/frameLayers.ts": "4f3f4d8c015cb4f3b44ddf9678f743dfaff023cf9cb2e6c7ed568cf41effba1b"
       },
-      "head": "3ddf88af1b3ad66b73688ab045957fbedc3dc7e9",
+      "head": "262894cf868f5a099c8a1fe107c393679e572e58",
       "outcome": "no-change",
-      "reason": "Release 0.13.0: library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
+      "reason": "Release 0.14.0: library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
       "evidence": [
-        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 3ddf88af1b3ad66b73688ab045957fbedc3dc7e9"
+        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 262894cf868f5a099c8a1fe107c393679e572e58"
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "17cd3f8f2b9844ff85919facd1fb6de26230d6fa6329c48b2263c79aa4b43c16",
+      "fingerprint": "c3387a02e79d60a977ea930d03ddfa59bb4f95bbdf8a608bb3e2ee6c92092dc8",
       "snapshot": {
         "_artifacts/domain_map.yaml": "2075725799e1e1556f61a94d1a800f40ec771ac4221a25be65779663a96f536e",
         "_artifacts/skill_spec.md": "cee683aa869a26a111c9cebd66707335d4534fbea491bedbcd19023ae740d9d4",
         "_artifacts/skill_tree.yaml": "5bf490aa3455044522f06260e6d0c42f1a51ba6ce112f140f8223fb03471e3cf",
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
-        "packages/frame-kit/skills/psd-import/SKILL.md": "edfe460411736a2b92a53e5589261b8459f28eac05581a7097ff2250cd038166",
+        "packages/frame-kit/skills/psd-import/SKILL.md": "dc89d8e83b732a788d3d37c9a9a220a6e6eb7f8176b7be71335b1028cca239f2",
         "packages/frame-kit/skills/psd-import/references/recipe.md": "37f939d1bee12d62d1b556136e0f3f6670b95c7b13cb9cfc316240046172956b",
         "packages/frame-kit/src/cli/psd/assets.test.ts": "e444ed1289a0c41a2f08ccdb9a60313be2e54c8c920755595bf976d2f049ae59",
         "packages/frame-kit/src/cli/psd/assets.ts": "063e380ab07e0a28b530f7ce2355e62f0ea0b10cc43465e57ac54db58471364f",
@@ -44,11 +44,11 @@
         "packages/frame-kit/src/cli/psd/recipe.ts": "4cd5cc35281efc58eda5f2ab500aafc32eb42588a270e77bac082a6e8e762add",
         "packages/frame-kit/src/layout/frameLayers.ts": "4f3f4d8c015cb4f3b44ddf9678f743dfaff023cf9cb2e6c7ed568cf41effba1b"
       },
-      "head": "3ddf88af1b3ad66b73688ab045957fbedc3dc7e9",
+      "head": "262894cf868f5a099c8a1fe107c393679e572e58",
       "outcome": "no-change",
-      "reason": "Release 0.13.0: library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
+      "reason": "Release 0.14.0: library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
       "evidence": [
-        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 3ddf88af1b3ad66b73688ab045957fbedc3dc7e9"
+        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 262894cf868f5a099c8a1fe107c393679e572e58"
       ]
     },
     "source:.prettierignore": {
@@ -1484,15 +1484,15 @@
       ]
     },
     "source:apps/frame-studio/src-tauri/tauri.conf.json": {
-      "fingerprint": "08eaa221dab77b33c3c517e15bfff27847940458a1f44cccfa7c603ce4cf2b0b",
+      "fingerprint": "e65e2c7d7bb7655ed7d1c65646a8e7d588c0028ed6715458ef41b800b2c710ba",
       "snapshot": {
-        "apps/frame-studio/src-tauri/tauri.conf.json": "d19a2583150d9cd3af11d4f6cb24c3d179809befe08c47d30c4aa70ae87fae75"
+        "apps/frame-studio/src-tauri/tauri.conf.json": "f8017226961b78fce6b23ce31c55e598722967cdf0ff439bcf28d16a572958a4"
       },
-      "head": "34e83aa99640f1de5b2b8cfba8d8065d7e201036",
+      "head": "262894cf868f5a099c8a1fe107c393679e572e58",
       "outcome": "no-change",
-      "reason": "Frame Studio app fixes: the Changes drawer can discard what is not staged (git_discard), Update everything names its branch for what it updates and numbers it past names already taken, and its keep and undo buttons stick to the drawer's foot. tauri.conf.json is the Frame Studio 0.1.1 version bump. All are app tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
+      "reason": "Release 0.14.0: library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
       "evidence": [
-        "Changed: apps/frame-studio/src-tauri/tauri.conf.json at 34e83aa99640f1de5b2b8cfba8d8065d7e201036"
+        "Changed: apps/frame-studio/src-tauri/tauri.conf.json at 262894cf868f5a099c8a1fe107c393679e572e58"
       ]
     },
     "source:apps/frame-studio/src-tauri/tauri.release.conf.json": {
