@@ -94,7 +94,7 @@ export const UpdatesEverything: Story = {
     );
     await expect(api.gitStartBranch).toHaveBeenCalledWith(
       ROOT,
-      expect.stringMatching(/^update\//),
+      "update/frame-kit-0.11.3-setup-actions",
     );
     await expect(sidecar.updateFrameKit).toHaveBeenCalledWith("0.11.3");
     await expect(sidecar.migrateScaffold).toHaveBeenCalled();

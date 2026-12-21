@@ -18,7 +18,7 @@ import { LuCheck, LuCircle, LuCircleX, LuMinus } from "react-icons/lu";
 import { api } from "#/api";
 import { openLink } from "#/openLink";
 import { difference } from "#/editor/lib/renderLayout";
-import { type UpdatePlan, updateMessage } from "#/lib/updates";
+import { type UpdatePlan, updateBranch, updateMessage } from "#/lib/updates";
 import { sidecar } from "#/sidecar";
 
 import { type LayoutRender, renderFrames } from "./renders";
@@ -69,9 +69,6 @@ const ICON: Record<StepState, React.ReactNode> = {
   skipped: <LuMinus />,
   failed: <LuCircleX />,
 };
-
-/** The day, for the branch's name. */
-const today = () => new Date().toISOString().slice(0, 10);
 
 async function compare(
   before: readonly LayoutRender[],
@@ -173,11 +170,17 @@ export function UpdateEverything({
         renderFrames,
         (renders) => `${String(renders.length)} layouts`,
       );
-      const name = `update/${today()}`;
-      const from = await step(
+      const { name, from } = await step(
         "branch",
-        () => api.gitStartBranch(root, name),
-        () => name,
+        async () => {
+          const branches = await api.gitBranches(root);
+          const made = updateBranch(
+            plan,
+            branches.map((branch) => branch.name),
+          );
+          return { name: made, from: await api.gitStartBranch(root, made) };
+        },
+        (made) => made.name,
       );
       setBranch({ name, from });
       if (plan.frameKit === null) {
