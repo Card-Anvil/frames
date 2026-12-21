@@ -64,15 +64,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "38a3390ebc7b26224b710528285819caf7c4c3fc0e9a9d475c7ac56c8e680c21",
+      "fingerprint": "725bb485165af06c7f87050166bd632689bf4383d7732235a33bc63235eb8012",
       "snapshot": {
-        "README.md": "86e82983835aaa5e610d4cd2f8f6c7257bff5d7ad69fdf853170ceb75cc126e8"
+        "README.md": "1249e3bca33bfff2c351eee2f634963d3da509e48f645bcddf0ed790bab1f430"
       },
-      "head": "340e3e9239d276ffd65fba46457051d5453dfcf3",
+      "head": "c50db7aa9c524d5251fe8090f1a52c572f3b5691",
       "outcome": "no-change",
-      "reason": "Adds the optional italicFallback on a frame's font (contract 1.19), documented in the schema and the root README, and honoured by Frame Studio's canvas; the only shipped skill, psd-import, covers the fonts a PSD export needs installed in Photoshop, not the fonts a frame ships or how their italic is drawn.",
+      "reason": "The README's fonts bullet now says a font with no italic is slanted by default and names italicFallback: \"upright\" to keep it upright. No frame-kit skill covers frame fonts or italics, so no skill guidance changes.",
       "evidence": [
-        "grep for font, italic and contract in packages/frame-kit/skills finds only Photoshop font installation and recipe fontSize; pnpm test passes (61 files, 631 tests); faces.test.ts passes"
+        "grep -rln -i 'italic|fonts:' packages/frame-kit/skills returned no files."
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -204,15 +204,15 @@
       "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "453a9747e9864f523c36138f2e758a12413805b05c87a5cc2d657754976d98f0",
+      "fingerprint": "66546f9d93bfb3597e32a94a82626dfc23b55ae1dc6cd7e38641249ffdd00e9b",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "ac59712722be76e7beb06ab5f3632ba8f0be6ca41d1e535c8bfb3286d48c77d9"
+        "packages/frame-kit/src/manifest/contract.ts": "0d997e6ff311c7eff0c304987e96d7bac2fb76f58ad95224c24f09289886d09b"
       },
-      "head": "340e3e9239d276ffd65fba46457051d5453dfcf3",
+      "head": "c50db7aa9c524d5251fe8090f1a52c572f3b5691",
       "outcome": "no-change",
-      "reason": "Adds the optional italicFallback on a frame's font (contract 1.19), documented in the schema and the root README, and honoured by Frame Studio's canvas; the only shipped skill, psd-import, covers the fonts a PSD export needs installed in Photoshop, not the fonts a frame ships or how their italic is drawn.",
+      "reason": "Contract 1.20 records the italicFallback default moving to slant. No frame-kit skill covers frame fonts or italics, so no skill guidance changes.",
       "evidence": [
-        "grep for font, italic and contract in packages/frame-kit/skills finds only Photoshop font installation and recipe fontSize; pnpm test passes (61 files, 631 tests); faces.test.ts passes"
+        "grep -rln -i 'italic|fonts:' packages/frame-kit/skills returned no files."
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
@@ -276,15 +276,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frame.ts": {
-      "fingerprint": "ebec11c238043ca7b34884c7ac26ba6fcdc3a468e82649365b23e3916440cb3a",
+      "fingerprint": "141620538f617e0213f33e6e73609f4bb0bd218d8500c60320439216f7ba4aa9",
       "snapshot": {
-        "packages/frame-kit/src/schema/frame.ts": "f7fb3c2edc5ea5d9a9cf92139c48da9a6ea9d69f4ab41f35c7cbaa50712606fb"
+        "packages/frame-kit/src/schema/frame.ts": "8394750bff37ecfdc75cb708aefb891c7320a1996d88d8b11334a7bd5607ff24"
       },
-      "head": "340e3e9239d276ffd65fba46457051d5453dfcf3",
+      "head": "c50db7aa9c524d5251fe8090f1a52c572f3b5691",
       "outcome": "no-change",
-      "reason": "Adds the optional italicFallback on a frame's font (contract 1.19), documented in the schema and the root README, and honoured by Frame Studio's canvas; the only shipped skill, psd-import, covers the fonts a PSD export needs installed in Photoshop, not the fonts a frame ships or how their italic is drawn.",
+      "reason": "The italicFallback schema comment documents slant as the default from 1.20. No frame-kit skill covers frame fonts or italics, so no skill guidance changes.",
       "evidence": [
-        "grep for font, italic and contract in packages/frame-kit/skills finds only Photoshop font installation and recipe fontSize; pnpm test passes (61 files, 631 tests); faces.test.ts passes"
+        "grep -rln -i 'italic|fonts:' packages/frame-kit/skills returned no files."
       ]
     },
     "source:packages/frame-kit/src/schema/index.ts": {
@@ -6008,27 +6008,27 @@
       ]
     },
     "source:apps/frame-studio/src/editor/text/faces.test.ts": {
-      "fingerprint": "f124df2a1aa6a7e367aaaeb932fc7f63f429379a9c331c778a4b38394b8b9fa1",
+      "fingerprint": "ff795f70bd5dc5667ea4c4269c760d7476126f8f3629d8aace11a8f8b69c0468",
       "snapshot": {
-        "apps/frame-studio/src/editor/text/faces.test.ts": "98a1a5308218b62021170d22b19b64efb334b2d8c28eff7b8ba69ed497551a98"
+        "apps/frame-studio/src/editor/text/faces.test.ts": "0d7634e6c0e7df087aa714cf50c497d99bc0d8bc16c219cdf32bb3f328f14b75"
       },
-      "head": "340e3e9239d276ffd65fba46457051d5453dfcf3",
+      "head": "c50db7aa9c524d5251fe8090f1a52c572f3b5691",
       "outcome": "no-change",
-      "reason": "Adds the optional italicFallback on a frame's font (contract 1.19), documented in the schema and the root README, and honoured by Frame Studio's canvas; the only shipped skill, psd-import, covers the fonts a PSD export needs installed in Photoshop, not the fonts a frame ships or how their italic is drawn.",
+      "reason": "Tests cover the slant default and the upright opt-in. No frame-kit skill covers frame fonts or italics, so no skill guidance changes.",
       "evidence": [
-        "grep for font, italic and contract in packages/frame-kit/skills finds only Photoshop font installation and recipe fontSize; pnpm test passes (61 files, 631 tests); faces.test.ts passes"
+        "grep -rln -i 'italic|fonts:' packages/frame-kit/skills returned no files."
       ]
     },
     "source:apps/frame-studio/src/editor/text/faces.ts": {
-      "fingerprint": "c1080b5d18f8545e0df5dafebdaba63f1016f8b7da78d11f79aebe3e7fcdcbe1",
+      "fingerprint": "378efcd993b2edc0b6a720b481881c0637bc2252c5da28efcdb0048af4c1ac5b",
       "snapshot": {
-        "apps/frame-studio/src/editor/text/faces.ts": "6594036c40a38f09c0c4698cb32ac446562ac60981bb669cec3e16fe0210682e"
+        "apps/frame-studio/src/editor/text/faces.ts": "6b581a9a7dca9f824862311f8571dce0bfbf651294fcde7b041ab46925024f39"
       },
-      "head": "340e3e9239d276ffd65fba46457051d5453dfcf3",
+      "head": "c50db7aa9c524d5251fe8090f1a52c572f3b5691",
       "outcome": "no-change",
-      "reason": "Adds the optional italicFallback on a frame's font (contract 1.19), documented in the schema and the root README, and honoured by Frame Studio's canvas; the only shipped skill, psd-import, covers the fonts a PSD export needs installed in Photoshop, not the fonts a frame ships or how their italic is drawn.",
+      "reason": "Frame Studio's stand-ins follow the new default: only a family asking for upright gets italic stand-ins. No frame-kit skill covers frame fonts or italics, so no skill guidance changes.",
       "evidence": [
-        "grep for font, italic and contract in packages/frame-kit/skills finds only Photoshop font installation and recipe fontSize; pnpm test passes (61 files, 631 tests); faces.test.ts passes"
+        "grep -rln -i 'italic|fonts:' packages/frame-kit/skills returned no files."
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/oxc.ts": {

@@ -1053,12 +1053,14 @@ export const FrameFontSchema = z.object({
   /**
    * How italic text in this family is drawn when the family ships no italic
    * face: flavor, reminder text and the true name under a nickname.
-   * `"upright"`, the default, draws it in the family's upright faces as they
-   * are, the way a pixel or display font was drawn to be read. `"slant"`
-   * leaves it to the app to slant them, as a browser makes up an italic. A
-   * family with an italic face of its own draws that whatever this says.
-   * One entry of the family setting it sets it for the whole family.
-   * Added in contract 1.19: an older app draws it upright.
+   * `"slant"`, the default, leaves it to the app to slant its upright faces,
+   * as a browser makes up an italic, and as the app's own fonts with no
+   * italic are drawn. `"upright"` draws it in the upright faces as they are,
+   * for a pixel or display font that was never drawn to be slanted. A family
+   * with an italic face of its own draws that whatever this says. One entry
+   * of the family setting it sets it for the whole family.
+   * Added in contract 1.19, when `"upright"` was the default; the default is
+   * `"slant"` from 1.20. An app before 1.19 draws it upright.
    */
   italicFallback: z.enum(["upright", "slant"]).optional(),
   /**
