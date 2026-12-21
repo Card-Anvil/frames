@@ -12,6 +12,7 @@ import { errorText } from "@cardanvil/studio-ui/notify";
 import { useEffect, useState } from "react";
 import { LuCircleArrowUp, LuExternalLink } from "react-icons/lu";
 
+import { BarButton } from "#/components/BarButton";
 import { api } from "#/api";
 import type { PullRequest } from "#/bindings/PullRequest";
 import {
@@ -136,15 +137,17 @@ export function UpdatesDrawer({ root, previewDir }: UpdatesDrawerProps) {
       }}
     >
       <DrawerTrigger asChild>
-        <Button size="sm" variant="ghost">
-          <LuCircleArrowUp />
-          Updates
-          {count > 0 && (
-            <Badge size="sm" colorPalette="orange" variant="solid">
-              {count}
-            </Badge>
-          )}
-        </Button>
+        <BarButton
+          icon={<LuCircleArrowUp />}
+          label="Updates"
+          badge={
+            count > 0 && (
+              <Badge size="sm" colorPalette="orange" variant="solid">
+                {count}
+              </Badge>
+            )
+          }
+        />
       </DrawerTrigger>
       <DrawerContent>
         <DrawerHeader>

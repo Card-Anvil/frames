@@ -7,8 +7,10 @@ import {
   Input,
   Text,
   VStack,
+  useBreakpointValue,
 } from "@chakra-ui/react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { LuListTree, LuSlidersHorizontal } from "react-icons/lu";
 
 import type {
   CardShape,
@@ -39,6 +41,7 @@ import { KnobPanel } from "./components/KnobPanel.js";
 import { MaskPanel } from "./components/MaskPanel.js";
 import { SettingsPanel } from "./components/SettingsPanel.js";
 import { SharedEditDialog } from "./components/SharedEditDialog.js";
+import { SidePanel } from "./components/SidePanel.js";
 import { ToolbarSelect } from "./components/ToolbarSelect.js";
 import { FrameDrawer } from "./frame/FrameDrawer.js";
 import { useOpenFrame } from "#/stores/openFrame";
@@ -455,146 +458,209 @@ export function Editor(): React.JSX.Element {
 
   const editable = info?.writeEnabled === true;
 
+  // How much fits beside the card: both side panels from `lg`, the boxes from `md`, neither
+  // below. One that doesn't fit is a sheet over the card, one at a time.
+  const room = useBreakpointValue({ base: 0, md: 1, lg: 2 }) ?? 2;
+  const boxesDocked = room >= 1;
+  const settingsDocked = room >= 2;
+  const [sheet, setSheet] = useState<"boxes" | "settings">();
+  const toggleSheet = (next: "boxes" | "settings") => {
+    setSheet((open) => (open === next ? undefined : next));
+  };
+  const closeSheet = () => {
+    setSheet(undefined);
+  };
+
   return (
     <Grid templateRows="auto 1fr" h="full" minH="0">
-      <HStack gap="3" px="3" py="2" borderBottomWidth="1px" flexWrap="wrap">
-        <ToolbarSelect
-          label="Frame"
-          width="200px"
-          value={slug ?? ""}
-          options={frames.map((frame) => ({
-            value: frame.slug,
-            label: `${frame.name} (${frame.slug})`,
-          }))}
-          onChange={(next) => {
-            setSlug(next);
-            setSelected(undefined);
-          }}
-        />
-
-        <ToolbarSelect
-          label="Variant"
-          width="160px"
-          value={variant ?? BASE_VARIANT}
-          options={variants.map((entry) => ({
-            value: entry.variant ?? BASE_VARIANT,
-            label: entry.variant ?? "— base layouts",
-          }))}
-          onChange={(next) => {
-            setVariant(next === BASE_VARIANT ? null : next);
-          }}
-        />
-
-        <ToolbarSelect
-          label="Layout"
-          width="180px"
-          value={layout}
-          options={layouts.map((name) => ({ value: name, label: name }))}
-          onChange={setLayout}
-        />
-
-        <ToolbarSelect
-          label="Box set"
-          width="190px"
-          value={slotKey}
-          options={slotsHere
-            .filter((slot) => slot.kind === "boxes")
-            .map((slot) => ({ value: slot.key, label: slot.key }))}
-          onChange={setSlotKey}
-        />
-        {rotation !== undefined && (
-          <Badge
-            title={`This box set is read with the card turned ${String(rotation)}° clockwise. Its boxes are measured on the sheet as it then lies; collectorInfo stays on the unturned sheet. Change \`rotation\` in the frame's source.`}
-          >
-            turned {rotation}°
-          </Badge>
-        )}
-
-        {payload && (
-          <FrameDrawer
-            payload={payload}
-            artSlots={slotsHere.filter(
-              (slot) => slot.kind === "assets" || slot.kind === "masks",
-            )}
-            editable={editable}
+      <HStack gap="2" px="2" py="2" borderBottomWidth="1px" align="center">
+        {!boxesDocked && (
+          <PanelToggle
+            icon={<LuListTree />}
+            label="Boxes"
+            open={sheet === "boxes"}
+            onToggle={() => {
+              toggleSheet("boxes");
+            }}
           />
         )}
-
-        <Button
-          size="xs"
-          variant={showCardFace ? "solid" : "outline"}
-          onClick={() => {
-            setShowCardFace((on) => !on);
-          }}
+        {!settingsDocked && (
+          <PanelToggle
+            icon={<LuSlidersHorizontal />}
+            label="Settings"
+            open={sheet === "settings"}
+            onToggle={() => {
+              toggleSheet("settings");
+            }}
+          />
+        )}
+        {/* Wide, the controls wrap; narrow, they scroll in one row, leaving the card the room. */}
+        <HStack
+          flex="1"
+          minW="0"
+          gap="3"
+          flexWrap={{ base: "nowrap", md: "wrap" }}
+          overflowX={{ base: "auto", md: "visible" }}
+          scrollbarWidth="thin"
+          css={{ "& > *": { flexShrink: 0 } }}
         >
-          card face
-        </Button>
+          <ToolbarSelect
+            label="Frame"
+            width="200px"
+            value={slug ?? ""}
+            options={frames.map((frame) => ({
+              value: frame.slug,
+              label: `${frame.name} (${frame.slug})`,
+            }))}
+            onChange={(next) => {
+              setSlug(next);
+              setSelected(undefined);
+            }}
+          />
 
-        <ToolbarSelect
-          label="Sample text"
-          width="130px"
-          value={preset}
-          options={Object.keys(PRESETS).map((name) => ({
-            value: name,
-            label: `${name} text`,
-          }))}
-          onChange={(next) => {
-            setPreset(next);
-            applyPreset(next);
-          }}
-        />
+          <ToolbarSelect
+            label="Variant"
+            width="160px"
+            value={variant ?? BASE_VARIANT}
+            options={variants.map((entry) => ({
+              value: entry.variant ?? BASE_VARIANT,
+              label: entry.variant ?? "— base layouts",
+            }))}
+            onChange={(next) => {
+              setVariant(next === BASE_VARIANT ? null : next);
+            }}
+          />
 
-        {!editable && <Badge colorPalette="yellow">read-only</Badge>}
-        {composed.fallbackNote !== undefined && (
-          <Badge colorPalette="yellow" title={composed.fallbackNote}>
-            art fallback
-          </Badge>
-        )}
-        {payload?.stale === true && (
-          <Badge colorPalette="red">source has an error</Badge>
-        )}
-        <Text ml="auto" color="fg.muted" maxW="40%" truncate title={status}>
-          {status}
-        </Text>
+          <ToolbarSelect
+            label="Layout"
+            width="180px"
+            value={layout}
+            options={layouts.map((name) => ({ value: name, label: name }))}
+            onChange={setLayout}
+          />
+
+          <ToolbarSelect
+            label="Box set"
+            width="190px"
+            value={slotKey}
+            options={slotsHere
+              .filter((slot) => slot.kind === "boxes")
+              .map((slot) => ({ value: slot.key, label: slot.key }))}
+            onChange={setSlotKey}
+          />
+          {rotation !== undefined && (
+            <Badge
+              title={`This box set is read with the card turned ${String(rotation)}° clockwise. Its boxes are measured on the sheet as it then lies; collectorInfo stays on the unturned sheet. Change \`rotation\` in the frame's source.`}
+            >
+              turned {rotation}°
+            </Badge>
+          )}
+
+          {payload && (
+            <FrameDrawer
+              payload={payload}
+              artSlots={slotsHere.filter(
+                (slot) => slot.kind === "assets" || slot.kind === "masks",
+              )}
+              editable={editable}
+            />
+          )}
+
+          <Button
+            size="xs"
+            variant={showCardFace ? "solid" : "outline"}
+            onClick={() => {
+              setShowCardFace((on) => !on);
+            }}
+          >
+            card face
+          </Button>
+
+          <ToolbarSelect
+            label="Sample text"
+            width="130px"
+            value={preset}
+            options={Object.keys(PRESETS).map((name) => ({
+              value: name,
+              label: `${name} text`,
+            }))}
+            onChange={(next) => {
+              setPreset(next);
+              applyPreset(next);
+            }}
+          />
+
+          {!editable && <Badge colorPalette="yellow">read-only</Badge>}
+          {composed.fallbackNote !== undefined && (
+            <Badge colorPalette="yellow" title={composed.fallbackNote}>
+              art fallback
+            </Badge>
+          )}
+          {payload?.stale === true && (
+            <Badge colorPalette="red">source has an error</Badge>
+          )}
+          <Text
+            ml="auto"
+            color="fg.muted"
+            maxW={{ base: "12rem", md: "40%" }}
+            truncate
+            title={status}
+          >
+            {status}
+          </Text>
+        </HStack>
       </HStack>
 
-      <Grid templateColumns="260px 1fr 300px" minH="0">
-        <VStack
-          align="stretch"
-          gap="0"
-          borderRightWidth="1px"
-          overflowY="auto"
-          p="2"
+      <Grid
+        templateColumns={
+          settingsDocked
+            ? "260px minmax(0, 1fr) 300px"
+            : boxesDocked
+              ? "240px minmax(0, 1fr)"
+              : "minmax(0, 1fr)"
+        }
+        minH="0"
+        // The side panels' sheets sit over the canvas's edges.
+        position="relative"
+      >
+        <SidePanel
+          side="start"
+          title="Boxes"
+          docked={boxesDocked}
+          open={sheet === "boxes"}
+          onClose={closeSheet}
         >
-          <BoxListbox
-            boxes={boxes}
-            selected={selected}
-            hidden={hidden}
-            overflow={overflow}
-            onSelect={setSelected}
-            onToggleHidden={(key) => {
-              setHidden((current) => {
-                const next = new Set(current);
-                if (!next.delete(key)) {
-                  next.add(key);
-                }
-                return next;
-              });
-            }}
-          />
+          <VStack align="stretch" gap="0" p="2">
+            <BoxListbox
+              boxes={boxes}
+              selected={selected}
+              hidden={hidden}
+              overflow={overflow}
+              onSelect={setSelected}
+              onToggleHidden={(key) => {
+                setHidden((current) => {
+                  const next = new Set(current);
+                  if (!next.delete(key)) {
+                    next.add(key);
+                  }
+                  return next;
+                });
+              }}
+            />
 
-          <MaskPanel
-            masks={masks}
-            enabled={maskOverride}
-            onToggle={(id) => {
-              const next = new Set(maskOverride);
-              if (!next.delete(id)) {
-                next.add(id);
-              }
-              setMaskChoice({ key: maskKey, ids: next });
-            }}
-          />
-        </VStack>
+            <MaskPanel
+              masks={masks}
+              enabled={maskOverride}
+              onToggle={(id) => {
+                const next = new Set(maskOverride);
+                if (!next.delete(id)) {
+                  next.add(id);
+                }
+                setMaskChoice({ key: maskKey, ids: next });
+              }}
+            />
+          </VStack>
+        </SidePanel>
 
         {view ? (
           <CanvasPanel
@@ -644,7 +710,13 @@ export function Editor(): React.JSX.Element {
           />
         )}
 
-        <Box borderLeftWidth="1px" overflowY="auto">
+        <SidePanel
+          side="end"
+          title="Settings"
+          docked={settingsDocked}
+          open={sheet === "settings"}
+          onClose={closeSheet}
+        >
           <CardShapePanel
             shape={shape}
             useNyxBorder={useNyxBorder}
@@ -751,8 +823,34 @@ export function Editor(): React.JSX.Element {
               fontFamilies={fontFamilies}
             />
           )}
-        </Box>
+        </SidePanel>
       </Grid>
     </Grid>
+  );
+}
+
+/** The toolbar button that opens a side panel's sheet, when the window has no room to dock it. */
+function PanelToggle({
+  icon,
+  label,
+  open,
+  onToggle,
+}: {
+  readonly icon: React.ReactNode;
+  readonly label: string;
+  readonly open: boolean;
+  readonly onToggle: () => void;
+}) {
+  return (
+    <Button
+      size="xs"
+      variant={open ? "solid" : "outline"}
+      aria-pressed={open}
+      flexShrink="0"
+      onClick={onToggle}
+    >
+      {icon}
+      {label}
+    </Button>
   );
 }

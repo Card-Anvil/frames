@@ -15,6 +15,7 @@ import { errorText, showError, showSuccess } from "@cardanvil/studio-ui/notify";
 import { useEffect, useState } from "react";
 import { LuExternalLink, LuRocket } from "react-icons/lu";
 
+import { BarButton } from "#/components/BarButton";
 import { api } from "#/api";
 import type { Bump } from "#/bindings/Bump";
 import type { ReleaseStatus } from "#/bindings/ReleaseStatus";
@@ -192,10 +193,7 @@ export function ReleaseDialog({ root }: ReleaseDialogProps) {
       }}
     >
       <DialogTrigger asChild>
-        <Button size="sm" variant="ghost">
-          <LuRocket />
-          Release
-        </Button>
+        <BarButton icon={<LuRocket />} label="Release" />
       </DialogTrigger>
       <DialogContent>
         <DialogHeader>

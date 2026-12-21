@@ -16,8 +16,8 @@
         "title": "Frame Studio",
         "width": 1100,
         "height": 720,
-        "minWidth": 720,
-        "minHeight": 480,
+        "minWidth": 360,
+        "minHeight": 400,
         "create": false
       }
     ],

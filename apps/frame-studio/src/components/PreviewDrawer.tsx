@@ -23,6 +23,7 @@ import {
   DrawerTrigger,
 } from "#/components/ui/drawer";
 import type { PreviewStatus } from "#/sidecarProtocol";
+import { BarButton } from "#/components/BarButton";
 
 export interface PreviewDrawerProps {
   /** The folder the preview build writes to, the same for every repository. */
@@ -118,10 +119,11 @@ export function PreviewDrawer({ previewDir, status }: PreviewDrawerProps) {
   return (
     <DrawerRoot size="md">
       <DrawerTrigger asChild>
-        <Button size="sm" variant="outline">
-          <LuMonitorUp />
-          Preview in Card Anvil
-        </Button>
+        <BarButton
+          variant="outline"
+          icon={<LuMonitorUp />}
+          label="Preview in Card Anvil"
+        />
       </DrawerTrigger>
       <DrawerContent>
         <DrawerHeader>

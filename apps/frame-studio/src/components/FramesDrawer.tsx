@@ -24,6 +24,7 @@ import {
 import { getFrame, getFrames, subscribe } from "#/editor/api/client";
 import type { FrameSummary, Problem } from "#/editor/api/types";
 import { useOpenFrame } from "#/stores/openFrame";
+import { BarButton } from "#/components/BarButton";
 
 /** How a frame's newest load went, in a word and a colour. */
 export function statusOf(frame: FrameSummary): {
@@ -152,15 +153,17 @@ export function FramesDrawer() {
       }}
     >
       <DrawerTrigger asChild>
-        <Button size="sm" variant="ghost">
-          <LuLayoutGrid />
-          Frames
-          {failing > 0 && (
-            <Badge size="sm" colorPalette="red" variant="solid">
-              {failing}
-            </Badge>
-          )}
-        </Button>
+        <BarButton
+          icon={<LuLayoutGrid />}
+          label="Frames"
+          badge={
+            failing > 0 && (
+              <Badge size="sm" colorPalette="red" variant="solid">
+                {failing}
+              </Badge>
+            )
+          }
+        />
       </DrawerTrigger>
       <DrawerContent>
         <DrawerHeader>

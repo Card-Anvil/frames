@@ -21,6 +21,7 @@ import {
   LuRefreshCw,
 } from "react-icons/lu";
 
+import { BarButton } from "#/components/BarButton";
 import { api } from "#/api";
 import type { ChangeKind } from "#/bindings/ChangeKind";
 import type { FileChange } from "#/bindings/FileChange";
@@ -265,15 +266,17 @@ export function ChangesDrawer({ root }: ChangesDrawerProps) {
       }}
     >
       <DrawerTrigger asChild>
-        <Button size="sm" variant="ghost">
-          <LuGitCommitHorizontal />
-          Changes
-          {count > 0 && (
-            <Badge size="sm" colorPalette="teal" variant="solid">
-              {count}
-            </Badge>
-          )}
-        </Button>
+        <BarButton
+          icon={<LuGitCommitHorizontal />}
+          label="Changes"
+          badge={
+            count > 0 && (
+              <Badge size="sm" colorPalette="teal" variant="solid">
+                {count}
+              </Badge>
+            )
+          }
+        />
       </DrawerTrigger>
       <DrawerContent>
         <DrawerHeader>

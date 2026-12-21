@@ -1,15 +1,8 @@
-import {
-  Box,
-  Button,
-  Center,
-  Flex,
-  Grid,
-  Spinner,
-  Text,
-} from "@chakra-ui/react";
+import { Box, Center, Flex, Grid, Spinner, Text } from "@chakra-ui/react";
 import { LuFolderClosed } from "react-icons/lu";
 
 import { AppHeader } from "#/components/AppHeader";
+import { BarButton } from "#/components/BarButton";
 import { ChangesDrawer } from "#/components/changes/ChangesDrawer";
 import { FramesDrawer } from "#/components/FramesDrawer";
 import { ReleaseDialog } from "#/components/release/ReleaseDialog";
@@ -20,6 +13,7 @@ import { PublishButton } from "#/components/PublishButton";
 import { RepoAccessNotice } from "#/components/RepoAccessNotice";
 import { ScaffoldNotice } from "#/components/ScaffoldNotice";
 import { PreviewDrawer } from "#/components/PreviewDrawer";
+import { RepoBar } from "#/components/RepoBar";
 import { SetupScreen } from "#/components/setup/SetupScreen";
 import { StartScreen } from "#/components/StartScreen";
 import { Editor } from "#/editor/Editor";
@@ -40,71 +34,84 @@ export function App() {
   return (
     // The header stays put; the rest fills the window under it.
     <Grid templateRows="auto 1fr" h="100dvh">
-      <AppHeader subtitle={root === null ? undefined : folderName(root)}>
-        {repo.state && (
-          <PreviewDrawer
-            previewDir={repo.state.previewDir}
-            status={repo.state.preview}
+      <AppHeader subtitle={root === null ? undefined : folderName(root)} />
+      <Flex as="main" direction="column" minH="0" overflow="hidden">
+        {root !== null && repo.state && (
+          // Its frames' actions wait for them to load: until then the sidecar has no repository
+          // to change.
+          <RepoBar
+            start={
+              repo.state.preview != null && (
+                <>
+                  <FramesDrawer key={`frames-${root}`} />
+                  <NewFrameDialog />
+                  <PreviewDrawer
+                    previewDir={repo.state.previewDir}
+                    status={repo.state.preview}
+                  />
+                </>
+              )
+            }
+            end={
+              <>
+                {repo.state.preview != null && (
+                  <>
+                    <ChangesDrawer key={`changes-${root}`} root={root} />
+                    <PublishButton key={root} root={root} />
+                    <ReleaseDialog key={`release-${root}`} root={root} />
+                    <UpdatesDrawer
+                      key={`updates-${root}`}
+                      root={root}
+                      previewDir={repo.state.previewDir}
+                    />
+                  </>
+                )}
+                <BarButton
+                  icon={<LuFolderClosed />}
+                  label="Close repository"
+                  onClick={() => void repo.close()}
+                />
+              </>
+            }
           />
         )}
-        {/* Once its frames have loaded: until then the sidecar has no repository to change. */}
-        {root !== null && repo.state?.preview != null && (
-          <>
-            <FramesDrawer key={`frames-${root}`} />
-            <NewFrameDialog />
-            <PublishButton key={root} root={root} />
-            <ChangesDrawer key={`changes-${root}`} root={root} />
-            <ReleaseDialog key={`release-${root}`} root={root} />
-            <UpdatesDrawer
-              key={`updates-${root}`}
-              root={root}
-              previewDir={repo.state.previewDir}
+        <Box flex="1" minH="0">
+          {repo.state === undefined ? (
+            <Center h="full">
+              <Spinner size="lg" />
+            </Center>
+          ) : root === null && !setup.done ? (
+            <SetupScreen onDone={setup.finish} />
+          ) : root === null ? (
+            <StartScreen
+              onSetup={setup.reopen}
+              onCreate={repo.create}
+              opening={repo.opening}
+              onOpen={(next) => void repo.open(next)}
             />
-          </>
-        )}
-        {root !== null && (
-          <Button size="sm" variant="ghost" onClick={() => void repo.close()}>
-            <LuFolderClosed />
-            Close repository
-          </Button>
-        )}
-      </AppHeader>
-      <Box as="main" minH="0" overflow="hidden">
-        {repo.state === undefined ? (
-          <Center h="full">
-            <Spinner size="lg" />
-          </Center>
-        ) : root === null && !setup.done ? (
-          <SetupScreen onDone={setup.finish} />
-        ) : root === null ? (
-          <StartScreen
-            onSetup={setup.reopen}
-            onCreate={repo.create}
-            opening={repo.opening}
-            onOpen={(next) => void repo.open(next)}
-          />
-        ) : repo.state.install ? (
-          <InstallScreen
-            root={root}
-            status={repo.state.install}
-            onRetry={() => void repo.retryInstall()}
-          />
-        ) : !kitReady ? (
-          <Center h="full" gap="3">
-            <Spinner size="sm" />
-            <Text>Loading the repository&apos;s frame-kit…</Text>
-          </Center>
-        ) : (
-          // Keyed by folder: another repository starts the editor afresh.
-          <Flex key={root} direction="column" h="full">
-            {repo.state.preview !== null && <ScaffoldNotice />}
-            <RepoAccessNotice root={root} />
-            <Box flex="1" minH="0">
-              <Editor />
-            </Box>
-          </Flex>
-        )}
-      </Box>
+          ) : repo.state.install ? (
+            <InstallScreen
+              root={root}
+              status={repo.state.install}
+              onRetry={() => void repo.retryInstall()}
+            />
+          ) : !kitReady ? (
+            <Center h="full" gap="3">
+              <Spinner size="sm" />
+              <Text>Loading the repository&apos;s frame-kit…</Text>
+            </Center>
+          ) : (
+            // Keyed by folder: another repository starts the editor afresh.
+            <Flex key={root} direction="column" h="full">
+              {repo.state.preview !== null && <ScaffoldNotice />}
+              <RepoAccessNotice root={root} />
+              <Box flex="1" minH="0">
+                <Editor />
+              </Box>
+            </Flex>
+          )}
+        </Box>
+      </Flex>
     </Grid>
   );
 }

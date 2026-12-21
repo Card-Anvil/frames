@@ -12,12 +12,13 @@ const HEADER_ACTIONS: ReactNode[] = [<UpdateButton key="update" />];
 export interface AppHeaderProps {
   /** The open repository's name, shown after the app's. */
   readonly subtitle?: string;
-  /** The open repository's buttons, before the app's own. */
-  readonly children?: ReactNode;
 }
 
-/** The app's header: its name, then its buttons. */
-export function AppHeader({ subtitle, children }: AppHeaderProps) {
+/**
+ * The app's header: its name, then the app's own buttons. It's the window's title bar, so it
+ * holds only what belongs to the app; the open repository's actions are in `RepoBar` below it.
+ */
+export function AppHeader({ subtitle }: AppHeaderProps) {
   const frame = windowFrame();
   return (
     <HStack
@@ -45,15 +46,21 @@ export function AppHeader({ subtitle, children }: AppHeaderProps) {
         py="2"
         minW="0"
       >
-        Frame Studio
+        {/* Below `sm`, the repository's name has the room; the app's is still the heading's. */}
+        <Text
+          as="span"
+          flexShrink="0"
+          srOnly={subtitle === undefined ? undefined : { smDown: true }}
+        >
+          Frame Studio
+        </Text>
         {subtitle !== undefined && (
           <Text as="span" fontWeight="normal" color="fg.muted" truncate>
             {subtitle}
           </Text>
         )}
       </Heading>
-      <HStack gap="2" pe="4">
-        {children}
+      <HStack gap="2" pe={{ base: "2", sm: "4" }} flexShrink="0">
         {HEADER_ACTIONS}
         <ColorModeButton />
       </HStack>
