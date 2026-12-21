@@ -137,6 +137,10 @@ export const api = {
   /** Commits what is staged; the repository's pre-commit hook runs, and its refusal is the error. */
   gitCommit: (dir: string, message: string) =>
     invoke<undefined>("git_commit", { dir, message }),
+  /**
+   * Brings in GitHub's commits, putting this copy's after them; refuses, changing nothing, when
+   * both sides change the same lines or GitHub's commits change an uncommitted file.
+   */
   gitPull: (dir: string) => invoke<undefined>("git_pull", { dir }),
   gitPush: (dir: string) => invoke<undefined>("git_push", { dir }),
   /** The repository's latest release, and its newest `release.yml` run (`src-tauri/src/release.rs`). */

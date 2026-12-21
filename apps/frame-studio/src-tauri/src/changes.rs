@@ -9,7 +9,7 @@ use std::sync::Arc;
 use frame_studio_core::branches::{
     BRANCH_FORMAT, BRANCH_REFS, Branch, SwitchedBranch, parse_branches, switch_error, touches_dependencies,
 };
-use frame_studio_core::changes::{FileChange, RepoChanges, parse_status, suggest_message};
+use frame_studio_core::changes::{FileChange, RepoChanges, parse_status, pull_blockers, pull_error, suggest_message};
 use frame_studio_core::publish::{git_auth_env, noreply_email};
 use tauri::State;
 
@@ -215,24 +215,79 @@ pub async fn git_commit(dir: String, message: String, sidecar: State<'_, Arc<Sid
     .await
 }
 
-/// Brings in what's new on GitHub, when this branch hasn't moved on its own; otherwise says so,
-/// rather than leaving a merge to sort out.
+/// Whether Git is partway through a rebase it stopped.
+fn rebasing(dir: &Path, bin_dir: &str) -> bool {
+    ["rebase-merge", "rebase-apply"].iter().any(|name| {
+        run_git(dir, bin_dir, &["rev-parse", "--git-path", name], &[])
+            .is_ok_and(|output| dir.join(String::from_utf8_lossy(&output.stdout).trim()).exists())
+    })
+}
+
+/// Brings in what's new on GitHub. Commits made here that GitHub hasn't got are put after GitHub's
+/// (a rebase), so a branch with commits on both sides can still pull, then push, and never lands
+/// in a merge. Uncommitted changes are set aside and put back; when GitHub's commits change the
+/// same files, or the two sides' commits change the same lines, it changes nothing and says so.
 #[tauri::command]
 pub async fn git_pull(dir: String, sidecar: State<'_, Arc<Sidecar>>) -> Result<(), String> {
     let bin_dir = bin_dir(&sidecar).await?;
     let env = auth_env().await?;
+    // Putting commits after GitHub's makes them again, as whoever commits here.
+    let account = match saved_token().await? {
+        Some(token) => user_for(&token).await.ok().flatten(),
+        None => None,
+    };
     blocking(move || {
-        run_git(Path::new(&dir), &bin_dir, &["pull", "--ff-only", "--quiet"], &env)
-            .map(|_| ())
-            .map_err(|error| {
-                if error.contains("Not possible to fast-forward") || error.contains("diverge") {
-                    "This copy and GitHub's have both changed since they last matched, so they can't \
-                     simply be brought together. Push nothing yet: ask for help, or sort it out in Git."
-                        .to_owned()
-                } else {
-                    error
-                }
-            })
+        let dir = Path::new(&dir);
+        run_git(dir, &bin_dir, &["fetch", "--quiet", "origin"], &env)?;
+        let status = run_git(
+            dir,
+            &bin_dir,
+            &["status", "--porcelain=v2", "--branch", "-z", "--untracked-files=all"],
+            &[],
+        )?;
+        let changes = parse_status(&String::from_utf8_lossy(&status.stdout));
+        if changes.upstream.is_none() {
+            return Err("This branch isn't on GitHub yet: push it first.".into());
+        }
+        if !changes.conflicted.is_empty() {
+            return Err(pull_error("unmerged"));
+        }
+        let incoming = run_git(dir, &bin_dir, &["diff", "--name-only", "-z", "HEAD...@{upstream}"], &[])?;
+        let blockers = pull_blockers(&changes, &String::from_utf8_lossy(&incoming.stdout));
+        if !blockers.is_empty() {
+            return Err(format!(
+                "GitHub's commits change files you've changed and not committed: {}. Commit or \
+                 discard those changes, then pull.",
+                blockers.join(", ")
+            ));
+        }
+        let mut identity = match &account {
+            Some(user) => {
+                let name = user
+                    .name
+                    .clone()
+                    .filter(|name| !name.is_empty())
+                    .unwrap_or(user.login.clone());
+                identity_env(dir, &bin_dir, &name, &noreply_email(user.id, &user.login))
+            }
+            None => vec![],
+        };
+        // A rebase opens no editor here: there's no one at a terminal to close it.
+        identity.push(("GIT_EDITOR".to_owned(), "true".to_owned()));
+        run_git(
+            dir,
+            &bin_dir,
+            &["rebase", "--autostash", "--quiet", "@{upstream}"],
+            &identity,
+        )
+        .map(|_| ())
+        .map_err(|error| {
+            // Back to where it started, uncommitted changes and all.
+            if rebasing(dir, &bin_dir) {
+                let _ = run_git(dir, &bin_dir, &["rebase", "--abort"], &[]);
+            }
+            pull_error(&error)
+        })
     })
     .await
 }
