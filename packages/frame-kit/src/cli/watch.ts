@@ -3,7 +3,7 @@ import path from "node:path";
 import { type BuildOptions, buildFrames } from "./build.js";
 import { discoverFrames } from "./discover.js";
 import { invalidateFrameModules, startFrameServer } from "./loadFrame.js";
-import { Reporter, formatProblem } from "./report.js";
+import { type Problem, Reporter, formatProblem } from "./report.js";
 import { type SourceWatcher, startSourceWatcher } from "./sourceWatcher.js";
 
 export interface WatchOptions extends BuildOptions {
@@ -11,46 +11,71 @@ export interface WatchOptions extends BuildOptions {
   onBuild?: (summary: string) => void;
 }
 
+/** One rebuild, as `startWatch` reports it. */
+export interface WatchBuild {
+  /** The frames written this time. */
+  readonly frames: readonly string[];
+  readonly problems: readonly Problem[];
+  readonly milliseconds: number;
+  /** When the rebuild finished, as an ISO time. */
+  readonly at: string;
+}
+
+export interface StartWatchOptions extends BuildOptions {
+  /** Called after every rebuild, including the first. */
+  onBuild?: (build: WatchBuild) => void;
+  /** Called when a rebuild throws rather than reporting problems. */
+  onError?: (error: unknown) => void;
+}
+
+/** A running watch build; `close` stops it. */
+export interface WatchHandle {
+  close: () => Promise<void>;
+}
+
 const plural = (n: number) => `${String(n)} frame${n === 1 ? "" : "s"}`;
 
 /**
- * Rebuilds frames as their sources change, until the process is interrupted.
+ * Builds every frame, then rebuilds the ones whose sources change, until
+ * closed.
  *
  * One Vite server stays alive for the whole session — starting one costs a
  * second or two — and its module graph is dropped before each rebuild so an
  * edit is actually seen. See `invalidateFrameModules`.
  *
  * Debouncing, ignore rules and the non-overlapping drain live in
- * `startSourceWatcher`, shared with `frame-kit studio`.
+ * `startSourceWatcher`, shared with the studio.
  */
-export async function watchFrames(options: WatchOptions): Promise<void> {
+export async function startWatch(
+  options: StartWatchOptions,
+): Promise<WatchHandle> {
   const root = path.resolve(options.root);
   const outDir = path.resolve(options.outDir);
-  const report =
-    options.onBuild ??
-    ((summary: string) => {
-      console.log(summary);
-    });
-
   const frameServer = await startFrameServer(root);
   let watcher: SourceWatcher | undefined;
 
-  function runBuild(only: string[] | undefined): Promise<void> {
+  async function runBuild(only: string[] | undefined): Promise<void> {
     invalidateFrameModules(frameServer);
     const reporter = new Reporter();
     const started = Date.now();
-    return buildFrames(
-      { ...options, ...(only === undefined ? {} : { only }) },
-      reporter,
-      frameServer,
-    ).then(({ frames }) => {
-      for (const problem of reporter.problems) {
-        console.error(`${problem.severity}: ${formatProblem(problem)}`);
-      }
-      report(
-        `${plural(frames.length)} rebuilt in ${String(Date.now() - started)}ms`,
+    try {
+      const { frames } = await buildFrames(
+        { ...options, ...(only === undefined ? {} : { only }) },
+        reporter,
+        frameServer,
       );
-    });
+      options.onBuild?.({
+        frames: frames.map((frame) => frame.loaded.discovered.slug),
+        problems: reporter.problems,
+        milliseconds: Date.now() - started,
+        at: new Date().toISOString(),
+      });
+    } catch (error) {
+      if (!options.onError) {
+        throw error;
+      }
+      options.onError(error);
+    }
   }
 
   try {
@@ -71,7 +96,39 @@ export async function watchFrames(options: WatchOptions): Promise<void> {
         await runBuild(slugs);
       },
     });
+  } catch (error) {
+    await frameServer.close();
+    throw error;
+  }
 
+  return {
+    close: async () => {
+      watcher?.close();
+      await frameServer.close();
+    },
+  };
+}
+
+/** `frame-kit build --watch`: rebuilds until the process is interrupted. */
+export async function watchFrames(options: WatchOptions): Promise<void> {
+  const report =
+    options.onBuild ??
+    ((summary: string) => {
+      console.log(summary);
+    });
+
+  const handle = await startWatch({
+    ...options,
+    onBuild: (build) => {
+      for (const problem of build.problems) {
+        console.error(`${problem.severity}: ${formatProblem(problem)}`);
+      }
+      report(
+        `${plural(build.frames.length)} rebuilt in ${String(build.milliseconds)}ms`,
+      );
+    },
+  });
+  try {
     report("Watching for changes. Press Ctrl+C to stop.");
     await new Promise<void>((resolve) => {
       const stop = () => {
@@ -81,8 +138,7 @@ export async function watchFrames(options: WatchOptions): Promise<void> {
       process.once("SIGTERM", stop);
     });
   } finally {
-    watcher?.close();
-    await frameServer.close();
+    await handle.close();
   }
 }
 

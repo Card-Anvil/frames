@@ -7,11 +7,11 @@ import { validateFrames } from "./api.js";
 import { buildFrames } from "./build.js";
 import { describeBytes } from "./bundle.js";
 import { PackagingError } from "./errors.js";
+import { migrateFrames } from "./migrate.js";
 import { runPsd } from "./psd/command.js";
 import { Reporter, inGitHubActions } from "./report.js";
 import { SCHEMA_NAMES, type SchemaName, toJsonSchema } from "./schema.js";
 import { stableStringify } from "./stableJson.js";
-import { runStudio } from "./studio/serve.js";
 import { type Rect, trimImages } from "./trim.js";
 import { watchFrames } from "./watch.js";
 
@@ -22,12 +22,13 @@ Usage:
   frame-kit build --out <dir> [options]  check every frame, then pack each one
   frame-kit schema <name> [--out <file>] print a format as JSON Schema
                                          (${SCHEMA_NAMES.join(" | ")})
-  frame-kit studio [options]             open the visual box editor
   frame-kit trim <png...> [options]      cut images down to their visible
                                          pixels, and say where they sit
   frame-kit psd <export|assets> ...      build frame assets from a layered
                                          Photoshop template, per a recipe
                                          (see frame-kit psd --help)
+  frame-kit migrate --from <x.y.z>       rewrite the frames for this frame-kit,
+                                         after upgrading from version x.y.z
   frame-kit --help
   frame-kit --version
 
@@ -46,26 +47,19 @@ build only:
                         in the index
   --watch               rebuild a frame whenever its source changes
 
+migrate only:
+  --from <x.y.z>        the frame-kit the frames were written for (required)
+  --dry-run             say which files would change, write nothing
+
 trim only:
   --shared              cut every image to one rectangle holding all of their
                         visible pixels, so they keep one position on the sheet
   --out <dir>           write trimmed images here instead of replacing them
   --dry-run             say what would be cut, write nothing
 
-studio only:
-  --port <n>            port to serve on (default: 4620)
-  --host <h>            interface to bind (default: 127.0.0.1)
-  --open                open the studio in your browser
-  --dev                 serve the studio's own UI from source, with hot
-                        reloading (only inside the frames workspace)
-  --no-write            serve read-only; refuse every edit
-
 A trimmed image keeps its pixels exactly, and records where it sits on the
 sheet so a second trim still reports that position. Put the position in the
 frame where the field asks for one, such as a Saga's bannerOrigin.
-
-The studio edits the literals in your source when you drag a box, so run it on
-a clean working tree. It needs TypeScript installed to find them.
 
 A frame is any directory containing a frame.meta.json. One with "private": true
 is checked by validate but never built.
@@ -324,6 +318,61 @@ async function runTrim(argv: string[]): Promise<number> {
   return EXIT.ok;
 }
 
+async function runMigrate(argv: string[]): Promise<number> {
+  let values: {
+    from?: string | undefined;
+    root?: string | undefined;
+    "dry-run"?: boolean | undefined;
+    json?: boolean | undefined;
+  };
+  try {
+    ({ values } = parseArgs({
+      args: argv,
+      options: {
+        from: { type: "string" },
+        root: { type: "string" },
+        "dry-run": { type: "boolean" },
+        json: { type: "boolean" },
+      },
+      strict: true,
+    }));
+  } catch (cause) {
+    console.error(
+      `${cause instanceof Error ? cause.message : String(cause)}\n\n${USAGE}`,
+    );
+    return EXIT.usage;
+  }
+  if (values.from === undefined) {
+    console.error(`migrate needs --from <x.y.z>.\n\n${USAGE}`);
+    return EXIT.usage;
+  }
+  const result = await migrateFrames({
+    root: path.resolve(values.root ?? process.cwd()),
+    from: values.from,
+    to: await packageVersion(),
+    dryRun: values["dry-run"] === true,
+  });
+  if (values.json === true) {
+    console.log(JSON.stringify(result));
+    return EXIT.ok;
+  }
+  if (result.ran.length === 0) {
+    console.log(
+      `Nothing to change: frames written for ${values.from} work as they are.`,
+    );
+    return EXIT.ok;
+  }
+  for (const codemod of result.ran) {
+    console.log(`${codemod.version}: ${codemod.summary}`);
+  }
+  const verb = values["dry-run"] === true ? "Would change" : "Changed";
+  console.log(`\n${verb} ${String(result.changed.length)} files:`);
+  for (const file of result.changed) {
+    console.log(`  ${file}`);
+  }
+  return EXIT.ok;
+}
+
 function isSchemaName(name: string): name is SchemaName {
   return (SCHEMA_NAMES as string[]).includes(name);
 }
@@ -377,14 +426,14 @@ async function main(argv: string[]): Promise<number> {
   if (command === "schema") {
     return await runSchema(argv.slice(1));
   }
-  if (command === "studio") {
-    return await runStudio(argv.slice(1));
-  }
   if (command === "trim") {
     return await runTrim(argv.slice(1));
   }
   if (command === "psd") {
     return await runPsd(argv.slice(1));
+  }
+  if (command === "migrate") {
+    return await runMigrate(argv.slice(1));
   }
   if (command !== "validate" && command !== "build") {
     console.error(`Unknown command "${command}".\n\n${USAGE}`);

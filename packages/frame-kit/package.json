@@ -34,6 +34,10 @@
       "types": "./src/cli/index.ts",
       "default": "./src/cli/index.ts"
     },
+    "./studio": {
+      "types": "./src/studio/index.ts",
+      "default": "./src/studio/index.ts"
+    },
     "./package.json": "./package.json"
   },
   "peerDependencies": {
@@ -42,9 +46,11 @@
     "typescript": "^6"
   },
   "scripts": {
-    "build:lib": "tsc -p tsconfig.build.json && node dist/cli/emitSchemas.js",
-    "build": "pnpm run build:lib && pnpm --filter @cardanvil/frame-studio build",
+    "build": "tsc -p tsconfig.build.json && node dist/cli/emitSchemas.js",
     "prepublishOnly": "pnpm run build"
+  },
+  "frameStudio": {
+    "api": "1.0"
   },
   "publishConfig": {
     "access": "public",
@@ -64,6 +70,10 @@
       "./packaging": {
         "types": "./dist/cli/index.d.ts",
         "default": "./dist/cli/index.js"
+      },
+      "./studio": {
+        "types": "./dist/studio/index.d.ts",
+        "default": "./dist/studio/index.js"
       },
       "./package.json": "./package.json"
     }

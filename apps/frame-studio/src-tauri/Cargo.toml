@@ -1,0 +1,45 @@
+[package]
+name = "frame-studio"
+description = "Frame Studio"
+version.workspace = true
+edition.workspace = true
+publish = false
+
+[lib]
+# `_lib`, so it doesn't collide with the binary on Windows (cargo#8519).
+name = "frame_studio_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+frame-studio-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tauri-plugin-opener = "2"
+# GitHub's API, over rustls with ring, as the updater does: no OpenSSL to find, and one crypto
+# provider in the app.
+reqwest = { version = "0.13", default-features = false, features = [
+  "json",
+  "rustls-no-provider",
+  "charset",
+  "http2",
+  "system-proxy",
+] }
+rustls = { version = "0.23", default-features = false, features = [
+  "ring",
+  "std",
+] }
+tokio = { version = "1", features = ["time", "sync"] }
+# Paths without Windows' `\\?\` prefix, which Node can't run a script from.
+dunce = "1"
+# The GitHub token, in the platform's keychain.
+keyring = "4"
+
+# Desktop only: phones update through their stores.
+[target.'cfg(not(any(target_os = "android", target_os = "ios")))'.dependencies]
+tauri-plugin-process = "2"
+tauri-plugin-updater = "2"

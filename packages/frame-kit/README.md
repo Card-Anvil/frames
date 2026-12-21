@@ -10,9 +10,10 @@ pnpm add -D @cardanvil/frame-kit zod
 `zod` is a peer dependency — the frame types are inferred from zod schemas, so you and this package
 must share one copy.
 
-> **Building a frame?** Start from
-> [Card-Anvil/frame-template](https://github.com/Card-Anvil/frame-template) instead of wiring this up
-> by hand. This package is the contract underneath it.
+> **Building a frame?** Start with
+> [Frame Studio](https://github.com/Card-Anvil/frames/tree/trunk/apps/frame-studio), which makes a
+> repository set up for it, instead of wiring this up by hand. This package is the contract
+> underneath it.
 
 ## A frame is data
 
@@ -74,6 +75,7 @@ const collectorBounds = {
 | `@cardanvil/frame-kit`           | The schemas (`FrameSchema`, `LayoutConfigSchema`, `FrameAssetsSchema`, …), the inferred types (`Frame`, `LayoutConfig`, `CardBoxes`, `TextBox`, `Layout`), and the authoring helpers |
 | `@cardanvil/frame-kit/manifest`  | The distributable format: `frameToManifest`, `manifestToFrame`, `walkAssets`, `FrameManifestSchema`, `isContractCompatible`, `assertDeclarative`                                     |
 | `@cardanvil/frame-kit/packaging` | The packaging tools the CLI is built on: `validateFrames`, `buildFrames`, `FrameIndexSchema`. Needs Node and Vite, so it is deliberately not on the main entry point                 |
+| `@cardanvil/frame-kit/studio`    | What Frame Studio runs to open a frames repository: `openStudio`, which loads its frames, answers the studio's HTTP routes and edits frame source. Needs Node, Vite and TypeScript   |
 
 ## The `frame-kit` command
 
@@ -84,6 +86,7 @@ frame-kit build --out dist --watch  # …and repack whenever a source changes
 frame-kit schema meta             # a format as JSON Schema
 frame-kit trim --shared a.png b.png  # cut art down to what is visible
 frame-kit psd assets recipe.json  # build frame art from a Photoshop template
+frame-kit migrate --from 0.11.0   # rewrite the frames for this frame-kit
 frame-kit --help
 ```
 
@@ -180,29 +183,28 @@ draws exactly as before. Each trimmed image also records its position in an
 than in itself. Without `--out` each image replaces its original. Only 8-bit
 PNGs are trimmed: decoding 16 bits a channel would lose detail.
 
-### `frame-kit studio`
+### `frame-kit migrate`
 
 ```bash
-frame-kit studio [--root <dir>] [--port <n>] [--frame <slug>] [--no-write]
+frame-kit migrate --from <x.y.z> [--dry-run] [--json] [--root <dir>]
 ```
 
-A visual box editor, served from `dist/studio` and opened at
-<http://localhost:4620>. It loads frames through the same Vite SSR loader
-`validate` uses, so what it draws is the validated frame, and it reloads when a
-source file changes.
+After upgrading frame-kit, rewrites the frames for it: each release that breaks a frame ships a
+codemod, and `migrate` runs every one between the version the frames were written for
+(`--from`) and the installed one. `--dry-run` lists the files it would change. Frame Studio's
+Update everything runs it for you, on a branch, and shows each layout before and after.
 
-The card name and type line are previewed in Beleren at the authored size and
-flagged when they overflow — one line each, with no wrapping, symbols or
-auto-shrink, so the app remains the authority on a full render.
+### The studio
 
-Working on the studio's own UI: `--dev` serves it from source with hot
-reloading, on the same port as the API, so one command covers both. It needs
-the UI's source, which only exists inside the frames workspace.
+The visual box editor is Frame Studio, a desktop app in this repository
+(`apps/frame-studio`). It was `frame-kit studio` until 0.12; that command is
+gone. The app runs frame-kit's `./studio` export in a Node process of its own.
 
-Dragging a box rewrites the literal it came from, in place — nothing is
-reprinted, so comments and formatting survive. Editing needs `typescript`
-installed (an optional peer); without it the studio still runs read-only. Values
-that are not written as literals are reported as such rather than edited.
+It runs the frame-kit your repository has installed, so the studio loads, edits and draws your
+frames with the version they're written for, and a frame-kit update reaches it without an app
+update. `frameStudio.api` in this package's `package.json` says which version of what the app uses
+from frame-kit this release provides; the app runs it when it shares the app's major, and its own
+otherwise.
 
 ### `frame-kit psd`
 

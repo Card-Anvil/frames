@@ -1,0 +1,114 @@
+{
+  "$schema": "../../node_modules/oxlint/configuration_schema.json",
+  "extends": ["../../.oxlintrc.json"],
+  "ignorePatterns": ["src/bindings"],
+  "plugins": [
+    "typescript",
+    "react",
+    "jsx-a11y",
+    "import",
+    "unicorn",
+    "oxc",
+    "vitest"
+  ],
+  "categories": {
+    "correctness": "error",
+    "suspicious": "warn"
+  },
+  "env": {
+    "browser": true,
+    "node": true
+  },
+  "rules": {
+    "react/react-in-jsx-scope": "off",
+    "import/no-unassigned-import": [
+      "warn",
+      {
+        "allow": ["**/*.css"]
+      }
+    ],
+    "no-restricted-imports": [
+      "error",
+      {
+        "paths": [
+          {
+            "name": "@chakra-ui/react",
+            "importNames": [
+              "Accordion",
+              "ActionBar",
+              "Alert",
+              "Avatar",
+              "Blockquote",
+              "Breadcrumb",
+              "Card",
+              "Carousel",
+              "Checkbox",
+              "CheckboxCard",
+              "Clipboard",
+              "CloseButton",
+              "ColorPicker",
+              "Combobox",
+              "DataList",
+              "Dialog",
+              "Drawer",
+              "EmptyState",
+              "Field",
+              "FileUpload",
+              "HoverCard",
+              "Menu",
+              "NativeSelect",
+              "NumberInput",
+              "Pagination",
+              "PinInput",
+              "Popover",
+              "Progress",
+              "ProgressCircle",
+              "QrCode",
+              "RadioCard",
+              "RadioGroup",
+              "RatingGroup",
+              "ScrollArea",
+              "SegmentGroup",
+              "Select",
+              "Skeleton",
+              "Slider",
+              "Splitter",
+              "Status",
+              "Steps",
+              "Switch",
+              "Tag",
+              "TagsInput",
+              "Timeline",
+              "Toaster",
+              "Toggle",
+              "Tooltip"
+            ],
+            "message": "Use the snippet from @cardanvil/studio-ui instead (e.g. @cardanvil/studio-ui/tooltip for Tooltip). If it is missing, add it with `pnpm --filter @cardanvil/studio-ui exec chakra snippet add <name> --tsx --outdir src/components/ui`."
+          },
+          {
+            "name": "@cardanvil/studio-ui/dialog",
+            "message": "In apps/frame-studio, import from #/components/ui/dialog, which keeps the app's header usable while a dialog is open."
+          },
+          {
+            "name": "@cardanvil/studio-ui/drawer",
+            "message": "In apps/frame-studio, import from #/components/ui/drawer, which keeps the app's header usable while a drawer is open."
+          }
+        ]
+      }
+    ]
+  },
+  "overrides": [
+    {
+      "files": ["src/components/ui/**", ".storybook/**"],
+      "rules": {
+        "no-restricted-imports": "off"
+      }
+    },
+    {
+      "files": ["src/bindings/**"],
+      "rules": {
+        "typescript/consistent-type-definitions": "off"
+      }
+    }
+  ]
+}

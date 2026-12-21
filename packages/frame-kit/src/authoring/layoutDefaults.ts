@@ -1,4 +1,4 @@
-import {
+import type {
   CollectorInfoBox,
   LayoutConfig,
   TemplateSettingsConfig,

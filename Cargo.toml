@@ -1,0 +1,20 @@
+# The Rust workspace: the core crate and every Tauri app's src-tauri.
+[workspace]
+resolver = "3"
+members = ["crates/*", "apps/*/src-tauri"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+
+# One version of each shared crate for every member; a member asks with `serde.workspace = true`.
+[workspace.dependencies]
+frame-studio-core = { path = "crates/studio-core" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+ts-rs = "12"
+
+[profile.release]
+codegen-units = 1
+lto = true
+strip = true

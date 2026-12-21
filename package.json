@@ -11,46 +11,45 @@
   },
   "scripts": {
     "build": "pnpm --filter @cardanvil/frame-kit build",
-    "typecheck": "tsc -b && pnpm --filter @cardanvil/frame-studio typecheck",
-    "lint": "eslint .",
-    "lint:fix": "eslint --fix .",
-    "format": "prettier --write .",
-    "format:ci": "prettier --check .",
+    "typecheck": "tsc -b && pnpm -r --if-present typecheck",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
+    "format": "oxfmt",
+    "format:ci": "oxfmt --check",
     "test": "vitest run",
+    "test:apps": "pnpm --filter @cardanvil/studio-ui --filter @cardanvil/frame-studio test",
+    "tauri-dev": "pnpm --filter @cardanvil/frame-studio tauri dev",
+    "storybook": "pnpm -r --parallel --no-bail --if-present storybook",
+    "bindings": "cargo test -p frame-studio-core export_bindings && oxfmt apps/frame-studio/src/bindings",
+    "prepare": "husky",
     "sync:agents": "node scripts/sync-agent-config.mjs",
     "sync:agents:check": "node scripts/sync-agent-config.mjs --check",
-    "frames:validate": "pnpm --filter @cardanvil/frame-kit build:lib && node packages/frame-kit/dist/cli/main.js validate",
-    "frames:build": "pnpm --filter @cardanvil/frame-kit build:lib && node packages/frame-kit/dist/cli/main.js build --out dist-frames",
-    "frames:watch": "pnpm --filter @cardanvil/frame-kit build:lib && node packages/frame-kit/dist/cli/main.js build --out dist-frames --watch",
-    "studio": "pnpm --filter @cardanvil/frame-kit build && node packages/frame-kit/dist/cli/main.js studio",
-    "studio:dev": "pnpm --filter @cardanvil/frame-kit build:lib && node packages/frame-kit/dist/cli/main.js studio --dev"
-  },
-  "prettier": {
-    "plugins": [
-      "@trivago/prettier-plugin-sort-imports"
-    ],
-    "importOrder": [
-      "^@cardanvil/(.*)$",
-      "^[./]"
-    ],
-    "importOrderSeparation": true
+    "frames:validate": "pnpm --filter @cardanvil/frame-kit build && node packages/frame-kit/dist/cli/main.js validate",
+    "frames:build": "pnpm --filter @cardanvil/frame-kit build && node packages/frame-kit/dist/cli/main.js build --out dist-frames",
+    "frames:watch": "pnpm --filter @cardanvil/frame-kit build && node packages/frame-kit/dist/cli/main.js build --out dist-frames --watch"
   },
   "devDependencies": {
-    "@eslint/js": "^10.0.1",
     "@tanstack/intent": "0.5.7",
-    "@trivago/prettier-plugin-sort-imports": "^6.0.2",
-    "@types/node": "^24.13.2",
-    "eslint": "^10.4.1",
-    "eslint-config-prettier": "^10.1.8",
-    "globals": "^17.6.0",
-    "prettier": "^3.8.4",
-    "typescript": "~6.0.3",
-    "typescript-eslint": "^8.61.0",
-    "vite": "^8.3.4",
-    "vitest": "^4.1.10",
+    "@types/node": "catalog:",
+    "husky": "catalog:",
+    "lint-staged": "catalog:",
+    "oxfmt": "catalog:",
+    "oxlint": "catalog:",
+    "oxlint-tsgolint": "catalog:",
+    "typescript": "catalog:",
+    "vite": "catalog:",
+    "vitest": "catalog:",
     "zod": "^4.4.3"
   },
   "volta": {
     "node": "24.16.0"
+  },
+  "lint-staged": {
+    "*.{js,jsx,ts,tsx,mjs,cjs,mts,cts}": [
+      "oxlint --fix --no-error-on-unmatched-pattern",
+      "oxfmt --no-error-on-unmatched-pattern"
+    ],
+    "*.{json,jsonc,md,mdx,css,yml,yaml,html,toml}": "oxfmt --no-error-on-unmatched-pattern",
+    "*.rs": "cargo fmt --"
   }
 }

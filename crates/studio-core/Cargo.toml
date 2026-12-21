@@ -1,0 +1,12 @@
+[package]
+name = "frame-studio-core"
+description = "What the apps do, without their windows"
+version.workspace = true
+edition.workspace = true
+publish = false
+
+[dependencies]
+base64 = "0.22"
+serde.workspace = true
+serde_json.workspace = true
+ts-rs.workspace = true

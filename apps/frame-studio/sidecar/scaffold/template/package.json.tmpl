@@ -1,0 +1,73 @@
+{
+  "name": "my-card-frames",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Custom frames for Card Anvil.",
+  "license": "MIT",
+  "packageManager": "pnpm@12.18.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "validate": "frame-kit validate",
+    "build": "frame-kit build --out dist",
+    "watch": "frame-kit build --out dist --watch",
+    "psd": "frame-kit psd",
+    "typecheck": "tsc -b",
+    "lint": "eslint .",
+    "lint:fix": "eslint --fix .",
+    "format": "prettier --write .",
+    "format:ci": "prettier --check .",
+    "prepare": "husky"
+  },
+  "dependencies": {
+    "@cardanvil/frame-kit": "^0.11.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@tanstack/intent": "0.5.7",
+    "@trivago/prettier-plugin-sort-imports": "^6.0.3",
+    "@types/node": "^24.19.4",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "globals": "^17.15.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.6.3",
+    "prettier": "^3.10.2",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.74.0",
+    "vite": "^8.4.1",
+    "zod": "^4.6.7"
+  },
+  "prettier": {
+    "plugins": [
+      "@trivago/prettier-plugin-sort-imports"
+    ],
+    "importOrder": [
+      "^@cardanvil/(.*)$",
+      "^[./]"
+    ],
+    "importOrderSeparation": true
+  },
+  "volta": {
+    "node": "24.22.2"
+  },
+  "lint-staged": {
+    "*.{ts,tsx,js,mjs,cjs}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.{json,md,css,yml,yaml}": [
+      "prettier --write"
+    ]
+  },
+  "intent": {
+    "skills": [
+      "@cardanvil/frame-kit"
+    ]
+  },
+  "frameStudio": {
+    "scaffold": 1
+  }
+}

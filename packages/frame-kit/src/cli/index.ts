@@ -86,3 +86,9 @@ export {
   trimImages,
   unionBounds,
 } from "./trim.js";
+export {
+  type StartWatchOptions,
+  type WatchBuild,
+  type WatchHandle,
+  startWatch,
+} from "./watch.js";

@@ -1,7 +1,7 @@
 name: Publish frame-kit
 
 # Step two of two, and not something you start by hand. Merging a release pull
-# request from release-frame-kit.yml changes the package's version on trunk,
+# request from release-kit-and-studio.yml changes the package's version on trunk,
 # which is what this watches for. It then tags, cuts the GitHub release, and
 # publishes to npm.
 #
@@ -122,17 +122,6 @@ jobs:
         if: steps.version.outputs.release == 'true'
 
       - run: pnpm run build
-        if: steps.version.outputs.release == 'true'
-
-      # `frame-kit studio` serves this; without it the command ships with no
-      # UI and only fails for whoever runs it. The build is what produces it,
-      # so a missing file here means the studio build silently did not run.
-      - name: Check the studio UI was built
-        run: |
-          if [ ! -f packages/frame-kit/dist/studio/index.html ]; then
-            echo "dist/studio/index.html is missing - the studio UI did not build." >&2
-            exit 1
-          fi
         if: steps.version.outputs.release == 'true'
 
       # Packed by pnpm, published by npm, deliberately.

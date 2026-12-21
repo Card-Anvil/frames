@@ -1,8 +1,59 @@
 packages:
+  - "apps/*"
   - "packages/*"
+
+# A release has three days to be pulled before it is installed here.
+minimumReleaseAge: 4320
 
 # esbuild ships a platform binary and needs its postinstall to run. Vite 8 no
 # longer depends on it, but still resolves it as an optional peer, so it stays
 # installed. Everything else stays unapproved by default.
 allowBuilds:
   esbuild: true
+
+# One version of each shared dependency for the apps and their UI package,
+# from stacks' known-good snapshot. A package asks for one with "catalog:".
+catalog:
+  "@chakra-ui/cli": ^3.38.0
+  "@chakra-ui/react": ^3.38.0
+  "@emotion/react": ^11.14.0
+  "@fontsource-variable/inter": ^5.3.2
+  "@rolldown/plugin-babel": ^0.3.2
+  "@sentry/react": ^11.0.0
+  "@sentry/vite-plugin": ^11.0.0
+  "@storybook/addon-a11y": ^10.6.9
+  "@storybook/addon-docs": ^10.6.9
+  "@storybook/addon-mcp": ^10.6.9
+  "@storybook/addon-themes": ^10.6.9
+  "@storybook/addon-vitest": ^10.6.9
+  "@storybook/react-vite": ^10.6.9
+  "@tauri-apps/api": ^2.13.0
+  "@tauri-apps/cli": ^2.13.1
+  "@tauri-apps/plugin-dialog": ^2.9.0
+  "@tauri-apps/plugin-opener": ^2.7.3
+  "@tauri-apps/plugin-process": ^2.4.0
+  "@tauri-apps/plugin-updater": ^2.14.1
+  "@types/node": ^24.19.5
+  "@types/react": ^19.3.4
+  "@types/react-dom": ^19.3.0
+  "@vitejs/plugin-react": ^6.3.1
+  "@vitest/browser-playwright": ^5.1.2
+  babel-plugin-react-compiler: ^1.0.0
+  husky: ^9.1.7
+  konva: ^10.3.0
+  lint-staged: ^17.7.0
+  next-themes: ^0.4.6
+  oxfmt: ^0.83.0
+  oxlint: ^1.98.0
+  oxlint-tsgolint: ^7.0.2009
+  playwright: ^1.66.0
+  react: ^19.3.1
+  react-dom: ^19.3.1
+  react-icons: ^5.7.0
+  storybook: ^10.6.9
+  # frame-kit edits frame source through the TypeScript 6 API, so the whole
+  # workspace stays on 6 until frame-kit moves.
+  typescript: ~6.0.3
+  vite: ^8.4.4
+  vitest: ^5.1.2
+  zustand: ^5.1.0
