@@ -2876,15 +2876,15 @@
       ]
     },
     "source:apps/frame-studio/src/editor/text/fonts.ts": {
-      "fingerprint": "b9b9c4650b22a4e00f19b4de4bf2751158e68ccb628afbf5ce790ff38ec7ab10",
+      "fingerprint": "e9032e5d5f83e687a9c5212f68e601ccb77598e380f3bd2074e48ad9d48532c7",
       "snapshot": {
-        "apps/frame-studio/src/editor/text/fonts.ts": "c0fde0869c5e8958dd3904e546a260359715f42f7335c6215808d2f3264b886b"
+        "apps/frame-studio/src/editor/text/fonts.ts": "9757dbc189774e180db57b51033b932255cf6a500688cce0be2e853fe6655e5d"
       },
-      "head": "45284494f3b5ac45178e06881dc574645a9e8375",
+      "head": "23f3df0d54e70e861bcdff5491bc37a2bf5ab4d2",
       "outcome": "no-change",
-      "reason": "Frame Studio's editing UI and the studio's write routes; no frame-kit command, schema or authoring rule the psd-import skill describes changed, and the app's PSD tab runs frame-kit psd exactly as the skill documents it.",
+      "reason": "Frame Studio's canvas now draws every single-line box in its own fontFamily and letterSpacing, with bold and italic stand-in faces; the only shipped skill, psd-import, mentions Frame Studio only as where boxes are tuned and says nothing of how it draws fonts.",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/text/fonts.ts at 45284494f3b5ac45178e06881dc574645a9e8375"
+        "grep for fontFamily, letterSpacing and canvas in packages/frame-kit/skills finds only the PSD canvas size and a pointer to Frame Studio; faces.test.ts and metrics.test.ts pass; pnpm test:apps passes (59 + 248)"
       ]
     },
     "source:apps/frame-studio/src/editor/text/fonts/PlantinMTProRgIt.woff2": {
@@ -2924,39 +2924,39 @@
       ]
     },
     "source:apps/frame-studio/src/editor/text/metrics.test.ts": {
-      "fingerprint": "f821222a8bc3db93e92bcb6e2e062e1158453898d7c34d41d9d66f8339778cae",
+      "fingerprint": "071a02831cf4c787cac0ca76eb003ff0b759f45fd12a7100208800bdbdcc723b",
       "snapshot": {
-        "apps/frame-studio/src/editor/text/metrics.test.ts": "3890b0d4c295ec98916d587fecd5d3fd38b884e71a18d95e6c928193c100dc33"
+        "apps/frame-studio/src/editor/text/metrics.test.ts": "3e7970cf5118b52a0277808161aeedc8732f32d0c50942a4d7ac44b84b0be17b"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "23f3df0d54e70e861bcdff5491bc37a2bf5ab4d2",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's canvas now draws every single-line box in its own fontFamily and letterSpacing, with bold and italic stand-in faces; the only shipped skill, psd-import, mentions Frame Studio only as where boxes are tuned and says nothing of how it draws fonts.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "grep for fontFamily, letterSpacing and canvas in packages/frame-kit/skills finds only the PSD canvas size and a pointer to Frame Studio; faces.test.ts and metrics.test.ts pass; pnpm test:apps passes (59 + 248)"
       ]
     },
     "source:apps/frame-studio/src/editor/text/metrics.ts": {
-      "fingerprint": "af20c92509b8710d88ac93562f5c9329fb1113cec8c41b325ec2b347231f9f3b",
+      "fingerprint": "cff458a4510dda1a68729516cd70fb9a34f266f8729906e460313e532d4b6fa9",
       "snapshot": {
-        "apps/frame-studio/src/editor/text/metrics.ts": "06c87063999262fbdd30947c9473a41c1007fc17219f189322cf07910c336ac0"
+        "apps/frame-studio/src/editor/text/metrics.ts": "69b85ad62940a0a2834e5b545c80ffcf29e6ad579cebc04cba78d41b7b928386"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "23f3df0d54e70e861bcdff5491bc37a2bf5ab4d2",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's canvas now draws every single-line box in its own fontFamily and letterSpacing, with bold and italic stand-in faces; the only shipped skill, psd-import, mentions Frame Studio only as where boxes are tuned and says nothing of how it draws fonts.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "grep for fontFamily, letterSpacing and canvas in packages/frame-kit/skills finds only the PSD canvas size and a pointer to Frame Studio; faces.test.ts and metrics.test.ts pass; pnpm test:apps passes (59 + 248)"
       ]
     },
     "source:apps/frame-studio/src/editor/text/singleLine.ts": {
-      "fingerprint": "1f4b31e3b2e2dfb851817f3de59f7844b3fe7a65190b6acbd151c952772aa770",
+      "fingerprint": "dd8bfc405281924dff6e354262b5b2825d35efcfe581b9a4b8aedf710d1eb074",
       "snapshot": {
-        "apps/frame-studio/src/editor/text/singleLine.ts": "3714cde3dd9a047f01e9deab5f4fba2dc2fa0f16ae1893f3261fccb143203313"
+        "apps/frame-studio/src/editor/text/singleLine.ts": "9057261a4b1daa729eed7b7e9296fc273b09e95f5a077524c42de0b95d070a91"
       },
-      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
+      "head": "23f3df0d54e70e861bcdff5491bc37a2bf5ab4d2",
       "outcome": "no-change",
-      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
+      "reason": "Frame Studio's canvas now draws every single-line box in its own fontFamily and letterSpacing, with bold and italic stand-in faces; the only shipped skill, psd-import, mentions Frame Studio only as where boxes are tuned and says nothing of how it draws fonts.",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/text/singleLine.ts at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
+        "grep for fontFamily, letterSpacing and canvas in packages/frame-kit/skills finds only the PSD canvas size and a pointer to Frame Studio; faces.test.ts and metrics.test.ts pass; pnpm test:apps passes (59 + 248)"
       ]
     },
     "source:apps/frame-studio/src/hooks/useRepo.ts": {
@@ -6005,6 +6005,30 @@
       "reason": "Frame Studio editor fixes: the window's content security policy now allows a frame's fonts, the collector preview is laid out line by line as Card Anvil lays it out, and frame-kit's studio can fork a shared value into one box set and ask before adding to a shared box. All are studio tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
       "evidence": [
         "Changed: packages/frame-kit/src/studio/fork.test.ts at 7a9f1c4a2da657143e622475485d7791fc57e3c6"
+      ]
+    },
+    "source:apps/frame-studio/src/editor/text/faces.test.ts": {
+      "fingerprint": "00c06b05f9344153a4c71923614c2438da605365a02f98c5b45478645b533f95",
+      "snapshot": {
+        "apps/frame-studio/src/editor/text/faces.test.ts": "19f7080b68928626a61aac1df5f0001aa2d2dad173ed96cabcbb686c4b5d8f46"
+      },
+      "head": "23f3df0d54e70e861bcdff5491bc37a2bf5ab4d2",
+      "outcome": "no-change",
+      "reason": "Frame Studio's canvas now draws every single-line box in its own fontFamily and letterSpacing, with bold and italic stand-in faces; the only shipped skill, psd-import, mentions Frame Studio only as where boxes are tuned and says nothing of how it draws fonts.",
+      "evidence": [
+        "grep for fontFamily, letterSpacing and canvas in packages/frame-kit/skills finds only the PSD canvas size and a pointer to Frame Studio; faces.test.ts and metrics.test.ts pass; pnpm test:apps passes (59 + 248)"
+      ]
+    },
+    "source:apps/frame-studio/src/editor/text/faces.ts": {
+      "fingerprint": "f1683c776d0ee8451640143487306985d4def8eff08f42a4e22f8049d76504b0",
+      "snapshot": {
+        "apps/frame-studio/src/editor/text/faces.ts": "dc71ec2c3b6434816c1d4c40f32c04a15d700ba339f626a53211231109f92bf4"
+      },
+      "head": "23f3df0d54e70e861bcdff5491bc37a2bf5ab4d2",
+      "outcome": "no-change",
+      "reason": "Frame Studio's canvas now draws every single-line box in its own fontFamily and letterSpacing, with bold and italic stand-in faces; the only shipped skill, psd-import, mentions Frame Studio only as where boxes are tuned and says nothing of how it draws fonts.",
+      "evidence": [
+        "grep for fontFamily, letterSpacing and canvas in packages/frame-kit/skills finds only the PSD canvas size and a pointer to Frame Studio; faces.test.ts and metrics.test.ts pass; pnpm test:apps passes (59 + 248)"
       ]
     }
   }
