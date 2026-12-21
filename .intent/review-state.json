@@ -1508,15 +1508,15 @@
       ]
     },
     "source:apps/frame-studio/src/App.stories.tsx": {
-      "fingerprint": "e65683da16a446a3242c053aecab7717a1aa045d4653ff4b852f17462c4bc341",
+      "fingerprint": "10faf4823099991282d011370113862798a6994c80a8a476800560bb6827d3c0",
       "snapshot": {
-        "apps/frame-studio/src/App.stories.tsx": "10459e04b464b527b859c5afff877b555c809ac43f018ffabb5e478156a9c2dd"
+        "apps/frame-studio/src/App.stories.tsx": "4daac2055bb27fa57440355a4174d4e8daf44c3b236ed2bfbac097d0995225a1"
       },
-      "head": "49785832bd86fdd9890bf7c30a741181902f5af5",
+      "head": "2a3ee52171f1f7cc138be8190166f2d0270ff75a",
       "outcome": "no-change",
-      "reason": "Frame Studio's window layout changes nothing a frame author's skills tell them",
+      "reason": "A Storybook test's wait and the Release workflow's review step. Neither changes what a skill describes.",
       "evidence": [
-        "Changed: apps/frame-studio/src/App.stories.tsx at 49785832bd86fdd9890bf7c30a741181902f5af5"
+        "Changed: apps/frame-studio/src/App.stories.tsx at 2a3ee52171f1f7cc138be8190166f2d0270ff75a"
       ]
     },
     "source:apps/frame-studio/src/App.tsx": {
@@ -5672,15 +5672,15 @@
       ]
     },
     "source:.github/workflows/release-kit-and-studio.yml": {
-      "fingerprint": "3dd99c7f8296963ef2f8d3dd1ee6dadaf713cabb5cfc0beb9f4a84c53940004d",
+      "fingerprint": "b7df5b9b9608590babde179efa310c5fb253be11cb3950f531ea242cb5b36a1d",
       "snapshot": {
-        ".github/workflows/release-kit-and-studio.yml": "c621dc663483445324997db455177ea34b86275a123bd6d6e70f2656524b9809"
+        ".github/workflows/release-kit-and-studio.yml": "0738745a286ce906c7ef5cb4e67261fad7f99311226e8b8ee96aea7a689d143c"
       },
-      "head": "a9d1c3ffa53a19c8bad6f1ec012be007e08d4fee",
-      "outcome": "out-of-scope",
-      "reason": "A CI-only fix to how the Release workflow builds its pull request title; it ships nothing in @cardanvil/frame-kit, and the only shipped skill, psd-import, covers building frames from PSD layers, not releasing frame-kit.",
+      "head": "2a3ee52171f1f7cc138be8190166f2d0270ff75a",
+      "outcome": "no-change",
+      "reason": "A Storybook test's wait and the Release workflow's review step. Neither changes what a skill describes.",
       "evidence": [
-        "Changed: .github/workflows/release-kit-and-studio.yml at a9d1c3ffa53a19c8bad6f1ec012be007e08d4fee"
+        "Changed: .github/workflows/release-kit-and-studio.yml at 2a3ee52171f1f7cc138be8190166f2d0270ff75a"
       ]
     },
     "source:apps/frame-studio/sidecar/kit.test.ts": {
