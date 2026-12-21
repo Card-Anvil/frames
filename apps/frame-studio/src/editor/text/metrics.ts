@@ -34,3 +34,63 @@ export type PreviewableBox = (typeof PREVIEWABLE)[number];
 
 export const isPreviewable = (key: string): key is PreviewableBox =>
   (PREVIEWABLE as readonly string[]).includes(key);
+
+/**
+ * The font, weight and horizontal default the renderer draws a single-line
+ * box with, taken from `drawCardToStage`'s calls for each box rather than
+ * guessed. Every one of them is vertically centred.
+ */
+interface BoxTextSpec {
+  readonly family: string;
+  readonly fontStyle: "bold" | "italic" | "normal";
+  readonly align: "left" | "center" | "right";
+}
+
+const SPECS: Record<PreviewableBox, BoxTextSpec> = {
+  title: { family: "Beleren", fontStyle: "bold", align: "left" },
+  type: { family: "Beleren", fontStyle: "bold", align: "left" },
+  nicknameTitle: {
+    family: "Plantin MT Pro",
+    fontStyle: "italic",
+    align: "center",
+  },
+  pt: { family: "Beleren Small Caps", fontStyle: "bold", align: "center" },
+  // A battle's defense is drawn the way power and toughness are.
+  defense: {
+    family: "Beleren Small Caps",
+    fontStyle: "bold",
+    align: "center",
+  },
+};
+
+/** The parts of a box that say how its text is set. */
+export interface BoxFontFields {
+  readonly fontFamily?: string;
+  readonly textAlign?: "left" | "center" | "right";
+  readonly letterSpacing?: number;
+}
+
+/**
+ * How the renderer sets a box's line: the box's own `fontFamily`, else the
+ * renderer's for that box, as `drawCardToStage` does for every one of them;
+ * its style; its own `textAlign`, else the box's default; and its own
+ * `letterSpacing` in px, which at the authored size, the size drawn here, the
+ * renderer applies as it is.
+ */
+export function boxFont(
+  key: PreviewableBox,
+  box: BoxFontFields,
+): {
+  family: string;
+  fontStyle: BoxTextSpec["fontStyle"];
+  align: BoxTextSpec["align"];
+  letterSpacing: number;
+} {
+  const spec = SPECS[key];
+  return {
+    family: box.fontFamily ?? spec.family,
+    fontStyle: spec.fontStyle,
+    align: box.textAlign ?? spec.align,
+    letterSpacing: box.letterSpacing ?? 0,
+  };
+}
