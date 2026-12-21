@@ -2,7 +2,7 @@ import Konva from "konva";
 
 import type { TextBox } from "../api/types.js";
 import { resolveFamily } from "./fonts.js";
-import { type PreviewableBox, ptToPx } from "./metrics.js";
+import { type PreviewableBox, boxFont, ptToPx } from "./metrics.js";
 import { kitLayout } from "#/editor/kit";
 
 /**
@@ -35,74 +35,16 @@ export function outlineAndShadow(box: TextBox): Konva.TextConfig {
   };
 }
 
-/**
- * How the renderer draws each single-line box.
- *
- * Taken from `drawCardToStage`'s own `buildOutlinedText` calls rather than
- * guessed: each box has its own font, weight and horizontal default, and
- * every one of them is vertically centred. A box's own `textAlign` still
- * wins over the default here, exactly as `buildOutlinedText` resolves it.
- */
-interface BoxTextSpec {
-  readonly family: string;
-  readonly fontStyle: "bold" | "italic" | "normal";
-  readonly align: "left" | "center" | "right";
-  /** Whether a box's `fontFamily` override applies; only the title's does. */
-  readonly honoursFontFamily: boolean;
-}
-
-const SPECS: Record<PreviewableBox, BoxTextSpec> = {
-  title: {
-    family: "Beleren",
-    fontStyle: "bold",
-    align: "left",
-    honoursFontFamily: true,
-  },
-  type: {
-    family: "Beleren",
-    fontStyle: "bold",
-    align: "left",
-    honoursFontFamily: false,
-  },
-  nicknameTitle: {
-    family: "Plantin MT Pro",
-    fontStyle: "italic",
-    align: "center",
-    honoursFontFamily: false,
-  },
-  pt: {
-    family: "Beleren Small Caps",
-    fontStyle: "bold",
-    align: "center",
-    honoursFontFamily: false,
-  },
-  // A battle's defense is drawn the way power and toughness are.
-  defense: {
-    family: "Beleren Small Caps",
-    fontStyle: "bold",
-    align: "center",
-    honoursFontFamily: false,
-  },
-};
-
-/** The font, style and alignment a box is actually drawn with. */
-function specFor(
-  key: PreviewableBox,
-  box: TextBox,
-): { family: string; fontStyle: string; align: string; substituted: boolean } {
-  const spec = SPECS[key];
-  const wanted =
-    spec.honoursFontFamily && box.fontFamily !== undefined
-      ? box.fontFamily
-      : spec.family;
+/** The font, style, alignment and spacing a box is actually drawn with. */
+function specFor(key: PreviewableBox, box: TextBox) {
+  const { family: wanted, ...rest } = boxFont(key, box);
   const { family, substituted } = resolveFamily(wanted);
-  return {
-    family,
-    fontStyle: spec.fontStyle,
-    align: box.textAlign ?? spec.align,
-    substituted,
-  };
+  return { ...rest, family, substituted };
 }
+
+const graphemeSegmenter = new Intl.Segmenter(undefined, {
+  granularity: "grapheme",
+});
 
 let measureCtx: CanvasRenderingContext2D | undefined;
 
@@ -123,10 +65,12 @@ export function measureLine(
   text: string,
   box: TextBox,
 ): number {
-  const { family, fontStyle } = specFor(key, box);
+  const { family, fontStyle, letterSpacing } = specFor(key, box);
   const context = measureContext();
   context.font = `${fontStyle} ${String(ptToPx(box.fontSize ?? 0))}px "${family}"`;
-  return context.measureText(text).width;
+  // As Konva measures a line: its glyphs, and its spacing once per grapheme.
+  const graphemes = [...graphemeSegmenter.segment(text)].length;
+  return context.measureText(text).width + letterSpacing * graphemes;
 }
 
 export interface PreviewText {
@@ -151,7 +95,10 @@ export function buildPreviewText(
   text: string,
   box: TextBox,
 ): PreviewText {
-  const { family, fontStyle, align, substituted } = specFor(key, box);
+  const { family, fontStyle, align, letterSpacing, substituted } = specFor(
+    key,
+    box,
+  );
 
   const node = new Konva.Text({
     text,
@@ -166,6 +113,7 @@ export function buildPreviewText(
     fontFamily: family,
     fontStyle,
     fontSize: ptToPx(box.fontSize ?? 0),
+    letterSpacing,
     fill: box.color ?? "black",
     wrap: "none",
     listening: false,

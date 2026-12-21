@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import {
   PREVIEWABLE,
   PT_TO_PX,
+  boxFont,
   isPreviewable,
   ptToPx,
   pxToPt,
@@ -55,5 +56,36 @@ describe("previewable boxes", () => {
   it("narrows a matching key", () => {
     expect(isPreviewable("title")).toBe(true);
     expect(isPreviewable("nope")).toBe(false);
+  });
+});
+
+describe("boxFont", () => {
+  // Card Anvil draws every single-line box in its own `fontFamily` when it
+  // names one (`drawCardToStage`), not only the title.
+  it("takes each box's own font", () => {
+    for (const key of PREVIEWABLE) {
+      expect(boxFont(key, { fontFamily: "Pixel" }).family).toBe("Pixel");
+    }
+  });
+
+  it("falls back to the renderer's font for the box", () => {
+    expect(boxFont("title", {})).toEqual({
+      family: "Beleren",
+      fontStyle: "bold",
+      align: "left",
+      letterSpacing: 0,
+    });
+    expect(boxFont("pt", {}).family).toBe("Beleren Small Caps");
+    expect(boxFont("nicknameTitle", {})).toMatchObject({
+      family: "Plantin MT Pro",
+      fontStyle: "italic",
+      align: "center",
+    });
+  });
+
+  it("takes the box's alignment and letter spacing", () => {
+    expect(
+      boxFont("type", { textAlign: "center", letterSpacing: 7 }),
+    ).toMatchObject({ align: "center", letterSpacing: 7 });
   });
 });
