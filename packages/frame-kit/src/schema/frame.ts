@@ -1051,6 +1051,17 @@ export const FrameFontSchema = z.object({
   weight: z.enum(["normal", "bold"]).optional(),
   style: z.enum(["normal", "italic"]).optional(),
   /**
+   * How italic text in this family is drawn when the family ships no italic
+   * face: flavor, reminder text and the true name under a nickname.
+   * `"upright"`, the default, draws it in the family's upright faces as they
+   * are, the way a pixel or display font was drawn to be read. `"slant"`
+   * leaves it to the app to slant them, as a browser makes up an italic. A
+   * family with an italic face of its own draws that whatever this says.
+   * One entry of the family setting it sets it for the whole family.
+   * Added in contract 1.19: an older app draws it upright.
+   */
+  italicFallback: z.enum(["upright", "slant"]).optional(),
+  /**
    * The font's PostScript name, which a PSD export names its text layers by
    * so Photoshop finds the font when it is installed. Left out, a PSD export
    * leaves text in this font as pixels rather than a text layer.
