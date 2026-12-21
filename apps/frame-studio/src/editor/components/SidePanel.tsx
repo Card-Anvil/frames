@@ -32,7 +32,9 @@ export function SidePanel({
   const edge = side === "start" ? "borderRightWidth" : "borderLeftWidth";
   if (docked) {
     return (
-      <Box {...{ [edge]: "1px" }} overflowY="auto" minH="0">
+      // Positioned, so its scroll holds what's absolutely positioned inside, such as a select's
+      // hidden parts: unpositioned, they'd escape it and stretch the page downward.
+      <Box {...{ [edge]: "1px" }} overflowY="auto" minH="0" position="relative">
         {children}
       </Box>
     );
@@ -71,7 +73,7 @@ export function SidePanel({
           onClick={onClose}
         />
       </Flex>
-      <Box flex="1" minH="0" overflowY="auto">
+      <Box flex="1" minH="0" overflowY="auto" position="relative">
         {children}
       </Box>
     </Flex>

@@ -472,7 +472,14 @@ export function Editor(): React.JSX.Element {
   };
 
   return (
-    <Grid templateRows="auto 1fr" h="full" minH="0">
+    // Every row and column may shrink below its content: a bare `1fr` can't, and would hold the
+    // editor open wider or taller than the window.
+    <Grid
+      templateRows="auto minmax(0, 1fr)"
+      templateColumns="minmax(0, 1fr)"
+      h="full"
+      minH="0"
+    >
       <HStack gap="2" px="2" py="2" borderBottomWidth="1px" align="center">
         {!boxesDocked && (
           <PanelToggle
@@ -502,6 +509,8 @@ export function Editor(): React.JSX.Element {
           flexWrap={{ base: "nowrap", md: "wrap" }}
           overflowX={{ base: "auto", md: "visible" }}
           scrollbarWidth="thin"
+          // Holds its selects' hidden parts, which would otherwise stretch the page.
+          position="relative"
           css={{ "& > *": { flexShrink: 0 } }}
         >
           <ToolbarSelect
@@ -619,6 +628,7 @@ export function Editor(): React.JSX.Element {
               ? "240px minmax(0, 1fr)"
               : "minmax(0, 1fr)"
         }
+        templateRows="minmax(0, 1fr)"
         minH="0"
         // The side panels' sheets sit over the canvas's edges.
         position="relative"

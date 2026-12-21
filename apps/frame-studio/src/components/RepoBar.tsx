@@ -10,7 +10,7 @@ export interface RepoBarProps {
 
 /**
  * The open repository's actions, under the app's header. Its buttons (`BarButton`) are labelled
- * from `lg` up and icons below, so the bar fits the narrowest window; it scrolls rather than
+ * from `xl` up and icons below, so the bar fits the narrowest window; it scrolls rather than
  * clip if it ever doesn't.
  */
 export function RepoBar({ start, end }: RepoBarProps) {
@@ -24,6 +24,7 @@ export function RepoBar({ start, end }: RepoBarProps) {
       borderBottomWidth="1px"
       overflowX="auto"
       flexShrink="0"
+      position="relative"
       scrollbarWidth="thin"
     >
       {start}

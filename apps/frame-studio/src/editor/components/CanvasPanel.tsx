@@ -1,6 +1,6 @@
-import { Box } from "@chakra-ui/react";
 import Konva from "konva";
 import { useCallback, useEffect, useRef } from "react";
+import { CanvasHost } from "./CanvasHost.js";
 
 import type { Bounds, FramePayload, FrameSlot, TextBox } from "../api/types.js";
 import type { ArtLayer, CompositeResult } from "../lib/composite.js";
@@ -144,13 +144,14 @@ export function CanvasPanel(props: CanvasPanelProps): React.JSX.Element {
       return;
     }
     const view = { width: host.clientWidth, height: host.clientHeight };
+    // Always the box's size, even one too small to draw the sheet in.
+    stage.size(view);
     const scale = Math.min(
       (view.width - 32) / width,
       (view.height - 32) / height,
     );
     if (scale > 0 && Number.isFinite(scale)) {
       fitScaleRef.current = scale;
-      stage.size(view);
       stage.scale({ x: scale, y: scale });
       stage.position({
         x: (view.width - width * scale) / 2,
@@ -811,15 +812,5 @@ export function CanvasPanel(props: CanvasPanelProps): React.JSX.Element {
     };
   }, [selected, boxSlot, payload, editable, onCommit, rotation]);
 
-  return (
-    <Box
-      ref={hostRef}
-      flex="1"
-      minW="0"
-      display="grid"
-      placeItems="center"
-      overflow="hidden"
-      bg="bg.muted"
-    />
-  );
+  return <CanvasHost ref={hostRef} />;
 }

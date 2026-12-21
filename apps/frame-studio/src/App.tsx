@@ -33,9 +33,24 @@ export function App() {
 
   return (
     // The header stays put; the rest fills the window under it.
-    <Grid templateRows="auto 1fr" h="100dvh">
+    // The window, exactly: what's inside shrinks or scrolls within it, and nothing scrolls the
+    // header away. Positioned, so that holds for what's absolutely positioned too, such as a
+    // select's hidden parts, which an unpositioned clip lets through to stretch the page.
+    <Grid
+      templateRows="auto minmax(0, 1fr)"
+      templateColumns="minmax(0, 1fr)"
+      h="100dvh"
+      overflow="hidden"
+      position="relative"
+    >
       <AppHeader subtitle={root === null ? undefined : folderName(root)} />
-      <Flex as="main" direction="column" minH="0" overflow="hidden">
+      <Flex
+        as="main"
+        direction="column"
+        minH="0"
+        overflow="hidden"
+        position="relative"
+      >
         {root !== null && repo.state && (
           // Its frames' actions wait for them to load: until then the sidecar has no repository
           // to change.
