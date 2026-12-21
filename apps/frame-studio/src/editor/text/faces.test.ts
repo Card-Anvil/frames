@@ -40,6 +40,24 @@ describe("faceStandIns", () => {
     ]);
   });
 
+  it("leaves a family that asks for the slant to the browser's italic", () => {
+    const slant = face({ italicFallback: "slant" });
+    const coins = face({ family: "Coins", src: "/coins.ttf" });
+    expect(faceStandIns([slant, coins])).toEqual([
+      slant,
+      coins,
+      face({ family: "Coins", src: "/coins.ttf", style: "italic" }),
+      face({ italicFallback: "slant", weight: "bold" }),
+      face({ family: "Coins", src: "/coins.ttf", weight: "bold" }),
+      face({
+        family: "Coins",
+        src: "/coins.ttf",
+        style: "italic",
+        weight: "bold",
+      }),
+    ]);
+  });
+
   it("gives each family its own", () => {
     const fonts = [
       face({ family: "Pixel", style: "italic" }),

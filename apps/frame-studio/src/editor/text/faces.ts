@@ -4,6 +4,8 @@ export interface FrameFace {
   readonly src: string;
   readonly weight?: "normal" | "bold";
   readonly style?: "normal" | "italic";
+  /** `"slant"` when the family, with no italic face, is slanted rather than drawn upright. */
+  readonly italicFallback?: "upright" | "slant";
 }
 
 /**
@@ -13,7 +15,8 @@ export interface FrameFace {
  * browser makes up by thickening or slanting it:
  *
  * - a family with no italic face at all has each upright face again as
- *   italic, as a true name is italic;
+ *   italic, as a true name is italic, unless one of its entries asks for the
+ *   slant (`italicFallback`);
  * - then a family and style with no bold face has its regular face again as
  *   bold, as a title, type line and P/T are bold.
  *
@@ -23,9 +26,15 @@ export interface FrameFace {
  */
 export function faceStandIns(fonts: readonly FrameFace[]): FrameFace[] {
   const styleOf = (font: FrameFace) => font.style ?? "normal";
+  const slanted = new Set(
+    fonts
+      .filter((font) => font.italicFallback === "slant")
+      .map((font) => font.family),
+  );
   const italics = fonts
     .filter(
       (font) =>
+        !slanted.has(font.family) &&
         !fonts.some(
           (other) =>
             other.family === font.family && styleOf(other) === "italic",
