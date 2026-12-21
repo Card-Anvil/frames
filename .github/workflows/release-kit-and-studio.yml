@@ -238,14 +238,8 @@ jobs:
       # and Intent reports a skill whose version lags the package as stale. A
       # release can claim the new version honestly: check-skills.yml refuses a
       # pull request until every change to a skill's sources has a recorded
-      # review, so whatever reaches trunk has been reviewed already.
-      #
-      # Restamping changes SKILL.md, which is itself a change to review, so the
-      # outcome is recorded here and committed with the bump; otherwise
-      # check-skills would fail the release pull request. oxfmt runs because
-      # --set-version rewrites the frontmatter in its own YAML style, and the
-      # review rewrites .intent/review-state.json in its own JSON style, which
-      # ci's format check refuses.
+      # review, so whatever reaches trunk has been reviewed already. oxfmt runs
+      # because --set-version rewrites the frontmatter in its own YAML style.
       - name: Stamp the skills with the version
         if: steps.version.outputs.kit != ''
         env:
@@ -254,8 +248,26 @@ jobs:
           set -euo pipefail
           pnpm exec intent maintainer validate packages/frame-kit/skills --set-version "$VERSION"
           pnpm exec oxfmt packages/frame-kit/skills
-          pnpm exec intent maintainer review --base HEAD \
-            --unchanged "Release $VERSION: library_version stamped. The guidance was reviewed on each pull request that changed its sources."
+
+      # check-skills.yml asks for a review of every file a pull request changes,
+      # not only a skill's sources, so a release's bumps need one too: restamped
+      # SKILL.md files, frame-kit's package.json, and tauri.conf.json. A Frame
+      # Studio release on its own needs it as much as a frame-kit one; recording
+      # it only beside a frame-kit bump is what failed Frame Studio 0.3.0's pull
+      # request. The check runs here so a release that would fail it never
+      # becomes a pull request. oxfmt runs because the review rewrites
+      # .intent/review-state.json in its own JSON style, which ci's format check
+      # refuses.
+      - name: Record the review of the bumps
+        env:
+          KIT: ${{ steps.version.outputs.kit }}
+          STUDIO: ${{ steps.version.outputs.studio }}
+        run: |
+          set -euo pipefail
+          what=()
+          [ -z "$KIT" ] || what+=("frame-kit $KIT: version and library_version stamped. The guidance was reviewed on each pull request that changed its sources.")
+          [ -z "$STUDIO" ] || what+=("Frame Studio $STUDIO: tauri.conf.json's version raised. No skill describes Frame Studio's version.")
+          pnpm exec intent maintainer review --base HEAD --unchanged "Release ${what[*]}"
           pnpm exec oxfmt .intent/review-state.json
           pnpm exec intent maintainer check --base HEAD
 
@@ -280,8 +292,9 @@ jobs:
           git checkout -b "$BRANCH"
 
           what=()
+          git add .intent/review-state.json
           if [ -n "$KIT" ]; then
-            git add packages/frame-kit/package.json packages/frame-kit/skills .intent/review-state.json
+            git add packages/frame-kit/package.json packages/frame-kit/skills
             what+=("frame-kit $KIT")
           fi
           if [ -n "$STUDIO" ]; then
