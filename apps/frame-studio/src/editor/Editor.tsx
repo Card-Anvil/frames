@@ -894,10 +894,8 @@ export function Editor(): React.JSX.Element {
               basePath={boxSlot.path}
               state={overrideState}
               editable={editable}
-              onChange={(field, value) => {
-                if (selected) {
-                  commit(selected, { [field]: value });
-                }
+              onChange={(key, field, value) => {
+                commit(key, { [field]: value });
               }}
               onAdd={async (field, value) => {
                 if (!slug || !selected) {

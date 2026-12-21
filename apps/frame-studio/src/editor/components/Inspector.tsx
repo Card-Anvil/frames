@@ -13,6 +13,8 @@ import {
   NativeSelectField,
   NativeSelectRoot,
 } from "@cardanvil/studio-ui/native-select";
+import { showError } from "@cardanvil/studio-ui/notify";
+import { Switch } from "@cardanvil/studio-ui/switch";
 import { LuPlus, LuTrash2 } from "react-icons/lu";
 import { useEffect, useState } from "react";
 
@@ -25,7 +27,9 @@ import { applyChange } from "../frame/writes.js";
 import {
   type JsonSchema,
   childSchema,
+  choices,
   isRequired,
+  kindOf,
   missingFields,
   schemaAt,
   starterValue,
@@ -41,7 +45,15 @@ export interface InspectorProps {
   /** The border and settings the canvas is showing, to mark active overrides. */
   state: OverrideState;
   editable: boolean;
-  onChange: (field: string, value: number | string | boolean) => void;
+  /**
+   * Writes `field` of the box `boxKey`: the box the value was edited on, which a text field
+   * committed as it loses focus may no longer be the selected one.
+   */
+  onChange: (
+    boxKey: string,
+    field: string,
+    value: number | string | boolean,
+  ) => void;
   /**
    * Adds a field the box doesn't write, resolving to whether it was taken up:
    * written, or waiting on the shared-value question. Without it, a field is
@@ -148,12 +160,163 @@ function AddBoxField({
   );
 }
 
+type Scalar = string | number | boolean;
+
+const isScalar = (value: unknown): value is Scalar =>
+  typeof value === "string" ||
+  typeof value === "number" ||
+  typeof value === "boolean";
+
+/**
+ * A text or number field written when it loses focus or Enter is pressed, not on every key: a
+ * value typed a character at a time passes through ones the schema refuses (an empty string, a
+ * half-typed number) on its way.
+ */
+function DraftInput({
+  label,
+  target,
+  value,
+  disabled,
+  list,
+  onCommit,
+}: {
+  readonly label: string;
+  /** What the value belongs to: a draft is shown only on what it was typed for. */
+  readonly target: string;
+  readonly value: string | number;
+  readonly disabled: boolean;
+  readonly list?: string;
+  readonly onCommit: (value: string | number) => void;
+}) {
+  // A draft keeps what it was typed over and where it goes: clicking another box on the canvas
+  // selects it before this field loses focus, and the draft still belongs to the first.
+  const [draft, setDraft] = useState<{
+    text: string;
+    target: string;
+    base: string | number;
+    commit: (value: string | number) => void;
+  }>();
+  const commit = () => {
+    if (draft === undefined) {
+      return;
+    }
+    setDraft(undefined);
+    const { text, base } = draft;
+    if (text === String(base)) {
+      return;
+    }
+    if (typeof base === "number") {
+      const next = Number(text);
+      if (text.trim() === "" || Number.isNaN(next)) {
+        showError(`Couldn't change ${label}`, `${text} isn't a number.`);
+        return;
+      }
+      draft.commit(next);
+      return;
+    }
+    draft.commit(text);
+  };
+  return (
+    <Input
+      size="xs"
+      aria-label={label}
+      type={typeof value === "number" ? "number" : "text"}
+      list={list}
+      value={draft?.target === target ? draft.text : String(value)}
+      disabled={disabled}
+      onChange={(event) => {
+        const text = event.target.value;
+        setDraft((current) =>
+          current?.target === target
+            ? { ...current, text }
+            : { text, target, base: value, commit: onCommit },
+        );
+      }}
+      onBlur={commit}
+      onKeyDown={(event) => {
+        if (event.key === "Enter") {
+          commit();
+        } else if (event.key === "Escape") {
+          setDraft(undefined);
+        }
+      }}
+    />
+  );
+}
+
+/**
+ * The control for one of a box's fields, as its schema describes it: a list of choices for an
+ * enum such as `textAlign`, a switch for a flag, and a text or number field otherwise.
+ */
+function FieldControl({
+  field,
+  target,
+  value,
+  options,
+  disabled,
+  list,
+  onCommit,
+}: {
+  readonly field: string;
+  /** The box it belongs to. */
+  readonly target: string;
+  readonly value: Scalar;
+  /** The values the schema allows, when it names them. */
+  readonly options: readonly Scalar[] | undefined;
+  readonly disabled: boolean;
+  readonly list?: string;
+  readonly onCommit: (value: Scalar) => void;
+}) {
+  if (options) {
+    // A value the schema doesn't name still shows as what's written, rather than as another.
+    const shown = options.includes(value) ? options : [value, ...options];
+    return (
+      <NativeSelectRoot size="xs" disabled={disabled}>
+        <NativeSelectField
+          aria-label={field}
+          value={String(value)}
+          items={shown.map(String)}
+          onChange={(event) => {
+            const picked = shown.find(
+              (option) => String(option) === event.target.value,
+            );
+            if (picked !== undefined && picked !== value) {
+              onCommit(picked);
+            }
+          }}
+        />
+      </NativeSelectRoot>
+    );
+  }
+  if (typeof value === "boolean") {
+    return (
+      <Switch
+        size="sm"
+        aria-label={field}
+        checked={value}
+        disabled={disabled}
+        onCheckedChange={(event) => {
+          onCommit(event.checked);
+        }}
+      />
+    );
+  }
+  return (
+    <DraftInput
+      label={field}
+      target={target}
+      value={value}
+      disabled={disabled}
+      list={list}
+      onCommit={onCommit}
+    />
+  );
+}
+
 /** The fields edited one input apiece: the box's scalars, not its `overrides`. */
 const scalarFields = (box: TextBox): string[] =>
   Object.entries(box)
-    .filter(([, value]) =>
-      ["string", "number", "boolean"].includes(typeof value),
-    )
+    .filter(([, value]) => isScalar(value))
     .map(([field]) => field);
 
 /** One value or any of several, as a condition writes it. */
@@ -385,15 +548,24 @@ export function Inspector(props: InspectorProps): React.JSX.Element {
 
   return (
     <VStack align="stretch" gap="2" p="3">
-      <HStack>
-        <Text fontWeight="600">{boxKey}</Text>
-        {!editable && <Badge colorPalette="yellow">read-only</Badge>}
-      </HStack>
+      {/* Whether the frame is read-only is the toolbar's to say, once for every box. */}
+      <Text fontWeight="600">{boxKey}</Text>
 
       {present.map((field) => {
         const value = (box as unknown as Record<string, unknown>)[field];
+        if (!isScalar(value)) {
+          return null;
+        }
         const source = provenance[field];
         const locked = !editable || (source !== undefined && !source.editable);
+        const fieldSchema =
+          schema && boxSchema
+            ? childSchema(schema, boxSchema, box, field)
+            : undefined;
+        const options =
+          schema && fieldSchema && kindOf(schema, fieldSchema) === "enum"
+            ? choices(schema, fieldSchema)
+            : undefined;
         return (
           <Grid
             key={field}
@@ -406,34 +578,23 @@ export function Inspector(props: InspectorProps): React.JSX.Element {
             </Text>
             <VStack align="stretch" gap="0">
               <HStack gap="1">
-                <Input
-                  size="xs"
-                  list={
-                    field === "fontFamily"
-                      ? "inspector-font-families"
-                      : undefined
-                  }
-                  value={
-                    typeof value === "string"
-                      ? value
-                      : typeof value === "number" || typeof value === "boolean"
-                        ? String(value)
-                        : ""
-                  }
-                  disabled={locked}
-                  onChange={(event) => {
-                    const next =
-                      typeof value === "number"
-                        ? Number(event.target.value)
-                        : typeof value === "boolean"
-                          ? event.target.value === "true"
-                          : event.target.value;
-                    if (typeof next === "number" && Number.isNaN(next)) {
-                      return;
+                <Box flex="1" minW="0">
+                  <FieldControl
+                    field={field}
+                    target={boxKey}
+                    value={value}
+                    options={options}
+                    disabled={locked}
+                    list={
+                      field === "fontFamily"
+                        ? "inspector-font-families"
+                        : undefined
                     }
-                    onChange(field, next);
-                  }}
-                />
+                    onCommit={(next) => {
+                      onChange(boxKey, field, next);
+                    }}
+                  />
+                </Box>
                 {schema &&
                   boxSchema &&
                   !isRequired(schema, boxSchema, box, field) && (
