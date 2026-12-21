@@ -401,34 +401,50 @@ export function UpdateEverything({
         </Stack>
       )}
 
-      <HStack justify="end" gap="2">
-        {phase === "ready" && (
-          <Button size="sm" onClick={() => void start()}>
-            Start the update
-          </Button>
-        )}
-        {(phase === "review" ||
-          phase === "failed" ||
-          phase === "finishing") && (
-          <Button
-            size="sm"
-            variant="outline"
-            disabled={phase === "finishing"}
-            onClick={() => void undo()}
-          >
-            Undo
-          </Button>
-        )}
-        {(phase === "review" || phase === "finishing") && (
-          <Button
-            size="sm"
-            loading={phase === "finishing"}
-            onClick={() => void keep()}
-          >
-            {onGitHub ? "Keep it: open a pull request" : "Keep it: commit"}
-          </Button>
-        )}
-      </HStack>
+      {/* Kept in sight at the drawer's foot: the review above it can run long. It spans the
+          drawer body's padding, so nothing shows past it at the sides or below. */}
+      {phase !== "running" && (
+        <HStack
+          justify="end"
+          gap="2"
+          position="sticky"
+          bottom="0"
+          mx="-6"
+          px="6"
+          py="3"
+          mb="-2"
+          bg="bg.panel"
+          borderTopWidth="1px"
+          zIndex="1"
+        >
+          {phase === "ready" && (
+            <Button size="sm" onClick={() => void start()}>
+              Start the update
+            </Button>
+          )}
+          {(phase === "review" ||
+            phase === "failed" ||
+            phase === "finishing") && (
+            <Button
+              size="sm"
+              variant="outline"
+              disabled={phase === "finishing"}
+              onClick={() => void undo()}
+            >
+              Undo
+            </Button>
+          )}
+          {(phase === "review" || phase === "finishing") && (
+            <Button
+              size="sm"
+              loading={phase === "finishing"}
+              onClick={() => void keep()}
+            >
+              {onGitHub ? "Keep it: open a pull request" : "Keep it: commit"}
+            </Button>
+          )}
+        </HStack>
+      )}
     </Stack>
   );
 }
