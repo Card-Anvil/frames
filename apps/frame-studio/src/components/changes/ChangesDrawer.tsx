@@ -430,7 +430,8 @@ export function ChangesDrawer({ root }: ChangesDrawerProps) {
                 status="warning"
                 title="GitHub has commits this copy doesn't"
               >
-                Pull them before you push.
+                Pull them before you push: your commits are put after
+                GitHub&apos;s, then Push sends them.
               </Alert>
             )}
             {changes && changes.conflicted.length > 0 && (

@@ -180,8 +180,11 @@ Rules for the app:
   read again on each frame event. The editor's open frame is a store (`src/stores/openFrame.ts`),
   so the drawer can open one.
 - **Changes and releases are Rust's too** (`src-tauri/src/changes.rs`, `src-tauri/src/release.rs`;
-  their parsing and types in `crates/studio-core`). The Changes drawer stages, commits, pulls
-  (fast-forward only, so a user never lands in a merge) and pushes; its commit message is drafted
+  their parsing and types in `crates/studio-core`). The Changes drawer stages, commits, pulls and
+  pushes. A pull rebases this copy's commits onto GitHub's, so a branch with commits on both sides
+  can pull then push and a user never lands in a merge; it refuses, changing nothing, when an
+  uncommitted change touches a file GitHub's commits change (`pull_blockers`) or the rebase
+  conflicts, which it aborts. Its commit message is drafted
   from the frames a commit touches. It discards what isn't staged, once the user confirms: a
   changed file goes back to what's staged, a new one is deleted (`git_discard`). It also switches and starts branches (`BranchPicker`): a
   switch opens the repository again (`sidecar.openRepo`), or reinstalls first when the branches'

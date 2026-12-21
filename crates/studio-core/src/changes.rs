@@ -212,9 +212,86 @@ pub fn suggest_message(files: &[FileChange]) -> String {
     message
 }
 
+/// The files a pull would trip over: uncommitted changes, new files included, to files GitHub's
+/// commits change too. `incoming` is `git diff --name-only -z HEAD...@{upstream}`: what GitHub's
+/// side changed since the two last matched. Every other change is set aside while this copy's
+/// commits are put after GitHub's and comes back untouched, since nothing in between changed it.
+pub fn pull_blockers(changes: &RepoChanges, incoming: &str) -> Vec<String> {
+    let incoming: Vec<&str> = incoming.split(['\0', '\n']).filter(|path| !path.is_empty()).collect();
+    let mut blockers: Vec<String> = changes
+        .staged
+        .iter()
+        .chain(&changes.unstaged)
+        .flat_map(|file| std::iter::once(&file.path).chain(&file.previous))
+        .filter(|path| incoming.contains(&path.as_str()))
+        .cloned()
+        .collect();
+    blockers.sort();
+    blockers.dedup();
+    blockers
+}
+
+/// Git's refusal to pull, said for someone who may not know Git; anything else as Git said it.
+pub fn pull_error(error: &str) -> String {
+    // Git words these differently from one version to the next: "Could not apply", "could not apply".
+    let said = error.to_lowercase();
+    if said.contains("conflict (") || said.contains("could not apply") || said.contains("resolve all conflicts") {
+        "Your commits and GitHub's change the same lines, so they can't be put one after the other. \
+         Nothing was changed here: ask for help, or sort it out in Git."
+            .to_owned()
+    } else if said.contains("would be overwritten") {
+        "Some files here that aren't committed would be lost, because GitHub's commits change them \
+         too. Commit them or discard them, then pull."
+            .to_owned()
+    } else if said.contains("unmerged") || said.contains("unresolved conflict") {
+        "Some files still need sorting out from an earlier pull. Sort them out and commit, then pull.".to_owned()
+    } else {
+        error.to_owned()
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn blocks_a_pull_only_on_files_both_sides_changed() {
+        let changes = RepoChanges {
+            staged: vec![change("frames/m15/index.ts", ChangeKind::Modified)],
+            unstaged: vec![
+                change("README.md", ChangeKind::Modified),
+                FileChange {
+                    path: "frames/new.ts".into(),
+                    previous: Some("frames/old.ts".into()),
+                    kind: ChangeKind::Renamed,
+                },
+                change("frames/m15/index.ts", ChangeKind::Modified),
+                change("notes.txt", ChangeKind::Untracked),
+            ],
+            ..RepoChanges::default()
+        };
+        assert_eq!(
+            pull_blockers(
+                &changes,
+                "frames/m15/index.ts\0frames/old.ts\0notes.txt\0package.json\0"
+            ),
+            vec!["frames/m15/index.ts", "frames/old.ts", "notes.txt"]
+        );
+        assert!(pull_blockers(&changes, "package.json\0").is_empty());
+        assert!(pull_blockers(&changes, "").is_empty());
+    }
+
+    #[test]
+    fn says_why_a_pull_was_refused() {
+        assert!(pull_error("git rebase failed: CONFLICT (content): Merge conflict in a.ts").contains("same lines"));
+        assert!(pull_error("git rebase failed: Could not apply 33b0db0... a").contains("same lines"));
+        assert!(
+            pull_error("error: The following untracked working tree files would be overwritten by checkout")
+                .contains("Commit them or discard them")
+        );
+        assert!(pull_error("error: cannot rebase: You have unmerged files.").contains("earlier pull"));
+        assert_eq!(pull_error("fatal: unable to access"), "fatal: unable to access");
+    }
 
     fn change(path: &str, kind: ChangeKind) -> FileChange {
         FileChange {
