@@ -1134,15 +1134,15 @@
       ]
     },
     "source:apps/frame-studio/.storybook/preview.tsx": {
-      "fingerprint": "343fcd75e66efa8c78b52a8c61fcf0bb492f51a13375adf092d88bfbfd8a0d59",
+      "fingerprint": "c61391ba2d882bcb05b0bfb2f1d13bb13f45f5ce9a085f3cab819d732b4f992c",
       "snapshot": {
-        "apps/frame-studio/.storybook/preview.tsx": "51df64b41cb6c0d32f194c5607b338b15924f24bf74ab0db7ec5e7e1c47feb1f"
+        "apps/frame-studio/.storybook/preview.tsx": "8becd87767078cbd412d31bb3b081f3028838227606adb6578e882916ec3fa87"
       },
-      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
+      "head": "a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56",
       "outcome": "no-change",
-      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
+      "reason": "Frame Studio's branch picker and toolbar select names change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/.storybook/preview.tsx at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
+        "Changed: apps/frame-studio/.storybook/preview.tsx at a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56"
       ]
     },
     "source:apps/frame-studio/.storybook/storybook.lock": {
@@ -1458,15 +1458,15 @@
       ]
     },
     "source:apps/frame-studio/src-tauri/src/lib.rs": {
-      "fingerprint": "da742cbca9346ef712343ea73c6aceae56544b9ade2a84e708e9218b3795c31b",
+      "fingerprint": "dea7b05548037735a1b3b231f1c70e1149a76434e6ceda08950e21b61909b70e",
       "snapshot": {
-        "apps/frame-studio/src-tauri/src/lib.rs": "c568d437a5cbcebf04f27e61db953fadf79b437bb3dbfdac599b21cbf37461ae"
+        "apps/frame-studio/src-tauri/src/lib.rs": "4f9e6c87bc3bf82d80a7c2d49c3b98d2d7291511128f2523f01645703ae3fa2f"
       },
-      "head": "41753b5243275373bc18b21e3f2cf989884bcede",
+      "head": "a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56",
       "outcome": "no-change",
-      "reason": "Frame Studio's GitHub sign-in moving to a GitHub App, in the app's Rust and window only; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "Frame Studio's branch picker and toolbar select names change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src-tauri/src/lib.rs at 41753b5243275373bc18b21e3f2cf989884bcede"
+        "Changed: apps/frame-studio/src-tauri/src/lib.rs at a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56"
       ]
     },
     "source:apps/frame-studio/src-tauri/src/main.rs": {
@@ -1518,27 +1518,27 @@
       ]
     },
     "source:apps/frame-studio/src/App.tsx": {
-      "fingerprint": "516575bba607f62ecc6e0e90f32d1eac5539d1c7004628369c2a218efbc5986e",
+      "fingerprint": "e7b37574d36c02002c0154fd3d9ac409ced9d564cb7d3968bb15e0c74ac5b7f4",
       "snapshot": {
-        "apps/frame-studio/src/App.tsx": "83bcd90b4185239ce0b9d74c232a0900bd3579a8d2dbad2cf8f69d1b54322427"
+        "apps/frame-studio/src/App.tsx": "a6546b12bf131cd54ca2c0556d484b7d1a07d4b6b891d99fed6ab2ebd93b6e7c"
       },
-      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
+      "head": "a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56",
       "outcome": "no-change",
-      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
+      "reason": "Frame Studio's branch picker and toolbar select names change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/App.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
+        "Changed: apps/frame-studio/src/App.tsx at a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56"
       ]
     },
     "source:apps/frame-studio/src/api.ts": {
-      "fingerprint": "2c4f9c990e5a5aaf255fd65fb0e8ca9c358066ad27d204431128924401d8f6e7",
+      "fingerprint": "95fcfa80eb92e790f845ae0ae262f816468e0cbe4bf916f06fe494cca1e5a97c",
       "snapshot": {
-        "apps/frame-studio/src/api.ts": "1d5e8faa86ee8825dc1a73fd365a5037dcf57847f7edb593bbe7e1014f0ffd89"
+        "apps/frame-studio/src/api.ts": "9e61c909fb73bfd65f241688945a24b357525fcc59ec2485f50ddf1e70a473bc"
       },
-      "head": "41753b5243275373bc18b21e3f2cf989884bcede",
+      "head": "a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56",
       "outcome": "no-change",
-      "reason": "Frame Studio's GitHub sign-in moving to a GitHub App, in the app's Rust and window only; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "Frame Studio's branch picker and toolbar select names change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/api.ts at 41753b5243275373bc18b21e3f2cf989884bcede"
+        "Changed: apps/frame-studio/src/api.ts at a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56"
       ]
     },
     "source:apps/frame-studio/src/appWindow.ts": {
@@ -1794,15 +1794,15 @@
       ]
     },
     "source:crates/studio-core/src/lib.rs": {
-      "fingerprint": "c75da8acdd3d53cc8266c451d9a992143be8bcb0ed20158fa317b539234eaaf2",
+      "fingerprint": "375ee28baf7c23c986963e4fdd284f358ae9c453bab8fed9da494cdee081b1ab",
       "snapshot": {
-        "crates/studio-core/src/lib.rs": "74918584ca68819971ff9ce2f30962569d0d51adbc3bb4df0ac971e7aa4c31a7"
+        "crates/studio-core/src/lib.rs": "358ebff0435a9e1a6773477e5ae9e31c41cd31a236bf8a3eb258bfbe79e849fe"
       },
-      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "head": "a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56",
       "outcome": "no-change",
-      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "Frame Studio's branch picker and toolbar select names change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: crates/studio-core/src/lib.rs at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+        "Changed: crates/studio-core/src/lib.rs at a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56"
       ]
     },
     "source:packages/frame-kit/src/cli/studio/serve.ts": {
@@ -2682,15 +2682,15 @@
       ]
     },
     "source:apps/frame-studio/src/editor/components/ToolbarSelect.tsx": {
-      "fingerprint": "5e5b5702ec5d1c341b5d3c2e9a086f322ca7c1d8ae524e5673a4c3c6d22c352f",
+      "fingerprint": "e85a46ebcea1d997fc5822d050d23084159663a512afe117a02edc405f21de83",
       "snapshot": {
-        "apps/frame-studio/src/editor/components/ToolbarSelect.tsx": "c75f65c25d33973050ab7cd29b424b3110bfd54ffb50359d10b483c23273f0c6"
+        "apps/frame-studio/src/editor/components/ToolbarSelect.tsx": "0f9138ead2c9120b14c562ac39a9f57615317f60acf52a5958fca51bdf6b69e3"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's branch picker and toolbar select names change nothing a frame author's skills tell them",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/src/editor/components/ToolbarSelect.tsx at a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56"
       ]
     },
     "source:apps/frame-studio/src/editor/lib/cardShape.ts": {
@@ -2958,15 +2958,15 @@
       ]
     },
     "source:apps/frame-studio/src/hooks/useRepo.ts": {
-      "fingerprint": "6c2f13f0f0986c2320f863c1993ab9b4f5e2caf86e60d9c942d0a435f128bdb3",
+      "fingerprint": "fb2d1ec3114a232d57946955ff59b609ffc631f733ec58e2968bd2f6589c0c5d",
       "snapshot": {
-        "apps/frame-studio/src/hooks/useRepo.ts": "c0fd7ea363b0f156691db25be940c31d1c8300f0d0222ce5a24c0175393e2604"
+        "apps/frame-studio/src/hooks/useRepo.ts": "75f601622f130b38e6ca5815a83fc0604fbe14ea28915343573d7dee6cdadfe3"
       },
-      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "head": "a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "reason": "Frame Studio's branch picker and toolbar select names change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/hooks/useRepo.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
+        "Changed: apps/frame-studio/src/hooks/useRepo.ts at a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56"
       ]
     },
     "source:apps/frame-studio/src/sidecar.ts": {
@@ -5178,15 +5178,15 @@
       ]
     },
     "source:apps/frame-studio/src-tauri/src/changes.rs": {
-      "fingerprint": "abba49ea8d0b605b2825e7a07e2ea10aecfb8e417a916d5a2c8195e6b6b367e5",
+      "fingerprint": "58a02dc825415aaf6c873d574ce4704aa26601a36d925a2bd749e9c15c2e7262",
       "snapshot": {
-        "apps/frame-studio/src-tauri/src/changes.rs": "eb5bd928097a3a4b1049aa891bdaee619b5ed44090947eb0db6ec6f9589f63a0"
+        "apps/frame-studio/src-tauri/src/changes.rs": "3ca0d0297b22939fec11ce006c106d097489bcd428ff33e88a0e1e77905dcdbf"
       },
-      "head": "41753b5243275373bc18b21e3f2cf989884bcede",
+      "head": "a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56",
       "outcome": "no-change",
-      "reason": "Frame Studio's GitHub sign-in moving to a GitHub App, in the app's Rust and window only; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "Frame Studio's branch picker and toolbar select names change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src-tauri/src/changes.rs at 41753b5243275373bc18b21e3f2cf989884bcede"
+        "Changed: apps/frame-studio/src-tauri/src/changes.rs at a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56"
       ]
     },
     "source:apps/frame-studio/src-tauri/src/release.rs": {
@@ -5310,15 +5310,15 @@
       ]
     },
     "source:apps/frame-studio/src/components/changes/ChangesDrawer.tsx": {
-      "fingerprint": "d4c1bb8fa7cf061ed7b49762162e75b70e7fb39358a4757594e541a12552bbed",
+      "fingerprint": "61998bdce075bffdffb85179d5917cca8a250c46fe8d42f38bf9a7a69b4be44d",
       "snapshot": {
-        "apps/frame-studio/src/components/changes/ChangesDrawer.tsx": "5fcc19a535b700c4523003e6e9cda187b22714759498d438db1f6764be6ebe7f"
+        "apps/frame-studio/src/components/changes/ChangesDrawer.tsx": "a79d56fd2aba034a640bdf3651d10cc24209eb20559a1b6f90fa69f4a25f164d"
       },
-      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
+      "head": "a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56",
       "outcome": "no-change",
-      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
+      "reason": "Frame Studio's branch picker and toolbar select names change nothing a frame author's skills tell them",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/changes/ChangesDrawer.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
+        "Changed: apps/frame-studio/src/components/changes/ChangesDrawer.tsx at a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56"
       ]
     },
     "source:apps/frame-studio/src/components/changes/DiffView.tsx": {
@@ -5859,6 +5859,66 @@
       "reason": "Frame Studio's GitHub card listing reachable repositories changes nothing a frame author's skills tell them",
       "evidence": [
         "Changed: apps/frame-studio/src/hooks/useOnFocus.ts at 955656d5154d8c6c5d76bfa9c24765de4d73a9ee"
+      ]
+    },
+    "source:apps/frame-studio/src/bindings/Branch.ts": {
+      "fingerprint": "31b1bfd0a1577995f92fc116bcf0edfc9c674ee405b30878413d17300c5d25df",
+      "snapshot": {
+        "apps/frame-studio/src/bindings/Branch.ts": "3752dd798e5b9ab79e8c86a044112a87f3b5f3381846085c79770c811510c32b"
+      },
+      "head": "a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56",
+      "outcome": "no-change",
+      "reason": "Frame Studio's branch picker and toolbar select names change nothing a frame author's skills tell them",
+      "evidence": [
+        "Changed: apps/frame-studio/src/bindings/Branch.ts at a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56"
+      ]
+    },
+    "source:apps/frame-studio/src/bindings/SwitchedBranch.ts": {
+      "fingerprint": "471595dd41b64cc58f85701634b6463fd17846eca2df778b16a7ee74283bb4ed",
+      "snapshot": {
+        "apps/frame-studio/src/bindings/SwitchedBranch.ts": "32abaa4d4fb762042bdc7caef409e0a9b926b6a2e8d5959def40e101fe277a67"
+      },
+      "head": "a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56",
+      "outcome": "no-change",
+      "reason": "Frame Studio's branch picker and toolbar select names change nothing a frame author's skills tell them",
+      "evidence": [
+        "Changed: apps/frame-studio/src/bindings/SwitchedBranch.ts at a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56"
+      ]
+    },
+    "source:apps/frame-studio/src/components/changes/BranchPicker.stories.tsx": {
+      "fingerprint": "83badddd130cd0b65e789118114b7c9f80db4076dd0cac6bae8f06cc5b5ebb48",
+      "snapshot": {
+        "apps/frame-studio/src/components/changes/BranchPicker.stories.tsx": "f5b78a9180357205e51946bd79f2c288b7d6e0ad3ee3d42a8149b1e22c4c6754"
+      },
+      "head": "a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56",
+      "outcome": "no-change",
+      "reason": "Frame Studio's branch picker and toolbar select names change nothing a frame author's skills tell them",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/changes/BranchPicker.stories.tsx at a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56"
+      ]
+    },
+    "source:apps/frame-studio/src/components/changes/BranchPicker.tsx": {
+      "fingerprint": "274861cbf645767258a0bc682bc3cf0778f00c184d7ca69eaf67c777e577dc71",
+      "snapshot": {
+        "apps/frame-studio/src/components/changes/BranchPicker.tsx": "a8b5ca392f4eaf0682619457fb27f4c8b4b1f08993c7d17c920919cbf5bd5a3b"
+      },
+      "head": "a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56",
+      "outcome": "no-change",
+      "reason": "Frame Studio's branch picker and toolbar select names change nothing a frame author's skills tell them",
+      "evidence": [
+        "Changed: apps/frame-studio/src/components/changes/BranchPicker.tsx at a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56"
+      ]
+    },
+    "source:crates/studio-core/src/branches.rs": {
+      "fingerprint": "9c374d1d02b2bbc0bb76c005a0cdf1a613a66f0cecbb3345bbf41d2f8e55453b",
+      "snapshot": {
+        "crates/studio-core/src/branches.rs": "01c04fed82726175c07d009f0559beb1965196e3b9c7ef549f770c27d8cbf193"
+      },
+      "head": "a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56",
+      "outcome": "no-change",
+      "reason": "Frame Studio's branch picker and toolbar select names change nothing a frame author's skills tell them",
+      "evidence": [
+        "Changed: crates/studio-core/src/branches.rs at a9ca0ec78cd97adcc5978c1b0ca68fbd4d037f56"
       ]
     }
   }
