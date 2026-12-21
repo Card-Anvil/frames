@@ -64,15 +64,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "fee79e0662191d860e3815b0ca75aa0c3b66ceafd40650ed3dd962ed24df5b21",
+      "fingerprint": "38a3390ebc7b26224b710528285819caf7c4c3fc0e9a9d475c7ac56c8e680c21",
       "snapshot": {
-        "README.md": "d118348f8ac7da6457eb5d181f3f66c71c081647a196597e2ecfd8db00d205fc"
+        "README.md": "86e82983835aaa5e610d4cd2f8f6c7257bff5d7ad69fdf853170ceb75cc126e8"
       },
-      "head": "7a9f1c4a2da657143e622475485d7791fc57e3c6",
+      "head": "340e3e9239d276ffd65fba46457051d5453dfcf3",
       "outcome": "no-change",
-      "reason": "Frame Studio editor fixes: the window's content security policy now allows a frame's fonts, the collector preview is laid out line by line as Card Anvil lays it out, and frame-kit's studio can fork a shared value into one box set and ask before adding to a shared box. All are studio tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
+      "reason": "Adds the optional italicFallback on a frame's font (contract 1.19), documented in the schema and the root README, and honoured by Frame Studio's canvas; the only shipped skill, psd-import, covers the fonts a PSD export needs installed in Photoshop, not the fonts a frame ships or how their italic is drawn.",
       "evidence": [
-        "Changed: README.md at 7a9f1c4a2da657143e622475485d7791fc57e3c6"
+        "grep for font, italic and contract in packages/frame-kit/skills finds only Photoshop font installation and recipe fontSize; pnpm test passes (61 files, 631 tests); faces.test.ts passes"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -204,15 +204,15 @@
       "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "2da175b548494f1eb605a9c110d88ace271828945d363a6b83dc84f8130b008d",
+      "fingerprint": "453a9747e9864f523c36138f2e758a12413805b05c87a5cc2d657754976d98f0",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "964aba18a773d9d2ae4fc92e71985622eb2d1e2239dedf5d383b3fba2f2ae8a5"
+        "packages/frame-kit/src/manifest/contract.ts": "ac59712722be76e7beb06ab5f3632ba8f0be6ca41d1e535c8bfb3286d48c77d9"
       },
-      "head": "143f8fe3b85165f41e61f128ee70896eceda8c11",
+      "head": "340e3e9239d276ffd65fba46457051d5453dfcf3",
       "outcome": "no-change",
-      "reason": "Section spacing is a layout render option the app reads: it moves from stationConfig to sectionConfig, and spreadBottom is removed. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no station, section or spacing options (grep -rniE 'station|spacing|spreadBottom|sectionConfig|marked|lastBelow' packages/frame-kit/skills _artifacts: no matches), so its guidance does not change.",
+      "reason": "Adds the optional italicFallback on a frame's font (contract 1.19), documented in the schema and the root README, and honoured by Frame Studio's canvas; the only shipped skill, psd-import, covers the fonts a PSD export needs installed in Photoshop, not the fonts a frame ships or how their italic is drawn.",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at 143f8fe3b85165f41e61f128ee70896eceda8c11"
+        "grep for font, italic and contract in packages/frame-kit/skills finds only Photoshop font installation and recipe fontSize; pnpm test passes (61 files, 631 tests); faces.test.ts passes"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
@@ -276,15 +276,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frame.ts": {
-      "fingerprint": "5dcf0f8150381345c22a908a6192dbeed6074566a90bf0beed4f3fe129c5ef31",
+      "fingerprint": "ebec11c238043ca7b34884c7ac26ba6fcdc3a468e82649365b23e3916440cb3a",
       "snapshot": {
-        "packages/frame-kit/src/schema/frame.ts": "6853e4e0b4bc9da1fce50646662044044e5455d510ca33dc986bdef384713988"
+        "packages/frame-kit/src/schema/frame.ts": "f7fb3c2edc5ea5d9a9cf92139c48da9a6ea9d69f4ab41f35c7cbaa50712606fb"
       },
-      "head": "8b0af49b3d4c482b769ce2151594309f5a5df3c5",
+      "head": "340e3e9239d276ffd65fba46457051d5453dfcf3",
       "outcome": "no-change",
-      "reason": "Tooling switch from eslint/prettier to oxlint/oxfmt: recipe.md is re-wrapped only, and the other files are lint config and comments. The skill's guidance is unchanged.",
+      "reason": "Adds the optional italicFallback on a frame's font (contract 1.19), documented in the schema and the root README, and honoured by Frame Studio's canvas; the only shipped skill, psd-import, covers the fonts a PSD export needs installed in Photoshop, not the fonts a frame ships or how their italic is drawn.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts at 8b0af49b3d4c482b769ce2151594309f5a5df3c5"
+        "grep for font, italic and contract in packages/frame-kit/skills finds only Photoshop font installation and recipe fontSize; pnpm test passes (61 files, 631 tests); faces.test.ts passes"
       ]
     },
     "source:packages/frame-kit/src/schema/index.ts": {
@@ -6008,27 +6008,27 @@
       ]
     },
     "source:apps/frame-studio/src/editor/text/faces.test.ts": {
-      "fingerprint": "00c06b05f9344153a4c71923614c2438da605365a02f98c5b45478645b533f95",
+      "fingerprint": "f124df2a1aa6a7e367aaaeb932fc7f63f429379a9c331c778a4b38394b8b9fa1",
       "snapshot": {
-        "apps/frame-studio/src/editor/text/faces.test.ts": "19f7080b68928626a61aac1df5f0001aa2d2dad173ed96cabcbb686c4b5d8f46"
+        "apps/frame-studio/src/editor/text/faces.test.ts": "98a1a5308218b62021170d22b19b64efb334b2d8c28eff7b8ba69ed497551a98"
       },
-      "head": "23f3df0d54e70e861bcdff5491bc37a2bf5ab4d2",
+      "head": "340e3e9239d276ffd65fba46457051d5453dfcf3",
       "outcome": "no-change",
-      "reason": "Frame Studio's canvas now draws every single-line box in its own fontFamily and letterSpacing, with bold and italic stand-in faces; the only shipped skill, psd-import, mentions Frame Studio only as where boxes are tuned and says nothing of how it draws fonts.",
+      "reason": "Adds the optional italicFallback on a frame's font (contract 1.19), documented in the schema and the root README, and honoured by Frame Studio's canvas; the only shipped skill, psd-import, covers the fonts a PSD export needs installed in Photoshop, not the fonts a frame ships or how their italic is drawn.",
       "evidence": [
-        "grep for fontFamily, letterSpacing and canvas in packages/frame-kit/skills finds only the PSD canvas size and a pointer to Frame Studio; faces.test.ts and metrics.test.ts pass; pnpm test:apps passes (59 + 248)"
+        "grep for font, italic and contract in packages/frame-kit/skills finds only Photoshop font installation and recipe fontSize; pnpm test passes (61 files, 631 tests); faces.test.ts passes"
       ]
     },
     "source:apps/frame-studio/src/editor/text/faces.ts": {
-      "fingerprint": "f1683c776d0ee8451640143487306985d4def8eff08f42a4e22f8049d76504b0",
+      "fingerprint": "c1080b5d18f8545e0df5dafebdaba63f1016f8b7da78d11f79aebe3e7fcdcbe1",
       "snapshot": {
-        "apps/frame-studio/src/editor/text/faces.ts": "dc71ec2c3b6434816c1d4c40f32c04a15d700ba339f626a53211231109f92bf4"
+        "apps/frame-studio/src/editor/text/faces.ts": "6594036c40a38f09c0c4698cb32ac446562ac60981bb669cec3e16fe0210682e"
       },
-      "head": "23f3df0d54e70e861bcdff5491bc37a2bf5ab4d2",
+      "head": "340e3e9239d276ffd65fba46457051d5453dfcf3",
       "outcome": "no-change",
-      "reason": "Frame Studio's canvas now draws every single-line box in its own fontFamily and letterSpacing, with bold and italic stand-in faces; the only shipped skill, psd-import, mentions Frame Studio only as where boxes are tuned and says nothing of how it draws fonts.",
+      "reason": "Adds the optional italicFallback on a frame's font (contract 1.19), documented in the schema and the root README, and honoured by Frame Studio's canvas; the only shipped skill, psd-import, covers the fonts a PSD export needs installed in Photoshop, not the fonts a frame ships or how their italic is drawn.",
       "evidence": [
-        "grep for fontFamily, letterSpacing and canvas in packages/frame-kit/skills finds only the PSD canvas size and a pointer to Frame Studio; faces.test.ts and metrics.test.ts pass; pnpm test:apps passes (59 + 248)"
+        "grep for font, italic and contract in packages/frame-kit/skills finds only Photoshop font installation and recipe fontSize; pnpm test passes (61 files, 631 tests); faces.test.ts passes"
       ]
     }
   }
