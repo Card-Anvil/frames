@@ -11,6 +11,7 @@ import {
 } from "react-icons/lu";
 
 import { api } from "#/api";
+import { GitHubRepos } from "#/components/setup/GitHubRepos";
 import { openLink } from "#/openLink";
 import type { GitHubStatus } from "#/bindings/GitHubStatus";
 import type { SignInCode } from "#/bindings/SignInCode";
@@ -156,9 +157,9 @@ export function GitHubStep() {
           </HStack>
           <Text fontSize="sm" color="fg.muted">
             Frame Studio reaches only the repositories you choose for it on
-            GitHub. Choose your frames repository there, or come back to it once
-            you&apos;ve made one.
+            GitHub.
           </Text>
+          <GitHubRepos />
         </Stack>
       ) : code ? (
         <Stack gap="2">
