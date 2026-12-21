@@ -161,7 +161,8 @@ Rules for the app:
   `release-frame-studio` skill to cut one. Its releases, like frame-kit's, must not take
   `releases/latest`.
 - **Everything is written to the frame's source by frame-kit's studio**, never by the window.
-  The canvas edits literals (`/api/edit`); the Frame drawer (`src/editor/frame`) adds and takes
+  The canvas edits literals (`/api/edit`), and gives one box set its own value where others read
+  the same one (`/api/fork`, `edit/fork.ts`); the Frame drawer (`src/editor/frame`) adds and takes
   out fields (`/api/change`), places art and fonts (`/api/assets/put`, `/api/fonts/add`) and
   edits `frame.meta.json` (`/api/meta`). Its forms are drawn from the frame's JSON Schema
   (`/api/schema`, read by `src/editor/lib/schema.ts`), so a field frame-kit adds appears with no

@@ -13,7 +13,12 @@ import {
   startSourceWatcher,
 } from "../cli/sourceWatcher.js";
 import { type Edit, applyEdits } from "./edit/applyEdits.js";
-import { type BoxSetRef, createImpactCache } from "./edit/impact.js";
+import { forkEdits, restoreFork, sameValue } from "./edit/fork.js";
+import {
+  type BoxSetRef,
+  containerImpactOf,
+  createImpactCache,
+} from "./edit/impact.js";
 import { resolveFramePath } from "./edit/resolvePath.js";
 import { isUnderRoot, normalizeFile } from "./edit/sourceIndex.js";
 import { type StructuralEdit, applyStructuralEdit } from "./edit/structural.js";
@@ -24,7 +29,7 @@ import {
   withBarrelLine,
 } from "./assets.js";
 import { trimImages } from "../cli/trim.js";
-import type { FramePath } from "../manifest/walk.js";
+import { type FramePath, setAtPath } from "../manifest/walk.js";
 import { FrameSchema } from "../schema/frame.js";
 import { FrameMetaSchema } from "../schema/frameMeta.js";
 import { startSession } from "./session.js";
@@ -354,6 +359,94 @@ export async function openStudio(options: StudioOptions): Promise<Studio> {
     });
   }
 
+  /**
+   * Gives one box set its own value where several read one literal: the
+   * other choice to `confirmShared`. Written, then checked by loading the
+   * frame again: the edited paths must hold their new values and everything
+   * else what it held, or the files are put back and nothing is kept.
+   */
+  async function handleFork(
+    req: IncomingMessage,
+    res: ServerResponse,
+  ): Promise<void> {
+    if (refusedReadOnly(res)) {
+      return;
+    }
+    const body = (await readJsonBody(req)) as {
+      frame?: string;
+      edits?: Edit[];
+    };
+    const entry = entryFor(res, body.frame);
+    if (!entry) {
+      return;
+    }
+    const edits = body.edits ?? [];
+    const slug = entry.payload.slug;
+    const ctx = contextOf();
+    const result = await forkEdits({
+      ctx,
+      entryFile: entry.discovered.entryFile,
+      exportName: entry.discovered.meta.export,
+      frame: entry.raw,
+      boxSets: boxSetsOf(slug),
+      edits,
+    });
+    if (!result.ok) {
+      sendJson(res, 409, {
+        code: result.reason,
+        rejected: [
+          {
+            path: result.path,
+            reason: result.reason,
+            detail: result.detail,
+          },
+        ],
+      });
+      return;
+    }
+
+    const expected = structuredClone(entry.raw) as unknown;
+    for (const edit of edits) {
+      setAtPath(expected, edit.path, edit.value);
+    }
+    const files = [...result.before.keys()];
+    const now = Date.now();
+    for (const file of files) {
+      selfWrites.set(normalizeFile(file), now);
+    }
+    await session.reload([slug]);
+    const updated = session.get(slug);
+    if (
+      !updated ||
+      updated.payload.stale ||
+      !sameValue(updated.raw, expected)
+    ) {
+      await restoreFork(ctx, result.before);
+      await session.reload([slug]);
+      sendJson(res, 409, {
+        code: "fork-mismatch",
+        rejected: edits.map((edit) => ({
+          path: edit.path,
+          reason: "fork-mismatch",
+          detail:
+            "Giving this layout its own value would have changed more than it should, so nothing was written. Give it its own value in the source.",
+        })),
+      });
+      return;
+    }
+    events.send({
+      type: "frame",
+      slug,
+      revision: updated.payload.revision,
+      cause: "self",
+    });
+    sendJson(res, 200, {
+      revision: updated.payload.revision,
+      files: files.map((file) => relativePosix(root, file)),
+      at: result.at,
+    });
+  }
+
   /** Refuses a write in a read-only studio; true when it did. */
   function refusedReadOnly(res: ServerResponse): boolean {
     if (!writeEnabled) {
@@ -435,6 +528,8 @@ export async function openStudio(options: StudioOptions): Promise<Studio> {
     const body = (await readJsonBody(req)) as {
       frame?: string;
       change?: StructuralEdit;
+      /** Asks first, as `/api/edit` does, before adding to an object other box sets read. */
+      checkShared?: boolean;
     };
     const entry = entryFor(res, body.frame);
     if (!entry || !body.change) {
@@ -442,6 +537,19 @@ export async function openStudio(options: StudioOptions): Promise<Studio> {
         sendJson(res, 400, { error: "missing change" });
       }
       return;
+    }
+    if (body.checkShared === true && body.change.op === "insert") {
+      const shared = containerImpactOf({
+        ctx: contextOf(),
+        entryFile: entry.discovered.entryFile,
+        exportName: entry.discovered.meta.export,
+        boxSets: boxSetsOf(entry.payload.slug),
+        target: body.change.path,
+      });
+      if (shared.length > 0) {
+        sendJson(res, 409, { code: "shared", shared });
+        return;
+      }
     }
     const result = await change(entry, body.change);
     if (!result.ok) {
@@ -710,6 +818,9 @@ export async function openStudio(options: StudioOptions): Promise<Studio> {
           return true;
         case "/api/change":
           await handleChange(req, res);
+          return true;
+        case "/api/fork":
+          await handleFork(req, res);
           return true;
         case "/api/assets/put":
           await handleAssetPut(req, res);

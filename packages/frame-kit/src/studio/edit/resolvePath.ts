@@ -873,6 +873,41 @@ export function resolveFrameContainer(
     step = descend(ctx, step.target, String(segment), 0);
     shared ||= step.ok && step.shared === true;
   }
+  return containerOf(ctx, step, shared, framePath);
+}
+
+/**
+ * The container at every prefix of `framePath`, the frame itself first: entry
+ * `i` is what `resolveFrameContainer` gives for `framePath.slice(0, i)`. One
+ * walk rather than one per prefix, for scans that compare where many paths
+ * pass through.
+ */
+export function resolveContainerChain(
+  ctx: ResolveContext,
+  entryFile: string,
+  exportName: string,
+  framePath: FramePath,
+): (ResolvedContainer | UnresolvedValue)[] {
+  let step = exportTarget(ctx, normalizeFile(entryFile), exportName, 0);
+  let shared = false;
+  const chain = [containerOf(ctx, step, shared, [])];
+  framePath.forEach((segment, i) => {
+    if (step.ok) {
+      step = descend(ctx, step.target, String(segment), 0);
+      shared ||= step.ok && step.shared === true;
+    }
+    chain.push(containerOf(ctx, step, shared, framePath.slice(0, i + 1)));
+  });
+  return chain;
+}
+
+/** The object or array literal a step resolved to, as `resolveFrameContainer` reports it. */
+function containerOf(
+  ctx: ResolveContext,
+  step: Step,
+  shared: boolean,
+  framePath: FramePath,
+): ResolvedContainer | UnresolvedValue {
   if (!step.ok) {
     return step.problem;
   }
