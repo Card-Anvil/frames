@@ -288,7 +288,12 @@ jobs:
             git add apps/frame-studio/src-tauri/tauri.conf.json
             what+=("Frame Studio $STUDIO")
           fi
-          TITLE="chore(release): $(printf '%s' "${what[0]}"; [ ${#what[@]} -gt 1 ] && printf ' and %s' "${what[1]}")"
+          # Not a `[ … ] && …` inside $(…): with one release that test fails, the
+          # substitution exits 1, and `set -e` ends the step without a word.
+          TITLE="chore(release): ${what[0]}"
+          if [ ${#what[@]} -gt 1 ]; then
+            TITLE+=" and ${what[1]}"
+          fi
           git commit -m "$TITLE"
           # Forced because a run that failed after pushing leaves the branch
           # behind, and re-running is the obvious next thing to do — an
