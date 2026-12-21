@@ -34,7 +34,6 @@ import type {
   Edit,
   FramePayload,
   FrameSlot,
-  FrameSummary,
   Impact,
   StudioInfo,
 } from "./api/types.js";
@@ -100,9 +99,8 @@ const boxSetName = (slot: FrameSlot | undefined): string =>
  */
 export function Editor(): React.JSX.Element {
   const [info, setInfo] = useState<StudioInfo | undefined>();
-  const [frames, setFrames] = useState<FrameSummary[]>([]);
+  // Which frame is open is the Frames drawer's to change: the editor shows it.
   const slug = useOpenFrame((state) => state.slug);
-  const setSlug = useOpenFrame((state) => state.open);
   const [payload, setPayload] = useState<FramePayload | undefined>();
   const [variant, setVariant] = useState<string | null>(null);
   // What was picked. The layout and box set in use are derived from these below, falling back to
@@ -111,7 +109,18 @@ export function Editor(): React.JSX.Element {
   const [slotChoice, setSlotKey] = useState<string>("boxes");
   const [shape, setShape] = useState<CardShape>(DEFAULT_SHAPE);
   const [useNyxBorder, setUseNyxBorder] = useState(true);
-  const [selected, setSelected] = useState<string | undefined>();
+  // The box picked, for the frame it was picked in: another frame opens with none.
+  const [selection, setSelection] = useState<{
+    slug: string | undefined;
+    key: string | undefined;
+  }>({ slug: undefined, key: undefined });
+  const selected = selection.slug === slug ? selection.key : undefined;
+  const setSelected = useCallback(
+    (key: string | undefined) => {
+      setSelection({ slug, key });
+    },
+    [slug],
+  );
   const [hidden, setHidden] = useState<ReadonlySet<string>>(new Set());
   const [showCardFace, setShowCardFace] = useState(true);
   const [status, setStatus] = useState<string>("");
@@ -154,17 +163,20 @@ export function Editor(): React.JSX.Element {
   /** Card Anvil's border color setting — app-wide, not part of the frame. */
   const [borderColor, setBorderColor] = useState<string | null>(null);
 
-  useEffect(() => {
-    void getInfo().then(setInfo);
+  /** Keeps the frame open before, if the repository has it; else opens its first. */
+  const keepOpenFrame = useCallback(() => {
     void getFrames().then((list) => {
-      setFrames(list);
-      // The frame open before, if this repository has it; else its first.
       const { slug: current, open } = useOpenFrame.getState();
       open(
         list.some((frame) => frame.slug === current) ? current : list[0]?.slug,
       );
     });
   }, []);
+
+  useEffect(() => {
+    void getInfo().then(setInfo);
+    keepOpenFrame();
+  }, [keepOpenFrame]);
 
   const refresh = useCallback((target: string) => {
     void getFrame(target)
@@ -184,7 +196,8 @@ export function Editor(): React.JSX.Element {
   useEffect(() => {
     return subscribe((event) => {
       if (event.type === "frames") {
-        void getFrames().then(setFrames);
+        // A frame added or taken out: the open one may be gone.
+        keepOpenFrame();
         return;
       }
       if (event.slug !== undefined && event.slug === slug) {
@@ -192,7 +205,7 @@ export function Editor(): React.JSX.Element {
         setStatus(event.cause === "self" ? "saved" : "reloaded");
       }
     });
-  }, [slug, refresh]);
+  }, [slug, refresh, keepOpenFrame]);
 
   const view = useMemo(
     () => (payload ? withPending(payload, pending) : undefined),
@@ -553,20 +566,6 @@ export function Editor(): React.JSX.Element {
           css={{ "& > *": { flexShrink: 0 } }}
         >
           <ToolbarSelect
-            label="Frame"
-            width="200px"
-            value={slug ?? ""}
-            options={frames.map((frame) => ({
-              value: frame.slug,
-              label: `${frame.name} (${frame.slug})`,
-            }))}
-            onChange={(next) => {
-              setSlug(next);
-              setSelected(undefined);
-            }}
-          />
-
-          <ToolbarSelect
             label="Variant"
             width="160px"
             value={variant ?? BASE_VARIANT}
@@ -623,20 +622,6 @@ export function Editor(): React.JSX.Element {
           >
             card face
           </Button>
-
-          <ToolbarSelect
-            label="Sample text"
-            width="130px"
-            value={preset}
-            options={Object.keys(PRESETS).map((name) => ({
-              value: name,
-              label: `${name} text`,
-            }))}
-            onChange={(next) => {
-              setPreset(next);
-              applyPreset(next);
-            }}
-          />
 
           {!editable && <Badge colorPalette="yellow">read-only</Badge>}
           {composed.fallbackNote !== undefined && (
@@ -812,9 +797,24 @@ export function Editor(): React.JSX.Element {
             }}
           />
           <VStack align="stretch" gap="1" p="3" borderBottomWidth="1px">
-            <Text fontSize="xs" textTransform="uppercase" color="fg.muted">
-              Sample text
-            </Text>
+            <HStack justify="space-between">
+              <Text fontSize="xs" textTransform="uppercase" color="fg.muted">
+                Sample text
+              </Text>
+              <ToolbarSelect
+                label="Sample text"
+                width="130px"
+                value={preset}
+                options={Object.keys(PRESETS).map((name) => ({
+                  value: name,
+                  label: `${name} text`,
+                }))}
+                onChange={(next) => {
+                  setPreset(next);
+                  applyPreset(next);
+                }}
+              />
+            </HStack>
             {["power", "toughness"].map((key) => (
               <HStack key={key} gap="2">
                 <Text fontSize="xs" color="fg.muted" w="80px" truncate>

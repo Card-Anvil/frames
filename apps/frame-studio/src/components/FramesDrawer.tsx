@@ -246,17 +246,23 @@ export function FramesDrawer() {
                         {showing ? "Hide problems" : "Show problems"}
                       </Button>
                     )}
-                    <Button
-                      size="xs"
-                      variant="outline"
-                      aria-label={`Open ${frame.name}`}
-                      onClick={() => {
-                        openFrame(frame.slug);
-                        setOpen(false);
-                      }}
-                    >
-                      Open
-                    </Button>
+                    {frame.slug === current ? (
+                      <Button size="xs" variant="outline" disabled>
+                        In the editor
+                      </Button>
+                    ) : (
+                      <Button
+                        size="xs"
+                        variant="outline"
+                        aria-label={`Open ${frame.name}`}
+                        onClick={() => {
+                          openFrame(frame.slug);
+                          setOpen(false);
+                        }}
+                      >
+                        Open
+                      </Button>
+                    )}
                   </HStack>
                 </Box>
               );

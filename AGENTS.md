@@ -177,8 +177,9 @@ Rules for the app:
   repository's own `frame-kit psd` (`sidecar/psd.ts`).
 - **The Frames drawer is the repository's dashboard** (`src/components/FramesDrawer.tsx`): every
   frame from the studio's list, with its layouts and its newest load's error and warning counts,
-  read again on each frame event. The editor's open frame is a store (`src/stores/openFrame.ts`),
-  so the drawer can open one.
+  read again on each frame event. It is the one place to choose the frame the editor shows: the
+  editor has no frame picker of its own, and names the open frame on its Frame drawer's button.
+  The open frame is a store (`src/stores/openFrame.ts`), so the drawer can open one.
 - **Changes and releases are Rust's too** (`src-tauri/src/changes.rs`, `src-tauri/src/release.rs`;
   their parsing and types in `crates/studio-core`). The Changes drawer stages, commits, pulls and
   pushes. A pull rebases this copy's commits onto GitHub's, so a branch with commits on both sides

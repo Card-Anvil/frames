@@ -30,7 +30,9 @@ const open = async (
   userEvent: { click: (element: Element) => Promise<void> },
   tab?: string,
 ) => {
-  await userEvent.click(await screen.findByRole("button", { name: "Frame" }));
+  await userEvent.click(
+    await screen.findByRole("button", { name: "Frame: Story Frame" }),
+  );
   if (tab !== undefined) {
     await userEvent.click(await screen.findByRole("tab", { name: tab }));
   }
