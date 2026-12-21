@@ -176,10 +176,13 @@ Rules for the app:
 - **Changes and releases are Rust's too** (`src-tauri/src/changes.rs`, `src-tauri/src/release.rs`;
   their parsing and types in `crates/studio-core`). The Changes drawer stages, commits, pulls
   (fast-forward only, so a user never lands in a merge) and pushes; its commit message is drafted
-  from the frames a commit touches. The Release dialog runs the repository's `release.yml` with a
-  bump `src/lib/bump.ts` suggests from the latest release's `frame-index.json`: a frame or
-  layout gone is major, a new one minor, anything else a patch. Once a release carries its index,
-  it opens the gallery's "List my frames" form, filled in.
+  from the frames a commit touches. It also switches and starts branches (`BranchPicker`): a
+  switch opens the repository again (`sidecar.openRepo`), or reinstalls first when the branches'
+  dependencies differ, and `useRepo`'s `generation` restarts the editor on the reopened studio.
+  The Release dialog runs the repository's `release.yml` with a bump `src/lib/bump.ts` suggests
+  from the latest release's `frame-index.json`: a frame or layout gone is major, a new one minor,
+  anything else a patch. Once a release carries its index, it opens the gallery's "List my
+  frames" form, filled in.
 - **Updates are the Updates drawer's** (`src/components/updates`). The sidecar
   (`sidecar/updates.ts`) asks npm for frame-kit's newest version, compares the workflows' action
   pins with the app's template, and reads the scaffold's migrations; Rust lists Dependabot's pull
