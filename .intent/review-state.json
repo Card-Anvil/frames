@@ -1532,15 +1532,15 @@
       ]
     },
     "source:apps/frame-studio/src/api.ts": {
-      "fingerprint": "c4f5ae90f8bd734e6e27b2253f7afb1af23afeb59ffaa1fd8e11a27b5bf7c896",
+      "fingerprint": "5af2747ab573033659bd6f8ed48dac8a1f4db7d426a6b058b0f570393a6ae50f",
       "snapshot": {
-        "apps/frame-studio/src/api.ts": "537a7d86250607583793529ba86b7b56be111326e29975ee7c3f3a6a6fbae949"
+        "apps/frame-studio/src/api.ts": "d77be59bfae52c700d60833bf1576ca3a329a3d73ff9030efecdbd81ca6951d3"
       },
-      "head": "34e83aa99640f1de5b2b8cfba8d8065d7e201036",
+      "head": "de2e33ed05c8a5cf7ff27532c9836d0e9dba3759",
       "outcome": "no-change",
-      "reason": "Frame Studio app fixes: the Changes drawer can discard what is not staged (git_discard), Update everything names its branch for what it updates and numbers it past names already taken, and its keep and undo buttons stick to the drawer's foot. tauri.conf.json is the Frame Studio 0.1.1 version bump. All are app tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
+      "reason": "Frame Studio's pull now rebases this copy's commits onto GitHub's instead of refusing when both sides have commits, and refuses when an uncommitted change or a conflict is in the way. App-only Git handling. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names nothing in Frame Studio's window or its Git handling, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/src/api.ts at 34e83aa99640f1de5b2b8cfba8d8065d7e201036"
+        "cargo test -p frame-studio-core (pull_blockers, pull_error) and clippy pass; the rebase, autostash and abort steps were run by hand on scratch repositories"
       ]
     },
     "source:apps/frame-studio/src/appWindow.ts": {
@@ -2552,15 +2552,15 @@
       ]
     },
     "source:apps/frame-studio/src/editor/Editor.tsx": {
-      "fingerprint": "181b947da6fe596000703e9f5a6ad48633e3c770d9101be09ff0f914b2aea0c4",
+      "fingerprint": "1099790f18688b1f35ac75262a04c066ef1b9fa74ee3dbb0d6e3f9550dd5da02",
       "snapshot": {
-        "apps/frame-studio/src/editor/Editor.tsx": "08de94a27ca618d43fc7507c5105af3c488dd943443f581e0e3d42a6890fad1f"
+        "apps/frame-studio/src/editor/Editor.tsx": "7a51e557f51c56fa8a953d68bc021509a940f84ed6a1a83b96dc66e9cb40e7ed"
       },
-      "head": "7a9f1c4a2da657143e622475485d7791fc57e3c6",
+      "head": "de2e33ed05c8a5cf7ff27532c9836d0e9dba3759",
       "outcome": "no-change",
-      "reason": "Frame Studio editor fixes: the window's content security policy now allows a frame's fonts, the collector preview is laid out line by line as Card Anvil lays it out, and frame-kit's studio can fork a shared value into one box set and ask before adding to a shared box. All are studio tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
+      "reason": "Frame Studio chooses the open frame in the Frames drawer only: the editor's toolbar picker is removed and its Frame drawer button names the open frame; the sample text preset moves beside the sample text. App-only UI. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names nothing in Frame Studio's window or its Git handling, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/Editor.tsx at 7a9f1c4a2da657143e622475485d7791fc57e3c6"
+        "tsc --noEmit and pnpm test:apps pass, FrameDrawer and FramesDrawer stories included"
       ]
     },
     "source:apps/frame-studio/src/editor/api/client.ts": {
@@ -2624,15 +2624,15 @@
       ]
     },
     "source:apps/frame-studio/src/editor/components/Inspector.tsx": {
-      "fingerprint": "aeef28eeec57cfe929bbe58fcb3bfb9dae386f48f3f9e9a0460d65e4454e97f2",
+      "fingerprint": "a10c29df5d90687baa837793bff258a989d4b3af7e8fbb3a4d628e607f33512a",
       "snapshot": {
-        "apps/frame-studio/src/editor/components/Inspector.tsx": "223b481cbdd0fe80f780bdb88b5e66625ee4cb3b0ab2255e8148c38dfb8b5f3e"
+        "apps/frame-studio/src/editor/components/Inspector.tsx": "2c74c8d62ff330db21e3d352cab5d7eb859e31f62de5e5224e540a62147c730c"
       },
-      "head": "7a9f1c4a2da657143e622475485d7791fc57e3c6",
+      "head": "de2e33ed05c8a5cf7ff27532c9836d0e9dba3759",
       "outcome": "no-change",
-      "reason": "Frame Studio editor fixes: the window's content security policy now allows a frame's fonts, the collector preview is laid out line by line as Card Anvil lays it out, and frame-kit's studio can fork a shared value into one box set and ask before adding to a shared box. All are studio tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
+      "reason": "Frame Studio's inspector draws each box field with the control its schema calls for (a select for an enum such as textAlign, a switch for a flag) and writes on Enter or blur. App-only UI. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names nothing in Frame Studio's window or its Git handling, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/components/Inspector.tsx at 7a9f1c4a2da657143e622475485d7791fc57e3c6"
+        "Inspector.stories.tsx covers each control; pnpm test:apps passes"
       ]
     },
     "source:apps/frame-studio/src/editor/components/KnobPanel.tsx": {
@@ -5000,27 +5000,27 @@
       ]
     },
     "source:apps/frame-studio/src/editor/frame/FrameDrawer.stories.tsx": {
-      "fingerprint": "ac9a23d891dd878ea02eb70f922f2ca78a0f9d7c5719b9799f1320812f64a278",
+      "fingerprint": "cb5b6c9847f71fa69f220ded3cc39516fc3e5797ddce42433f09f41c7263b826",
       "snapshot": {
-        "apps/frame-studio/src/editor/frame/FrameDrawer.stories.tsx": "d862c34959078dc7566b6218ad245350c27ab3d15eb1c08481ce0f2c025cca4f"
+        "apps/frame-studio/src/editor/frame/FrameDrawer.stories.tsx": "19b9099d3ede85283fafb96d905d70a6a14f7305061da19886b47e728234dea0"
       },
-      "head": "45284494f3b5ac45178e06881dc574645a9e8375",
+      "head": "de2e33ed05c8a5cf7ff27532c9836d0e9dba3759",
       "outcome": "no-change",
-      "reason": "Frame Studio's editing UI and the studio's write routes; no frame-kit command, schema or authoring rule the psd-import skill describes changed, and the app's PSD tab runs frame-kit psd exactly as the skill documents it.",
+      "reason": "Frame Studio chooses the open frame in the Frames drawer only: the editor's toolbar picker is removed and its Frame drawer button names the open frame; the sample text preset moves beside the sample text. App-only UI. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names nothing in Frame Studio's window or its Git handling, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/frame/FrameDrawer.stories.tsx at 45284494f3b5ac45178e06881dc574645a9e8375"
+        "tsc --noEmit and pnpm test:apps pass, FrameDrawer and FramesDrawer stories included"
       ]
     },
     "source:apps/frame-studio/src/editor/frame/FrameDrawer.tsx": {
-      "fingerprint": "d3a3c09593a38077dcb04f75d808b7071b7ada3c0a4d487bbbc3ec80539117b1",
+      "fingerprint": "a7ef1180a9682efbe8b98961ab5e425da00046b2f1f5b29ac15e7d7851ede385",
       "snapshot": {
-        "apps/frame-studio/src/editor/frame/FrameDrawer.tsx": "19382718f3977f348c41575bd5a3693f301ffb8cc4435f449edd4940aa16b0e4"
+        "apps/frame-studio/src/editor/frame/FrameDrawer.tsx": "6496e4bc6f721e93ccdd62ca7001d7de0e560c211cc80ca7c69b56f61f682cc4"
       },
-      "head": "45284494f3b5ac45178e06881dc574645a9e8375",
+      "head": "de2e33ed05c8a5cf7ff27532c9836d0e9dba3759",
       "outcome": "no-change",
-      "reason": "Frame Studio's editing UI and the studio's write routes; no frame-kit command, schema or authoring rule the psd-import skill describes changed, and the app's PSD tab runs frame-kit psd exactly as the skill documents it.",
+      "reason": "Frame Studio chooses the open frame in the Frames drawer only: the editor's toolbar picker is removed and its Frame drawer button names the open frame; the sample text preset moves beside the sample text. App-only UI. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names nothing in Frame Studio's window or its Git handling, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/frame/FrameDrawer.tsx at 45284494f3b5ac45178e06881dc574645a9e8375"
+        "tsc --noEmit and pnpm test:apps pass, FrameDrawer and FramesDrawer stories included"
       ]
     },
     "source:apps/frame-studio/src/editor/frame/PsdTab.tsx": {
@@ -5180,15 +5180,15 @@
       ]
     },
     "source:apps/frame-studio/src-tauri/src/changes.rs": {
-      "fingerprint": "5806d7c33fc79692d08749edb6c1787c6c0a6cc813bc4d3b5f21dda1f05653db",
+      "fingerprint": "c97943506b16ef19948ab1b8b5dab017d1f65c275b99a24efffb9ac823688929",
       "snapshot": {
-        "apps/frame-studio/src-tauri/src/changes.rs": "9790e3e514e537db88a9ff434d7f546a94e53357a03bd20d1c90bba269ba6a12"
+        "apps/frame-studio/src-tauri/src/changes.rs": "3cc0c7d0c5c60404196ad7047b8523d638bb4cc58e746923d813ccc7d323f501"
       },
-      "head": "34e83aa99640f1de5b2b8cfba8d8065d7e201036",
+      "head": "de2e33ed05c8a5cf7ff27532c9836d0e9dba3759",
       "outcome": "no-change",
-      "reason": "Frame Studio app fixes: the Changes drawer can discard what is not staged (git_discard), Update everything names its branch for what it updates and numbers it past names already taken, and its keep and undo buttons stick to the drawer's foot. tauri.conf.json is the Frame Studio 0.1.1 version bump. All are app tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
+      "reason": "Frame Studio's pull now rebases this copy's commits onto GitHub's instead of refusing when both sides have commits, and refuses when an uncommitted change or a conflict is in the way. App-only Git handling. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names nothing in Frame Studio's window or its Git handling, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/src-tauri/src/changes.rs at 34e83aa99640f1de5b2b8cfba8d8065d7e201036"
+        "cargo test -p frame-studio-core (pull_blockers, pull_error) and clippy pass; the rebase, autostash and abort steps were run by hand on scratch repositories"
       ]
     },
     "source:apps/frame-studio/src-tauri/src/release.rs": {
@@ -5312,15 +5312,15 @@
       ]
     },
     "source:apps/frame-studio/src/components/changes/ChangesDrawer.tsx": {
-      "fingerprint": "68a93edeae7dc1f20b69c14d7e7c53c24fb9bcf94e6969c8b52fd8f2954e066a",
+      "fingerprint": "d24962ac88c19f4eb77e0ca66bbbbdc0d81b21a4ed831ca3178ff9626826d8b6",
       "snapshot": {
-        "apps/frame-studio/src/components/changes/ChangesDrawer.tsx": "5b089693cb129efaa7dca26cee533818bd06c23abefa1710d9b296c98b5a4015"
+        "apps/frame-studio/src/components/changes/ChangesDrawer.tsx": "eb1b8576ab03cb07c09a7b07a5a4da94621ed147e51b0cf9bc44b8299c7caf59"
       },
-      "head": "34e83aa99640f1de5b2b8cfba8d8065d7e201036",
+      "head": "de2e33ed05c8a5cf7ff27532c9836d0e9dba3759",
       "outcome": "no-change",
-      "reason": "Frame Studio app fixes: the Changes drawer can discard what is not staged (git_discard), Update everything names its branch for what it updates and numbers it past names already taken, and its keep and undo buttons stick to the drawer's foot. tauri.conf.json is the Frame Studio 0.1.1 version bump. All are app tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
+      "reason": "Frame Studio's pull now rebases this copy's commits onto GitHub's instead of refusing when both sides have commits, and refuses when an uncommitted change or a conflict is in the way. App-only Git handling. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names nothing in Frame Studio's window or its Git handling, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/changes/ChangesDrawer.tsx at 34e83aa99640f1de5b2b8cfba8d8065d7e201036"
+        "cargo test -p frame-studio-core (pull_blockers, pull_error) and clippy pass; the rebase, autostash and abort steps were run by hand on scratch repositories"
       ]
     },
     "source:apps/frame-studio/src/components/changes/DiffView.tsx": {
@@ -5396,15 +5396,15 @@
       ]
     },
     "source:crates/studio-core/src/changes.rs": {
-      "fingerprint": "ae767b7bd5ce978631a473201aad8ee14ba6984550f0ddfadfff44775f12f7e1",
+      "fingerprint": "be8ea7feb804b9eaed9b66e9935114d1750cb388ff4c65865302194d37e73db9",
       "snapshot": {
-        "crates/studio-core/src/changes.rs": "14580ba0ec848b671a03981c6ba84b1551dc69c4d0203abbd2771e68240c821e"
+        "crates/studio-core/src/changes.rs": "3f588c37adb7b1e067a16aac4b894aa393b1b9211edd9ee2fc4afe7cdfd8b84d"
       },
-      "head": "4a3ac1f747725305dc5a410136ee457ef1a21d88",
+      "head": "de2e33ed05c8a5cf7ff27532c9836d0e9dba3759",
       "outcome": "no-change",
-      "reason": "Frame Studio's Frames dashboard, the studio's frame list gaining problem counts, and a Rust test of Git status parsing; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "Frame Studio's pull now rebases this copy's commits onto GitHub's instead of refusing when both sides have commits, and refuses when an uncommitted change or a conflict is in the way. App-only Git handling. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names nothing in Frame Studio's window or its Git handling, so its guidance does not change.",
       "evidence": [
-        "Changed: crates/studio-core/src/changes.rs at 4a3ac1f747725305dc5a410136ee457ef1a21d88"
+        "cargo test -p frame-studio-core (pull_blockers, pull_error) and clippy pass; the rebase, autostash and abort steps were run by hand on scratch repositories"
       ]
     },
     "source:crates/studio-core/src/release.rs": {
@@ -5588,15 +5588,15 @@
       ]
     },
     "source:apps/frame-studio/src/components/FramesDrawer.tsx": {
-      "fingerprint": "76e863c339a230eecb082d73af11ea1636567c8a4f02a337345622a9a17c343e",
+      "fingerprint": "57df1b5e85a5bca3a8e5f0604618350a935b6d079aa12efbaf66011c2bf568ef",
       "snapshot": {
-        "apps/frame-studio/src/components/FramesDrawer.tsx": "665a33c289dc5ca28c8be7313b6e43f72b0f61c299cb7e68ac4901695c9a3287"
+        "apps/frame-studio/src/components/FramesDrawer.tsx": "9276cd1e7657b19944ab29e980a700853aae4e735ad74296223076aa0a3d32a7"
       },
-      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
+      "head": "de2e33ed05c8a5cf7ff27532c9836d0e9dba3759",
       "outcome": "no-change",
-      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
+      "reason": "Frame Studio chooses the open frame in the Frames drawer only: the editor's toolbar picker is removed and its Frame drawer button names the open frame; the sample text preset moves beside the sample text. App-only UI. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names nothing in Frame Studio's window or its Git handling, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/FramesDrawer.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
+        "tsc --noEmit and pnpm test:apps pass, FrameDrawer and FramesDrawer stories included"
       ]
     },
     "source:apps/frame-studio/src/components/framesStatus.test.ts": {
@@ -6089,6 +6089,18 @@
       "reason": "The fork now writes . or ?. from the repository's types; the only shipped skill, psd-import, does not describe fork edits or how reads are written.",
       "evidence": [
         "grep for fork, optional chain and ?. in packages/frame-kit/skills finds nothing; fork.test.ts and reads.test.ts pass"
+      ]
+    },
+    "source:apps/frame-studio/src/editor/components/Inspector.stories.tsx": {
+      "fingerprint": "ff096d29500b9def2b44cb947d24e0721504dfdf33776799f8618d78297b835b",
+      "snapshot": {
+        "apps/frame-studio/src/editor/components/Inspector.stories.tsx": "1dc6c745630a6dccd824d568a29dec21c9878f017c91fd0769e5980be4ae87bf"
+      },
+      "head": "de2e33ed05c8a5cf7ff27532c9836d0e9dba3759",
+      "outcome": "no-change",
+      "reason": "Frame Studio's inspector draws each box field with the control its schema calls for (a select for an enum such as textAlign, a switch for a flag) and writes on Enter or blur. App-only UI. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names nothing in Frame Studio's window or its Git handling, so its guidance does not change.",
+      "evidence": [
+        "Inspector.stories.tsx covers each control; pnpm test:apps passes"
       ]
     }
   }
