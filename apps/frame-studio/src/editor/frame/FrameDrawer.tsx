@@ -81,9 +81,19 @@ export function FrameDrawer({ payload, artSlots, editable }: FrameDrawerProps) {
   return (
     <DrawerRoot size="md">
       <DrawerTrigger asChild>
-        <Button size="xs" variant="outline">
+        {/* Named for the frame: with the Frames drawer choosing it, this is where the editor says
+            which frame is open. */}
+        <Button
+          size="xs"
+          variant="outline"
+          maxW="14rem"
+          aria-label={`Frame: ${payload.name}`}
+          title={`${payload.name}: its details, art, fonts and every field`}
+        >
           <LuSlidersHorizontal />
-          Frame
+          <Text as="span" truncate>
+            {payload.name}
+          </Text>
         </Button>
       </DrawerTrigger>
       <DrawerContent>
