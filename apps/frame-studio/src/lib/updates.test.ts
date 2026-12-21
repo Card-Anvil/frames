@@ -2,7 +2,13 @@ import { describe, expect, it } from "vitest";
 
 import type { UpdatesStatus } from "#/sidecarProtocol";
 
-import { isNewer, planOf, updateCount, updateMessage } from "./updates.js";
+import {
+  isNewer,
+  planOf,
+  updateBranch,
+  updateCount,
+  updateMessage,
+} from "./updates.js";
 
 const status = (
   over: Partial<UpdatesStatus["frameKit"]> = {},
@@ -52,5 +58,22 @@ describe("updates", () => {
     ).toBe(
       "Update frame-kit to 1.0.0, the repository's setup and the workflows' actions",
     );
+  });
+
+  it("names the update's branch for what it updates, past any branch already taken", () => {
+    const plan = planOf(status());
+    expect(updateBranch(plan, ["main"])).toBe("update/frame-kit-0.11.2-setup");
+    expect(
+      updateBranch(plan, [
+        "update/frame-kit-0.11.2-setup",
+        "update/frame-kit-0.11.2-setup-2",
+      ]),
+    ).toBe("update/frame-kit-0.11.2-setup-3");
+    expect(
+      updateBranch({ frameKit: null, scaffold: false, actions: true }, []),
+    ).toBe("update/actions");
+    expect(
+      updateBranch({ frameKit: null, scaffold: false, actions: false }, []),
+    ).toBe("update/repository");
   });
 });

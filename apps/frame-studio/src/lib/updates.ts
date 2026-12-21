@@ -57,3 +57,25 @@ export function updateMessage(plan: UpdatePlan): string {
   const last = parts.pop() ?? "";
   return `Update ${parts.length === 0 ? last : `${parts.join(", ")} and ${last}`}`;
 }
+
+/**
+ * The branch an update is made on, named for what it updates, and numbered past any of `taken`
+ * (the branches here and on GitHub), so a second update never lands on the first's branch.
+ */
+export function updateBranch(
+  plan: UpdatePlan,
+  taken: Iterable<string>,
+): string {
+  const parts = [
+    plan.frameKit === null ? null : `frame-kit-${plan.frameKit}`,
+    plan.scaffold ? "setup" : null,
+    plan.actions ? "actions" : null,
+  ].filter((part): part is string => part !== null);
+  const base = `update/${parts.length === 0 ? "repository" : parts.join("-")}`;
+  const names = new Set(taken);
+  let name = base;
+  for (let count = 2; names.has(name); count += 1) {
+    name = `${base}-${String(count)}`;
+  }
+  return name;
+}

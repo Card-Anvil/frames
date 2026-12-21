@@ -188,7 +188,8 @@ Rules for the app:
 - **Updates are the Updates drawer's** (`src/components/updates`). The sidecar
   (`sidecar/updates.ts`) asks npm for frame-kit's newest version, compares the workflows' action
   pins with the app's template, and reads the scaffold's migrations; Rust lists Dependabot's pull
-  requests. Update everything runs them all on a branch, checks every frame, draws each layout
+  requests. Update everything runs them all on a branch named for what it updates, numbered past
+  any taken here or on GitHub (`updateBranch`), checks every frame, draws each layout
   before and after (`src/editor/lib/renderLayout.ts`), and is then kept as a pull request or
   undone. Which frame-kits the app edits is `kit.ts`'s, below.
 - **The studio runs each repository's own frame-kit** (`sidecar/kit.ts`), so a repository is
