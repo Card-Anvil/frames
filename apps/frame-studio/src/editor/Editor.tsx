@@ -63,7 +63,11 @@ import {
 } from "./lib/frameSettings.js";
 import { maskLayers } from "./lib/layers.js";
 import { type PendingEdits, pathKey, withPending } from "./lib/optimistic.js";
-import { PRESETS, useSampleText } from "./state/useSampleText.js";
+import {
+  COLLECTOR_SAMPLE_KEYS,
+  PRESETS,
+  useSampleText,
+} from "./state/useSampleText.js";
 import { AVAILABLE_FAMILIES } from "./text/fonts.js";
 import { isPreviewable } from "./text/singleLine.js";
 import { kitLayout } from "#/editor/kit";
@@ -771,18 +775,27 @@ export function Editor(): React.JSX.Element {
               </HStack>
             ))}
             {boxes
-              .filter(
-                ({ key }) =>
-                  (isPreviewable(key) && key !== "pt") ||
-                  key === "collectorInfo",
+              .filter(({ key }) => isPreviewable(key) && key !== "pt")
+              .map(({ key }) => key)
+              .concat(
+                boxes.some(({ key }) => key === "collectorInfo")
+                  ? COLLECTOR_SAMPLE_KEYS
+                  : [],
               )
-              .map(({ key }) => (
+              .map((key) => (
                 <HStack key={key} gap="2">
-                  <Text fontSize="xs" color="fg.muted" w="80px" truncate>
-                    {key}
+                  <Text
+                    fontSize="xs"
+                    color="fg.muted"
+                    w="80px"
+                    truncate
+                    title={key}
+                  >
+                    {key.replace(/^collector\./, "")}
                   </Text>
                   <Input
                     size="xs"
+                    aria-label={`Sample ${key}`}
                     value={sampleText[key] ?? ""}
                     onChange={(event) => {
                       setField(key, event.target.value);
@@ -794,8 +807,10 @@ export function Editor(): React.JSX.Element {
               One line, at the size you authored — no wrapping, no mana symbols
               and no auto-shrink. Card Anvil shrinks the title around the mana
               cost and the type line around the set symbol, so a box flagged
-              here may still fit there. The collector line is a stand-in, there
-              to show the style the settings above give it.
+              here may still fit there. Collector info is laid out line by line
+              as Card Anvil lays it out, but its Gotham text and its symbols are
+              drawn in stand-in faces, so their widths are close rather than
+              exact.
             </Text>
           </VStack>
           {slug && view && knobSlots.length > 0 && (

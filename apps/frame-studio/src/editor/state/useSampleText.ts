@@ -5,8 +5,22 @@ export type SampleText = Readonly<Record<string, string>>;
 
 const STORAGE_KEY = "frame-studio.sampleText";
 
-/** One collector line, shared by every preset: it is there for its style. */
-const COLLECTOR_SAMPLE = "0279 R · SET · EN — Artist Name";
+/**
+ * What each collector element prints, by `collector.<type>`, shared by every
+ * preset: the collector box is laid out from these as Card Anvil lays out a
+ * card's. The separator and the artist symbol are glyphs, so they have none.
+ */
+export const COLLECTOR_SAMPLE: SampleText = {
+  "collector.rarity": "R",
+  "collector.cardNumber": "0279",
+  "collector.creatorName": "Proxy Maker",
+  "collector.setCode": "SET",
+  "collector.language": "EN",
+  "collector.artist": "Artist Name",
+};
+
+/** The collector sample fields, in the order a card prints them. */
+export const COLLECTOR_SAMPLE_KEYS = Object.keys(COLLECTOR_SAMPLE);
 
 export const DEFAULT_SAMPLE: SampleText = {
   title: "Serra Angel",
@@ -16,7 +30,7 @@ export const DEFAULT_SAMPLE: SampleText = {
   power: "4",
   toughness: "4",
   defense: "4",
-  collectorInfo: COLLECTOR_SAMPLE,
+  ...COLLECTOR_SAMPLE,
 };
 
 /** Presets worth checking a box against: typical, long, and worst case. */
@@ -30,7 +44,7 @@ export const PRESETS: Readonly<Record<string, SampleText>> = {
     power: "10",
     toughness: "10",
     defense: "7",
-    collectorInfo: COLLECTOR_SAMPLE,
+    ...COLLECTOR_SAMPLE,
   },
   worst: {
     title: "Ramirez DePietro, Pillager of the Coast",
@@ -40,7 +54,7 @@ export const PRESETS: Readonly<Record<string, SampleText>> = {
     power: "13",
     toughness: "13",
     defense: "12",
-    collectorInfo: COLLECTOR_SAMPLE,
+    ...COLLECTOR_SAMPLE,
   },
 };
 

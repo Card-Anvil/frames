@@ -7,10 +7,10 @@ import type { ArtLayer, CompositeResult } from "../lib/composite.js";
 import { boxesIn, isTurnedWithSet, rotationOf } from "../lib/frameModel.js";
 import { boxColor } from "../lib/hues.js";
 import { CARD_INSET, type Guide, snapBounds } from "../lib/snapping.js";
-import { buildCollectorPreview } from "../text/collector.js";
+import { buildCollectorPreview, collectorValues } from "../text/collector.js";
 import { type FrameFace, loadFonts, loadFrameFonts } from "../text/fonts.js";
 import { buildPreviewText, isPreviewable } from "../text/singleLine.js";
-import { kitLayout } from "#/editor/kit";
+import { frameKit, kitLayout } from "#/editor/kit";
 
 export interface CanvasPanelProps {
   payload: FramePayload;
@@ -518,10 +518,14 @@ export function CanvasPanel(props: CanvasPanelProps): React.JSX.Element {
           continue;
         }
         if (key === "collectorInfo") {
-          const sample = sampleText.collectorInfo;
-          if (sample) {
-            layer.add(buildCollectorPreview(sample, box));
-          }
+          // Collector info prints upright on the unturned sheet, whatever turn its set reads at.
+          layer.add(
+            buildCollectorPreview(
+              box,
+              box.lines ?? frameKit.defaultCollectorInfoLines,
+              collectorValues(sampleText),
+            ),
+          );
           continue;
         }
         const sample =
