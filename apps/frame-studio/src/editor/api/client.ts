@@ -1,5 +1,5 @@
 /** The studio's routes, which the sidecar answers once a repository is open. */
-import type { StructuralEdit } from "@cardanvil/frame-kit/studio";
+import type { InsertValue, StructuralEdit } from "@cardanvil/frame-kit/studio";
 
 import type { JsonSchema } from "#/editor/lib/schema";
 import { sidecar, sidecarFetch, sidecarUrl } from "#/sidecar";
@@ -81,19 +81,49 @@ export async function postEdits(
   edits: readonly Edit[],
   options: { confirmShared?: boolean } = {},
 ): Promise<EditResult> {
-  const response = await sidecarFetch("/api/edit", {
+  return postEditLike("/api/edit", {
+    frame: slug,
+    edits,
+    ...(options.confirmShared === true ? { confirmShared: true } : {}),
+  });
+}
+
+/**
+ * Gives the edited box set its own values where others read the same ones
+ * (`/api/fork`): the other answer to a shared edit, beside changing them all.
+ */
+export const postFork = (slug: string, edits: readonly Edit[]) =>
+  postEditLike("/api/fork", { frame: slug, edits });
+
+/**
+ * Adds a field to a box, asking first if other box sets read the same box:
+ * then it answers with them, as a shared edit does, and adds nothing.
+ */
+export const postInsert = (
+  slug: string,
+  insert: { readonly path: readonly string[]; readonly value: InsertValue },
+) =>
+  postEditLike("/api/change", {
+    frame: slug,
+    change: { op: "insert", path: insert.path, value: insert.value },
+    checkShared: true,
+  });
+
+/** Posts to a route that answers as `/api/edit` does. */
+async function postEditLike(
+  route: string,
+  payload: unknown,
+): Promise<EditResult> {
+  const response = await sidecarFetch(route, {
     method: "POST",
     headers: { "content-type": "application/json" },
-    body: JSON.stringify({
-      frame: slug,
-      edits,
-      ...(options.confirmShared === true ? { confirmShared: true } : {}),
-    }),
+    body: JSON.stringify(payload),
   });
   const body = (await response.json()) as {
     revision?: number;
     rejected?: EditRejection[];
     code?: string;
+    detail?: string;
     shared?: Impact[];
   };
   if (response.ok) {
@@ -102,9 +132,20 @@ export async function postEdits(
       ...(body.revision === undefined ? {} : { revision: body.revision }),
     };
   }
-  return body.code === "shared"
-    ? { ok: false, shared: body.shared ?? [] }
-    : { ok: false, rejected: body.rejected ?? [] };
+  if (body.code === "shared") {
+    return { ok: false, shared: body.shared ?? [] };
+  }
+  // A structural refusal names one reason, not a list.
+  return {
+    ok: false,
+    rejected: body.rejected ?? [
+      {
+        path: [],
+        reason: body.code ?? String(response.status),
+        detail: body.detail ?? `${route} → ${String(response.status)}`,
+      },
+    ],
+  };
 }
 
 /** Live reload: the studio's frame events. Returns an unsubscribe. */
