@@ -6,6 +6,7 @@ import { Switch } from "@cardanvil/studio-ui/switch";
 import { useEffect, useState } from "react";
 import { LuExternalLink, LuFolderGit2, LuUpload } from "react-icons/lu";
 
+import { BarButton } from "#/components/BarButton";
 import { api } from "#/api";
 import { folderNameFor } from "#/components/repo/NewRepoDialog";
 import {
@@ -109,10 +110,7 @@ export function PublishButton({ root }: { readonly root: string }) {
       }}
     >
       <DialogTrigger asChild>
-        <Button size="sm" variant="ghost">
-          <LuUpload />
-          Publish to GitHub
-        </Button>
+        <BarButton icon={<LuUpload />} label="Publish to GitHub" />
       </DialogTrigger>
       <DialogContent>
         <DialogHeader>

@@ -10,6 +10,7 @@ import { errorText, showSuccess } from "@cardanvil/studio-ui/notify";
 import { useEffect, useState } from "react";
 import { LuPlus } from "react-icons/lu";
 
+import { BarButton } from "#/components/BarButton";
 import { folderNameFor } from "#/components/repo/NewRepoDialog";
 import {
   DialogActionTrigger,
@@ -138,10 +139,7 @@ export function NewFrameDialog() {
       }}
     >
       <DialogTrigger asChild>
-        <Button size="sm" variant="ghost">
-          <LuPlus />
-          New frame
-        </Button>
+        <BarButton icon={<LuPlus />} label="New frame" />
       </DialogTrigger>
       <DialogContent>
         <DialogHeader>
