@@ -3,7 +3,7 @@
   "baseline": "dff85bc35e819ddfb40602057998b4b3c18c5b15",
   "items": {
     "skill:packages/frame-kit/skills/psd-import/SKILL.md": {
-      "fingerprint": "ef4d690640ccc2d82663c9ea60488758191df40060b0120fc93b2d829d8d6229",
+      "fingerprint": "23d69471d9115c6d1b9111296e148c393f8e657c68a0606466caae2ea1cc8996",
       "snapshot": {
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
         "packages/frame-kit/skills/psd-import/SKILL.md": "80656b1dc39e4e9b783c6be3fd635788251160b17918f11fd4bef36c9c547cc9",
@@ -16,17 +16,17 @@
         "packages/frame-kit/src/cli/psd/png.ts": "dac3540669f68979a4a6e5f9022e8e6177f2498b8d9e9577a49be4a8b2668522",
         "packages/frame-kit/src/cli/psd/recipe.test.ts": "a00c0a2b9431f33a5d22baeb384aea83e09450662d13959d56e060530f708bc3",
         "packages/frame-kit/src/cli/psd/recipe.ts": "4cd5cc35281efc58eda5f2ab500aafc32eb42588a270e77bac082a6e8e762add",
-        "packages/frame-kit/src/layout/frameLayers.ts": "b5f35278d23cfad46bfe1ef714b5212eb4d1be9a25a4611f44a78b18bb04d534"
+        "packages/frame-kit/src/layout/frameLayers.ts": "713651844be9b6bd5c06a59d1f11a16f990ba2b7623ba1831c5fe94a803ef128"
       },
-      "head": "fc3c330e6cb9dd0a255e3a7713d99997ff476e90",
+      "head": "67e362c6ed74d3e7290b45c4bc29673684037643",
       "outcome": "no-change",
-      "reason": "sectionColors rules gained the optional halves and hybrids (contract 1.21), used by Retro's Multicolor Frame setting. psd-import points authors at SectionColorsSchema for these rules, and its comments document both, so no skill guidance changes.",
+      "reason": "A hybrid a sectionColors rule reaches is drawn as the rule says, Frame Studio falls back on a shared right-half mask, and the example leaves halves and hybrids out until the template pins a frame-kit with them. psd-import already tells authors to ship no rightHalf and points at SectionColorsSchema, whose comments say what hybrids does, so no skill guidance changes.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/frameLayers.ts at fc3c330e6cb9dd0a255e3a7713d99997ff476e90"
+        "Changed: packages/frame-kit/src/layout/frameLayers.ts at 67e362c6ed74d3e7290b45c4bc29673684037643"
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "0e35a04a27f985695b6b9e531ffb18e617b59402052c13e26ce8f049f9780363",
+      "fingerprint": "1c9c14d23ff7aceaed4a2d57a38a43a6c1a9cd2beddb380c55c925c2b0967835",
       "snapshot": {
         "_artifacts/domain_map.yaml": "2075725799e1e1556f61a94d1a800f40ec771ac4221a25be65779663a96f536e",
         "_artifacts/skill_spec.md": "cee683aa869a26a111c9cebd66707335d4534fbea491bedbcd19023ae740d9d4",
@@ -42,13 +42,13 @@
         "packages/frame-kit/src/cli/psd/png.ts": "dac3540669f68979a4a6e5f9022e8e6177f2498b8d9e9577a49be4a8b2668522",
         "packages/frame-kit/src/cli/psd/recipe.test.ts": "a00c0a2b9431f33a5d22baeb384aea83e09450662d13959d56e060530f708bc3",
         "packages/frame-kit/src/cli/psd/recipe.ts": "4cd5cc35281efc58eda5f2ab500aafc32eb42588a270e77bac082a6e8e762add",
-        "packages/frame-kit/src/layout/frameLayers.ts": "b5f35278d23cfad46bfe1ef714b5212eb4d1be9a25a4611f44a78b18bb04d534"
+        "packages/frame-kit/src/layout/frameLayers.ts": "713651844be9b6bd5c06a59d1f11a16f990ba2b7623ba1831c5fe94a803ef128"
       },
-      "head": "fc3c330e6cb9dd0a255e3a7713d99997ff476e90",
+      "head": "67e362c6ed74d3e7290b45c4bc29673684037643",
       "outcome": "no-change",
-      "reason": "sectionColors rules gained the optional halves and hybrids (contract 1.21), used by Retro's Multicolor Frame setting. psd-import points authors at SectionColorsSchema for these rules, and its comments document both, so no skill guidance changes.",
+      "reason": "A hybrid a sectionColors rule reaches is drawn as the rule says, Frame Studio falls back on a shared right-half mask, and the example leaves halves and hybrids out until the template pins a frame-kit with them. psd-import already tells authors to ship no rightHalf and points at SectionColorsSchema, whose comments say what hybrids does, so no skill guidance changes.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/frameLayers.ts at fc3c330e6cb9dd0a255e3a7713d99997ff476e90"
+        "Changed: packages/frame-kit/src/layout/frameLayers.ts at 67e362c6ed74d3e7290b45c4bc29673684037643"
       ]
     },
     "source:.prettierignore": {
@@ -64,15 +64,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "7db7afe140b6b14e7cbcc5119bb6a0e94d2ce00c0943a34360df2b9699d1c82b",
+      "fingerprint": "02fa5c7010f7ef38402c3e8ea1ef46a5315980494684b8c9b91cf03f171ca33d",
       "snapshot": {
-        "README.md": "919c7c83625c352fc67005555d48660abaf05eef49905a0e15d8c736d0dcdbe6"
+        "README.md": "b79188737269bee6bc355846b026bcb84aaebc80c7baca7136c580edd55bc2fe"
       },
-      "head": "fc3c330e6cb9dd0a255e3a7713d99997ff476e90",
+      "head": "67e362c6ed74d3e7290b45c4bc29673684037643",
       "outcome": "no-change",
-      "reason": "sectionColors rules gained the optional halves and hybrids (contract 1.21), used by Retro's Multicolor Frame setting. psd-import points authors at SectionColorsSchema for these rules, and its comments document both, so no skill guidance changes.",
+      "reason": "A hybrid a sectionColors rule reaches is drawn as the rule says, Frame Studio falls back on a shared right-half mask, and the example leaves halves and hybrids out until the template pins a frame-kit with them. psd-import already tells authors to ship no rightHalf and points at SectionColorsSchema, whose comments say what hybrids does, so no skill guidance changes.",
       "evidence": [
-        "Changed: README.md at fc3c330e6cb9dd0a255e3a7713d99997ff476e90"
+        "Changed: README.md at 67e362c6ed74d3e7290b45c4bc29673684037643"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -254,15 +254,15 @@
       ]
     },
     "source:packages/frame-kit/src/layout/sectionColors.test.ts": {
-      "fingerprint": "47c9b14aa6cfda399ef7a02285998550b0f2c0f28b1b5db665e56f1318eb4367",
+      "fingerprint": "bff3bbb5e9e190a342072efaa7609d59b92376591a5e267fec8de07c48b3bc4a",
       "snapshot": {
-        "packages/frame-kit/src/layout/sectionColors.test.ts": "abd3d1c8206c9bfa83d17570692171951654d09c73dcba4bbb509a8bf5e27897"
+        "packages/frame-kit/src/layout/sectionColors.test.ts": "3b8220942a394c5af8b43fd34ccb2cc44b2647a427e29c28948912705a85783c"
       },
-      "head": "fc3c330e6cb9dd0a255e3a7713d99997ff476e90",
+      "head": "67e362c6ed74d3e7290b45c4bc29673684037643",
       "outcome": "no-change",
-      "reason": "sectionColors rules gained the optional halves and hybrids (contract 1.21), used by Retro's Multicolor Frame setting. psd-import points authors at SectionColorsSchema for these rules, and its comments document both, so no skill guidance changes.",
+      "reason": "A hybrid a sectionColors rule reaches is drawn as the rule says, Frame Studio falls back on a shared right-half mask, and the example leaves halves and hybrids out until the template pins a frame-kit with them. psd-import already tells authors to ship no rightHalf and points at SectionColorsSchema, whose comments say what hybrids does, so no skill guidance changes.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/sectionColors.test.ts at fc3c330e6cb9dd0a255e3a7713d99997ff476e90"
+        "Changed: packages/frame-kit/src/layout/sectionColors.test.ts at 67e362c6ed74d3e7290b45c4bc29673684037643"
       ]
     },
     "source:packages/frame-kit/src/layout/sectionColors.ts": {
@@ -302,15 +302,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/sectionColors.ts": {
-      "fingerprint": "cbe7a4d935956e5b31903b7081bcb780f53a5b67d0b9f18780db7920ee09a481",
+      "fingerprint": "e13c51f76d1b7fe8d351a8eb6bf06bd29c656b1cc2a5067ca6d6e81267678d38",
       "snapshot": {
-        "packages/frame-kit/src/schema/sectionColors.ts": "3839e92f8f537700405436fb8c33f93a81f6da5dcef7e5c15af5649c5cd2146e"
+        "packages/frame-kit/src/schema/sectionColors.ts": "8d8c0b893b724e1016c0163af5837cbd773ebd415849c1b55b7158ae8eac56e1"
       },
-      "head": "fc3c330e6cb9dd0a255e3a7713d99997ff476e90",
+      "head": "67e362c6ed74d3e7290b45c4bc29673684037643",
       "outcome": "no-change",
-      "reason": "sectionColors rules gained the optional halves and hybrids (contract 1.21), used by Retro's Multicolor Frame setting. psd-import points authors at SectionColorsSchema for these rules, and its comments document both, so no skill guidance changes.",
+      "reason": "A hybrid a sectionColors rule reaches is drawn as the rule says, Frame Studio falls back on a shared right-half mask, and the example leaves halves and hybrids out until the template pins a frame-kit with them. psd-import already tells authors to ship no rightHalf and points at SectionColorsSchema, whose comments say what hybrids does, so no skill guidance changes.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/sectionColors.ts at fc3c330e6cb9dd0a255e3a7713d99997ff476e90"
+        "Changed: packages/frame-kit/src/schema/sectionColors.ts at 67e362c6ed74d3e7290b45c4bc29673684037643"
       ]
     },
     "source:packages/frame-studio/src/lib/composite.test.ts": {
@@ -2712,27 +2712,27 @@
       ]
     },
     "source:apps/frame-studio/src/editor/lib/composite.test.ts": {
-      "fingerprint": "990071539a064a1c66ec5ba419ac422010014b8c6980228323618c81a8f3f0ec",
+      "fingerprint": "5a33545cb272bee85d823cd90be51112e775e840e74c474e9c51cc45471de278",
       "snapshot": {
-        "apps/frame-studio/src/editor/lib/composite.test.ts": "90d8aa8af034c7f3f730142bfa256664f116c51f4f1bac57c27662a17c4dc7f7"
+        "apps/frame-studio/src/editor/lib/composite.test.ts": "dc3fc5dda710fc56ca41d39b0ae320ce69c5f2ecbfadd62feae3b12a662b61e2"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "67e362c6ed74d3e7290b45c4bc29673684037643",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "A hybrid a sectionColors rule reaches is drawn as the rule says, Frame Studio falls back on a shared right-half mask, and the example leaves halves and hybrids out until the template pins a frame-kit with them. psd-import already tells authors to ship no rightHalf and points at SectionColorsSchema, whose comments say what hybrids does, so no skill guidance changes.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/src/editor/lib/composite.test.ts at 67e362c6ed74d3e7290b45c4bc29673684037643"
       ]
     },
     "source:apps/frame-studio/src/editor/lib/composite.ts": {
-      "fingerprint": "3dba640b4149b0c037779cfd389adc70efc4392d0c98a3c1e08804761a90b485",
+      "fingerprint": "daae54689871afc277bef8d04087f0dd1647cf624de805a18d4e910a00b0c647",
       "snapshot": {
-        "apps/frame-studio/src/editor/lib/composite.ts": "08930e5ff0c1ad9fb15d50e05cfb6b9257c318bb2c3eac95e9c966c82e884381"
+        "apps/frame-studio/src/editor/lib/composite.ts": "ec75700e0241345f30d81972149c13c2363ad786026e36ac80af82dcfba5beed"
       },
-      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
+      "head": "67e362c6ed74d3e7290b45c4bc29673684037643",
       "outcome": "no-change",
-      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
+      "reason": "A hybrid a sectionColors rule reaches is drawn as the rule says, Frame Studio falls back on a shared right-half mask, and the example leaves halves and hybrids out until the template pins a frame-kit with them. psd-import already tells authors to ship no rightHalf and points at SectionColorsSchema, whose comments say what hybrids does, so no skill guidance changes.",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/lib/composite.ts at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
+        "Changed: apps/frame-studio/src/editor/lib/composite.ts at 67e362c6ed74d3e7290b45c4bc29673684037643"
       ]
     },
     "source:apps/frame-studio/src/editor/lib/frameModel.test.ts": {
@@ -6180,15 +6180,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/coverage.ts": {
-      "fingerprint": "308d8e17c9937fb06bc6fd63617263c6841f3615649499fd4101f2f98aac0a20",
+      "fingerprint": "3ff8d8a7b6e292cc05cf69e24963c17bf0172b24c404c1cff944000a1dc67c3b",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "825456306d61514e4e8ded6b71e08e5d014a6540372cba482fe363297aa99e74"
+        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "aef31042e667ab3921f73135bcd4c08486fa9f621fdc9da47b687f455956c97f"
       },
-      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "head": "67e362c6ed74d3e7290b45c4bc29673684037643",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "reason": "A hybrid a sectionColors rule reaches is drawn as the rule says, Frame Studio falls back on a shared right-half mask, and the example leaves halves and hybrids out until the template pins a frame-kit with them. psd-import already tells authors to ship no rightHalf and points at SectionColorsSchema, whose comments say what hybrids does, so no skill guidance changes.",
       "evidence": [
-        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 67e362c6ed74d3e7290b45c4bc29673684037643"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/encodePng.test.ts": {
@@ -6633,6 +6633,18 @@
       "reason": "sectionColors rules gained the optional halves and hybrids (contract 1.21), used by Retro's Multicolor Frame setting. psd-import points authors at SectionColorsSchema for these rules, and its comments document both, so no skill guidance changes.",
       "evidence": [
         "Changed: packages/frame-retro/src/index.ts at db5afb704bf9aba1812b409b5fdf2c7ee198bc13"
+      ]
+    },
+    "source:apps/frame-studio/src/editor/assets/rightHalf.png": {
+      "fingerprint": "bc71100175e02d11bd1569b39ca17317ddfe3afe36d64586c24f96e079c6501c",
+      "snapshot": {
+        "apps/frame-studio/src/editor/assets/rightHalf.png": "d336d56a301b9f5d5fad902a153743fb8e6b1e3c3134d3ea960b7cbd97f1ace4"
+      },
+      "head": "67e362c6ed74d3e7290b45c4bc29673684037643",
+      "outcome": "no-change",
+      "reason": "A hybrid a sectionColors rule reaches is drawn as the rule says, Frame Studio falls back on a shared right-half mask, and the example leaves halves and hybrids out until the template pins a frame-kit with them. psd-import already tells authors to ship no rightHalf and points at SectionColorsSchema, whose comments say what hybrids does, so no skill guidance changes.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/editor/assets/rightHalf.png at 67e362c6ed74d3e7290b45c4bc29673684037643"
       ]
     }
   }
