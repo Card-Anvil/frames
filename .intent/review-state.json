@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "baseline": "c70575107281b8278369729805534d68798caefd",
+  "baseline": "dff85bc35e819ddfb40602057998b4b3c18c5b15",
   "items": {
     "skill:packages/frame-kit/skills/psd-import/SKILL.md": {
       "fingerprint": "828687485efa7a147e64761e125ec1f421971ec717dde77e1a57f20c8df71508",
@@ -1484,15 +1484,15 @@
       ]
     },
     "source:apps/frame-studio/src-tauri/tauri.conf.json": {
-      "fingerprint": "a678b6b9f4715395f757cf12590dfeac476b7c9f41ea6482f7eaf5504e7951f0",
+      "fingerprint": "22d3b1dcb93e3436055d8b094d03e17c38965170eb8b8200f9b4957aa8cf38fe",
       "snapshot": {
-        "apps/frame-studio/src-tauri/tauri.conf.json": "ab557199eedec91a71becc2265d219ed743ff1a38560b993a9a94247587d2925"
+        "apps/frame-studio/src-tauri/tauri.conf.json": "dbedb4c71af89f489bc80b58b7dd91ca218fcf80e5fb5c1bfc5638a6918a0eb1"
       },
-      "head": "c70575107281b8278369729805534d68798caefd",
+      "head": "dff85bc35e819ddfb40602057998b4b3c18c5b15",
       "outcome": "no-change",
-      "reason": "Release Frame Studio 0.4.0: tauri.conf.json's version raised. No skill describes Frame Studio's version.",
+      "reason": "Release Frame Studio 0.5.0: tauri.conf.json's version raised. No skill describes Frame Studio's version.",
       "evidence": [
-        "Changed: apps/frame-studio/src-tauri/tauri.conf.json at c70575107281b8278369729805534d68798caefd"
+        "Changed: apps/frame-studio/src-tauri/tauri.conf.json at dff85bc35e819ddfb40602057998b4b3c18c5b15"
       ]
     },
     "source:apps/frame-studio/src-tauri/tauri.release.conf.json": {
