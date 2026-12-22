@@ -1136,15 +1136,15 @@
       ]
     },
     "source:apps/frame-studio/.storybook/preview.tsx": {
-      "fingerprint": "ad597b40a0db3c78a20ccd4b5c857d45f150c98d98b8cbed94238816e7395f51",
+      "fingerprint": "0c9f723ae31bb73339170171d1bc7fd786b142659000c2a1e6b94f0a8767fb00",
       "snapshot": {
-        "apps/frame-studio/.storybook/preview.tsx": "b69d3c2ea5588dfa32ed3142d9b08df1285590e2d7ec34c6feae335f7976f792"
+        "apps/frame-studio/.storybook/preview.tsx": "7b6276e232ad1f81313f074984c791b3d674a14be38608b800ac878d367b5103"
       },
-      "head": "15307acabf759f98f012b9fdb2dd1fed95137396",
+      "head": "d41ac713f6984f6f9d2ccb5e896e961971067ce7",
       "outcome": "no-change",
-      "reason": "Frame Studio's pull now reports how many of this copy's commits are left to push and how many the rebase dropped because GitHub already had their changes, and the Changes drawer's toast and warning say so. App-only Git handling. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names nothing in Frame Studio's window or its Git handling, so its guidance does not change.",
+      "reason": "Frame Studio app only: the window comes back after GitHub sign-in and repository grants; nothing frame-kit's skills teach changes",
       "evidence": [
-        "Changed: apps/frame-studio/.storybook/preview.tsx at 15307acabf759f98f012b9fdb2dd1fed95137396"
+        "Changed: apps/frame-studio/.storybook/preview.tsx at d41ac713f6984f6f9d2ccb5e896e961971067ce7"
       ]
     },
     "source:apps/frame-studio/.storybook/storybook.lock": {
@@ -1460,15 +1460,15 @@
       ]
     },
     "source:apps/frame-studio/src-tauri/src/lib.rs": {
-      "fingerprint": "20a44ad486ef5a58e95759e215147a33894d42c48efe3a65bf32f25ada116cec",
+      "fingerprint": "35b74fd6fb5869231cc27326be5f01a051c4cc3542cea404f83e8adf810a9ff6",
       "snapshot": {
-        "apps/frame-studio/src-tauri/src/lib.rs": "12c7e3d179ee4cb3863b1405e6de4a436a743fddec24cf7aee8ea5442081ca7c"
+        "apps/frame-studio/src-tauri/src/lib.rs": "56e23120cc34127cef0e4520541436268036fad642d9faa70af82e9b6bb46086"
       },
-      "head": "34e83aa99640f1de5b2b8cfba8d8065d7e201036",
+      "head": "d41ac713f6984f6f9d2ccb5e896e961971067ce7",
       "outcome": "no-change",
-      "reason": "Frame Studio app fixes: the Changes drawer can discard what is not staged (git_discard), Update everything names its branch for what it updates and numbers it past names already taken, and its keep and undo buttons stick to the drawer's foot. tauri.conf.json is the Frame Studio 0.1.1 version bump. All are app tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
+      "reason": "Frame Studio app only: the window comes back after GitHub sign-in and repository grants; nothing frame-kit's skills teach changes",
       "evidence": [
-        "Changed: apps/frame-studio/src-tauri/src/lib.rs at 34e83aa99640f1de5b2b8cfba8d8065d7e201036"
+        "Changed: apps/frame-studio/src-tauri/src/lib.rs at d41ac713f6984f6f9d2ccb5e896e961971067ce7"
       ]
     },
     "source:apps/frame-studio/src-tauri/src/main.rs": {
@@ -1532,15 +1532,15 @@
       ]
     },
     "source:apps/frame-studio/src/api.ts": {
-      "fingerprint": "ae727f6f31545ce5f93c5c593cb029c4ffcfea9d7841a6adbafbd4bda4c635fa",
+      "fingerprint": "0c364de09ba1c41bb5b9e67a86ec204d074ad8f05dcd5e2dc1658808ece5b45b",
       "snapshot": {
-        "apps/frame-studio/src/api.ts": "79b514325051da5e55657b06c263f779a8805ffc21a91e7b45915ab343c9e1af"
+        "apps/frame-studio/src/api.ts": "b6926a0502bf7c4a1dc13d0506b24a4e29956eee6f0708b5fbb58b113f2fb4ee"
       },
-      "head": "15307acabf759f98f012b9fdb2dd1fed95137396",
+      "head": "d41ac713f6984f6f9d2ccb5e896e961971067ce7",
       "outcome": "no-change",
-      "reason": "Frame Studio's pull now reports how many of this copy's commits are left to push and how many the rebase dropped because GitHub already had their changes, and the Changes drawer's toast and warning say so. App-only Git handling. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names nothing in Frame Studio's window or its Git handling, so its guidance does not change.",
+      "reason": "Frame Studio app only: the window comes back after GitHub sign-in and repository grants; nothing frame-kit's skills teach changes",
       "evidence": [
-        "Changed: apps/frame-studio/src/api.ts at 15307acabf759f98f012b9fdb2dd1fed95137396"
+        "Changed: apps/frame-studio/src/api.ts at d41ac713f6984f6f9d2ccb5e896e961971067ce7"
       ]
     },
     "source:apps/frame-studio/src/appWindow.ts": {
@@ -4124,27 +4124,27 @@
       ]
     },
     "source:apps/frame-studio/src/components/setup/GitHubStep.stories.tsx": {
-      "fingerprint": "10ca0e9b6520a50fc71e87371bf37b038448640e8cf0eab1cfbbd8f3d1a1534c",
+      "fingerprint": "df4dfb34f31afb20685a26114668f5de7a84c33134e374c4478e4d43309fd144",
       "snapshot": {
-        "apps/frame-studio/src/components/setup/GitHubStep.stories.tsx": "3a171f87ed4f49391b3cc8d6146c26ca08432d9fbbae179306604022d80d12c9"
+        "apps/frame-studio/src/components/setup/GitHubStep.stories.tsx": "fe19b839abb436e7cf25a1f18c652d56a05e5e3c013e85565c5046f54f8c34b5"
       },
-      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
+      "head": "d41ac713f6984f6f9d2ccb5e896e961971067ce7",
       "outcome": "no-change",
-      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
+      "reason": "Frame Studio app only: the window comes back after GitHub sign-in and repository grants; nothing frame-kit's skills teach changes",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/setup/GitHubStep.stories.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
+        "Changed: apps/frame-studio/src/components/setup/GitHubStep.stories.tsx at d41ac713f6984f6f9d2ccb5e896e961971067ce7"
       ]
     },
     "source:apps/frame-studio/src/components/setup/GitHubStep.tsx": {
-      "fingerprint": "64c5c62ae83c25f1cfbbe30611dc225ef35f860a5ae72ce2f3805e07b6714886",
+      "fingerprint": "edd39f1e22688cfdab7d1fdebefea2dafdee0a1278b4ff3b5a0b33e964a5384d",
       "snapshot": {
-        "apps/frame-studio/src/components/setup/GitHubStep.tsx": "f648144ebee87aa925115a96572954983d23037f0d4a38f300469f8ec9406883"
+        "apps/frame-studio/src/components/setup/GitHubStep.tsx": "7df2281d41691f629e67bb588627d9df30131925ab9e990c8c591b344bc9a2d4"
       },
-      "head": "955656d5154d8c6c5d76bfa9c24765de4d73a9ee",
+      "head": "d41ac713f6984f6f9d2ccb5e896e961971067ce7",
       "outcome": "no-change",
-      "reason": "Frame Studio's GitHub card listing reachable repositories changes nothing a frame author's skills tell them",
+      "reason": "Frame Studio app only: the window comes back after GitHub sign-in and repository grants; nothing frame-kit's skills teach changes",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/setup/GitHubStep.tsx at 955656d5154d8c6c5d76bfa9c24765de4d73a9ee"
+        "Changed: apps/frame-studio/src/components/setup/GitHubStep.tsx at d41ac713f6984f6f9d2ccb5e896e961971067ce7"
       ]
     },
     "source:apps/frame-studio/src/components/setup/GitStep.stories.tsx": {
@@ -4760,27 +4760,27 @@
       ]
     },
     "source:apps/frame-studio/src/components/PublishButton.stories.tsx": {
-      "fingerprint": "6b87e43511bf00b8b15df7e46a6e36fe9010c467d1995271567e56257f072851",
+      "fingerprint": "8ba75cb201a41fc2730e1d90abc32d702f0904d39d2d627a90031f1ef2684e90",
       "snapshot": {
-        "apps/frame-studio/src/components/PublishButton.stories.tsx": "9a08ee44af2830406f25310c9649a191b162ddf818ad3c47eec0b0b853fc5833"
+        "apps/frame-studio/src/components/PublishButton.stories.tsx": "69352926349719a12819bacccac984cffabdd4215f0963c9fcbf835be22d4984"
       },
-      "head": "41753b5243275373bc18b21e3f2cf989884bcede",
+      "head": "d41ac713f6984f6f9d2ccb5e896e961971067ce7",
       "outcome": "no-change",
-      "reason": "Frame Studio's GitHub sign-in moving to a GitHub App, in the app's Rust and window only; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "Frame Studio app only: the window comes back after GitHub sign-in and repository grants; nothing frame-kit's skills teach changes",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/PublishButton.stories.tsx at 41753b5243275373bc18b21e3f2cf989884bcede"
+        "Changed: apps/frame-studio/src/components/PublishButton.stories.tsx at d41ac713f6984f6f9d2ccb5e896e961971067ce7"
       ]
     },
     "source:apps/frame-studio/src/components/PublishButton.tsx": {
-      "fingerprint": "57199160982bfda0d5b9a95a05167e0005a609fe9896c41c21eabc44d3a3a5c8",
+      "fingerprint": "b53a348e6974dc372b0b789dfac262e980bac2dd1e86056971507787ed00d124",
       "snapshot": {
-        "apps/frame-studio/src/components/PublishButton.tsx": "cf4777194be6c4fec578b922028e40f4177f17ffed9df6873d800ec3ae244209"
+        "apps/frame-studio/src/components/PublishButton.tsx": "9f3139b2c1ba5c2be272d7969c61649f0a3169bd49ca8a3b83380d464ced6708"
       },
-      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
+      "head": "d41ac713f6984f6f9d2ccb5e896e961971067ce7",
       "outcome": "no-change",
-      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
+      "reason": "Frame Studio app only: the window comes back after GitHub sign-in and repository grants; nothing frame-kit's skills teach changes",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/PublishButton.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
+        "Changed: apps/frame-studio/src/components/PublishButton.tsx at d41ac713f6984f6f9d2ccb5e896e961971067ce7"
       ]
     },
     "source:apps/frame-studio/src/components/ScaffoldNotice.stories.tsx": {
@@ -4808,27 +4808,27 @@
       ]
     },
     "source:apps/frame-studio/src/components/repo/CloneDialog.stories.tsx": {
-      "fingerprint": "aba260e48da941db9e65866ce68d8d2dabacf6ad1e1d6a6a229aecaa4a237564",
+      "fingerprint": "7c19e69366483795e51f19175d267d4247346add0076061b0d0887df597b67f7",
       "snapshot": {
-        "apps/frame-studio/src/components/repo/CloneDialog.stories.tsx": "06c6e5858633c360780d51806dfeceb9bd7ee7ae5267c958b74bc0c3d2b6ee26"
+        "apps/frame-studio/src/components/repo/CloneDialog.stories.tsx": "5222d731e260621cc679a3400c086e1d2b9cd9f16f08ffe8a064a84a2701a203"
       },
-      "head": "41753b5243275373bc18b21e3f2cf989884bcede",
+      "head": "d41ac713f6984f6f9d2ccb5e896e961971067ce7",
       "outcome": "no-change",
-      "reason": "Frame Studio's GitHub sign-in moving to a GitHub App, in the app's Rust and window only; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "Frame Studio app only: the window comes back after GitHub sign-in and repository grants; nothing frame-kit's skills teach changes",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/repo/CloneDialog.stories.tsx at 41753b5243275373bc18b21e3f2cf989884bcede"
+        "Changed: apps/frame-studio/src/components/repo/CloneDialog.stories.tsx at d41ac713f6984f6f9d2ccb5e896e961971067ce7"
       ]
     },
     "source:apps/frame-studio/src/components/repo/CloneDialog.tsx": {
-      "fingerprint": "15bfe403f1ea7b3f6fb77e0e710c84afc2aca577819dbe69e7a36f00daaaac0f",
+      "fingerprint": "27f6c71f23004ed40274d4a8a5d97d502d993c6370dea21d1e89cca0404e37c5",
       "snapshot": {
-        "apps/frame-studio/src/components/repo/CloneDialog.tsx": "0e09f8f3360ad0f9e5402a14f7abe6f94c618d7931bcfaffdeabc871a10744db"
+        "apps/frame-studio/src/components/repo/CloneDialog.tsx": "62692382700998469920da2d8f91ea12c704ff7ff0d1d6d920c706c4f23a7842"
       },
-      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
+      "head": "d41ac713f6984f6f9d2ccb5e896e961971067ce7",
       "outcome": "no-change",
-      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
+      "reason": "Frame Studio app only: the window comes back after GitHub sign-in and repository grants; nothing frame-kit's skills teach changes",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/repo/CloneDialog.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
+        "Changed: apps/frame-studio/src/components/repo/CloneDialog.tsx at d41ac713f6984f6f9d2ccb5e896e961971067ce7"
       ]
     },
     "source:apps/frame-studio/src/components/repo/FolderField.tsx": {
@@ -5648,27 +5648,27 @@
       ]
     },
     "source:apps/frame-studio/src/components/RepoAccessNotice.stories.tsx": {
-      "fingerprint": "8c69090e53fc421e4632f514110d2d989552bc9fb8a406e6131bf72ac3ff7115",
+      "fingerprint": "2a8ed7b2c8904b7419aa1c98c5f5cbbbdcc96be8c62a4d0fda440280e19a6ba6",
       "snapshot": {
-        "apps/frame-studio/src/components/RepoAccessNotice.stories.tsx": "0e6581abf58d70828f883d608a79a26a2025803e9c14f0f5484eeab8fdca20e2"
+        "apps/frame-studio/src/components/RepoAccessNotice.stories.tsx": "4984ca2db11f0225a48bfafe470d827b601cb3e32298044f6a861a9ad4213fad"
       },
-      "head": "41753b5243275373bc18b21e3f2cf989884bcede",
+      "head": "d41ac713f6984f6f9d2ccb5e896e961971067ce7",
       "outcome": "no-change",
-      "reason": "Frame Studio's GitHub sign-in moving to a GitHub App, in the app's Rust and window only; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "Frame Studio app only: the window comes back after GitHub sign-in and repository grants; nothing frame-kit's skills teach changes",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/RepoAccessNotice.stories.tsx at 41753b5243275373bc18b21e3f2cf989884bcede"
+        "Changed: apps/frame-studio/src/components/RepoAccessNotice.stories.tsx at d41ac713f6984f6f9d2ccb5e896e961971067ce7"
       ]
     },
     "source:apps/frame-studio/src/components/RepoAccessNotice.tsx": {
-      "fingerprint": "5e34672758ec1f89eb0c47e0d60911978946dd5f3222ce7e83ab8ba0f5e7d028",
+      "fingerprint": "58d1bd53335dfc8bc3f4a848c1c1941d75024bbd4d18c8450550ab133e9a36d6",
       "snapshot": {
-        "apps/frame-studio/src/components/RepoAccessNotice.tsx": "6973a3a162831e873ab4b2f44b69bb3676fbb62a29aeac92043f2470dbfd21e2"
+        "apps/frame-studio/src/components/RepoAccessNotice.tsx": "e169ea16fa45fb623290e47d080ecd9741399ed50c8baeda0ed0bba94061cc6b"
       },
-      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
+      "head": "d41ac713f6984f6f9d2ccb5e896e961971067ce7",
       "outcome": "no-change",
-      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
+      "reason": "Frame Studio app only: the window comes back after GitHub sign-in and repository grants; nothing frame-kit's skills teach changes",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/RepoAccessNotice.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
+        "Changed: apps/frame-studio/src/components/RepoAccessNotice.tsx at d41ac713f6984f6f9d2ccb5e896e961971067ce7"
       ]
     },
     "source:.github/workflows/release-kit-and-studio.yml": {
@@ -5816,15 +5816,15 @@
       ]
     },
     "source:apps/frame-studio/src/openLink.ts": {
-      "fingerprint": "0f8fced6d74284ab8c4c3a8c97377d0d95586fe77e00870910b6f1ba92c697b9",
+      "fingerprint": "dee2c2414c699a52b4c132d2aca942a5a44aeac9f3fae25bbfb3f310155bcd96",
       "snapshot": {
-        "apps/frame-studio/src/openLink.ts": "1d913a972d826147b87c07b1a99b8563e402c38b67c9db065f5831686f3094fb"
+        "apps/frame-studio/src/openLink.ts": "d9ada0a0f16cba5c9576880db0a695a50ea623c06d8d2d6757f159aebc89158b"
       },
-      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
+      "head": "d41ac713f6984f6f9d2ccb5e896e961971067ce7",
       "outcome": "no-change",
-      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
+      "reason": "Frame Studio app only: the window comes back after GitHub sign-in and repository grants; nothing frame-kit's skills teach changes",
       "evidence": [
-        "Changed: apps/frame-studio/src/openLink.ts at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
+        "Changed: apps/frame-studio/src/openLink.ts at d41ac713f6984f6f9d2ccb5e896e961971067ce7"
       ]
     },
     "source:apps/frame-studio/src/components/setup/GitHubRepos.stories.tsx": {
@@ -5840,15 +5840,15 @@
       ]
     },
     "source:apps/frame-studio/src/components/setup/GitHubRepos.tsx": {
-      "fingerprint": "4dd9e2db5655979be34259276e0f75b3eb2d4c6c2e53765fea868563d199a0b6",
+      "fingerprint": "2d39b1aeb6a94942ab2efe9604629e043b88636d98ff91b65d5064fec2d3f126",
       "snapshot": {
-        "apps/frame-studio/src/components/setup/GitHubRepos.tsx": "2ff88d6b30169c1496811b88f508e543654497b95d1ee686d8dfe4b0806a5886"
+        "apps/frame-studio/src/components/setup/GitHubRepos.tsx": "c5ed6d48bd2a91680c51e43518cef9afca80ba5e7bd95ef39fff5527b1353757"
       },
-      "head": "955656d5154d8c6c5d76bfa9c24765de4d73a9ee",
+      "head": "d41ac713f6984f6f9d2ccb5e896e961971067ce7",
       "outcome": "no-change",
-      "reason": "Frame Studio's GitHub card listing reachable repositories changes nothing a frame author's skills tell them",
+      "reason": "Frame Studio app only: the window comes back after GitHub sign-in and repository grants; nothing frame-kit's skills teach changes",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/setup/GitHubRepos.tsx at 955656d5154d8c6c5d76bfa9c24765de4d73a9ee"
+        "Changed: apps/frame-studio/src/components/setup/GitHubRepos.tsx at d41ac713f6984f6f9d2ccb5e896e961971067ce7"
       ]
     },
     "source:apps/frame-studio/src/hooks/useOnFocus.ts": {
@@ -6557,6 +6557,54 @@
       "reason": "Frame Studio's pull now reports how many of this copy's commits are left to push and how many the rebase dropped because GitHub already had their changes, and the Changes drawer's toast and warning say so. App-only Git handling. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names nothing in Frame Studio's window or its Git handling, so its guidance does not change.",
       "evidence": [
         "Changed: apps/frame-studio/src/bindings/Pulled.ts at 15307acabf759f98f012b9fdb2dd1fed95137396"
+      ]
+    },
+    "source:apps/frame-studio/src-tauri/src/front.rs": {
+      "fingerprint": "5b468d3dd4b5107b6c243336989ef32c209840867e6ba2ee8aa7446e0ca5a3f7",
+      "snapshot": {
+        "apps/frame-studio/src-tauri/src/front.rs": "202dbf74cb4f54fcd5d7c6ff6ef12a9cb73b7f5fa1ed369a4ab1e4708556f5e0"
+      },
+      "head": "d41ac713f6984f6f9d2ccb5e896e961971067ce7",
+      "outcome": "no-change",
+      "reason": "Frame Studio app only: the window comes back after GitHub sign-in and repository grants; nothing frame-kit's skills teach changes",
+      "evidence": [
+        "Changed: apps/frame-studio/src-tauri/src/front.rs at d41ac713f6984f6f9d2ccb5e896e961971067ce7"
+      ]
+    },
+    "source:apps/frame-studio/src/hooks/useCheckWhile.ts": {
+      "fingerprint": "53a36b6d81edc3741acfe33f34f2612790005edcc8008f2e6d200f2cc0393ec4",
+      "snapshot": {
+        "apps/frame-studio/src/hooks/useCheckWhile.ts": "ccbed664b66137451d35e1fc153dfeb774398f8df1123eab221895a5d0b4339d"
+      },
+      "head": "d41ac713f6984f6f9d2ccb5e896e961971067ce7",
+      "outcome": "no-change",
+      "reason": "Frame Studio app only: the window comes back after GitHub sign-in and repository grants; nothing frame-kit's skills teach changes",
+      "evidence": [
+        "Changed: apps/frame-studio/src/hooks/useCheckWhile.ts at d41ac713f6984f6f9d2ccb5e896e961971067ce7"
+      ]
+    },
+    "source:apps/frame-studio/src/lib/repos.test.ts": {
+      "fingerprint": "608c59af6df41580a6bbd5c48211396eb1e9e45eaca79fee685888b6802c77fd",
+      "snapshot": {
+        "apps/frame-studio/src/lib/repos.test.ts": "bdf32aaa4d64a6c1d3add88150fd27fba0782a7fee3990f48a10bea6e97c1e4c"
+      },
+      "head": "d41ac713f6984f6f9d2ccb5e896e961971067ce7",
+      "outcome": "no-change",
+      "reason": "Frame Studio app only: the window comes back after GitHub sign-in and repository grants; nothing frame-kit's skills teach changes",
+      "evidence": [
+        "Changed: apps/frame-studio/src/lib/repos.test.ts at d41ac713f6984f6f9d2ccb5e896e961971067ce7"
+      ]
+    },
+    "source:apps/frame-studio/src/lib/repos.ts": {
+      "fingerprint": "5ee5e4f6ff8f546238afe57e76d6ebc421273139ae03792c9d4abbfb5fe201ed",
+      "snapshot": {
+        "apps/frame-studio/src/lib/repos.ts": "7086355cb8ac26cfddd2d9ed3c76a1b27f1e20d360c882feb3e5236199c6b6b3"
+      },
+      "head": "d41ac713f6984f6f9d2ccb5e896e961971067ce7",
+      "outcome": "no-change",
+      "reason": "Frame Studio app only: the window comes back after GitHub sign-in and repository grants; nothing frame-kit's skills teach changes",
+      "evidence": [
+        "Changed: apps/frame-studio/src/lib/repos.ts at d41ac713f6984f6f9d2ccb5e896e961971067ce7"
       ]
     }
   }
