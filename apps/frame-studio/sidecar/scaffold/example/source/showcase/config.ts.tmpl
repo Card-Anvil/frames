@@ -427,7 +427,8 @@ export const extendedTokenLayout = {
   masks: { ...regularMasks, extended },
   // An artifact keeps the artifact color in its body, crown and banner
   // whatever its colors; the P/T plate follows the card's color identity, and
-  // the bars its pinlines.
+  // the bars its pinlines. A two-color card, hybrids too, has its base halved
+  // between its colors.
   sectionColors: [
     {
       sections: ["pinlines", "crown", "nickname"],
@@ -435,7 +436,18 @@ export const extendedTokenLayout = {
       when: { frameColor: ["a", "v"] },
     },
     { sections: ["pt"], color: { from: "identity" } },
-    { sections: ["titleAndType"], color: { from: "pinlines" } },
+    {
+      sections: ["titleAndType"],
+      color: { from: "pinlines" },
+      hybrids: true,
+    },
+    {
+      sections: ["base"],
+      color: { from: "pinlines" },
+      halves: true,
+      hybrids: true,
+      when: { frameColor: "m" },
+    },
     { sections: ["base", "rules"], color: { from: "background" } },
     { sections: ["crown"], color: { from: "twins" }, when: { border: "dark" } },
   ],
