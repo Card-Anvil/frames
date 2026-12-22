@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import { expect, fn, mocked, screen } from "storybook/test";
+import { expect, fn, mocked, screen, waitFor } from "storybook/test";
 
 import { api } from "#/api";
 
@@ -92,5 +92,47 @@ export const PicksAGivenRepository: Story = {
     await expect(api.openInBrowser).toHaveBeenCalledWith(
       "https://github.com/apps/frame-studio/installations/new",
     );
+  },
+};
+
+/**
+ * Sent to GitHub to give it a repository: once one is given, the window comes back to the front
+ * with it listed, and chosen when none was.
+ */
+export const ChoosesTheOneGiven: Story = {
+  beforeEach: () => {
+    mocked(api.githubStatus).mockResolvedValue({
+      available: true,
+      account: { login: "ada", name: "Ada", avatarUrl: "" },
+      installUrl: "https://github.com/apps/frame-studio/installations/new",
+    });
+  },
+  play: async ({ userEvent }) => {
+    await userEvent.click(
+      await screen.findByRole("button", {
+        name: "Give Frame Studio access to a repository",
+      }),
+    );
+    await expect(
+      await screen.findByText(/Waiting for what you choose on GitHub/),
+    ).toBeVisible();
+    mocked(api.githubRepositories).mockResolvedValue([
+      {
+        owner: "ada",
+        name: "frames",
+        private: false,
+        htmlUrl: "https://github.com/ada/frames",
+      },
+    ]);
+    window.dispatchEvent(new Event("focus"));
+    await waitFor(() =>
+      expect(screen.getByRole("textbox", { name: "Repository" })).toHaveValue(
+        "github.com/ada/frames",
+      ),
+    );
+    await expect(api.bringToFront).toHaveBeenCalled();
+    await expect(
+      screen.getByRole("button", { name: "ada/frames" }),
+    ).toBeVisible();
   },
 };

@@ -98,3 +98,42 @@ export const NotGivenYet: Story = {
     ).toBeVisible();
   },
 };
+
+/**
+ * Sent to GitHub to make the repository and give it: the dialog watches for it among those given
+ * to Frame Studio, and once it's there says so and brings the window back to the front.
+ */
+export const WatchesForTheRepository: Story = {
+  beforeEach: () => {
+    mocked(api.gitRemote).mockResolvedValue(null);
+    mocked(api.githubNewRepoUrl).mockResolvedValue(NEW_REPO);
+    mocked(api.githubStatus).mockResolvedValue({
+      available: true,
+      account: { login: "ada", name: "Ada", avatarUrl: "" },
+      installUrl: INSTALL,
+    });
+  },
+  play: async ({ canvas, userEvent }) => {
+    await userEvent.click(
+      await canvas.findByRole("button", { name: "Publish to GitHub" }),
+    );
+    await userEvent.click(
+      await screen.findByRole("button", { name: "Make it on GitHub" }),
+    );
+    await expect(await screen.findByText(/Waiting for GitHub/)).toBeVisible();
+    mocked(api.githubRepositories).mockResolvedValue([
+      {
+        owner: "Ada",
+        name: "Ada-S-Frames",
+        private: false,
+        htmlUrl: "https://github.com/Ada/Ada-S-Frames",
+      },
+    ]);
+    window.dispatchEvent(new Event("focus"));
+    await expect(
+      await screen.findByText(/^Frame Studio can reach/),
+    ).toHaveTextContent("Frame Studio can reach ada/ada-s-frames.");
+    await expect(api.bringToFront).toHaveBeenCalled();
+    await expect(screen.queryByText(/Waiting for GitHub/)).toBeNull();
+  },
+};

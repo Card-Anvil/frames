@@ -123,7 +123,12 @@ Rules for the app:
   Never ask for more: no Administration, so the app can't make or delete a repository. A user makes
   one on github.com from a filled-in link (`github_new_repo_url`) and gives Frame Studio access to
   it; `github_repo_access` says whether the open repository was given, and `RepoAccessNotice`
-  offers the install page when it wasn't. Its tokens expire after eight hours and are renewed with
+  offers the install page when it wasn't. **A trip to the browser ends with the window coming
+  back by itself:** signing in is one press (the code is copied and GitHub opened together), and
+  whatever sends the user to GitHub to give it a repository — the setup's Choose repositories,
+  `RepoAccessNotice`, the clone dialog, Publish — then asks GitHub every few seconds
+  (`useCheckWhile`) and on focus until it sees the change, then calls `returnFromBrowser`, which
+  brings the window to the front (`bring_to_front`, in `src-tauri/src/front.rs`). Its tokens expire after eight hours and are renewed with
   the refresh token (`saved_token`, one renewal at a time, since a refresh token works once). A
   build needs the app's client id and its github.com/apps name, from the
   `FRAME_STUDIO_GITHUB_CLIENT_ID` and `FRAME_STUDIO_GITHUB_APP_SLUG` variables; a build without

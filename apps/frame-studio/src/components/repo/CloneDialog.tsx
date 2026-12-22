@@ -1,4 +1,13 @@
-import { Badge, Button, Input, Stack, Text, Wrap } from "@chakra-ui/react";
+import {
+  Badge,
+  Button,
+  HStack,
+  Input,
+  Spinner,
+  Stack,
+  Text,
+  Wrap,
+} from "@chakra-ui/react";
 import { Alert } from "@cardanvil/studio-ui/alert";
 import { Field } from "@cardanvil/studio-ui/field";
 import { errorText } from "@cardanvil/studio-ui/notify";
@@ -6,7 +15,10 @@ import { useEffect, useState } from "react";
 import { LuFolderGit2, LuLock } from "react-icons/lu";
 
 import { api } from "#/api";
-import { openLink } from "#/openLink";
+import { useCheckWhile } from "#/hooks/useCheckWhile";
+import { useOnFocus } from "#/hooks/useOnFocus";
+import { addedRepos } from "#/lib/repos";
+import { openLink, returnFromBrowser } from "#/openLink";
 import type { AccessibleRepo } from "#/bindings/AccessibleRepo";
 import {
   DialogActionTrigger,
@@ -30,7 +42,9 @@ export interface CloneDialogProps {
 
 /**
  * Copies a frames repository from GitHub onto this computer, then opens it. Offers the
- * repositories the user gave Frame Studio; any public one can be pasted.
+ * repositories the user gave Frame Studio, asked again when the window comes back to the front;
+ * any public one can be pasted. One given while the user was sent to give it is chosen, and the
+ * window brought back.
  */
 export function CloneDialog({
   open,
@@ -43,6 +57,8 @@ export function CloneDialog({
   const [failure, setFailure] = useState<string>();
   const [repos, setRepos] = useState<readonly AccessibleRepo[]>([]);
   const [installUrl, setInstallUrl] = useState<string>();
+  /** Whether the user was sent to GitHub to give Frame Studio a repository. */
+  const [waiting, setWaiting] = useState(false);
 
   useEffect(() => {
     let live = true;
@@ -63,11 +79,41 @@ export function CloneDialog({
     };
   }, [open]);
 
+  // Asks again for the repositories given. One just given while the user was sent to give it
+  // is chosen, unless they've chosen one already, and brings the window back.
+  const refresh = async () => {
+    const granted = await api.githubRepositories();
+    const added = addedRepos(repos, granted);
+    setRepos(granted);
+    if (waiting && added.length > 0) {
+      setWaiting(false);
+      returnFromBrowser();
+      const [first] = added;
+      if (first && source.trim() === "") {
+        setSource(`github.com/${first.owner}/${first.name}`);
+      }
+    }
+  };
+  useCheckWhile(open && waiting, refresh, () => {
+    setWaiting(false);
+  });
+  useOnFocus(() => {
+    if (open) {
+      refresh().catch(() => undefined);
+    }
+  });
+
+  const giveAccess = async (url: string) => {
+    await openLink(url);
+    setWaiting(true);
+  };
+
   const clone = async () => {
     setCloning(true);
     setFailure(undefined);
     try {
       const dir = await api.githubClone(source.trim(), parent);
+      setWaiting(false);
       onOpenChange(false);
       onCloned(dir);
     } catch (error) {
@@ -81,6 +127,9 @@ export function CloneDialog({
     <DialogRoot
       open={open}
       onOpenChange={(event) => {
+        if (!event.open) {
+          setWaiting(false);
+        }
         onOpenChange(event.open);
       }}
     >
@@ -124,13 +173,22 @@ export function CloneDialog({
                 size="xs"
                 variant="ghost"
                 alignSelf="start"
-                onClick={() => void openLink(installUrl)}
+                onClick={() => void giveAccess(installUrl)}
               >
                 <LuFolderGit2 />
                 {repos.length > 0
                   ? "Not listed? Give Frame Studio access"
                   : "Give Frame Studio access to a repository"}
               </Button>
+            )}
+            {waiting && (
+              <HStack as="output" color="fg.muted">
+                <Spinner size="xs" />
+                <Text fontSize="sm">
+                  Waiting for what you choose on GitHub: this window comes back
+                  once you have.
+                </Text>
+              </HStack>
             )}
             <Field
               label="Repository"

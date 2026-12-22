@@ -1,4 +1,12 @@
-import { Button, Input, List, Stack, Text } from "@chakra-ui/react";
+import {
+  Button,
+  HStack,
+  Input,
+  List,
+  Spinner,
+  Stack,
+  Text,
+} from "@chakra-ui/react";
 import { Alert } from "@cardanvil/studio-ui/alert";
 import { Field } from "@cardanvil/studio-ui/field";
 import { errorText, showSuccess } from "@cardanvil/studio-ui/notify";
@@ -8,7 +16,10 @@ import { LuExternalLink, LuFolderGit2, LuUpload } from "react-icons/lu";
 
 import { BarButton } from "#/components/BarButton";
 import { api } from "#/api";
-import { openLink } from "#/openLink";
+import { useCheckWhile } from "#/hooks/useCheckWhile";
+import { useOnFocus } from "#/hooks/useOnFocus";
+import { repoKey } from "#/lib/repos";
+import { openLink, returnFromBrowser } from "#/openLink";
 import { folderNameFor } from "#/components/repo/NewRepoDialog";
 import {
   DialogActionTrigger,
@@ -29,8 +40,9 @@ const lastPart = (dir: string) =>
 /**
  * Puts the open repository on GitHub, for a folder that isn't there yet. Frame Studio can't make
  * a repository (that permission would let it delete one too), so the user makes it on GitHub from
- * a filled-in page and gives Frame Studio access to it; then the app commits everything and
- * pushes. Shows nothing once the folder has a remote.
+ * a filled-in page and gives Frame Studio access to it; the dialog watches for that, and brings
+ * the window back once it can reach it. Then the app commits everything and pushes. Shows nothing
+ * once the folder has a remote.
  */
 export function PublishButton({ root }: { readonly root: string }) {
   const [remote, setRemote] = useState<string | null>();
@@ -43,6 +55,31 @@ export function PublishButton({ root }: { readonly root: string }) {
   /** Whether the user was sent to GitHub to make it. */
   const [made, setMade] = useState(false);
   const [installUrl, setInstallUrl] = useState<string>();
+  /** Who is signed in, whose account the repository is made in. */
+  const [login, setLogin] = useState<string>();
+  /** Whether Frame Studio can reach the repository made, so it can be published. */
+  const [ready, setReady] = useState(false);
+
+  // Once the user was sent to make the repository, looks for it among those given to Frame
+  // Studio, which it can only be once it's made, and brings the window back when it's there.
+  const watching = open && made && !ready && login !== undefined;
+  const lookForIt = async () => {
+    if (login === undefined) {
+      return;
+    }
+    const wanted = repoKey({ owner: login, name });
+    const repos = await api.githubRepositories();
+    if (repos.some((repo) => repoKey(repo) === wanted)) {
+      setReady(true);
+      returnFromBrowser();
+    }
+  };
+  useCheckWhile(watching, lookForIt);
+  useOnFocus(() => {
+    if (watching) {
+      lookForIt().catch(() => undefined);
+    }
+  });
 
   useEffect(() => {
     let live = true;
@@ -73,6 +110,7 @@ export function PublishButton({ root }: { readonly root: string }) {
       setMade(true);
       const status = await api.githubStatus();
       setInstallUrl(status.installUrl);
+      setLogin(status.account?.login);
     } catch (error) {
       setFailure(errorText(error));
     }
@@ -106,6 +144,7 @@ export function PublishButton({ root }: { readonly root: string }) {
         setOpen(event.open);
         if (!event.open) {
           setMade(false);
+          setReady(false);
           setFailure(undefined);
         }
       }}
@@ -143,8 +182,21 @@ export function PublishButton({ root }: { readonly root: string }) {
                   </Stack>
                 </List.Item>
                 <List.Item>
-                  Come back and press <b>Publish</b>: everything in the folder
-                  is committed and pushed to its main branch.
+                  {ready ? (
+                    <>
+                      Frame Studio can reach{" "}
+                      <b>
+                        {login}/{name}
+                      </b>
+                      . Press <b>Publish</b>: everything in the folder is
+                      committed and pushed to its main branch.
+                    </>
+                  ) : (
+                    <>
+                      Press <b>Publish</b>: everything in the folder is
+                      committed and pushed to its main branch.
+                    </>
+                  )}
                 </List.Item>
               </List.Root>
             ) : (
@@ -183,6 +235,15 @@ export function PublishButton({ root }: { readonly root: string }) {
                   reach your other repositories.
                 </Text>
               </>
+            )}
+            {watching && (
+              <HStack as="output" color="fg.muted">
+                <Spinner size="xs" />
+                <Text fontSize="sm">
+                  Waiting for GitHub: this window comes back once Frame Studio
+                  can reach it.
+                </Text>
+              </HStack>
             )}
             {failure !== undefined && (
               <Alert status="error" title="Couldn't publish it">

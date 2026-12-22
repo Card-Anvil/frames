@@ -77,6 +77,11 @@ export const api = {
   /** Opens a web page in the user's browser, not the app's window. */
   openInBrowser: (url: string) => openUrl(url),
   /**
+   * Brings the window to the front, or has it ask for attention where the system won't allow
+   * that: for when what the user went to their browser for is done (`src-tauri/src/front.rs`).
+   */
+  bringToFront: () => invoke<undefined>("bring_to_front"),
+  /**
    * Asks Card Anvil to load frames from `folder`: its `cardanvil://link-frames` link, which it
    * confirms with the user. The capability allows only that scheme besides the web's.
    */
