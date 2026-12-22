@@ -3,7 +3,7 @@
   "baseline": "dff85bc35e819ddfb40602057998b4b3c18c5b15",
   "items": {
     "skill:packages/frame-kit/skills/psd-import/SKILL.md": {
-      "fingerprint": "828687485efa7a147e64761e125ec1f421971ec717dde77e1a57f20c8df71508",
+      "fingerprint": "ef4d690640ccc2d82663c9ea60488758191df40060b0120fc93b2d829d8d6229",
       "snapshot": {
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
         "packages/frame-kit/skills/psd-import/SKILL.md": "80656b1dc39e4e9b783c6be3fd635788251160b17918f11fd4bef36c9c547cc9",
@@ -16,17 +16,17 @@
         "packages/frame-kit/src/cli/psd/png.ts": "dac3540669f68979a4a6e5f9022e8e6177f2498b8d9e9577a49be4a8b2668522",
         "packages/frame-kit/src/cli/psd/recipe.test.ts": "a00c0a2b9431f33a5d22baeb384aea83e09450662d13959d56e060530f708bc3",
         "packages/frame-kit/src/cli/psd/recipe.ts": "4cd5cc35281efc58eda5f2ab500aafc32eb42588a270e77bac082a6e8e762add",
-        "packages/frame-kit/src/layout/frameLayers.ts": "4f3f4d8c015cb4f3b44ddf9678f743dfaff023cf9cb2e6c7ed568cf41effba1b"
+        "packages/frame-kit/src/layout/frameLayers.ts": "b5f35278d23cfad46bfe1ef714b5212eb4d1be9a25a4611f44a78b18bb04d534"
       },
-      "head": "3bb8550e9f6b451b46a36d1e79c06a183c462f37",
+      "head": "fc3c330e6cb9dd0a255e3a7713d99997ff476e90",
       "outcome": "no-change",
-      "reason": "Release 0.14.1: library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
+      "reason": "sectionColors rules gained the optional halves and hybrids (contract 1.21), used by Retro's Multicolor Frame setting. psd-import points authors at SectionColorsSchema for these rules, and its comments document both, so no skill guidance changes.",
       "evidence": [
-        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 3bb8550e9f6b451b46a36d1e79c06a183c462f37"
+        "Changed: packages/frame-kit/src/layout/frameLayers.ts at fc3c330e6cb9dd0a255e3a7713d99997ff476e90"
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "7a8c3fbe097d7b2f045a6b429745801abc77216616401b2df9125c3014a391ab",
+      "fingerprint": "0e35a04a27f985695b6b9e531ffb18e617b59402052c13e26ce8f049f9780363",
       "snapshot": {
         "_artifacts/domain_map.yaml": "2075725799e1e1556f61a94d1a800f40ec771ac4221a25be65779663a96f536e",
         "_artifacts/skill_spec.md": "cee683aa869a26a111c9cebd66707335d4534fbea491bedbcd19023ae740d9d4",
@@ -42,13 +42,13 @@
         "packages/frame-kit/src/cli/psd/png.ts": "dac3540669f68979a4a6e5f9022e8e6177f2498b8d9e9577a49be4a8b2668522",
         "packages/frame-kit/src/cli/psd/recipe.test.ts": "a00c0a2b9431f33a5d22baeb384aea83e09450662d13959d56e060530f708bc3",
         "packages/frame-kit/src/cli/psd/recipe.ts": "4cd5cc35281efc58eda5f2ab500aafc32eb42588a270e77bac082a6e8e762add",
-        "packages/frame-kit/src/layout/frameLayers.ts": "4f3f4d8c015cb4f3b44ddf9678f743dfaff023cf9cb2e6c7ed568cf41effba1b"
+        "packages/frame-kit/src/layout/frameLayers.ts": "b5f35278d23cfad46bfe1ef714b5212eb4d1be9a25a4611f44a78b18bb04d534"
       },
-      "head": "3bb8550e9f6b451b46a36d1e79c06a183c462f37",
+      "head": "fc3c330e6cb9dd0a255e3a7713d99997ff476e90",
       "outcome": "no-change",
-      "reason": "Release 0.14.1: library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
+      "reason": "sectionColors rules gained the optional halves and hybrids (contract 1.21), used by Retro's Multicolor Frame setting. psd-import points authors at SectionColorsSchema for these rules, and its comments document both, so no skill guidance changes.",
       "evidence": [
-        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 3bb8550e9f6b451b46a36d1e79c06a183c462f37"
+        "Changed: packages/frame-kit/src/layout/frameLayers.ts at fc3c330e6cb9dd0a255e3a7713d99997ff476e90"
       ]
     },
     "source:.prettierignore": {
@@ -64,15 +64,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "725bb485165af06c7f87050166bd632689bf4383d7732235a33bc63235eb8012",
+      "fingerprint": "7db7afe140b6b14e7cbcc5119bb6a0e94d2ce00c0943a34360df2b9699d1c82b",
       "snapshot": {
-        "README.md": "1249e3bca33bfff2c351eee2f634963d3da509e48f645bcddf0ed790bab1f430"
+        "README.md": "919c7c83625c352fc67005555d48660abaf05eef49905a0e15d8c736d0dcdbe6"
       },
-      "head": "c50db7aa9c524d5251fe8090f1a52c572f3b5691",
+      "head": "fc3c330e6cb9dd0a255e3a7713d99997ff476e90",
       "outcome": "no-change",
-      "reason": "The README's fonts bullet now says a font with no italic is slanted by default and names italicFallback: \"upright\" to keep it upright. No frame-kit skill covers frame fonts or italics, so no skill guidance changes.",
+      "reason": "sectionColors rules gained the optional halves and hybrids (contract 1.21), used by Retro's Multicolor Frame setting. psd-import points authors at SectionColorsSchema for these rules, and its comments document both, so no skill guidance changes.",
       "evidence": [
-        "grep -rln -i 'italic|fonts:' packages/frame-kit/skills returned no files."
+        "Changed: README.md at fc3c330e6cb9dd0a255e3a7713d99997ff476e90"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -184,14 +184,16 @@
       ]
     },
     "source:packages/frame-kit/src/layout/frameLayers.test.ts": {
-      "fingerprint": "21d10ca24c378eb4e6744c426ef69d5765d78467797cfb57d4d671868a4b2519",
+      "fingerprint": "3bd8e93eaf78c3f87c9978c1921a0e73bf0c58001f8a71b6d5ad5aded8230694",
       "snapshot": {
-        "packages/frame-kit/src/layout/frameLayers.test.ts": "3b78e24b694c54e607ed031168d06d137c5788508ca3f23eee4ce80e52a4a814"
+        "packages/frame-kit/src/layout/frameLayers.test.ts": "22093aa2d8a38b7ed4cfc2f42b1e3ea43d36fe0bdc45d9e8bc792d05a6f0ca37"
       },
-      "head": "6111409809c11a07f9b15da787dff3fd84a62729",
+      "head": "fc3c330e6cb9dd0a255e3a7713d99997ff476e90",
       "outcome": "no-change",
-      "reason": "Tests for the sectionColors base rule stopping the no-pinlines halving, and hybrids still halving; no shipped skill describes it",
-      "evidence": ["Changed: packages/frame-kit/src/layout/frameLayers.test.ts"]
+      "reason": "sectionColors rules gained the optional halves and hybrids (contract 1.21), used by Retro's Multicolor Frame setting. psd-import points authors at SectionColorsSchema for these rules, and its comments document both, so no skill guidance changes.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/frameLayers.test.ts at fc3c330e6cb9dd0a255e3a7713d99997ff476e90"
+      ]
     },
     "source:packages/frame-kit/src/layout/index.ts": {
       "fingerprint": "ed52cf36b3cb1d1b2e54760fccff3c2aa1a096e92c80f18ce742577da4473062",
@@ -204,15 +206,15 @@
       "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "66546f9d93bfb3597e32a94a82626dfc23b55ae1dc6cd7e38641249ffdd00e9b",
+      "fingerprint": "338ed4c04ab6d0e694a9513398c5f55a15bc83ac10cb9b651d09052ccf8806c9",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "0d997e6ff311c7eff0c304987e96d7bac2fb76f58ad95224c24f09289886d09b"
+        "packages/frame-kit/src/manifest/contract.ts": "9cc1348fe99264caef0b9aea44b27bbddded488fdec5b23e3b48eeb7a84fce11"
       },
-      "head": "c50db7aa9c524d5251fe8090f1a52c572f3b5691",
+      "head": "fc3c330e6cb9dd0a255e3a7713d99997ff476e90",
       "outcome": "no-change",
-      "reason": "Contract 1.20 records the italicFallback default moving to slant. No frame-kit skill covers frame fonts or italics, so no skill guidance changes.",
+      "reason": "sectionColors rules gained the optional halves and hybrids (contract 1.21), used by Retro's Multicolor Frame setting. psd-import points authors at SectionColorsSchema for these rules, and its comments document both, so no skill guidance changes.",
       "evidence": [
-        "grep -rln -i 'italic|fonts:' packages/frame-kit/skills returned no files."
+        "Changed: packages/frame-kit/src/manifest/contract.ts at fc3c330e6cb9dd0a255e3a7713d99997ff476e90"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
@@ -252,27 +254,27 @@
       ]
     },
     "source:packages/frame-kit/src/layout/sectionColors.test.ts": {
-      "fingerprint": "1f096ab426ebd601646d2e6de7f1895f0ac78203a3a6a432be8a288a9c3ecc05",
+      "fingerprint": "47c9b14aa6cfda399ef7a02285998550b0f2c0f28b1b5db665e56f1318eb4367",
       "snapshot": {
-        "packages/frame-kit/src/layout/sectionColors.test.ts": "beb7ebec95c1f65f8ed55303ff35e6cf5608948008c5b2bff7ae00c57f1e7cc2"
+        "packages/frame-kit/src/layout/sectionColors.test.ts": "abd3d1c8206c9bfa83d17570692171951654d09c73dcba4bbb509a8bf5e27897"
       },
-      "head": "ed7a68cb5833a8ec59f069be3e982f46742da69a",
+      "head": "fc3c330e6cb9dd0a255e3a7713d99997ff476e90",
       "outcome": "no-change",
-      "reason": "Implements the sectionColors layout option; the psd-import skill's guidance on it is updated in this change, and the option is documented on its schema and in the READMEs",
+      "reason": "sectionColors rules gained the optional halves and hybrids (contract 1.21), used by Retro's Multicolor Frame setting. psd-import points authors at SectionColorsSchema for these rules, and its comments document both, so no skill guidance changes.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/sectionColors.test.ts at ed7a68cb5833a8ec59f069be3e982f46742da69a"
+        "Changed: packages/frame-kit/src/layout/sectionColors.test.ts at fc3c330e6cb9dd0a255e3a7713d99997ff476e90"
       ]
     },
     "source:packages/frame-kit/src/layout/sectionColors.ts": {
-      "fingerprint": "3936192258cbf648c99ae02bd716308226a2bdaba4c9908d00fba11614dc53fd",
+      "fingerprint": "486e1f323ce71bc9b07987ae0346eb8ae4d9b15b85a1fa9e09a1cd556344fefa",
       "snapshot": {
-        "packages/frame-kit/src/layout/sectionColors.ts": "79d7923da4de7dfec7c4338f2abbf530e2b29cbef307f5e7a604e9c5b6469478"
+        "packages/frame-kit/src/layout/sectionColors.ts": "695e7537857f00303fb7d36f8a6cd0a4f5fbbb997aa3b175be9faf2b10d5e40e"
       },
-      "head": "4a9660548120ae17b33d2c220245cf2a8e804092",
+      "head": "fc3c330e6cb9dd0a255e3a7713d99997ff476e90",
       "outcome": "no-change",
-      "reason": "Implements the sectionColors layout option; the psd-import skill's guidance on it is updated in this change, and the option is documented on its schema and in the READMEs",
+      "reason": "sectionColors rules gained the optional halves and hybrids (contract 1.21), used by Retro's Multicolor Frame setting. psd-import points authors at SectionColorsSchema for these rules, and its comments document both, so no skill guidance changes.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/sectionColors.ts at 4a9660548120ae17b33d2c220245cf2a8e804092"
+        "Changed: packages/frame-kit/src/layout/sectionColors.ts at fc3c330e6cb9dd0a255e3a7713d99997ff476e90"
       ]
     },
     "source:packages/frame-kit/src/schema/frame.ts": {
@@ -300,15 +302,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/sectionColors.ts": {
-      "fingerprint": "7e24d9502e239d6d896512381712926d09f128aba637b58a2379309e80295673",
+      "fingerprint": "cbe7a4d935956e5b31903b7081bcb780f53a5b67d0b9f18780db7920ee09a481",
       "snapshot": {
-        "packages/frame-kit/src/schema/sectionColors.ts": "d359f683ebb92f1536ad5a38bf5ce44230fd307ccb55bafee41726a2c8d9a27f"
+        "packages/frame-kit/src/schema/sectionColors.ts": "3839e92f8f537700405436fb8c33f93a81f6da5dcef7e5c15af5649c5cd2146e"
       },
-      "head": "ed7a68cb5833a8ec59f069be3e982f46742da69a",
+      "head": "fc3c330e6cb9dd0a255e3a7713d99997ff476e90",
       "outcome": "no-change",
-      "reason": "Implements the sectionColors layout option; the psd-import skill's guidance on it is updated in this change, and the option is documented on its schema and in the READMEs",
+      "reason": "sectionColors rules gained the optional halves and hybrids (contract 1.21), used by Retro's Multicolor Frame setting. psd-import points authors at SectionColorsSchema for these rules, and its comments document both, so no skill guidance changes.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/sectionColors.ts at ed7a68cb5833a8ec59f069be3e982f46742da69a"
+        "Changed: packages/frame-kit/src/schema/sectionColors.ts at fc3c330e6cb9dd0a255e3a7713d99997ff476e90"
       ]
     },
     "source:packages/frame-studio/src/lib/composite.test.ts": {
@@ -336,14 +338,16 @@
       ]
     },
     "source:packages/frame-retro/src/regular/config.ts": {
-      "fingerprint": "e22fa86929b7892be65844dd234a89d220e8c62853caac516726c6d4c2ec66cc",
+      "fingerprint": "9a76cac2e42ad623c446ab82b9c61c3a2e1be641c2496f83087a0659058fe14a",
       "snapshot": {
-        "packages/frame-retro/src/regular/config.ts": "9b42a3373fa7ace2df0458797eee252b608343e0fc82cd92001e62cfbc5ccc10"
+        "packages/frame-retro/src/regular/config.ts": "8176c67543b0b5efabbe11fa700b99db8150a402ac78fd72e6795c62a00fa0ad"
       },
-      "head": "6111409809c11a07f9b15da787dff3fd84a62729",
+      "head": "fc3c330e6cb9dd0a255e3a7713d99997ff476e90",
       "outcome": "no-change",
-      "reason": "Retro's own layout config gains a sectionColors base rule; frame data, not frame-kit guidance. The README now uses it as the example",
-      "evidence": ["Changed: packages/frame-retro/src/regular/config.ts"]
+      "reason": "sectionColors rules gained the optional halves and hybrids (contract 1.21), used by Retro's Multicolor Frame setting. psd-import points authors at SectionColorsSchema for these rules, and its comments document both, so no skill guidance changes.",
+      "evidence": [
+        "Changed: packages/frame-retro/src/regular/config.ts at fc3c330e6cb9dd0a255e3a7713d99997ff476e90"
+      ]
     },
     "source:packages/frame-kit/src/layout/manaSlot.test.ts": {
       "fingerprint": "632f62f45dd50bd42367877e8e9097e067bf0756d819365773cdc2e3070b79fd",
@@ -6605,6 +6609,30 @@
       "reason": "Frame Studio app only: the window comes back after GitHub sign-in and repository grants; nothing frame-kit's skills teach changes",
       "evidence": [
         "Changed: apps/frame-studio/src/lib/repos.ts at d41ac713f6984f6f9d2ccb5e896e961971067ce7"
+      ]
+    },
+    "source:packages/frame-retro/src/index.test.ts": {
+      "fingerprint": "2a03046f88d6d9683ec90151c3b08cd502b048ddfcaef7d5fbd8f797383be0ef",
+      "snapshot": {
+        "packages/frame-retro/src/index.test.ts": "a95511b91b08935ceceb52b50789e2cfde7957dbdd0013340c1e53041947f612"
+      },
+      "head": "fc3c330e6cb9dd0a255e3a7713d99997ff476e90",
+      "outcome": "no-change",
+      "reason": "sectionColors rules gained the optional halves and hybrids (contract 1.21), used by Retro's Multicolor Frame setting. psd-import points authors at SectionColorsSchema for these rules, and its comments document both, so no skill guidance changes.",
+      "evidence": [
+        "Changed: packages/frame-retro/src/index.test.ts at fc3c330e6cb9dd0a255e3a7713d99997ff476e90"
+      ]
+    },
+    "source:packages/frame-retro/src/index.ts": {
+      "fingerprint": "320b557e94412f3ae093b000189bf403f4445f0292353b654d5282b38a73efe7",
+      "snapshot": {
+        "packages/frame-retro/src/index.ts": "d5698fe4b1472f3da183404ba61fcf2b8548db68ef83481bb2ecda3861b8a152"
+      },
+      "head": "db5afb704bf9aba1812b409b5fdf2c7ee198bc13",
+      "outcome": "no-change",
+      "reason": "sectionColors rules gained the optional halves and hybrids (contract 1.21), used by Retro's Multicolor Frame setting. psd-import points authors at SectionColorsSchema for these rules, and its comments document both, so no skill guidance changes.",
+      "evidence": [
+        "Changed: packages/frame-retro/src/index.ts at db5afb704bf9aba1812b409b5fdf2c7ee198bc13"
       ]
     }
   }
