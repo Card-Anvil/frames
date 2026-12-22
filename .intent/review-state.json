@@ -1136,15 +1136,15 @@
       ]
     },
     "source:apps/frame-studio/.storybook/preview.tsx": {
-      "fingerprint": "c1e2b32ab04ff403b68ff6622267d818dd03c00831a5b2baecb5eb559b2f88bb",
+      "fingerprint": "ad597b40a0db3c78a20ccd4b5c857d45f150c98d98b8cbed94238816e7395f51",
       "snapshot": {
-        "apps/frame-studio/.storybook/preview.tsx": "055ff16aab23a6c78d4dfccbf65b1fc315a74d420ee1522c45f8dd417d47038b"
+        "apps/frame-studio/.storybook/preview.tsx": "b69d3c2ea5588dfa32ed3142d9b08df1285590e2d7ec34c6feae335f7976f792"
       },
-      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "head": "15307acabf759f98f012b9fdb2dd1fed95137396",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "reason": "Frame Studio's pull now reports how many of this copy's commits are left to push and how many the rebase dropped because GitHub already had their changes, and the Changes drawer's toast and warning say so. App-only Git handling. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names nothing in Frame Studio's window or its Git handling, so its guidance does not change.",
       "evidence": [
-        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+        "Changed: apps/frame-studio/.storybook/preview.tsx at 15307acabf759f98f012b9fdb2dd1fed95137396"
       ]
     },
     "source:apps/frame-studio/.storybook/storybook.lock": {
@@ -1532,15 +1532,15 @@
       ]
     },
     "source:apps/frame-studio/src/api.ts": {
-      "fingerprint": "5af2747ab573033659bd6f8ed48dac8a1f4db7d426a6b058b0f570393a6ae50f",
+      "fingerprint": "ae727f6f31545ce5f93c5c593cb029c4ffcfea9d7841a6adbafbd4bda4c635fa",
       "snapshot": {
-        "apps/frame-studio/src/api.ts": "d77be59bfae52c700d60833bf1576ca3a329a3d73ff9030efecdbd81ca6951d3"
+        "apps/frame-studio/src/api.ts": "79b514325051da5e55657b06c263f779a8805ffc21a91e7b45915ab343c9e1af"
       },
-      "head": "de2e33ed05c8a5cf7ff27532c9836d0e9dba3759",
+      "head": "15307acabf759f98f012b9fdb2dd1fed95137396",
       "outcome": "no-change",
-      "reason": "Frame Studio's pull now rebases this copy's commits onto GitHub's instead of refusing when both sides have commits, and refuses when an uncommitted change or a conflict is in the way. App-only Git handling. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names nothing in Frame Studio's window or its Git handling, so its guidance does not change.",
+      "reason": "Frame Studio's pull now reports how many of this copy's commits are left to push and how many the rebase dropped because GitHub already had their changes, and the Changes drawer's toast and warning say so. App-only Git handling. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names nothing in Frame Studio's window or its Git handling, so its guidance does not change.",
       "evidence": [
-        "cargo test -p frame-studio-core (pull_blockers, pull_error) and clippy pass; the rebase, autostash and abort steps were run by hand on scratch repositories"
+        "Changed: apps/frame-studio/src/api.ts at 15307acabf759f98f012b9fdb2dd1fed95137396"
       ]
     },
     "source:apps/frame-studio/src/appWindow.ts": {
@@ -5180,15 +5180,15 @@
       ]
     },
     "source:apps/frame-studio/src-tauri/src/changes.rs": {
-      "fingerprint": "c97943506b16ef19948ab1b8b5dab017d1f65c275b99a24efffb9ac823688929",
+      "fingerprint": "c682c34a8a2dec0ed1295bb327eb1cd36431dc60e2ee91f96fe9bf13a5afee84",
       "snapshot": {
-        "apps/frame-studio/src-tauri/src/changes.rs": "3cc0c7d0c5c60404196ad7047b8523d638bb4cc58e746923d813ccc7d323f501"
+        "apps/frame-studio/src-tauri/src/changes.rs": "c2a524b42c5ec777a3ef7f65100a1d7a12e4f19f0053abedbd2d89411650f638"
       },
-      "head": "de2e33ed05c8a5cf7ff27532c9836d0e9dba3759",
+      "head": "15307acabf759f98f012b9fdb2dd1fed95137396",
       "outcome": "no-change",
-      "reason": "Frame Studio's pull now rebases this copy's commits onto GitHub's instead of refusing when both sides have commits, and refuses when an uncommitted change or a conflict is in the way. App-only Git handling. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names nothing in Frame Studio's window or its Git handling, so its guidance does not change.",
+      "reason": "Frame Studio's pull now reports how many of this copy's commits are left to push and how many the rebase dropped because GitHub already had their changes, and the Changes drawer's toast and warning say so. App-only Git handling. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names nothing in Frame Studio's window or its Git handling, so its guidance does not change.",
       "evidence": [
-        "cargo test -p frame-studio-core (pull_blockers, pull_error) and clippy pass; the rebase, autostash and abort steps were run by hand on scratch repositories"
+        "Changed: apps/frame-studio/src-tauri/src/changes.rs at 15307acabf759f98f012b9fdb2dd1fed95137396"
       ]
     },
     "source:apps/frame-studio/src-tauri/src/release.rs": {
@@ -5300,27 +5300,27 @@
       ]
     },
     "source:apps/frame-studio/src/components/changes/ChangesDrawer.stories.tsx": {
-      "fingerprint": "5155dc7d8453ccfeeadce7c8f7b67e297192d2ee51da5f90b2578c9d181ef27e",
+      "fingerprint": "2e0ae19f29abd0f1df3ef684ec7e6fbc22016fdea2493490b2c8dea079c71141",
       "snapshot": {
-        "apps/frame-studio/src/components/changes/ChangesDrawer.stories.tsx": "09d7d9eacdbbab0091ce0492796c202fb35f9655580f216d4d36ff1b855af0c9"
+        "apps/frame-studio/src/components/changes/ChangesDrawer.stories.tsx": "362fe0ad3426b68ac7f54398de50cc6a891463f674f61fdd9677ac654cc4f9e1"
       },
-      "head": "34e83aa99640f1de5b2b8cfba8d8065d7e201036",
+      "head": "15307acabf759f98f012b9fdb2dd1fed95137396",
       "outcome": "no-change",
-      "reason": "Frame Studio app fixes: the Changes drawer can discard what is not staged (git_discard), Update everything names its branch for what it updates and numbers it past names already taken, and its keep and undo buttons stick to the drawer's foot. tauri.conf.json is the Frame Studio 0.1.1 version bump. All are app tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
+      "reason": "Frame Studio's pull now reports how many of this copy's commits are left to push and how many the rebase dropped because GitHub already had their changes, and the Changes drawer's toast and warning say so. App-only Git handling. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names nothing in Frame Studio's window or its Git handling, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/changes/ChangesDrawer.stories.tsx at 34e83aa99640f1de5b2b8cfba8d8065d7e201036"
+        "Changed: apps/frame-studio/src/components/changes/ChangesDrawer.stories.tsx at 15307acabf759f98f012b9fdb2dd1fed95137396"
       ]
     },
     "source:apps/frame-studio/src/components/changes/ChangesDrawer.tsx": {
-      "fingerprint": "d24962ac88c19f4eb77e0ca66bbbbdc0d81b21a4ed831ca3178ff9626826d8b6",
+      "fingerprint": "08916a5da9d6d6c58c28634de89a569ba9afd6761abc2c4fb7d07d2abd5bb21a",
       "snapshot": {
-        "apps/frame-studio/src/components/changes/ChangesDrawer.tsx": "eb1b8576ab03cb07c09a7b07a5a4da94621ed147e51b0cf9bc44b8299c7caf59"
+        "apps/frame-studio/src/components/changes/ChangesDrawer.tsx": "c7062c4c744dab9078448abb6c6e3e56557cef243f80f97192be893d4be9c272"
       },
-      "head": "de2e33ed05c8a5cf7ff27532c9836d0e9dba3759",
+      "head": "15307acabf759f98f012b9fdb2dd1fed95137396",
       "outcome": "no-change",
-      "reason": "Frame Studio's pull now rebases this copy's commits onto GitHub's instead of refusing when both sides have commits, and refuses when an uncommitted change or a conflict is in the way. App-only Git handling. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names nothing in Frame Studio's window or its Git handling, so its guidance does not change.",
+      "reason": "Frame Studio's pull now reports how many of this copy's commits are left to push and how many the rebase dropped because GitHub already had their changes, and the Changes drawer's toast and warning say so. App-only Git handling. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names nothing in Frame Studio's window or its Git handling, so its guidance does not change.",
       "evidence": [
-        "cargo test -p frame-studio-core (pull_blockers, pull_error) and clippy pass; the rebase, autostash and abort steps were run by hand on scratch repositories"
+        "Changed: apps/frame-studio/src/components/changes/ChangesDrawer.tsx at 15307acabf759f98f012b9fdb2dd1fed95137396"
       ]
     },
     "source:apps/frame-studio/src/components/changes/DiffView.tsx": {
@@ -5396,15 +5396,15 @@
       ]
     },
     "source:crates/studio-core/src/changes.rs": {
-      "fingerprint": "be8ea7feb804b9eaed9b66e9935114d1750cb388ff4c65865302194d37e73db9",
+      "fingerprint": "4edc52f6eeb5aec0baff0d07234c4d58291a088c99ea9d07b171f586a58cd125",
       "snapshot": {
-        "crates/studio-core/src/changes.rs": "3f588c37adb7b1e067a16aac4b894aa393b1b9211edd9ee2fc4afe7cdfd8b84d"
+        "crates/studio-core/src/changes.rs": "1ac32ebd41bade1c70bcddd45a8b947d22fb8c625dc201c28db1aee3eb482543"
       },
-      "head": "de2e33ed05c8a5cf7ff27532c9836d0e9dba3759",
+      "head": "15307acabf759f98f012b9fdb2dd1fed95137396",
       "outcome": "no-change",
-      "reason": "Frame Studio's pull now rebases this copy's commits onto GitHub's instead of refusing when both sides have commits, and refuses when an uncommitted change or a conflict is in the way. App-only Git handling. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names nothing in Frame Studio's window or its Git handling, so its guidance does not change.",
+      "reason": "Frame Studio's pull now reports how many of this copy's commits are left to push and how many the rebase dropped because GitHub already had their changes, and the Changes drawer's toast and warning say so. App-only Git handling. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names nothing in Frame Studio's window or its Git handling, so its guidance does not change.",
       "evidence": [
-        "cargo test -p frame-studio-core (pull_blockers, pull_error) and clippy pass; the rebase, autostash and abort steps were run by hand on scratch repositories"
+        "Changed: crates/studio-core/src/changes.rs at 15307acabf759f98f012b9fdb2dd1fed95137396"
       ]
     },
     "source:crates/studio-core/src/release.rs": {
@@ -6545,6 +6545,18 @@
       "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
       "evidence": [
         "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/src/bindings/Pulled.ts": {
+      "fingerprint": "786f5c9361a22ff7d428aac2d22a4cdd97212a086bc8ac733196ae1f6dd0c211",
+      "snapshot": {
+        "apps/frame-studio/src/bindings/Pulled.ts": "f39a79391f9ae43463315919b71ddba834e68893f2b988a389cf3f8e2d298a39"
+      },
+      "head": "15307acabf759f98f012b9fdb2dd1fed95137396",
+      "outcome": "no-change",
+      "reason": "Frame Studio's pull now reports how many of this copy's commits are left to push and how many the rebase dropped because GitHub already had their changes, and the Changes drawer's toast and warning say so. App-only Git handling. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names nothing in Frame Studio's window or its Git handling, so its guidance does not change.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/bindings/Pulled.ts at 15307acabf759f98f012b9fdb2dd1fed95137396"
       ]
     }
   }
