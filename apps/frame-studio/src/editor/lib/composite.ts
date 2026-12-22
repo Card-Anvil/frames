@@ -13,6 +13,8 @@ import type {
 
 import type { FramePayload, FrameSlot } from "../api/types.js";
 import { atPath, masksIn } from "./frameModel.js";
+// A copy of Card Anvil's `src/assets/globalMasks/rightHalf.png`.
+import sharedRightHalf from "#/editor/assets/rightHalf.png";
 import { kitLayout, frameKit } from "#/editor/kit";
 
 /** One image to draw, with whatever masks clip it. */
@@ -127,9 +129,15 @@ export function composite(input: CompositeInput): CompositeResult {
     return { layers: [], frameCutoutUrls: [], cutoutUrls: [] };
   }
 
+  // Card Anvil splits a pair's two colours with a mask of its own where a
+  // layout ships none, and frames are told to ship none: the same mask here,
+  // or a halved base would draw in its left colour alone.
   const maskUrl = (name: string): string | undefined => {
     const url = asRecord(masks)?.[name];
-    return typeof url === "string" ? url : undefined;
+    if (typeof url === "string") {
+      return url;
+    }
+    return name === "rightHalf" ? sharedRightHalf : undefined;
   };
 
   const family = kitLayout.familyFor(shape, useNyxBorder);

@@ -178,6 +178,30 @@ describe("frame body", () => {
       "base.u/rightHalf",
     ]);
   });
+
+  // Frames are told to ship no right half of their own, as Card Anvil has one.
+  it("splits a pair with the shared right half when the layout ships none", () => {
+    const gold = run(
+      { colors: ["w", "u"] },
+      {},
+      { masks: { pinlines: "/pinlines.png" } },
+    );
+    expect(gold.layers.map((layer) => layer.id)).toEqual([
+      "base.m",
+      "base.w/pinlines",
+      "base.u/pinlines",
+    ]);
+    const shared = gold.layers[2]?.secondaryMaskUrl;
+    expect(shared).toContain("rightHalf");
+    expect(gold.layers[1]?.secondaryMaskUrl).toBeUndefined();
+
+    // A halved base: the right colour is cut to its half, not skipped.
+    const halved = run({ colors: ["w", "u"] }, {}, { masks: {} });
+    expect(halved.layers.map((layer) => [layer.id, layer.maskUrl])).toEqual([
+      ["base.w", undefined],
+      ["base.u/rightHalf", shared],
+    ]);
+  });
 });
 
 describe("decorations are derived from the card", () => {
