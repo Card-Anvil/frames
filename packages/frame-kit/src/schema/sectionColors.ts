@@ -65,8 +65,11 @@ export const SectionColorRuleSchema = z.object({
   /**
    * Applies to two-color hybrids as well. Without it a hybrid's base,
    * pinlines, text box and bars skip the rule, and the card is drawn as two
-   * halves. With it, a rule deciding `base` draws a hybrid as any other card.
-   * The crown, nickname banner and P/T plate follow a rule either way.
+   * halves under a colorless wash. With it, a rule deciding `base` draws the
+   * hybrid as any two-color card, its bars gold unless a rule colors them. A
+   * rule deciding only the pinlines, text box or bars recolors those over the
+   * halves, the bars in place of the wash. The crown, nickname banner and P/T
+   * plate follow a rule either way.
    */
   hybrids: z.boolean().optional(),
 });

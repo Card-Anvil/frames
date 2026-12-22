@@ -269,4 +269,72 @@ describe("selectFrameLayers with section colors", () => {
     expect(summary({ colors: ["r"] }, rules)).toEqual(["r"]);
     expect(summary({ colors: ["w", "u", "b"] }, rules)).toEqual(["m"]);
   });
+
+  const hybrid = { colors: ["w", "u"], isHybrid: true } satisfies CardShape;
+  const pair = { colors: ["w", "u"] } satisfies CardShape;
+
+  it("draws a hybrid on a base decided for hybrids as any two-color card", () => {
+    const gold = SectionColorsSchema.parse([
+      { sections: ["base"], color: "m", hybrids: true },
+    ]);
+    // Its bars gold, as the base is: not the land color of a hybrid's twins.
+    expect(summary(hybrid, gold)).toEqual([
+      "m",
+      "w:pinlines",
+      "u:pinlines/R",
+      "w:rules",
+      "u:rules/R",
+    ]);
+    expect(layers(hybrid, gold)).toEqual(layers(pair, gold));
+
+    const halved = SectionColorsSchema.parse([
+      {
+        sections: ["base"],
+        color: { from: "pinlines" },
+        halves: true,
+        hybrids: true,
+      },
+    ]);
+    expect(summary(hybrid, halved)).toContain("m:titleAndType");
+    expect(layers(hybrid, halved)).toEqual(layers(pair, halved));
+  });
+
+  it("recolors a hybrid's sections over its halves when no rule decides its base", () => {
+    const bars = SectionColorsSchema.parse([
+      {
+        sections: ["titleAndType"],
+        color: { from: "pinlines" },
+        hybrids: true,
+      },
+    ]);
+    // In place of the colorless wash.
+    expect(summary(hybrid, bars)).toEqual([
+      "w",
+      "u:rightHalf",
+      "w:titleAndType",
+      "u:titleAndType/R",
+    ]);
+
+    const body = SectionColorsSchema.parse([
+      { sections: ["pinlines", "rules"], color: "a", hybrids: true },
+    ]);
+    expect(summary(hybrid, body)).toEqual([
+      "w",
+      "u:rightHalf",
+      "a:pinlines",
+      "a:rules",
+      "c2:titleAndType",
+    ]);
+
+    // Not for hybrids: its halves and wash, as with no rules.
+    const others = SectionColorsSchema.parse([
+      { sections: ["pinlines", "rules", "titleAndType"], color: "a" },
+    ]);
+    expect(layers(hybrid, others)).toEqual(layers(hybrid, []));
+    expect(summary(hybrid, [])).toEqual([
+      "w",
+      "u:rightHalf",
+      "c2:titleAndType",
+    ]);
+  });
 });

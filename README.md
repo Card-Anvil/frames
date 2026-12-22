@@ -379,7 +379,10 @@ sectionColors: [
 Rules are read in order, and the first one whose `when` holds decides each
 section it names. A section no rule decides keeps its usual color. A two-color
 hybrid's halves keep theirs for the base, pinlines, text box and bars unless
-the rule has `hybrids: true`; the decorations follow the rules either way.
+the rule has `hybrids: true`; the decorations follow the rules either way. A
+hybrid whose base such a rule decides is drawn as any two-color card, with gold
+bars unless a rule colors them. One whose base no rule decides keeps its halves,
+and the rule recolors only the sections it names over them.
 
 A layout with no `pinlines` mask cannot split a two-color card's pinlines, so
 it halves the base frame into the card's two colors instead. A rule that
