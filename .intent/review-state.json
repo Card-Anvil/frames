@@ -6456,15 +6456,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/source/showcase/config.ts.tmpl": {
-      "fingerprint": "b4ae17cd8e730b8cffa505822ea766519d3c87ee99e3dc86abcca6fb444d02b4",
+      "fingerprint": "96f4e0e96febde051bb1cb4023df39cfa8b3cbde06486e52219770b3395d72a0",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/source/showcase/config.ts.tmpl": "c6fca2e7db6f65de7fd150d6a3c40a3bf456478832c8e43de308d8b2e1237a1a"
+        "apps/frame-studio/sidecar/scaffold/example/source/showcase/config.ts.tmpl": "a7bd9c4261be3ed8a290e7611915f5fe808806215c4942cc1f89c6f6377ad8c0"
       },
-      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "head": "831d8899b832d3de22ab976133bbee2be80ed413",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "reason": "Frame Studio's example frame uses the new halves and hybrids of sectionColors. psd-import does not describe the example, so no skill guidance changes.",
       "evidence": [
-        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+        "Changed: apps/frame-studio/sidecar/scaffold/example/source/showcase/config.ts.tmpl at 831d8899b832d3de22ab976133bbee2be80ed413"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/source/station/config.ts.tmpl": {
