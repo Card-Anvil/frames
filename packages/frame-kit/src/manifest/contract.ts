@@ -15,6 +15,10 @@ import { FrameSchema } from "../schema/frame.js";
  *   render with reduced fidelity.
  *
  * Version history:
+ * - 1.21: added the optional `halves` and `hybrids` on a `sectionColors` rule,
+ *   which halve a two-color card's base frame between its colors, and let a
+ *   rule recolor a two-color hybrid. An older app draws the base gold, and
+ *   the hybrid as halves.
  * - 1.20: `italicFallback` defaults to `"slant"`, as the app's own fonts
  *   with no italic are drawn; a frame that wants such a family upright says
  *   `"upright"`, which a 1.19 app honours too.
@@ -102,7 +106,7 @@ import { FrameSchema } from "../schema/frame.js";
  * - 1.2: added the optional `mask` asset URL on text boxes (shaped text).
  * - 1.1: added the optional `license` field on the manifest.
  */
-export const CONTRACT_VERSION = "1.20";
+export const CONTRACT_VERSION = "1.21";
 
 /** The only manifest kind any loader understands today. */
 export const DECLARATIVE_KIND = "declarative";

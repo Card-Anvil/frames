@@ -18,9 +18,17 @@ export type SectionColor = BannerColors;
 /**
  * The colors a layout's `sectionColors` decided for one card. Only the
  * sections a rule decided are present; every other section keeps the
- * renderer's usual color.
+ * renderer's usual color. `base` is a pair only when its rule halves it.
  */
 export type ResolvedSectionColors = Partial<Record<FrameSection, SectionColor>>;
+
+/** The sections a two-color hybrid draws as halves, unless a rule reaches it. */
+const HYBRID_HALVED: ReadonlySet<FrameSection> = new Set<FrameSection>([
+  "base",
+  "pinlines",
+  "rules",
+  "titleAndType",
+]);
 
 /** A pinline-style value as a section color: a pair splits, anything else is one token. */
 function pinlineValue(value: string): SectionColor {
@@ -49,7 +57,8 @@ function colorFrom(
  *
  * Rules are read in order, and the first whose `when` holds decides each
  * section it names; later rules cannot change it. A section no rule decides
- * is left out, so the caller keeps its usual color.
+ * is left out, so the caller keeps its usual color. A two-color hybrid's
+ * halves are decided only by a rule for `hybrids`.
  *
  * @param details - The card's frame details.
  * @param rules - The layout's `sectionColors`.
@@ -64,6 +73,8 @@ export function sectionColorsFor(
   facts: DecorationFacts = {},
 ): ResolvedSectionColors {
   const resolved: ResolvedSectionColors = {};
+  const isHalvedHybrid =
+    details.isHybrid && splitTwoColor(details.pinlines) !== null;
   for (const rule of rules ?? []) {
     if (rule.when !== undefined && !overrideMatches(rule.when, state)) {
       continue;
@@ -73,7 +84,18 @@ export function sectionColorsFor(
         ? rule.color
         : colorFrom(rule.color.from, details, facts);
     for (const section of rule.sections) {
-      resolved[section] ??= color;
+      if (
+        isHalvedHybrid &&
+        rule.hybrids !== true &&
+        HYBRID_HALVED.has(section)
+      ) {
+        continue;
+      }
+      // One base frame cannot be two colors, so a pair is gold unless halved.
+      resolved[section] ??=
+        section === "base" && rule.halves !== true
+          ? singleSectionColor(color)
+          : color;
     }
   }
   return resolved;

@@ -55,6 +55,20 @@ export const SectionColorRuleSchema = z.object({
   color: z.union([FrameColorEnum, z.object({ from: SectionColorSourceEnum })]),
   /** Applies only on a render where this holds; leave it out for always. */
   when: RenderConditionSchema.optional(),
+  /**
+   * For `base` only: when the color is a two-color pair, halve the base frame
+   * between its two colors, as a two-color hybrid's is, rather than making it
+   * gold. Needs `color: { from: "pinlines" }` or `{ from: "identity" }`, as no
+   * other color is ever a pair.
+   */
+  halves: z.boolean().optional(),
+  /**
+   * Applies to two-color hybrids as well. Without it a hybrid's base,
+   * pinlines, text box and bars skip the rule, and the card is drawn as two
+   * halves. With it, a rule deciding `base` draws a hybrid as any other card.
+   * The crown, nickname banner and P/T plate follow a rule either way.
+   */
+  hybrids: z.boolean().optional(),
 });
 export type SectionColorRule = z.infer<typeof SectionColorRuleSchema>;
 
@@ -79,6 +93,27 @@ export type SectionColorRule = z.infer<typeof SectionColorRuleSchema>;
  *     when: { frameColor: ["a", "v"] },
  *   },
  *   { sections: ["pt"], color: "a", when: { frameColor: "a" } },
+ * ]
+ * ```
+ *
+ * Or a template setting that puts every two-color card, hybrids too, on gold,
+ * or halves the base of every one:
+ *
+ * ```ts
+ * const pair = { 1: ["w", "u", "b", "r", "g"] };
+ * sectionColors: [
+ *   {
+ *     sections: ["base"],
+ *     color: "m",
+ *     hybrids: true,
+ *     when: { settings: { multicolor: "Gold" }, pinlines: pair },
+ *   },
+ *   {
+ *     sections: ["base"],
+ *     color: { from: "pinlines" },
+ *     halves: true,
+ *     when: { settings: { multicolor: "Split" }, pinlines: pair },
+ *   },
  * ]
  * ```
  */

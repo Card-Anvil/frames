@@ -137,6 +137,39 @@ describe("sectionColorsFor", () => {
   });
 });
 
+describe("sectionColorsFor on a two-color hybrid", () => {
+  const hybrid = { colors: ["w", "u"], isHybrid: true } as const;
+
+  it("leaves its halves alone unless the rule is for hybrids", () => {
+    const rules = (hybrids?: boolean) =>
+      SectionColorsSchema.parse([
+        {
+          sections: ["base", "pinlines", "rules", "titleAndType", "crown"],
+          color: "m",
+          hybrids,
+        },
+      ]);
+    // The crown follows a rule either way.
+    expect(resolve(hybrid, rules())).toEqual({ crown: "m" });
+    expect(resolve(hybrid, rules(true))).toEqual({
+      base: "m",
+      pinlines: "m",
+      rules: "m",
+      titleAndType: "m",
+      crown: "m",
+    });
+  });
+
+  it("lets a later rule for hybrids decide what an earlier one skipped", () => {
+    const rules = SectionColorsSchema.parse([
+      { sections: ["base"], color: "a" },
+      { sections: ["base"], color: "m", hybrids: true },
+    ]);
+    expect(resolve(hybrid, rules)).toEqual({ base: "m" });
+    expect(resolve({ colors: ["w", "u"] }, rules)).toEqual({ base: "a" });
+  });
+});
+
 describe("singleSectionColor", () => {
   it("keeps one color and makes a pair gold", () => {
     expect(singleSectionColor("u")).toBe("u");
@@ -217,5 +250,23 @@ describe("selectFrameLayers with section colors", () => {
       "w:titleAndType",
       "u:titleAndType/R",
     ]);
+  });
+
+  it("halves the base between a pair for a rule with halves", () => {
+    const rules = SectionColorsSchema.parse([
+      { sections: ["base"], color: { from: "pinlines" }, halves: true },
+    ]);
+    expect(summary({ colors: ["w", "u"] }, rules)).toEqual([
+      "w",
+      "u:rightHalf",
+      "w:pinlines",
+      "u:pinlines/R",
+      "w:rules",
+      "u:rules/R",
+      "m:titleAndType",
+    ]);
+    // Not a pair, so one base frame.
+    expect(summary({ colors: ["r"] }, rules)).toEqual(["r"]);
+    expect(summary({ colors: ["w", "u", "b"] }, rules)).toEqual(["m"]);
   });
 });
