@@ -1136,15 +1136,15 @@
       ]
     },
     "source:apps/frame-studio/.storybook/preview.tsx": {
-      "fingerprint": "f8b2bd186ef49706208dc3d53ec399e4deac2bba0658cbd6f55f62869c2de614",
+      "fingerprint": "c1e2b32ab04ff403b68ff6622267d818dd03c00831a5b2baecb5eb559b2f88bb",
       "snapshot": {
-        "apps/frame-studio/.storybook/preview.tsx": "21c2956e2d230d3ec16c36cd3ce51ea3521999b3a75dbfb513023a63e900d3fc"
+        "apps/frame-studio/.storybook/preview.tsx": "055ff16aab23a6c78d4dfccbf65b1fc315a74d420ee1522c45f8dd417d47038b"
       },
-      "head": "34e83aa99640f1de5b2b8cfba8d8065d7e201036",
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
       "outcome": "no-change",
-      "reason": "Frame Studio app fixes: the Changes drawer can discard what is not staged (git_discard), Update everything names its branch for what it updates and numbers it past names already taken, and its keep and undo buttons stick to the drawer's foot. tauri.conf.json is the Frame Studio 0.1.1 version bump. All are app tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/.storybook/preview.tsx at 34e83aa99640f1de5b2b8cfba8d8065d7e201036"
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
       ]
     },
     "source:apps/frame-studio/.storybook/storybook.lock": {
@@ -2324,15 +2324,15 @@
       ]
     },
     "source:packages/studio-ui/vite.config.ts": {
-      "fingerprint": "d2bc24b98fd1b40af4b05cabf9efb22b940ca6b7408fc7620a36606ab80c7345",
+      "fingerprint": "ca9ad4c3162626cd1edc2d12bef75db1bedc619daa0167390238d134aaa4ed60",
       "snapshot": {
-        "packages/studio-ui/vite.config.ts": "0c1ccd2ae2bb9f967568287654538e557bf62840e61cf5e9a435ebe4ef40691a"
+        "packages/studio-ui/vite.config.ts": "22635589dd21358bdfe4d25b16f288fea2914ca6ce4eeb1adba913f9993f9b75"
       },
-      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
       "outcome": "no-change",
-      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
       "evidence": [
-        "Changed: packages/studio-ui/vite.config.ts at b1bf0b29b959ce03e51111b752594979154378f1"
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
       ]
     },
     "source:packages/studio-ui/vitest.shims.d.ts": {
@@ -2348,15 +2348,15 @@
       ]
     },
     "source:pnpm-workspace.yaml": {
-      "fingerprint": "7d957106e4cd4ed11a32ce07009874d03f3cad90eeb45a74aa9f85ad9b9b86d1",
+      "fingerprint": "f1ca416a380f3334b6dd08734d9c44652413b92fef389882cb2979a86e50ddc0",
       "snapshot": {
-        "pnpm-workspace.yaml": "0029793f30b92fcc0e1ff3cfd9513c04348db17ee49cc77e1454e48ded15f656"
+        "pnpm-workspace.yaml": "d1305fec0b8bf203ef82bbaea493ad60249cdebd39a06550d85e7d34e0eb038a"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
       ]
     },
     "source:rustfmt.toml": {
@@ -2444,15 +2444,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/routes.ts": {
-      "fingerprint": "7b983e179031b54ddbbe036485b0b3e58abc7f64cc2daa79c4ca1c2b6efe482a",
+      "fingerprint": "b356b4966ebaaae44f7f8e236a0d1e244b94548febaab2b73b60bcda7e54e4ca",
       "snapshot": {
-        "apps/frame-studio/sidecar/routes.ts": "8ad9452369cd42d3e1af950582c99ee44cacc27427350a8c29abca5cad9875e0"
+        "apps/frame-studio/sidecar/routes.ts": "9f243ecb8d7671f846c64c9c5a76e715e8d95ea472a179071c29147d4c6f788b"
       },
-      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
       "outcome": "no-change",
-      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/routes.ts at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
       ]
     },
     "source:apps/frame-studio/sidecar/tsconfig.json": {
@@ -2984,15 +2984,15 @@
       ]
     },
     "source:apps/frame-studio/src/sidecarProtocol.ts": {
-      "fingerprint": "2b0eecd1511e98506cc5ceeb6b60808ace9e5b4b44200b5e55064a3328af049d",
+      "fingerprint": "0b845bce33a5dbbf9fa7c39c4c274cc5b4915ec77a5f67760ef2c1bfead789be",
       "snapshot": {
-        "apps/frame-studio/src/sidecarProtocol.ts": "4abb9d6a3aaee0a48f7bd83c07b9b1759c791639d0a4a6b27d9801643caa58f1"
+        "apps/frame-studio/src/sidecarProtocol.ts": "077d788ed6972ff4e9e7571d2da938acc5946df649bb2c50c0d1f8a52eb7dbbd"
       },
-      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
       "outcome": "no-change",
-      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/src/sidecarProtocol.ts at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
       ]
     },
     "source:apps/frame-studio/src/stores/recentRepos.test.ts": {
@@ -4316,39 +4316,39 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/art.ts": {
-      "fingerprint": "03e82969f01ed3e3eced9f10f6c58db092854edf6fa94a9b6872bfa617714633",
+      "fingerprint": "4523e83931e34ac1af443b0c41ed3ce6573c5043e1baf8550f8c197e9a976ab9",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/art.ts": "2c1555340cf916452abe3cf5e0a267e2fa4ec085336463b508d4ee93de7009b6"
+        "apps/frame-studio/sidecar/scaffold/art.ts": null
       },
-      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/art.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/layouts.test.ts": {
-      "fingerprint": "9c610d560f6665e64464a6202d626c44ff077cb3c185af10dce582f9e5915288",
+      "fingerprint": "c009f1debcc2a04d9d6235099d6a5431fd4ccf0874b267a854118a5566e36ba8",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/layouts.test.ts": "2b682ea826975df4fc390e844b967d6ca662f3e145f95d8f4e50b58f6d020b6a"
+        "apps/frame-studio/sidecar/scaffold/layouts.test.ts": null
       },
-      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/layouts.test.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/layouts.ts": {
-      "fingerprint": "e9a872e8bd1a95e20921f1a77c33a62eba8b46970d455bf46676526658031777",
+      "fingerprint": "eea046c58a83ca8e025e1826136a523a6ff4306b1799cedd12edee04d526a9de",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/layouts.ts": "05d7515822780fc1f3c7134e1c32c4bf4d88a6f3f14c95c2ab6ea2f0d4d37add"
+        "apps/frame-studio/sidecar/scaffold/layouts.ts": null
       },
-      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/layouts.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/migrations.ts": {
@@ -4364,75 +4364,75 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/newFrame.test.ts": {
-      "fingerprint": "477b3a336a465c725aae6089543faf34416e906811d3235d3883cf2462165cf6",
+      "fingerprint": "1e9dfa6f344efb98dd2f184b54c43f97f7f2d79bfbcbcf2b42d064b0603cc3e5",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/newFrame.test.ts": "9569cf7ca6f104f3918d01cba0dd2b79fdd83ffa4e24a186fa1ef4fc4cd8b22a"
+        "apps/frame-studio/sidecar/scaffold/newFrame.test.ts": "ac1d50c3d152b0762c5639dae28cf6cfa487d0d22c8b3ebd6e1c5eac285f749f"
       },
-      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/newFrame.test.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/newFrame.ts": {
-      "fingerprint": "e7ed23f04ee7b838c525d13a1f891354b9971c40b0fc26ceafd02b4f8c1eeb11",
+      "fingerprint": "43f9191f9acb21747890d58f56835458024aad0f7fd9a2879dfebfb8647ae2e2",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/newFrame.ts": "1e8bcae2160234f221095dff23e12f064c35d93ca2b3d35f929d7fa0488cc156"
+        "apps/frame-studio/sidecar/scaffold/newFrame.ts": "f7e388a89375a6dec7cae36bd6a7ceb3e532e12b23347b5a0549056eefb92873"
       },
-      "head": "d525883f257ad6c344999924b1b9c2e82a270492",
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold template and lint config moved from ESLint and Prettier to oxlint and oxfmt; frame-kit's shipped skill (psd-import) never mentions the linter, formatter or scaffold.",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
       "evidence": [
-        "grep -i for eslint and prettier in packages/frame-kit/skills finds nothing; scaffold tests pass (18)"
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/png.test.ts": {
-      "fingerprint": "e5648dde8441500405df8c799b7073e73af662c71a8372fd5acfd6039063d9b8",
+      "fingerprint": "565a9b1e5eeb8de4152b50557a2d6f9a9dc8da8e4383f15c549bdd13a5f599a8",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/png.test.ts": "5feac35737839e92e353c6d2a7edc2076cf626aeaec2fd1014b9e8d801ce2e9a"
+        "apps/frame-studio/sidecar/scaffold/png.test.ts": null
       },
-      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/png.test.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/png.ts": {
-      "fingerprint": "464be7a066d11baaa1f631465990fb5af5e0231880df5300117b6c55e69191ba",
+      "fingerprint": "2f3bdc69e81b1b25832a21260304a1200131ffe1cdcf1b7794497c1a9b3670ac",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/png.ts": "11d6a08f5a36002a5e3a2d86fe6ee37ecf31e545e908c2ee0b591eb543dbddf8"
+        "apps/frame-studio/sidecar/scaffold/png.ts": null
       },
-      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/png.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/repo.test.ts": {
-      "fingerprint": "f28af5aece1b888af99a34d699153e66d8ca1d6ae6430df9eaf115d0ccf92841",
+      "fingerprint": "f73fb87c40524211b5076cd50ed4377071bd68a37145b273743d9f01fe76d293",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/repo.test.ts": "c3cffe97036ec5612ebe32ad7d5f5f81cccefcefddb9416f2ca02ec9120f242c"
+        "apps/frame-studio/sidecar/scaffold/repo.test.ts": "bfa66674ecbaf7542ebb4c1a929e913dec711809d9402d8b3fbb342513411aac"
       },
-      "head": "d525883f257ad6c344999924b1b9c2e82a270492",
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold template and lint config moved from ESLint and Prettier to oxlint and oxfmt; frame-kit's shipped skill (psd-import) never mentions the linter, formatter or scaffold.",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
       "evidence": [
-        "grep -i for eslint and prettier in packages/frame-kit/skills finds nothing; scaffold tests pass (18)"
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/repo.ts": {
-      "fingerprint": "db13a52e6a3ddf5ffa03c0d4a086e512ba7039d939c0efb232a38ba576410ced",
+      "fingerprint": "683d3774498645ffcdcd2c274607f21317e48f815feb014b0cda12aa7e846a4e",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/repo.ts": "bd223a89ba77605ba25519bbe23e9a933d889b12f196c47be186e248a42ae35a"
+        "apps/frame-studio/sidecar/scaffold/repo.ts": "0f9b139833e034f6970466db7a44797221063edc6aa041fb96839d396055238f"
       },
-      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/repo.ts at 912ec4cf8af81371061e7d852da8f217164b52ef"
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/template.ts": {
@@ -4580,15 +4580,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/template/AGENTS.md.tmpl": {
-      "fingerprint": "5c2d0bc312497676299bda7bae0a72d2f2db2bc91fe1025ab741b772512e066f",
+      "fingerprint": "8e388c147db3aadc5cdec34868b092dd5fb5ad31987790c559f3e77264b33bed",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/template/AGENTS.md.tmpl": "5113f5268aa23e1d84ad9fc116ca1289af9ef78c86e33ee800bbf531719eca7b"
+        "apps/frame-studio/sidecar/scaffold/template/AGENTS.md.tmpl": "f0b5b74123db1b908b2e333b839f4d311cbe884d9c3cf2c3ab1b97ef29189a6b"
       },
-      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/template/AGENTS.md.tmpl at 912ec4cf8af81371061e7d852da8f217164b52ef"
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/template/CLAUDE.md.tmpl": {
@@ -4616,15 +4616,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/template/README.md.tmpl": {
-      "fingerprint": "23c52e9467bf6afa42724b3bd613819cd84e98d77a8c596e3a0659dd777f9583",
+      "fingerprint": "4b5f6c524e7dc4edfd17aab0f4e1ee0f27b3b73fe7d85a682f1931c9a41a1957",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/template/README.md.tmpl": "9b36e9d345e4a4313e307dbe0d5dc3c7b07cbed6bc003e6a76853b59d8bde57e"
+        "apps/frame-studio/sidecar/scaffold/template/README.md.tmpl": "0591b5d0f6bcd37c0574cdcb318f4df73b7932f58238be3034177d82fc8be58d"
       },
-      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/template/README.md.tmpl at 912ec4cf8af81371061e7d852da8f217164b52ef"
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/template/eslint.config.js.tmpl": {
@@ -4640,15 +4640,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/template/package.json.tmpl": {
-      "fingerprint": "336ef9b214ff9be9251b1e4a909d4576b12d00efd81642a9343dbb869d9c98d5",
+      "fingerprint": "6a41aa278a77313d85977895d6ecd2a1e523fdea79ef5bd5994825d8128efc98",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/template/package.json.tmpl": "a55e998e414769a5bc36a0f9176d8fb10bb8900c6412d952ff0363aedc17e861"
+        "apps/frame-studio/sidecar/scaffold/template/package.json.tmpl": "cab9b8cec4514b0b03cd38477b0fdf59c718bab0705a8a4463bfabcdc34f9a66"
       },
-      "head": "d525883f257ad6c344999924b1b9c2e82a270492",
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold template and lint config moved from ESLint and Prettier to oxlint and oxfmt; frame-kit's shipped skill (psd-import) never mentions the linter, formatter or scaffold.",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
       "evidence": [
-        "grep -i for eslint and prettier in packages/frame-kit/skills finds nothing; scaffold tests pass (18)"
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/template/pnpm-workspace.yaml.tmpl": {
@@ -4736,27 +4736,27 @@
       ]
     },
     "source:apps/frame-studio/src/components/NewFrameDialog.stories.tsx": {
-      "fingerprint": "6c1788ba975ba17367bbfe6215a4e26d8d94ee6dfff1796327758cfa8b99c028",
+      "fingerprint": "54a12d54c685d1e94f89ef9e3282c087dc977ca870a4d48fee7687fef3b30e43",
       "snapshot": {
-        "apps/frame-studio/src/components/NewFrameDialog.stories.tsx": "a514bd08fb8702cb2fbc0055abc0d8f23379b1f14422da0cef9ccb3ff23ab1d8"
+        "apps/frame-studio/src/components/NewFrameDialog.stories.tsx": "2d0ec0ee917df3ba741afbcd063ec8160b55daec8bbef9a422df99a74c3a4ec7"
       },
-      "head": "912ec4cf8af81371061e7d852da8f217164b52ef",
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold, new-frame form, and GitHub publish and clone are app code; no skill guidance describes them, and frame-template is gone from the docs",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/NewFrameDialog.stories.tsx at 912ec4cf8af81371061e7d852da8f217164b52ef"
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
       ]
     },
     "source:apps/frame-studio/src/components/NewFrameDialog.tsx": {
-      "fingerprint": "461af65adc3cfb92d0d33b9bd2a2ff3c4ce2c610b8b1610635aa37168d745ef0",
+      "fingerprint": "d9c0c39006d2da440bd2732d5f0791c7ad70d1921705f0fa90f05496c4a71dc8",
       "snapshot": {
-        "apps/frame-studio/src/components/NewFrameDialog.tsx": "e0a5c5654d7ed465a8ce20cbc07b585c2306951fa6d6a595b51d9b786386214f"
+        "apps/frame-studio/src/components/NewFrameDialog.tsx": "1d1aaf9ccd781684b3e8ff4e082f2c6dd4f89143754ff6244f01b62465c00562"
       },
-      "head": "3c37feee4d12b0faf9ed18fc938c78054fe13d35",
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
       "outcome": "no-change",
-      "reason": "Frame Studio's window layout and its link opening change nothing a frame author's skills tell them",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/NewFrameDialog.tsx at 3c37feee4d12b0faf9ed18fc938c78054fe13d35"
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
       ]
     },
     "source:apps/frame-studio/src/components/PublishButton.stories.tsx": {
@@ -6101,6 +6101,450 @@
       "reason": "Frame Studio's inspector draws each box field with the control its schema calls for (a select for an enum such as textAlign, a switch for a flag) and writes on Enter or blur. App-only UI. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names nothing in Frame Studio's window or its Git handling, so its guidance does not change.",
       "evidence": [
         "Inspector.stories.tsx covers each control; pnpm test:apps passes"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/art.test.ts": {
+      "fingerprint": "13d7d29c08e4e0f1662867fb311395c66ab04d16a51009cf51e4c8725c42fa06",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/art.test.ts": "b12e8507386efc41b945d2bfb58054f9d880e66eae0d0d81c9db94fd1f788119"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/art.ts": {
+      "fingerprint": "4d241bde50cd6eb6574f8e239135d1faa44b1d695a4575174085e77a60142699",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/art.ts": "6eadca4c14e43c6401f3b397c8cb8a751aee0e407c0f0ca30a7a788b60a45386"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/canvas.test.ts": {
+      "fingerprint": "8d2c9d77c8d03a22eca767f9ec8b252d87262a2f516ab65ecf4eeac1c2425161",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/canvas.test.ts": "8337db68f33444926911b9b07de53498a51878425cad8f37f63df52ebf8b7aec"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/canvas.ts": {
+      "fingerprint": "695b85e7e1172baf31cb88f5491f2892411e49916aa503fa34e552fe77e18f35",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/canvas.ts": "3e5526d43b6177d3c7146265f8e515063dc520a654360aabd46aac769da4e5a9"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/catalog.test.ts": {
+      "fingerprint": "dabe8e66756b59d28e758c25552e47d2bfc1d793fb641c52cbc65ac94ab758f4",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/catalog.test.ts": "43d8934b4db34d5076c77d1f8db0326d782372036ccf0abeff14bd1de241986a"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/catalog.ts": {
+      "fingerprint": "5317f9ead09947fb0849d15eac1b1678bb11ddb51bea14e011a3206c52d0494e",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/catalog.ts": "fffd8d1703cce09ed9b7c4e732358ee50bef4ab7d3bbb06aef3c526ac0d7e46a"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/coverage.ts": {
+      "fingerprint": "308d8e17c9937fb06bc6fd63617263c6841f3615649499fd4101f2f98aac0a20",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "825456306d61514e4e8ded6b71e08e5d014a6540372cba482fe363297aa99e74"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/encodePng.test.ts": {
+      "fingerprint": "89fd47c6e4c52be2f9b8344b7f8548c7901e3ad99659c9283b3492deb9f4aaf4",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/encodePng.test.ts": "eaf18baa53ce2ab8f61e708b9d1ff6dbc7e21f60d7337afa72700a5f8b4dc892"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/encodePng.ts": {
+      "fingerprint": "f25f063bd1824996273285fa52e9864d00f013f51f481642a36aeff2ddc78b54",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/encodePng.ts": "dbd6abc104aea80e2ecb3d336065a5f15353578dd60b47065d480a323d4d0360"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/example.test.ts": {
+      "fingerprint": "f0a6ad9fe3f8c8815ea9f29b8387e9e1311be096275a000d7b3bd26aab1cde24",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/example.test.ts": "254e6d9c87ba5159d52c89e561b54aea5e8ed312ec905d3f3e574fafedfdaa54"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/fonts.ts": {
+      "fingerprint": "ce3d3974871128e15bc5e898dbe0c070a9fb02a04cb913823434b68bd0d6e902",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/fonts.ts": "ed1de45b50daba6bac3bfaf1b39bfa76b0d6b4c891059f3ffad5e7ae36cf3af2"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/fonts/Montserrat-Medium.ttf": {
+      "fingerprint": "ad242b77c8b0af33c89dd24d4b6df6088bd1a9f39d0703832c23499c55da6f91",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/fonts/Montserrat-Medium.ttf": "421f26b23e2be6b98373d32acd3cb2897b154d4bf0a77d26534ce476e4cbed53"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/fonts/Montserrat-SemiBold.ttf": {
+      "fingerprint": "280a53ad57db697afb7d045852dc19ee2648cf0725396f4c991cc3d1b61355e7",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/fonts/Montserrat-SemiBold.ttf": "f227901ef48ac4d1fe4cc6ed0dbce99e6b38969babe5e05da2dfb33521b02944"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/opentype.d.ts": {
+      "fingerprint": "8c8858e5240806583d40fe8f3ba1608319270522af69cd62ba9e5d5926c7f6de",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/opentype.d.ts": "2985b14311f539015ed56b0c4b593072ff0fc6883e8f85d4823b845768ec8d93"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/prune.ts": {
+      "fingerprint": "7ab694b649132770d5e3edd29f8ba409b29d969cb08d401745111d29af6d46ee",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/prune.ts": "fccb1a30e3845476d914b67bd81bab3212fb2051540d5106ec7d03a4f885d7a3"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/raster.test.ts": {
+      "fingerprint": "a85744c978881b2ed77bf5935c505341d4f957cde4447c5abef6b37e6e417179",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/raster.test.ts": "1671c9798019c5d790d98c7711bce4e671da97e846291f47e8b982ae143e3a88"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/raster.ts": {
+      "fingerprint": "ed27163168d264c6d4aec92d6251e8a88e4e5c6285bacde1734eabf40a783adf",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/raster.ts": "1790a2e6c340c1fa11ea8800ab4b8b01b04a567212904d9398d7a06ca54b3fff"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/source.ts": {
+      "fingerprint": "090dc7abc4eb75b0f8414cdeac34692b39604c59de2ed7ba79d0b7c0993134d1",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/source.ts": "b7bee55a72eac7a447404946835d00cc07139f118769ffc8d312a1db5fe78fd5"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/source/boxes.ts.tmpl": {
+      "fingerprint": "15b07d2ba3b808ff065b5f5c323b1e27b5a04d82d36ceb4fbbda493b1b854852",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/source/boxes.ts.tmpl": "a90e2720b7967de4fe3bbccb8cb673d11e37f73b52e962466da402d7a6985f7d"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/source/dfc/config.ts.tmpl": {
+      "fingerprint": "73b941546d5be704976884e78b5ebac20dc3275e60571bbbf0bc042cd7794cf3",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/source/dfc/config.ts.tmpl": "791b1c70258fd47f2610546d78dc94ebe9d72fbbbab4e8970d52d85ff0aa26f9"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/source/fonts/OFL.txt.tmpl": {
+      "fingerprint": "491e78d51dc32fdf4ccc54dd63bdff542098e236d0f09b3e315fce563c1fc57a",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/source/fonts/OFL.txt.tmpl": "0548ef093968e0109181874cbc8fb31d8b1d5bd49849a2bf95b3c727119db1bb"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/source/fonts/index.ts.tmpl": {
+      "fingerprint": "2bd05333a2cc14aa31450244c876909ce4a960837f55a0825ea5dfd20d7d4001",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/source/fonts/index.ts.tmpl": "50ab6a02982e31b4e9a9eed164a7a9dbb86919c64ec7abc0cab83118ea9a0a05"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/source/frame.meta.json.tmpl": {
+      "fingerprint": "78d63b10e30e4677a04f2bcbb3a052e33bfe47860610c96f3bda8b3e3ef7b73c",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/source/frame.meta.json.tmpl": "e439d11bc96012afd3e128b96ba0eb042626d5911c2147d83296918766752430"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/source/index.ts.tmpl": {
+      "fingerprint": "906abe973f8a47d201bbb7682700203f005b027b31500e1c16250d6bdd06e17a",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/source/index.ts.tmpl": "1b9762b70d1ec865ae4d162b8e2c2f78426c4b8450896e51a61da7bd670e8554"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/source/planeswalker/config.ts.tmpl": {
+      "fingerprint": "973c7f15985b49ea723684bc2ed512f1cc7f6bfd546ac8ee179653a7a8ef87da",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/source/planeswalker/config.ts.tmpl": "d04fa3bedac946c5bb1cf41b0fbf2407c26b258e9c25ad20ce0e2b1b51c3796f"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/source/regular/config.ts.tmpl": {
+      "fingerprint": "72f51fc68cba3b223917c4edee1b0931a353ed7d306d1cd6395652b14bddf3d0",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/source/regular/config.ts.tmpl": "ec392197807f2eda5753aba05bc758a73a36d836e705e1910ad3f85cad29b459"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/source/saga/config.ts.tmpl": {
+      "fingerprint": "b88aee673ca3fb1037cce9dec450b50c16744112ee7a4d396c76a783bbe8a7b0",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/source/saga/config.ts.tmpl": "442e43d8eb5d118b9fcc6a8b9a03ca95c1d14e1d26bb5090d1c2834547eb0fff"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/source/sectioned/config.ts.tmpl": {
+      "fingerprint": "83be1997a4372324ae2c4f1103d4e802accd9a6ba881aba3b679266e315eb508",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/source/sectioned/config.ts.tmpl": "432cedd81c02406572d0fc9e6fb1920fe876c23076530d8126fe98e49ba13ddc"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/source/settings.ts.tmpl": {
+      "fingerprint": "07b1e6b4770178f26003f2fc8fd095f521b606117e5f63cfcf0ff587dbdd45d9",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/source/settings.ts.tmpl": "a37e8af15a59ba0fa8a0bf4507dc6e0b87f20d89c46b95d5cd9e53a8747f6304"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/source/showcase/config.ts.tmpl": {
+      "fingerprint": "b4ae17cd8e730b8cffa505822ea766519d3c87ee99e3dc86abcca6fb444d02b4",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/source/showcase/config.ts.tmpl": "c6fca2e7db6f65de7fd150d6a3c40a3bf456478832c8e43de308d8b2e1237a1a"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/source/station/config.ts.tmpl": {
+      "fingerprint": "e540e310e22b005f767eb42185e9f5b2343a85deb9bfa017efeb8cae8731ada7",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/source/station/config.ts.tmpl": "fbaa9d23e1348f367318918a9c0738adaa70da5150615e877963469204cb7d86"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/source/storybook/config.ts.tmpl": {
+      "fingerprint": "e7ca730c9ff9ed9834ba2cd9b7ab05d57c43deceb7ee0a84408701caba583bb3",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/source/storybook/config.ts.tmpl": "02d46eeb734a5ed71b72b2069bff2f03c44e597bc0592d2c1154e97dc8dba9e2"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/source/textless/config.ts.tmpl": {
+      "fingerprint": "816094f37c6f5dc05ee4310ab41adba5d0bd572738ad1499a53e789b5906b8b0",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/source/textless/config.ts.tmpl": "b444465dac3feb04255aa72cae9fddd7da5d7aa11d5bbaf616119de256691bf8"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/source/turned/config.ts.tmpl": {
+      "fingerprint": "b2197cf61be7ec76afdecf0e0f554ef77a2e7e5d1d7ff47b082e51662854defe",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/source/turned/config.ts.tmpl": "744596a0ee9ab94b1b0bbf6891b746c5f0e630722b5c73a31da093c4c4293eaf"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/standIn.ts": {
+      "fingerprint": "6cf8727f2a15dbee9340f3c58e0f24651b38d5245e57c9273ebaf0fb1b786ae5",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/standIn.ts": "d41856753d119f92eafeff305ce81e181a1413098616ad121cbcd160aa974e67"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/symbolFont.ts": {
+      "fingerprint": "1898994741efcdae823b5ff556d338ee33ec75df66e35f96405dcba0d2a048ef",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/symbolFont.ts": "7a98797a46ea6e89425c346a98b0f42f3291b21a2a0fe22a836fb3372585d8c9"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+      ]
+    },
+    "source:apps/frame-studio/sidecar/scaffold/example/writeExample.ts": {
+      "fingerprint": "c1a956780c9e170df8f6e1fd0b4fa75458833a32c26d35dcb7b0d05d26283553",
+      "snapshot": {
+        "apps/frame-studio/sidecar/scaffold/example/writeExample.ts": "a3bc94d0bda55af666e3b16d28771d5a867b8b09e6ece746a385591bc92e6c3a"
+      },
+      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "outcome": "no-change",
+      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "evidence": [
+        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
       ]
     }
   }
