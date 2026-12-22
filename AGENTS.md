@@ -130,10 +130,17 @@ Rules for the app:
   the id says it can't sign in.
 - **Frame Studio makes frames repositories; frame-template is retired.** The template it writes is
   `apps/frame-studio/sidecar/scaffold/template` (`.tmpl` files, so no tool here reads them as this
-  repo's own), with an example frame whose art `sidecar/scaffold/art.ts` draws: no binary is
-  checked in. The new-frame form (`sidecar/scaffold/newFrame.ts`) writes a frame per layout in
-  `sidecar/scaffold/layouts.ts`, offering only those the repository's frame-kit knows. **A change
-  to the template that an existing repository needs is a migration**: raise `SCAFFOLD_VERSION`
+  repo's own), with an example frame that uses every layout and option frame-kit offers
+  (`sidecar/scaffold/example`): its source is `example/source`, and its art is drawn when it's
+  written, by `example/art.ts` on a canvas of the sidecar's own (`canvas.ts`, `raster.ts`,
+  `encodePng.ts`), so no art is checked in; Montserrat, which it ships and labels with, is the one
+  binary. `example/example.test.ts` fails on an option frame-kit adds that the example leaves out:
+  show it working there, or exempt it in `coverage.ts` with the reason. The new-frame form
+  (`sidecar/scaffold/newFrame.ts`) writes the example cut to the layouts and variants picked
+  (`example/prune.ts`, which drops what no longer reaches the frame, art included); a layout the
+  example gains needs a line in `example/catalog.ts`. A repository on an older frame-kit than the
+  template's is asked to update it first.
+  **A change to the template that an existing repository needs is a migration**: raise `SCAFFOLD_VERSION`
   and add a step to `MIGRATIONS` (`sidecar/scaffold/migrations.ts`); a repository records its
   version in `package.json`'s `frameStudio.scaffold`, and the window offers what it is missing.
   A step rewrites `package.json`, and may write files of its own (`files`) and install the

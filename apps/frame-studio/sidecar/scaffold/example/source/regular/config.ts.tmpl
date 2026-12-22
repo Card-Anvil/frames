@@ -1,0 +1,103 @@
+import {
+  type CardBoxes,
+  type CrownAssets,
+  type LayoutConfig,
+} from "@cardanvil/frame-kit";
+
+import * as base from "../base";
+import { boxes } from "../boxes";
+import * as crownBase from "../crown/base";
+import * as crownNickname from "../crown/nickname";
+import * as crownNicknameUb from "../crown/nicknameUb";
+import * as crownNyxInsert from "../crown/nyxInsert";
+import * as crownNyxInsertUb from "../crown/nyxInsertUb";
+import * as crownUb from "../crown/ub";
+import black from "../misc/black.png";
+import fullBorder from "../misc/fullBorder.png";
+import * as nickname from "../nickname";
+import * as pt from "../pt";
+import * as land from "./land";
+import * as masks from "./masks";
+import * as nyx from "./nyx";
+import * as tokenTitle from "./tokenTitle";
+
+/**
+ * Every legendary crown. Card Anvil picks `ub` and `nicknameUb` under the
+ * "Use Universes Beyond Crowns" setting, the `nickname` pair on a card with
+ * a nickname (which draws its own banner, so the separate one is skipped),
+ * and a nyx insert inside the crown of a legendary enchantment.
+ */
+export const crown = {
+  base: crownBase,
+  ub: crownUb,
+  nickname: crownNickname,
+  nicknameUb: crownNicknameUb,
+  nyxInsert: crownNyxInsert,
+  nyxInsertUb: crownNyxInsertUb,
+} satisfies CrownAssets;
+
+/** Where the crowns and the nickname banner go, shared by every layout with a title bar. */
+export const crownConfig = {
+  x: 217,
+  y: 221,
+  nicknameCrownX: 229,
+  nicknameCrownY: 219,
+  // Centered on the body, in the crown's band. Left out, the insert is
+  // centered on the crown and drawn 2px below its top.
+  nyxInsertX: 612,
+  nyxInsertY: 304,
+  nyxInsertNicknameY: 304,
+} as const;
+
+export const nicknameConfig = { x: 402, y: 586 } as const;
+
+/** The regular frame's art, which most layouts start from. */
+export const regularFrameAssets = {
+  /** The color frames, plus `c2`, the hybrid title and type wash. */
+  base,
+  /** Lands, by color identity; `l` is the colorless land. */
+  land,
+  /** Enchantments, while "Use Nyx Border" is on. */
+  nyx,
+  pt,
+  crown,
+  nickname,
+  /** Drawn behind a crown, where the frame's top is cut away. */
+  black,
+  /** Drawn under the frame while "Color Entire Border" is on. */
+  fullBorder,
+  // The older rules/flavor divider, a little smaller and with more room
+  // either side. The `dividerBarStyle` setting can still pick another.
+  dividerBar: "old",
+  dividerBarScale: 0.9,
+  dividerBarGapBefore: 1.2,
+  dividerBarGapAfter: 1.2,
+} satisfies LayoutConfig["frameAssets"];
+
+/** Ordinary creatures, spells, artifacts and lands — most cards. */
+export const regularLayout = {
+  boxes,
+  frameAssets: regularFrameAssets,
+  masks,
+  crownConfig,
+  nicknameConfig,
+  // A two-color hybrid card washes both bars colorless (`base.c2` through
+  // the `titleAndType` mask). "title" would wash the title bar alone.
+  hybridTitleMask: "titleAndType",
+} satisfies LayoutConfig;
+
+/** A token has no mana cost, so its name is centered on a name plate. */
+const tokenBoxes = {
+  ...boxes,
+  title: { ...boxes.title, textAlign: "center", verticalAlign: "center" },
+} satisfies CardBoxes;
+
+export const tokenLayout = {
+  ...regularLayout,
+  boxes: tokenBoxes,
+  frameAssets: {
+    ...regularFrameAssets,
+    /** Drawn over the frame in place of the plain title bar. */
+    tokenTitle,
+  },
+} satisfies LayoutConfig;

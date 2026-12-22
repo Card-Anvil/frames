@@ -1,0 +1,227 @@
+import {
+  type CardBoxes,
+  type LayoutConfig,
+  type SagaRenderConfig,
+  omit,
+} from "@cardanvil/frame-kit";
+
+import { boxes } from "../boxes";
+import * as backIcons from "../dfc/back";
+import { transformLayout } from "../dfc/config";
+import * as frontIcons from "../dfc/front";
+import black from "../misc/black.png";
+import * as nickname from "../nickname";
+import * as pt from "../pt";
+import { crown, crownConfig, nicknameConfig } from "../regular/config";
+import badge from "./badge.png";
+import * as banner from "./banner";
+import * as bannerMasks from "./bannerMasks";
+import * as bannerTransform from "./bannerTransform";
+import * as bannerTransformMasks from "./bannerTransformMasks";
+import * as base from "./base";
+import * as creature from "./creature";
+import * as creatureBanner from "./creatureBanner";
+import * as creatureBannerMasks from "./creatureBannerMasks";
+import * as creatureBannerTransform from "./creatureBannerTransform";
+import * as creatureBannerTransformMasks from "./creatureBannerTransformMasks";
+import * as creatureMasks from "./creatureMasks";
+import divider from "./divider.png";
+import * as masks from "./masks";
+import * as nyx from "./nyx";
+
+// A Saga's chapters run down a column on the left, each with its numeral in a
+// badge on a banner down the column's left edge (x 237 to 481), and the art
+// fills the right. The column runs from y 610 to 3640 and the type bar sits
+// under both, from y 3680 to 3925. The chapters start right of the banner.
+
+const sagaBoxes = {
+  art: { x: 1620, y: 610, width: 1268, height: 3030 },
+  mana: boxes.mana,
+  title: boxes.title,
+  type: { x: 390, y: 3730, width: 2500, height: 144, fontSize: 106 },
+  setSymbol: { x: 2590, y: 3715, width: 300, height: 175 },
+  abilities: { x: 520, y: 660, width: 1060, height: 2945, fontSize: 85 },
+  nicknameTitle: boxes.nicknameTitle,
+} satisfies CardBoxes;
+
+/**
+ * A Saga creature keeps a keyword line and its power and toughness in a box
+ * under the chapters, so the column stops at y 3240 and the type bar moves up
+ * above that box.
+ */
+const sagaCreatureBoxes = {
+  ...sagaBoxes,
+  art: { ...sagaBoxes.art, height: 2630 },
+  abilities: { ...sagaBoxes.abilities, height: 2545 },
+  type: { ...sagaBoxes.type, y: 3313 },
+  setSymbol: { ...sagaBoxes.setSymbol, y: 3298 },
+  keyword: {
+    x: 390,
+    y: 3560,
+    width: 2000,
+    height: 360,
+    fontSize: 100,
+    textAlign: "center",
+    verticalAlign: "top",
+  },
+  pt: boxes.pt,
+  ptImage: boxes.ptImage,
+} satisfies CardBoxes;
+
+const sagaConfig = {
+  abilitySpacing: 0.01,
+  dividerHeight: 0.015,
+  textPaddingX: 0,
+  badgeWidth: 180,
+  // Centres each badge on the banner, 161px left of the chapters.
+  badgeOffsetX: -161,
+  // Keep the reminder ("As this Saga enters...") at the top of the column.
+  skipReminder: false,
+} satisfies SagaRenderConfig;
+
+const sagaAssets = {
+  base,
+  /** Enchantments are all Sagas, so these show whenever "Use Nyx Border" is on. */
+  nyx,
+  crown,
+  nickname,
+  black,
+  saga: {
+    badge,
+    divider,
+    banner,
+    /** A read-ahead Saga's banner. */
+    bannerTransform,
+    /** Where a two-color banner splits, and the stripe down its middle. */
+    bannerMasks,
+    bannerTransformMasks,
+    // Every banner and its masks is cut to one rectangle of the sheet, so
+    // they are drawn from its corner rather than from the sheet's.
+    bannerOrigin: { x: 237, y: 811 },
+  },
+} satisfies LayoutConfig["frameAssets"];
+
+export const sagaLayout = {
+  boxes: sagaBoxes,
+  frameAssets: sagaAssets,
+  masks,
+  sagaConfig,
+  crownConfig,
+  nicknameConfig,
+} satisfies LayoutConfig;
+
+export const sagaCreatureLayout = {
+  ...sagaLayout,
+  boxes: sagaCreatureBoxes,
+  frameAssets: {
+    // The nyx frames are the Saga's shape, not this one, and a Saga creature
+    // is always an enchantment, so it would always draw them: leave them out.
+    ...omit(sagaAssets, ["nyx"]),
+    base: creature,
+    pt,
+    // Banners as much shorter as the column is.
+    saga: {
+      ...sagaAssets.saga,
+      banner: creatureBanner,
+      bannerTransform: creatureBannerTransform,
+      bannerMasks: creatureBannerMasks,
+      bannerTransformMasks: creatureBannerTransformMasks,
+    },
+  },
+  /** These carry a `keyword` mask for the box under the chapters. */
+  masks: creatureMasks,
+} satisfies LayoutConfig;
+
+// ---------------------------------------------------------------------------
+// Transforming Sagas
+
+// A Saga on one face and an ordinary card on the other, and which face is the
+// Saga varies by card. `boxes`, `frameAssets` and `masks` (and their `back*`
+// pair) describe the ordinary face, as the transform layout does; the
+// `sagaFront*` and `sagaBack*` sets describe the Saga, on whichever side it
+// is printed.
+
+/** The Saga as a front face: the title clear of its mark, and the back's P/T. */
+const sagaFrontBoxes = {
+  ...sagaBoxes,
+  title: { ...boxes.title, x: 540, width: 2390 },
+  flipsidePt: {
+    x: 390,
+    y: 3520,
+    width: 370,
+    height: 100,
+    fontSize: 90,
+    textAlign: "left",
+    opacity: 0.7,
+  },
+} satisfies CardBoxes;
+
+const sagaCreatureFrontBoxes = {
+  ...sagaCreatureBoxes,
+  title: sagaFrontBoxes.title,
+  flipsidePt: { ...sagaFrontBoxes.flipsidePt, y: 3130 },
+} satisfies CardBoxes;
+
+/**
+ * Drawn in place of the front's boxes when its back has power and toughness
+ * to show: the chapters stop short of the `flipsidePt` box.
+ */
+const sagaFrontWithFlipsidePt = {
+  ...sagaFrontBoxes,
+  abilities: { ...sagaBoxes.abilities, height: 2805 },
+} satisfies CardBoxes;
+
+const sagaCreatureFrontWithFlipsidePt = {
+  ...sagaCreatureFrontBoxes,
+  abilities: { ...sagaCreatureBoxes.abilities, height: 2405 },
+} satisfies CardBoxes;
+
+const sagaBackBoxes = {
+  ...sagaBoxes,
+  title: sagaFrontBoxes.title,
+} satisfies CardBoxes;
+
+const sagaCreatureBackBoxes = {
+  ...sagaCreatureBoxes,
+  title: sagaFrontBoxes.title,
+} satisfies CardBoxes;
+
+const ordinaryFace = {
+  boxes: transformLayout.boxes,
+  frameAssets: transformLayout.frameAssets,
+  masks: transformLayout.masks,
+  backBoxes: transformLayout.backBoxes,
+  backFrameAssets: transformLayout.backFrameAssets,
+  backMasks: transformLayout.backMasks,
+} satisfies Partial<LayoutConfig>;
+
+export const sagaTransformLayout = {
+  ...sagaLayout,
+  ...ordinaryFace,
+  flipsidePtBoxes: sagaFrontWithFlipsidePt,
+  sagaFrontBoxes,
+  sagaFrontFrameAssets: { ...sagaAssets, dfcIconSet: frontIcons },
+  sagaFrontMasks: masks,
+  sagaBackBoxes,
+  // A Saga on the back is not an enchantment you cast, so it draws no nyx.
+  sagaBackFrameAssets: { ...omit(sagaAssets, ["nyx"]), dfcIconSet: backIcons },
+  sagaBackMasks: masks,
+} satisfies LayoutConfig;
+
+export const sagaTransformCreatureLayout = {
+  ...sagaCreatureLayout,
+  ...ordinaryFace,
+  flipsidePtBoxes: sagaCreatureFrontWithFlipsidePt,
+  sagaFrontBoxes: sagaCreatureFrontBoxes,
+  sagaFrontFrameAssets: {
+    ...sagaCreatureLayout.frameAssets,
+    dfcIconSet: frontIcons,
+  },
+  sagaFrontMasks: creatureMasks,
+  sagaBackBoxes: sagaCreatureBackBoxes,
+  sagaBackFrameAssets: {
+    ...sagaCreatureLayout.frameAssets,
+    dfcIconSet: backIcons,
+  },
+  sagaBackMasks: creatureMasks,
+} satisfies LayoutConfig;

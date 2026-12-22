@@ -1,0 +1,119 @@
+import {
+  type CardBoxes,
+  type FrameAssets,
+  type LayoutConfig,
+  type LayoutMasks,
+  omit,
+} from "@cardanvil/frame-kit";
+
+import * as regularMasks from "../regular/masks";
+import * as base from "./base";
+import * as creature from "./creature";
+import * as creatureMasks from "./creatureMasks";
+import * as textlessMasks from "./masks";
+
+// The textless variant, chosen by the "Frame variant" setting: no text box,
+// the art running down to a type bar near the bottom of the card. A creature
+// draws from the `creature` frames instead, whose P/T plate is part of the
+// frame art, and with `creatureBoxes`, which move the type line up above it.
+//
+// `withTextless` builds any layout's textless config from its normal one, so
+// the variant keeps everything else the layout has: crowns, DFC marks, back
+// faces and Saga faces.
+
+/** The type bar runs from y 3660 to 3905. */
+const textlessBoxes = {
+  art: { x: 376, y: 610, width: 2512, height: 3030 },
+  type: { x: 390, y: 3710, width: 2500, height: 144, fontSize: 106 },
+  setSymbol: { x: 2590, y: 3695, width: 300, height: 175 },
+} satisfies Partial<CardBoxes>;
+
+/** On the creature frame the type bar runs from y 3600 to 3815, over the plate. */
+const creatureBoxOverrides = {
+  type: { x: 390, y: 3636, width: 2500, height: 144, fontSize: 100 },
+  setSymbol: { x: 2590, y: 3620, width: 300, height: 175 },
+  pt: { x: 2446, y: 3843, width: 530, height: 260, fontSize: 116 },
+} satisfies Partial<CardBoxes>;
+
+/** A textless frame has nowhere for rules, or for anything set among them. */
+function stripText(boxes: CardBoxes): CardBoxes {
+  return omit({ ...boxes, ...textlessBoxes }, [
+    "rules",
+    "abilities",
+    "keyword",
+    "flipsidePt",
+    "flipsideType",
+    "flipsideManaCost",
+    "flipsideRules",
+  ]);
+}
+
+/** The creature frame's plate is baked in, so there is no `ptImage` to draw. */
+function creatureBoxesOf(boxes: CardBoxes): CardBoxes {
+  return omit({ ...boxes, ...creatureBoxOverrides }, ["ptImage"]);
+}
+
+/** Lands fall back to `base.l`; Card Anvil draws no nyx on a textless frame. */
+function textlessAssets(assets: FrameAssets): FrameAssets {
+  return { ...omit(assets, ["land", "nyx"]), base, creature };
+}
+
+const shared = omit(regularMasks, [
+  "pinlines",
+  "rules",
+  "titleAndType",
+  "title",
+  "type",
+]);
+const masks: LayoutMasks = { ...shared, ...textlessMasks };
+const creatureFrameMasks: LayoutMasks = { ...shared, ...creatureMasks };
+
+export function withTextless(config: LayoutConfig): LayoutConfig {
+  const boxes = stripText(config.boxes);
+  const result: LayoutConfig = {
+    // A textless frame never composites two frames into one face, and has no
+    // abilities box for `flipsidePtBoxes` to shorten.
+    ...omit(config, [
+      "flipsidePtBoxes",
+      "compositeFrameAssets",
+      "compositeMasks",
+    ]),
+    boxes,
+    creatureBoxes: creatureBoxesOf(boxes),
+    frameAssets: textlessAssets(config.frameAssets),
+    masks,
+    // The creature frame's outline differs, so its masks do too.
+    creatureMasks: creatureFrameMasks,
+  };
+  if (config.backBoxes) {
+    result.backBoxes = stripText(config.backBoxes);
+    result.backCreatureBoxes = creatureBoxesOf(result.backBoxes);
+  }
+  if (config.backFrameAssets) {
+    result.backFrameAssets = textlessAssets(config.backFrameAssets);
+  }
+  if (config.backMasks) {
+    result.backMasks = masks;
+    result.backCreatureMasks = creatureFrameMasks;
+  }
+  // A transforming Saga's Saga face, wherever it is printed.
+  if (config.sagaFrontBoxes) {
+    result.sagaFrontBoxes = stripText(config.sagaFrontBoxes);
+    result.sagaFrontCreatureBoxes = creatureBoxesOf(result.sagaFrontBoxes);
+    result.sagaFrontMasks = masks;
+    result.sagaFrontCreatureMasks = creatureFrameMasks;
+  }
+  if (config.sagaFrontFrameAssets) {
+    result.sagaFrontFrameAssets = textlessAssets(config.sagaFrontFrameAssets);
+  }
+  if (config.sagaBackBoxes) {
+    result.sagaBackBoxes = stripText(config.sagaBackBoxes);
+    result.sagaBackCreatureBoxes = creatureBoxesOf(result.sagaBackBoxes);
+    result.sagaBackMasks = masks;
+    result.sagaBackCreatureMasks = creatureFrameMasks;
+  }
+  if (config.sagaBackFrameAssets) {
+    result.sagaBackFrameAssets = textlessAssets(config.sagaBackFrameAssets);
+  }
+  return result;
+}

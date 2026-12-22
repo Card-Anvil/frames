@@ -1,0 +1,501 @@
+import {
+  type CardBoxes,
+  type CollectorInfoBox,
+  type LayoutConfig,
+  type ManaSymbolLayer,
+  type SecondFaceBoxes,
+  type TextBox,
+  omit,
+  opacityStopsFrom,
+} from "@cardanvil/frame-kit";
+
+import { boxes } from "../boxes";
+import * as nickname from "../nickname";
+import { planeswalkerConfig, planeswalkerLayout } from "../planeswalker/config";
+import { regularFrameAssets, tokenLayout } from "../regular/config";
+import * as regularMasks from "../regular/masks";
+import { stationLayout } from "../station/config";
+import { flipLayout, flipSecondFace } from "../turned/config";
+import band from "./band.png";
+import * as bandMasks from "./bandMasks";
+import dashBar from "./dashBar.png";
+import dashDot from "./dashDot.png";
+import extended from "./extended.png";
+import extendedOverlay from "./extendedOverlay.png";
+import gem from "./gem.png";
+import power from "./power.png";
+import rulesShape from "./rulesShape.png";
+import toughness from "./toughness.png";
+
+// The showcase variant, chosen by the "Frame variant" setting. It uses the
+// options that change how a card reads, which the normal frame leaves out:
+// text floating over full-bleed art in the frame's own fonts, power and
+// toughness printed apart beside symbols in the card's colors, a symbol font
+// of the frame's own, washes of color that move with the text, and extended
+// art.
+
+/**
+ * The floating frame is one image for every color, a black band along the
+ * sheet's bottom for the collector line: an asset set may point every key at
+ * the same file.
+ */
+const bandAssets = {
+  w: band,
+  u: band,
+  b: band,
+  r: band,
+  g: band,
+  m: band,
+  a: band,
+  c: band,
+  l: band,
+  v: band,
+} satisfies NonNullable<LayoutConfig["frameAssets"]>["base"];
+
+/** The colors a card's own colors are painted in, wherever a color follows the card. */
+const palette = {
+  w: "#f0e6c8",
+  u: "#3a7fd0",
+  b: "#5b524e",
+  r: "#d94e34",
+  g: "#3a9a5a",
+  m: "#d8b03c",
+  a: "#a8b4be",
+  c: "#cfcac2",
+  l: "#a8876a",
+  v: "#7b5a3c",
+} as const;
+
+/** White text with a hard black shadow, readable over any art. */
+const floating = {
+  color: "white",
+  textShadow: true,
+  shadowColor: "#000000",
+  shadowOffsetX: 4,
+  shadowOffsetY: 4,
+} as const satisfies Partial<TextBox>;
+
+/** The type line and the set symbol slide down together when the rules are short. */
+const TYPE_Y = 2560;
+
+const floatingBoxes = {
+  art: { x: 0, y: 0, width: 3264, height: 4000 },
+  mana: {
+    x: 370,
+    y: 380,
+    width: 2536,
+    height: 177,
+    fontSize: 55,
+    // On a mana cost box these place the symbols' shadow, in px at the
+    // symbol size the box's height gives.
+    shadowOffsetX: 3,
+    shadowOffsetY: 5,
+    shadowColor: "#000000",
+  },
+  title: {
+    x: 390,
+    y: 385,
+    width: 2440,
+    height: 172,
+    fontSize: 120,
+    fontFamily: "Example Sans",
+    ...floating,
+    // "block" joins the shadow to the text along both edges.
+    shadowStyle: "block",
+    // The shadow takes the card's pinline colors. A condition on `pinlines`
+    // is written three ways: the whole value, any of several values, or by
+    // position.
+    overrides: [
+      { when: { pinlines: "br" }, style: { shadowColor: "#4a0d0d" } },
+      { when: { pinlines: ["wu", "ub"] }, style: { shadowColor: "#0d2650" } },
+      {
+        when: { pinlines: { 0: "g", 1: ["w", "u"] } },
+        style: { shadowColor: "#0d4020" },
+      },
+      ...boxes.title.overrides,
+    ],
+  },
+  nicknameTitle: { ...boxes.nicknameTitle, fontFamily: "Example Sans" },
+  type: {
+    x: 390,
+    y: TYPE_Y,
+    width: 2440,
+    height: 144,
+    fontSize: 100,
+    fontFamily: "Example Sans",
+    color: "white",
+    shadow: true,
+    shadowOffsetX: 3,
+    shadowOffsetY: 3,
+    shadowBlur: 6,
+  },
+  setSymbol: {
+    x: 2590,
+    y: TYPE_Y - 15,
+    width: 300,
+    height: 175,
+    outlineColor: "#000000",
+    outlineWidth: 16,
+  },
+  rules: {
+    x: 390,
+    y: 2780,
+    width: 2471,
+    height: 1150,
+    fontSize: 105,
+    fontFamily: "Example Sans",
+    flavorFontFamily: "Example Sans",
+    ...floating,
+    shadowOffsetX: 3,
+    shadowOffsetY: 3,
+    letterSpacing: 1.5,
+    textAlign: "left",
+    verticalAlign: "center",
+    // Lines are fitted to this shape: the text box, less a corner kept clear
+    // for the P/T symbols.
+    mask: rulesShape,
+  },
+  // Each number's font, size and height; the row below works out where.
+  power: {
+    x: 2500,
+    y: 3835,
+    width: 160,
+    height: 150,
+    fontSize: 120,
+    color: "white",
+    outlineColor: "black",
+    outlineWidth: 30,
+  },
+  toughness: {
+    x: 2720,
+    y: 3835,
+    width: 160,
+    height: 150,
+    fontSize: 120,
+    color: "white",
+    outlineColor: "black",
+    outlineWidth: 30,
+  },
+} satisfies CardBoxes;
+
+/** A collector line of the frame's own, in its own font. */
+const collectorInfo = {
+  x: 333,
+  y: 4030,
+  width: 2600,
+  height: 200,
+  fontSize: 50,
+  color: "white",
+  opacity: 0.9,
+  overrides: [],
+  lines: [
+    {
+      elements: [
+        { type: "rarity", letterSpacing: 4 },
+        { type: "cardNumber", spacingAfter: 24 },
+        { type: "setCode" },
+        {
+          type: "separator",
+          useManaFont: true,
+          fontSizeMultiplierDot: 0.8,
+          fontSizeMultiplierStar: 1.1,
+          yOffsetDot: -2,
+          yOffsetStar: 2,
+        },
+        { type: "language" },
+      ],
+      spacing: 14,
+      fontFamily: "Example Sans",
+    },
+    {
+      elements: [
+        {
+          type: "artistSymbol",
+          useManaFont: true,
+          manaSymbol: "a",
+          fontSizeMultiplier: 1.1,
+          yOffset: -2,
+        },
+        { type: "artist", prefix: "Illus. " },
+        { type: "creatorName", minXFromElement: "artistSymbol" },
+      ],
+      align: "left",
+      fontSizeMultiplier: 0.95,
+    },
+  ],
+} as const satisfies CollectorInfoBox;
+
+/** Each symbol as layers of the Example Symbols font: a shadow, a disc, its glyph. */
+const layered = (disc: string, glyph: string, ink: string) =>
+  [
+    { text: "p", color: "#1a1714" },
+    { text: "o", color: disc },
+    { text: glyph, color: ink },
+  ] as const satisfies readonly ManaSymbolLayer[];
+
+const manaSymbols = {
+  /** Symbols the font does not list are drawn as rings, in these colors. */
+  style: "hollow",
+  colors: {
+    W: "#f0e6c8",
+    U: "#3a7fd0",
+    B: "#5b524e",
+    R: "#d94e34",
+    G: "#3a9a5a",
+    C: "#cfcac2",
+  },
+  glyphColors: {
+    W: "#3b3024",
+    U: "#ffffff",
+    B: "#ffffff",
+    R: "#ffffff",
+    G: "#ffffff",
+    C: "#2b2926",
+  },
+  font: {
+    family: "Example Symbols",
+    symbols: {
+      "{W}": layered("#f0e6c8", "W", "#3b3024"),
+      "{U}": layered("#3a7fd0", "U", "#ffffff"),
+      "{B}": layered("#5b524e", "B", "#ffffff"),
+      "{R}": layered("#d94e34", "R", "#ffffff"),
+      "{G}": layered("#3a9a5a", "G", "#ffffff"),
+      "{C}": layered("#cfcac2", "C", "#2b2926"),
+      "{X}": layered("#cfcac2", "X", "#2b2926"),
+      "{0}": layered("#cfcac2", "0", "#2b2926"),
+      "{1}": layered("#cfcac2", "1", "#2b2926"),
+      "{2}": layered("#cfcac2", "2", "#2b2926"),
+      "{3}": layered("#cfcac2", "3", "#2b2926"),
+      "{4}": layered("#cfcac2", "4", "#2b2926"),
+      "{5}": layered("#cfcac2", "5", "#2b2926"),
+      "{6}": layered("#cfcac2", "6", "#2b2926"),
+      "{7}": layered("#cfcac2", "7", "#2b2926"),
+      "{8}": layered("#cfcac2", "8", "#2b2926"),
+      "{9}": layered("#cfcac2", "9", "#2b2926"),
+    },
+  },
+} as const satisfies LayoutConfig["manaSymbols"];
+
+/** A wash of the card's colors across the rules, as strong as `washStrength` says. */
+const colorWash = (value: string, opacity: number) =>
+  ({
+    x: 0,
+    y: 2700,
+    width: 3264,
+    height: 1300,
+    direction: "horizontal",
+    color: { palette, maxParts: 3, blend: 240 },
+    opacity: [
+      { at: 0, opacity },
+      { at: 1, opacity },
+    ],
+    when: { settings: { washStrength: value } },
+    slides: true,
+  }) as const;
+
+export const floatingLayout = {
+  boxes: { ...floatingBoxes, collectorInfo },
+  frameAssets: { base: bandAssets, nickname },
+  masks: bandMasks,
+  manaSymbols,
+  // A short card's type line slides down in whole 40px steps, showing more
+  // art; the rules box's top goes with it and its text, centered, by half.
+  rulesSlide: {
+    padding: 40,
+    step: 40,
+    maxSteps: 10,
+    boxes: ["type", "setSymbol"],
+  },
+  gradients: [
+    // A dark band behind the title, measured from the title box's top.
+    {
+      x: 0,
+      y: -90,
+      width: 3264,
+      height: 360,
+      color: "#000000",
+      opacity: opacityStopsFrom((t) => 0.6 * Math.sin(Math.PI * t), 12),
+      anchor: "title",
+    },
+    // Dark under the rules, fading in from above the type line.
+    {
+      x: 0,
+      y: TYPE_Y - 120,
+      width: 3264,
+      height: 4000 - (TYPE_Y - 120),
+      color: "#000000",
+      opacity: [
+        { at: 0, opacity: 0 },
+        { at: 0.2, opacity: 0.55 },
+        { at: 1, opacity: 0.75 },
+      ],
+      slides: true,
+    },
+    colorWash("1", 0.25),
+    colorWash("2", 0.5),
+  ],
+  // Power and toughness as a row from the right: the toughness ends at x
+  // 2880, its symbol 16px left of it, the power 40px left of that.
+  powerToughnessRow: { right: 2880, gap: 16, spacing: 40 },
+  tintedImages: [
+    {
+      src: power,
+      x: 0,
+      y: 3850,
+      width: 120,
+      height: 120,
+      color: { palette, maxParts: 2, part: 0 },
+      ptSlot: "power",
+      showWith: "powerToughness",
+    },
+    {
+      src: toughness,
+      x: 0,
+      y: 3850,
+      width: 120,
+      height: 120,
+      color: { palette, maxParts: 2, part: 1 },
+      ptSlot: "toughness",
+      showWith: "powerToughness",
+    },
+    // A gem left of the mana cost, moving left as the cost widens; white
+    // on a gold card, gold on any other.
+    {
+      src: gem,
+      x: -24,
+      y: 413,
+      color: "#d8b03c",
+      manaSlot: true,
+      when: { frameColor: ["w", "u", "b", "r", "g", "a", "c", "l", "v"] },
+    },
+    {
+      src: gem,
+      x: -24,
+      y: 413,
+      color: "#ffffff",
+      manaSlot: true,
+      when: { frameColor: "m" },
+    },
+    // A mark before the type line, sliding with it.
+    {
+      src: dashDot,
+      x: 320,
+      y: TYPE_Y + 47,
+      width: 50,
+      height: 50,
+      color: { palette },
+      slides: true,
+    },
+  ],
+  // In place of the type line's em dash: a bar in the card's colors with a
+  // white dot on it.
+  typeLineDash: {
+    images: [
+      {
+        src: dashBar,
+        x: 0,
+        y: -3,
+        width: 12,
+        height: 150,
+        color: { palette, maxParts: 3 },
+      },
+      { src: dashDot, x: -14, y: 52, width: 40, height: 40, color: "#ffffff" },
+    ],
+  },
+  // The banner fits the card's true name: its 120px ends drawn as they are,
+  // its plain middle stretched between them, 30px clear of the name.
+  nicknameConfig: {
+    x: 402,
+    y: 586,
+    fitToName: { left: 120, right: 120, padding: 30 },
+  },
+  sectionColors: [{ sections: ["nickname"], color: { from: "identity" } }],
+} satisfies LayoutConfig;
+
+// ---------------------------------------------------------------------------
+// A token with extended art: the art runs the full width of the card, the
+// frame cut away beside it by the `extended` mask, with trim drawn over the
+// cut.
+
+export const extendedTokenLayout = {
+  ...tokenLayout,
+  boxes: {
+    ...tokenLayout.boxes,
+    art: { x: 0, y: 600, width: 3264, height: 1859 },
+  },
+  frameAssets: { ...tokenLayout.frameAssets, extendedOverlay },
+  masks: { ...regularMasks, extended },
+  // An artifact keeps the artifact color in its body, crown and banner
+  // whatever its colors; the P/T plate follows the card's color identity, and
+  // the bars its pinlines.
+  sectionColors: [
+    {
+      sections: ["pinlines", "crown", "nickname"],
+      color: "a",
+      when: { frameColor: ["a", "v"] },
+    },
+    { sections: ["pt"], color: { from: "identity" } },
+    { sections: ["titleAndType"], color: { from: "pinlines" } },
+    { sections: ["base", "rules"], color: { from: "background" } },
+    { sections: ["crown"], color: { from: "twins" }, when: { border: "dark" } },
+  ],
+} satisfies LayoutConfig;
+
+// ---------------------------------------------------------------------------
+// A planeswalker with no bands behind its abilities, so the art shows through;
+// a rule is painted where each two meet, and the text is outlined.
+
+export const openPlaneswalkerLayout = {
+  ...planeswalkerLayout,
+  boxes: {
+    ...planeswalkerLayout.boxes,
+    abilities: {
+      ...planeswalkerLayout.boxes.abilities,
+      color: "white",
+      outlineColor: "black",
+      outlineWidth: 30,
+    },
+  },
+  planeswalkerConfig: {
+    ...planeswalkerConfig,
+    abilityBacking: false,
+    abilityDivider: {
+      x: 450,
+      y: -6,
+      width: 2400,
+      height: 12,
+      direction: "horizontal",
+      color: "#ffffff",
+      opacity: [
+        { at: 0, opacity: 0 },
+        { at: 0.5, opacity: 0.85 },
+        { at: 1, opacity: 0 },
+      ],
+    },
+  },
+} satisfies LayoutConfig;
+
+// ---------------------------------------------------------------------------
+// A station card with no badges: each threshold is set as text, `markerGap`
+// before its band's text.
+
+export const plainStationLayout = {
+  ...stationLayout,
+  frameAssets: regularFrameAssets,
+  stationConfig: { textPaddingX: 140, staticTextPaddingX: 0, markerGap: 50 },
+} satisfies LayoutConfig;
+
+// ---------------------------------------------------------------------------
+// A flip card whose second face prints power and toughness apart, each in its
+// own half of the P/T plate.
+
+const flipApart = {
+  ...omit(flipSecondFace, ["pt"]),
+  power: { x: 2440, y: 1317, width: 250, height: 260, fontSize: 116 },
+  toughness: { x: 2700, y: 1317, width: 250, height: 260, fontSize: 116 },
+} satisfies SecondFaceBoxes;
+
+export const flipApartLayout = {
+  ...flipLayout,
+  secondFaceBoxes: flipApart,
+} satisfies LayoutConfig;

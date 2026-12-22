@@ -1,0 +1,168 @@
+import {
+  type CardBoxes,
+  type LayoutConfig,
+  type SecondFaceBoxes,
+} from "@cardanvil/frame-kit";
+
+import { regularLayout } from "../regular/config";
+import * as aftermath from "./aftermath";
+import * as battle from "./battle";
+import * as flip from "./flip";
+import * as masks from "./masks";
+import * as split from "./split";
+
+// Battles, split cards, aftermath cards and flip cards print text that does
+// not read upright. Each has a frame of every color whose bars and boxes are
+// drawn turned the way its text reads; the frame art itself, its masks and
+// the collector line never turn.
+//
+// A box set with `rotation` is measured on the sheet as it lies once the card
+// is turned to read it. Turned 90 or 270 the sheet is 4440 wide and 3264
+// tall. Turned 90 the card's bottom border is its leftmost 440px, so the body
+// runs from x 440 to 4200; turned 270 it is the rightmost, and the body runs
+// from x 240 to 4000. Turned 180 the body runs from y 440 to 4200.
+//
+// Frame Studio drew the placeholder art's bars from these same numbers.
+// Moving a box here does not move the art under it.
+
+// ---------------------------------------------------------------------------
+// Battle: turned a quarter clockwise to read. The defense sits in a shield
+// where a creature's power and toughness would. Its back is an ordinary card.
+
+const battleBoxes = {
+  rotation: 90,
+  art: { x: 576, y: 610, width: 3488, height: 1250 },
+  mana: { x: 590, y: 380, width: 3456, height: 177, fontSize: 55 },
+  title: { x: 590, y: 385, width: 3300, height: 172, fontSize: 120 },
+  type: { x: 590, y: 1922, width: 3150, height: 144, fontSize: 106 },
+  setSymbol: { x: 3766, y: 1907, width: 300, height: 175 },
+  // Stops short of the defense shield in its bottom-right corner.
+  rules: { x: 590, y: 2161, width: 2930, height: 775, fontSize: 106 },
+  defense: {
+    x: 3577,
+    y: 2800,
+    width: 518,
+    height: 200,
+    fontSize: 116,
+    textAlign: "center",
+  },
+} satisfies CardBoxes;
+
+export const battleLayout = {
+  boxes: battleBoxes,
+  frameAssets: { base: battle },
+  masks,
+  backBoxes: regularLayout.boxes,
+  backFrameAssets: regularLayout.frameAssets,
+  backMasks: regularLayout.masks,
+} satisfies LayoutConfig;
+
+// ---------------------------------------------------------------------------
+// Split: both halves turned a quarter clockwise, side by side, the first half
+// on the left. A Fuse card's Fuse line runs along the bar under both.
+//
+// One art shows through both windows, across the gutter. Given a second art,
+// each half has its own: the first in `firstArt`, the second in the second
+// face's `art`.
+
+const splitBoxes = {
+  rotation: 90,
+  art: { x: 536, y: 590, width: 3568, height: 1060 },
+  firstArt: { x: 536, y: 590, width: 1688, height: 1060 },
+  mana: { x: 550, y: 375, width: 1690, height: 160, fontSize: 48 },
+  title: { x: 560, y: 380, width: 1450, height: 150, fontSize: 100 },
+  type: { x: 560, y: 1702, width: 1360, height: 126, fontSize: 88 },
+  setSymbol: { x: 1950, y: 1690, width: 260, height: 150 },
+  rules: { x: 560, y: 1907, width: 1650, height: 820, fontSize: 90 },
+  fuse: {
+    x: 560,
+    y: 2800,
+    width: 3520,
+    height: 140,
+    fontSize: 80,
+    textAlign: "center",
+  },
+} satisfies CardBoxes;
+
+const splitSecondFace = {
+  rotation: 90,
+  art: { x: 2416, y: 590, width: 1688, height: 1060 },
+  mana: { x: 2430, y: 375, width: 1690, height: 160, fontSize: 48 },
+  title: { x: 2440, y: 380, width: 1450, height: 150, fontSize: 100 },
+  type: { x: 2440, y: 1702, width: 1360, height: 126, fontSize: 88 },
+  setSymbol: { x: 3830, y: 1690, width: 260, height: 150 },
+  rules: { x: 2440, y: 1907, width: 1650, height: 820, fontSize: 90 },
+} satisfies SecondFaceBoxes;
+
+export const splitLayout = {
+  boxes: splitBoxes,
+  secondFaceBoxes: splitSecondFace,
+  frameAssets: { base: split },
+  masks,
+} satisfies LayoutConfig;
+
+// ---------------------------------------------------------------------------
+// Aftermath: the first half upright across the top; the aftermath half below
+// it, turned a quarter counter-clockwise. Each has an art window between its
+// title and its type line.
+//
+// One art runs behind both windows. Given a second art, the first goes in
+// `firstArt` and the second in the second face's `art`, turned with its text.
+
+const aftermathBoxes = {
+  art: { x: 376, y: 610, width: 2512, height: 3284 },
+  firstArt: { x: 376, y: 610, width: 2512, height: 1000 },
+  mana: { x: 370, y: 380, width: 2536, height: 177, fontSize: 55 },
+  title: { x: 390, y: 385, width: 2540, height: 172, fontSize: 120 },
+  type: { x: 390, y: 1666, width: 2150, height: 144, fontSize: 106 },
+  setSymbol: { x: 2590, y: 1649, width: 300, height: 175 },
+  rules: { x: 390, y: 1893, width: 2471, height: 455, fontSize: 100 },
+} satisfies CardBoxes;
+
+const aftermathSecondFace = {
+  rotation: 270,
+  art: { x: 2516, y: 540, width: 1378, height: 820 },
+  mana: { x: 2550, y: 335, width: 1370, height: 160, fontSize: 48 },
+  title: { x: 2560, y: 340, width: 1200, height: 150, fontSize: 100 },
+  type: { x: 2560, y: 1417, width: 1040, height: 126, fontSize: 88 },
+  setSymbol: { x: 3610, y: 1405, width: 260, height: 150 },
+  rules: { x: 2540, y: 1625, width: 1330, height: 1300, fontSize: 90 },
+} satisfies SecondFaceBoxes;
+
+export const aftermathLayout = {
+  boxes: aftermathBoxes,
+  secondFaceBoxes: aftermathSecondFace,
+  frameAssets: { base: aftermath },
+  masks,
+} satisfies LayoutConfig;
+
+// ---------------------------------------------------------------------------
+// Flip: each face a block of title, rules, then type line beside a P/T plate,
+// the first upright at the top and the second the same block upside down at
+// the bottom, with the art between them. Flip cards are creatures, so both
+// plates are part of the frame.
+
+export const flipBoxes = {
+  art: { x: 376, y: 1420, width: 2512, height: 1400 },
+  mana: { x: 370, y: 380, width: 2536, height: 177, fontSize: 55 },
+  title: { x: 390, y: 385, width: 2540, height: 172, fontSize: 120 },
+  rules: { x: 390, y: 626, width: 2471, height: 470, fontSize: 100 },
+  type: { x: 390, y: 1192, width: 1650, height: 144, fontSize: 106 },
+  setSymbol: { x: 2006, y: 1175, width: 300, height: 175 },
+  pt: { x: 2429, y: 1117, width: 530, height: 260, fontSize: 116 },
+} satisfies CardBoxes;
+
+export const flipSecondFace = {
+  rotation: 180,
+  title: { x: 390, y: 585, width: 2540, height: 172, fontSize: 120 },
+  rules: { x: 390, y: 826, width: 2471, height: 470, fontSize: 100 },
+  type: { x: 390, y: 1392, width: 1900, height: 144, fontSize: 106 },
+  pt: { x: 2429, y: 1317, width: 530, height: 260, fontSize: 116 },
+} satisfies SecondFaceBoxes;
+
+export const flipLayout = {
+  boxes: flipBoxes,
+  secondFaceBoxes: flipSecondFace,
+  frameAssets: { base: flip },
+  masks,
+} satisfies LayoutConfig;

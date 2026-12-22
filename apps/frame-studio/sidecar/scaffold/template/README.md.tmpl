@@ -13,16 +13,19 @@ A frame is **data, not code**: where the title sits, where the art shows through
 that get drawn. Nothing in a frame runs — which is exactly why a frame can be handed to an app
 that never compiled it.
 
-This repository already contains one working frame, so you can replace one piece at a time and
-check your work after each change rather than starting from nothing. That frame is marked
+This repository already contains one working frame, `frames/example`, which uses every layout and
+option frame-kit offers — sagas, planeswalkers, double-faced and turned cards, legendary crowns,
+nyx, P/T plates, textless and showcase variants — in placeholder art that labels what each image
+is. Read it to see how anything is done, or copy from it. That frame is marked
 `"private": true`, which means it is checked on every run but never packed and never published —
 it is there to be read and copied, not shipped.
 
 ## Make your frame
 
-In Frame Studio, choose **New frame**: name it, pick the layouts it covers — normal, token, saga,
-planeswalker, station — and you get a folder under `frames/` that already works, with placeholder
-art for every colour. Replace the images one at a time, checking your work as you go.
+In Frame Studio, choose **New frame**: name it, pick the layouts it covers and the variants it
+keeps, and you get a folder under `frames/` that already works: the example, cut down to what you
+picked, with placeholder art for every colour. Replace the images one at a time, keeping each
+name, and check your work as you go.
 
 ## Work from a terminal
 
@@ -234,8 +237,8 @@ You are responsible for the rights to the art you publish. Put an honest value i
 
 ## Layouts beyond `normal`
 
-The example handles `normal` — ordinary creatures, spells and artifacts. A frame can declare more:
-`saga`, `transform`, `modal_dfc`, `normal_planeswalker` and others, each with its own boxes and art.
+The example declares every layout Card Anvil draws a frame for: `saga`, `transform`,
+`modal_dfc`, `normal_planeswalker`, `battle`, `split` and the rest, each with its own boxes and art.
 A frame only has to declare the layouts it supports; the rest show as unavailable in the app.
 
 The commented schema in

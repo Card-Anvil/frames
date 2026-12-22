@@ -1,0 +1,93 @@
+import { type CardBoxes, type TextBox } from "@cardanvil/frame-kit";
+
+/**
+ * Where everything sits on the regular frame.
+ *
+ * Absolute pixels on a 3264 x 4440 canvas — the full printed sheet *including
+ * bleed*, 2.72 x 3.7 in at 1200 DPI. The card face inside it is 63 x 88 mm,
+ * leaving roughly 3 mm of bleed on every edge, so `y: 0` is above the top of
+ * the card rather than at it.
+ *
+ * `fontSize` is in points, not pixels; the renderer converts.
+ *
+ * Frame Studio drew the placeholder art's bars and boxes from the same
+ * numbers: the title bar runs from y 360 to 575, the type bar from 2470 to
+ * 2715 and the text box from 2740 to 3955. Moving a box here does not move the
+ * art under it.
+ */
+export const boxes = {
+  /** The window your art shows through. The frame is transparent here. */
+  art: { x: 376, y: 610, width: 2512, height: 1839 },
+
+  mana: { x: 370, y: 380, width: 2536, height: 177, fontSize: 55 },
+  title: {
+    x: 390,
+    y: 385,
+    width: 2540,
+    height: 172,
+    fontSize: 120,
+    // The frame's own `accent` setting: typing "glow" lights the title.
+    overrides: [
+      {
+        when: { settings: { accent: "glow" } },
+        style: {
+          textShadow: true,
+          shadowColor: "#ffe08a",
+          shadowBlur: 18,
+          shadowOffsetX: 0,
+          shadowOffsetY: 0,
+        },
+      },
+    ],
+  },
+  type: { x: 390, y: 2522, width: 2500, height: 144, fontSize: 106 },
+
+  setSymbol: { x: 2590, y: 2505, width: 300, height: 175 },
+
+  rules: { x: 390, y: 2766, width: 2471, height: 1170, fontSize: 116 },
+
+  /** Only drawn on cards that have power and toughness, over the `pt` plate. */
+  pt: {
+    x: 2446,
+    y: 3843,
+    width: 530,
+    height: 260,
+    fontSize: 116,
+    // The vehicle plate is dark, so a vehicle's P/T is white.
+    overrides: [{ when: { frameColor: "v" }, style: { color: "white" } }],
+  },
+  /** Where the `pt` plate's top-left corner goes. */
+  ptImage: { x: 2429, y: 3826 },
+
+  /** A card's true name, under its nickname, on the `nickname` banner. */
+  nicknameTitle: { x: 580, y: 600, width: 2106, height: 140, fontSize: 70 },
+} satisfies CardBoxes;
+
+/**
+ * The artist line and set information along the bottom, on the black border.
+ *
+ * Given to every layout by `withCollectorInfoDefaults` in `index.ts`, unless
+ * a layout brings its own. These overrides replace the helper's: the text
+ * turns black on a light border color, but only once "Color Entire Border"
+ * colors the strip it sits on, and gains an outline when "No Border" leaves
+ * it over the art.
+ */
+export const collectorInfo = {
+  x: 333,
+  y: 4019,
+  width: 2200,
+  height: 200,
+  fontSize: 53,
+  color: "white",
+  letterSpacing: 6,
+  overrides: [
+    {
+      when: { border: "light", settings: { useFullBorder: true } },
+      style: { color: "black" },
+    },
+    {
+      when: { border: ["none"] },
+      style: { outlineColor: "black", outlineWidth: 24 },
+    },
+  ],
+} as const satisfies TextBox;

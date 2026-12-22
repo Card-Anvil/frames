@@ -31,6 +31,7 @@
     "@tauri-apps/plugin-updater": "catalog:",
     "konva": "catalog:",
     "next-themes": "catalog:",
+    "opentype.js": "catalog:",
     "react": "catalog:",
     "react-dom": "catalog:",
     "react-icons": "catalog:",

@@ -1,0 +1,77 @@
+import { type TemplateSettingsConfig } from "@cardanvil/frame-kit";
+
+/**
+ * The frame's template settings, shown under the frame in Card Anvil.
+ *
+ * The first six are names Card Anvil reads itself. The last two are the
+ * frame's own: the app shows them but does nothing with them, and the frame
+ * reads them back through `when: { settings: ... }` on a text box override, a
+ * gradient or a tinted image. A `number` setting's value is a string, so a
+ * condition compares it with `"1"`, not `1`.
+ *
+ * A layout can have settings of its own too; see the Adventure's `style` in
+ * `storybook/config.ts`.
+ */
+export const settings = {
+  /** Picks one of `config.alternateLayouts` for every layout that has one. */
+  frameVariant: {
+    type: "select",
+    label: "Frame variant",
+    helperText:
+      "Textless drops the text box. Showcase shows off the options the normal frame leaves out.",
+    defaultValue: "normal",
+    options: ["normal", "textless", "showcase"],
+  },
+  /** Cuts the border ring away through each layout's `noBorder` mask. */
+  useNoBorder: {
+    type: "boolean",
+    label: "No Border",
+    defaultValue: false,
+  },
+  /** Colours the collector strip too, through `borderFull` and `fullBorder`. */
+  useFullBorder: {
+    type: "boolean",
+    label: "Color Entire Border",
+    helperText:
+      "Extends the border color across the collector strip, which is left uncolored by default.",
+    defaultValue: false,
+  },
+  /** Draws enchantments from the `nyx` frames, and legendary ones with a nyx insert. */
+  useNyxBorder: {
+    type: "boolean",
+    label: "Use Nyx Border For Enchantments",
+    defaultValue: true,
+  },
+  /** Draws crowns from `crown.ub` and `crown.nicknameUb`. */
+  useUBCrowns: {
+    type: "boolean",
+    label: "Use Universes Beyond Crowns",
+    defaultValue: false,
+  },
+  /**
+   * The bar between rules and flavor text. Card Anvil knows `portal`, `modern`
+   * and `none`; any other value, `frame` here, keeps each layout's own choice
+   * (`frameAssets.dividerBar`).
+   */
+  dividerBarStyle: {
+    type: "select",
+    label: "Rules divider",
+    defaultValue: "frame",
+    options: ["frame", "portal", "modern", "none"],
+  },
+  /** Read by the title's override in `boxes.ts`. */
+  accent: {
+    type: "string",
+    label: "Title accent",
+    helperText: "Type glow to give the title a soft glow.",
+    defaultValue: "",
+  },
+  /** Read by the showcase variant's gradients. */
+  washStrength: {
+    type: "number",
+    label: "Showcase wash",
+    helperText:
+      "0, 1 or 2: how strongly the showcase frame tints the art behind its rules.",
+    defaultValue: "1",
+  },
+} as const satisfies TemplateSettingsConfig;

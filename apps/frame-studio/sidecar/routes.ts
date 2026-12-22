@@ -21,9 +21,13 @@ import type {
 import { hasDependencies, installDependencies } from "./dependencies.ts";
 import { type Kit, buildWindowKit, loadKit } from "./kit.ts";
 import { gitUserName, repoOwner } from "./gitInfo.ts";
-import { LAYOUTS, supportedLayouts } from "./scaffold/layouts.ts";
 import { migrateScaffold, scaffoldStatus } from "./scaffold/migrations.ts";
-import { checkNewFrame, writeNewFrame } from "./scaffold/newFrame.ts";
+import { exampleChoices } from "./scaffold/example/writeExample.ts";
+import {
+  checkNewFrame,
+  frameKitProblem,
+  writeNewFrame,
+} from "./scaffold/newFrame.ts";
 import { createRepository } from "./scaffold/repo.ts";
 import { type Preview, clearPreview, startPreview } from "./preview.ts";
 import { createRecipe, findRecipes, psdArgs, runFrameKit } from "./psd.ts";
@@ -236,27 +240,24 @@ export function createRoutes(options: {
             return true;
           }
           if (req.method !== "POST") {
-            const supported = await supportedLayouts(root);
             const options: NewFrameOptions = {
-              layouts: LAYOUTS.map((layout) => ({
-                key: layout.key,
-                label: layout.label,
-                description: layout.description,
-                available: supported.has(layout.key),
-              })),
+              ...(await exampleChoices()),
+              blocked: await frameKitProblem(root),
               owner: await repoOwner(root),
               author: await gitUserName(root),
             };
             sendJson(res, 200, options);
             return true;
           }
-          const request = (await readJsonBody(req)) as NewFrameRequest;
-          const supported = await supportedLayouts(root);
-          const missing = request.layouts.filter((key) => !supported.has(key));
+          const body = (await readJsonBody(req)) as NewFrameRequest;
+          // A form from before variants sends none.
+          const request: NewFrameRequest = {
+            ...body,
+            variants: Array.isArray(body.variants) ? body.variants : [],
+          };
           const problem =
-            missing.length > 0
-              ? `This repository's frame-kit has no ${missing.map((key) => LAYOUTS.find((layout) => layout.key === key)?.label ?? key).join(" or ")} layout. Update frame-kit first.`
-              : await checkNewFrame(root, request);
+            (await frameKitProblem(root)) ??
+            (await checkNewFrame(root, request));
           if (problem !== null) {
             sendJson(res, 400, { error: problem });
             return true;
