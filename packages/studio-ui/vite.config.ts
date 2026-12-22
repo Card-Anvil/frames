@@ -9,6 +9,18 @@ import { defineConfig } from "vite";
 // Only Storybook and its tests use this config; the apps compile the library's
 // source themselves.
 export default defineConfig({
+  resolve: {
+    // One copy of each, as the app has (apps/frame-studio/vite.config.ts). pnpm can install two
+    // copies when their optional peers differ, and two Chakras or Reacts don't share a context:
+    // a story renders nothing.
+    dedupe: [
+      "@chakra-ui/react",
+      "@emotion/react",
+      "next-themes",
+      "react",
+      "react-dom",
+    ],
+  },
   plugins: [react()],
   test: {
     projects: [
