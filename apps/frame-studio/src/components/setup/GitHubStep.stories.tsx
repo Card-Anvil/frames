@@ -23,8 +23,8 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 /**
- * Signing in: the code to enter, which the button copies before opening GitHub, then who signed
- * in once GitHub says so.
+ * Signing in, in one press: the code to enter, copied, and GitHub opened; then who signed in once
+ * GitHub says so, with the window brought back to the front.
  */
 export const SignsIn: Story = {
   beforeEach: () => {
@@ -41,17 +41,23 @@ export const SignsIn: Story = {
     await expect(await canvas.findByLabelText("Your code")).toHaveTextContent(
       "WDJB-MJHT",
     );
-    await userEvent.click(
-      canvas.getByRole("button", { name: "Copy the code and open GitHub" }),
+    await waitFor(() =>
+      expect(api.openInBrowser).toHaveBeenCalledWith(
+        "https://github.com/login/device",
+      ),
     );
     await expect(api.copyText).toHaveBeenCalledWith("WDJB-MJHT");
-    await expect(api.openInBrowser).toHaveBeenCalledWith(
-      "https://github.com/login/device",
+    await expect(await canvas.findByText(/Your code is copied/)).toBeVisible();
+    await userEvent.click(
+      canvas.getByRole("button", { name: "Open GitHub again" }),
     );
+    await expect(api.openInBrowser).toHaveBeenCalledTimes(2);
+    await expect(api.bringToFront).not.toHaveBeenCalled();
     approve(ADA);
     await expect(await canvas.findByText(/Signed in as/)).toHaveTextContent(
       "Signed in as ada.",
     );
+    await expect(api.bringToFront).toHaveBeenCalled();
   },
 };
 
@@ -75,9 +81,6 @@ export const WhenTheBrowserWontOpen: Story = {
     await expect(
       await canvas.findByText("https://github.com/login/device"),
     ).toBeVisible();
-    await userEvent.click(
-      canvas.getByRole("button", { name: "Copy the code and open GitHub" }),
-    );
     await waitFor(() =>
       expect(
         screen.getByText(
@@ -94,7 +97,10 @@ export const WhenTheBrowserWontOpen: Story = {
   },
 };
 
-/** Signed in already: who, and a way out. */
+/**
+ * Signed in already: who, and a way out. Sent to choose repositories, it watches for them, and
+ * comes back to the front once they change.
+ */
 export const SignedIn: Story = {
   beforeEach: () => {
     mocked(api.githubStatus).mockResolvedValue({
@@ -111,6 +117,24 @@ export const SignedIn: Story = {
     await expect(api.openInBrowser).toHaveBeenCalledWith(
       "https://github.com/apps/frame-studio/installations/new",
     );
+    await expect(
+      await canvas.findByText(/Waiting for what you choose on GitHub/),
+    ).toBeVisible();
+    mocked(api.githubRepositories).mockResolvedValue([
+      {
+        owner: "ada",
+        name: "frames",
+        private: false,
+        htmlUrl: "https://github.com/ada/frames",
+      },
+    ]);
+    window.dispatchEvent(new Event("focus"));
+    await expect(
+      await canvas.findByText("Frame Studio can reach 1 repository"),
+    ).toBeVisible();
+    // Noticed once the list has drawn, in an effect.
+    await waitFor(() => expect(api.bringToFront).toHaveBeenCalled());
+    await expect(canvas.queryByText(/Waiting for what you choose/)).toBeNull();
     await userEvent.click(canvas.getByRole("button", { name: "Sign out" }));
     await expect(api.githubSignOut).toHaveBeenCalled();
     await expect(

@@ -12,7 +12,7 @@ import {
 
 import { api } from "#/api";
 import { GitHubRepos } from "#/components/setup/GitHubRepos";
-import { openLink } from "#/openLink";
+import { openLink, returnFromBrowser } from "#/openLink";
 import type { GitHubStatus } from "#/bindings/GitHubStatus";
 import type { SignInCode } from "#/bindings/SignInCode";
 
@@ -23,11 +23,17 @@ const INSTALLATIONS = "https://github.com/settings/installations";
  * Signs in to GitHub with a code entered on github.com (the device flow). The token stays in
  * Rust and the system's keychain; this only shows who is signed in. Frame Studio is a GitHub App:
  * it reaches only the repositories the user picks on its install page, which this links to.
+ * Either trip to the browser ends with the window brought back to the front, once GitHub says
+ * it's done.
  */
 export function GitHubStep() {
   const [status, setStatus] = useState<GitHubStatus>();
   const [code, setCode] = useState<SignInCode>();
   const [starting, setStarting] = useState(false);
+  /** Whether the code is on the clipboard, to paste on GitHub. */
+  const [copied, setCopied] = useState(false);
+  /** Whether the user was sent to GitHub to choose repositories, and the list watches for them. */
+  const [choosing, setChoosing] = useState(false);
 
   useEffect(() => {
     let live = true;
@@ -53,6 +59,20 @@ export function GitHubStep() {
     };
   }, []);
 
+  // Copies the code, then opens GitHub's page for it, in that order: the window loses the focus
+  // to the browser, and the clipboard is the window's only while it has it.
+  const openGitHub = async (signInCode: SignInCode) => {
+    setCopied(
+      await api.copyText(signInCode.userCode).then(
+        () => true,
+        () => false,
+      ),
+    );
+    await openLink(signInCode.verificationUri);
+  };
+
+  // One press: the code is fetched, copied and GitHub opened, and once it's approved the window
+  // comes back to the front.
   const signIn = async () => {
     setStarting(true);
     let next: SignInCode;
@@ -65,6 +85,7 @@ export function GitHubStep() {
       setStarting(false);
     }
     setCode(next);
+    await openGitHub(next);
     try {
       const account = await api.githubSignInFinish();
       setStatus((current) => ({
@@ -72,21 +93,24 @@ export function GitHubStep() {
         account,
         installUrl: current?.installUrl ?? INSTALLATIONS,
       }));
+      returnFromBrowser();
     } catch (error) {
       showError("Not signed in", error);
     } finally {
       setCode(undefined);
+      setCopied(false);
     }
   };
 
-  const openGitHub = async (signInCode: SignInCode) => {
-    await api.copyText(signInCode.userCode).catch(() => undefined);
-    await openLink(signInCode.verificationUri);
+  const chooseRepositories = async (installUrl: string) => {
+    await openLink(installUrl);
+    setChoosing(true);
   };
 
   const signOut = async () => {
     try {
       await api.githubSignOut();
+      setChoosing(false);
       setStatus((current) => current && { ...current, account: null });
     } catch (error) {
       showError("Couldn't sign out", error);
@@ -102,7 +126,10 @@ export function GitHubStep() {
       footer={
         status?.available !== true ? null : account ? (
           <HStack>
-            <Button size="sm" onClick={() => void openLink(status.installUrl)}>
+            <Button
+              size="sm"
+              onClick={() => void chooseRepositories(status.installUrl)}
+            >
               <LuFolderGit2 />
               Choose repositories
             </Button>
@@ -115,7 +142,7 @@ export function GitHubStep() {
           <HStack>
             <Button size="sm" onClick={() => void openGitHub(code)}>
               <LuExternalLink />
-              Copy the code and open GitHub
+              {copied ? "Open GitHub again" : "Copy the code and open GitHub"}
             </Button>
             <Button
               size="sm"
@@ -159,13 +186,19 @@ export function GitHubStep() {
             Frame Studio reaches only the repositories you choose for it on
             GitHub.
           </Text>
-          <GitHubRepos />
+          <GitHubRepos
+            watching={choosing}
+            onWatchEnd={() => {
+              setChoosing(false);
+            }}
+          />
         </Stack>
       ) : code ? (
         <Stack gap="2">
           <Text>
-            Enter this code at <b>{code.verificationUri}</b>, then approve Frame
-            Studio:
+            {copied ? "Your code is copied: paste it" : "Enter this code"} at{" "}
+            <b>{code.verificationUri}</b>, then approve Frame Studio. This
+            window comes back once you have.
           </Text>
           <Code
             aria-label="Your code"

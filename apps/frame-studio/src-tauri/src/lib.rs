@@ -2,6 +2,7 @@
 //! The window only shows what these answer; the work happens in the core and the sidecar.
 
 mod changes;
+mod front;
 mod git;
 mod github;
 mod publish;
@@ -72,6 +73,7 @@ pub fn run() {
         })
         .invoke_handler(tauri::generate_handler![
             sidecar::sidecar_info,
+            front::bring_to_front,
             git::git_status,
             github::github_status,
             github::github_repositories,

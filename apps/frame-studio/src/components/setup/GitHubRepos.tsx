@@ -8,31 +8,63 @@ import {
   Stack,
   Text,
 } from "@chakra-ui/react";
-import { useCallback, useEffect, useRef, useState } from "react";
+import {
+  useCallback,
+  useEffect,
+  useEffectEvent,
+  useRef,
+  useState,
+} from "react";
 import { LuGlobe, LuLock, LuRefreshCw } from "react-icons/lu";
 
 import { api } from "#/api";
 import type { AccessibleRepo } from "#/bindings/AccessibleRepo";
+import { useCheckWhile } from "#/hooks/useCheckWhile";
 import { useOnFocus } from "#/hooks/useOnFocus";
-import { openLink } from "#/openLink";
+import { sameRepos } from "#/lib/repos";
+import { openLink, returnFromBrowser } from "#/openLink";
 
 type Reach =
   | { readonly state: "checking" }
   | { readonly state: "known"; readonly repos: readonly AccessibleRepo[] }
   | { readonly state: "failed"; readonly error: string };
 
+export interface GitHubReposProps {
+  /**
+   * Whether the user was sent to GitHub to choose repositories: the list is then asked for every
+   * few seconds, and the window brought to the front once it changes.
+   */
+  readonly watching?: boolean;
+  /** Once the list changed while `watching`, or watching gave up waiting for it. */
+  readonly onWatchEnd?: () => void;
+}
+
 /**
  * The repositories Frame Studio can reach: those the signed-in user gave it when they installed
  * it on GitHub. Asked again when the window comes back to the front, since that's where the user
- * changes them, and on request.
+ * changes them, while they're there choosing, and on request.
  */
-export function GitHubRepos() {
+export function GitHubRepos({
+  watching = false,
+  onWatchEnd,
+}: GitHubReposProps) {
   const [reach, setReach] = useState<Reach>({ state: "checking" });
   const [refreshing, setRefreshing] = useState(false);
   const asked = useRef(0);
+  /** The list GitHub gave last, to tell a change while watching. */
+  const last = useRef<readonly AccessibleRepo[]>(undefined);
+
+  const noticeChange = useEffectEvent((repos: readonly AccessibleRepo[]) => {
+    const before = last.current;
+    last.current = repos;
+    if (watching && before !== undefined && !sameRepos(before, repos)) {
+      returnFromBrowser();
+      onWatchEnd?.();
+    }
+  });
 
   // Asks GitHub; only the newest answer counts, so a slow one can't replace a newer one.
-  const ask = useCallback(() => {
+  const ask = useCallback(async () => {
     const asking = ++asked.current;
     const take = (next: Reach) => {
       if (asking === asked.current) {
@@ -40,7 +72,7 @@ export function GitHubRepos() {
         setRefreshing(false);
       }
     };
-    api.githubRepositories().then(
+    await api.githubRepositories().then(
       (repos) => {
         take({ state: "known", repos });
       },
@@ -51,11 +83,19 @@ export function GitHubRepos() {
   }, []);
   const check = () => {
     setRefreshing(true);
-    ask();
+    void ask();
   };
 
-  useEffect(ask, [ask]);
+  useEffect(() => {
+    void ask();
+  }, [ask]);
+  useEffect(() => {
+    if (reach.state === "known") {
+      noticeChange(reach.repos);
+    }
+  }, [reach]);
   useOnFocus(check);
+  useCheckWhile(watching, ask, onWatchEnd);
 
   if (reach.state === "checking") {
     return (
@@ -144,6 +184,15 @@ export function GitHubRepos() {
             </List.Item>
           ))}
         </List.Root>
+      )}
+      {watching && (
+        <HStack as="output" color="fg.muted">
+          <Spinner size="xs" />
+          <Text fontSize="sm">
+            Waiting for what you choose on GitHub: this window comes back once
+            you have.
+          </Text>
+        </HStack>
       )}
     </Stack>
   );

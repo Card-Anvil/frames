@@ -69,6 +69,7 @@ const preview: Preview = {
     });
     mocked(api.chooseFolder).mockResolvedValue(null);
     mocked(api.copyText).mockResolvedValue();
+    mocked(api.bringToFront).mockResolvedValue(undefined);
     mocked(api.linkInCardAnvil).mockResolvedValue();
     // Git installed, and GitHub able to sign in but signed out.
     mocked(api.gitStatus).mockResolvedValue({ version: "2.47.1" });
