@@ -1,0 +1,39 @@
+import { type CardBoxes, type LayoutConfig } from "@cardanvil/frame-kit";
+
+import { boxes } from "../boxes";
+import black from "../misc/black.png";
+import sectionDivider from "../misc/sectionDivider.png";
+import * as nickname from "../nickname";
+import { crown, crownConfig, nicknameConfig } from "../regular/config";
+import * as base from "./base";
+import * as masks from "./masks";
+
+// A Class's levels and a Case's steps run down a column on the right, with
+// the art beside them on the left and the type bar across the bottom. The two
+// share one frame. A divider is drawn between each two sections.
+
+const sectionedBoxes = {
+  art: { x: 376, y: 610, width: 1238, height: 3030 },
+  mana: boxes.mana,
+  title: boxes.title,
+  type: { x: 390, y: 3730, width: 2500, height: 144, fontSize: 106 },
+  setSymbol: { x: 2590, y: 3715, width: 300, height: 175 },
+  abilities: { x: 1674, y: 660, width: 1200, height: 2945, fontSize: 100 },
+  nicknameTitle: boxes.nicknameTitle,
+} satisfies CardBoxes;
+
+const sectionedLayout = {
+  boxes: sectionedBoxes,
+  frameAssets: { base, crown, nickname, black, sectionDivider },
+  masks,
+  crownConfig,
+  nicknameConfig,
+} satisfies LayoutConfig;
+
+/** A Class starts at level 1, leaving out its opening reminder. */
+export const classLayout = {
+  ...sectionedLayout,
+  sectionConfig: { skipReminder: true },
+} satisfies LayoutConfig;
+
+export const caseLayout = sectionedLayout;

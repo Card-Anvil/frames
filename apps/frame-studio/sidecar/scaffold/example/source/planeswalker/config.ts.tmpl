@@ -1,0 +1,129 @@
+import {
+  type CardBoxes,
+  type LayoutConfig,
+  type PlaneswalkerRenderConfig,
+} from "@cardanvil/frame-kit";
+
+import { boxes } from "../boxes";
+import { nicknameConfig } from "../regular/config";
+import * as abilityMasks from "./abilityMasks";
+import * as base from "./base";
+import * as colorlessNicknameMasks from "./colorlessNicknameMasks";
+import * as masks from "./masks";
+import minus from "./minus.png";
+import * as nickname from "./nickname";
+import plus from "./plus.png";
+import separator from "./separator.png";
+import startingLoyalty from "./startingLoyalty.png";
+import * as tall from "./tall";
+import * as tallMasks from "./tallMasks";
+import zero from "./zero.png";
+
+// A planeswalker's art runs behind the whole card, with its bars over it. The
+// title bar is where the regular frame's is, so the two share DFC marks.
+// Its abilities are a column of bands in the lower part, each loyalty ability
+// with its cost in a badge at the left, and the starting loyalty in a shield
+// at the bottom right. Four abilities need more room, so the type bar rides
+// higher on the `tall` frames; two have room for larger text.
+
+const shared = {
+  art: { x: 340, y: 550, width: 2585, height: 3420 },
+  mana: boxes.mana,
+  title: boxes.title,
+  nicknameTitle: boxes.nicknameTitle,
+  /**
+   * The number, over the shield the frame art draws: Card Anvil sets the
+   * number but does not draw `planeswalker.startingLoyalty`.
+   */
+  startingLoyalty: {
+    x: 2540,
+    y: 3820,
+    width: 450,
+    height: 293,
+    fontSize: 150,
+    color: "white",
+  },
+} satisfies Partial<CardBoxes>;
+
+/** Three abilities: the type bar from y 2475 to 2715. */
+export const planeswalkerBoxes = {
+  ...shared,
+  type: { x: 390, y: 2523, width: 2500, height: 144, fontSize: 110 },
+  setSymbol: { x: 2506, y: 2508, width: 374, height: 170 },
+  abilities: { x: 490, y: 2755, width: 2415, height: 1190, fontSize: 109 },
+} satisfies CardBoxes;
+
+/** Two abilities: the same frame, with room for larger text. */
+const twoAbilityBoxes = {
+  ...planeswalkerBoxes,
+  abilities: { ...planeswalkerBoxes.abilities, fontSize: 112.5 },
+} satisfies CardBoxes;
+
+/** Four abilities: the `tall` frame, its type bar from y 2190 to 2430. */
+const tallBoxes = {
+  ...shared,
+  type: { x: 390, y: 2238, width: 2500, height: 144, fontSize: 110 },
+  setSymbol: { x: 2506, y: 2223, width: 374, height: 170 },
+  abilities: { x: 490, y: 2470, width: 2415, height: 1475, fontSize: 84.375 },
+} satisfies CardBoxes;
+
+/**
+ * How the abilities are laid out. Every field is set here to show it; the
+ * values after `textPaddingRight` are Card Anvil's defaults.
+ */
+export const planeswalkerConfig = {
+  abilitySpacing: 0.005,
+  /** The separator art's height, 61px, as a fraction of the sheet's 4440. */
+  separatorHeight: 61 / 4440,
+  textPaddingX: 188,
+  staticTextPaddingX: 50,
+  textPaddingRight: 59,
+  abilityFill: 0.62,
+  abilityFillSize: 88,
+  minFontSize: 70,
+  lineHeightRatio: 1.32,
+  badgeSlotHeight: 200,
+  loyaltyReserve: 60,
+  separatorOffsetY: 24,
+  abilityBacking: true,
+  plusBadgeOffsetY: 0,
+  minusBadgeOffsetY: 34,
+  zeroBadgeOffsetY: 16,
+  plusCostOffsetY: 0,
+  minusCostOffsetY: -10,
+  zeroCostOffsetY: 0,
+} satisfies PlaneswalkerRenderConfig;
+
+export const planeswalkerLayout = {
+  boxes: planeswalkerBoxes,
+  twoAbilityBoxes,
+  tallBoxes,
+  frameAssets: {
+    base,
+    tall,
+    nickname,
+    planeswalker: {
+      plus,
+      minus,
+      zero,
+      separator,
+      // The shield on its own, for an app that places it. Card Anvil does
+      // not yet, which is why the frames draw it as well.
+      startingLoyalty,
+      /** Where the ability bands may be drawn, on each frame size. */
+      masks: abilityMasks,
+      /** A colorless planeswalker's nickname banner cutout. */
+      colorlessNicknameMasks,
+    },
+  },
+  masks,
+  /** Used in place of `masks` wherever `tallBoxes` is. */
+  tallMasks,
+  planeswalkerConfig,
+  // A colorless planeswalker's art runs nearly to the border.
+  colorArtOverrides: {
+    c: { x: 260, y: 260, width: 2744, height: 3720 },
+  },
+  nicknameConfig,
+  hybridTitleMask: "titleAndType",
+} satisfies LayoutConfig;

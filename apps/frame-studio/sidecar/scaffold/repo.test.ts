@@ -17,6 +17,7 @@ import {
   migrateScaffold,
   scaffoldStatus,
 } from "./migrations.ts";
+import { standIn } from "./example/standIn.ts";
 import { checkNewRepo, createRepository, repoFiles } from "./repo.ts";
 
 const made: string[] = [];
@@ -81,11 +82,20 @@ describe("repoFiles", { timeout: 30_000 }, () => {
 describe("createRepository", { timeout: 30_000 }, () => {
   it("writes the template and a private example frame into an empty folder", async () => {
     const dir = folder();
-    await createRepository({ ...request, dir });
+    await createRepository({ ...request, dir }, standIn);
     const meta = JSON.parse(
       readFileSync(path.join(dir, "frames/example/frame.meta.json"), "utf8"),
     ) as Record<string, unknown>;
-    expect(meta).toMatchObject({ id: "com.example.example", private: true });
+    expect(meta).toMatchObject({
+      id: "com.example.example",
+      private: true,
+      author: { name: "Ada Lovelace" },
+    });
+    // The whole example: every layout, and the art for them.
+    expect(existsSync(path.join(dir, "frames/example/turned/config.ts"))).toBe(
+      true,
+    );
+    expect(existsSync(path.join(dir, "frames/example/preview.png"))).toBe(true);
     expect(await scaffoldStatus(dir)).toMatchObject({
       managed: true,
       version: SCAFFOLD_VERSION,

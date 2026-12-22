@@ -235,18 +235,33 @@ const preview: Preview = {
       layouts: [
         {
           key: "normal",
+          group: "Regular",
           label: "Normal",
           description: "Most cards.",
-          available: true,
         },
-        { key: "saga", label: "Saga", description: "Sagas.", available: true },
         {
           key: "normal_station",
+          group: "Regular",
           label: "Station",
           description: "Spacecraft and Planets.",
-          available: false,
+        },
+        { key: "saga", group: "Sagas", label: "Saga", description: "Sagas." },
+      ],
+      variants: [
+        {
+          key: "textless",
+          label: "Textless",
+          description: "No text box.",
+          layouts: ["normal"],
+        },
+        {
+          key: "showcase",
+          label: "Showcase",
+          description: "Full art.",
+          layouts: ["normal_station"],
         },
       ],
+      blocked: null,
       owner: "ada",
       author: "Ada Lovelace",
     });

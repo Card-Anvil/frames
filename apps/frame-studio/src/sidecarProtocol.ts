@@ -77,13 +77,14 @@ export type SidecarEvent =
     }
   | { readonly type: "frames"; readonly frames: readonly unknown[] };
 
-/** The layouts a new frame can start with (`sidecar/scaffold/layouts.ts`). */
-export type NewFrameLayout =
-  | "normal"
-  | "token"
-  | "saga"
-  | "normal_planeswalker"
-  | "normal_station";
+/**
+ * A layout a new frame can start with: one of Frame Studio's example's, by its key in
+ * `config.layouts` (`normal`, `saga`, `flip`…). The form lists them from `NewFrameOptions`.
+ */
+export type NewFrameLayout = string;
+
+/** A value of the example's "Frame variant" setting a new frame can keep, besides `normal`. */
+export type NewFrameVariant = "textless" | "showcase";
 
 /** `POST /api/frames/new`: a frame for the open repository. */
 export interface NewFrameRequest {
@@ -97,22 +98,37 @@ export interface NewFrameRequest {
   /** An SPDX licence, such as `CC-BY-4.0`. */
   readonly license: string;
   readonly layouts: readonly NewFrameLayout[];
-  /** Checked on every run but never released: an example to read. */
-  readonly private?: boolean;
+  /** The variants it keeps, for those of its layouts they change. */
+  readonly variants: readonly NewFrameVariant[];
 }
 
 /** A layout the new-frame form offers. */
 export interface LayoutChoice {
   readonly key: NewFrameLayout;
+  /** The family it is listed under: "Sagas", "Turned"… */
+  readonly group: string;
   readonly label: string;
   readonly description: string;
-  /** False when the repository's frame-kit is too old for it. */
-  readonly available: boolean;
+}
+
+/** A variant the new-frame form offers. */
+export interface VariantChoice {
+  readonly key: NewFrameVariant;
+  readonly label: string;
+  readonly description: string;
+  /** The layouts it changes: kept with a frame that has any of them. */
+  readonly layouts: readonly NewFrameLayout[];
 }
 
 /** `GET /api/frames/new`: what the new-frame form starts from. */
 export interface NewFrameOptions {
   readonly layouts: readonly LayoutChoice[];
+  readonly variants: readonly VariantChoice[];
+  /**
+   * Why the repository can't take a new frame yet, in a sentence: its frame-kit is older than
+   * the example is written for. Null when it can.
+   */
+  readonly blocked: string | null;
   /** The GitHub owner of the repository's `origin`, for a suggested id. */
   readonly owner: string | null;
   /** Git's `user.name`, for the author. */

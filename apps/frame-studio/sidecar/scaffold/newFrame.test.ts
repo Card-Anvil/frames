@@ -1,16 +1,24 @@
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import {
+  existsSync,
+  mkdirSync,
+  mkdtempSync,
+  readFileSync,
+  rmSync,
+  writeFileSync,
+} from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 
 import { afterEach, describe, expect, it } from "vitest";
 
 import type { NewFrameRequest } from "../../src/sidecarProtocol.ts";
+import { standIn } from "./example/standIn.ts";
 import {
   checkNewFrame,
+  exampleFrameKit,
   exportNameFor,
-  frameFiles,
+  frameKitProblem,
   slugify,
-  tsLiteral,
   writeNewFrame,
 } from "./newFrame.ts";
 
@@ -22,6 +30,7 @@ const request: NewFrameRequest = {
   author: "Ada",
   license: "CC-BY-4.0",
   layouts: ["normal", "saga"],
+  variants: ["textless"],
 };
 
 const made: string[] = [];
@@ -45,65 +54,34 @@ describe("names", () => {
   });
 });
 
-describe("tsLiteral", () => {
-  it("writes objects expanded with trailing commas, as Prettier does", () => {
-    expect(
-      tsLiteral({ art: { x: 1, color: "white" }, "odd-key": [1, 2] }),
-    ).toBe(
-      [
-        "{",
-        "  art: {",
-        "    x: 1,",
-        '    color: "white",',
-        "  },",
-        '  "odd-key": [1, 2],',
-        "}",
-      ].join("\n"),
-    );
-  });
-});
-
-// Each test draws every layout's art at full size: seconds of work, more with the suite beside it.
-describe("frameFiles", { timeout: 30_000 }, () => {
-  it("writes each layout's boxes, art and config, and an index that puts them together", () => {
-    const files = frameFiles(request);
-    const paths = files.map((file) => file.path);
-    expect(paths).toContain("frame.meta.json");
-    expect(paths).toContain("preview.png");
-    expect(paths).toContain("normal/base/w.png");
-    expect(paths).toContain("saga/saga/badge.png");
-    const index = files.find((file) => file.path === "index.ts")?.content;
-    expect(index).toContain("export const parchmentFrame = {");
-    expect(index).toContain("      saga,");
-    const meta = files.find((file) => file.path === "frame.meta.json")?.content;
-    expect(JSON.parse(String(meta))).toMatchObject({
-      id: "io.github.ada.parchment",
-      export: "parchmentFrame",
-    });
-    expect(JSON.parse(String(meta))).not.toHaveProperty("private");
-  });
-
-  it("names a planeswalker's layout by its key, and imports in path order", () => {
-    const files = frameFiles({
-      ...request,
-      layouts: ["normal_planeswalker", "normal"],
-    });
-    const index = String(
-      files.find((file) => file.path === "index.ts")?.content,
-    );
-    expect(index).toContain("normal_planeswalker: planeswalker,");
-    expect(index.indexOf('"./normal/layout"')).toBeLessThan(
-      index.indexOf('"./planeswalker/layout"'),
-    );
-  });
-});
-
 describe("checkNewFrame", { timeout: 30_000 }, () => {
   it("passes a frame that fits, and writes it", async () => {
     const root = repo();
     expect(await checkNewFrame(root, request)).toBeNull();
-    const dir = await writeNewFrame(root, request);
+    const dir = await writeNewFrame(root, request, standIn);
     expect(dir).toBe(path.join(root, "frames", "parchment"));
+    const index = readFileSync(path.join(dir, "index.ts"), "utf8");
+    expect(index).toContain("export const parchmentFrame = {");
+    expect(index).toContain('name: "Parchment",');
+    expect(index).toContain("saga: withCollector(sagaLayout),");
+    expect(index).not.toContain("flip");
+    expect(existsSync(path.join(dir, "saga/badge.png"))).toBe(true);
+    expect(existsSync(path.join(dir, "turned"))).toBe(false);
+    const meta = JSON.parse(
+      readFileSync(path.join(dir, "frame.meta.json"), "utf8"),
+    ) as Record<string, unknown>;
+    expect(meta).toMatchObject({
+      id: "io.github.ada.parchment",
+      export: "parchmentFrame",
+      author: { name: "Ada" },
+    });
+    expect(meta).not.toHaveProperty("private");
+  });
+
+  it("refuses a layout or variant the example doesn't have", async () => {
+    expect(await checkNewFrame(repo(), { ...request, layouts: ["meld"] })).toBe(
+      "Frame Studio has no meld to start from.",
+    );
   });
 
   it("refuses ids and slugs frame-kit would, and ones already taken", async () => {
@@ -129,5 +107,25 @@ describe("checkNewFrame", { timeout: 30_000 }, () => {
     expect(await checkNewFrame(root, request)).toBe(
       "Another frame already has the id io.github.ada.parchment.",
     );
+  });
+});
+
+describe("frameKitProblem", () => {
+  const withKit = (version: string) => {
+    const root = repo();
+    const kit = path.join(root, "node_modules/@cardanvil/frame-kit");
+    mkdirSync(kit, { recursive: true });
+    writeFileSync(path.join(kit, "package.json"), JSON.stringify({ version }));
+    return root;
+  };
+
+  it("asks a repository on an older frame-kit than the example's to update it", async () => {
+    expect(exampleFrameKit()).toMatch(/^\d+\.\d+\.\d+$/);
+    expect(await frameKitProblem(withKit("0.11.2"))).toMatch(
+      /^This repository has frame-kit 0\.11\.2, and a new frame needs /,
+    );
+    expect(await frameKitProblem(withKit(exampleFrameKit()))).toBeNull();
+    // With nothing installed it can't tell, and doesn't stand in the way.
+    expect(await frameKitProblem(repo())).toBeNull();
   });
 });

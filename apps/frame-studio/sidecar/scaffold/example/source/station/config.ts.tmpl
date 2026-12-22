@@ -1,0 +1,79 @@
+import {
+  type CardBoxes,
+  type LayoutConfig,
+  type StationRenderConfig,
+  omit,
+} from "@cardanvil/frame-kit";
+
+import { boxes } from "../boxes";
+import { regularFrameAssets, regularLayout } from "../regular/config";
+import * as badges from "./badges";
+
+// A station card, a Spacecraft or a Planet, on the regular frame: its rules in
+// the text box as usual, then a band for each charge counter threshold
+// ("8+ | Flying"), each threshold set in a badge on the text box's left
+// border. A Spacecraft's P/T plate sits inside the last band, which wraps
+// around it.
+
+const stationBoxes = omit(
+  {
+    ...boxes,
+    // The rules and the bands share the text box.
+    abilities: { x: 390, y: 2766, width: 2471, height: 1170, fontSize: 110 },
+    pt: { ...boxes.pt, x: 2397, y: 3667, fontSize: 100 },
+    ptImage: { x: 2380, y: 3650 },
+  },
+  // The abilities take the place of the rules box.
+  ["rules"],
+) satisfies CardBoxes;
+
+const stationConfig = {
+  textPaddingX: 150,
+  staticTextPaddingX: 0,
+  // Each badge is centered on the text box's left border, 40px left of the
+  // abilities box.
+  badgeOffsetX: -40,
+  // Each band is tinted in the card's P/T color, more strongly from the
+  // second threshold on.
+  bandBacking: {
+    colors: {
+      w: "#d7cda0",
+      u: "#2873be",
+      b: "#786e69",
+      r: "#c84128",
+      g: "#2d914b",
+      m: "#b99614",
+      a: "#96a0aa",
+      c: "#a8a49c",
+      l: "#9c7b5e",
+      v: "#6e4f35",
+    },
+    opacity: [0.18, 0.3],
+  },
+} satisfies StationRenderConfig;
+
+export const stationLayout = {
+  ...regularLayout,
+  boxes: stationBoxes,
+  frameAssets: {
+    ...regularFrameAssets,
+    station: { badge: badges },
+  },
+  stationConfig,
+  // How the column is spaced, in line heights. These are the numbers Card
+  // Anvil spaces a station card by, measured off printed ones, written out so
+  // each can be changed: a frame whose printings are spaced otherwise sets
+  // its own.
+  sectionConfig: {
+    spacing: {
+      lineHeight: 1.315,
+      paragraph: 0.42,
+      // Around the rules above the first threshold.
+      section: { above: 0.8, below: 0.6 },
+      // Around each threshold's text.
+      marked: { above: 1.05, below: 0.6 },
+      // Below the last threshold's text, to the box's bottom.
+      lastBelow: 1.18,
+    },
+  },
+} satisfies LayoutConfig;

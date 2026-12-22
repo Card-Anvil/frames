@@ -1,0 +1,38 @@
+import { type FrameFont } from "@cardanvil/frame-kit";
+
+import symbols from "./ExampleSymbols.otf";
+import medium from "./Montserrat-Medium.ttf";
+import semiBold from "./Montserrat-SemiBold.ttf";
+
+/**
+ * Fonts the frame ships, for its boxes to name in `fontFamily`.
+ *
+ * A family only means something inside this frame: naming "Example Sans"
+ * from a box gets these files, and naming a font the frame does not ship gets
+ * Card Anvil's own font of that name. One entry per weight and style.
+ *
+ * Ship only fonts whose licence lets you redistribute them. Montserrat is
+ * under the SIL Open Font License (`OFL.txt`), and so is Example Symbols,
+ * which Frame Studio built from it.
+ */
+export const fonts = [
+  {
+    family: "Example Sans",
+    src: medium,
+    weight: "normal",
+    style: "normal",
+    postScriptName: "Montserrat-Medium",
+    // Montserrat ships here with no italic face, so flavor and reminder text
+    // are drawn in these upright faces slanted: "slant", the default. A pixel
+    // or display font never drawn to be slanted would say "upright".
+    italicFallback: "slant",
+  },
+  {
+    family: "Example Sans",
+    src: semiBold,
+    weight: "bold",
+    postScriptName: "Montserrat-SemiBold",
+  },
+  /** The showcase variant's mana symbols; see `manaSymbols` there. */
+  { family: "Example Symbols", src: symbols },
+] as const satisfies readonly FrameFont[];

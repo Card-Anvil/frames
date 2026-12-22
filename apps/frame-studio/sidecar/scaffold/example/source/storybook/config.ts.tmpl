@@ -1,0 +1,156 @@
+import {
+  type CardBoxes,
+  type LayoutConfig,
+  type SectionDividerPlacement,
+  type TemplateSettingsConfig,
+  omit,
+} from "@cardanvil/frame-kit";
+
+import { boxes } from "../boxes";
+import sectionDivider from "../misc/sectionDivider.png";
+import { regularFrameAssets, regularLayout } from "../regular/config";
+import * as base from "./base";
+import * as masks from "./masks";
+
+// Adventure, Omen and Prepare cards print a second spell inset in the text
+// box. Its name, cost, type line and rules come from the card's second face;
+// `title`, `mana`, `type` and `rules` keep describing the card itself.
+//
+// An Adventure is drawn two ways, picked by its own `style` setting: in a
+// storybook (the default), or inset on the regular frame. Omen and Prepare
+// cards are always inset.
+
+// ---------------------------------------------------------------------------
+// Storybook
+
+// The text box is an open book: the Adventure on the left page, with a title
+// band (y 2740 to 2925) and a type band (2925 to 3115) above its rules, and
+// the card's own rules on the right page. Each page takes its own colors,
+// through the `adventureRules` and `rules` masks.
+
+const storybookBoxes = {
+  ...boxes,
+  rules: { x: 1680, y: 2780, width: 1190, height: 1150, fontSize: 90 },
+  insetMana: { x: 390, y: 2767, width: 1200, height: 130, fontSize: 45 },
+  insetTitle: {
+    x: 390,
+    y: 2762,
+    width: 1200,
+    height: 140,
+    fontSize: 86,
+  },
+  insetType: { x: 390, y: 2950, width: 1200, height: 140, fontSize: 78 },
+  insetRules: { x: 390, y: 3150, width: 1200, height: 780, fontSize: 90 },
+} satisfies CardBoxes;
+
+/**
+ * A layout's own setting. A select setting whose value names one of the
+ * frame's `alternateLayouts` draws this layout from it: "inset" draws an
+ * Adventure from `alternateLayouts.inset.adventure`.
+ */
+const adventureSettings = {
+  style: {
+    type: "select",
+    label: "Adventure",
+    defaultValue: "storybook",
+    options: ["storybook", "inset"],
+  },
+} as const satisfies TemplateSettingsConfig;
+
+export const storybookLayout = {
+  ...regularLayout,
+  boxes: storybookBoxes,
+  // The land frames have the regular text box, so a land falls back to the
+  // storybook frame of its color instead.
+  frameAssets: { ...omit(regularFrameAssets, ["land"]), base },
+  // `adventureRules` is what makes this a storybook: its pages, and the wings
+  // either side, are colored on their own.
+  masks,
+  templateSettings: adventureSettings,
+} satisfies LayoutConfig;
+
+// ---------------------------------------------------------------------------
+// Inset, on the regular frame
+
+// The regular text box splits into two columns about x 1632, with an upright
+// divider between them. The spell's name, type line and rules are each set
+// off by a divider of their own. Nothing draws these dividers but
+// `sectionDividers`: they stay put whatever the card says.
+
+const TOP = 2770;
+const BOTTOM = 3935;
+const UNDER_NAME_Y = 2930;
+const UNDER_TYPE_Y = 3105;
+const SPLIT_X = 1632;
+const COLUMN_WIDTH = 1190;
+const LEFT_X = 390;
+const RIGHT_X = 1680;
+
+const insetBoxes = (x: number, rulesBottom: number) =>
+  ({
+    insetMana: {
+      x,
+      y: TOP + 8,
+      width: COLUMN_WIDTH,
+      height: 125,
+      fontSize: 45,
+    },
+    insetTitle: {
+      x,
+      y: TOP,
+      width: COLUMN_WIDTH,
+      height: 140,
+      fontSize: 92,
+    },
+    insetType: {
+      x,
+      y: UNDER_NAME_Y + 25,
+      width: COLUMN_WIDTH,
+      height: 130,
+      fontSize: 84,
+    },
+    insetRules: {
+      x,
+      y: UNDER_TYPE_Y + 30,
+      width: COLUMN_WIDTH,
+      height: rulesBottom - (UNDER_TYPE_Y + 30),
+      fontSize: 100,
+    },
+  }) satisfies Partial<CardBoxes>;
+
+const insetDividers = (x: number): SectionDividerPlacement[] => [
+  { x, y: UNDER_NAME_Y, length: COLUMN_WIDTH },
+  { x, y: UNDER_TYPE_Y, length: COLUMN_WIDTH },
+  { x: SPLIT_X, y: TOP, length: BOTTOM - TOP, orientation: "vertical" },
+];
+
+const columnRules = (x: number) => ({
+  x,
+  y: TOP,
+  width: COLUMN_WIDTH,
+  height: BOTTOM - TOP,
+  fontSize: 100,
+});
+
+/** Adventure and Omen: the spell on the left, the card's rules on the right. */
+export const insetLayout = {
+  ...regularLayout,
+  boxes: {
+    ...boxes,
+    ...insetBoxes(LEFT_X, BOTTOM),
+    rules: columnRules(RIGHT_X),
+  },
+  frameAssets: { ...regularFrameAssets, sectionDivider },
+  sectionDividers: insetDividers(LEFT_X),
+} satisfies LayoutConfig;
+
+/**
+ * Prepare: the mirror image, the spell on the right. Its rules stop short of
+ * the P/T plate below them.
+ */
+export const prepareLayout = {
+  ...regularLayout,
+  boxes: { ...boxes, ...insetBoxes(RIGHT_X, 3800), rules: columnRules(LEFT_X) },
+  frameAssets: { ...regularFrameAssets, sectionDivider },
+  sectionDividers: insetDividers(RIGHT_X),
+} satisfies LayoutConfig;

@@ -1,0 +1,233 @@
+import { type CardBoxes, type LayoutConfig, omit } from "@cardanvil/frame-kit";
+
+import { boxes } from "../boxes";
+import { planeswalkerBoxes, planeswalkerLayout } from "../planeswalker/config";
+import * as back from "../regular/back";
+import * as compositeMasks from "../regular/compositeMasks";
+import { regularFrameAssets, regularLayout } from "../regular/config";
+import * as regularMasks from "../regular/masks";
+import * as backIcons from "./back";
+import dfcIcon from "./dfcIcon.png";
+import * as flipsideBack from "./flipsideBack";
+import * as flipsideFront from "./flipsideFront";
+import * as frontIcons from "./front";
+import lessonIcon from "./lessonIcon.png";
+import * as modalBack from "./modalBack";
+import * as modalFront from "./modalFront";
+
+// A double-faced card draws each face from this one layout: `boxes`,
+// `frameAssets` and `masks` for the front, and the `back*` fields for the
+// back. Both faces carry a mark at the left of the title bar, so the title
+// starts past it.
+
+/** The title, moved right of the DFC mark. */
+const titleClearOfMark = { ...boxes.title, x: 540, width: 2390 };
+
+// ---------------------------------------------------------------------------
+// Transform
+
+/** The back face's power and toughness, small, above the front's own. */
+const flipsidePt = {
+  x: 2560,
+  y: 3700,
+  width: 330,
+  height: 110,
+  fontSize: 90,
+  textAlign: "right",
+  opacity: 0.7,
+} as const;
+
+export const transformBoxes = {
+  ...boxes,
+  title: titleClearOfMark,
+  flipsidePt,
+} satisfies CardBoxes;
+
+const transformBackBoxes = omit(transformBoxes, ["flipsidePt"]);
+
+export const transformFrameAssets = {
+  ...regularFrameAssets,
+  /** One mark per `frame_effects` value; the card's own picks which. */
+  dfcIconSet: frontIcons,
+  /** A Lesson draws as a transform front, with this mark in place of one. */
+  lessonIcon,
+} satisfies LayoutConfig["frameAssets"];
+
+export const transformBackFrameAssets = {
+  ...regularFrameAssets,
+  /** The darker back-face frames. */
+  base: back,
+  dfcIconSet: backIcons,
+  /**
+   * The single mark from before `dfcIconSet`, drawn when the set has no
+   * mark for the card. This set has all eight, so it is never reached.
+   */
+  dfcIcon,
+} satisfies LayoutConfig["frameAssets"];
+
+export const transformLayout = {
+  ...regularLayout,
+  boxes: transformBoxes,
+  frameAssets: transformFrameAssets,
+  backBoxes: transformBackBoxes,
+  backFrameAssets: transformBackFrameAssets,
+  backMasks: regularMasks,
+  // The dot at the start of the type line on a face with a color indicator
+  // and no mana cost, as the back of a transforming card usually is. Card
+  // Anvil draws it without this too; each field here replaces one default.
+  colorIndicator: {
+    // The values below are the defaults for this type box, which are a
+    // printed card's: Card Anvil measured them from scans.
+    //
+    // The dot's width, its ring included. The default is 1.02 of the type
+    // box's `fontSize`: give it when your type font's capitals are larger or
+    // smaller than M15's at 106.
+    size: 108,
+    // Right of the type box's left edge, and down from its middle. The
+    // defaults, -0.136 and -0.028 of `size`, put it a little left of the box
+    // and a little below the middle of the type line's capitals.
+    x: -15,
+    y: -3,
+    // Between the dot and the type line. The default is 0.45 of `size`.
+    gap: 49,
+    // The ring, and the lines between wedges, which are 0.48 as wide. The
+    // default ring is a twelfth of `size`, or none in a type box with an
+    // outline, which outlines the dot instead.
+    ringColor: "#000000",
+    ringWidth: 9,
+    // The band the dot sits sunk in, white toward its light and black away
+    // from it: `false` draws none. `light` is in degrees clockwise from the
+    // right, 90 below. The default is a quarter of `size` wide, lit from below.
+    bevel: { width: 27, light: 90 },
+    // A wedge per color, in the order cards print them.
+    colors: {
+      W: "#f6f4ee",
+      U: "#0075b1",
+      B: "#3f4038",
+      R: "#d2453d",
+      G: "#097445",
+    },
+  },
+} satisfies LayoutConfig;
+
+// ---------------------------------------------------------------------------
+// Modal DFC
+
+/**
+ * A modal DFC shows the other face's type line and mana cost in a badge under
+ * the bottom-left of its text box (`flipside`, in the other face's color), or
+ * its rules when the other face is a land and has no mana cost.
+ */
+const modalBoxes = {
+  ...boxes,
+  title: titleClearOfMark,
+  rules: { ...boxes.rules, height: 1060 },
+  flipsideType: {
+    x: 390,
+    y: 3858,
+    width: 1250,
+    height: 125,
+    fontSize: 70,
+    color: "white",
+  },
+  // The pips' size comes from `height`, not `fontSize`.
+  flipsideManaCost: {
+    x: 420,
+    y: 3866,
+    width: 1220,
+    height: 110,
+    fontSize: 20,
+    color: "white",
+    textAlign: "right",
+    shadow: false,
+  },
+  flipsideRules: {
+    x: 420,
+    y: 3866,
+    width: 1220,
+    height: 110,
+    fontSize: 66,
+    color: "white",
+    textAlign: "right",
+  },
+} satisfies CardBoxes;
+
+/** The back face's badges are light, so their text is black. */
+const modalBackBoxes = {
+  ...modalBoxes,
+  flipsideType: { ...modalBoxes.flipsideType, color: "black" },
+  flipsideRules: { ...modalBoxes.flipsideRules, color: "black" },
+} satisfies CardBoxes;
+
+export const modalLayout = {
+  ...regularLayout,
+  boxes: modalBoxes,
+  frameAssets: {
+    ...regularFrameAssets,
+    /** The face's mark, by the face's own color. */
+    dfcIconColorSet: modalFront,
+    flipside: flipsideFront,
+  },
+  // A transforming modal DFC (one that is both, like King T'Challa) builds
+  // its front from this frame's top half and the transform frame's bottom
+  // half: `topHalf` here, `bottomHalf` in `compositeMasks`. The composited
+  // face has crown and border cutouts of its own.
+  masks: {
+    ...regularMasks,
+    topHalf: compositeMasks.topHalf,
+    legendaryTransform: compositeMasks.legendaryTransform,
+    noBorderTransform: compositeMasks.noBorderTransform,
+  },
+  compositeFrameAssets: transformFrameAssets,
+  compositeMasks: {
+    ...regularMasks,
+    bottomHalf: compositeMasks.bottomHalf,
+  },
+  backBoxes: modalBackBoxes,
+  backFrameAssets: {
+    ...regularFrameAssets,
+    base: back,
+    dfcIconColorSet: modalBack,
+    flipside: flipsideBack,
+  },
+  backMasks: regularMasks,
+} satisfies LayoutConfig;
+
+// ---------------------------------------------------------------------------
+// Double-faced planeswalkers
+
+// The planeswalker face of a double-faced card, on either side. Card Anvil
+// draws the other face, when it is not a planeswalker, through `transform`
+// or `modal_dfc`.
+
+const dfcPlaneswalkerBoxes = {
+  ...planeswalkerBoxes,
+  title: { ...planeswalkerBoxes.title, x: 540, width: 2390 },
+} satisfies CardBoxes;
+
+export const transformPlaneswalkerLayout = {
+  ...planeswalkerLayout,
+  boxes: dfcPlaneswalkerBoxes,
+  frameAssets: { ...planeswalkerLayout.frameAssets, dfcIconSet: frontIcons },
+  backBoxes: dfcPlaneswalkerBoxes,
+  backFrameAssets: {
+    ...planeswalkerLayout.frameAssets,
+    dfcIconSet: backIcons,
+  },
+  backMasks: planeswalkerLayout.masks,
+} satisfies LayoutConfig;
+
+export const modalPlaneswalkerLayout = {
+  ...planeswalkerLayout,
+  boxes: dfcPlaneswalkerBoxes,
+  frameAssets: {
+    ...planeswalkerLayout.frameAssets,
+    dfcIconColorSet: modalFront,
+  },
+  backBoxes: dfcPlaneswalkerBoxes,
+  backFrameAssets: {
+    ...planeswalkerLayout.frameAssets,
+    dfcIconColorSet: modalBack,
+  },
+  backMasks: planeswalkerLayout.masks,
+} satisfies LayoutConfig;

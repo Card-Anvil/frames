@@ -1,0 +1,140 @@
+import {
+  type Frame,
+  type LayoutConfig,
+  withCollectorInfoDefaults,
+} from "@cardanvil/frame-kit";
+
+import { collectorInfo } from "./boxes";
+import {
+  modalLayout,
+  modalPlaneswalkerLayout,
+  transformLayout,
+  transformPlaneswalkerLayout,
+} from "./dfc/config";
+import { fonts } from "./fonts";
+import { planeswalkerLayout } from "./planeswalker/config";
+import preview from "./preview.png";
+import { regularLayout, tokenLayout } from "./regular/config";
+import {
+  sagaCreatureLayout,
+  sagaLayout,
+  sagaTransformCreatureLayout,
+  sagaTransformLayout,
+} from "./saga/config";
+import { caseLayout, classLayout } from "./sectioned/config";
+import { settings } from "./settings";
+import {
+  extendedTokenLayout,
+  flipApartLayout,
+  floatingLayout,
+  openPlaneswalkerLayout,
+  plainStationLayout,
+} from "./showcase/config";
+import { stationLayout } from "./station/config";
+import {
+  insetLayout,
+  prepareLayout,
+  storybookLayout,
+} from "./storybook/config";
+import { withTextless } from "./textless/config";
+import {
+  aftermathLayout,
+  battleLayout,
+  flipLayout,
+  splitLayout,
+} from "./turned/config";
+
+/** Every layout gets the collector line in `boxes.ts`, unless it brings its own. */
+const withCollector = <T extends LayoutConfig>(layout: T) =>
+  withCollectorInfoDefaults(layout, collectorInfo);
+
+/**
+ * Made from Frame Studio's example, which shows every layout and option
+ * frame-kit offers working. Remove what yours does not need and replace the
+ * art one image at a time, running `pnpm validate` after each change.
+ *
+ * The art is placeholder art Frame Studio drew, every image labelled with
+ * what it is. Your own frame's art is simply the images you put in its
+ * folders: replace each one, keeping its name.
+ *
+ * `as const satisfies Frame` is the idiom: `satisfies` checks this against the
+ * contract, `as const` keeps the literal types.
+ */
+export const exampleFrame = {
+  name: "Example",
+  description: "Every layout and option, in placeholder art.",
+  previewImage: preview,
+  tags: ["Custom"],
+  // A frame marked disabled is not offered in the app.
+  disabled: false,
+  templateSettings: settings,
+  fonts,
+  config: {
+    // The sheet the boxes are measured on. This is the default, so leaving
+    // it out means the same.
+    canvas: { width: 3264, height: 4440 },
+    layouts: {
+      /** Ordinary creatures, spells, artifacts and lands. */
+      normal: withCollector(regularLayout),
+      /** Tokens, and each face of a double-faced token. */
+      token: withCollector(tokenLayout),
+      /** A Spacecraft's or a Planet's rules, then a band for each threshold. */
+      normal_station: withCollector(stationLayout),
+
+      normal_planeswalker: withCollector(planeswalkerLayout),
+      transform_planeswalker: withCollector(transformPlaneswalkerLayout),
+      modal_dfc_planeswalker: withCollector(modalPlaneswalkerLayout),
+
+      transform: withCollector(transformLayout),
+      modal_dfc: withCollector(modalLayout),
+
+      saga: withCollector(sagaLayout),
+      saga_creature: withCollector(sagaCreatureLayout),
+      saga_transform: withCollector(sagaTransformLayout),
+      saga_transform_creature: withCollector(sagaTransformCreatureLayout),
+
+      class: withCollector(classLayout),
+      case: withCollector(caseLayout),
+
+      /** In a storybook, or inset by the layout's own "Adventure" setting. */
+      adventure: withCollector(storybookLayout),
+      omen: withCollector(insetLayout),
+      prepare: withCollector(prepareLayout),
+
+      battle: withCollector(battleLayout),
+      split: withCollector(splitLayout),
+      aftermath: withCollector(aftermathLayout),
+      flip: withCollector(flipLayout),
+    },
+    // Configs used in place of `layouts` when a setting names them. Each key
+    // is a value of the "Frame variant" setting, or of a layout's own select
+    // setting, and lists only the layouts it changes: any other layout keeps
+    // its normal config.
+    alternateLayouts: {
+      textless: {
+        normal: withCollector(withTextless(regularLayout)),
+        token: withCollector(withTextless(tokenLayout)),
+        transform: withCollector(withTextless(transformLayout)),
+        modal_dfc: withCollector(withTextless(modalLayout)),
+        saga_transform: withCollector(withTextless(sagaTransformLayout)),
+        saga_transform_creature: withCollector(
+          withTextless(sagaTransformCreatureLayout),
+        ),
+      },
+      showcase: {
+        normal: floatingLayout,
+        token: withCollector(extendedTokenLayout),
+        normal_planeswalker: withCollector(openPlaneswalkerLayout),
+        normal_station: withCollector(plainStationLayout),
+        flip: withCollector(flipApartLayout),
+      },
+      // Named by the Adventure's own "Adventure" setting.
+      inset: {
+        adventure: withCollector(insetLayout),
+      },
+    },
+    // Fields Card Anvil should not offer for this frame's cards:
+    // "setSymbol" and "collectorInfo". This frame uses both.
+    disabledFields: [],
+  },
+} as const satisfies Frame;
