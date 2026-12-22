@@ -357,7 +357,8 @@ The sections are `base`, the overlays drawn through the `pinlines`, `rules` and
 color is one of the [colors](#colors), or `{ from }` one of the card's:
 `background`, `pinlines`, `twins` or `identity`. A two-color pair splits
 across a masked section or a banner; the base frame and the P/T plate, drawn in
-one color, take gold (`m`) for a pair.
+one color, take gold (`m`) for a pair. A rule with `halves: true` halves the
+base between the pair's two colors instead.
 
 Etched paints its body through the `pinlines` mask, but an artifact's body,
 crown and nickname banner stay the artifact color whatever the card's colors,
@@ -377,8 +378,8 @@ sectionColors: [
 
 Rules are read in order, and the first one whose `when` holds decides each
 section it names. A section no rule decides keeps its usual color. A two-color
-hybrid's halves keep theirs for the base, pinlines, text box and bars; the
-decorations follow the rules either way.
+hybrid's halves keep theirs for the base, pinlines, text box and bars unless
+the rule has `hybrids: true`; the decorations follow the rules either way.
 
 A layout with no `pinlines` mask cannot split a two-color card's pinlines, so
 it halves the base frame into the card's two colors instead. A rule that
@@ -387,6 +388,10 @@ decides `base` stops that. Retro, whose two-color cards are printed on gold:
 ```ts
 sectionColors: [{ sections: ["base"], color: "m", when: { frameColor: "m" } }],
 ```
+
+Retro also lets the user choose, with rules before that one that read its
+Multicolor Frame setting: one with `halves` splits every two-color card, one
+with `hybrids` puts hybrids on gold too. See `frame-retro/src/regular/config.ts`.
 
 ## Frames without frame art
 

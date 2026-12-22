@@ -7,7 +7,7 @@ import {
 } from "@cardanvil/frame-kit";
 
 import preview from "./preview.png";
-import { regularLayoutConfig } from "./regular/config";
+import { multicolorFrameOptions, regularLayoutConfig } from "./regular/config";
 
 // Matches M15's collector info bounds — the Retro boxes were copied from M15
 // as a starting point and share its canvas size.
@@ -33,6 +33,14 @@ export const retroSettings = {
     type: "boolean",
     label: "No Border",
     defaultValue: false,
+  },
+  multicolorFrame: {
+    type: "select",
+    label: "Multicolor Frame",
+    helperText:
+      "Split Frame splits every two-color card down the middle. Gold Frame prints hybrids on gold too. Three or more colors are always gold.",
+    defaultValue: multicolorFrameOptions.default,
+    options: Object.values(multicolorFrameOptions),
   },
   dividerBarStyle: {
     type: "select",

@@ -81,6 +81,23 @@ const boxes: CardBoxes = {
   },
 };
 
+/**
+ * The `multicolorFrame` setting's options, as the dropdown shows them.
+ *
+ * - Default: hybrids and two-color artifacts are halved between their colors,
+ *   every other multicolor card is gold.
+ * - Split Frame: every two-color card is halved.
+ * - Gold Frame: every multicolor card is gold.
+ */
+export const multicolorFrameOptions = {
+  default: "Default",
+  split: "Split Frame",
+  gold: "Gold Frame",
+} as const;
+
+/** A card of exactly two colors, whatever else it is: a hybrid, an artifact, a land. */
+const twoColors = { 1: ["w", "u", "b", "r", "g"] } as const;
+
 export const regularLayoutConfig: LayoutConfig = {
   boxes,
   frameAssets: {
@@ -88,9 +105,27 @@ export const regularLayoutConfig: LayoutConfig = {
     land,
   },
   masks,
-  // Retro frames print a two-color card on plain gold. With no pinlines mask
-  // it would otherwise be halved into its two colors; hybrids still are.
   sectionColors: [
+    {
+      sections: ["base"],
+      color: { from: "pinlines" },
+      halves: true,
+      when: {
+        settings: { multicolorFrame: multicolorFrameOptions.split },
+        pinlines: twoColors,
+      },
+    },
+    {
+      sections: ["base"],
+      color: "m",
+      hybrids: true,
+      when: {
+        settings: { multicolorFrame: multicolorFrameOptions.gold },
+        pinlines: twoColors,
+      },
+    },
+    // Retro frames print a two-color card on plain gold. With no pinlines mask
+    // it would otherwise be halved into its two colors; hybrids still are.
     { sections: ["base"], color: "m", when: { frameColor: "m" } },
   ],
 };
