@@ -414,6 +414,13 @@ export const PlaneswalkerRenderConfigSchema = z.object({
    */
   separatorOffsetY: z.number().optional(),
   /**
+   * How far each stronger band fades into the weaker one beside it before the
+   * two meet, in px, in place of the separator between them. Printed
+   * extended-art planeswalkers fade over about 100. Leave it out for the
+   * separator's torn edge.
+   */
+  bandFade: z.number().optional(),
+  /**
    * Draw the translucent bands (and separators) behind the abilities.
    * Defaults to true. Turn it off for a frame whose art shows through the
    * ability box, and give the abilities box an outline so the text reads.

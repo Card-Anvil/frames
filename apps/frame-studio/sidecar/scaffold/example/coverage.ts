@@ -26,6 +26,7 @@ const EXEMPT_FIELDS: Readonly<Record<string, string>> = {
   backTallMasks: "newer than the frame-kit the template pins",
   devoid: "newer than the frame-kit the template pins",
   devoidArt: "newer than the frame-kit the template pins",
+  bandFade: "newer than the frame-kit the template pins",
 };
 
 /** Layouts the example does not draw, and why. Every other layout must be in it. */
