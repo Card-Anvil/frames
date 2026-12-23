@@ -48,6 +48,56 @@ describe("Extended Art frame", () => {
     expect(color(false)).toBe("white");
     expect(color(true)).toBe("black");
   });
+
+  it("draws the transform and modal double-faced layouts", () => {
+    expect(Object.keys(extendedFrame.config.layouts)).toEqual([
+      "normal",
+      "transform",
+      "modal_dfc",
+    ]);
+  });
+
+  // The cut and the shadow follow the name bar, which has the circle at one
+  // end or the other. A face left on another's mask would lose its circle.
+  it("cuts and shades each face round its own name bar", () => {
+    const { normal, transform, modal_dfc } =
+      FrameSchema.parse(extendedFrame).config.layouts;
+    const masks = [
+      normal?.masks?.extended,
+      transform?.masks?.extended,
+      transform?.backMasks?.extended,
+      modal_dfc?.masks?.extended,
+    ];
+    const overlays = [
+      normal?.frameAssets.extendedOverlay,
+      transform?.frameAssets.extendedOverlay,
+      transform?.backFrameAssets?.extendedOverlay,
+      modal_dfc?.frameAssets.extendedOverlay,
+    ];
+    for (const set of [masks, overlays]) {
+      expect(set).not.toContain(undefined);
+      expect(new Set(set).size).toBe(4);
+    }
+    // Both modal faces have the point at the left.
+    expect(modal_dfc?.backMasks?.extended).toBe(modal_dfc?.masks?.extended);
+    expect(modal_dfc?.backFrameAssets?.extendedOverlay).toBe(
+      modal_dfc?.frameAssets.extendedOverlay,
+    );
+  });
+
+  // No transform card has devoid, so M15 has no devoid frames for one.
+  it("runs the art behind the see-through colorless and devoid frames", () => {
+    const { normal, transform, modal_dfc } = extendedFrame.config.layouts;
+    for (const layout of [normal, transform, modal_dfc]) {
+      expect(layout.colorArtOverrides?.c?.height).toBeGreaterThan(
+        layout.boxes.art.height,
+      );
+    }
+    for (const layout of [normal, modal_dfc]) {
+      expect(layout.frameAssets.devoid).toBeDefined();
+      expect(layout.devoidArt).toEqual(layout.colorArtOverrides?.c);
+    }
+  });
 });
 
 describe("frame.meta.json", () => {

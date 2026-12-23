@@ -11,9 +11,11 @@ export {
   sagaSettings,
 } from "./index";
 
+export { mdfcLayoutConfig } from "./mdfc/config";
 export {
   planeswalkerAbilityIcons,
   planeswalkerLayoutConfig,
 } from "./planewalker/config";
-export { regularLayoutConfig } from "./regular/config";
+export { normalLayoutConfig, regularLayoutConfig } from "./regular/config";
 export { sagaLayoutConfig } from "./saga/config";
+export { transformLayoutConfig } from "./transform/config";

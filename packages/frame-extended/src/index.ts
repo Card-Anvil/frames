@@ -5,7 +5,11 @@ import {
   defaultSettings,
 } from "@cardanvil/frame-m15/extend";
 
-import { extendedLayoutConfig } from "./config";
+import {
+  extendedLayoutConfig,
+  extendedMdfcLayoutConfig,
+  extendedTransformLayoutConfig,
+} from "./config";
 import extendedPreview from "./preview.jpg";
 
 export const extendedFrame = {
@@ -17,6 +21,14 @@ export const extendedFrame = {
     layouts: {
       normal: withCollectorInfoDefaults(
         extendedLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      transform: withCollectorInfoDefaults(
+        extendedTransformLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      modal_dfc: withCollectorInfoDefaults(
+        extendedMdfcLayoutConfig,
         defaultCollectorInfoBounds,
       ),
     },
