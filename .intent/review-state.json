@@ -6184,15 +6184,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/coverage.ts": {
-      "fingerprint": "db5f7d6792f72efed8080efcb127a104fea3696eb324db3ed5e84decb4b81096",
+      "fingerprint": "42a1d48f0f9ea729f6a974ed86f3af4ebba712817ec44add8b080a5bfad8c28b",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "bf26184d4de7288f3bbcfb56b90608f82c52fad617e96bfda7aaabf2c95f3f6b"
+        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "a8f6097662bd4fa28434e98445c6e50a642713be0f25b8bab549687a122b217d"
       },
-      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "head": "a51c62ecac043d75edc9e63f627b1b12f0b19a18",
       "outcome": "no-change",
-      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "reason": "The example frame's coverage check exempts the keys of an option it already skips. No skill covers that check.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at a51c62ecac043d75edc9e63f627b1b12f0b19a18"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/encodePng.test.ts": {
