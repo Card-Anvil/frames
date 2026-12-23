@@ -3,7 +3,7 @@
   "baseline": "7a35b7236c5eda9a0ee7abc75aac5f20e4e5c255",
   "items": {
     "skill:packages/frame-kit/skills/psd-import/SKILL.md": {
-      "fingerprint": "9fda479fcd7883fe9b0b2971fd6af9d981aff5168136e3e851fa76e4b9a796c6",
+      "fingerprint": "e2053b5f7d659eb079a65302644e9347382652cbbdd97ec0c956858749946242",
       "snapshot": {
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
         "packages/frame-kit/skills/psd-import/SKILL.md": "9a14f418ebd7ec972096c6907e5c3190be0e94e57cc15ed0a1665871df1cd0ef",
@@ -16,17 +16,17 @@
         "packages/frame-kit/src/cli/psd/png.ts": "dac3540669f68979a4a6e5f9022e8e6177f2498b8d9e9577a49be4a8b2668522",
         "packages/frame-kit/src/cli/psd/recipe.test.ts": "a00c0a2b9431f33a5d22baeb384aea83e09450662d13959d56e060530f708bc3",
         "packages/frame-kit/src/cli/psd/recipe.ts": "6d54c7e3a49f45214af48ae4af0df65b3e6189c5fb714998f8f659dcdb2dbdec",
-        "packages/frame-kit/src/layout/frameLayers.ts": "713651844be9b6bd5c06a59d1f11a16f990ba2b7623ba1831c5fe94a803ef128"
+        "packages/frame-kit/src/layout/frameLayers.ts": "3548e13d4458ee24e9e5ed08c44766e3976a195710f81670cc4bf79c1e7e74d5"
       },
-      "head": "7a35b7236c5eda9a0ee7abc75aac5f20e4e5c255",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "Release frame-kit 0.15.0: version and library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 7a35b7236c5eda9a0ee7abc75aac5f20e4e5c255"
+        "Changed: packages/frame-kit/src/layout/frameLayers.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "5852527f65b3c2642d67d605e44bc15e807a39e2155ac53b35819341b40ae1df",
+      "fingerprint": "3b64d46d31f8de7480ff1d2531f2cc662738fc7e0dc15aab2669397f1e078fc5",
       "snapshot": {
         "_artifacts/domain_map.yaml": "2075725799e1e1556f61a94d1a800f40ec771ac4221a25be65779663a96f536e",
         "_artifacts/skill_spec.md": "90dc46cb6ca360c2e033ca00403faed9de5060b5b94f681a8cfb4a26c4114eee",
@@ -42,13 +42,13 @@
         "packages/frame-kit/src/cli/psd/png.ts": "dac3540669f68979a4a6e5f9022e8e6177f2498b8d9e9577a49be4a8b2668522",
         "packages/frame-kit/src/cli/psd/recipe.test.ts": "a00c0a2b9431f33a5d22baeb384aea83e09450662d13959d56e060530f708bc3",
         "packages/frame-kit/src/cli/psd/recipe.ts": "6d54c7e3a49f45214af48ae4af0df65b3e6189c5fb714998f8f659dcdb2dbdec",
-        "packages/frame-kit/src/layout/frameLayers.ts": "713651844be9b6bd5c06a59d1f11a16f990ba2b7623ba1831c5fe94a803ef128"
+        "packages/frame-kit/src/layout/frameLayers.ts": "3548e13d4458ee24e9e5ed08c44766e3976a195710f81670cc4bf79c1e7e74d5"
       },
-      "head": "7a35b7236c5eda9a0ee7abc75aac5f20e4e5c255",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "Release frame-kit 0.15.0: version and library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 7a35b7236c5eda9a0ee7abc75aac5f20e4e5c255"
+        "Changed: packages/frame-kit/src/layout/frameLayers.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:.prettierignore": {
@@ -64,15 +64,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "979aedfeaeb550e8149955c8133eca166f2f9c24e47718a2dbfe47b9ef3ab41b",
+      "fingerprint": "cad9e914488766b0a6f843c1738906c105eec736cc6a5354127214efe525359a",
       "snapshot": {
-        "README.md": "7d621cb9bfbab0b2e27650e553809acd2d0d5d918277f6c1761f48b2aa58740a"
+        "README.md": "82d594c6e835f1786a1bc18917ba16cfcf5eb2b1f0b1f0ff8559e39fca57be74"
       },
-      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: README.md at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+        "Changed: README.md at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -184,37 +184,39 @@
       ]
     },
     "source:packages/frame-kit/src/layout/frameLayers.test.ts": {
-      "fingerprint": "36ba539d65d8c28a9c58ba97ddf648b2e75c0a5133dadaff0ff51a5d128ab0e2",
+      "fingerprint": "1e682dcd6efaf8768ad0769c27c52ae1ca2cb010802f158a9642abd0782a4324",
       "snapshot": {
-        "packages/frame-kit/src/layout/frameLayers.test.ts": "7782fa763607e5c0691e2bc4dd8a01fbddec6dbc9f5f1328e5bdc980b87f159e"
+        "packages/frame-kit/src/layout/frameLayers.test.ts": "0367e83bdbe6b977f4e9c401bd638ef496898279882969e9a4bc9bc2080c2fe3"
       },
-      "head": "dc6205c0302ac3881808c2056659fb1de6d967ee",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "Re-recorded after merging trunk's crown cutting. This PR's hybrid condition on RenderCondition lets a sectionColors rule reach hybrids and halve a base, Retro gains a Multicolor Frame setting, and Frame Studio falls back on a shared right-half mask. psd-import already tells authors to ship no rightHalf and says nothing about sectionColors rules or render conditions, and trunk's crown guidance is untouched, so no skill guidance changes.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/frameLayers.test.ts at dc6205c0302ac3881808c2056659fb1de6d967ee"
+        "Changed: packages/frame-kit/src/layout/frameLayers.test.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:packages/frame-kit/src/layout/index.ts": {
-      "fingerprint": "ed52cf36b3cb1d1b2e54760fccff3c2aa1a096e92c80f18ce742577da4473062",
+      "fingerprint": "b0b1ace5159f64c222a1334baaebf2bd9ec8baf874a0332b65f39e8f8fea243f",
       "snapshot": {
-        "packages/frame-kit/src/layout/index.ts": "0b5366c03b7f0b098db9b017a2e06c034d5dfabc990a756cf24a7fec8f3f8ed1"
+        "packages/frame-kit/src/layout/index.ts": "be8fe979ba115ee6efbd43f9119fe8c043d74cb9c32414086ce51513a11d88e4"
       },
-      "head": "c91570ef4c647276e89adf5a060213e42ea389e1",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "The color indicator is a layout render option the app draws. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no layout render options, so its guidance does not change.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/index.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+      ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "969f58b808e415dd6e14b8c44f75f1e1d3e9452b0bd1812631537ccea8ee4491",
+      "fingerprint": "ba18b8a2b7da75488c03298f98803b6042f6835a52b6bf64c7e26295d65d977c",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "e8849e16095276c7aec8e5c687d6d6db1b2926ab337e3d2b5eaa006dfa7ff997"
+        "packages/frame-kit/src/manifest/contract.ts": "8444c04dc468d2fa2b036645074456d1fef8b1e229144decd736d5ee43b2a822"
       },
-      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+        "Changed: packages/frame-kit/src/manifest/contract.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
@@ -278,15 +280,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frame.ts": {
-      "fingerprint": "42928db1649b2c751269d88730d10f6f0fb92af2ac019044bb4605563a67856c",
+      "fingerprint": "b097f68a50f77ae0b4110220d998c23436c9130f7b02a522248bf5777d5b1a99",
       "snapshot": {
-        "packages/frame-kit/src/schema/frame.ts": "361f5f620e2f656a8ea7864c646b381a991a4b5c1f74660eaa8b1de859e04bc5"
+        "packages/frame-kit/src/schema/frame.ts": "2a2bcdf641f19a452ddea73a29e1f888339c19c5ac981e9052ae29aa9880aa9b"
       },
-      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+        "Changed: packages/frame-kit/src/schema/frame.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:packages/frame-kit/src/schema/index.ts": {
@@ -338,15 +340,15 @@
       ]
     },
     "source:packages/frame-retro/src/regular/config.ts": {
-      "fingerprint": "1d862bdc4b958618bb5882109de70ad4cc2bf37060a938969efc03bd9cc5713c",
+      "fingerprint": "4ee2ef2d0b58badd78b4a912675816f21f4c5c957577802b615292c5e65d81a9",
       "snapshot": {
-        "packages/frame-retro/src/regular/config.ts": "27d6bac4362dc8945dc831a4b1c9d8c773ecd6dc58c1e15bb37cc2e19a9339ab"
+        "packages/frame-retro/src/regular/config.ts": "63fa16ced762b28f21b38161ccce529b4d0f057b68b7692e5073a65d0a17746b"
       },
-      "head": "dc6205c0302ac3881808c2056659fb1de6d967ee",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "Re-recorded after merging trunk's crown cutting. This PR's hybrid condition on RenderCondition lets a sectionColors rule reach hybrids and halve a base, Retro gains a Multicolor Frame setting, and Frame Studio falls back on a shared right-half mask. psd-import already tells authors to ship no rightHalf and says nothing about sectionColors rules or render conditions, and trunk's crown guidance is untouched, so no skill guidance changes.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-retro/src/regular/config.ts at dc6205c0302ac3881808c2056659fb1de6d967ee"
+        "Changed: packages/frame-retro/src/regular/config.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:packages/frame-kit/src/layout/manaSlot.test.ts": {
@@ -768,25 +770,27 @@
       "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
     },
     "source:packages/frame-kit/src/layout/assetPlacement.ts": {
-      "fingerprint": "ec67ab1b1e80ba96b1f7887fade14572c6c1e69699d30e892a3fb989527f1c5e",
+      "fingerprint": "59bd14db09d9d1643ce77cd9d8ab5ef7b3d9c469cfbc9a8d332d9c42edb0137e",
       "snapshot": {
-        "packages/frame-kit/src/layout/assetPlacement.ts": "9a59278ec0e1200f50404b2e1a39fd25b428b494cc9ec72167f5ef7f92ea2f07"
+        "packages/frame-kit/src/layout/assetPlacement.ts": "7db010f63c37c83e75cd5132a66217e05b77ab167ebb8c481400ab33464e2173"
       },
-      "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/assetPlacement.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+      ]
     },
     "source:packages/frame-kit/src/schema/frameAssets.ts": {
-      "fingerprint": "4c4ff9b9791905a4fbc1c2e76991a0db7d06ce82ac7c3c364f1ef20a2a307209",
+      "fingerprint": "d1a602877694fff1ade99629e34137d6735a5ce81f6624104ffff12a5ca35a17",
       "snapshot": {
-        "packages/frame-kit/src/schema/frameAssets.ts": "6af298da7f11854cb0865111f02a416ea479275b8708e2034bba25253c79d303"
+        "packages/frame-kit/src/schema/frameAssets.ts": "08e14bd440fe51197ffc10ef9d07562513a341d8acb2283ee80c0cb0b5938221"
       },
-      "head": "8b0af49b3d4c482b769ce2151594309f5a5df3c5",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "Tooling switch from eslint/prettier to oxlint/oxfmt: recipe.md is re-wrapped only, and the other files are lint config and comments. The skill's guidance is unchanged.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frameAssets.ts at 8b0af49b3d4c482b769ce2151594309f5a5df3c5"
+        "Changed: packages/frame-kit/src/schema/frameAssets.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:packages/frame-kit/src/schema/layout.ts": {
@@ -3288,15 +3292,15 @@
       ]
     },
     "source:packages/frame-kit/src/studio/boxSets.test.ts": {
-      "fingerprint": "c1c034d5f31fc33bd4ea74672ba8dde32e5cefc73088a9ce772e007ce7c2606b",
+      "fingerprint": "084e9e7d3ee54a5064ea8cdaa6d1e36ff52dabbb61296d4677a9bdc0cbeb19f9",
       "snapshot": {
-        "packages/frame-kit/src/studio/boxSets.test.ts": "19fc35c0d6af5a1e3b903b393605f4c5b17f54e08124f217cc4199de13a9cdc3"
+        "packages/frame-kit/src/studio/boxSets.test.ts": "39502638c26f7c0b0252a20a521a9832b2043e726d532aa6660d3f774aaf14ec"
       },
-      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-kit/src/studio/boxSets.test.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+        "Changed: packages/frame-kit/src/studio/boxSets.test.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:packages/frame-kit/src/studio/boxSets.ts": {
@@ -6180,15 +6184,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/coverage.ts": {
-      "fingerprint": "e2b7c83b6b2cdae469c9eb760092961384e8588410e3fc1a2a799d8d2881249d",
+      "fingerprint": "db5f7d6792f72efed8080efcb127a104fea3696eb324db3ed5e84decb4b81096",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "64d866fdfabe339f2a64958af1f5c7f603d8e64fc3161d110cdd296acc1b05e4"
+        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "bf26184d4de7288f3bbcfb56b90608f82c52fad617e96bfda7aaabf2c95f3f6b"
       },
-      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/encodePng.test.ts": {
@@ -6648,39 +6652,39 @@
       ]
     },
     "source:packages/frame-m15/src/index.test.ts": {
-      "fingerprint": "3dd659efccb93b750be7e687bf29eb1544d3191ea03c541beaa392145ad81078",
+      "fingerprint": "d3dacbb95c43420c9eff0011810355b3924582ca9e0f25e47cf5897189c0f48e",
       "snapshot": {
-        "packages/frame-m15/src/index.test.ts": "577152c6c850fc8c3d3eee4792cd10dc8d005842fb14cc8a9b816b9ee29376b4"
+        "packages/frame-m15/src/index.test.ts": "e7b951e68e229f95db38b01f0cf5f065fa828f9561e3dbb985b2bb11eaf16ffe"
       },
-      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.test.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+        "Changed: packages/frame-m15/src/index.test.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:packages/frame-m15/src/index.ts": {
-      "fingerprint": "6e00caa49eb9245daea989a6c6c081bdba3f6eccdf9056948e6ca38c98a1dbbf",
+      "fingerprint": "bf45fef9105bb800978882f59b16fc0ff25b9d5ec41aa537158d116cd55ad988",
       "snapshot": {
-        "packages/frame-m15/src/index.ts": "764717ea4119010bb88d93ecc60f07ff3372f05a2b93f9aa3839a47f22f6123a"
+        "packages/frame-m15/src/index.ts": "a6e2a3f0a4c2ebceb722edfd5b21e878ed2451f39cc0d3a9dfd5540ecff1ebda"
       },
-      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+        "Changed: packages/frame-m15/src/index.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:packages/frame-m15/src/mdfc/config.ts": {
-      "fingerprint": "a9b1177a94055a541d3ac6f7dee28ea75824acded729b4bc78f1b7ba8f138845",
+      "fingerprint": "410d21e35b325ef4bfa5caf13b20dcbc751cd6d4140982648e47eaacbf58397d",
       "snapshot": {
-        "packages/frame-m15/src/mdfc/config.ts": "71f132a9f64d0107d8312cf970cbeb5cf25229b37c4d94f28c04f9e95c5bdfe7"
+        "packages/frame-m15/src/mdfc/config.ts": "6fe736b28c62a913dda809a9a2d1c200e3dd020bdd5dfc07b7ab2b6b947b3054"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-m15/src/mdfc/config.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/mdfc/config.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:packages/frame-m15/src/mdfc/flipside/back/a.png": {
@@ -6732,15 +6736,15 @@
       ]
     },
     "source:packages/frame-m15/src/mdfc/flipside/back/index.ts": {
-      "fingerprint": "adf0f016306bf0991f01469f5a4a0105e4f0611501f0320e3a794f7907cc2a9a",
+      "fingerprint": "5a85d0389458b1503929d04590bb826952da59090ba1a2c945992a9d2713bc92",
       "snapshot": {
-        "packages/frame-m15/src/mdfc/flipside/back/index.ts": "48c01f3555bf1138b223c6707873ac743ddbfc51c9794a5f5d21244393ee463f"
+        "packages/frame-m15/src/mdfc/flipside/back/index.ts": "3dbe7302d056e8305ac482a72ad8f348c76e6055ffddceea3ba19fedbccff145"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-m15/src/mdfc/flipside/back/index.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/mdfc/flipside/back/index.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:packages/frame-m15/src/mdfc/flipside/back/m.png": {
@@ -6912,15 +6916,15 @@
       ]
     },
     "source:packages/frame-m15/src/mdfc/icons/back/L.png": {
-      "fingerprint": "841d2abc72e39cd9560c7dfbb31873db563569ce0a7b91403643a932aec3e54e",
+      "fingerprint": "9dc62b46eda700685392f9e7a0fe8e521585d760ff64465a638c5678541a5f00",
       "snapshot": {
-        "packages/frame-m15/src/mdfc/icons/back/L.png": "7e3b8e62477ee975df51b74406d1f4cd71d53d474f6a4c5351387816e41a6b2d"
+        "packages/frame-m15/src/mdfc/icons/back/L.png": "33b1c0d7b5e5b4b2f14f1ee574517baf77f6f19fa0dfb9712824b7f35cfec7b9"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-m15/src/mdfc/icons/back/L.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/mdfc/icons/back/L.png at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:packages/frame-m15/src/mdfc/icons/back/a.png": {
@@ -7032,15 +7036,15 @@
       ]
     },
     "source:packages/frame-m15/src/mdfc/icons/front/L.png": {
-      "fingerprint": "42981241971c8616f3f64d4df46730cd1a78428a0e264fa1c676b9ad23d7215f",
+      "fingerprint": "4ebba4333ca04e8e3e919505946ba06b1ac7ebb42cfe7490428a38448345cf3e",
       "snapshot": {
-        "packages/frame-m15/src/mdfc/icons/front/L.png": "b70720254ce51aa69b68c4ca234d1a6af9ba03e7f49cced18d5ff6ecddf2ab19"
+        "packages/frame-m15/src/mdfc/icons/front/L.png": "1ec92be673e3b5341f3b3c490e29e0128b14ab14fcfab3d88398ae8d61be8dda"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-m15/src/mdfc/icons/front/L.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/mdfc/icons/front/L.png at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:packages/frame-m15/src/mdfc/icons/front/a.png": {
@@ -7068,15 +7072,15 @@
       ]
     },
     "source:packages/frame-m15/src/mdfc/icons/front/c.png": {
-      "fingerprint": "b0ce78f6b77c12b2b4c2f26c6130c7bb185aa6e49d8796e267b3d65882fa90dd",
+      "fingerprint": "7612b0669f26213139d83631ac153d6af0f8666daa58b89179c2107ca26480ff",
       "snapshot": {
-        "packages/frame-m15/src/mdfc/icons/front/c.png": "57af5e42b0d3b59dfdb9f7afec679594942dfe93db6dacdc564ade49d7b719e7"
+        "packages/frame-m15/src/mdfc/icons/front/c.png": "c435379c4430162caae16f8cf4128eebd82f6a3a370b6558f54e4cb7660030bb"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-m15/src/mdfc/icons/front/c.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/mdfc/icons/front/c.png at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:packages/frame-m15/src/mdfc/icons/front/g.png": {
@@ -7152,63 +7156,63 @@
       ]
     },
     "source:packages/frame-m15/src/mdfc/regular/back/L.png": {
-      "fingerprint": "a42020a60934be1df064ce9a5bdb722cfbfa342dfe76719210eb0f6ba90c4a9b",
+      "fingerprint": "bdedcb96855a9605e2619bc9c8348a7bba715241781ccb46f72778384aa1fcf0",
       "snapshot": {
-        "packages/frame-m15/src/mdfc/regular/back/L.png": "50ec6d8e52890618808bd6cf5598dc538ab553729a26844c3aaa91ae815f490d"
+        "packages/frame-m15/src/mdfc/regular/back/L.png": "d0a4ae4238f771134f5b71a2bb962d87a035bca7c15ce6fea2b63e51d6ac6759"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-m15/src/mdfc/regular/back/L.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/mdfc/regular/back/L.png at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:packages/frame-m15/src/mdfc/regular/back/a.png": {
-      "fingerprint": "99f4c5618ca48817ce01022e069dac6713502849f32b94db96dd4b5949188eeb",
+      "fingerprint": "2dde6563bf665489cbf98714d7ed5b7cf38ea20c070a6a0661f21152bc58be84",
       "snapshot": {
-        "packages/frame-m15/src/mdfc/regular/back/a.png": "67096b6ef275bc0b76d27141b940260d1edebea6206a381f8c5d90165c3189be"
+        "packages/frame-m15/src/mdfc/regular/back/a.png": "f81172d56d266a3e817592d65045d14ee439553a384760ce6218cc063536941d"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-m15/src/mdfc/regular/back/a.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/mdfc/regular/back/a.png at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:packages/frame-m15/src/mdfc/regular/back/b.png": {
-      "fingerprint": "1fd5a790218568c380c96d613ad0d1de0d128ce04c572441bd118bbffedfddeb",
+      "fingerprint": "cc30e91b0465a6c9b500de646d03a4adb00200a734d1295ac3678827e92864da",
       "snapshot": {
-        "packages/frame-m15/src/mdfc/regular/back/b.png": "d91d9ec74eeedd2999c7c515ff3e05adec6001d61ca6cfb30866b0c683cf6abc"
+        "packages/frame-m15/src/mdfc/regular/back/b.png": "4daddb3742d407c916de2fe499ab821f7def4da1371ca5c0578ba7f0c82df5b0"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-m15/src/mdfc/regular/back/b.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/mdfc/regular/back/b.png at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:packages/frame-m15/src/mdfc/regular/back/c.png": {
-      "fingerprint": "f917a5939dc45757187a45c443335bdca29d210af0209d348b13f20099d09f96",
+      "fingerprint": "af39d938aa9d6f616f41280f7dafb3e8674377a6b45d3120a10fd3d0a6433572",
       "snapshot": {
-        "packages/frame-m15/src/mdfc/regular/back/c.png": "3379a626dc0db6df551affe724bafb147df6b2d016ea8fff7a4972bbcfc16e32"
+        "packages/frame-m15/src/mdfc/regular/back/c.png": "f65b51335d794b57877009dc3f7e6d470e18e27ce290bbc388e2fdd5d905c719"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-m15/src/mdfc/regular/back/c.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/mdfc/regular/back/c.png at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:packages/frame-m15/src/mdfc/regular/back/g.png": {
-      "fingerprint": "79416cec7aa0f98bb7cb3b58be307475f0b1715255e8f76948fce62e4b198048",
+      "fingerprint": "e4d0d7171808a3fb4b28c82e76c62c346fecfc2684212077b3a8a5468bd8684b",
       "snapshot": {
-        "packages/frame-m15/src/mdfc/regular/back/g.png": "734e66ea7f07266e29a135eeb37bdc88a744dc4c3b7a9a00e47333f59f6c1971"
+        "packages/frame-m15/src/mdfc/regular/back/g.png": "4b5165ac10bd5e78708e7a2879d418329c39719d5f4f9f0920efe74d22ebf6c0"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-m15/src/mdfc/regular/back/g.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/mdfc/regular/back/g.png at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:packages/frame-m15/src/mdfc/regular/back/index.ts": {
@@ -7308,63 +7312,63 @@
       ]
     },
     "source:packages/frame-m15/src/mdfc/regular/back/m.png": {
-      "fingerprint": "0460a26e8396fc23323e0508a86794087a28e7fe6c14a1b3243811216e7691c7",
+      "fingerprint": "2428610f1b07d9929f7431dce428cfff9109f99661acebe215cdf1199f0b1305",
       "snapshot": {
-        "packages/frame-m15/src/mdfc/regular/back/m.png": "9d0fdcddbd808bfea1424ce1d8f844dca95c179c3d6643419bd4831ffaa8bed2"
+        "packages/frame-m15/src/mdfc/regular/back/m.png": "5d495cd56fd5927ac75159ae6a42e74dbcab0a6bb3d842c872bcc5d7ea31279c"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-m15/src/mdfc/regular/back/m.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/mdfc/regular/back/m.png at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:packages/frame-m15/src/mdfc/regular/back/r.png": {
-      "fingerprint": "c12fa5949fcb31504dd1f47017294e1c0758bfa7fbc5d0d378841a8ccc7c2d8f",
+      "fingerprint": "d90b51a1b5ef42149af1f762f0df682c780c7881d5fc5498aeca8d7a0e62c37e",
       "snapshot": {
-        "packages/frame-m15/src/mdfc/regular/back/r.png": "b2b2ea8e00e649e6fd6093c623efab95dafd05864466dfd9bd20fd2786e064bc"
+        "packages/frame-m15/src/mdfc/regular/back/r.png": "bf68ec348857453e0a3b477fb8fb1da09b844bb7c095ceae04323e8437dedb50"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-m15/src/mdfc/regular/back/r.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/mdfc/regular/back/r.png at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:packages/frame-m15/src/mdfc/regular/back/u.png": {
-      "fingerprint": "a1a88ff2be7e28ed6308a872a7ae91d74a557f1c5390066690df7505011e2251",
+      "fingerprint": "047b9368dd31ee60de0a3115c72dd7e0abfa5361141aed7c4d46c89f217ad8fb",
       "snapshot": {
-        "packages/frame-m15/src/mdfc/regular/back/u.png": "8ddc60ce201a0c35db20a5967d7e61bbdae00b623d6c2aa65108708628de3709"
+        "packages/frame-m15/src/mdfc/regular/back/u.png": "26fe0d6ec5eab9699995bbe0b8ec8ecbd73289c75953ea55619066d4af47e908"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-m15/src/mdfc/regular/back/u.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/mdfc/regular/back/u.png at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:packages/frame-m15/src/mdfc/regular/back/v.png": {
-      "fingerprint": "96f6bd68599fb59ec8237140a8781cca8c2783ea97795ecd31587cf5401883e6",
+      "fingerprint": "efdd18246182a676e8622daa0f29e775ea95c7c61eb6427f08d5a464780194da",
       "snapshot": {
-        "packages/frame-m15/src/mdfc/regular/back/v.png": "16a76cc8c3de03e0588a061ff3bf33eb695cfcd311a64139ce3a814aee5d2498"
+        "packages/frame-m15/src/mdfc/regular/back/v.png": "415f3fd1f861c71d56c1e98e9f229528f0f4d02faf6921301422041b602b46c2"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-m15/src/mdfc/regular/back/v.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/mdfc/regular/back/v.png at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:packages/frame-m15/src/mdfc/regular/back/w.png": {
-      "fingerprint": "9cf6961ebd9847753c2e471881bf4f83fe18882a2174c7c8defea31222e0a59c",
+      "fingerprint": "822c18345a3c60f3aef4af9d611880ed6e83b863426aab962a39c627d7b78ea5",
       "snapshot": {
-        "packages/frame-m15/src/mdfc/regular/back/w.png": "2592c8b23a62a77a927a5ccd44bf4f1126ed6c3da335b8f13f16b93d3b7eb052"
+        "packages/frame-m15/src/mdfc/regular/back/w.png": "f5211a396e334f120ff6fe27ea3ae1278f2d82d3a12f84c5c9ea48df482f93ad"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-m15/src/mdfc/regular/back/w.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/mdfc/regular/back/w.png at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:packages/frame-m15/src/mdfc/regular/crowns/L.png": {
@@ -7812,15 +7816,15 @@
       ]
     },
     "source:packages/frame-m15/src/transform/config.ts": {
-      "fingerprint": "26c521060583cf4b9b2d1a2d21a6e523b566121300d2d70b77d784eb9afd2305",
+      "fingerprint": "e358abaa944d8dd08977e20c4e50c20ac9377a82b1611f70b267c4f903d80a8a",
       "snapshot": {
-        "packages/frame-m15/src/transform/config.ts": "4790b04f225ba9b52976f398f9256bbf3a7f2a00faf12bd086266a5761cf96c5"
+        "packages/frame-m15/src/transform/config.ts": "def758eda19c3e2f525603c32d7654e2dbc4052b21d0d0f092191433c53f63b6"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-m15/src/transform/config.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/transform/config.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:packages/frame-m15/src/transform/icons/back/compasslanddfc.png": {
@@ -8028,15 +8032,15 @@
       ]
     },
     "source:packages/frame-m15/src/transform/regular/back/L.png": {
-      "fingerprint": "b63245ffd82085c33f48c9a9b840b979aa1d7db843071f4e18020e9f3f74d67a",
+      "fingerprint": "e0b189d8434c1f2bde2cab2bc8a0facdeb22c2dd896bb6ac8a4f8f6bd62f3497",
       "snapshot": {
-        "packages/frame-m15/src/transform/regular/back/L.png": "b7b8ed5afb178661dc8699aaff7543682c580cd798ab35fae4977a24c1963243"
+        "packages/frame-m15/src/transform/regular/back/L.png": "e7ce2f067abc50b445dbc149cebaad653112f9561f86f28729763316625fba1c"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-m15/src/transform/regular/back/L.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/transform/regular/back/L.png at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:packages/frame-m15/src/transform/regular/back/a.png": {
@@ -9432,15 +9436,15 @@
       ]
     },
     "source:packages/frame-m15/src/planewalker/mdfc/flipside/back/index.ts": {
-      "fingerprint": "bf12c2ee8ccd6935e77111f07b8525d05784bb6f90f309eb4ea798c9c387ff8b",
+      "fingerprint": "f52134d268ed75b939199c7f60af758be1b7d89b112ed892bcc0f21fac8ada86",
       "snapshot": {
-        "packages/frame-m15/src/planewalker/mdfc/flipside/back/index.ts": "48c01f3555bf1138b223c6707873ac743ddbfc51c9794a5f5d21244393ee463f"
+        "packages/frame-m15/src/planewalker/mdfc/flipside/back/index.ts": "3dbe7302d056e8305ac482a72ad8f348c76e6055ffddceea3ba19fedbccff145"
       },
-      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-m15/src/planewalker/mdfc/flipside/back/index.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+        "Changed: packages/frame-m15/src/planewalker/mdfc/flipside/back/index.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:packages/frame-m15/src/planewalker/mdfc/flipside/back/m.png": {
@@ -9936,15 +9940,15 @@
       ]
     },
     "source:packages/frame-m15/src/planewalker/mdfc/icons/back/L.png": {
-      "fingerprint": "0f91a6afd63dd8a225af2519e354c0d7026f6d2f96bd64bc40ca114799212745",
+      "fingerprint": "6dc95563d4efca0e7b882198d31f99dab542406b131bff6709dbe04087a9d515",
       "snapshot": {
-        "packages/frame-m15/src/planewalker/mdfc/icons/back/L.png": "38752e42144466c3e47b2ca30fffca728737d2feca97c4644a3f42e787dba290"
+        "packages/frame-m15/src/planewalker/mdfc/icons/back/L.png": "e696030b7b6d6d70a967b8dbd0c499a231bdc801fa5fae254b1af7a983ded331"
       },
-      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-m15/src/planewalker/mdfc/icons/back/L.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+        "Changed: packages/frame-m15/src/planewalker/mdfc/icons/back/L.png at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:packages/frame-m15/src/planewalker/mdfc/icons/back/a.png": {
@@ -10056,15 +10060,15 @@
       ]
     },
     "source:packages/frame-m15/src/planewalker/mdfc/icons/front/L.png": {
-      "fingerprint": "a31b71a3201f67c557527efb468e1a878046365dd2484e2ff035a3648380a6f7",
+      "fingerprint": "492c8cbaa5f33fb943324a8008c2eaee934a45e048eb8d819c00a6cc2cb24217",
       "snapshot": {
-        "packages/frame-m15/src/planewalker/mdfc/icons/front/L.png": "e4dd4789384a227bdb1fd95bbf85c05f42c1af1fc2671b95717feb57e283ef89"
+        "packages/frame-m15/src/planewalker/mdfc/icons/front/L.png": "a119a9256d4018b91843f69de48862230eeb6af0ec3819517f792daf7ef87616"
       },
-      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-m15/src/planewalker/mdfc/icons/front/L.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+        "Changed: packages/frame-m15/src/planewalker/mdfc/icons/front/L.png at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:packages/frame-m15/src/planewalker/mdfc/icons/front/a.png": {
@@ -10092,15 +10096,15 @@
       ]
     },
     "source:packages/frame-m15/src/planewalker/mdfc/icons/front/c.png": {
-      "fingerprint": "485caa9feddeb6f0ccab559c03739791ef6948ef9008ae325fa573d6bd3f21cf",
+      "fingerprint": "9851283ae77dd481c34966b4d2590ae95ce5d75dd92e3f335bc78af7443deeba",
       "snapshot": {
-        "packages/frame-m15/src/planewalker/mdfc/icons/front/c.png": "c9c46f84606cb1c3739999ed7dd768674cc195f6865d827d3c988f9559e4467e"
+        "packages/frame-m15/src/planewalker/mdfc/icons/front/c.png": "36ce5f690583bb1c6241cbe7bd72e4e55cb22cb6199352d78372a6888b26c8ea"
       },
-      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
       "outcome": "no-change",
-      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
-        "Changed: packages/frame-m15/src/planewalker/mdfc/icons/front/c.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+        "Changed: packages/frame-m15/src/planewalker/mdfc/icons/front/c.png at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     },
     "source:packages/frame-m15/src/planewalker/mdfc/icons/front/g.png": {
@@ -11409,6 +11413,222 @@
       "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
       "evidence": [
         "Changed: packages/frame-m15/src/planewalker/transform/originBack/tall/w.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-extended/src/config.ts": {
+      "fingerprint": "538c1fe20dd95c52c832baf4290c3f8756294e47bb9c3aa7d3718c0de9d9e7df",
+      "snapshot": {
+        "packages/frame-extended/src/config.ts": "29f421b14f452205bf7fb02aacd81afa1bfccaad3d602f0683f88c8ac9368950"
+      },
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "outcome": "no-change",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "evidence": [
+        "Changed: packages/frame-extended/src/config.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/resolveFrameAsset.ts": {
+      "fingerprint": "dfbcdc64acf1a2b0ddaabaf5af6b974533c7cbeed8c2e6b79650529855334dbd",
+      "snapshot": {
+        "packages/frame-kit/src/layout/resolveFrameAsset.ts": "4113d46417d7497c806931a066848d60a6684b7dc437467416aa95e28bf789a3"
+      },
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "outcome": "no-change",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/resolveFrameAsset.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/devoid/b.png": {
+      "fingerprint": "a070b540fcc311a413823832d8b18da0bf06544bad4d85803eafde1d5626acca",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/devoid/b.png": "4ebbf13c243aae2383d7391ce9ae13eea6bb197324296d65ad603530cd09a02b"
+      },
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "outcome": "no-change",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/devoid/b.png at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/devoid/g.png": {
+      "fingerprint": "83bd89188581c2134620224c27b7076e18607187071dc2bb0f6048ccb0e15f5b",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/devoid/g.png": "6f43128df60512ea17eb8d0532472a6281cac62d9814e0596f3fb1e5fabd239b"
+      },
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "outcome": "no-change",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/devoid/g.png at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/devoid/index.ts": {
+      "fingerprint": "99bb07909df98771ae6f5cf9208752bfe8945faea35025077006132c8b2ad482",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/devoid/index.ts": "cc4da8d63bf17c6bfea9d018812ebd4fab022a477bded2079757dcc49d73506c"
+      },
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "outcome": "no-change",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/devoid/index.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/devoid/m.png": {
+      "fingerprint": "f2a481cfc7fadaddf4f358d05aab4f8c6582458b2405e9ff6423c2175f0b28f9",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/devoid/m.png": "aa1abb9386627adba29a117542449e1077b65b717dc00bf6390499aa4d36d8fa"
+      },
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "outcome": "no-change",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/devoid/m.png at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/devoid/r.png": {
+      "fingerprint": "2e63770480aa441365394744eb1b733a573b97cd9a6715c35e7f1c679228ae3c",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/devoid/r.png": "3537d8112d94c7ca22ff33fb447d6cc69ea6b2b1ef2321d8c755d8ced7be8391"
+      },
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "outcome": "no-change",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/devoid/r.png at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/devoid/u.png": {
+      "fingerprint": "50514b6c80f15b319762a0ba1b75c9d75975349a4884d2f9911fa64e735cbdc4",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/devoid/u.png": "8fbfa5f06dc5765ee85f8d554f9ea29db57f743cf8f183f2c31d5cc4d9cca9c4"
+      },
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "outcome": "no-change",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/devoid/u.png at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/devoid/w.png": {
+      "fingerprint": "6b507b9a7bcf4a7303795e3b2ce815a6b3a7599b0c6e8054c215db2913908945",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/devoid/w.png": "3c67b3d5bf1f94155056ff96f02d13042da0764c713f97976addb5128001d322"
+      },
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "outcome": "no-change",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/devoid/w.png at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/config.ts": {
+      "fingerprint": "5fde3fe30805ce1d4d1d5647186cf180d42d1e789936b50fb496e43ce6ae38a6",
+      "snapshot": {
+        "packages/frame-m15/src/regular/config.ts": "37f05e17673e0fc9d34364d09b76dbadb201f32a69900329e865370d01626a51"
+      },
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "outcome": "no-change",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/config.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/devoid/b.png": {
+      "fingerprint": "19090c46a9a69a341149b29275a48e0ddcf1acad7aefa243ae9d7b0faad192bb",
+      "snapshot": {
+        "packages/frame-m15/src/regular/devoid/b.png": "6f559a74cf784990e9064f1ea2db47c9047a47bc6ed14dbabf6f4949f66ec393"
+      },
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "outcome": "no-change",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/devoid/b.png at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/devoid/g.png": {
+      "fingerprint": "e6e23434843acef60e9ed3dae50dcfe1e3c6881f498b41089f8f1320ceea036c",
+      "snapshot": {
+        "packages/frame-m15/src/regular/devoid/g.png": "4f4543ab714a557be001c6d0866e1555c5f8920cc036995b55b7829f82af21d6"
+      },
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "outcome": "no-change",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/devoid/g.png at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/devoid/index.ts": {
+      "fingerprint": "30b87d034d584efc93aa71fbcb86a68743b3aff8329b49555590da919787714d",
+      "snapshot": {
+        "packages/frame-m15/src/regular/devoid/index.ts": "cc4da8d63bf17c6bfea9d018812ebd4fab022a477bded2079757dcc49d73506c"
+      },
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "outcome": "no-change",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/devoid/index.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/devoid/m.png": {
+      "fingerprint": "dbbf11964772b678063673cfcf7668ee069a7ed08cfa91d2de2d66f0c2a9489c",
+      "snapshot": {
+        "packages/frame-m15/src/regular/devoid/m.png": "edcb85cd2cc89a3e7c9035d76468f9ebf913c7b903d6fb6e0c291d4e20bf450c"
+      },
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "outcome": "no-change",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/devoid/m.png at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/devoid/r.png": {
+      "fingerprint": "fe531a9ecda7895486760dea97e302800a157ab30143887530a80741a4b57f70",
+      "snapshot": {
+        "packages/frame-m15/src/regular/devoid/r.png": "7a3cdcbe4997f2f0b3c3a2d423a7198829bc2ac64455d19014549c525c1be744"
+      },
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "outcome": "no-change",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/devoid/r.png at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/devoid/u.png": {
+      "fingerprint": "e22156297d670e39a2fcb9d4a84c0364668caa8c024ad1cd3c5a0f15a7be2dad",
+      "snapshot": {
+        "packages/frame-m15/src/regular/devoid/u.png": "076752ec95578a55f487afba6d051a2da6263030b588714714f6374deed2427a"
+      },
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "outcome": "no-change",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/devoid/u.png at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/devoid/w.png": {
+      "fingerprint": "4ee65c957eee9ef8036b9ba8055980d064d1d4348d1f48e7f7ef3deda314172e",
+      "snapshot": {
+        "packages/frame-m15/src/regular/devoid/w.png": "f6dcb33a47704c7c56f6ef8fe932ade6d7ffa5445c0d823f18a49f045770d5d9"
+      },
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "outcome": "no-change",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/devoid/w.png at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/config.ts": {
+      "fingerprint": "0c275ca60f737c9f1e2aedb6ec98e86e2cd766893494081d13fa1e3a9e0c11cb",
+      "snapshot": {
+        "packages/frame-m15/src/saga/config.ts": "52216f936322470b074be065738daf22192f457b130947c05ec7fec9572c74a1"
+      },
+      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "outcome": "no-change",
+      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/config.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
       ]
     }
   }
