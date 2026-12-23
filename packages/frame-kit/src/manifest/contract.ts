@@ -15,6 +15,11 @@ import { FrameSchema } from "../schema/frame.js";
  *   render with reduced fidelity.
  *
  * Version history:
+ * - 1.29: added the optional `align` on the set symbol box, which centers a
+ *   narrow symbol in it or puts it on the left; and a layout's own
+ *   `rightHalf` mask now splits its two-color crowns, nyx inserts and
+ *   nickname banners too. An older app keeps the symbol on the right and
+ *   splits those three with its own fade.
  * - 1.28: added the optional `reminder` box, where a Saga's reminder text is
  *   set when the frame prints it apart from the chapters, and `dividerSpan` on
  *   a layout's `sagaConfig`, where its dividers run. An older app sets the
@@ -133,7 +138,7 @@ import { FrameSchema } from "../schema/frame.js";
  * - 1.2: added the optional `mask` asset URL on text boxes (shaped text).
  * - 1.1: added the optional `license` field on the manifest.
  */
-export const CONTRACT_VERSION = "1.28";
+export const CONTRACT_VERSION = "1.29";
 
 /** The only manifest kind any loader understands today. */
 export const DECLARATIVE_KIND = "declarative";

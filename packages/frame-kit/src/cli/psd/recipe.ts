@@ -132,9 +132,10 @@ const RightHalfSchema = z.strictObject({
     .string()
     .optional()
     .describe(
-      "Where to write the solved mask. Leave it out: Card Anvil's shared " +
-        "rightHalf also splits crowns and nickname banners, so a frame's own " +
-        "would not line up with them. Writing one warns.",
+      "Where to write the solved mask. Usually left out: it is a plain fade, " +
+        "as Card Anvil's shared rightHalf is, and apps older than contract " +
+        "1.29 split crowns and nickname banners with the shared one. Writing " +
+        "one warns.",
     ),
   maxRms: z.number().optional().describe("Largest acceptable RMS (default 3)"),
   minSamples: z

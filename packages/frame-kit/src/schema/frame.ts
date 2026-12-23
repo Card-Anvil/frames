@@ -202,14 +202,22 @@ export const CollectorInfoBoxSchema = TextBoxSchema.extend({
 export type CollectorInfoBox = z.infer<typeof CollectorInfoBoxSchema>;
 
 /**
- * Where the set symbol goes. The symbol is fitted into the box, right-aligned
- * and vertically centered. An outline is drawn around its silhouette only when
+ * Where the set symbol goes. The symbol is fitted into the box, vertically
+ * centered, and against its right edge unless `align` says otherwise. An
+ * outline is drawn around its silhouette only when
  * both `outlineColor` and `outlineWidth` are set, centered on the edge like a
  * text outline, so it reaches `outlineWidth / 2` past the symbol.
  */
 export const SetSymbolBoxSchema = BoundsSchema.extend({
   outlineColor: z.string().optional(),
   outlineWidth: z.number().optional(),
+  /**
+   * Which way a symbol narrower than the box sits in it: `"right"` (the
+   * default), as beside a printed type line, `"center"`, for a frame that
+   * draws the symbol inside a ring or a badge, or `"left"`. Older apps than
+   * contract 1.29 always put it on the right.
+   */
+  align: z.enum(["left", "center", "right"]).optional(),
 });
 
 export type SetSymbolBox = z.infer<typeof SetSymbolBoxSchema>;

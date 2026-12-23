@@ -132,13 +132,20 @@ for a mask name that does not exist, and **warns** for one named `rightHalf`
 
 ### rightHalf
 
-**Do not ship a `rightHalf` mask.** Card Anvil has a shared one, used for any
-layout that does not ship its own. It always splits two-colour crowns, nyx
-inserts and nickname banners with that shared mask, whatever the frame ships.
-So a frame-specific `rightHalf` makes the frame blend in one place and its
-crown or nickname banner in another, which shows on every two-colour
-legendary and nickname card. Leave it out, even when the template's own blend
-sits elsewhere. Writing one, through `to` or `writeMasks`, **warns**.
+**Rarely ship a `rightHalf` mask.** Card Anvil has a shared one, a soft fade
+down the middle, used for any layout that does not ship its own. What this
+section solves is a fade too, so shipping it gains little, and an app older
+than contract 1.29 splits two-colour crowns, nyx inserts and nickname banners
+with the shared mask whatever the frame ships: there, the frame would blend in
+one place and its crown in another. Writing one, through `to` or `writeMasks`,
+**warns**.
+
+Ship one when the template's blend is not a fade: torn, brushed or splattered.
+Since contract 1.29 it splits the crown, nyx insert and nickname banner as well
+as the frame, so one mask must suit them all; check that the PSD's two-colour
+crowns split where its frame does. This section cannot solve such a mask, since
+its result only varies across x. Solve `t` below for each pixel instead,
+outside the recipe.
 
 The section is still worth running on templates with two-colour layers. It
 measures how well a blend rebuilds the PSD's pairs, and with `gold` it carves
