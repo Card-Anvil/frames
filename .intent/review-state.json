@@ -11416,15 +11416,15 @@
       ]
     },
     "source:packages/frame-extended/src/config.ts": {
-      "fingerprint": "538c1fe20dd95c52c832baf4290c3f8756294e47bb9c3aa7d3718c0de9d9e7df",
+      "fingerprint": "0d62738bd531da036bf6049575c6ca7c01a4ca2658d213bf18d9b205237303e8",
       "snapshot": {
-        "packages/frame-extended/src/config.ts": "29f421b14f452205bf7fb02aacd81afa1bfccaad3d602f0683f88c8ac9368950"
+        "packages/frame-extended/src/config.ts": "68583065a29b580fb3ced90be5ac7f0eade11c3577fecc0d50729bebeb034571"
       },
-      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "head": "f973441258c031eceb6403758402bc0e420b029c",
       "outcome": "no-change",
-      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "reason": "New Extended Art layouts and redrawn Extended Art images. They use frame options the skills already cover, and nothing about authoring a frame changed.",
       "evidence": [
-        "Changed: packages/frame-extended/src/config.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+        "Changed: packages/frame-extended/src/config.ts at f973441258c031eceb6403758402bc0e420b029c"
       ]
     },
     "source:packages/frame-kit/src/layout/resolveFrameAsset.ts": {
@@ -11629,6 +11629,150 @@
       "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
       "evidence": [
         "Changed: packages/frame-m15/src/saga/config.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+      ]
+    },
+    "source:packages/frame-extended/src/doubleFaced/modal.png": {
+      "fingerprint": "6af06fa61000f58f450a085dbd289de62ccc66523f6a9f5eb4d335d0e7c5c688",
+      "snapshot": {
+        "packages/frame-extended/src/doubleFaced/modal.png": "8d67e486717d9ebef737a224158f4ca6ce2b90164b051ca74d3d79bb79a4dcc7"
+      },
+      "head": "f973441258c031eceb6403758402bc0e420b029c",
+      "outcome": "no-change",
+      "reason": "New Extended Art layouts and redrawn Extended Art images. They use frame options the skills already cover, and nothing about authoring a frame changed.",
+      "evidence": [
+        "Changed: packages/frame-extended/src/doubleFaced/modal.png at f973441258c031eceb6403758402bc0e420b029c"
+      ]
+    },
+    "source:packages/frame-extended/src/doubleFaced/modalOverlay.png": {
+      "fingerprint": "bc4659b6fdb8ccbc0a76a6e455ab45bca07813a1ce25a92e146e0e95b1be4506",
+      "snapshot": {
+        "packages/frame-extended/src/doubleFaced/modalOverlay.png": "9292169b63788fdc1bf26415dbcbb1ffe8617de02b2fda64c6d30ec5a6a77b38"
+      },
+      "head": "f973441258c031eceb6403758402bc0e420b029c",
+      "outcome": "no-change",
+      "reason": "New Extended Art layouts and redrawn Extended Art images. They use frame options the skills already cover, and nothing about authoring a frame changed.",
+      "evidence": [
+        "Changed: packages/frame-extended/src/doubleFaced/modalOverlay.png at f973441258c031eceb6403758402bc0e420b029c"
+      ]
+    },
+    "source:packages/frame-extended/src/doubleFaced/transformBack.png": {
+      "fingerprint": "ea6196f50215852629e0936e78d99c5923440daedb03501c15081eab87a2e8df",
+      "snapshot": {
+        "packages/frame-extended/src/doubleFaced/transformBack.png": "bb846fae0d453b91883054f796ad817f0d9cb8965f1e0c2414f498833d202804"
+      },
+      "head": "f973441258c031eceb6403758402bc0e420b029c",
+      "outcome": "no-change",
+      "reason": "New Extended Art layouts and redrawn Extended Art images. They use frame options the skills already cover, and nothing about authoring a frame changed.",
+      "evidence": [
+        "Changed: packages/frame-extended/src/doubleFaced/transformBack.png at f973441258c031eceb6403758402bc0e420b029c"
+      ]
+    },
+    "source:packages/frame-extended/src/doubleFaced/transformBackOverlay.png": {
+      "fingerprint": "ed8f494e7e65996c6b9f3c52228ae34a2bcb6b2ed6662dd34cc474b284c33921",
+      "snapshot": {
+        "packages/frame-extended/src/doubleFaced/transformBackOverlay.png": "f6c9b5f96aee1ef827b5920451c6ac340fbdfbc3a4e0b27e72270a6507023655"
+      },
+      "head": "f973441258c031eceb6403758402bc0e420b029c",
+      "outcome": "no-change",
+      "reason": "New Extended Art layouts and redrawn Extended Art images. They use frame options the skills already cover, and nothing about authoring a frame changed.",
+      "evidence": [
+        "Changed: packages/frame-extended/src/doubleFaced/transformBackOverlay.png at f973441258c031eceb6403758402bc0e420b029c"
+      ]
+    },
+    "source:packages/frame-extended/src/doubleFaced/transformFront.png": {
+      "fingerprint": "6b72431716b14d7adde93746e5734dbe48c4d103b16db6e5d3ce488b87164f2b",
+      "snapshot": {
+        "packages/frame-extended/src/doubleFaced/transformFront.png": "8abbc950044a0d720fbf45a186a5db1cb32fda07566b094da10c97af59721308"
+      },
+      "head": "f973441258c031eceb6403758402bc0e420b029c",
+      "outcome": "no-change",
+      "reason": "New Extended Art layouts and redrawn Extended Art images. They use frame options the skills already cover, and nothing about authoring a frame changed.",
+      "evidence": [
+        "Changed: packages/frame-extended/src/doubleFaced/transformFront.png at f973441258c031eceb6403758402bc0e420b029c"
+      ]
+    },
+    "source:packages/frame-extended/src/doubleFaced/transformFrontOverlay.png": {
+      "fingerprint": "458464a63abf471f9ad81df0fbbff1bc8692a58dd53fff29b635dbf9b2c95e85",
+      "snapshot": {
+        "packages/frame-extended/src/doubleFaced/transformFrontOverlay.png": "92669bdf0f0003673b10a32e854606d5a5dcda84a0e29939fef481314fd3a1bd"
+      },
+      "head": "f973441258c031eceb6403758402bc0e420b029c",
+      "outcome": "no-change",
+      "reason": "New Extended Art layouts and redrawn Extended Art images. They use frame options the skills already cover, and nothing about authoring a frame changed.",
+      "evidence": [
+        "Changed: packages/frame-extended/src/doubleFaced/transformFrontOverlay.png at f973441258c031eceb6403758402bc0e420b029c"
+      ]
+    },
+    "source:packages/frame-extended/src/extend.ts": {
+      "fingerprint": "21eaec58c63a1e4fc975650f0f413e0333b9b570d60bad58c1749c693bb2a509",
+      "snapshot": {
+        "packages/frame-extended/src/extend.ts": "763970d91adbde99bbdc5c7cd651d1f7f4e05d1d42e3283873659c455768fa47"
+      },
+      "head": "f973441258c031eceb6403758402bc0e420b029c",
+      "outcome": "no-change",
+      "reason": "New Extended Art layouts and redrawn Extended Art images. They use frame options the skills already cover, and nothing about authoring a frame changed.",
+      "evidence": [
+        "Changed: packages/frame-extended/src/extend.ts at f973441258c031eceb6403758402bc0e420b029c"
+      ]
+    },
+    "source:packages/frame-extended/src/extended.png": {
+      "fingerprint": "2203b82fc3f1dcd5f45a54dda0e914636b9e25265224078b8a31e75138281cd2",
+      "snapshot": {
+        "packages/frame-extended/src/extended.png": "5c3bd9cb0c6f880fb0d446ba1288676eee0ce5f200af2e8c16898a221d31249e"
+      },
+      "head": "f973441258c031eceb6403758402bc0e420b029c",
+      "outcome": "no-change",
+      "reason": "New Extended Art layouts and redrawn Extended Art images. They use frame options the skills already cover, and nothing about authoring a frame changed.",
+      "evidence": [
+        "Changed: packages/frame-extended/src/extended.png at f973441258c031eceb6403758402bc0e420b029c"
+      ]
+    },
+    "source:packages/frame-extended/src/extendedOverlay.png": {
+      "fingerprint": "acd5ef51aadcfb0595b69d2f956571d26ccdc908949a8e8009abea4d7ff4aa6d",
+      "snapshot": {
+        "packages/frame-extended/src/extendedOverlay.png": "cf8a833f173cefebaec6ed43c5086edfb1f7e3178d80662462a4676f810b5820"
+      },
+      "head": "f973441258c031eceb6403758402bc0e420b029c",
+      "outcome": "no-change",
+      "reason": "New Extended Art layouts and redrawn Extended Art images. They use frame options the skills already cover, and nothing about authoring a frame changed.",
+      "evidence": [
+        "Changed: packages/frame-extended/src/extendedOverlay.png at f973441258c031eceb6403758402bc0e420b029c"
+      ]
+    },
+    "source:packages/frame-extended/src/index.test.ts": {
+      "fingerprint": "4535cb8e67902fe3cc599d7ef3021a175bba6f911fc396a90e335980f5c06fc4",
+      "snapshot": {
+        "packages/frame-extended/src/index.test.ts": "3bac3fdf1b5580505f7364cfa42cfa8cdff79eed05a8ee818a765351aea46afe"
+      },
+      "head": "f973441258c031eceb6403758402bc0e420b029c",
+      "outcome": "no-change",
+      "reason": "New Extended Art layouts and redrawn Extended Art images. They use frame options the skills already cover, and nothing about authoring a frame changed.",
+      "evidence": [
+        "Changed: packages/frame-extended/src/index.test.ts at f973441258c031eceb6403758402bc0e420b029c"
+      ]
+    },
+    "source:packages/frame-extended/src/index.ts": {
+      "fingerprint": "344e00e148d635fd8c0229cb9905a206e82d0112717c7a134b31172602d332e4",
+      "snapshot": {
+        "packages/frame-extended/src/index.ts": "6f21a87db802821445fb8595ac0d71947358183607282cde0c0a4d74e81f70f4"
+      },
+      "head": "f973441258c031eceb6403758402bc0e420b029c",
+      "outcome": "no-change",
+      "reason": "New Extended Art layouts and redrawn Extended Art images. They use frame options the skills already cover, and nothing about authoring a frame changed.",
+      "evidence": [
+        "Changed: packages/frame-extended/src/index.ts at f973441258c031eceb6403758402bc0e420b029c"
+      ]
+    },
+    "source:packages/frame-m15/src/extend.ts": {
+      "fingerprint": "b477f9a6daf9454cbdca37c0038a98a4f12867dd70a5915e5e14898d3800e05e",
+      "snapshot": {
+        "packages/frame-m15/src/extend.ts": "b8ea4b9f710efcb118f5c272629a5e5c00434473c9cc5dd3e4d354f6b165b327"
+      },
+      "head": "f973441258c031eceb6403758402bc0e420b029c",
+      "outcome": "no-change",
+      "reason": "New Extended Art layouts and redrawn Extended Art images. They use frame options the skills already cover, and nothing about authoring a frame changed.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/extend.ts at f973441258c031eceb6403758402bc0e420b029c"
       ]
     }
   }
