@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "baseline": "dff85bc35e819ddfb40602057998b4b3c18c5b15",
+  "baseline": "7a35b7236c5eda9a0ee7abc75aac5f20e4e5c255",
   "items": {
     "skill:packages/frame-kit/skills/psd-import/SKILL.md": {
-      "fingerprint": "80db41ab6898a8e1cd9bb060db2946c6933c6f56fd8126cc3856cc38d1ad697f",
+      "fingerprint": "9fda479fcd7883fe9b0b2971fd6af9d981aff5168136e3e851fa76e4b9a796c6",
       "snapshot": {
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
-        "packages/frame-kit/skills/psd-import/SKILL.md": "dfc0a618c14e031394d4881b8dae237999ee3d7e245b009305c576070ea79950",
+        "packages/frame-kit/skills/psd-import/SKILL.md": "9a14f418ebd7ec972096c6907e5c3190be0e94e57cc15ed0a1665871df1cd0ef",
         "packages/frame-kit/skills/psd-import/references/recipe.md": "68c508d3fe24fe5e00b6ab29231431f488950ac2b73e827c37ef8a4e021a7fe8",
         "packages/frame-kit/src/cli/psd/assets.test.ts": "8371ab920d4a9f279685a50f93a7a31ea26cbe36a4dc7ff3db1788f922f5f5eb",
         "packages/frame-kit/src/cli/psd/assets.ts": "188b2c5803e0e2164c7caa5517eb0eed61b7717cbd1227f700c56f1e1267b81c",
@@ -18,21 +18,21 @@
         "packages/frame-kit/src/cli/psd/recipe.ts": "6d54c7e3a49f45214af48ae4af0df65b3e6189c5fb714998f8f659dcdb2dbdec",
         "packages/frame-kit/src/layout/frameLayers.ts": "713651844be9b6bd5c06a59d1f11a16f990ba2b7623ba1831c5fe94a803ef128"
       },
-      "head": "dc6205c0302ac3881808c2056659fb1de6d967ee",
+      "head": "7a35b7236c5eda9a0ee7abc75aac5f20e4e5c255",
       "outcome": "no-change",
-      "reason": "Re-recorded after merging trunk's crown cutting. This PR's hybrid condition on RenderCondition lets a sectionColors rule reach hybrids and halve a base, Retro gains a Multicolor Frame setting, and Frame Studio falls back on a shared right-half mask. psd-import already tells authors to ship no rightHalf and says nothing about sectionColors rules or render conditions, and trunk's crown guidance is untouched, so no skill guidance changes.",
+      "reason": "Release frame-kit 0.15.0: version and library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/frameLayers.ts at dc6205c0302ac3881808c2056659fb1de6d967ee"
+        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 7a35b7236c5eda9a0ee7abc75aac5f20e4e5c255"
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "4d757a0b0980de71709e4e0ee57df3ae3017ee419c3dcaab36c4bb51b9682b82",
+      "fingerprint": "5852527f65b3c2642d67d605e44bc15e807a39e2155ac53b35819341b40ae1df",
       "snapshot": {
         "_artifacts/domain_map.yaml": "2075725799e1e1556f61a94d1a800f40ec771ac4221a25be65779663a96f536e",
         "_artifacts/skill_spec.md": "90dc46cb6ca360c2e033ca00403faed9de5060b5b94f681a8cfb4a26c4114eee",
         "_artifacts/skill_tree.yaml": "5bf490aa3455044522f06260e6d0c42f1a51ba6ce112f140f8223fb03471e3cf",
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
-        "packages/frame-kit/skills/psd-import/SKILL.md": "dfc0a618c14e031394d4881b8dae237999ee3d7e245b009305c576070ea79950",
+        "packages/frame-kit/skills/psd-import/SKILL.md": "9a14f418ebd7ec972096c6907e5c3190be0e94e57cc15ed0a1665871df1cd0ef",
         "packages/frame-kit/skills/psd-import/references/recipe.md": "68c508d3fe24fe5e00b6ab29231431f488950ac2b73e827c37ef8a4e021a7fe8",
         "packages/frame-kit/src/cli/psd/assets.test.ts": "8371ab920d4a9f279685a50f93a7a31ea26cbe36a4dc7ff3db1788f922f5f5eb",
         "packages/frame-kit/src/cli/psd/assets.ts": "188b2c5803e0e2164c7caa5517eb0eed61b7717cbd1227f700c56f1e1267b81c",
@@ -44,11 +44,11 @@
         "packages/frame-kit/src/cli/psd/recipe.ts": "6d54c7e3a49f45214af48ae4af0df65b3e6189c5fb714998f8f659dcdb2dbdec",
         "packages/frame-kit/src/layout/frameLayers.ts": "713651844be9b6bd5c06a59d1f11a16f990ba2b7623ba1831c5fe94a803ef128"
       },
-      "head": "dc6205c0302ac3881808c2056659fb1de6d967ee",
+      "head": "7a35b7236c5eda9a0ee7abc75aac5f20e4e5c255",
       "outcome": "no-change",
-      "reason": "Re-recorded after merging trunk's crown cutting. This PR's hybrid condition on RenderCondition lets a sectionColors rule reach hybrids and halve a base, Retro gains a Multicolor Frame setting, and Frame Studio falls back on a shared right-half mask. psd-import already tells authors to ship no rightHalf and says nothing about sectionColors rules or render conditions, and trunk's crown guidance is untouched, so no skill guidance changes.",
+      "reason": "Release frame-kit 0.15.0: version and library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/frameLayers.ts at dc6205c0302ac3881808c2056659fb1de6d967ee"
+        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 7a35b7236c5eda9a0ee7abc75aac5f20e4e5c255"
       ]
     },
     "source:.prettierignore": {
