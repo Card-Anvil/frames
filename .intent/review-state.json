@@ -208,15 +208,15 @@
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "7e2c894474abcb2ff591c75ae927bd606c2cab076b13e3a89aa43000ddce1444",
+      "fingerprint": "e27aae6ce54391a5ab908ebd9dd11e8f6f6cc5784c59b4074f72e1b8c5430f37",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "44ec62aa8fd749752d7946594e5546274aa0e10939de609610f14ad60f2af4b4"
+        "packages/frame-kit/src/manifest/contract.ts": "51226f16b8427a3c22498af8c9ac3d3f2de85453d6a8cca986c8f5340e693a68"
       },
-      "head": "de7f747c4e336e5466a13155d2c78f974d386412",
-      "outcome": "updated",
-      "reason": "The recipe reference and skill spec say when a frame ships its own rightHalf, which crowns follow since contract 1.29; the set symbol align field is outside the skill",
+      "head": "6a92a5b787ecff66aa6dde49c74a2d51361faa5d",
+      "outcome": "no-change",
+      "reason": "uppercase and fontWeight are box fields for fonts; psd-import does not describe text box styling",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at de7f747c4e336e5466a13155d2c78f974d386412"
+        "Changed: packages/frame-kit/src/manifest/contract.ts at 6a92a5b787ecff66aa6dde49c74a2d51361faa5d"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
@@ -280,15 +280,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frame.ts": {
-      "fingerprint": "118f809713587a7b8a71decb383d479a147d10f030d120d5369e99566e47297f",
+      "fingerprint": "1f6c36d6133459774adb13adbc21a1de4b46f39c0ea8305ff6534c63bf62b1c1",
       "snapshot": {
-        "packages/frame-kit/src/schema/frame.ts": "a830241baa8e834ac13f8cd23accdb0ebb03d7a007798d63ff9a14b1bd728638"
+        "packages/frame-kit/src/schema/frame.ts": "c3ccd353847730abd9acdb6867b344cdb5b5f7e4c7272a6d28180018d3033507"
       },
-      "head": "de7f747c4e336e5466a13155d2c78f974d386412",
-      "outcome": "updated",
-      "reason": "The recipe reference and skill spec say when a frame ships its own rightHalf, which crowns follow since contract 1.29; the set symbol align field is outside the skill",
+      "head": "6a92a5b787ecff66aa6dde49c74a2d51361faa5d",
+      "outcome": "no-change",
+      "reason": "uppercase and fontWeight are box fields for fonts; psd-import does not describe text box styling",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts at de7f747c4e336e5466a13155d2c78f974d386412"
+        "Changed: packages/frame-kit/src/schema/frame.ts at 6a92a5b787ecff66aa6dde49c74a2d51361faa5d"
       ]
     },
     "source:packages/frame-kit/src/schema/index.ts": {
@@ -2594,15 +2594,15 @@
       ]
     },
     "source:apps/frame-studio/src/editor/api/types.ts": {
-      "fingerprint": "3b52bae97337a1729115ff529e2ad5be55659c3c34c0cd6c1c9895631d9b09c0",
+      "fingerprint": "c85483e8717131e68b65f49b0c47dd4a11cc58a8b447dc07c3559804896381c2",
       "snapshot": {
-        "apps/frame-studio/src/editor/api/types.ts": "3b1546c5546f9ae2c278b64896538d80eb0a9e35ae2f3dd496fe3750357d534d"
+        "apps/frame-studio/src/editor/api/types.ts": "0e3c0a8c4718c122d9dbc2123764d4fcd9ea67ac32a085fae76f3b1996de8714"
       },
-      "head": "0d0d8a34c8a7f263678e2b808e6aeb2a163339b4",
+      "head": "6a92a5b787ecff66aa6dde49c74a2d51361faa5d",
       "outcome": "no-change",
-      "reason": "Frame Studio's Frames dashboard, and the studio's frame list gaining problem counts; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "uppercase and fontWeight are box fields for fonts; psd-import does not describe text box styling",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/api/types.ts at 0d0d8a34c8a7f263678e2b808e6aeb2a163339b4"
+        "Changed: apps/frame-studio/src/editor/api/types.ts at 6a92a5b787ecff66aa6dde49c74a2d51361faa5d"
       ]
     },
     "source:apps/frame-studio/src/editor/components/BoxListbox.tsx": {
@@ -2942,39 +2942,39 @@
       ]
     },
     "source:apps/frame-studio/src/editor/text/metrics.test.ts": {
-      "fingerprint": "071a02831cf4c787cac0ca76eb003ff0b759f45fd12a7100208800bdbdcc723b",
+      "fingerprint": "4b4bcbb842afe71ecacfc947c3931bcde706dfb8054ef6e258b26029c680ae4a",
       "snapshot": {
-        "apps/frame-studio/src/editor/text/metrics.test.ts": "3e7970cf5118b52a0277808161aeedc8732f32d0c50942a4d7ac44b84b0be17b"
+        "apps/frame-studio/src/editor/text/metrics.test.ts": "71fa184481956b93c59a0881a1d09d7a3560dbb170398c17a5dd9afb4526167b"
       },
-      "head": "23f3df0d54e70e861bcdff5491bc37a2bf5ab4d2",
+      "head": "6a92a5b787ecff66aa6dde49c74a2d51361faa5d",
       "outcome": "no-change",
-      "reason": "Frame Studio's canvas now draws every single-line box in its own fontFamily and letterSpacing, with bold and italic stand-in faces; the only shipped skill, psd-import, mentions Frame Studio only as where boxes are tuned and says nothing of how it draws fonts.",
+      "reason": "uppercase and fontWeight are box fields for fonts; psd-import does not describe text box styling",
       "evidence": [
-        "grep for fontFamily, letterSpacing and canvas in packages/frame-kit/skills finds only the PSD canvas size and a pointer to Frame Studio; faces.test.ts and metrics.test.ts pass; pnpm test:apps passes (59 + 248)"
+        "Changed: apps/frame-studio/src/editor/text/metrics.test.ts at 6a92a5b787ecff66aa6dde49c74a2d51361faa5d"
       ]
     },
     "source:apps/frame-studio/src/editor/text/metrics.ts": {
-      "fingerprint": "cff458a4510dda1a68729516cd70fb9a34f266f8729906e460313e532d4b6fa9",
+      "fingerprint": "d995a4a77ce1993f9c1b4dcd6a903798451bc23edc94ced7f9b6994b2202b516",
       "snapshot": {
-        "apps/frame-studio/src/editor/text/metrics.ts": "69b85ad62940a0a2834e5b545c80ffcf29e6ad579cebc04cba78d41b7b928386"
+        "apps/frame-studio/src/editor/text/metrics.ts": "28de26fb4aa0a11e12ed50c15be99dcfa35dc884e0d49e3edcd9f66e73f3ef1f"
       },
-      "head": "23f3df0d54e70e861bcdff5491bc37a2bf5ab4d2",
+      "head": "6a92a5b787ecff66aa6dde49c74a2d51361faa5d",
       "outcome": "no-change",
-      "reason": "Frame Studio's canvas now draws every single-line box in its own fontFamily and letterSpacing, with bold and italic stand-in faces; the only shipped skill, psd-import, mentions Frame Studio only as where boxes are tuned and says nothing of how it draws fonts.",
+      "reason": "uppercase and fontWeight are box fields for fonts; psd-import does not describe text box styling",
       "evidence": [
-        "grep for fontFamily, letterSpacing and canvas in packages/frame-kit/skills finds only the PSD canvas size and a pointer to Frame Studio; faces.test.ts and metrics.test.ts pass; pnpm test:apps passes (59 + 248)"
+        "Changed: apps/frame-studio/src/editor/text/metrics.ts at 6a92a5b787ecff66aa6dde49c74a2d51361faa5d"
       ]
     },
     "source:apps/frame-studio/src/editor/text/singleLine.ts": {
-      "fingerprint": "dd8bfc405281924dff6e354262b5b2825d35efcfe581b9a4b8aedf710d1eb074",
+      "fingerprint": "29127930faff8ac2ade603924c9cd8b72f46c7cc16a3c4bb41dc54b6dc5391e0",
       "snapshot": {
-        "apps/frame-studio/src/editor/text/singleLine.ts": "9057261a4b1daa729eed7b7e9296fc273b09e95f5a077524c42de0b95d070a91"
+        "apps/frame-studio/src/editor/text/singleLine.ts": "d84e90a42adff05e697714c2887b865805c8b1203586362f77ecda57e5ea8d4b"
       },
-      "head": "23f3df0d54e70e861bcdff5491bc37a2bf5ab4d2",
+      "head": "6a92a5b787ecff66aa6dde49c74a2d51361faa5d",
       "outcome": "no-change",
-      "reason": "Frame Studio's canvas now draws every single-line box in its own fontFamily and letterSpacing, with bold and italic stand-in faces; the only shipped skill, psd-import, mentions Frame Studio only as where boxes are tuned and says nothing of how it draws fonts.",
+      "reason": "uppercase and fontWeight are box fields for fonts; psd-import does not describe text box styling",
       "evidence": [
-        "grep for fontFamily, letterSpacing and canvas in packages/frame-kit/skills finds only the PSD canvas size and a pointer to Frame Studio; faces.test.ts and metrics.test.ts pass; pnpm test:apps passes (59 + 248)"
+        "Changed: apps/frame-studio/src/editor/text/singleLine.ts at 6a92a5b787ecff66aa6dde49c74a2d51361faa5d"
       ]
     },
     "source:apps/frame-studio/src/hooks/useRepo.ts": {
@@ -6194,15 +6194,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/coverage.ts": {
-      "fingerprint": "c2a98efee859e3e8535df7a55d092a08254d0ad58c269b3ea68c1e94198d5302",
+      "fingerprint": "35ae4deef2280af72be61b612089d508fc4a5437cb1f77dbe792b7699e1d0690",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "ecb95c2adbd89c0e35ee8d60d67b15b509937abace2650b530e594e20a7237ee"
+        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "25c8d4250cca3dd2fb7a49985f8cc4d728795ad98c9efbf15e669976dac2b1f0"
       },
-      "head": "de7f747c4e336e5466a13155d2c78f974d386412",
-      "outcome": "updated",
-      "reason": "The recipe reference and skill spec say when a frame ships its own rightHalf, which crowns follow since contract 1.29; the set symbol align field is outside the skill",
+      "head": "6a92a5b787ecff66aa6dde49c74a2d51361faa5d",
+      "outcome": "no-change",
+      "reason": "uppercase and fontWeight are box fields for fonts; psd-import does not describe text box styling",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at de7f747c4e336e5466a13155d2c78f974d386412"
+        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 6a92a5b787ecff66aa6dde49c74a2d51361faa5d"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/encodePng.test.ts": {
