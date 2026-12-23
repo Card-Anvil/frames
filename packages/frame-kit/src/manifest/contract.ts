@@ -15,10 +15,10 @@ import { FrameSchema } from "../schema/frame.js";
  *   render with reduced fidelity.
  *
  * Version history:
- * - 1.21: added the optional `halves` and `hybrids` on a `sectionColors` rule,
- *   which halve a two-color card's base frame between its colors, and let a
- *   rule recolor a two-color hybrid. An older app draws the base gold, and
- *   the hybrid as halves.
+ * - 1.21: added the optional `hybrid` on a render condition. A
+ *   `sectionColors` rule now reaches a two-color hybrid as it does any card,
+ *   and a pair as `base` halves it rather than making it gold. An older app
+ *   ignores `hybrid`, skips rules on hybrids, and draws a pair on `base` gold.
  * - 1.20: `italicFallback` defaults to `"slant"`, as the app's own fonts
  *   with no italic are drawn; a frame that wants such a family upright says
  *   `"upright"`, which a 1.19 app honours too.

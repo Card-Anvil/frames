@@ -296,7 +296,7 @@ describe("selectFrameLayers", () => {
     expect(layers.overlays?.some((o) => o.mask === "rightHalf")).not.toBe(true);
   });
 
-  // Only a rule for `hybrids` decides a hybrid's base (see `sectionColorsFor`).
+  // Any rule may decide a hybrid's base, unless its `when` says `hybrid: false`.
   it("draws a two-colour hybrid on the base sectionColors decided", () => {
     const layers = selectFrameLayers(
       frameDetailsFor({ colors: ["w", "u"], isHybrid: true }),

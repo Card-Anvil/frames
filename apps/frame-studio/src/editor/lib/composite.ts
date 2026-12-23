@@ -160,6 +160,7 @@ export function composite(input: CompositeInput): CompositeResult {
       settings: {},
       frameColor: kitLayout.colorToken(details.background),
       pinlines: kitLayout.pinlineColors(details.pinlines),
+      hybrid: details.isHybrid,
     },
     shape,
   );

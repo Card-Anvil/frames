@@ -106,19 +106,20 @@ export const regularLayoutConfig: LayoutConfig = {
   },
   masks,
   sectionColors: [
+    // Split Frame: every two-color card, hybrids too, is halved. A pair as
+    // `base` halves it.
     {
       sections: ["base"],
       color: { from: "pinlines" },
-      halves: true,
       when: {
         settings: { multicolorFrame: multicolorFrameOptions.split },
         pinlines: twoColors,
       },
     },
+    // Gold Frame: every two-color card, hybrids too, is gold.
     {
       sections: ["base"],
       color: "m",
-      hybrids: true,
       when: {
         settings: { multicolorFrame: multicolorFrameOptions.gold },
         pinlines: twoColors,
@@ -126,6 +127,10 @@ export const regularLayoutConfig: LayoutConfig = {
     },
     // Retro frames print a two-color card on plain gold. With no pinlines mask
     // it would otherwise be halved into its two colors; hybrids still are.
-    { sections: ["base"], color: "m", when: { frameColor: "m" } },
+    {
+      sections: ["base"],
+      color: "m",
+      when: { frameColor: "m", hybrid: false },
+    },
   ],
 };

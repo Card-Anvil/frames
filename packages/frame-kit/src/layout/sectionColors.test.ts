@@ -20,6 +20,7 @@ const stateFor = (shape: CardShape, settings = {}): OverrideState => {
     settings,
     frameColor: colorToken(details.background),
     pinlines: pinlineColors(details.pinlines),
+    hybrid: details.isHybrid,
   };
 };
 
@@ -140,33 +141,52 @@ describe("sectionColorsFor", () => {
 describe("sectionColorsFor on a two-color hybrid", () => {
   const hybrid = { colors: ["w", "u"], isHybrid: true } as const;
 
-  it("leaves its halves alone unless the rule is for hybrids", () => {
-    const rules = (hybrids?: boolean) =>
-      SectionColorsSchema.parse([
-        {
-          sections: ["base", "pinlines", "rules", "titleAndType", "crown"],
-          color: "m",
-          hybrids,
-        },
-      ]);
-    // The crown follows a rule either way.
-    expect(resolve(hybrid, rules())).toEqual({ crown: "m" });
-    expect(resolve(hybrid, rules(true))).toEqual({
-      base: "m",
-      pinlines: "m",
-      rules: "m",
-      titleAndType: "m",
-      crown: "m",
-    });
+  const gold = { colors: ["w", "u"] } as const;
+  const everySection = [
+    "base",
+    "pinlines",
+    "rules",
+    "titleAndType",
+    "crown",
+  ] as const;
+  const all = { base: "m", pinlines: "m", rules: "m", titleAndType: "m" };
+
+  it("reaches its base, pinlines, text box and bars as any card's", () => {
+    const rules = SectionColorsSchema.parse([
+      { sections: everySection, color: "m" },
+    ]);
+    expect(resolve(hybrid, rules)).toEqual({ ...all, crown: "m" });
+    expect(resolve(hybrid, rules)).toEqual(resolve(gold, rules));
   });
 
-  it("lets a later rule for hybrids decide what an earlier one skipped", () => {
+  it("is told from a two-color gold card by `hybrid` in a rule's `when`", () => {
+    const rules = (hybrid: boolean) =>
+      SectionColorsSchema.parse([
+        { sections: everySection, color: "m", when: { hybrid } },
+      ]);
+    // Both are `frameColor: "m"` with a pinline pair: only this tells them apart.
+    expect(resolve(hybrid, rules(false))).toEqual({});
+    expect(resolve(gold, rules(false))).toEqual({ ...all, crown: "m" });
+    expect(resolve(hybrid, rules(true))).toEqual({ ...all, crown: "m" });
+    expect(resolve(gold, rules(true))).toEqual({});
+  });
+
+  it("lets a later rule decide what an earlier `hybrid: false` rule skipped", () => {
     const rules = SectionColorsSchema.parse([
-      { sections: ["base"], color: "a" },
-      { sections: ["base"], color: "m", hybrids: true },
+      { sections: ["base"], color: "a", when: { hybrid: false } },
+      { sections: ["base"], color: "m" },
     ]);
     expect(resolve(hybrid, rules)).toEqual({ base: "m" });
-    expect(resolve({ colors: ["w", "u"] }, rules)).toEqual({ base: "a" });
+    expect(resolve(gold, rules)).toEqual({ base: "a" });
+  });
+
+  it("keeps a pair as its base, to be halved", () => {
+    const rules = SectionColorsSchema.parse([
+      { sections: ["base"], color: { from: "pinlines" } },
+    ]);
+    expect(resolve(hybrid, rules)).toEqual({ base: ["w", "u"] });
+    expect(resolve(gold, rules)).toEqual({ base: ["w", "u"] });
+    expect(resolve({ colors: ["r"] }, rules)).toEqual({ base: "r" });
   });
 });
 
@@ -237,10 +257,9 @@ describe("selectFrameLayers with section colors", () => {
 
   it("recolors the base frame and bars, splitting a pair across a masked section", () => {
     const rules = SectionColorsSchema.parse([
-      { sections: ["base"], color: { from: "pinlines" } },
+      { sections: ["base"], color: "m" },
       { sections: ["titleAndType"], color: { from: "pinlines" } },
     ]);
-    // A pair cannot be one base frame, so the base is gold.
     expect(summary({ colors: ["w", "u"] }, rules)).toEqual([
       "m",
       "w:pinlines",
@@ -250,11 +269,17 @@ describe("selectFrameLayers with section colors", () => {
       "w:titleAndType",
       "u:titleAndType/R",
     ]);
+    expect(summary({ colors: ["r"] }, rules)).toEqual([
+      "m",
+      "r:pinlines",
+      "r:rules",
+      "r:titleAndType",
+    ]);
   });
 
-  it("halves the base between a pair for a rule with halves", () => {
+  it("halves the base between a pair", () => {
     const rules = SectionColorsSchema.parse([
-      { sections: ["base"], color: { from: "pinlines" }, halves: true },
+      { sections: ["base"], color: { from: "pinlines" } },
     ]);
     expect(summary({ colors: ["w", "u"] }, rules)).toEqual([
       "w",
@@ -273,9 +298,9 @@ describe("selectFrameLayers with section colors", () => {
   const hybrid = { colors: ["w", "u"], isHybrid: true } satisfies CardShape;
   const pair = { colors: ["w", "u"] } satisfies CardShape;
 
-  it("draws a hybrid on a base decided for hybrids as any two-color card", () => {
+  it("draws a hybrid whose base a rule decided as any two-color card", () => {
     const gold = SectionColorsSchema.parse([
-      { sections: ["base"], color: "m", hybrids: true },
+      { sections: ["base"], color: "m" },
     ]);
     // Its bars gold, as the base is: not the land color of a hybrid's twins.
     expect(summary(hybrid, gold)).toEqual([
@@ -288,12 +313,7 @@ describe("selectFrameLayers with section colors", () => {
     expect(layers(hybrid, gold)).toEqual(layers(pair, gold));
 
     const halved = SectionColorsSchema.parse([
-      {
-        sections: ["base"],
-        color: { from: "pinlines" },
-        halves: true,
-        hybrids: true,
-      },
+      { sections: ["base"], color: { from: "pinlines" } },
     ]);
     expect(summary(hybrid, halved)).toContain("m:titleAndType");
     expect(layers(hybrid, halved)).toEqual(layers(pair, halved));
@@ -301,11 +321,7 @@ describe("selectFrameLayers with section colors", () => {
 
   it("recolors a hybrid's sections over its halves when no rule decides its base", () => {
     const bars = SectionColorsSchema.parse([
-      {
-        sections: ["titleAndType"],
-        color: { from: "pinlines" },
-        hybrids: true,
-      },
+      { sections: ["titleAndType"], color: { from: "pinlines" } },
     ]);
     // In place of the colorless wash.
     expect(summary(hybrid, bars)).toEqual([
@@ -316,7 +332,7 @@ describe("selectFrameLayers with section colors", () => {
     ]);
 
     const body = SectionColorsSchema.parse([
-      { sections: ["pinlines", "rules"], color: "a", hybrids: true },
+      { sections: ["pinlines", "rules"], color: "a" },
     ]);
     expect(summary(hybrid, body)).toEqual([
       "w",
@@ -328,7 +344,11 @@ describe("selectFrameLayers with section colors", () => {
 
     // Not for hybrids: its halves and wash, as with no rules.
     const others = SectionColorsSchema.parse([
-      { sections: ["pinlines", "rules", "titleAndType"], color: "a" },
+      {
+        sections: ["pinlines", "rules", "titleAndType"],
+        color: "a",
+        when: { hybrid: false },
+      },
     ]);
     expect(layers(hybrid, others)).toEqual(layers(hybrid, []));
     expect(summary(hybrid, [])).toEqual([

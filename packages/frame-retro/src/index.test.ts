@@ -31,6 +31,7 @@ function frameFor(shape: CardShape, settings: Record<string, string>): string {
         settings,
         frameColor: colorToken(details.background),
         pinlines: pinlineColors(details.pinlines),
+        hybrid: details.isHybrid,
       },
       shape,
     ),

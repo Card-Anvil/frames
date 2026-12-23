@@ -94,6 +94,12 @@ export const RenderConditionSchema = z.object({
    *   position the card does not have never does.
    */
   pinlines: PinlinesConditionSchema.optional(),
+  /**
+   * Whether the card is a hybrid, its mana symbols each paid with either of two
+   * colors. A two-color hybrid is drawn as two halves unless a rule decides its
+   * `base`.
+   */
+  hybrid: z.boolean().optional(),
 });
 
 export type RenderCondition = z.infer<typeof RenderConditionSchema>;
