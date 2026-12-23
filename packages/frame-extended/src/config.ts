@@ -26,6 +26,8 @@ export const extendedLayoutConfig: LayoutConfig = {
     extendedOverlay,
   },
   masks: { ...regularLayoutConfig.masks, extended: extendedMask },
+  // The colorless frame is see-through, and the art runs behind all of it.
+  colorArtOverrides: { c: { x: 0, y: 240, width: 3264, height: 3800 } },
   crownConfig: {
     x: 226,
     y: 217,

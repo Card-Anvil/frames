@@ -105,6 +105,8 @@ export const regularLayoutConfig: LayoutConfig = {
     land,
   },
   masks,
+  // The colorless frame's window ends 14px lower than the others'.
+  colorArtOverrides: { c: { x: 486, y: 553, width: 2296, height: 1856 } },
   sectionColors: [
     // Split Frame: every two-color card, hybrids too, is halved. A pair as
     // `base` halves it.
