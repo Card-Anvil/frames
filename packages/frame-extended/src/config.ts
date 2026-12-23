@@ -49,7 +49,7 @@ const seeThroughArt = { x: 0, y: 240, width: 3264, height: 3800 };
 // Borderless's, which has no side pieces to hang over the cut.
 const shared = {
   colorArtOverrides: { c: seeThroughArt },
-  crownConfig: { x: 226, y: 217 },
+  crownConfig: { x: 224, y: 215, nyxInsertY: 216 },
 } satisfies Partial<LayoutConfig>;
 
 export const extendedLayoutConfig: LayoutConfig = {
