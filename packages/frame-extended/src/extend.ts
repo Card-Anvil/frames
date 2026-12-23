@@ -7,3 +7,4 @@ export {
   extendedMdfcLayoutConfig,
   extendedTransformLayoutConfig,
 } from "./config";
+export { extendedPlaneswalkerLayoutConfig } from "./planeswalker/config";

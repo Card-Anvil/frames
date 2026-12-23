@@ -10,6 +10,7 @@ import {
   extendedMdfcLayoutConfig,
   extendedTransformLayoutConfig,
 } from "./config";
+import { extendedPlaneswalkerLayoutConfig } from "./planeswalker/config";
 import extendedPreview from "./preview.jpg";
 
 export const extendedFrame = {
@@ -21,6 +22,10 @@ export const extendedFrame = {
     layouts: {
       normal: withCollectorInfoDefaults(
         extendedLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      normal_planeswalker: withCollectorInfoDefaults(
+        extendedPlaneswalkerLayoutConfig,
         defaultCollectorInfoBounds,
       ),
       transform: withCollectorInfoDefaults(
