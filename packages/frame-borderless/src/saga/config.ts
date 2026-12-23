@@ -77,12 +77,12 @@ export const borderlessSagaLayoutConfig = {
     badgeOffsetX: -48,
   },
   crownConfig: {
-    x: 229,
-    y: 219,
-    nicknameCrownX: 229,
-    nicknameCrownY: 219,
-    nyxInsertY: 220,
-    nyxInsertNicknameY: 222,
+    x: 227,
+    y: 217,
+    nicknameCrownX: 227,
+    nicknameCrownY: 217,
+    nyxInsertY: 218,
+    nyxInsertNicknameY: 218,
   },
   nicknameConfig: {
     x: 399,
