@@ -5,8 +5,9 @@
  * - **sheets** copy a render whole, after checking the art window is clear.
  * - **crops** cut renders to the alpha bounds their whole group shares, so
  *   every colour of a piece has one placement.
- * - **crowns** keep only the pixels one render adds over another, cut the same
- *   way: decoration that sits under other layers in the PSD.
+ * - **crowns** keep only the pixels one render adds over another, in any colour
+ *   of the group, cut the same way: decoration that sits under other layers in
+ *   the PSD.
  * - **masks** are alpha arithmetic over renders and earlier masks.
  * - **rightHalf** solves frame-kit's two-colour blend mask from the PSD's own
  *   two-colour layers, and reports how well it rebuilds them.
@@ -483,12 +484,18 @@ export async function buildPsdAssets(
       addToGroup(entry.group, box, { to: item.to, from: item.from });
     }
   }
+  // Crowns take two passes. A crown pixel that happens to match the sheet under
+  // it is no difference, so cutting each colour alone leaves holes, and the
+  // first crown of a two-colour card shows through the second's. A pixel any
+  // colour of the group adds is therefore kept in all of them.
+  const shapes = new Map<string, Uint8Array>();
+  const crowns: { group: string; from: string; to: string }[] = [];
   for (const entry of post.crowns ?? []) {
     for (const item of expand(recipe, entry, ["with", "without", "to"])) {
       const a = await raw(item.with);
       const b = await raw(item.without);
-      const added = Buffer.alloc(N * 4);
-      let n = 0;
+      const shape = shapes.get(entry.group) ?? new Uint8Array(N);
+      let adds = false;
       for (let p = 0; p < N; p++) {
         const o = p * 4;
         if (
@@ -497,16 +504,30 @@ export async function buildPsdAssets(
           Math.abs((a[o + 2] ?? 0) - (b[o + 2] ?? 0)) > 2 ||
           Math.abs((a[o + 3] ?? 0) - (b[o + 3] ?? 0)) > 2
         ) {
-          a.copy(added, o, o, o + 4);
-          n++;
+          shape[p] = 1;
+          adds ||= (a[o + 3] ?? 0) > 0;
         }
       }
-      const box = bboxOf(W, H, (p) => (added[p * 4 + 3] ?? 0) > 0);
-      if (!box || n === 0) {
+      if (!adds) {
         fail(`${item.with}: adds nothing over ${item.without}`);
         continue;
       }
-      addToGroup(entry.group, box, { to: item.to, data: added });
+      shapes.set(entry.group, shape);
+      crowns.push({ group: entry.group, from: item.with, to: item.to });
+    }
+  }
+  for (const { group, from, to } of crowns) {
+    const shape = shapes.get(group);
+    const a = await raw(from);
+    const added = Buffer.alloc(N * 4);
+    for (let p = 0; p < N; p++) {
+      if (shape?.[p]) {
+        a.copy(added, p * 4, p * 4, p * 4 + 4);
+      }
+    }
+    const box = bboxOf(W, H, (p) => (added[p * 4 + 3] ?? 0) > 0);
+    if (box) {
+      addToGroup(group, box, { to, data: added });
     }
   }
   for (const [name, group] of groups) {

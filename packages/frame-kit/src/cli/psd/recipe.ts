@@ -97,7 +97,12 @@ const CrownSchema = z.strictObject({
   without: z.string().describe("The same render without it"),
   to: z.string(),
   each: Each,
-  group: z.string(),
+  group: z
+    .string()
+    .describe(
+      "Every crown in a group is cut to one shared shape: a pixel any of them " +
+        "adds is kept in all. The group also shares one box and placement",
+    ),
 });
 
 const MaskSchema = z.strictObject({
