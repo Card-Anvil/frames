@@ -21,6 +21,9 @@ const EXEMPT_FIELDS: Readonly<Record<string, string>> = {
   // oldest a frame from the example is offered to: there, a frame using it would not
   // type-check. Show it, and drop this, once the template pins a frame-kit that has it.
   hybrid: "newer than the frame-kit the template pins",
+  backTallBoxes: "newer than the frame-kit the template pins",
+  backTwoAbilityBoxes: "newer than the frame-kit the template pins",
+  backTallMasks: "newer than the frame-kit the template pins",
 };
 
 /** Layouts the example does not draw, and why. Every other layout must be in it. */

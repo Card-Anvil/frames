@@ -49,6 +49,20 @@ describe("withCollectorInfoDefaults", () => {
     );
   });
 
+  // A planeswalker on a back face, with four abilities or two.
+  it("fills in collector info on a back planeswalker's boxes", () => {
+    const config = withCollectorInfoDefaults(
+      { ...layout, backTallBoxes: boxes, backTwoAbilityBoxes: boxes },
+      collectorBounds,
+    );
+    expect(config.backTallBoxes.collectorInfo).toEqual(
+      config.boxes.collectorInfo,
+    );
+    expect(config.backTwoAbilityBoxes.collectorInfo).toEqual(
+      config.boxes.collectorInfo,
+    );
+  });
+
   it("keeps the overrides the bounds bring, including none", () => {
     const own = [
       { when: { border: "dark" }, style: { color: "red" } },
