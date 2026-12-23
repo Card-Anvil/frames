@@ -64,15 +64,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "836b8e01a90cc3f15a40012fac5559da9c7350adec634441de455039af03d977",
+      "fingerprint": "979aedfeaeb550e8149955c8133eca166f2f9c24e47718a2dbfe47b9ef3ab41b",
       "snapshot": {
-        "README.md": "f643dc572d4c8bd44df1f643056e45cb75d7c67a373d7528a83b7157c0b4b4ba"
+        "README.md": "7d621cb9bfbab0b2e27650e553809acd2d0d5d918277f6c1761f48b2aa58740a"
       },
-      "head": "dc6205c0302ac3881808c2056659fb1de6d967ee",
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
       "outcome": "no-change",
-      "reason": "Re-recorded after merging trunk's crown cutting. This PR's hybrid condition on RenderCondition lets a sectionColors rule reach hybrids and halve a base, Retro gains a Multicolor Frame setting, and Frame Studio falls back on a shared right-half mask. psd-import already tells authors to ship no rightHalf and says nothing about sectionColors rules or render conditions, and trunk's crown guidance is untouched, so no skill guidance changes.",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
       "evidence": [
-        "Changed: README.md at dc6205c0302ac3881808c2056659fb1de6d967ee"
+        "Changed: README.md at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -206,15 +206,15 @@
       "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "1775215b0493d33fb2385a0ea3978a70bafe706f01684be0a65ee3d96af1b6b6",
+      "fingerprint": "969f58b808e415dd6e14b8c44f75f1e1d3e9452b0bd1812631537ccea8ee4491",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "ee20ee73fe08417c71b0b36c80de78e74832a42dc3d59b5291c7660057415c5b"
+        "packages/frame-kit/src/manifest/contract.ts": "e8849e16095276c7aec8e5c687d6d6db1b2926ab337e3d2b5eaa006dfa7ff997"
       },
-      "head": "dc6205c0302ac3881808c2056659fb1de6d967ee",
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
       "outcome": "no-change",
-      "reason": "Re-recorded after merging trunk's crown cutting. This PR's hybrid condition on RenderCondition lets a sectionColors rule reach hybrids and halve a base, Retro gains a Multicolor Frame setting, and Frame Studio falls back on a shared right-half mask. psd-import already tells authors to ship no rightHalf and says nothing about sectionColors rules or render conditions, and trunk's crown guidance is untouched, so no skill guidance changes.",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at dc6205c0302ac3881808c2056659fb1de6d967ee"
+        "Changed: packages/frame-kit/src/manifest/contract.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
@@ -278,15 +278,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frame.ts": {
-      "fingerprint": "f997ddee8f6516e2fc01b4aff0bfa6236285493ea21c733cf838cbaec743ec24",
+      "fingerprint": "42928db1649b2c751269d88730d10f6f0fb92af2ac019044bb4605563a67856c",
       "snapshot": {
-        "packages/frame-kit/src/schema/frame.ts": "b19abde3271826e13b9c7c8bc375274d80070545e28604662daa92eb41ec1239"
+        "packages/frame-kit/src/schema/frame.ts": "361f5f620e2f656a8ea7864c646b381a991a4b5c1f74660eaa8b1de859e04bc5"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-kit/src/schema/frame.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
       ]
     },
     "source:packages/frame-kit/src/schema/index.ts": {
@@ -3060,15 +3060,15 @@
       ]
     },
     "source:packages/frame-kit/src/authoring/layoutDefaults.ts": {
-      "fingerprint": "ca1c0013172048529adcac2bc6d9175cddb2f4ce6b307b0cf68b63d7d946f62e",
+      "fingerprint": "43099dff8b679ac055123bdfc3ab5d28bd65d5a83bed7cc67d8ac1e283a5af23",
       "snapshot": {
-        "packages/frame-kit/src/authoring/layoutDefaults.ts": "e1253ae933f20bbe186c9d6382fb78e3ee4fee31fedcad45289fb39a6a7eb09d"
+        "packages/frame-kit/src/authoring/layoutDefaults.ts": "aaafda7eab3ce30ff3745dbabae9751ca7be430fc509a42a6b3b6a6e6cd542c7"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: packages/frame-kit/src/authoring/layoutDefaults.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
       ]
     },
     "source:packages/frame-kit/src/cli/loadFrame.ts": {
@@ -3288,15 +3288,15 @@
       ]
     },
     "source:packages/frame-kit/src/studio/boxSets.test.ts": {
-      "fingerprint": "9235f564ca63fdc5bca5133d8ff95c2d42df560cbbe14cbb964019be3d228b34",
+      "fingerprint": "c1c034d5f31fc33bd4ea74672ba8dde32e5cefc73088a9ce772e007ce7c2606b",
       "snapshot": {
-        "packages/frame-kit/src/studio/boxSets.test.ts": "9004a790f3fc4e5795ae42b167e7f24cf07e39f58879d73ccdf52a7eb2bc7718"
+        "packages/frame-kit/src/studio/boxSets.test.ts": "19fc35c0d6af5a1e3b903b393605f4c5b17f54e08124f217cc4199de13a9cdc3"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: packages/frame-kit/src/studio/boxSets.test.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
       ]
     },
     "source:packages/frame-kit/src/studio/boxSets.ts": {
@@ -3432,15 +3432,15 @@
       ]
     },
     "source:packages/frame-kit/src/studio/edit/resolvePath.ts": {
-      "fingerprint": "cd28ad6251d0ffa68aeeceec382a9ce1d3117fcc83a0944b0aa21be0af59e94b",
+      "fingerprint": "701203ae4e0ea70c9c40a485e4649fb3c0d98de02fffe53c59c108f584e1fa6a",
       "snapshot": {
-        "packages/frame-kit/src/studio/edit/resolvePath.ts": "1dd597e758adf64841587bd300cc0b67d8070d7b0460dc33b5c0db6907c0b7e3"
+        "packages/frame-kit/src/studio/edit/resolvePath.ts": "879c99e95e4716870ab5552eb9dbce2dc24a499323a2d50d7e35a2adf307a2c2"
       },
-      "head": "7a9f1c4a2da657143e622475485d7791fc57e3c6",
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
       "outcome": "no-change",
-      "reason": "Frame Studio editor fixes: the window's content security policy now allows a frame's fonts, the collector preview is laid out line by line as Card Anvil lays it out, and frame-kit's studio can fork a shared value into one box set and ask before adding to a shared box. All are studio tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/studio/edit/resolvePath.ts at 7a9f1c4a2da657143e622475485d7791fc57e3c6"
+        "Changed: packages/frame-kit/src/studio/edit/resolvePath.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
       ]
     },
     "source:packages/frame-kit/src/studio/edit/sourceIndex.ts": {
@@ -6180,15 +6180,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/coverage.ts": {
-      "fingerprint": "84292cf3a9cf474816365ac903e85b6ce3e0048c049a920d42ba0d07647e5c05",
+      "fingerprint": "e2b7c83b6b2cdae469c9eb760092961384e8588410e3fc1a2a799d8d2881249d",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "33fcda70ee53e93c8e42043e3024cfe75c592a2b2b99a00d52316b89bb1c7f5c"
+        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "64d866fdfabe339f2a64958af1f5c7f603d8e64fc3161d110cdd296acc1b05e4"
       },
-      "head": "dc6205c0302ac3881808c2056659fb1de6d967ee",
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
       "outcome": "no-change",
-      "reason": "Re-recorded after merging trunk's crown cutting. This PR's hybrid condition on RenderCondition lets a sectionColors rule reach hybrids and halve a base, Retro gains a Multicolor Frame setting, and Frame Studio falls back on a shared right-half mask. psd-import already tells authors to ship no rightHalf and says nothing about sectionColors rules or render conditions, and trunk's crown guidance is untouched, so no skill guidance changes.",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at dc6205c0302ac3881808c2056659fb1de6d967ee"
+        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/encodePng.test.ts": {
@@ -6648,27 +6648,27 @@
       ]
     },
     "source:packages/frame-m15/src/index.test.ts": {
-      "fingerprint": "21339e9bc0b4ac17f44a1ff759cfa8327f9bc31c219198f911fe3e765acf3757",
+      "fingerprint": "3dd659efccb93b750be7e687bf29eb1544d3191ea03c541beaa392145ad81078",
       "snapshot": {
-        "packages/frame-m15/src/index.test.ts": "e958d56a13b187377d220b3d37c9a8c00225f6c2ebd730483e6e684221bd3e3d"
+        "packages/frame-m15/src/index.test.ts": "577152c6c850fc8c3d3eee4792cd10dc8d005842fb14cc8a9b816b9ee29376b4"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.test.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/index.test.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
       ]
     },
     "source:packages/frame-m15/src/index.ts": {
-      "fingerprint": "bfc02f6283a519e88019bd7b36ad31cf78293b902ee2ee749a36caf99a430d11",
+      "fingerprint": "6e00caa49eb9245daea989a6c6c081bdba3f6eccdf9056948e6ca38c98a1dbbf",
       "snapshot": {
-        "packages/frame-m15/src/index.ts": "969aff701baaaf7c936572ec0715c6de5aa2d9b71b798bb1c46eb378a4a40965"
+        "packages/frame-m15/src/index.ts": "764717ea4119010bb88d93ecc60f07ff3372f05a2b93f9aa3839a47f22f6123a"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/index.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
       ]
     },
     "source:packages/frame-m15/src/mdfc/config.ts": {
@@ -6888,15 +6888,15 @@
       ]
     },
     "source:packages/frame-m15/src/mdfc/flipside/front/u.png": {
-      "fingerprint": "591ef0106a68a6cce74596e8a04f1df9cad4866287adb13059f717c20b67d36a",
+      "fingerprint": "21a793ca6acdd907f1a4587ba64b13e543abebfa2ec96b90de8209fb4565dc7b",
       "snapshot": {
-        "packages/frame-m15/src/mdfc/flipside/front/u.png": "941b3b8abe9a9a990b6e1651cae52d34076d8aabbe877120310e471f4edc85f6"
+        "packages/frame-m15/src/mdfc/flipside/front/u.png": "712e835cc25fa83873b6d2c32a06c7a0c3cb63041e01b269af13d55517fd36f1"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/mdfc/flipside/front/u.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/mdfc/flipside/front/u.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
       ]
     },
     "source:packages/frame-m15/src/mdfc/flipside/front/w.png": {
@@ -7008,15 +7008,15 @@
       ]
     },
     "source:packages/frame-m15/src/mdfc/icons/back/u.png": {
-      "fingerprint": "8aa6948a05bc97f6a537c616130b2dd752cee434d73ac619ef6f1691a178b28d",
+      "fingerprint": "43a66c75a27687cfba2ea5c3d04b7c8af61f608734d1906444067841e6aedd31",
       "snapshot": {
-        "packages/frame-m15/src/mdfc/icons/back/u.png": "fb083e854475ba61a242256d10af042abe2de76293894186408bb06fceea1883"
+        "packages/frame-m15/src/mdfc/icons/back/u.png": "11d1d9dd79bf7061cfec1c6a61056b1e100ab1d0cdd24c7c33df0f54e0667c4f"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/mdfc/icons/back/u.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/mdfc/icons/back/u.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
       ]
     },
     "source:packages/frame-m15/src/mdfc/icons/back/w.png": {
@@ -9105,6 +9105,2310 @@
       "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
       "evidence": [
         "Changed: packages/frame-m15/src/transform/regular/front/w.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-kit/src/authoring/layoutDefaults.test.ts": {
+      "fingerprint": "b231dbab1e3ec6e8cc4d9a2f69fcd610ef177e59bdcd74c9a2376c6f8cc74b20",
+      "snapshot": {
+        "packages/frame-kit/src/authoring/layoutDefaults.test.ts": "29187a3ee19538f67afa939f76e54cc18f8551428272918527c5170206efb081"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/authoring/layoutDefaults.test.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/doubleFaced.ts": {
+      "fingerprint": "379933d7a8dedc2bc73eb4bebc3cdc5fc9c5c9fcad8f548f35c74fbfffa5b911",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/doubleFaced.ts": "3b26cb446e8c83dc4f9505e0ec0c6e8e80ee6c2e3a66d8fce48babea56a6bab7"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/doubleFaced.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/back/regular/a.png": {
+      "fingerprint": "92d42a831e0916146c161debd1e7f2e3df95ce8786ed91b84376805b471296df",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/back/regular/a.png": "e04efc7a41c74650ad2ade0a1884f580626d8181c67b0720b83f76c43c90b54b"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/back/regular/a.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/back/regular/b.png": {
+      "fingerprint": "5b1b1acd2e9f2bdc7f73a9c208c2111e3deb9c4cd172d9ddfd204d99c0479d63",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/back/regular/b.png": "ad520b3999af2d136b257778608102bfe363612d3a30ede2b290ff2e9914eff8"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/back/regular/b.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/back/regular/c.png": {
+      "fingerprint": "5f2edcb9c8ac190d2a3b6a57bd08a3c527138ed8d5f3673492c24c35ba40a5a4",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/back/regular/c.png": "a9819fed009008a45a4e1c3c95f5239b5c00091553d98434053fbf7c0920d3ac"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/back/regular/c.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/back/regular/g.png": {
+      "fingerprint": "0e9956d76a7855f3d4610707a5b2d76d95da58b7d9dc74f33087195bf9f29223",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/back/regular/g.png": "59ef58a12a0df9fcb05cda29e1db7438fbd98692fb032d31919073bbe2783567"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/back/regular/g.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/back/regular/index.ts": {
+      "fingerprint": "5711ff46a1cc25315a9578334d8bf1ddd5a2b69b5589d9ed182804b628292889",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/back/regular/index.ts": "3936db5d7ae16f502dbfa3cf2dc467d5c1a382f3bfb7ae29cd94fe10ed2f0f6f"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/back/regular/index.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/back/regular/m.png": {
+      "fingerprint": "77b87d493c8116feb2ee50c533632e702464e7d5e6f61dd320b0c38c1681f1ba",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/back/regular/m.png": "9afd193e101e6f139945ebbfb3eb6a498db358992e62cbc7015f0943d4c65849"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/back/regular/m.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/back/regular/masks/index.ts": {
+      "fingerprint": "88b240913a5d8477ac9ab7a9a9f6bf4b3a7cf50c7dc14183fae4b84420146921",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/back/regular/masks/index.ts": "47c5771d9335423e1af15c00c5c7fbd616980bf7b0d6d391afa2ee906a555cac"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/back/regular/masks/index.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/back/regular/r.png": {
+      "fingerprint": "06d9f16d411b71c99050191b617eeee8cd2a3bfac30b710c8a46528cd0b177d6",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/back/regular/r.png": "dafe1e8a029fb7d8555ea87b2663c9fbcb7e0c9a1d5385943c47c9f3082336ea"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/back/regular/r.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/back/regular/u.png": {
+      "fingerprint": "964ec02d4921c696a6b1e6fe05de01fc9aa9d0d824792a315a73339f9858cd44",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/back/regular/u.png": "bbe84249efaee8d61700a09e8d7da8b25bebd11f34c9ff880285cdf6d58cbda1"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/back/regular/u.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/back/regular/w.png": {
+      "fingerprint": "0b51abd560008ddaa38242b71013882645489ae0f27bd65045e52ece434e6853",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/back/regular/w.png": "8f7b69886b9f9ad7178e70ae0c1fd0c26f9d03d4e8812d1dc4c7f5c6e4e998de"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/back/regular/w.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/back/tall/a.png": {
+      "fingerprint": "25ad44b7b17aed7f22943130221d9ab01e64d4deff94a9cb9c40a2be1fb51e76",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/back/tall/a.png": "c44c5a69b5d8c6d5ae6ae2c4d3f66cdfd4e0c28f0ce2458f49487b8f4e60680c"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/back/tall/a.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/back/tall/b.png": {
+      "fingerprint": "90353afbe8ef6cd8ca34b2d50cafa6df9d0ffd1ddd0fb2fd9c7e1821baf84353",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/back/tall/b.png": "599bbc96eb07788f03ca5449a1f8f37c8ef0907f420bc460a8885632ae24b018"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/back/tall/b.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/back/tall/c.png": {
+      "fingerprint": "e97ec419b7e20437d85287821a020b50b0c99c211e1208372fc6c6fd4a59b8b8",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/back/tall/c.png": "c5d1d07bc53f88790542c6a481ecb41830ed3af29f84036414c1133c6339fa47"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/back/tall/c.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/back/tall/g.png": {
+      "fingerprint": "75dbb20bef0490d2b97bd5c502085022299854729eb3e9b8522e6fc174bc114f",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/back/tall/g.png": "df21824be949d262b021326a9444e00c1a6641625ffc77c9ec54208423eced44"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/back/tall/g.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/back/tall/index.ts": {
+      "fingerprint": "466fb0d72b1e6e70256408afd1ffadf0e1d4f1622a028b7a77baf9e247a1b508",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/back/tall/index.ts": "3936db5d7ae16f502dbfa3cf2dc467d5c1a382f3bfb7ae29cd94fe10ed2f0f6f"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/back/tall/index.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/back/tall/m.png": {
+      "fingerprint": "742c79cc714d86a30ba6315fd294c6dd48c602290812c8f7ce0f6e5ed8870431",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/back/tall/m.png": "f38b336bff9e5cf1ebf15bdc023d8b77be48bf00330040bb85afd2cfc8c5b09c"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/back/tall/m.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/back/tall/masks/index.ts": {
+      "fingerprint": "b5930de208444ba6783e7dc6ff22b8c25d409580703e6d628cfd4ca1ff4b8138",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/back/tall/masks/index.ts": "e2d0a93e70016d37f9c65653b50c203c00640892b7c554887c1d1563208d4f7b"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/back/tall/masks/index.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/back/tall/r.png": {
+      "fingerprint": "88209f3183fc1e6fc870725b36e8d107456fbbc1510d1d42e230e3a67f29bcae",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/back/tall/r.png": "7e08b687d7be61621292d7692c82e3d2715df1f56bf2b857271f2a603789de1f"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/back/tall/r.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/back/tall/u.png": {
+      "fingerprint": "4fa56385b26f8f81e44478e3782ee82613db61f98e05310ef51df61ef83a1b87",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/back/tall/u.png": "35318f2006aa2ecfe5c040466bcfbd3c9ecd9b1c4e5812243dc366ab3afb9aeb"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/back/tall/u.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/back/tall/w.png": {
+      "fingerprint": "5ff9aef20952c6b0afab38fa18dfc8b398c5219bd9036c53f5724003cfe2fcce",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/back/tall/w.png": "00dd250101109cbe339469691540e5245eb5d5947b8cb94150e4e042b05eb816"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/back/tall/w.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/config.ts": {
+      "fingerprint": "4c83acc8ccdf5d80f3d992609824b7e54f3f2865643f9d211b8e286344b32ffb",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/config.ts": "25614160aabab2f3431e732d182f14fc2992c874d661049887333535d5057890"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/config.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/flipside/back/a.png": {
+      "fingerprint": "b92fb225654d17a6315c0bda104f6ffedaefa74bc8421da7f76e617900ba31b4",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/flipside/back/a.png": "bade311cc193a5ac379736fbf92ca55b3740d55d8c098981c64301bf833ad981"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/flipside/back/a.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/flipside/back/b.png": {
+      "fingerprint": "5138f9a57f1149b6ae612231be1cfe61fefc42d7a8f8d22075cd4931bcf93914",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/flipside/back/b.png": "bf394db078865f0e38a85a9d4a8d35d9a5db80a25746c8c0a346ac95362fc0b7"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/flipside/back/b.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/flipside/back/c.png": {
+      "fingerprint": "9db84a24335d62486870320a6368992806357e0480e9d80408909bc8ab66735e",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/flipside/back/c.png": "bade311cc193a5ac379736fbf92ca55b3740d55d8c098981c64301bf833ad981"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/flipside/back/c.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/flipside/back/g.png": {
+      "fingerprint": "0bbe1f9028a95a081c5e30decbeb2a38da0ea00e5653cf11616ee7799dbae96a",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/flipside/back/g.png": "9dc8d3063266b0a929dad406a1fa04e4824de00f04208cac49dc31f02c111f70"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/flipside/back/g.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/flipside/back/index.ts": {
+      "fingerprint": "bf12c2ee8ccd6935e77111f07b8525d05784bb6f90f309eb4ea798c9c387ff8b",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/flipside/back/index.ts": "48c01f3555bf1138b223c6707873ac743ddbfc51c9794a5f5d21244393ee463f"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/flipside/back/index.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/flipside/back/m.png": {
+      "fingerprint": "a3d278068ce560ca2656f8741109dd5516983f2e5af38d54e0945dfcf8e644d8",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/flipside/back/m.png": "7a1ea7e780aec390bbd2e2d6f2b3ef9dbb2c1444c2c58198d317fff9ff3300af"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/flipside/back/m.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/flipside/back/r.png": {
+      "fingerprint": "4ade99bd94ecf6a6989327c1a50d52a50c0faa26c3354ce3cc300f829b812d8e",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/flipside/back/r.png": "9991a44b86ec87538969ac541a14f003af0f79510082399e38e9716447026f20"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/flipside/back/r.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/flipside/back/u.png": {
+      "fingerprint": "3b16e8e9617fd3c93ac22da5b24718e663b6161c1271db535bdfaa7b648eeede",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/flipside/back/u.png": "f891cc0d0757c59f43087d6b6b73d3784b3d4847c3fa9417eaef4cc1e82716da"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/flipside/back/u.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/flipside/back/w.png": {
+      "fingerprint": "e2b144f2237d085d89eb639c87b1326583170cf8327ac05c3da3988c43e8dbd8",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/flipside/back/w.png": "e62ea631768798a24a1ccba0b15b08888c32c21253e6bfd6f133baf39778ab1a"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/flipside/back/w.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/flipside/front/L.png": {
+      "fingerprint": "83c51151ff333ba3e87cdea79d13121675e47e3dee0b29b732e073ccf4aca912",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/flipside/front/L.png": "394e9cb8371d67205dca32bb14ce774dec71d5443593b7116cb1324cc9b69649"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/flipside/front/L.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/flipside/front/a.png": {
+      "fingerprint": "2e1712fb22600e55dcaf43b7562b9226eb0ae1dd287f817b679d44a6670956b8",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/flipside/front/a.png": "d5d22902d66eab3ce2546419445b14371f38a4cbab360ee80a76a9864d5b3522"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/flipside/front/a.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/flipside/front/b.png": {
+      "fingerprint": "8c362d2a9bdf791b409d78da0fbda2a792fc90f157ecf768bc0cf2710dbe2849",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/flipside/front/b.png": "27796e11246aec73f90128b78a7510ccff1243923dd9fa47c08e3610558ddaa3"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/flipside/front/b.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/flipside/front/c.png": {
+      "fingerprint": "945f6d9f21431229544f788a08efa6981b56bd5c651d9da25084180ba71ebdd2",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/flipside/front/c.png": "d5d22902d66eab3ce2546419445b14371f38a4cbab360ee80a76a9864d5b3522"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/flipside/front/c.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/flipside/front/g.png": {
+      "fingerprint": "892cc451952296387083d4d8a6e56c09c073d6421636fea2537beb56bcc43bcb",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/flipside/front/g.png": "ff8d52837617bc9d8182e6d5f8818df4ffb9c1edaa5cbf4ae79202df5d1eae0b"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/flipside/front/g.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/flipside/front/index.ts": {
+      "fingerprint": "296a5b5f73d4fae7c98f6eb9b48ca6c04342f52965c185a64e55975ce62438a9",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/flipside/front/index.ts": "c94768c7f4a525001ca1d2b0f51f7c8cafeb271fd613fa1ac51d45172e434490"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/flipside/front/index.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/flipside/front/m.png": {
+      "fingerprint": "89dc6d4b5a63e63e371ef730f0ab4bbbab6fe1f4e6b5b7c365068d8da22ebccc",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/flipside/front/m.png": "13976a3bb7ac6b79c02d730a5da78e68c9f814922f8e64e8b1c5283465e05cd4"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/flipside/front/m.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/flipside/front/r.png": {
+      "fingerprint": "66e4eca0484388fea23f61fab99b80881b1eb98f0e460eebf435905cb23c3498",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/flipside/front/r.png": "4f113fcb1d765381449a4a7c91fc8f359b8c5a1958920de1f28a5152700faa25"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/flipside/front/r.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/flipside/front/u.png": {
+      "fingerprint": "e5a79a111e24c9c6c92ed397d13939e670506cfa37cf764705e3659086068d49",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/flipside/front/u.png": "3cc2d4b3d4aba00be10ef1615e5d33aed8258f5dd1111b3ac95c6b8bb64bb391"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/flipside/front/u.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/flipside/front/w.png": {
+      "fingerprint": "43c30062615012a075b1037fac6cd970e5cce1e6ca5de4ecb973315cbf3f1d43",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/flipside/front/w.png": "75cf6ea78f5bb6f70f22763b404718faf2764581728c9e0fbf22cddd93b07eed"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/flipside/front/w.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/front/regular/a.png": {
+      "fingerprint": "a03c5235756ead1f6bc062a9c25283fceb0f96faa23edb5df64608baa89ba979",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/front/regular/a.png": "522ec9dd279bbca890d868dab89539c290db5727eca6b247443f80f08af48ec3"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/front/regular/a.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/front/regular/b.png": {
+      "fingerprint": "00c7671110654fc521070a9920fcafe3433c31f0107162fdc822bba3d002d4da",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/front/regular/b.png": "1cd42c767e494442ad9ffb84b96067c86835b1983fb655ff1fcabcb7b601e874"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/front/regular/b.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/front/regular/c.png": {
+      "fingerprint": "c77e7be6e43aeeb563f954a64a70a9ca373f9d12f8503b91607f86aeac958cb5",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/front/regular/c.png": "43cefeedafbf484e7a1ec7386b2cdf4fecbae7a977a6680d6e3c737d06ea2a4b"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/front/regular/c.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/front/regular/g.png": {
+      "fingerprint": "bce0e254bef865b8af3f7310e6bbc37759093ca2d76720d6765ed6251944bedb",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/front/regular/g.png": "e827e47cde7e876f27062b841f66de2a5ccead0c91b66689c7327b3bf253f3b8"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/front/regular/g.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/front/regular/index.ts": {
+      "fingerprint": "63953b2bf6457813af3c384dfc2a448c417a4fde426cd8d8fee098262cf8396e",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/front/regular/index.ts": "3936db5d7ae16f502dbfa3cf2dc467d5c1a382f3bfb7ae29cd94fe10ed2f0f6f"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/front/regular/index.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/front/regular/m.png": {
+      "fingerprint": "ef34e419e5709ffa75046743976d2a9570cb6c30436e68d89d8ead654288a848",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/front/regular/m.png": "da66c4dd9a1423486256575e5beee97650b9f8c43a15313c5d78063e964922b9"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/front/regular/m.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/front/regular/masks/border.png": {
+      "fingerprint": "93a8d98a69049d235390af218f78ef1aac8e0c01e1d5a81a782cb2ca2e53ffd2",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/front/regular/masks/border.png": "2283917517093cc445ff15f281e7e5f23eaf232e539de32e1afed2b84f9e9990"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/front/regular/masks/border.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/front/regular/masks/fullBorder.png": {
+      "fingerprint": "69e95b39ddb7cc923a3dc619ed83bf4a8953186729a07b36646051c79dab6554",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/front/regular/masks/fullBorder.png": "58222cadfda7e410d2aca72b51063c3c4c4f9afbb3877935982fc5a9cea249e7"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/front/regular/masks/fullBorder.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/front/regular/masks/index.ts": {
+      "fingerprint": "9260bfb5d04f6b1b35c5259a8f649770bf7a0a331ca74a820f217ec70e76fc3c",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/front/regular/masks/index.ts": "a2a5ee05d47ef7f6fe3325ca65db37e6560033a327c2163676ba83f47563a380"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/front/regular/masks/index.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/front/regular/masks/noBorder.png": {
+      "fingerprint": "275a19ec73bdf1c10bf669b57700f8f0ff219d366f5fffd347d7988b00d95b67",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/front/regular/masks/noBorder.png": "1b7035bf786060ad9fb39bde31c83aee80f0ceae6b0395a9f69bb7954bc23094"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/front/regular/masks/noBorder.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/front/regular/masks/pinlines.png": {
+      "fingerprint": "5c27f347b9e4baf8cacadcb4f4bd0f3d34e529b0437fa9e77bbab833a0198a46",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/front/regular/masks/pinlines.png": "36d1979119d72cf30c1920f43668c727bf7e941801f40ea5eab772e41c6797a5"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/front/regular/masks/pinlines.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/front/regular/r.png": {
+      "fingerprint": "47b4711d5f2cdfc8eba54c745abbd3b046307541cc3f1a36b7747fc0376befb3",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/front/regular/r.png": "0cd4cf3f5563ce9451f735725c3e31fcffd15c42bad7ae370031daddb0359898"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/front/regular/r.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/front/regular/u.png": {
+      "fingerprint": "35a1d22639c6012401cea1ab35ba94081c0fb4250472ef8f2f57510345135ac5",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/front/regular/u.png": "b2f0851857148d56322370827b58885aa4b10e806ec596062f766c604690b3d3"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/front/regular/u.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/front/regular/w.png": {
+      "fingerprint": "dfda3ff3a558966bb18ddb3807362a8c84fb7631da09df63f12b9a05aca5aefa",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/front/regular/w.png": "2da6aeca634616c50de8f633da9d49f864c86dce4c9a805310f4d6b7495c4ca8"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/front/regular/w.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/front/tall/a.png": {
+      "fingerprint": "895576a585d996999d26c801074db70dedac31cd40e4bf8babf9027fd7e6351a",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/front/tall/a.png": "329471865315f6c3f1a47edef6ff4b96e8ed2d9426680636e348112cbfd5890c"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/front/tall/a.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/front/tall/b.png": {
+      "fingerprint": "256ed76619f90c4f33431937a3b4355dfe60d369a5fa2e1fe5a97faa03836a81",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/front/tall/b.png": "22fcc35c6cfcca4ac5f2788928730fd65d5c3b7849fd66f98009ddb5d4a7820c"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/front/tall/b.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/front/tall/c.png": {
+      "fingerprint": "92bc14a2ffe4c62f1856d7a98d7989b461ce4b216b5265ac722257dc37c4f1e2",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/front/tall/c.png": "e42a4b554cd7659d185bcaf93d027b8d4b08abe32d8963f12d527dc082e5bb0c"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/front/tall/c.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/front/tall/g.png": {
+      "fingerprint": "12067e780a6c552ff28c71bb82ab984d9d1d7590af9988c9a4a4aa4795ebb5d6",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/front/tall/g.png": "01e7067bd80364c04d8a331870d45491ae53fa3d4615ba12488b6850ace78223"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/front/tall/g.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/front/tall/index.ts": {
+      "fingerprint": "f18706c7f3cb2a241265432d26994f62f5a940eae501fc5c5c3b030b7bf92567",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/front/tall/index.ts": "3936db5d7ae16f502dbfa3cf2dc467d5c1a382f3bfb7ae29cd94fe10ed2f0f6f"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/front/tall/index.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/front/tall/m.png": {
+      "fingerprint": "880ba93da37c685f402f5768c23394e6b1401e188f34739bdbf5fda61954d3b4",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/front/tall/m.png": "20f99adc11b0d6d1278ee71c30726860919dea7ad1084c85a3a89b74cf094db0"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/front/tall/m.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/front/tall/masks/fullBorder.png": {
+      "fingerprint": "ca7fc4380911ebd6fac1d531b34b70deebfbeeb9169ec80ff013a88d3fc61190",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/front/tall/masks/fullBorder.png": "8cd38770e73253eee221b59370fd4891075e18d9c97be01ca3ed2b9186342839"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/front/tall/masks/fullBorder.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/front/tall/masks/index.ts": {
+      "fingerprint": "ca40cf14d06386fc87be75230e42a2db15fb9fd809751eafef3bc77573ae9244",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/front/tall/masks/index.ts": "0ea826d9271dee5e69c57b245f1e569ed10a6390137acd00b6639625fddbe98d"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/front/tall/masks/index.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/front/tall/masks/noBorder.png": {
+      "fingerprint": "7a0a44e31c7b33117f18ce63826b1be362bfbe44c1dcb3ba5703fbfd44d42caa",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/front/tall/masks/noBorder.png": "019330a5d519c194753680e5e240c11afbf28242a9af35593b5b4cb82de91d6f"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/front/tall/masks/noBorder.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/front/tall/masks/pinlines.png": {
+      "fingerprint": "3e87ed47e8ed9341f37d2a489304b609231285f94eafc670421e164fd8e6222d",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/front/tall/masks/pinlines.png": "2c3fe5444fd6be9198fbc9ceec557af765b39b13b9e20291193dc95c2e39e63a"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/front/tall/masks/pinlines.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/front/tall/r.png": {
+      "fingerprint": "2588fb43957d2e62474bbf2b098dcfb9daac23c889f09da23e9693d01963a6b7",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/front/tall/r.png": "083b80851b154e0ddd64e356a21fbf9aedd696bca535898ec5d5e2f8058913bd"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/front/tall/r.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/front/tall/u.png": {
+      "fingerprint": "cc38540bcea5da93a721c0e06fc8986f0a376bc6de56c06555b3f3a4e09cfac4",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/front/tall/u.png": "3513ca001acbf4e6aae7fe754a9c4e9b900d35710f2a788c0e8e0d4fd2960993"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/front/tall/u.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/front/tall/w.png": {
+      "fingerprint": "fade64dbfb6003c3d628ae72d9e5b9e23435abfcc0deca0dd2295e72349c9112",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/front/tall/w.png": "521829ff3ddff184883b026ab49a695405378e819af9039996a80bb3b05bf2cc"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/front/tall/w.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/icons/back/L.png": {
+      "fingerprint": "0f91a6afd63dd8a225af2519e354c0d7026f6d2f96bd64bc40ca114799212745",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/icons/back/L.png": "38752e42144466c3e47b2ca30fffca728737d2feca97c4644a3f42e787dba290"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/icons/back/L.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/icons/back/a.png": {
+      "fingerprint": "6ac2939a63a0921a0bb24c56101ad8d409ccd4cdb5a0316eb4c6dcec20a1863d",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/icons/back/a.png": "9fbf532cb6d41286e986a0d0af233165320eb00648f70dfdb65096d81b1c6f29"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/icons/back/a.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/icons/back/b.png": {
+      "fingerprint": "8285578bb743f5214787cb23811388ce31b9b789a441fccf1c8c779714802900",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/icons/back/b.png": "cee4abb5dc07ceee564a0b406576df4f8d7a2681985044143a7132f6621f6e3e"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/icons/back/b.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/icons/back/c.png": {
+      "fingerprint": "83a84be6dd06458e4f5bb93158993f349e202249091ca0dde5b11380439c2b21",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/icons/back/c.png": "dd4fd32384922b1732bc69c681123ffbd89b74f2dd33c1f7be0b9000b87b36f3"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/icons/back/c.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/icons/back/g.png": {
+      "fingerprint": "c8048412d3df6479657cadae16cbee29886d27d22901990455d69e8a55b4e15e",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/icons/back/g.png": "ea2feb0cfb820af0148e2691ca7e31e7f2a69950452cfcf8d945dede884b1df3"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/icons/back/g.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/icons/back/index.ts": {
+      "fingerprint": "24e868ef471fda74300a9788a68e0922852264f8cb68be7800107237f6dd2c12",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/icons/back/index.ts": "c94768c7f4a525001ca1d2b0f51f7c8cafeb271fd613fa1ac51d45172e434490"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/icons/back/index.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/icons/back/m.png": {
+      "fingerprint": "b6831912020d9c62d356bebf258dd39b99c3e2dec455511a45cc8b4c3e625ac0",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/icons/back/m.png": "8dcb95be0391b5d76224c435db6060c156bf385ee1f34b4b038c9f595f223e1c"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/icons/back/m.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/icons/back/r.png": {
+      "fingerprint": "b1487ad6a7a7d34eaade929a573cd43cbcb3309056295334bee85c581fb285cd",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/icons/back/r.png": "8d36188944c6a20f7f78413888e4cfeb6c7a7189fdd7a4bed33c8f0b68d23dfa"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/icons/back/r.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/icons/back/u.png": {
+      "fingerprint": "9166836a03545b2e06eee0e5edd9c3333cdf7c6665213da4052875eff658f874",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/icons/back/u.png": "27753bf54eb5e8808e2bed76555308e6dcd87297fedc0be975f80ec20640e24d"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/icons/back/u.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/icons/back/w.png": {
+      "fingerprint": "361e89ec8d3cd3d7958f3565273360a331bd9cd42076d17106c06bdbf474f049",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/icons/back/w.png": "2b2d6cd65d45d3e29dbf656a02e1e9af4991812700311999c99b68e914911e5a"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/icons/back/w.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/icons/front/L.png": {
+      "fingerprint": "a31b71a3201f67c557527efb468e1a878046365dd2484e2ff035a3648380a6f7",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/icons/front/L.png": "e4dd4789384a227bdb1fd95bbf85c05f42c1af1fc2671b95717feb57e283ef89"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/icons/front/L.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/icons/front/a.png": {
+      "fingerprint": "6cf2ffe714b923bb1f6198c3424c1928c3cbfd930a89359a78c4304f9c3fbda4",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/icons/front/a.png": "c9c46f84606cb1c3739999ed7dd768674cc195f6865d827d3c988f9559e4467e"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/icons/front/a.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/icons/front/b.png": {
+      "fingerprint": "329d13678f00f03860fde318e68971f2c0fcf9a9fe89d9d26e9140f7fa47f808",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/icons/front/b.png": "2826f0117d24314d7ea8bd286fda4bf8f91442d0f73ce794ae611a9bc3642ce7"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/icons/front/b.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/icons/front/c.png": {
+      "fingerprint": "485caa9feddeb6f0ccab559c03739791ef6948ef9008ae325fa573d6bd3f21cf",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/icons/front/c.png": "c9c46f84606cb1c3739999ed7dd768674cc195f6865d827d3c988f9559e4467e"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/icons/front/c.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/icons/front/g.png": {
+      "fingerprint": "71fea2b28ad11fd8292b7bc49c230a28d9369bc2fe48db633a570b0b3ffdbf5f",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/icons/front/g.png": "a707f1cfe6afbded63d0a441ab9814fc6594dfafb82ee09f233dfe33330cdba2"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/icons/front/g.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/icons/front/index.ts": {
+      "fingerprint": "dea8594cd9b1db01e523888e5c94dfbf11042acb32345160b0e06abf7f1a9d65",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/icons/front/index.ts": "c94768c7f4a525001ca1d2b0f51f7c8cafeb271fd613fa1ac51d45172e434490"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/icons/front/index.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/icons/front/m.png": {
+      "fingerprint": "7f461ace172af591b9a90eb0cbcd6da493faed869836fc4ae321c52729ea9faa",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/icons/front/m.png": "0959541872cfdf5ebecaa52a42392fc4b89236be58028319a8bfd5e9e5c2f8bd"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/icons/front/m.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/icons/front/r.png": {
+      "fingerprint": "afd6d5ae9b0fe5cd27c36e7922725aa40612373ebc97b9a6b359f9e1aedbd0eb",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/icons/front/r.png": "7f4eea23277ae0db3f7286d8c51ca4b0517a56cc1cbc915d64773e30320240da"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/icons/front/r.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/icons/front/u.png": {
+      "fingerprint": "65eef10b8c63459faf88a5aada67b511981dcc28c40820a20346c6daa5b9bd93",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/icons/front/u.png": "a194a2d6b856ea4adce2f5062de9c0aa347623219d3a461d1192f863d9fe49c8"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/icons/front/u.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/mdfc/icons/front/w.png": {
+      "fingerprint": "e51e3c730b69e634244cf561f2a4657968264846308410b1280d47bbeb336e0c",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/mdfc/icons/front/w.png": "a6c8a1bd63c3bae70cc44a987188900c01db55458d3c6ebf4fad4354ccd58c27"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/mdfc/icons/front/w.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/back/regular/a.png": {
+      "fingerprint": "419cd438eeca304e20afa7bc227652bd98c8d28d16298107cd0ddb4525e89a03",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/back/regular/a.png": "87da350c4e43aa1e512c87e2c3331a7c77398249aefb941c9bc40f7b188a0760"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/back/regular/a.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/back/regular/b.png": {
+      "fingerprint": "a7b9c141fa7f5c7d0c03a1c4957442016e60e5cbebd0cb79710a9f24c8028d65",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/back/regular/b.png": "c688c73f0993b2ca5b174da577ce92952a659eda7b727214249d78c03d1358a4"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/back/regular/b.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/back/regular/c.png": {
+      "fingerprint": "a38b76b1aa243bf7687530d64a575e8ca9402f0d87189ff972a0094840855402",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/back/regular/c.png": "1bffb8c15afe331c4b23e114647264dcae66e87e56e2d5cfc9d39d90b654852b"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/back/regular/c.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/back/regular/g.png": {
+      "fingerprint": "38b8ac50593b32245dad08a943ac59df7328a7d335c6beba1f840577b52de871",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/back/regular/g.png": "a59494a7f16205b58ed73203c411c0cb92c6db4d043b3ac3b34ca0709d679a06"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/back/regular/g.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/back/regular/index.ts": {
+      "fingerprint": "5e96bdc504ac1f6b053823316660e2d16fe9606464cc2dc737c95e1aef7dc141",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/back/regular/index.ts": "3936db5d7ae16f502dbfa3cf2dc467d5c1a382f3bfb7ae29cd94fe10ed2f0f6f"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/back/regular/index.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/back/regular/m.png": {
+      "fingerprint": "6a60f2369e6d10ccedde2cf73b32eddf7dbb51fbd26758100e82321f8f7a885c",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/back/regular/m.png": "0c88210ee9f539def1c735d7e7cc1518dad20ca20314eabeef1429ab6d47871b"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/back/regular/m.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/back/regular/masks/fullBorder.png": {
+      "fingerprint": "f4521afc56bb59c91b1fc8b692af00f439fb01aa7feee66ae14bc18451073a7f",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/back/regular/masks/fullBorder.png": "dcea39470c2e0b08e3dacf7bca9bb63c04f711dc17c0e042e713e08d5bd7eb85"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/back/regular/masks/fullBorder.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/back/regular/masks/index.ts": {
+      "fingerprint": "b00249ccf6c3c2641dc3d4c72d2922c127a9067711307684b11a9c4717ab1d40",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/back/regular/masks/index.ts": "64f88884990bc231def2051d1732cf53ca1bcc5335395f7734ea06daa589c584"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/back/regular/masks/index.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/back/regular/masks/noBorder.png": {
+      "fingerprint": "b67575b092f7752c8af4ad9f5b5160812d98b3892a72b41274714ddd15ebca72",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/back/regular/masks/noBorder.png": "d09bb0ddc23ad8625ca36c02825ba9a6ecccd2100bd3c298ccefcdd5ba041507"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/back/regular/masks/noBorder.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/back/regular/masks/pinlines.png": {
+      "fingerprint": "7c79d7d5e986a35424e1b45469d7223d1fa4245416470221c08fe61a2c981690",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/back/regular/masks/pinlines.png": "e7eedadb5a6763b2b099d54dfffefe54ffe10bac959b529440ea56604e78c736"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/back/regular/masks/pinlines.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/back/regular/masks/title.png": {
+      "fingerprint": "bfc9a272c0aa00fdbfa26d76943dcecd51281c080a7eab4e9a24465922addf08",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/back/regular/masks/title.png": "82e4a8ed9c52077844add4e34eb2e24e0c2dc25cf086412837a25692bc9df698"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/back/regular/masks/title.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/back/regular/masks/titleAndType.png": {
+      "fingerprint": "e493f92a7bec6a0390e44d561a89a17551e72d62da63556a676a155aa48c2c6c",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/back/regular/masks/titleAndType.png": "f01c78c3a489af5942247e8008333c760817975847c47b7d8b1c290a55fb0d18"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/back/regular/masks/titleAndType.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/back/regular/r.png": {
+      "fingerprint": "8c4095a8ff415f250e214791f6c9790931fe4ccff8ce82400c2c0bd74b527bce",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/back/regular/r.png": "f1694331706dcff50308be10818d90c0d7dd011bb6f4b45f6b45a6eb040112ae"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/back/regular/r.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/back/regular/u.png": {
+      "fingerprint": "804d8484b76fe6c6aa561c91b756b2a199fe394b3e06093d3b0a3b0a091d2c56",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/back/regular/u.png": "ea6d58da072301ce91bd88f581f8c300f10a2723d807f1ca3157629800b49825"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/back/regular/u.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/back/regular/w.png": {
+      "fingerprint": "2f737369d56da3cad96f6aff7b0187e4666b7eda911a47ae363ef8462670919a",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/back/regular/w.png": "697ba9955ba1888941a9d6a3e0271506a57e812abc6ad1390eeb079b246ecbfd"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/back/regular/w.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/back/tall/a.png": {
+      "fingerprint": "9530ea039509f928160044721a6770b909db8e596a34ed07e10589adab584d9d",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/back/tall/a.png": "3c68bbdfe9d28b6be2ea03fed0ec1730ef2953a02490af96e4e7bb6336f137ab"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/back/tall/a.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/back/tall/b.png": {
+      "fingerprint": "8a96d4042fccc1526e20b1c002c0c9c011fc5dc1c8f25acd05995bb3689a4242",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/back/tall/b.png": "60834cbaec44f315d6da9020a1d8dd2b7790e9a03074f6f1adb2c023a5b3c00f"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/back/tall/b.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/back/tall/c.png": {
+      "fingerprint": "d0df2f099ae755d7cc5371c8956e8e50e96c375fd131a9bc79afe0443d8df47f",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/back/tall/c.png": "31dd0686d0e7992f19ea88ee39648f53cbc084b4eaea9cb79c829eb6ef6ac474"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/back/tall/c.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/back/tall/g.png": {
+      "fingerprint": "2f68e14259aa349ebcaac111e9e8877d804b5297091e602f8eb4acef02709473",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/back/tall/g.png": "f3ecbb85bb44ac051239ccb8f831ca463b833d71f174c776abd4ee5a37f1dde9"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/back/tall/g.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/back/tall/index.ts": {
+      "fingerprint": "bc8b249f8f1ed3bf66d66b679ddb5e49cab6735a1baa9ea18d7984d530303734",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/back/tall/index.ts": "3936db5d7ae16f502dbfa3cf2dc467d5c1a382f3bfb7ae29cd94fe10ed2f0f6f"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/back/tall/index.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/back/tall/m.png": {
+      "fingerprint": "c58a16b2becfa0c307eb2c4e1b605ada201ae0c071d27293882ed7b03088d285",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/back/tall/m.png": "42a2640a572dd877a29ce1f4ef309f944bea82f2c42c81df4a915571227c2cc1"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/back/tall/m.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/back/tall/masks/fullBorder.png": {
+      "fingerprint": "98d47befaa9c565e6428d3c5b7b5a193ae7605b81e7d74365d344130bfca9467",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/back/tall/masks/fullBorder.png": "aae5ba0c62836a7d20eee80497958d6b87ad40a11b976f8404ebc4f5088ac1ad"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/back/tall/masks/fullBorder.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/back/tall/masks/index.ts": {
+      "fingerprint": "5381431bfcbb9427571a39a66929a823e9133018aefd3b641e9ffa27df8a5d4d",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/back/tall/masks/index.ts": "64ddf2f1052534f9749f413430e418e005d331619209664746947b5e35dce9ff"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/back/tall/masks/index.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/back/tall/masks/noBorder.png": {
+      "fingerprint": "4fc0afd6b725a55ad85da8431ff863d3f7edad9ed9ba570fa4ab060232e83593",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/back/tall/masks/noBorder.png": "34983f9678fe537164ba81dd3021ea61ec87526b692093ae8cf6b38aed542e69"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/back/tall/masks/noBorder.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/back/tall/masks/pinlines.png": {
+      "fingerprint": "fafdbbc04443ab89624e2bf124cd261b6f0deffcee4d788a790e2df8024a45ea",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/back/tall/masks/pinlines.png": "0b70ac0d87c046ce2a15ba4112a48dbcbda77643792b9245db6fa5b0cd3f4fef"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/back/tall/masks/pinlines.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/back/tall/masks/titleAndType.png": {
+      "fingerprint": "3fe302d3eff16b7a04fe7b2d18ccd379cf3898ace9250ae0c10ef756420a52be",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/back/tall/masks/titleAndType.png": "be94dac8ec2a2ffa76f768134e05c6185885387a5839e58833b7be0ff9835680"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/back/tall/masks/titleAndType.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/back/tall/r.png": {
+      "fingerprint": "ab2a5cedff7999b2ccce4ef8d2b670734bfee3c7a2c54a4b96e63d71b23037c6",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/back/tall/r.png": "52af783ab1f174827581e8f9b7b31465c16acd298fd7e5409e88cf56220e4311"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/back/tall/r.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/back/tall/u.png": {
+      "fingerprint": "770684256cb7101f2abf1bc9141171446175352375debe61d54e22caf594063f",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/back/tall/u.png": "f61fd7240c34109cf70aef3cc8e54b1a6779134d7ada57466db75947a540dcd3"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/back/tall/u.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/back/tall/w.png": {
+      "fingerprint": "17f9f1f3d31174546f17f62dc172f97fab034f3a247b3d9abecae97690cc83a2",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/back/tall/w.png": "3dbc7bbde31d5d2d458936baef789d3328639885226d80feed52b7959d89fb0c"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/back/tall/w.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/config.ts": {
+      "fingerprint": "54542fbe07c0c8cce005818cd2069f9a21246205fd2e730d78e1d7f3bb1f384d",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/config.ts": "f430f14e9d57fe8d9c9f46ec491f6ff6463e9437c4211b07e59fc5548d0d23b6"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/config.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/front/regular/a.png": {
+      "fingerprint": "dfe653d8dccba2261fa1476184a35d5dcf999534bddbbfaf74cbfe16cd9cd296",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/front/regular/a.png": "2834e50f1f04eb88e96b2318961d1038315382ec6b0349c53248fbf3a5a72481"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/front/regular/a.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/front/regular/b.png": {
+      "fingerprint": "5de22e7beaf8692dc0ad5cc16d6c72a36938d503ccfe2dd24145895efc5cd776",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/front/regular/b.png": "d2b9753ea4fbafc4afb14800e41b09fe1a34f763eaf61bc0298c23cfb7226055"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/front/regular/b.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/front/regular/c.png": {
+      "fingerprint": "6a7666afab9ea403f6e9483349f7434b4bc3728b6da05ea274494230aa1cd41c",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/front/regular/c.png": "cca8bf4fb5395fce5e55818d0e51f0bff95d7599de43c63085109bde3e7d28e5"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/front/regular/c.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/front/regular/g.png": {
+      "fingerprint": "6183e78185da7eb8f543b07d5eeebbadc43e44f3d7749d62123a626d9446d205",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/front/regular/g.png": "f95108c5566a87c74f899323ecbe3c0347e81ada143d9635b0b94a8d17dcd0cc"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/front/regular/g.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/front/regular/index.ts": {
+      "fingerprint": "3be68ab8e98e61f2554e562497d578bcf5beb045388173e3958a0c25c7c74d39",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/front/regular/index.ts": "3936db5d7ae16f502dbfa3cf2dc467d5c1a382f3bfb7ae29cd94fe10ed2f0f6f"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/front/regular/index.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/front/regular/m.png": {
+      "fingerprint": "28fde5f50da49820c11471610c21ffa1e13e8ae4885342c1ab622806ff7a808e",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/front/regular/m.png": "67deb992d17d6914e8c55cd25fade9878f552b048861d8ff714204de3ba64046"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/front/regular/m.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/front/regular/masks/border.png": {
+      "fingerprint": "9ee4863d5f1dafa999ac2490fec343497ba57fe15a0d7d9fd740ecf96274fe6b",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/front/regular/masks/border.png": "d09fcda5fb4b4a1e99f7d37a33a392fe04fc1f5676549651b4c28ba2279b1f7f"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/front/regular/masks/border.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/front/regular/masks/fullBorder.png": {
+      "fingerprint": "ba9bb290e54e92caed64c45c1c769ca3da2c755c40e9cf5c6b537f6a98ada251",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/front/regular/masks/fullBorder.png": "a6f71ded741b8bbb2802bc4977bc85504e2a2bdc1a4ffb7337470daa68a92b7d"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/front/regular/masks/fullBorder.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/front/regular/masks/index.ts": {
+      "fingerprint": "c8bf443293a6027f438cdd09455eb8cb928a8bf0bcfdac2233084c1b65d2db90",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/front/regular/masks/index.ts": "588096c4bc52c2bc26231a82ae6b17651793512346375d7754f7af028c07a743"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/front/regular/masks/index.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/front/regular/masks/noBorder.png": {
+      "fingerprint": "c5b9ed232df444dd19158c081b6df0f2a4325a4a6f0b4c92629adfff2c0d5f2a",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/front/regular/masks/noBorder.png": "60d5fac09a6f80757b98245d9cba426ad403cd84e8c9147b2fb5b3598c62b3ce"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/front/regular/masks/noBorder.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/front/regular/masks/pinlines.png": {
+      "fingerprint": "217010f3cbf8beadf355c3b5d3d6cb41e916c574571f7e2fe56f261a1b455a84",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/front/regular/masks/pinlines.png": "ae9b783e70829a95601639540783e1dc8cc1d81eee5b24c82db73105f966b28b"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/front/regular/masks/pinlines.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/front/regular/masks/title.png": {
+      "fingerprint": "496e634d224e127afdfc9378e76771ebf8b6c3c27f9f15f086be2b0e54fb600a",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/front/regular/masks/title.png": "2ebd85cf653177cade31ec4861caca26725597c981e2855825b955889004cbc4"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/front/regular/masks/title.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/front/regular/masks/titleAndType.png": {
+      "fingerprint": "71edb24bc18b6c2e0a922c5c22ef06ca76f71557dc6ccdfb894806cc582520b3",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/front/regular/masks/titleAndType.png": "93e5dbed23218ff16fa154e9e872b8c8aa215b84c7f591d46ef75a12c8e9b1dd"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/front/regular/masks/titleAndType.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/front/regular/masks/type.png": {
+      "fingerprint": "7ab838371fdcd42fba11621b8cd9a6d262070aa6b2e7c019160917b073d031e8",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/front/regular/masks/type.png": "4149b5218a9ce98f374a77136fb60b65da3b5ed929e12898d2ada555986c17a8"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/front/regular/masks/type.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/front/regular/r.png": {
+      "fingerprint": "9a6fe2bfb9dd7ad15cb37af38f35ae89ed5860a21ad75de4ee164fcb9eb859eb",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/front/regular/r.png": "5989399d71fdd0c70af53efe47c7ef6441b0c707f3b74915f7a251b905053492"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/front/regular/r.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/front/regular/u.png": {
+      "fingerprint": "69db423963c5504475263a620d179d64d7a4b205cc6e7d5d5cd1d94faac842e8",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/front/regular/u.png": "2d66acb389965a677d676107c3c8d7fd72fd5c782484e1be81d69fffe9c8e47a"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/front/regular/u.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/front/regular/w.png": {
+      "fingerprint": "bad0b71a232bd2d8cac2a59849e52f1696a798aa3085e0c8475e5562a909584b",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/front/regular/w.png": "50d6e338c55d9719adaf8ae5ce9565a042313964e80da1e7b37389a9512a8aee"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/front/regular/w.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/front/tall/a.png": {
+      "fingerprint": "43b569af773a016f2f4d9a9dc49632d1b24793f64010e55cfb0cfa930862522d",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/front/tall/a.png": "00fd788c2d2b3f26b5b252d204a5abd6960598243571b7621dbe56a4b7a40ba4"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/front/tall/a.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/front/tall/b.png": {
+      "fingerprint": "52b1456267becebba5162215e103dd1274e40cd2319e8f914a9966a6874df0a7",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/front/tall/b.png": "28e926cc13749291a3d6bdecef690fdbb37dd30942e31a2cf3ef92f02ae18b69"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/front/tall/b.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/front/tall/c.png": {
+      "fingerprint": "4a3c5d7156a04217669720175bc2f602eb009e0cacca854b396e2eaa469b1247",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/front/tall/c.png": "187500b8b6273758873d97b6f03785b212b18a07655c37add6c3b75741333e0a"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/front/tall/c.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/front/tall/g.png": {
+      "fingerprint": "d24203b3136c26c7b80312824a5d1933b5263d84c07e8513d3f643f8b0d6d001",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/front/tall/g.png": "e4731becf427a383e6e0e1b1c78ac33d988bd8abc7884a9de0ca3c17a859393f"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/front/tall/g.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/front/tall/index.ts": {
+      "fingerprint": "b5f98ddfc4745e30c4af70a451ff690360dc66bf81b97dee499a73674d5e2dc3",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/front/tall/index.ts": "3936db5d7ae16f502dbfa3cf2dc467d5c1a382f3bfb7ae29cd94fe10ed2f0f6f"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/front/tall/index.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/front/tall/m.png": {
+      "fingerprint": "f1c348023a82c110ef9603faf89b5545330337691c2d08639a9c2936d0649f1a",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/front/tall/m.png": "e3e218aa65ddc8c623e90fd74363fa4ed59cc2f3da9ca712dc84db86f774cb4a"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/front/tall/m.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/front/tall/masks/index.ts": {
+      "fingerprint": "5244a65bf3e903bb3d3559ac415c0415c31fb4f471c49d6dd00199212fae225d",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/front/tall/masks/index.ts": "5e745b65a20342c6afd6046ee169516469cc7e91cb65752a98f625a475af54c5"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/front/tall/masks/index.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/front/tall/masks/pinlines.png": {
+      "fingerprint": "ed3172d590c1adff4c5b0d5660718fdd5237575db5a352d2a4b61b530ce2e679",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/front/tall/masks/pinlines.png": "82519ab8addd11aea7fb3d4f4c6812838eb4e6d62563065edb1755e85c9bbfc9"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/front/tall/masks/pinlines.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/front/tall/masks/titleAndType.png": {
+      "fingerprint": "c6dff08517da7604e27a44706499f99f24c91ff4d12bece3a7a9d2b97be6183c",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/front/tall/masks/titleAndType.png": "ef804679d9b999ae34faea66ff8eb4d15a30fa2c36d32720cddab36faaa5131d"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/front/tall/masks/titleAndType.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/front/tall/masks/type.png": {
+      "fingerprint": "675318713a5ad816926d38ab95233ff367c969acc13dcbacd2c384dd085c9af9",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/front/tall/masks/type.png": "820f8908a5e3bc7a51b1d35f8a7d624c8ce1ae913e7a253e33e40d88db0c3d6b"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/front/tall/masks/type.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/front/tall/r.png": {
+      "fingerprint": "1d8054bc5eb5a6453beccfacf9d53fed220537090158be8510d8135398c6df1c",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/front/tall/r.png": "43d83f303836c5bb2a014fa8c4b12a52991752b05db644567d34f7db7423dba3"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/front/tall/r.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/front/tall/u.png": {
+      "fingerprint": "906a97893b9e6734938a9569048d28149e00daa01bfb126ecbbb5a25167d7e43",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/front/tall/u.png": "145c4c9bb5e35744e7fda9e277a1868200036e10fc7a641c0602149bbd4c5257"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/front/tall/u.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/front/tall/w.png": {
+      "fingerprint": "a4b101d0d247b14953d965abe75facfbfc44ff3cd8022a4c758a7d438ac72232",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/front/tall/w.png": "bbb94d6157242b56d1b90ffb1ec5242be309c2ed61cbcf52f3d37421d607e5c6"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/front/tall/w.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/icons/back/compasslanddfc.png": {
+      "fingerprint": "6fc995c4727bf6774354f72fc62d952dca7ac55f6b6ecf3910e724b08cd25f16",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/icons/back/compasslanddfc.png": "12b97c0cb3799ed55af1b4a25750434958f44cd0cf3f5546e287523daa28dbee"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/icons/back/compasslanddfc.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/icons/back/convertdfc.png": {
+      "fingerprint": "b49dfa647f5f83a0ede64503028a05a84e5e11344e2819013df8cbb6d0de57de",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/icons/back/convertdfc.png": "71d08535e701b1c7c165c31dc9183dab2547c19a3d6ee90ffb4f2b2a0a530c6e"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/icons/back/convertdfc.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/icons/back/fandfc.png": {
+      "fingerprint": "f2a88485f861657b997e1cb4d4c8a45e283727e90ed01dafa4dea5c21ff19f20",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/icons/back/fandfc.png": "b9174801b164df24e23aed8a8615b9680410356be29a2a27d10043e50ef806cc"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/icons/back/fandfc.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/icons/back/index.ts": {
+      "fingerprint": "d3432c5eab2f519776e984f9c5237501cf74c03045eff5b08e4182662676d0f8",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/icons/back/index.ts": "a9ae1df1e08535602a31975908c9240f15ba573c39bff0ce7a7d2eb7cc0b817b"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/icons/back/index.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/icons/back/mooneldrazidfc.png": {
+      "fingerprint": "2af92d3afa68622cf62676120589be40321c3d1eab5a35d2ddbd8b4a4e19f555",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/icons/back/mooneldrazidfc.png": "9dd8bbc87944ccf84fd2ce00ebec98725f4a98f55e2d57e3f9d0f6d899ce7bc3"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/icons/back/mooneldrazidfc.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/icons/back/originpwdfc.png": {
+      "fingerprint": "fc68bd1b474c7f1c8f8797a65ed9e79e49065f0eb6cde818a837ae0aab4bd94b",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/icons/back/originpwdfc.png": "970693eab9536dabd5c5d07dae7e76dbe4c1a62c93b512398b7faed8d5bb49b1"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/icons/back/originpwdfc.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/icons/back/sunmoondfc.png": {
+      "fingerprint": "a0da6415b2db4b431d2e9044db2bb78c6780c2342c2b80c3381b320d3d71b22c",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/icons/back/sunmoondfc.png": "82589379b35800ead1b24d897533a5487f8e57da566702239ec70af8e8e5837f"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/icons/back/sunmoondfc.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/icons/back/upsidedowndfc.png": {
+      "fingerprint": "d8a6162023cc8396d7c40633bbb51a186655af97a87ebe498dc55c39fa66b881",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/icons/back/upsidedowndfc.png": "01e76885a7767c5bba1e803343e21250ae96adb47ed9e3d319e1adf176d11d1b"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/icons/back/upsidedowndfc.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/icons/front/compasslanddfc.png": {
+      "fingerprint": "38b7aa78d6acea9a84245bd84cfe8be98b9137821a9af8b42206310658f4d803",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/icons/front/compasslanddfc.png": "5584f418cc84eff6b8c28abbfbe82c812981e5eaf28911038c73cd7a63ab0c90"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/icons/front/compasslanddfc.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/icons/front/convertdfc.png": {
+      "fingerprint": "67efdedd16210d30a6fe83ba835a61a2061aecea922b0dac599cd4503f1b4191",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/icons/front/convertdfc.png": "3e0575af5e37110c9ff17517a8064a2bf7b466ebab7e16651eca1237fb00acec"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/icons/front/convertdfc.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/icons/front/fandfc.png": {
+      "fingerprint": "03c606bf81cefb81162a23575d60171d6375479170b80cee30b4972dd294651b",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/icons/front/fandfc.png": "d4ed3d836d7c2f40755001a818c2f0c9e948ed5ca335c2ec96a2294f4b151a47"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/icons/front/fandfc.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/icons/front/index.ts": {
+      "fingerprint": "5b7e60c4de6a26b825176b9cc4e9a6f275217fdc7676233977ddfbb8d74a87f3",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/icons/front/index.ts": "a9ae1df1e08535602a31975908c9240f15ba573c39bff0ce7a7d2eb7cc0b817b"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/icons/front/index.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/icons/front/mooneldrazidfc.png": {
+      "fingerprint": "73f4110f1fb02a83713fd2c3fe274ed8dd33141e707e8732c8575c2b7bd5c9d8",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/icons/front/mooneldrazidfc.png": "c3c5cc38a79a7f89ec0ca13d8ac0071462b898b9e2ef4eaf0ddcb71064fbe1db"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/icons/front/mooneldrazidfc.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/icons/front/originpwdfc.png": {
+      "fingerprint": "a0ed93fb23f3c70ecf455fc11cea469ae9914c0e49279f40a8a95a655ae84116",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/icons/front/originpwdfc.png": "5843ecfa2726b4a5c00f0bba0dc2fbe2d504bd7b078ddc9d7274b244ac67a04f"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/icons/front/originpwdfc.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/icons/front/sunmoondfc.png": {
+      "fingerprint": "5ea0f1286926fcc92e86d2a5b86c76bff2ed7e07592b39a25c0e0351f753df96",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/icons/front/sunmoondfc.png": "4750abd59ea5953c36b13f989277c1c7080e334178bd90b21f649ed5e5c8a306"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/icons/front/sunmoondfc.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/icons/front/upsidedowndfc.png": {
+      "fingerprint": "8af3b6309219e1e5cf6c6be50add1caec15e4b302fdbd211670f9ec5d1e97679",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/icons/front/upsidedowndfc.png": "2a6560088b3157d17b56d643210f5eddef0b2de8cf4142d7e9fec49e1f000e18"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/icons/front/upsidedowndfc.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/icons/originBack/originpwdfc.png": {
+      "fingerprint": "7da425cd167f261b52bf3344d169eafbf1a08b42e3d9dd5c7364a00d043c1ac0",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/icons/originBack/originpwdfc.png": "574ba95aa95dd263cae56d6dfc0d525737d5b07c43bdf7304b3544f72a644068"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/icons/originBack/originpwdfc.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/originBack/regular/a.png": {
+      "fingerprint": "acd17f20ad2a373fe9aacac5ee297b58b0a630c03379c71097763014c8186881",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/originBack/regular/a.png": "3003cb27e46a0f0690f24245c6d710eae3f2c80f9c9f6b99672083e62152cce4"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/originBack/regular/a.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/originBack/regular/b.png": {
+      "fingerprint": "e3d4cef4b78cb1b4d4b7fcdf6fa982318669ee0f59cdfabcc6417fcd6bedff41",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/originBack/regular/b.png": "19a88a6b6fea523576db01facdbc76c9d074f1ee0aada81f7e21766878d580ac"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/originBack/regular/b.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/originBack/regular/c.png": {
+      "fingerprint": "ba062039a1fe08aeca1fee82ac73d7a4b8f191ba3f57d9724aab10d92d3bd16e",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/originBack/regular/c.png": "184db474bbbd581477ba4a9fed4a2a754b636d7061d17aeb1e93891f212c6d64"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/originBack/regular/c.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/originBack/regular/g.png": {
+      "fingerprint": "129ca1b08bfeeed12207c8dce1188acd0254ccb47783e87400d17fe196459c9b",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/originBack/regular/g.png": "34d8bfc4abdb12080d41b3834b55b9a88da2f2e70d60c1b7a9c6381ad0e77b6e"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/originBack/regular/g.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/originBack/regular/index.ts": {
+      "fingerprint": "3b3dd1a1f0846de58ea03dac12294c1555f807b7439b9ab76c54805195df3845",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/originBack/regular/index.ts": "3936db5d7ae16f502dbfa3cf2dc467d5c1a382f3bfb7ae29cd94fe10ed2f0f6f"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/originBack/regular/index.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/originBack/regular/m.png": {
+      "fingerprint": "fd669b0053e459c86a20deb2eefd92426821d7da556b278db3631b0d1e6d6c55",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/originBack/regular/m.png": "30966e2409580825f1a225d78a307878c7281175d81f41c24017c03eb133481d"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/originBack/regular/m.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/originBack/regular/masks/fullBorder.png": {
+      "fingerprint": "dbb3bc916aea1bf153615b78cf41eedd87c232e358b90b64f646c6e27fad1c95",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/originBack/regular/masks/fullBorder.png": "ba274110c42e6851d53e9d88e2b44544199936b6f22ff7229d852ff3bf36e791"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/originBack/regular/masks/fullBorder.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/originBack/regular/masks/index.ts": {
+      "fingerprint": "39a0724fdf47abb660dc0fb41fadfdab8c79820cc559bbe14d60623dfe8eceaf",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/originBack/regular/masks/index.ts": "753a380734cb19b7ce7af74ccd7d3971ae13b9a0b293022e56899ccaa7095dcb"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/originBack/regular/masks/index.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/originBack/regular/masks/noBorder.png": {
+      "fingerprint": "53d1c1b4f9e988bacabd88dde273af57183dbb0d11b174a8bc74d1ce2154f11f",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/originBack/regular/masks/noBorder.png": "5e1a6485e9b8b98ad17fbcb0a5cd810ab0df37369e156d8d29479e750ec0aee0"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/originBack/regular/masks/noBorder.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/originBack/regular/masks/pinlines.png": {
+      "fingerprint": "d72a176c8ac580b1f294dadc5c22c0b9f26aedfcdd02e5539cd8aab221ff9855",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/originBack/regular/masks/pinlines.png": "a867449cf1b6c45882b9fabc0e60543949f19c182c910941add08542a94a3b26"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/originBack/regular/masks/pinlines.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/originBack/regular/r.png": {
+      "fingerprint": "8a4c49d5e721eb238372ea5994fc2b1514c26b2fee7d19f58cefc82f837338c3",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/originBack/regular/r.png": "53b0c9a164e8db89580958eaa9676f227cf9f1b49d62af98b592fbbaf7093b5a"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/originBack/regular/r.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/originBack/regular/u.png": {
+      "fingerprint": "b1d289e596ede646bcd8640ea3086cad9179d155d962686c3b0ee173c04e5f78",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/originBack/regular/u.png": "594fdc3e8683d26ab1dc3440f49139b8526b651056242ab264027cabde35f68d"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/originBack/regular/u.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/originBack/regular/w.png": {
+      "fingerprint": "c745628956f1b485e2bdfdf31ad432ca82c89cbe1a752d090147c9aa49aa88f3",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/originBack/regular/w.png": "1979890a796ab88d00d3c747da6194d78930ef04acf22e598f6ab1b3c8e33033"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/originBack/regular/w.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/originBack/tall/a.png": {
+      "fingerprint": "c8bc89942dbb16f4679bb893e39ae99a681161af73816246d1cb7d87c591d43a",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/originBack/tall/a.png": "37fb96744aff1c42f49369a34a31df33c47169b47dc451f2120acad418428cea"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/originBack/tall/a.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/originBack/tall/b.png": {
+      "fingerprint": "0b1f429e0079122623f2153dc216e546f8a23ff8efa9d1bb8a974857c8e776a3",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/originBack/tall/b.png": "20139aac0383f125819ef739a7eb608f4ce51c3fc2d3c842d22490ee34c49a3b"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/originBack/tall/b.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/originBack/tall/c.png": {
+      "fingerprint": "3f9da139e5113c96e1bd64fd6206cac79c7cc3549155de07bea82ae901243922",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/originBack/tall/c.png": "5f3f1354d35a903fd758d3024745bc29f9a53fb0f7ff80327b42547c0ba0b2bb"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/originBack/tall/c.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/originBack/tall/g.png": {
+      "fingerprint": "f5f622f8804072ea6525b5a135e659986cba3c8ba2ad205ea7e57f3a273dc61b",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/originBack/tall/g.png": "22d308858e57934ea8edc3e830cb8e7cc21649685b464cdbe8b00211513932f4"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/originBack/tall/g.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/originBack/tall/index.ts": {
+      "fingerprint": "04e23d07d558b1ec337be2d2df2bae7fbbed1616aac0074b05bb27f03aac5634",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/originBack/tall/index.ts": "3936db5d7ae16f502dbfa3cf2dc467d5c1a382f3bfb7ae29cd94fe10ed2f0f6f"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/originBack/tall/index.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/originBack/tall/m.png": {
+      "fingerprint": "1535d3b4aa826e4957c1d706601cca7079f9e5c14bb66381ee4b8bd975c33ca0",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/originBack/tall/m.png": "c69c07578cae8d041d9f33e3ac71f1b13c49704b210922f7502b86b6c8666958"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/originBack/tall/m.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/originBack/tall/masks/fullBorder.png": {
+      "fingerprint": "3e0bb73de2c62ffeea4d999a373ea4ee4618691939c96728708c04ad718ab6ab",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/originBack/tall/masks/fullBorder.png": "3e466d57856f1338a1ee69c39087abe88b82a11f9a8a75c19a8254be286329ed"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/originBack/tall/masks/fullBorder.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/originBack/tall/masks/index.ts": {
+      "fingerprint": "260b6669ec75134d543b11ef613137afeaca96de58b4d32d9aa1dacc012b624b",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/originBack/tall/masks/index.ts": "15718456f5c7eb0dd92de18405eebc63900fc87f137e29e3f3fd3e89000077b2"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/originBack/tall/masks/index.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/originBack/tall/masks/noBorder.png": {
+      "fingerprint": "d5e0d8ddf38df19bfe56d82c26ab735f58837985e92bf3d14b3f45fcb43c99ff",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/originBack/tall/masks/noBorder.png": "44ac5e2396cfbd7f9d01942b1da9fc7c3c0ed621fa7e71a159a881e23b343243"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/originBack/tall/masks/noBorder.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/originBack/tall/masks/pinlines.png": {
+      "fingerprint": "09cf6b56d99a4bb72fef3cec1263dba99d2cfd5fdbbcb6e1dc0393681a3b602b",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/originBack/tall/masks/pinlines.png": "f3758e8f27b1cff799b8eea01cf99f4aafd00388b79f488fd094d56d952a53b3"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/originBack/tall/masks/pinlines.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/originBack/tall/r.png": {
+      "fingerprint": "16226aa527dc6cf5ff513bfbf6d962f73ed230f28a9b4ecd0cf3e76644d05db6",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/originBack/tall/r.png": "59357df5ef8c53751b8fac7f2491b6feeeb0b85093c7d962a473827da731e679"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/originBack/tall/r.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/originBack/tall/u.png": {
+      "fingerprint": "09c8750b30c98d500e8ebebaec049061fc10962d7fab71ee2f546801fd65b7a6",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/originBack/tall/u.png": "b17db9466c1c050fc8d26f1062b0cc0d3ea0c7e0395b3f43b3c4f4fb104e894c"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/originBack/tall/u.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/transform/originBack/tall/w.png": {
+      "fingerprint": "a578c533ace8b71ba340098c2fb4da96c820056a236b2b7ea8d9c3231b442ee4",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/transform/originBack/tall/w.png": "8c159de1126dc8bee9c884bb7f9da4e19506d3316f4373fab3496db5ece937df"
+      },
+      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "outcome": "no-change",
+      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/transform/originBack/tall/w.png at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
       ]
     }
   }
