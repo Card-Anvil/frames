@@ -112,6 +112,7 @@ export type OverlayMaskName =
   | "rulesRight"
   | "adventureRules"
   | "adventureRulesRight"
+  | "adventureTitleAndType"
   | "wings";
 
 export interface FrameOverlay {
@@ -322,6 +323,18 @@ export interface SelectOptions {
    * colour-based base rather than losing the colour entirely.
    */
   readonly hasPinlineMask?: boolean;
+  /**
+   * An Adventure, Omen or Prepare card's spell costs hybrid mana, so the bars
+   * of a two-colour one are the land gray rather than gold. Read only by
+   * `selectStorybookFrameLayers`.
+   */
+  readonly isAdventureHybrid?: boolean;
+  /**
+   * Whether the layout ships an `adventureTitleAndType` mask, for a spell
+   * whose bars are coloured on their own. Read only by
+   * `selectStorybookFrameLayers`.
+   */
+  readonly hasAdventureTitleMask?: boolean;
   /**
    * The colours the layout's `sectionColors` decided for this card (see
    * `sectionColorsFor`). They recolour the base frame, pinlines, text box and
@@ -537,25 +550,24 @@ export function selectFrameLayers(
  * base was halved, which runs the second colour into the pages too.
  */
 function pageOverlays(
-  colors: string,
+  color: SectionColor,
   mask: "rules" | "adventureRules",
   rightMask: "rulesRight" | "adventureRulesRight",
   family: FrameFamily,
   baseRef: FrameRef,
   halved: boolean,
 ): FrameOverlay[] {
-  const split = splitTwoColor(colors);
-  if (split) {
+  if (typeof color !== "string") {
     return [
-      { frame: makeFamilyRef(split[0], family), mask, preserveAlpha: true },
+      { frame: makeFamilyRef(color[0], family), mask, preserveAlpha: true },
       {
-        frame: makeFamilyRef(split[1], family),
+        frame: makeFamilyRef(color[1], family),
         mask: rightMask,
         preserveAlpha: true,
       },
     ];
   }
-  const page = makeFamilyRef(colorToken(colors), family);
+  const page = makeFamilyRef(color, family);
   return sameRef(page, baseRef) && !halved
     ? []
     : [{ frame: page, mask, preserveAlpha: true }];
@@ -565,15 +577,29 @@ function pageOverlays(
  * The art to composite for a storybook Adventure, whose text box is an open
  * book: the card's rules on the right page, its adventure on the left.
  *
- * Everything outside the book is selected as for any card, as though the
- * layout had pinlines, with one exception: the book has no pinline art, so a
- * two-colour gold card halves its base frame between its colours, which
- * splits the frame's own pinlines, and lays gold over the title and type bars
- * as the regular frame has them, and over the book's page edges (`wings`).
- * Each page is then coloured on its own: the right by the card's pinline
+ * Everything outside the book is selected as for any card. A layout with no
+ * `pinlines` mask can only colour the frame's own pinlines through its base:
+ * a coloured artifact takes its colour's frame, as on Monster Manual [SLD],
+ * and a two-colour card, artifact or not, halves its base between its
+ * colours, which splits the pinlines, and lays gold over the title and type
+ * bars as the regular frame has them, and over the book's page edges
+ * (`wings`). Each page is then coloured on its own: the right by the card's pinline
  * colours, the left by `adventureColors`, the adventure's colours in the
  * order cards print them (see `printedColorOrder`). An adventure with no
  * colours takes the card's.
+ *
+ * A layout with a `pinlines` mask (`hasPinlineMask`) has pinline art after
+ * all, so its frame is chosen just as a regular one's is: a gold card keeps
+ * its gold frame under split pinlines, and a coloured artifact its artifact
+ * frame, whose page edges take the pinlines' colour.
+ *
+ * An Omen's or a Prepare card's spell has a small frame of its own rather than
+ * a page, on the left or the right. It is coloured the same way, bars and
+ * pinlines included, and `hasAdventureTitleMask` then draws a two-colour
+ * spell's bars gold, or in the land gray for hybrid mana.
+ *
+ * A `rules` colour the layout's `sectionColors` decided is the whole book's:
+ * both pages, whatever the adventure's colours, and the page edges.
  */
 export function selectStorybookFrameLayers(
   details: FrameDetails,
@@ -581,8 +607,11 @@ export function selectStorybookFrameLayers(
   options: SelectOptions = {},
 ): FrameLayers {
   const family = options.family ?? "normal";
+  const hasPinlines = options.hasPinlineMask === true;
   const goldSplit =
-    details.background === LAYERS.GOLD &&
+    !hasPinlines &&
+    (details.background === LAYERS.GOLD ||
+      details.background === LAYERS.ARTIFACT) &&
     !details.isHybrid &&
     !details.isColorless
       ? splitTwoColor(details.pinlines)
@@ -608,17 +637,37 @@ export function selectStorybookFrameLayers(
           },
         ],
       }
-    : selectFrameLayers(details, { ...options, hasPinlineMask: true });
-  // The book replaces the text box and has no pinlines, so the overlays meant
-  // for those are dropped and the pages coloured instead.
+    : selectFrameLayers(details, { ...options, hasPinlineMask: hasPinlines });
+  // The book replaces the text box, so the overlays meant for that are
+  // dropped and the pages coloured instead, as are the pinlines' without any.
   const kept = (card.overlays ?? []).filter(
-    (overlay) => overlay.mask !== "rules" && overlay.mask !== "pinlines",
+    (overlay) =>
+      overlay.mask !== "rules" && (hasPinlines || overlay.mask !== "pinlines"),
   );
   const halved = kept.some((overlay) => overlay.mask === "rightHalf");
+  const book = options.sectionColors?.rules;
+  const pages = (colors: string): SectionColor =>
+    book ?? splitTwoColor(colors) ?? colorToken(colors);
+  const left = pages(adventureColors || details.pinlines);
+  // The page edges take one color, so a pair's are gold. A halved frame's are
+  // its halves' unless the book has a color of its own.
+  const edges = makeFamilyRef(
+    typeof book === "string"
+      ? book
+      : colorToken(book?.join("") ?? details.pinlines),
+    family,
+  );
+  const colorsEdges =
+    book === undefined
+      ? hasPinlines && !halved && !sameRef(edges, card.baseFrame)
+      : halved || !sameRef(edges, card.baseFrame);
   const overlays = [
     ...kept,
+    ...(colorsEdges
+      ? [{ frame: edges, mask: "wings", preserveAlpha: true } as const]
+      : []),
     ...pageOverlays(
-      details.pinlines,
+      pages(details.pinlines),
       "rules",
       "rulesRight",
       family,
@@ -626,13 +675,25 @@ export function selectStorybookFrameLayers(
       halved,
     ),
     ...pageOverlays(
-      adventureColors || details.pinlines,
+      left,
       "adventureRules",
       "adventureRulesRight",
       family,
       card.baseFrame,
       halved,
     ),
+    ...(options.hasAdventureTitleMask === true && typeof left !== "string"
+      ? [
+          {
+            frame: makeFamilyRef(
+              options.isAdventureHybrid === true ? "l" : "m",
+              family,
+            ),
+            mask: "adventureTitleAndType",
+            preserveAlpha: true,
+          } as const,
+        ]
+      : []),
   ];
 
   return {

@@ -473,14 +473,89 @@ describe("selectStorybookFrameLayers", () => {
     ]);
   });
 
-  it("colours the right page of a coloured artifact", () => {
+  it("draws a coloured artifact in its colour's frame", () => {
     const layers = storybook({ colors: ["r"], isArtifact: true }, "R");
-    expect(layers.baseFrame).toEqual({ family: "base", color: "a" });
-    expect(pages(layers)).toEqual([
-      ["r", "titleAndType"],
-      ["r", "rules"],
-      ["r", "adventureRules"],
-    ]);
+    expect(layers.baseFrame).toEqual({ family: "base", color: "r" });
+    expect(layers.overlays).toBeUndefined();
+    // One of two colours is drawn as any two-colour card is.
+    expect(storybook({ colors: ["g", "u"], isArtifact: true }, "GU")).toEqual(
+      storybook({ colors: ["g", "u"] }, "GU"),
+    );
+  });
+
+  describe("on a frame with pinlines", () => {
+    const withPinlines = (shape: CardShape, adventureColors: string) =>
+      selectStorybookFrameLayers(frameDetailsFor(shape), adventureColors, {
+        family: familyFor(shape),
+        hasPinlineMask: true,
+      });
+    const overlaid = (layers: ReturnType<typeof withPinlines>) =>
+      layers.overlays?.map((o) => [o.frame.color, o.mask, o.secondaryMask]);
+
+    it("keeps a two-colour card's gold frame, under split pinlines", () => {
+      const layers = withPinlines({ colors: ["g", "u"] }, "GU");
+      expect(layers.baseFrame).toEqual({ family: "base", color: "m" });
+      expect(overlaid(layers)).toEqual([
+        ["g", "pinlines", undefined],
+        ["u", "pinlines", "rightHalf"],
+        ["g", "rules", undefined],
+        ["u", "rulesRight", undefined],
+        ["g", "adventureRules", undefined],
+        ["u", "adventureRulesRight", undefined],
+      ]);
+    });
+
+    it("keeps a coloured artifact's frame, its book in its colour", () => {
+      const layers = withPinlines({ colors: ["r"], isArtifact: true }, "R");
+      expect(layers.baseFrame).toEqual({ family: "base", color: "a" });
+      expect(overlaid(layers)).toEqual([
+        ["r", "pinlines", undefined],
+        ["r", "titleAndType", undefined],
+        ["r", "wings", undefined],
+        ["r", "rules", undefined],
+        ["r", "adventureRules", undefined],
+      ]);
+    });
+
+    it("draws the whole book in the colour a rule gives the text box", () => {
+      const layers = selectStorybookFrameLayers(
+        frameDetailsFor({ colors: ["g", "w"], isHybrid: true }),
+        "GW",
+        {
+          hasPinlineMask: true,
+          sectionColors: { rules: "l", titleAndType: "l" },
+        },
+      );
+      expect(layers.baseFrame).toEqual({ family: "base", color: "g" });
+      expect(overlaid(layers)).toEqual([
+        ["w", "rightHalf", undefined],
+        ["l", "titleAndType", undefined],
+        ["l", "wings", undefined],
+        ["l", "rules", undefined],
+        ["l", "adventureRules", undefined],
+      ]);
+    });
+
+    it("draws a two-colour spell's own bars gold, or gray for hybrid", () => {
+      const bars = (isAdventureHybrid: boolean, colors = "RW") =>
+        selectStorybookFrameLayers(frameDetailsFor({ colors: ["r"] }), colors, {
+          hasPinlineMask: true,
+          hasAdventureTitleMask: true,
+          isAdventureHybrid,
+        })
+          .overlays?.filter((o) => o.mask.startsWith("adventure"))
+          .map((o) => `${o.frame.color} ${o.mask}`);
+      const inset = ["r adventureRules", "w adventureRulesRight"];
+      expect(bars(false)).toEqual([...inset, "m adventureTitleAndType"]);
+      expect(bars(true)).toEqual([...inset, "l adventureTitleAndType"]);
+      // One color, or three, is the whole inset's.
+      expect(bars(false, "W")).toEqual(["w adventureRules"]);
+      expect(bars(false, "WUB")).toEqual(["m adventureRules"]);
+    });
+
+    it("draws a card and adventure of one colour as the one frame", () => {
+      expect(withPinlines({ colors: ["r"] }, "R").overlays).toBeUndefined();
+    });
   });
 
   it("gives a colourless adventure the card's colours", () => {

@@ -321,9 +321,19 @@ export const LayoutMasksSchema = z.object({
   adventureRules: AssetUrlSchema.optional(),
   adventureRulesRight: AssetUrlSchema.optional(),
   /**
-   * The storybook's page edges either side of the book. A two-colour gold
-   * card halves its frame between its colours, and lays gold over these as
-   * it does over the title and type bars.
+   * The name and type bars of a spell inset in a frame of its own, as an
+   * Omen's or a Prepare card's is: there `adventureRules` covers the whole
+   * inset, its bars and pinlines too. A two-colour spell splits those between
+   * its colours, and its bars are drawn gold over them through this mask, or
+   * in the land gray for hybrid mana.
+   */
+  adventureTitleAndType: AssetUrlSchema.optional(),
+  /**
+   * The storybook's page edges either side of the book. Without a
+   * `pinlines` mask, a two-colour gold card halves its frame between its
+   * colours, and lays gold over these as it does over the title and type
+   * bars. With one, the frame stays whole and these take the pinlines'
+   * colour wherever the frame is another, as on a coloured artifact.
    */
   wings: AssetUrlSchema.optional(),
 });
@@ -340,6 +350,7 @@ export type OverlayMaskName =
   | "rulesRight"
   | "adventureRules"
   | "adventureRulesRight"
+  | "adventureTitleAndType"
   | "wings";
 
 /**

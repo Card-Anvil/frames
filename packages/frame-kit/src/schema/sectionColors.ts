@@ -9,7 +9,8 @@ import { FrameColorEnum } from "./frameAssets.js";
  * - `base`: the base frame, which every other section is drawn over.
  * - `pinlines`, `rules`, `titleAndType`: the overlays drawn through the
  *   layout's masks of those names: the pinlines, the text box, the title and
- *   type bars.
+ *   type bars. A storybook Adventure's `rules` are its whole book: both
+ *   pages and the page edges.
  * - `crown`, `nickname`, `pt`: the legendary crown, the nickname banner and
  *   the P/T plate.
  */

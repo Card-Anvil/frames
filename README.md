@@ -150,6 +150,14 @@ on the left for an Adventure or an Omen, on the right for a Prepare card.
 Scryfall files Omens under `adventure`; Card Anvil tells them apart by the
 inset's type line, so a frame can give each its own art.
 
+A layout that ships an `adventureRules` mask has art for the spell, coloured by
+the spell's own mana: an Adventure's left page (`packages/frame-m15/src/adventure`),
+or the small frame printed round an Omen's or a Prepare card's
+(`packages/frame-m15/src/omen`, `prepare`). Every frame image then shows the
+whole card, spell included, in its one color, and the masks pick which color
+each part is taken from. `adventureTitleAndType` draws the bars of a two-color
+spell gold.
+
 ### Station cards
 
 A card with the Station keyword — a Spacecraft or a Planet — prints its rules
