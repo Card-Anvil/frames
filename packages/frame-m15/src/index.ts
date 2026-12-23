@@ -5,9 +5,12 @@ import {
   withSettingsDefaults,
 } from "@cardanvil/frame-kit";
 
+import { adventureLayoutConfig } from "./adventure/config";
 import { mdfcLayoutConfig } from "./mdfc/config";
+import { omenLayoutConfig } from "./omen/config";
 import { planeswalkerLayoutConfig } from "./planewalker/config";
 import { mdfcPlaneswalkerLayoutConfig } from "./planewalker/mdfc/config";
+import { prepareLayoutConfig } from "./prepare/config";
 import {
   originTransformPlaneswalkerLayoutConfig,
   transformPlaneswalkerLayoutConfig,
@@ -76,6 +79,18 @@ export const m15Frame = {
         normalLayoutConfig,
         defaultCollectorInfoBounds,
       ),
+      adventure: withCollectorInfoDefaults(
+        adventureLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      omen: withCollectorInfoDefaults(
+        omenLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      prepare: withCollectorInfoDefaults(
+        prepareLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
       normal_planeswalker: withCollectorInfoDefaults(
         planeswalkerLayoutConfig,
         defaultCollectorInfoBounds,
@@ -107,15 +122,6 @@ export const m15Frame = {
         mdfcPlaneswalkerLayoutConfig,
         defaultCollectorInfoBounds,
       ),
-      // adventure: withCollectorInfoDefaults(
-      //   regularLayoutConfig,
-      //   defaultCollectorInfoBounds,
-      // ),
-
-      // adventure: withCollectorInfoDefaults(
-      //   regularLayoutConfig,
-      //   defaultCollectorInfoBounds,
-      // ),
     },
     alternateLayouts: {
       // Named for a frame effect: cards that have it are drawn with these.

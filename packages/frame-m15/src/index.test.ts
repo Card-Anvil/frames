@@ -201,6 +201,127 @@ describe("M15 frame", () => {
     }
   });
 
+  describe("adventure", () => {
+    const { adventure } = m15Frame.config.layouts;
+
+    it("prints in the storybook, on the frame's own pinlines", () => {
+      const masks = FrameSchema.parse(m15Frame).config.layouts.adventure?.masks;
+      for (const mask of [
+        "rules",
+        "rulesRight",
+        "adventureRules",
+        "adventureRulesRight",
+        "wings",
+        "pinlines",
+        "titleAndType",
+        "border",
+        "borderFull",
+      ] as const) {
+        expect(masks?.[mask], mask).toBeDefined();
+      }
+    });
+
+    // A frame left out falls back to one with no book in it.
+    it("has a book on every frame it can draw", () => {
+      const { frameAssets } = adventure;
+      for (const color of ["w", "u", "b", "r", "g", "m", "a", "c", "v", "l"]) {
+        expect(frameAssets.base).toHaveProperty(color);
+      }
+      expect(Object.keys(frameAssets.land ?? {}).sort()).toEqual([
+        "b",
+        "g",
+        "m",
+        "r",
+        "u",
+        "w",
+      ]);
+      expect(frameAssets.nyx).toBeUndefined();
+    });
+
+    it("keeps the adventure on the left page and the card on the right", () => {
+      const { insetTitle, insetMana, insetType, insetRules, rules } =
+        adventure.boxes;
+      // The pages meet at 1633.
+      for (const box of [insetTitle, insetMana, insetType, insetRules]) {
+        expect((box?.x ?? 0) + (box?.width ?? 0)).toBeLessThan(1633);
+      }
+      expect(rules?.x).toBeGreaterThan(1633);
+    });
+
+    it("draws a hybrid's bars and book in the land gray", () => {
+      expect(adventure.sectionColors).toContainEqual({
+        sections: ["titleAndType", "rules"],
+        color: "l",
+        when: { hybrid: true },
+      });
+    });
+  });
+
+  describe("omen and prepare", () => {
+    const { omen, prepare } = m15Frame.config.layouts;
+
+    it.each(["omen", "prepare"] as const)(
+      "colors the %s inset and the card around it on their own",
+      (layout) => {
+        const masks = FrameSchema.parse(m15Frame).config.layouts[layout]?.masks;
+        for (const mask of [
+          "rules",
+          "rulesRight",
+          "adventureRules",
+          "adventureRulesRight",
+          "adventureTitleAndType",
+          "pinlines",
+          "titleAndType",
+          "border",
+        ] as const) {
+          expect(masks?.[mask], mask).toBeDefined();
+        }
+      },
+    );
+
+    // A frame left out falls back to one with no inset in it.
+    it.each([omen, prepare])(
+      "has an inset on every frame it can draw",
+      (layout) => {
+        const { frameAssets } = layout;
+        for (const color of [
+          "w",
+          "u",
+          "b",
+          "r",
+          "g",
+          "m",
+          "a",
+          "c",
+          "v",
+          "l",
+        ]) {
+          expect(frameAssets.base).toHaveProperty(color);
+        }
+        expect(frameAssets).not.toHaveProperty("land");
+        expect(frameAssets).not.toHaveProperty("nyx");
+      },
+    );
+
+    it("sets an Omen on the left and a prepared spell on the right", () => {
+      // The halves meet at 1632.
+      for (const [left, right] of [
+        [omen.boxes.insetRules, omen.boxes.rules],
+        [prepare.boxes.rules, prepare.boxes.insetRules],
+      ]) {
+        expect((left?.x ?? 0) + (left?.width ?? 0)).toBeLessThan(1632);
+        expect(right?.x).toBeGreaterThan(1632);
+      }
+    });
+
+    it("stops a prepared spell's rules above the P/T box", () => {
+      const { insetRules, ptImage } = prepare.boxes;
+      expect((insetRules?.y ?? 0) + (insetRules?.height ?? 0)).toBeLessThan(
+        ptImage?.y ?? 0,
+      );
+    });
+  });
+
   it("lays a modal planeswalker's abilities out above its badge", () => {
     const config = m15Frame.config.layouts.modal_dfc_planeswalker;
     const reserve = config.planeswalkerConfig?.loyaltyReserve ?? 0;
