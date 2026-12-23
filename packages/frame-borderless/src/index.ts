@@ -14,7 +14,9 @@ import {
   borderlessMdfcLayoutConfig,
   borderlessMdfcTextlessLayoutConfig,
 } from "./mdfc/config";
+import { borderlessOmenLayoutConfig } from "./omen/config";
 import { borderlessPlaneswalkerLayoutConfig } from "./planewalker/config";
+import { borderlessPrepareLayoutConfig } from "./prepare/config";
 import borderlessPreview from "./preview.jpg";
 import {
   borderlessNormalLayoutConfig,
@@ -97,14 +99,13 @@ export const borderlessFrame = {
         },
         defaultCollectorInfoBounds,
       ),
-      // Omen and Prepare have no storybook art yet, so they are drawn inset.
       omen: withCollectorInfoDefaults(
-        { ...borderlessInsetLayoutConfig, templateSettings: omenStyleSettings },
+        { ...borderlessOmenLayoutConfig, templateSettings: omenStyleSettings },
         defaultCollectorInfoBounds,
       ),
       prepare: withCollectorInfoDefaults(
         {
-          ...borderlessPrepareInsetLayoutConfig,
+          ...borderlessPrepareLayoutConfig,
           templateSettings: prepareStyleSettings,
         },
         defaultCollectorInfoBounds,
@@ -200,12 +201,20 @@ export const borderlessFrame = {
           defaultCollectorInfoBounds,
         ),
       },
-      // Not a frame variant: named by the Adventure layout's own "Adventure"
-      // setting, which draws an Adventure inset on the regular frame instead
-      // of in its storybook.
+      // Not a frame variant: named by the Adventure, Omen and Prepare layouts'
+      // own settings, which draw the spell inset on the regular frame instead
+      // of as it is printed.
       inset: {
         adventure: withCollectorInfoDefaults(
           borderlessInsetLayoutConfig,
+          defaultCollectorInfoBounds,
+        ),
+        omen: withCollectorInfoDefaults(
+          borderlessInsetLayoutConfig,
+          defaultCollectorInfoBounds,
+        ),
+        prepare: withCollectorInfoDefaults(
+          borderlessPrepareInsetLayoutConfig,
           defaultCollectorInfoBounds,
         ),
       },
