@@ -157,6 +157,32 @@ describe("Borderless station layout", () => {
   });
 });
 
+describe("the planeswalker's bars", () => {
+  // Black's are dark, as most of its printed cards have them; the rest are light.
+  it("sets only black's name and type in white", () => {
+    const config = borderlessFrame.config.layouts.normal_planeswalker;
+    const boxSets = [
+      config.boxes,
+      config.tallBoxes,
+      config.twoAbilityBoxes,
+    ].filter((boxes) => boxes !== undefined);
+    expect(boxSets).toHaveLength(3);
+    for (const boxes of boxSets) {
+      const colors = (frameColor: "b" | "u" | "m") => {
+        const resolved = resolveBoxOverrides(boxes, {
+          border: "default",
+          settings: {},
+          frameColor,
+        });
+        return [resolved.title.color, resolved.type.color];
+      };
+      expect(colors("b")).toEqual(["white", "white"]);
+      expect(colors("u")).not.toContain("white");
+      expect(colors("m")).not.toContain("white");
+    }
+  });
+});
+
 describe("frame.meta.json", () => {
   it("describes this package", () => {
     const meta = FrameMetaSchema.parse(frameMeta);
