@@ -129,10 +129,9 @@ export const borderlessPrepareInsetLayoutConfig: LayoutConfig = {
   sectionDividers: insetDividers(RIGHT_X, RIGHT_WIDTH),
 };
 
-// Each layout's style: drawn in its storybook, or inset on the regular frame.
+// Each layout's style: drawn as it is printed, or inset on the regular frame.
 // The renderer looks the value up in the frame's `alternateLayouts`, so
-// "inset" draws an Adventure from `alternateLayouts.inset.adventure`. Omen and
-// Prepare have no storybook art yet, so inset is their only style.
+// "inset" draws an Adventure from `alternateLayouts.inset.adventure`.
 
 export const adventureStyleSettings = {
   style: {
@@ -147,9 +146,8 @@ export const omenStyleSettings = {
   style: {
     type: "select",
     label: "Omen",
-    helperText: "Official coming soon.",
-    defaultValue: "inset",
-    options: ["inset"],
+    defaultValue: "official",
+    options: ["official", "inset"],
   },
 } as const satisfies TemplateSettingsConfig;
 
@@ -157,8 +155,7 @@ export const prepareStyleSettings = {
   style: {
     type: "select",
     label: "Prepare",
-    helperText: "Official coming soon.",
-    defaultValue: "inset",
-    options: ["inset"],
+    defaultValue: "official",
+    options: ["official", "inset"],
   },
 } as const satisfies TemplateSettingsConfig;

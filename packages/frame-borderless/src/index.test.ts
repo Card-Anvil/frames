@@ -112,6 +112,85 @@ describe("Borderless frame", () => {
   });
 });
 
+describe("Borderless frame's second spells", () => {
+  describe("omen and prepare", () => {
+    const { omen, prepare } = borderlessFrame.config.layouts;
+
+    it.each(["omen", "prepare"] as const)(
+      "colors the %s inset and the card around it on their own",
+      (layout) => {
+        const masks =
+          FrameSchema.parse(borderlessFrame).config.layouts[layout]?.masks;
+        for (const mask of [
+          "rules",
+          "rulesRight",
+          "adventureRules",
+          "adventureRulesRight",
+          "adventureTitleAndType",
+          "pinlines",
+          "titleAndType",
+          "border",
+        ] as const) {
+          expect(masks?.[mask], mask).toBeDefined();
+        }
+      },
+    );
+
+    // A frame left out falls back to one with no inset in it.
+    it.each([omen, prepare])(
+      "has an inset on every frame it can draw",
+      (layout) => {
+        const { frameAssets } = layout;
+        for (const color of [
+          "w",
+          "u",
+          "b",
+          "r",
+          "g",
+          "m",
+          "a",
+          "c",
+          "v",
+          "l",
+        ]) {
+          expect(frameAssets.base).toHaveProperty(color);
+        }
+        expect(frameAssets).not.toHaveProperty("land");
+        expect(frameAssets).not.toHaveProperty("nyx");
+      },
+    );
+
+    it("sets an Omen on the left and a prepared spell on the right", () => {
+      // The halves meet at 1632.
+      for (const [left, right] of [
+        [omen.boxes.insetRules, omen.boxes.rules],
+        [prepare.boxes.rules, prepare.boxes.insetRules],
+      ]) {
+        expect((left?.x ?? 0) + (left?.width ?? 0)).toBeLessThan(1632);
+        expect(right?.x).toBeGreaterThan(1632);
+      }
+    });
+
+    it("stops a prepared spell's rules above the P/T box", () => {
+      const { insetRules, ptImage } = prepare.boxes;
+      expect((insetRules?.y ?? 0) + (insetRules?.height ?? 0)).toBeLessThan(
+        ptImage?.y ?? 0,
+      );
+    });
+
+    it("offers each layout inset on the regular frame", () => {
+      const { layouts, alternateLayouts } = borderlessFrame.config;
+      for (const layout of ["adventure", "omen", "prepare"] as const) {
+        const { options } = layouts[layout].templateSettings.style;
+        expect(options).toContain("inset");
+        expect(alternateLayouts.inset[layout].frameAssets.base).toBe(
+          layouts.normal.frameAssets.base,
+        );
+      }
+    });
+  });
+});
+
 describe("Borderless station layout", () => {
   const { normal, normal_station: station } = borderlessFrame.config.layouts;
 
