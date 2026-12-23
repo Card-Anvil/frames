@@ -1,6 +1,6 @@
 import { CardBoxes, LayoutConfig } from "@cardanvil/frame-kit";
 
-import { regularLayoutConfig } from "../regular/config";
+import { regularLayoutConfig, seeThroughArt } from "../regular/config";
 import * as pt from "../regular/pt";
 import * as darkPt from "../regular/pt/dark";
 import {
@@ -17,6 +17,7 @@ import * as backBase from "./regular/back";
 import * as backLand from "./regular/back/land";
 import * as crowns from "./regular/crowns";
 import * as base from "./regular/front";
+import * as devoid from "./regular/front/devoid";
 import * as land from "./regular/front/land";
 import * as mdfcMasks from "./regular/front/masks";
 
@@ -81,6 +82,7 @@ export const mdfcLayoutConfig: LayoutConfig = {
     base,
     land,
     nyx: base,
+    devoid,
     pt,
     crown,
     dfcIconColorSet: frontIcons,
@@ -113,6 +115,10 @@ export const mdfcLayoutConfig: LayoutConfig = {
   // and that one below.
   compositeFrameAssets: transformLayoutConfig.frameAssets,
   compositeMasks: transformLayoutConfig.masks,
+  // The colorless and devoid frames are see-through, and the art runs behind
+  // all of them.
+  colorArtOverrides: { c: seeThroughArt },
+  devoidArt: seeThroughArt,
   // A two-color hybrid's bars are the land gray, and so are a colorless card's.
   sectionColors: [
     { sections: ["titleAndType"], color: "l", when: { hybrid: true } },

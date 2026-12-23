@@ -13,7 +13,7 @@ import {
   transformPlaneswalkerLayoutConfig,
 } from "./planewalker/transform/config";
 import normalPreview from "./preview.jpg";
-import { regularLayoutConfig } from "./regular/config";
+import { normalLayoutConfig } from "./regular/config";
 import { sagaLayoutConfig } from "./saga/config";
 import { transformLayoutConfig } from "./transform/config";
 
@@ -73,7 +73,7 @@ export const m15Frame = {
   config: {
     layouts: {
       normal: withCollectorInfoDefaults(
-        regularLayoutConfig,
+        normalLayoutConfig,
         defaultCollectorInfoBounds,
       ),
       normal_planeswalker: withCollectorInfoDefaults(
