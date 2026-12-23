@@ -976,7 +976,9 @@ export const LayoutConfigSchema = z.object({
    * transforming MDFC cards (e.g. King T'Challa) whose front face is built
    * from the MDFC front frame's top half composited with the transform front
    * frame's bottom half. Only the front face (faceIndex 0) composites; the
-   * back face renders normally from `backFrameAssets`. See
+   * back face renders normally from `backFrameAssets`. A Lesson, drawn as a
+   * `transform` front with no other face, takes its bottom half from here
+   * too, or from `backFrameAssets` in a layout without this. See
    * `drawCardToStage.ts`.
    */
   compositeFrameAssets: FrameAssetsSchema.optional(),
