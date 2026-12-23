@@ -3,6 +3,7 @@ import { CardBoxes, LayoutConfig } from "@cardanvil/frame-kit";
 import * as base from "./base";
 import * as crowns from "./crowns";
 import * as crownNyxInsert from "./crowns/nyxInsert";
+import * as devoid from "./devoid";
 import * as land from "./land";
 import * as masks from "./masks";
 import black from "./misc/black.png";
@@ -75,6 +76,9 @@ const boxes: CardBoxes = {
   },
 };
 
+/** Everything inside the border, for a frame the art shows through. */
+export const seeThroughArt = { x: 238, y: 240, width: 2784, height: 3800 };
+
 export const regularLayoutConfig: LayoutConfig = {
   boxes,
   frameAssets: {
@@ -87,6 +91,7 @@ export const regularLayoutConfig: LayoutConfig = {
     black,
   },
   masks,
+  colorArtOverrides: { c: seeThroughArt },
   crownConfig: {
     x: 217,
     y: 221,
@@ -95,4 +100,14 @@ export const regularLayoutConfig: LayoutConfig = {
     x: 377,
     y: 575,
   },
+};
+
+/**
+ * The `normal` layout. Its devoid frames are kept out of `regularLayoutConfig`,
+ * which frames of other shapes are built from.
+ */
+export const normalLayoutConfig: LayoutConfig = {
+  ...regularLayoutConfig,
+  frameAssets: { ...regularLayoutConfig.frameAssets, devoid },
+  devoidArt: seeThroughArt,
 };

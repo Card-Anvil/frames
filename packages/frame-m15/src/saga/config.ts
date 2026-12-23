@@ -12,6 +12,7 @@ import * as bannerMasks from "./abilities/banner/masks";
 import * as bannerTransform from "./abilities/banner/transform";
 import * as bannerTransformMasks from "./abilities/banner/transform/masks";
 // Base + nyx frames from the saga folder (nyx used for enchantments).
+import { seeThroughArt } from "../regular/config";
 import * as base from "./regular";
 import * as masks from "./regular/masks";
 import * as nyx from "./regular/nyx";
@@ -105,6 +106,7 @@ export const sagaLayoutConfig = {
     },
   },
   masks,
+  colorArtOverrides: { c: seeThroughArt },
   sagaConfig: {
     abilitySpacing: 0.01,
     dividerHeight: 0.015,

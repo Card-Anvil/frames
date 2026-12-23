@@ -6,6 +6,7 @@ import { resolveBoxOverrides } from "@cardanvil/frame-kit/layout";
 import frameMeta from "../frame.meta.json";
 import * as exported from "./index";
 import { m15Frame } from "./index";
+import { regularLayoutConfig } from "./regular/config";
 
 describe("M15 frame", () => {
   // The schemas are the contract every frame — built-in or third-party — is
@@ -140,6 +141,64 @@ describe("M15 frame", () => {
       ordinary.backFrameAssets?.base.u,
     );
     expect(origin.frameAssets).toBe(ordinary.frameAssets);
+  });
+
+  // A devoid card's frame is see-through, so its art has to reach behind it.
+  it.each(["normal", "modal_dfc"] as const)(
+    "ships %s's devoid frames, with the art behind them",
+    (layout) => {
+      const config = m15Frame.config.layouts[layout];
+      expect(Object.keys(config.frameAssets.devoid ?? {}).sort()).toEqual([
+        "b",
+        "g",
+        "m",
+        "r",
+        "u",
+        "w",
+      ]);
+      expect(config.devoidArt?.height).toBeGreaterThan(config.boxes.art.height);
+    },
+  );
+
+  // So is a colorless card's, on every layout that has one.
+  it.each([
+    "normal",
+    "normal_planeswalker",
+    "saga",
+    "transform",
+    "modal_dfc",
+  ] as const)("runs the art behind %s's colorless frame", (layout) => {
+    expect(m15Frame.config.layouts[layout].colorArtOverrides?.c).toEqual({
+      x: 238,
+      y: 240,
+      width: 2784,
+      height: 3800,
+    });
+  });
+
+  // Its other layouts, and the frames built from this one, are other shapes.
+  it("keeps the normal devoid frames out of the config others spread", () => {
+    expect(regularLayoutConfig.frameAssets.devoid).toBeUndefined();
+    expect(
+      m15Frame.config.layouts.transform.frameAssets.devoid,
+    ).toBeUndefined();
+  });
+
+  // Printed modal cards of two hybrid colors have the land gray on their bars,
+  // circle and badge, so every one of those needs the land color.
+  it("draws a modal hybrid in the land gray", () => {
+    const { frameAssets, backFrameAssets, sectionColors } =
+      m15Frame.config.layouts.modal_dfc;
+    expect(sectionColors).toContainEqual({
+      sections: ["titleAndType"],
+      color: "l",
+      when: { hybrid: true },
+    });
+    for (const assets of [frameAssets, backFrameAssets]) {
+      expect(assets?.base.l).toBeDefined();
+      expect(assets?.dfcIconColorSet?.l).toBeDefined();
+      expect(assets?.flipside?.l).toBeDefined();
+    }
   });
 
   it("lays a modal planeswalker's abilities out above its badge", () => {

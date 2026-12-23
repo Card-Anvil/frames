@@ -1,6 +1,6 @@
 import { CardBoxes, LayoutConfig, omit } from "@cardanvil/frame-kit";
 
-import { regularLayoutConfig } from "../regular/config";
+import { regularLayoutConfig, seeThroughArt } from "../regular/config";
 import * as crownNyxInsert from "../regular/crowns/nyxInsert";
 import * as pt from "../regular/pt";
 import * as darkPt from "../regular/pt/dark";
@@ -96,6 +96,7 @@ export const transformLayoutConfig: LayoutConfig = {
   // down to the art, and the regular one below.
   compositeFrameAssets: regular.frameAssets,
   compositeMasks: { ...regular.masks, bottomHalf: masks.bottomHalf },
+  colorArtOverrides: { c: seeThroughArt },
   crownConfig: doubleFacedCrownConfig,
   nicknameConfig: regular.nicknameConfig,
 };
