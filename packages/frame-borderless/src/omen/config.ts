@@ -6,12 +6,13 @@ import {
 } from "../regular/config";
 import * as base from "./base";
 import * as masks from "./masks";
+import * as translucentBase from "./translucent/base";
 
 // Omen cards print the Omen on the left, in a small frame of its own colors:
 // a name bar (y 2768-2945), a type bar (y 2966-3144) and a text box
 // (y 3163-3946), between x 366 and 1604. The card's own text box is the right
 // half (x 1632-2897). Everything above them is the regular layout's.
-const boxes: CardBoxes = {
+const boxes = {
   ...borderlessNormalBoxes,
   rules: {
     x: 1690,
@@ -53,7 +54,7 @@ const boxes: CardBoxes = {
     fontSize: 98,
     color: "black",
   },
-};
+} satisfies CardBoxes;
 
 export const borderlessOmenLayoutConfig: LayoutConfig = {
   ...borderlessNormalLayoutConfig,
@@ -65,4 +66,20 @@ export const borderlessOmenLayoutConfig: LayoutConfig = {
     base,
   },
   masks,
+};
+
+// The same frame with the regular layout's fills: the spell's name bar takes the
+// title bar's color, and its type bar and both text boxes are see-through like
+// the type line and rules box, so the rules are white.
+export const borderlessOmenTranslucentLayoutConfig: LayoutConfig = {
+  ...borderlessOmenLayoutConfig,
+  boxes: {
+    ...boxes,
+    rules: { ...boxes.rules, color: "white" },
+    insetRules: { ...boxes.insetRules, color: "white" },
+  },
+  frameAssets: {
+    ...borderlessOmenLayoutConfig.frameAssets,
+    base: translucentBase,
+  },
 };

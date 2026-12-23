@@ -14,9 +14,15 @@ import {
   borderlessMdfcLayoutConfig,
   borderlessMdfcTextlessLayoutConfig,
 } from "./mdfc/config";
-import { borderlessOmenLayoutConfig } from "./omen/config";
+import {
+  borderlessOmenLayoutConfig,
+  borderlessOmenTranslucentLayoutConfig,
+} from "./omen/config";
 import { borderlessPlaneswalkerLayoutConfig } from "./planewalker/config";
-import { borderlessPrepareLayoutConfig } from "./prepare/config";
+import {
+  borderlessPrepareLayoutConfig,
+  borderlessPrepareTranslucentLayoutConfig,
+} from "./prepare/config";
 import borderlessPreview from "./preview.jpg";
 import {
   borderlessNormalLayoutConfig,
@@ -202,8 +208,8 @@ export const borderlessFrame = {
         ),
       },
       // Not frame variants: named by the Adventure, Omen and Prepare layouts'
-      // own settings, which draw one as another of them is printed, or its
-      // spell inset on the regular frame.
+      // own settings, which draw one as another of them is printed, with
+      // see-through boxes, or with its spell inset on the regular frame.
       storybook: {
         omen: withCollectorInfoDefaults(
           borderlessAdventureLayoutConfig,
@@ -231,6 +237,34 @@ export const borderlessFrame = {
         ),
         omen: withCollectorInfoDefaults(
           borderlessPrepareLayoutConfig,
+          defaultCollectorInfoBounds,
+        ),
+      },
+      "translucent omen": {
+        adventure: withCollectorInfoDefaults(
+          borderlessOmenTranslucentLayoutConfig,
+          defaultCollectorInfoBounds,
+        ),
+        omen: withCollectorInfoDefaults(
+          borderlessOmenTranslucentLayoutConfig,
+          defaultCollectorInfoBounds,
+        ),
+        prepare: withCollectorInfoDefaults(
+          borderlessOmenTranslucentLayoutConfig,
+          defaultCollectorInfoBounds,
+        ),
+      },
+      "translucent prepare": {
+        adventure: withCollectorInfoDefaults(
+          borderlessPrepareTranslucentLayoutConfig,
+          defaultCollectorInfoBounds,
+        ),
+        omen: withCollectorInfoDefaults(
+          borderlessPrepareTranslucentLayoutConfig,
+          defaultCollectorInfoBounds,
+        ),
+        prepare: withCollectorInfoDefaults(
+          borderlessPrepareTranslucentLayoutConfig,
           defaultCollectorInfoBounds,
         ),
       },

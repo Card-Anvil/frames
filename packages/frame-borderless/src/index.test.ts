@@ -11,6 +11,8 @@ import { resolveBoxOverrides } from "@cardanvil/frame-kit/layout";
 import frameMeta from "../frame.meta.json";
 import * as exported from "./index";
 import { borderlessFrame } from "./index";
+import { borderlessOmenTranslucentLayoutConfig } from "./omen/config";
+import { borderlessPrepareTranslucentLayoutConfig } from "./prepare/config";
 
 /** Every layout config the frame ships, alternate variants included. */
 const everyLayout: [string, LayoutConfig][] = [
@@ -185,6 +187,16 @@ describe("Borderless frame's second spells", () => {
         omen: "omen",
         prepare: "prepare",
       } as const;
+      const base = {
+        storybook: layouts.adventure.frameAssets.base,
+        omen: layouts.omen.frameAssets.base,
+        prepare: layouts.prepare.frameAssets.base,
+        "translucent omen":
+          borderlessOmenTranslucentLayoutConfig.frameAssets.base,
+        "translucent prepare":
+          borderlessPrepareTranslucentLayoutConfig.frameAssets.base,
+        inset: layouts.normal.frameAssets.base,
+      };
       const alternates: Record<
         string,
         Record<string, LayoutConfig | undefined> | undefined
@@ -199,9 +211,27 @@ describe("Borderless frame's second spells", () => {
               ? layouts[layout]
               : alternates[style]?.[layout];
           expect(drawn?.frameAssets.base, `${layout} as ${style}`).toBe(
-            layouts[style === "inset" ? "normal" : own[style]].frameAssets.base,
+            base[style],
           );
         }
+      }
+    });
+
+    it("gives the see-through styles every color, and white text", () => {
+      const { omen, prepare } = borderlessFrame.config.layouts;
+      for (const { printed, seeThrough } of [
+        { printed: omen, seeThrough: borderlessOmenTranslucentLayoutConfig },
+        {
+          printed: prepare,
+          seeThrough: borderlessPrepareTranslucentLayoutConfig,
+        },
+      ]) {
+        expect(Object.keys(seeThrough.frameAssets.base)).toEqual(
+          Object.keys(printed.frameAssets.base),
+        );
+        expect(seeThrough.masks).toBe(printed.masks);
+        expect(seeThrough.boxes.rules?.color).toBe("white");
+        expect(seeThrough.boxes.insetRules?.color).toBe("white");
       }
     });
   });

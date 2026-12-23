@@ -6,6 +6,7 @@ import {
 } from "../regular/config";
 import * as base from "./base";
 import * as masks from "./masks";
+import * as translucentBase from "./translucent/base";
 
 // Prepare cards print the spell on the right, in a small frame of its own
 // colors: a name bar (y 2768-2945), a type bar (y 2966-3144) and a text box
@@ -13,7 +14,7 @@ import * as masks from "./masks";
 // card's own text box is the left half (x 366-1630). No Borderless printing
 // exists, so the space below the spell, where M15 shows its frame, is filled
 // with the pinlines' color.
-const boxes: CardBoxes = {
+const boxes = {
   ...borderlessNormalBoxes,
   rules: {
     x: 400,
@@ -55,7 +56,7 @@ const boxes: CardBoxes = {
     fontSize: 98,
     color: "black",
   },
-};
+} satisfies CardBoxes;
 
 export const borderlessPrepareLayoutConfig: LayoutConfig = {
   ...borderlessNormalLayoutConfig,
@@ -67,4 +68,20 @@ export const borderlessPrepareLayoutConfig: LayoutConfig = {
     base,
   },
   masks,
+};
+
+// The same frame with the regular layout's fills: the spell's name bar takes the
+// title bar's color, and its type bar and both text boxes are see-through like
+// the type line and rules box, so the rules are white.
+export const borderlessPrepareTranslucentLayoutConfig: LayoutConfig = {
+  ...borderlessPrepareLayoutConfig,
+  boxes: {
+    ...boxes,
+    rules: { ...boxes.rules, color: "white" },
+    insetRules: { ...boxes.insetRules, color: "white" },
+  },
+  frameAssets: {
+    ...borderlessPrepareLayoutConfig.frameAssets,
+    base: translucentBase,
+  },
 };
