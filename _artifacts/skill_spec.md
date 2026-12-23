@@ -70,6 +70,19 @@ The report (placements, mask coverage, rightHalf profile and RMS) matched exactl
 - Decision: the skill points authors at `sectionColors` from the vector-template section,
   because that is where a template's colour properties are read.
 
+**One crown shape per group:**
+
+- Evidence: each colour's crown was cut from its own difference alone, so pixels that matched
+  the sheet became holes. Card Anvil draws a two-colour card's first crown whole and masks the
+  second over it, so the first showed through them (red streaks on Etched's white half).
+- Decision: a pixel any crown of a `group` adds is kept in all of them. Recipes don't change.
+- Decision: the reference gives a marker `without` render for what the group can't recover (a
+  hole every colour shares, or a one-colour group), and the skill says how to keep a gold title
+  bar out of a crown, which Colorshifted needed.
+- Verification: unit tests cover a crown that matches its sheet, and groups staying apart.
+  Etched, Double Feature and Crimson Fang, rebuilt with `psd assets` from recipes that cut
+  against the plain sheet, had no wrong pixels in any two-colour pair.
+
 **Remaining:** none recorded. A fresh-consumer run of the skill has not been done.
 
 ## Coverage and batch history
@@ -81,3 +94,5 @@ The report (placements, mask coverage, rightHalf profile and RMS) matched exactl
   against frame-kit 0.8.0 plus render fills and masks; for the next minor release.
 - Pointed `psd-import` at the layout's `sectionColors` for a template's per-section colours,
   against frame-kit 0.9.0 plus `sectionColors`; for the next minor release.
+- Described the shared crown shape, the marker render and gold title bars in `psd-import`,
+  against frame-kit 0.14.1 plus the shared shape; for the next release.

@@ -218,6 +218,11 @@ needs into a table as `#rrggbb`, and give each render a `fill`:
   the render's alpha, so it carries along whatever is drawn over the
   decoration. Use `crowns` (`with` minus `without`) to keep only the pixels the
   decoration adds.
+- **A crown covering the gold title bar.** Where two-colour cards have a gold
+  bar and the crown render redraws the bar in the card's colour, the crown
+  carries it along and hides the gold. Show the same bar layer in both the
+  `with` and `without` renders, so the bar is no difference, then check a
+  two-colour legendary card in Card Anvil.
 - **Giving a crop and a crown the same `group`.** Groups are shared between
   `crops` and `crowns`, so they would be cut to one combined box. Use distinct
   names unless that is intended.

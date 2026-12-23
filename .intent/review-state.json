@@ -3,52 +3,52 @@
   "baseline": "dff85bc35e819ddfb40602057998b4b3c18c5b15",
   "items": {
     "skill:packages/frame-kit/skills/psd-import/SKILL.md": {
-      "fingerprint": "828687485efa7a147e64761e125ec1f421971ec717dde77e1a57f20c8df71508",
+      "fingerprint": "cc32893406b053653f8b9826c04525cbaad6a26f85f19955ac1f93ee4581d4a6",
       "snapshot": {
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
-        "packages/frame-kit/skills/psd-import/SKILL.md": "80656b1dc39e4e9b783c6be3fd635788251160b17918f11fd4bef36c9c547cc9",
-        "packages/frame-kit/skills/psd-import/references/recipe.md": "37f939d1bee12d62d1b556136e0f3f6670b95c7b13cb9cfc316240046172956b",
-        "packages/frame-kit/src/cli/psd/assets.test.ts": "e444ed1289a0c41a2f08ccdb9a60313be2e54c8c920755595bf976d2f049ae59",
-        "packages/frame-kit/src/cli/psd/assets.ts": "063e380ab07e0a28b530f7ce2355e62f0ea0b10cc43465e57ac54db58471364f",
+        "packages/frame-kit/skills/psd-import/SKILL.md": "dfc0a618c14e031394d4881b8dae237999ee3d7e245b009305c576070ea79950",
+        "packages/frame-kit/skills/psd-import/references/recipe.md": "68c508d3fe24fe5e00b6ab29231431f488950ac2b73e827c37ef8a4e021a7fe8",
+        "packages/frame-kit/src/cli/psd/assets.test.ts": "8371ab920d4a9f279685a50f93a7a31ea26cbe36a4dc7ff3db1788f922f5f5eb",
+        "packages/frame-kit/src/cli/psd/assets.ts": "188b2c5803e0e2164c7caa5517eb0eed61b7717cbd1227f700c56f1e1267b81c",
         "packages/frame-kit/src/cli/psd/command.ts": "14301f852f5d0e924d00b00c03dd2aa749e48c7b871025cbd0b91aa12ac07dda",
         "packages/frame-kit/src/cli/psd/export.test.ts": "4b139698c8c394b12080bf5fa8a069cd246cdb437f8fdad79821a8e229adeaa1",
         "packages/frame-kit/src/cli/psd/export.ts": "20ff509324c6b6d4a100171685dcb2b1a296acb7e30792ad7a4e1bb7b4d4967d",
         "packages/frame-kit/src/cli/psd/png.ts": "dac3540669f68979a4a6e5f9022e8e6177f2498b8d9e9577a49be4a8b2668522",
         "packages/frame-kit/src/cli/psd/recipe.test.ts": "a00c0a2b9431f33a5d22baeb384aea83e09450662d13959d56e060530f708bc3",
-        "packages/frame-kit/src/cli/psd/recipe.ts": "4cd5cc35281efc58eda5f2ab500aafc32eb42588a270e77bac082a6e8e762add",
+        "packages/frame-kit/src/cli/psd/recipe.ts": "6d54c7e3a49f45214af48ae4af0df65b3e6189c5fb714998f8f659dcdb2dbdec",
         "packages/frame-kit/src/layout/frameLayers.ts": "4f3f4d8c015cb4f3b44ddf9678f743dfaff023cf9cb2e6c7ed568cf41effba1b"
       },
-      "head": "3bb8550e9f6b451b46a36d1e79c06a183c462f37",
-      "outcome": "no-change",
-      "reason": "Release 0.14.1: library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
+      "head": "561ad968c48225d13235534566d70d7c79459ce7",
+      "outcome": "updated",
+      "reason": "Crowns in a group are now cut to one shared shape. The recipe reference describes that and the marker render, SKILL.md covers gold title bars, and skill_spec.md records the decision. Unit tests and rebuilds of three frames pass; no fresh-consumer run was done.",
       "evidence": [
-        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 3bb8550e9f6b451b46a36d1e79c06a183c462f37"
+        "Changed: packages/frame-kit/skills/psd-import/SKILL.md, packages/frame-kit/skills/psd-import/references/recipe.md, packages/frame-kit/src/cli/psd/assets.test.ts, packages/frame-kit/src/cli/psd/assets.ts, packages/frame-kit/src/cli/psd/recipe.ts at 561ad968c48225d13235534566d70d7c79459ce7"
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "7a8c3fbe097d7b2f045a6b429745801abc77216616401b2df9125c3014a391ab",
+      "fingerprint": "b8cbedea1a213f1d1dd14dbdb3569b52f2d5ec53e67393b531a1b0af59ca2380",
       "snapshot": {
         "_artifacts/domain_map.yaml": "2075725799e1e1556f61a94d1a800f40ec771ac4221a25be65779663a96f536e",
-        "_artifacts/skill_spec.md": "cee683aa869a26a111c9cebd66707335d4534fbea491bedbcd19023ae740d9d4",
+        "_artifacts/skill_spec.md": "90dc46cb6ca360c2e033ca00403faed9de5060b5b94f681a8cfb4a26c4114eee",
         "_artifacts/skill_tree.yaml": "5bf490aa3455044522f06260e6d0c42f1a51ba6ce112f140f8223fb03471e3cf",
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
-        "packages/frame-kit/skills/psd-import/SKILL.md": "80656b1dc39e4e9b783c6be3fd635788251160b17918f11fd4bef36c9c547cc9",
-        "packages/frame-kit/skills/psd-import/references/recipe.md": "37f939d1bee12d62d1b556136e0f3f6670b95c7b13cb9cfc316240046172956b",
-        "packages/frame-kit/src/cli/psd/assets.test.ts": "e444ed1289a0c41a2f08ccdb9a60313be2e54c8c920755595bf976d2f049ae59",
-        "packages/frame-kit/src/cli/psd/assets.ts": "063e380ab07e0a28b530f7ce2355e62f0ea0b10cc43465e57ac54db58471364f",
+        "packages/frame-kit/skills/psd-import/SKILL.md": "dfc0a618c14e031394d4881b8dae237999ee3d7e245b009305c576070ea79950",
+        "packages/frame-kit/skills/psd-import/references/recipe.md": "68c508d3fe24fe5e00b6ab29231431f488950ac2b73e827c37ef8a4e021a7fe8",
+        "packages/frame-kit/src/cli/psd/assets.test.ts": "8371ab920d4a9f279685a50f93a7a31ea26cbe36a4dc7ff3db1788f922f5f5eb",
+        "packages/frame-kit/src/cli/psd/assets.ts": "188b2c5803e0e2164c7caa5517eb0eed61b7717cbd1227f700c56f1e1267b81c",
         "packages/frame-kit/src/cli/psd/command.ts": "14301f852f5d0e924d00b00c03dd2aa749e48c7b871025cbd0b91aa12ac07dda",
         "packages/frame-kit/src/cli/psd/export.test.ts": "4b139698c8c394b12080bf5fa8a069cd246cdb437f8fdad79821a8e229adeaa1",
         "packages/frame-kit/src/cli/psd/export.ts": "20ff509324c6b6d4a100171685dcb2b1a296acb7e30792ad7a4e1bb7b4d4967d",
         "packages/frame-kit/src/cli/psd/png.ts": "dac3540669f68979a4a6e5f9022e8e6177f2498b8d9e9577a49be4a8b2668522",
         "packages/frame-kit/src/cli/psd/recipe.test.ts": "a00c0a2b9431f33a5d22baeb384aea83e09450662d13959d56e060530f708bc3",
-        "packages/frame-kit/src/cli/psd/recipe.ts": "4cd5cc35281efc58eda5f2ab500aafc32eb42588a270e77bac082a6e8e762add",
+        "packages/frame-kit/src/cli/psd/recipe.ts": "6d54c7e3a49f45214af48ae4af0df65b3e6189c5fb714998f8f659dcdb2dbdec",
         "packages/frame-kit/src/layout/frameLayers.ts": "4f3f4d8c015cb4f3b44ddf9678f743dfaff023cf9cb2e6c7ed568cf41effba1b"
       },
-      "head": "3bb8550e9f6b451b46a36d1e79c06a183c462f37",
-      "outcome": "no-change",
-      "reason": "Release 0.14.1: library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
+      "head": "561ad968c48225d13235534566d70d7c79459ce7",
+      "outcome": "updated",
+      "reason": "Crowns in a group are now cut to one shared shape. The recipe reference describes that and the marker render, SKILL.md covers gold title bars, and skill_spec.md records the decision. Unit tests and rebuilds of three frames pass; no fresh-consumer run was done.",
       "evidence": [
-        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 3bb8550e9f6b451b46a36d1e79c06a183c462f37"
+        "Changed: _artifacts/skill_spec.md, packages/frame-kit/skills/psd-import/SKILL.md, packages/frame-kit/skills/psd-import/references/recipe.md, packages/frame-kit/src/cli/psd/assets.test.ts, packages/frame-kit/src/cli/psd/assets.ts, packages/frame-kit/src/cli/psd/recipe.ts at 561ad968c48225d13235534566d70d7c79459ce7"
       ]
     },
     "source:.prettierignore": {
