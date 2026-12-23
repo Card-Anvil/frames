@@ -351,6 +351,7 @@ export function unusedOptions(
   const checked = new Map<Schema, Set<string>>();
   for (const { name, record, keys, path } of records) {
     if (
+      name in EXEMPT_FIELDS ||
       EXEMPT_RECORD_FIELDS.has(name) ||
       checked.get(record)?.has(name) === true
     ) {
