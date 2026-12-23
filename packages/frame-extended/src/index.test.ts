@@ -49,9 +49,10 @@ describe("Extended Art frame", () => {
     expect(color(true)).toBe("black");
   });
 
-  it("draws the transform and modal double-faced layouts", () => {
+  it("draws planeswalkers and both double-faced layouts", () => {
     expect(Object.keys(extendedFrame.config.layouts)).toEqual([
       "normal",
+      "normal_planeswalker",
       "transform",
       "modal_dfc",
     ]);
@@ -83,6 +84,36 @@ describe("Extended Art frame", () => {
     expect(modal_dfc?.backFrameAssets?.extendedOverlay).toBe(
       modal_dfc?.frameAssets.extendedOverlay,
     );
+  });
+
+  // The type bar is dark in every color and the name bar light, so neither
+  // follows Borderless's rule for black.
+  it("sets a planeswalker's type in white and its name in black", () => {
+    const config = extendedFrame.config.layouts.normal_planeswalker;
+    const boxSets = [
+      config.boxes,
+      config.tallBoxes,
+      config.twoAbilityBoxes,
+    ].filter((boxes) => boxes !== undefined);
+    expect(boxSets).toHaveLength(3);
+    for (const boxes of boxSets) {
+      for (const frameColor of ["w", "b", "m"] as const) {
+        const resolved = resolveBoxOverrides(boxes, {
+          border: "default",
+          settings: {},
+          frameColor,
+        });
+        expect(resolved.type.color).toBe("white");
+        expect(resolved.title.color ?? "black").toBe("black");
+      }
+    }
+  });
+
+  it("cuts the tall planeswalker frame with a mask of its own", () => {
+    const config = extendedFrame.config.layouts.normal_planeswalker;
+    expect(config.masks?.extended).toBeDefined();
+    expect(config.tallMasks?.extended).toBeDefined();
+    expect(config.tallMasks?.extended).not.toBe(config.masks?.extended);
   });
 
   // No transform card has devoid, so M15 has no devoid frames for one.
