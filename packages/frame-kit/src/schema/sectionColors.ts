@@ -81,6 +81,27 @@ export type SectionColorRule = z.infer<typeof SectionColorRuleSchema>;
  *   { sections: ["pt"], color: "a", when: { frameColor: "a" } },
  * ]
  * ```
+ *
+ * Or a template setting that puts every two-color card on gold, hybrids too,
+ * or halves the base of every one. A pair on `base` halves it:
+ *
+ * ```ts
+ * const pair = { 1: ["w", "u", "b", "r", "g"] };
+ * sectionColors: [
+ *   {
+ *     sections: ["base"],
+ *     color: "m",
+ *     when: { settings: { multicolor: "Gold" }, pinlines: pair },
+ *   },
+ *   {
+ *     sections: ["base"],
+ *     color: { from: "pinlines" },
+ *     when: { settings: { multicolor: "Split" }, pinlines: pair },
+ *   },
+ *   // Otherwise gold, but a hybrid keeps its halves.
+ *   { sections: ["base"], color: "m", when: { frameColor: "m", hybrid: false } },
+ * ]
+ * ```
  */
 export const SectionColorsSchema = z.array(SectionColorRuleSchema).readonly();
 export type SectionColors = z.infer<typeof SectionColorsSchema>;

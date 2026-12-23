@@ -72,6 +72,21 @@ describe("resolveBoxOverrides", () => {
     expect(collector(byFrameColor)?.color).toBe("white");
   });
 
+  it("matches whether the card is a hybrid, and never without a card", () => {
+    const byHybrid = (hybrid: boolean) =>
+      ({
+        ...text,
+        overrides: [{ when: { hybrid }, style: { color: "orange" } }],
+      }) satisfies TextBox;
+    expect(collector(byHybrid(true), { hybrid: true })?.color).toBe("orange");
+    expect(collector(byHybrid(true), { hybrid: false })?.color).toBe("white");
+    expect(collector(byHybrid(false), { hybrid: false })?.color).toBe("orange");
+    expect(collector(byHybrid(false), { hybrid: true })?.color).toBe("white");
+    // Not even `hybrid: false`: with no card, nothing is known about it.
+    expect(collector(byHybrid(true))?.color).toBe("white");
+    expect(collector(byHybrid(false))?.color).toBe("white");
+  });
+
   it("matches the pinlines as a whole, exactly and in order", () => {
     const byWhole = {
       ...text,

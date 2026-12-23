@@ -342,6 +342,11 @@ collectorInfo: {
 Every position named must hold, and a position the card does not have never
 does, so `{ 1: "b" }` only ever matches a pair.
 
+`when.hybrid` matches whether the card is a hybrid, its mana symbols each paid
+with either of two colors. A two-color hybrid and a two-color gold card have
+the same `frameColor` (`m`) and the same pinline pair, so this is what tells
+them apart: `{ frameColor: "m", hybrid: false }` holds for the gold card alone.
+
 ## Choosing which color each section takes
 
 Card Anvil picks each part of the card's color the way M15 does. The base frame
@@ -356,8 +361,8 @@ The sections are `base`, the overlays drawn through the `pinlines`, `rules` and
 `titleAndType` masks, and the `crown`, `nickname` and `pt` decorations. A
 color is one of the [colors](#colors), or `{ from }` one of the card's:
 `background`, `pinlines`, `twins` or `identity`. A two-color pair splits
-across a masked section or a banner; the base frame and the P/T plate, drawn in
-one color, take gold (`m`) for a pair.
+across a masked section or a banner, and halves the base frame between its two
+colors; the P/T plate, drawn in one color, takes gold (`m`) for a pair.
 
 Etched paints its body through the `pinlines` mask, but an artifact's body,
 crown and nickname banner stay the artifact color whatever the card's colors,
@@ -376,17 +381,27 @@ sectionColors: [
 ```
 
 Rules are read in order, and the first one whose `when` holds decides each
-section it names. A section no rule decides keeps its usual color. A two-color
-hybrid's halves keep theirs for the base, pinlines, text box and bars; the
-decorations follow the rules either way.
+section it names. A section no rule decides keeps its usual color. A rule
+reaches a two-color hybrid as it does any card; one that should leave it alone
+says `hybrid: false` in its `when`. A hybrid whose base a rule decides is drawn
+as any two-color card, with gold bars unless a rule colors them. One whose base
+no rule decides keeps its halves, and rules recolor only the sections they name
+over them.
 
 A layout with no `pinlines` mask cannot split a two-color card's pinlines, so
 it halves the base frame into the card's two colors instead. A rule that
 decides `base` stops that. Retro, whose two-color cards are printed on gold:
 
 ```ts
-sectionColors: [{ sections: ["base"], color: "m", when: { frameColor: "m" } }],
+sectionColors: [
+  { sections: ["base"], color: "m", when: { frameColor: "m", hybrid: false } },
+],
 ```
+
+Retro also lets the user choose, with rules before that one that read its
+Multicolor Frame setting: one gives `base` the card's pair, which splits every
+two-color card, and one puts every two-color card on gold, hybrids too. See
+`frame-retro/src/regular/config.ts`.
 
 ## Frames without frame art
 

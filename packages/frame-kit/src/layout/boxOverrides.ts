@@ -22,6 +22,11 @@ export interface OverrideState {
    * there is a card. A condition on them never matches without one.
    */
   pinlines?: readonly FrameColor[];
+  /**
+   * Whether the card is a hybrid (`FrameDetails.isHybrid`), when there is a
+   * card. A condition on it never matches without one.
+   */
+  hybrid?: boolean;
 }
 
 /** Whether a card's pinline colors satisfy a `pinlines` condition. */
@@ -122,6 +127,9 @@ export function overrideMatches(
     (state.pinlines === undefined ||
       !pinlinesMatch(when.pinlines, state.pinlines))
   ) {
+    return false;
+  }
+  if (when.hybrid !== undefined && state.hybrid !== when.hybrid) {
     return false;
   }
   return Object.entries(when.settings ?? {}).every(

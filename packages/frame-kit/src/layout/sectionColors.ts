@@ -18,7 +18,7 @@ export type SectionColor = BannerColors;
 /**
  * The colors a layout's `sectionColors` decided for one card. Only the
  * sections a rule decided are present; every other section keeps the
- * renderer's usual color.
+ * renderer's usual color. A pair as `base` halves it.
  */
 export type ResolvedSectionColors = Partial<Record<FrameSection, SectionColor>>;
 
@@ -49,7 +49,8 @@ function colorFrom(
  *
  * Rules are read in order, and the first whose `when` holds decides each
  * section it names; later rules cannot change it. A section no rule decides
- * is left out, so the caller keeps its usual color.
+ * is left out, so the caller keeps its usual color. A rule reaches a hybrid
+ * as any card; one that should not says `hybrid: false` in its `when`.
  *
  * @param details - The card's frame details.
  * @param rules - The layout's `sectionColors`.
@@ -73,6 +74,7 @@ export function sectionColorsFor(
         ? rule.color
         : colorFrom(rule.color.from, details, facts);
     for (const section of rule.sections) {
+      // A pair as `base` halves it (see `selectFrameLayers`).
       resolved[section] ??= color;
     }
   }

@@ -296,13 +296,34 @@ describe("selectFrameLayers", () => {
     expect(layers.overlays?.some((o) => o.mask === "rightHalf")).not.toBe(true);
   });
 
-  it("still halves a two-colour hybrid when sectionColors decides the base", () => {
+  // Any rule may decide a hybrid's base, unless its `when` says `hybrid: false`.
+  it("draws a two-colour hybrid on the base sectionColors decided", () => {
     const layers = selectFrameLayers(
       frameDetailsFor({ colors: ["w", "u"], isHybrid: true }),
       { hasPinlineMask: false, sectionColors: { base: "m" } },
     );
-    expect(layers.baseFrame).toEqual({ family: "base", color: "w" });
-    expect(layers.overlays?.[0]?.mask).toBe("rightHalf");
+    expect(layers.baseFrame).toEqual({ family: "base", color: "m" });
+    expect(layers.overlays?.some((o) => o.mask === "rightHalf")).not.toBe(true);
+  });
+
+  it("halves the base between a pair sectionColors decided, lands too", () => {
+    for (const [shape, family] of [
+      [{ colors: ["w", "u"] }, "base"],
+      [{ colors: ["w", "u"], isDevoid: true }, "base"],
+      [{ colors: ["w", "u"], isLand: true }, "land"],
+    ] satisfies [CardShape, string][]) {
+      const layers = selectFrameLayers(frameDetailsFor(shape), {
+        family: familyFor(shape),
+        hasPinlineMask: false,
+        sectionColors: { base: ["w", "u"] },
+      });
+      expect(layers.baseFrame).toEqual({ family, color: "w" });
+      expect(layers.overlays?.[0]).toEqual({
+        frame: { family, color: "u" },
+        mask: "rightHalf",
+        preserveAlpha: true,
+      });
+    }
   });
 
   it("keeps three or more colours on gold when there is no pinlines mask", () => {

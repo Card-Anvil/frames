@@ -17,6 +17,10 @@ const EXEMPT_FIELDS: Readonly<Record<string, string>> = {
   topPadding: "deprecated: planeswalker abilities fill their box",
   bottomPadding: "deprecated: planeswalker abilities fill their box",
   textFillThreshold: "deprecated: planeswalker abilities fill their box",
+  // Added after the frame-kit the template pins (`template/package.json.tmpl`), which is the
+  // oldest a frame from the example is offered to: there, a frame using it would not
+  // type-check. Show it, and drop this, once the template pins a frame-kit that has it.
+  hybrid: "newer than the frame-kit the template pins",
 };
 
 /** Layouts the example does not draw, and why. Every other layout must be in it. */

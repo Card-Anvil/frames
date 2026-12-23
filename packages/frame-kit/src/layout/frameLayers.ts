@@ -249,13 +249,13 @@ export function frameFamily(
 /**
  * The overlays colouring one masked section. Two colours: the left runs the
  * full width and the right is masked to its half. One colour: nothing when
- * it is the base frame's already.
+ * it is the base frame's already. A halved base has no one `baseRef`.
  */
 function maskOverlays(
   color: SectionColor,
   mask: "pinlines" | "rules" | "titleAndType",
   family: FrameFamily,
-  baseRef: FrameRef,
+  baseRef: FrameRef | undefined,
 ): FrameOverlay[] {
   if (typeof color !== "string") {
     return [
@@ -269,7 +269,7 @@ function maskOverlays(
     ];
   }
   const ref = makeFamilyRef(color, family);
-  return sameRef(ref, baseRef)
+  return baseRef !== undefined && sameRef(ref, baseRef)
     ? []
     : [{ frame: ref, mask, preserveAlpha: true }];
 }
@@ -282,7 +282,7 @@ function maskOverlays(
 function buildSectionOverlays(
   details: FrameDetails,
   family: FrameFamily,
-  baseRef: FrameRef,
+  baseRef: FrameRef | undefined,
   sectionColors: ResolvedSectionColors,
 ): FrameOverlay[] {
   const pinlines =
@@ -319,9 +319,13 @@ export interface SelectOptions {
   /**
    * The colours the layout's `sectionColors` decided for this card (see
    * `sectionColorsFor`). They recolour the base frame, pinlines, text box and
-   * bars of an ordinary frame. A two-colour hybrid's halves are drawn as
-   * usual. A frame with no pinlines mask is halved for a two-colour card
-   * only when no rule decided its `base`.
+   * bars of an ordinary frame. A pair as the `base` halves it between the
+   * two. A frame with no pinlines mask is halved for a two-colour card only
+   * when no rule decided `base`.
+   *
+   * A two-colour hybrid whose `base` is decided is drawn as any two-colour
+   * card, its bars gold unless decided too. One whose `base` is not keeps its
+   * halves, under whichever of its pinlines, text box and bars are decided.
    */
   readonly sectionColors?: ResolvedSectionColors;
 }
@@ -345,26 +349,40 @@ export function selectFrameLayers(
     sectionColors = {},
   } = options;
 
-  if (details.isHybrid) {
-    const split = splitTwoColor(details.pinlines);
-    if (split) {
-      return {
-        baseFrame: makeFamilyRef(split[0], family),
-        overlays: [
-          {
-            frame: makeFamilyRef(split[1], family),
-            mask: "rightHalf",
-            preserveAlpha: true,
-          },
+  const hybridPair = details.isHybrid ? splitTwoColor(details.pinlines) : null;
+  if (hybridPair && sectionColors.base === undefined) {
+    // Over the two halves, so no section already has its colour.
+    const decided = (mask: "pinlines" | "rules" | "titleAndType") => {
+      const color = sectionColors[mask];
+      return color === undefined
+        ? undefined
+        : maskOverlays(color, mask, family, undefined);
+    };
+    return {
+      baseFrame: makeFamilyRef(hybridPair[0], family),
+      overlays: [
+        {
+          frame: makeFamilyRef(hybridPair[1], family),
+          mask: "rightHalf",
+          preserveAlpha: true,
+        },
+        ...(decided("pinlines") ?? []),
+        ...(decided("rules") ?? []),
+        // Bars a rule coloured take the place of the colourless wash.
+        ...(decided("titleAndType") ?? [
           {
             frame: makeFamilyRef("c2", family),
             mask: hybridTitleMask,
             preserveAlpha: true,
           },
-        ],
-      };
-    }
+        ]),
+      ],
+    };
   }
+  // A two-colour hybrid past here has a base a rule decided, and is drawn as
+  // any two-colour card: its bars gold. Its own twins are the land colour,
+  // which only the wash over its halves stands in for.
+  const drawn = hybridPair ? { ...details, twins: LAYERS.GOLD } : details;
 
   const usesArtifactFallback =
     family !== "land" &&
@@ -398,23 +416,34 @@ export function selectFrameLayers(
     }
   }
 
+  if (
+    sectionColors.base !== undefined &&
+    typeof sectionColors.base !== "string"
+  ) {
+    const [left, right] = sectionColors.base;
+    return {
+      baseFrame: makeFamilyRef(left, family),
+      overlays: [
+        {
+          frame: makeFamilyRef(right, family),
+          mask: "rightHalf",
+          preserveAlpha: true,
+        },
+        // Over two base colours, so no section already has its own.
+        ...buildSectionOverlays(drawn, family, undefined, sectionColors),
+      ],
+    };
+  }
+
   const baseColor =
-    sectionColors.base !== undefined
-      ? typeof sectionColors.base === "string"
-        ? sectionColors.base
-        : "m" // a pair cannot be one base frame; gold, as for a gold card
-      : colorToken(
-          family === "land" || usesArtifactFallback
-            ? details.identity
-            : details.background,
-        );
+    sectionColors.base ??
+    colorToken(
+      family === "land" || usesArtifactFallback
+        ? details.identity
+        : details.background,
+    );
   const baseRef = makeFamilyRef(baseColor, family);
-  const overlays = buildSectionOverlays(
-    details,
-    family,
-    baseRef,
-    sectionColors,
-  );
+  const overlays = buildSectionOverlays(drawn, family, baseRef, sectionColors);
 
   return {
     baseFrame: baseRef,

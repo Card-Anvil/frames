@@ -289,7 +289,8 @@ export function Editor(): React.JSX.Element {
   /** What text boxes' `overrides` match on, for the card on the canvas. */
   const overrideState = useMemo<OverrideState>(() => {
     // The card's colors as Card Anvil matches them: its background as
-    // `frameColor`, its pinlines left to right as `pinlines`.
+    // `frameColor`, its pinlines left to right as `pinlines`, and whether it
+    // is a hybrid.
     const details = kitLayout.frameDetailsFor(shape);
     return {
       border: kitLayout.borderStateFor({
@@ -307,6 +308,7 @@ export function Editor(): React.JSX.Element {
       },
       frameColor: kitLayout.colorToken(details.background),
       pinlines: kitLayout.pinlineColors(details.pinlines),
+      hybrid: details.isHybrid,
     };
   }, [
     shape,
