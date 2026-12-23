@@ -35,6 +35,13 @@ export const extendedPlaneswalkerLayoutConfig: LayoutConfig = {
   ...(borderless.twoAbilityBoxes && {
     twoAbilityBoxes: planeswalkerBoxes(borderless.twoAbilityBoxes),
   }),
+  ...(borderless.planeswalkerConfig && {
+    planeswalkerConfig: {
+      ...borderless.planeswalkerConfig,
+      // The bands fade into each other rather than meeting at a torn edge.
+      bandFade: 100,
+    },
+  }),
   frameAssets: { ...borderless.frameAssets, base, tall },
   masks: { ...borderless.masks, ...masks },
   tallMasks: { ...borderless.tallMasks, ...tallMasks },

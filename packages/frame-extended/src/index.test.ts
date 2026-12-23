@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 
+import { borderlessPlaneswalkerLayoutConfig } from "@cardanvil/frame-borderless/extend";
 import { FrameMetaSchema, FrameSchema } from "@cardanvil/frame-kit";
 import { resolveBoxOverrides } from "@cardanvil/frame-kit/layout";
 
@@ -107,6 +108,18 @@ describe("Extended Art frame", () => {
         expect(resolved.title.color ?? "black").toBe("black");
       }
     }
+  });
+
+  it("fades a planeswalker's bands, where Borderless tears them", () => {
+    const { planeswalkerConfig } =
+      extendedFrame.config.layouts.normal_planeswalker;
+    expect(planeswalkerConfig).toEqual({
+      ...borderlessPlaneswalkerLayoutConfig.planeswalkerConfig,
+      bandFade: 100,
+    });
+    expect(
+      borderlessPlaneswalkerLayoutConfig.planeswalkerConfig?.bandFade,
+    ).toBeUndefined();
   });
 
   it("cuts the tall planeswalker frame with a mask of its own", () => {
