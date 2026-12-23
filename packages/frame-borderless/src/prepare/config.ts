@@ -11,7 +11,8 @@ import * as masks from "./masks";
 // colors: a name bar (y 2768-2945), a type bar (y 2966-3144) and a text box
 // (y 3163-3833) that stops above the P/T box, between x 1657 and 2897. The
 // card's own text box is the left half (x 366-1630). No Borderless printing
-// exists, so the art shows below the spell where M15 shows its frame.
+// exists, so the space below the spell, where M15 shows its frame, is filled
+// with the pinlines' color.
 const boxes: CardBoxes = {
   ...borderlessNormalBoxes,
   rules: {
