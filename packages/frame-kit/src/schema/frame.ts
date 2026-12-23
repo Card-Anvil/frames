@@ -905,6 +905,12 @@ export const LayoutConfigSchema = z.object({
   /** Per-color art box overrides (e.g. colorless planeswalkers need different art bounds). */
   colorArtOverrides: z.partialRecord(FrameColorEnum, BoundsSchema).optional(),
   /**
+   * The art box of a card drawn in a `frameAssets.devoid` frame, which the art
+   * shows through beyond its window. Without it the card's art keeps to
+   * `boxes.art`.
+   */
+  devoidArt: BoundsSchema.optional(),
+  /**
   /**
    * Which mask the two-color-hybrid colorless title/type wash overlay uses.
    * Defaults to "titleAndType" (recolors both the name and type boxes). Set

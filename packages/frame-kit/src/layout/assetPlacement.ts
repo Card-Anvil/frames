@@ -71,6 +71,7 @@ export function placeAsset(
     case "base":
     case "land":
     case "nyx":
+    case "devoid":
     case "tall":
     case "creature":
     case "tokenTitle":

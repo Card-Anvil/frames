@@ -33,6 +33,8 @@ export function resolveFrameAsset(
       return assets.tall?.[ref.color];
     case "creature":
       return assets.creature?.[ref.color];
+    case "devoid":
+      return assets.devoid?.[ref.color];
   }
 }
 

@@ -391,6 +391,13 @@ as any two-color card, with gold bars unless a rule colors them. One whose base
 no rule decides keeps its halves, and rules recolor only the sections they name
 over them.
 
+A devoid card is drawn in the frame of its colors unless the layout ships
+frames for them, `frameAssets.devoid`: whole frames, keyed by the color of the
+name bar and the top of the frame (`w`/`u`/`b`/`r`/`g`, or `m` for gold). The
+rest prints colorless and see-through, so give the layout a `devoidArt` box that
+runs the art behind it. Its crown, nickname banner and P/T plate are the
+colorless ones, and a pair of hybrid colors halves the frame between them.
+
 A layout with no `pinlines` mask cannot split a two-color card's pinlines, so
 it halves the base frame into the card's two colors instead. A rule that
 decides `base` stops that. Retro, whose two-color cards are printed on gold:

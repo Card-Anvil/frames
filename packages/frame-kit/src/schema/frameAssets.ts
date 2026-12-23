@@ -151,6 +151,16 @@ export const FrameAssetsSchema = z.object({
   land: ColorSetSchema.optional(),
   nyx: ColorSetSchema.optional(),
   /**
+   * Whole frames for devoid cards, keyed by the color the name bar and the top
+   * of the frame print in: `w`/`u`/`b`/`r`/`g`, or `m` for a gold one. The
+   * rest of a devoid card is the colorless frame, so these are too: see-through,
+   * with the art behind them (see `devoidArt` on a layout). A devoid card of
+   * two hybrid colors is halved between its two. Its crown, nickname banner and
+   * P/T plate are the colorless ones. Without this a devoid card is drawn in
+   * the frame of its colors.
+   */
+  devoid: ColorSetSchema.optional(),
+  /**
    * Textless creature variant of the base frames — has a baked-in PT plate
    * notch, used instead of `base` when the card has power/toughness (see
    * `renderCardToCanvas`).
@@ -334,8 +344,11 @@ export type OverlayMaskName =
 
 /**
  * A structured reference to one frame image. "c2" is valid only in the base
- * family; land/nyx/tall families use plain frame colors.
+ * family; every other family uses plain frame colors.
  */
 export type FrameRef =
   | { family: "base"; color: FrameColor | "c2" }
-  | { family: "land" | "nyx" | "tall" | "creature"; color: FrameColor };
+  | {
+      family: "land" | "nyx" | "tall" | "creature" | "devoid";
+      color: FrameColor;
+    };
