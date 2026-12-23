@@ -7,6 +7,11 @@ import {
 
 import { mdfcLayoutConfig } from "./mdfc/config";
 import { planeswalkerLayoutConfig } from "./planewalker/config";
+import { mdfcPlaneswalkerLayoutConfig } from "./planewalker/mdfc/config";
+import {
+  originTransformPlaneswalkerLayoutConfig,
+  transformPlaneswalkerLayoutConfig,
+} from "./planewalker/transform/config";
 import normalPreview from "./preview.jpg";
 import { regularLayoutConfig } from "./regular/config";
 import { sagaLayoutConfig } from "./saga/config";
@@ -92,6 +97,16 @@ export const m15Frame = {
         mdfcLayoutConfig,
         defaultCollectorInfoBounds,
       ),
+      // The planeswalker face of a double-faced planeswalker; its other face,
+      // when it is not one, is drawn through `transform` or `modal_dfc`.
+      transform_planeswalker: withCollectorInfoDefaults(
+        transformPlaneswalkerLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      modal_dfc_planeswalker: withCollectorInfoDefaults(
+        mdfcPlaneswalkerLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
       // adventure: withCollectorInfoDefaults(
       //   regularLayoutConfig,
       //   defaultCollectorInfoBounds,
@@ -101,6 +116,15 @@ export const m15Frame = {
       //   regularLayoutConfig,
       //   defaultCollectorInfoBounds,
       // ),
+    },
+    alternateLayouts: {
+      // Named for a frame effect: cards that have it are drawn with these.
+      originpwdfc: {
+        transform_planeswalker: withCollectorInfoDefaults(
+          originTransformPlaneswalkerLayoutConfig,
+          defaultCollectorInfoBounds,
+        ),
+      },
     },
   },
   templateSettings: {
