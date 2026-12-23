@@ -282,9 +282,8 @@ export const FrameAssetsSchema = z.object({
 export type FrameAssets = z.infer<typeof FrameAssetsSchema>;
 
 /**
- * Section masks the renderer actually reads. `rightHalf` overrides the global
- * default (`globalMasks.rightHalf`) when a layout ships its own. The legacy
- * `frame` mask key is intentionally absent — nothing reads it.
+ * Section masks the renderer actually reads. The legacy `frame` mask key is
+ * intentionally absent — nothing reads it.
  */
 export const LayoutMasksSchema = z.object({
   pinlines: AssetUrlSchema.optional(),
@@ -324,6 +323,16 @@ export const LayoutMasksSchema = z.object({
    * composited top-half frame uses a different no-border cutout than the
    * regular MDFC no-border mask. See `drawCardToStage.ts`. */
   noBorderTransform: AssetUrlSchema.optional(),
+  /**
+   * Where a two-color card is its second color: opaque there, clear where it
+   * is the first, and in between where the two mix. It covers the whole sheet
+   * and need not be a straight fade, so it can be torn, brushed or splattered.
+   *
+   * Overrides the app's own soft fade down the middle, which suits most
+   * frames. It splits the frame, the legendary crown, the nyx insert and the
+   * nickname banner alike; apps older than contract 1.29 split those last
+   * three with their own fade whatever the layout ships.
+   */
   rightHalf: AssetUrlSchema.optional(),
   title: AssetUrlSchema.optional(),
   type: AssetUrlSchema.optional(),

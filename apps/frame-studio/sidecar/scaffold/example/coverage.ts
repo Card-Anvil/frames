@@ -10,9 +10,9 @@
 
 /** Fields the example deliberately leaves out, and why. */
 const EXEMPT_FIELDS: Readonly<Record<string, string>> = {
-  // Card Anvil's shared mask splits crowns and nicknames however a frame's own is drawn, so a
-  // frame-specific one only makes the two disagree.
-  rightHalf: "a frame's own rightHalf mask disagrees with the crown's",
+  // Card Anvil's own fade suits the example, and apps older than contract 1.29 split crowns and
+  // nicknames with it whatever the frame ships.
+  rightHalf: "only for a blend that is not a plain fade",
   bannerReadAheadMasks: "deprecated: read-ahead Sagas use bannerTransformMasks",
   topPadding: "deprecated: planeswalker abilities fill their box",
   bottomPadding: "deprecated: planeswalker abilities fill their box",

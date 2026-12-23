@@ -230,10 +230,12 @@ needs into a table as `#rrggbb`, and give each render a `fill`:
   add a `fill` from the class's colour map (above).
 - **A blank render of a mask layer.** A layer that carries only a mask draws
   nothing when shown. Use `layerMask` to see the mask.
-- **Shipping a `rightHalf` mask.** Card Anvil splits two-colour crowns and
-  nickname banners with its shared mask whatever the frame ships, so a
-  frame's own makes them disagree with the frame. `assets` warns; leave `to`
-  off the `rightHalf` section and keep `rightHalf` out of `writeMasks`.
+- **Shipping a `rightHalf` mask that is only a fade.** Card Anvil's shared
+  mask already is one, and apps older than contract 1.29 split two-colour
+  crowns and nickname banners with it whatever the frame ships. `assets`
+  warns; leave `to` off the `rightHalf` section and keep `rightHalf` out of
+  `writeMasks`. A blend the PSD tears, brushes or splatters is worth a mask of
+  its own (see the reference).
 - **Editing assets by hand and then re-running `assets`.** The command
   overwrites everything under `frameDir` that the recipe names. Put the fix in
   the recipe instead.

@@ -371,16 +371,17 @@ export function draftBoxesSource(
 // ---- the build ----
 
 /**
- * Why a frame should not ship its own `rightHalf`. Card Anvil splits two-colour
- * crowns, nyx inserts and nickname banners through its shared mask whatever
- * the frame ships, so a frame's own mask splits the frame in one place and
- * those decorations in another.
+ * Why a frame rarely needs its own `rightHalf`: the one solved here is a plain
+ * fade, as Card Anvil's shared one is, and an app older than contract 1.29
+ * splits crowns, nyx inserts and nickname banners with the shared one whatever
+ * the frame ships.
  */
 export const SHIPPED_RIGHT_HALF =
-  "this ships a rightHalf mask of the frame's own. Card Anvil always splits " +
-  "two-colour crowns and nickname banners with its shared rightHalf, so the " +
-  "frame and those would blend in different places. Leave it out and let the " +
-  "frame use the shared mask too.";
+  "this ships a rightHalf mask of the frame's own, a plain fade like Card " +
+  "Anvil's shared rightHalf. Card Anvil older than contract 1.29 still splits " +
+  "two-colour crowns and nickname banners with the shared one, so there the " +
+  "frame and those would blend in different places. Leave it out unless the " +
+  "shared fade is wrong for the art.";
 
 /** Build every asset the recipe's `post` describes, and report on them. */
 export async function buildPsdAssets(
