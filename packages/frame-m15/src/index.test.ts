@@ -114,6 +114,52 @@ describe("M15 frame", () => {
     },
   );
 
+  it("sets a transform planeswalker's back in white, with any number of abilities", () => {
+    const config = m15Frame.config.layouts.transform_planeswalker;
+    for (const boxes of [
+      config.backBoxes,
+      config.backTwoAbilityBoxes,
+      config.backTallBoxes,
+    ]) {
+      expect(boxes?.title.color).toBe("white");
+      expect(boxes?.type.color).toBe("white");
+    }
+    expect(config.boxes.title.color).toBeUndefined();
+    expect(config.backTallBoxes?.type.y).toBe(config.tallBoxes?.type.y);
+  });
+
+  // Magic Origins prints its planeswalker backs light, with the circle on the
+  // left; the app draws a card with this effect from the alternate named for it.
+  it("keeps an Origins planeswalker's back light", () => {
+    const { layouts, alternateLayouts } = m15Frame.config;
+    const origin = alternateLayouts.originpwdfc.transform_planeswalker;
+    const { transform_planeswalker: ordinary } = layouts;
+    expect(origin.backBoxes?.title.color).toBeUndefined();
+    expect(origin.backBoxes?.title.x).toBe(origin.boxes.title.x);
+    expect(origin.backFrameAssets?.base.u).not.toBe(
+      ordinary.backFrameAssets?.base.u,
+    );
+    expect(origin.frameAssets).toBe(ordinary.frameAssets);
+  });
+
+  it("lays a modal planeswalker's abilities out above its badge", () => {
+    const config = m15Frame.config.layouts.modal_dfc_planeswalker;
+    const reserve = config.planeswalkerConfig?.loyaltyReserve ?? 0;
+    for (const boxes of [
+      config.boxes,
+      config.twoAbilityBoxes,
+      config.tallBoxes,
+      config.backBoxes,
+      config.backTallBoxes,
+    ]) {
+      const { abilities } = boxes ?? {};
+      const bottom = (abilities?.y ?? 0) + (abilities?.height ?? 0);
+      // The badge's art starts at 3823.
+      expect(bottom - reserve).toBeLessThan(3823);
+      expect(boxes?.flipsideType).toBeDefined();
+    }
+  });
+
   // Planeswalkers ship no border mask, so no border color ever reaches them.
   it("never restyles the planeswalker's collector text", () => {
     const { boxes } = m15Frame.config.layouts.normal_planeswalker;
