@@ -64,7 +64,8 @@ const boxes = {
   },
 } satisfies CardBoxes;
 
-// The back's text box is as light as the front's, so it shares every mask.
+// The back's art differs from the front's in color alone, so it shares every
+// mask.
 const masks = { ...mdfcMasks, rules: regular.masks?.rules };
 
 // The transform front's crown, black where the pointed circle would show past
@@ -112,6 +113,11 @@ export const mdfcLayoutConfig: LayoutConfig = {
   // and that one below.
   compositeFrameAssets: transformLayoutConfig.frameAssets,
   compositeMasks: transformLayoutConfig.masks,
+  // A two-color hybrid's bars are the land gray, and so are a colorless card's.
+  sectionColors: [
+    { sections: ["titleAndType"], color: "l", when: { hybrid: true } },
+    { sections: ["titleAndType"], color: "l", when: { frameColor: "c" } },
+  ],
   crownConfig: doubleFacedCrownConfig,
   nicknameConfig: regular.nicknameConfig,
 };
