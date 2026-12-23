@@ -12404,39 +12404,39 @@
       ]
     },
     "source:packages/frame-borderless/src/omen/L.png": {
-      "fingerprint": "fef010114e387b8fcd68f4e9c43ad2b26fee3c811863f939a24db032bdfaa39e",
+      "fingerprint": "c14706f59514446d03ea47771794f0049ade8c86887d41a9fdefb2934e1e88b0",
       "snapshot": {
-        "packages/frame-borderless/src/omen/L.png": "76c9a99b81ce4274ec290ef4bf6bf68293da39f84cb3b7d658a0e07131a8b15a"
+        "packages/frame-borderless/src/omen/L.png": "5390a01d19b85068bb5ba4a902563bd7167760fb1abf7d3fa555fc83cea96ab2"
       },
-      "head": "7dac92fa9eff294d3293c512a2291b2539a3fcda",
+      "head": "305fc82fd611dc1818c15a7a7d2019a198f85fdd",
       "outcome": "no-change",
       "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/omen/L.png at 7dac92fa9eff294d3293c512a2291b2539a3fcda"
+        "Changed: packages/frame-borderless/src/omen/L.png at 305fc82fd611dc1818c15a7a7d2019a198f85fdd"
       ]
     },
     "source:packages/frame-borderless/src/omen/a.png": {
-      "fingerprint": "3c4b84efe15827e09623ce8bcfb50d88e0602335af0f8680b4a7a39b3c68c596",
+      "fingerprint": "2b48ecb5bfd07aa08711fcdfdc987f3754c44cc6d393baed1792dc180f0160c4",
       "snapshot": {
-        "packages/frame-borderless/src/omen/a.png": "f0698c98d5ba689af9623d5ad6161d079da6e6966739b0e41329f6bce789d8bd"
+        "packages/frame-borderless/src/omen/a.png": "878839b9b001e5f6db0de1dae73edea85904ef21fd0587ca1bbf260619adbbfb"
       },
-      "head": "7dac92fa9eff294d3293c512a2291b2539a3fcda",
+      "head": "305fc82fd611dc1818c15a7a7d2019a198f85fdd",
       "outcome": "no-change",
       "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/omen/a.png at 7dac92fa9eff294d3293c512a2291b2539a3fcda"
+        "Changed: packages/frame-borderless/src/omen/a.png at 305fc82fd611dc1818c15a7a7d2019a198f85fdd"
       ]
     },
     "source:packages/frame-borderless/src/omen/b.png": {
-      "fingerprint": "286ab33c8064670c33b215a133f38652e07eaedd1be7c43c61e315ef193fbb3a",
+      "fingerprint": "5c0cf6b7fc408f9d57788983e8204e00a409ef1e30c8e9595763b1952221dcf6",
       "snapshot": {
-        "packages/frame-borderless/src/omen/b.png": "fd34ce4c1dcbcc063dd171f935b823077905378d60f8aaec4a9dc1583b6c9383"
+        "packages/frame-borderless/src/omen/b.png": "30e7ecfcafd329e392bc04eb3fa9dbc20f3b2b62455ed09b4e8c715142cb73a2"
       },
-      "head": "7dac92fa9eff294d3293c512a2291b2539a3fcda",
+      "head": "305fc82fd611dc1818c15a7a7d2019a198f85fdd",
       "outcome": "no-change",
       "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/omen/b.png at 7dac92fa9eff294d3293c512a2291b2539a3fcda"
+        "Changed: packages/frame-borderless/src/omen/b.png at 305fc82fd611dc1818c15a7a7d2019a198f85fdd"
       ]
     },
     "source:packages/frame-borderless/src/omen/base.ts": {
@@ -12452,15 +12452,15 @@
       ]
     },
     "source:packages/frame-borderless/src/omen/c.png": {
-      "fingerprint": "3f63656ad5a47c01d4e17e2e0c3ff5be83d2d07edf2201e01da94cc48934ae7a",
+      "fingerprint": "77bda40497a65a613b9cd4e3c0ef7d531da84d55498f2551c4e69efd4b1e1c83",
       "snapshot": {
-        "packages/frame-borderless/src/omen/c.png": "7a435333b02598a5bf07b27a78500734e4a633964f81ac3224b5b18ce22f068f"
+        "packages/frame-borderless/src/omen/c.png": "b12111eaef57561cbceaee80a2b5aaaae262e76bc6bcfd063ccb473cdd1d24b5"
       },
-      "head": "7dac92fa9eff294d3293c512a2291b2539a3fcda",
+      "head": "305fc82fd611dc1818c15a7a7d2019a198f85fdd",
       "outcome": "no-change",
       "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/omen/c.png at 7dac92fa9eff294d3293c512a2291b2539a3fcda"
+        "Changed: packages/frame-borderless/src/omen/c.png at 305fc82fd611dc1818c15a7a7d2019a198f85fdd"
       ]
     },
     "source:packages/frame-borderless/src/omen/config.ts": {
@@ -12476,27 +12476,27 @@
       ]
     },
     "source:packages/frame-borderless/src/omen/g.png": {
-      "fingerprint": "8dcd23ace96b2d3b97790e6d96a5d7f4906a9330318ba66e7561d7708b9c3236",
+      "fingerprint": "528dbf6de1431ba28fa22cae359e2115f4e82c6400da68d7bbde9a06c417e3b1",
       "snapshot": {
-        "packages/frame-borderless/src/omen/g.png": "e720ee92b29c66516c9b5ecc5d85d1c4cbfc0c93b6f0d514d3fd630d9dbca550"
+        "packages/frame-borderless/src/omen/g.png": "1052e2711749bcf8e674cbe86b67ac3c5eeecc02758b72d153b6ef96154f61f4"
       },
-      "head": "7dac92fa9eff294d3293c512a2291b2539a3fcda",
+      "head": "305fc82fd611dc1818c15a7a7d2019a198f85fdd",
       "outcome": "no-change",
       "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/omen/g.png at 7dac92fa9eff294d3293c512a2291b2539a3fcda"
+        "Changed: packages/frame-borderless/src/omen/g.png at 305fc82fd611dc1818c15a7a7d2019a198f85fdd"
       ]
     },
     "source:packages/frame-borderless/src/omen/m.png": {
-      "fingerprint": "8eec4fde44c33340368586fc8474882140f91f48a8249b03d7ed846f633a8236",
+      "fingerprint": "c93cd10fe6512a86e7440214899bbd4f9e4fc9e7b58c76aa72f3c96a23f49579",
       "snapshot": {
-        "packages/frame-borderless/src/omen/m.png": "bb7fb9ba1fe4a8b3438150ba14d8b20bf72686de336fae8c4309b370067307f0"
+        "packages/frame-borderless/src/omen/m.png": "448720ec142f4f357b6e24d847e19b899f30f02f108e49c6da409abbde8fb004"
       },
-      "head": "7dac92fa9eff294d3293c512a2291b2539a3fcda",
+      "head": "305fc82fd611dc1818c15a7a7d2019a198f85fdd",
       "outcome": "no-change",
       "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/omen/m.png at 7dac92fa9eff294d3293c512a2291b2539a3fcda"
+        "Changed: packages/frame-borderless/src/omen/m.png at 305fc82fd611dc1818c15a7a7d2019a198f85fdd"
       ]
     },
     "source:packages/frame-borderless/src/omen/masks/adventureRules.png": {
@@ -12572,15 +12572,15 @@
       ]
     },
     "source:packages/frame-borderless/src/omen/masks/pinlines.png": {
-      "fingerprint": "3ed628c2a9d438e560350eddc1dedcdb97ade4791f6fbe68f31fc7d976225645",
+      "fingerprint": "60672e3e87d4d4aec72fcb6e7d99451029c6fd362101bf3ae8c9abfda7a6c57e",
       "snapshot": {
-        "packages/frame-borderless/src/omen/masks/pinlines.png": "66ce5236629aeb6f67ecdf559f00ed6a21aeb1f2d908fdbe362372f4e9d3cede"
+        "packages/frame-borderless/src/omen/masks/pinlines.png": "93d3a850295f51b94642e675ebf0ab33cd27bcb12763fe50310c86fcd56b199b"
       },
-      "head": "7dac92fa9eff294d3293c512a2291b2539a3fcda",
+      "head": "305fc82fd611dc1818c15a7a7d2019a198f85fdd",
       "outcome": "no-change",
       "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/omen/masks/pinlines.png at 7dac92fa9eff294d3293c512a2291b2539a3fcda"
+        "Changed: packages/frame-borderless/src/omen/masks/pinlines.png at 305fc82fd611dc1818c15a7a7d2019a198f85fdd"
       ]
     },
     "source:packages/frame-borderless/src/omen/masks/rules.png": {
@@ -12608,39 +12608,39 @@
       ]
     },
     "source:packages/frame-borderless/src/omen/r.png": {
-      "fingerprint": "0dd210553060a7c067aadc3710cc0870d3717db23e2744c1e96a956c47370845",
+      "fingerprint": "454782f19631d794b864268df29dc9ca5933d357da117fe06d6e31a1895f644f",
       "snapshot": {
-        "packages/frame-borderless/src/omen/r.png": "6245779e0a8a56cafbce10582c3f3d24445136e186dd6ba80924b118dc0021ea"
+        "packages/frame-borderless/src/omen/r.png": "f6967e1f7b970712865c8e31ffea38ce0ef367bff7046bef69f634caa003afde"
       },
-      "head": "7dac92fa9eff294d3293c512a2291b2539a3fcda",
+      "head": "305fc82fd611dc1818c15a7a7d2019a198f85fdd",
       "outcome": "no-change",
       "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/omen/r.png at 7dac92fa9eff294d3293c512a2291b2539a3fcda"
+        "Changed: packages/frame-borderless/src/omen/r.png at 305fc82fd611dc1818c15a7a7d2019a198f85fdd"
       ]
     },
     "source:packages/frame-borderless/src/omen/u.png": {
-      "fingerprint": "cd65e5a91b6fb503f5e1c124fb74479d9a60667a6901401c3c427247cd364fc1",
+      "fingerprint": "ad919e9a2a54e33e145107bf888b14639b4cdb6f0c9fd3aab9f153bba9fe21e5",
       "snapshot": {
-        "packages/frame-borderless/src/omen/u.png": "fe4ede57c63aa31f014f4efecdac8ea19fa9f68692f07494d99c181a13626328"
+        "packages/frame-borderless/src/omen/u.png": "4f4c835cdcea263db36dec02a158cc98e703c1f14cbde5a6031a37da260a0e83"
       },
-      "head": "7dac92fa9eff294d3293c512a2291b2539a3fcda",
+      "head": "305fc82fd611dc1818c15a7a7d2019a198f85fdd",
       "outcome": "no-change",
       "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/omen/u.png at 7dac92fa9eff294d3293c512a2291b2539a3fcda"
+        "Changed: packages/frame-borderless/src/omen/u.png at 305fc82fd611dc1818c15a7a7d2019a198f85fdd"
       ]
     },
     "source:packages/frame-borderless/src/omen/w.png": {
-      "fingerprint": "d991cd4d7b57a15ebba066222612163d964a0ab6d08a61ea3032aadfd071200e",
+      "fingerprint": "eeb9812075846ace94b8aaef6e4f5f20f68e617ff6033ebe658f09c9dffd3b2e",
       "snapshot": {
-        "packages/frame-borderless/src/omen/w.png": "0a5b62ab74be519ef206dbfc869310c638e4557b146ba986fc5b02eb8c8f7933"
+        "packages/frame-borderless/src/omen/w.png": "80f7924ba7e12dcfa6d22c58266194ed06bd001b7865b84d6f96e08dbeeb1aec"
       },
-      "head": "7dac92fa9eff294d3293c512a2291b2539a3fcda",
+      "head": "305fc82fd611dc1818c15a7a7d2019a198f85fdd",
       "outcome": "no-change",
       "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/omen/w.png at 7dac92fa9eff294d3293c512a2291b2539a3fcda"
+        "Changed: packages/frame-borderless/src/omen/w.png at 305fc82fd611dc1818c15a7a7d2019a198f85fdd"
       ]
     },
     "source:packages/frame-borderless/src/prepare/L.png": {
