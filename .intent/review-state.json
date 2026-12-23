@@ -694,27 +694,27 @@
       "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
     },
     "source:packages/frame-borderless/src/index.test.ts": {
-      "fingerprint": "e83946f72859a3b1b5e3a230f46817b532c6c96d5f84fa44448a319b05c81487",
+      "fingerprint": "9314d8e5188aacd9f69aec8f18c153d6484636978264af02895c30ab939f7d79",
       "snapshot": {
-        "packages/frame-borderless/src/index.test.ts": "4ab614228afff321592308a1539a19907468b2b9fe82b58a5bad81996c1033af"
+        "packages/frame-borderless/src/index.test.ts": "947fcdda03844683abda5032ab8347de3f8698e44117b2649f85db8930013bed"
       },
-      "head": "f5f373c0e4332434b7cd3bd11f4f32d7746368b3",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Adds layout settings that pick between layouts the frames already have; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/index.test.ts at f5f373c0e4332434b7cd3bd11f4f32d7746368b3"
+        "Changed: packages/frame-borderless/src/index.test.ts at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/index.ts": {
-      "fingerprint": "cdae014c4392abad840a337df019c3c3fc143863862d858fd151c93bb82eb823",
+      "fingerprint": "0f77a07597710a51999d2d29c100dc0e5f2592b9bca5b6ebdc027a66013da252",
       "snapshot": {
-        "packages/frame-borderless/src/index.ts": "af93a3a223c1a9afabc9f3a37384309cd381bcfc0deec8841361a99ccd08eb8a"
+        "packages/frame-borderless/src/index.ts": "b2422a5e9f4dd7f1328be6490d480a9a5aad25c0bc2b027c8a1e8a137b913c97"
       },
-      "head": "f5f373c0e4332434b7cd3bd11f4f32d7746368b3",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Adds layout settings that pick between layouts the frames already have; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/index.ts at f5f373c0e4332434b7cd3bd11f4f32d7746368b3"
+        "Changed: packages/frame-borderless/src/index.ts at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/station/badges/index.ts": {
@@ -12392,51 +12392,51 @@
       ]
     },
     "source:packages/frame-borderless/src/inset/config.ts": {
-      "fingerprint": "46495cb3f60c2c02e094f5bd44806ed3aa2d1b5ec8355f96aa444fdf6834d772",
+      "fingerprint": "778e45213e45e7ba7f8cb74249c5f178f2856954e924c26a979eb461587f7d14",
       "snapshot": {
-        "packages/frame-borderless/src/inset/config.ts": "bbfd16c5efd65aefa44b624b22fce0fcfde9ab9b9d0fa33327aa1ce1fb1afa0e"
+        "packages/frame-borderless/src/inset/config.ts": "d1b5017afde7f2a8e123d1aab09a111079202a2d0cea8d99fca1e0c296824cc4"
       },
-      "head": "f5f373c0e4332434b7cd3bd11f4f32d7746368b3",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Adds layout settings that pick between layouts the frames already have; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/inset/config.ts at f5f373c0e4332434b7cd3bd11f4f32d7746368b3"
+        "Changed: packages/frame-borderless/src/inset/config.ts at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/omen/L.png": {
-      "fingerprint": "c14706f59514446d03ea47771794f0049ade8c86887d41a9fdefb2934e1e88b0",
+      "fingerprint": "d41929fd16c80865f532d3e071803a73567e4ffc60709f99f7ebdbb40bb673a5",
       "snapshot": {
-        "packages/frame-borderless/src/omen/L.png": "5390a01d19b85068bb5ba4a902563bd7167760fb1abf7d3fa555fc83cea96ab2"
+        "packages/frame-borderless/src/omen/L.png": "fa517e10bfc983d60468106393dd1c95a25757cb6a03d07e395615c335ae2dd4"
       },
-      "head": "305fc82fd611dc1818c15a7a7d2019a198f85fdd",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/omen/L.png at 305fc82fd611dc1818c15a7a7d2019a198f85fdd"
+        "Changed: packages/frame-borderless/src/omen/L.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/omen/a.png": {
-      "fingerprint": "2b48ecb5bfd07aa08711fcdfdc987f3754c44cc6d393baed1792dc180f0160c4",
+      "fingerprint": "f647328498f2aa164371a214f023c81f67309b4cc92eb386d78bea16ba0ce843",
       "snapshot": {
-        "packages/frame-borderless/src/omen/a.png": "878839b9b001e5f6db0de1dae73edea85904ef21fd0587ca1bbf260619adbbfb"
+        "packages/frame-borderless/src/omen/a.png": "66701796efc519ab1f1868d7136fee85906a4976bc325653e56766e6a9d27752"
       },
-      "head": "305fc82fd611dc1818c15a7a7d2019a198f85fdd",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/omen/a.png at 305fc82fd611dc1818c15a7a7d2019a198f85fdd"
+        "Changed: packages/frame-borderless/src/omen/a.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/omen/b.png": {
-      "fingerprint": "5c0cf6b7fc408f9d57788983e8204e00a409ef1e30c8e9595763b1952221dcf6",
+      "fingerprint": "b9d94ba2a0c077aaf8d552b5732dfe3ddec8616e3c5115301c1b196a73fbafc8",
       "snapshot": {
-        "packages/frame-borderless/src/omen/b.png": "30e7ecfcafd329e392bc04eb3fa9dbc20f3b2b62455ed09b4e8c715142cb73a2"
+        "packages/frame-borderless/src/omen/b.png": "99dee4b8a9a9679dc8b2eeae9e4d6cffcbc01dad028cf5c69fd5293f64e38627"
       },
-      "head": "305fc82fd611dc1818c15a7a7d2019a198f85fdd",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/omen/b.png at 305fc82fd611dc1818c15a7a7d2019a198f85fdd"
+        "Changed: packages/frame-borderless/src/omen/b.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/omen/base.ts": {
@@ -12452,75 +12452,75 @@
       ]
     },
     "source:packages/frame-borderless/src/omen/c.png": {
-      "fingerprint": "77bda40497a65a613b9cd4e3c0ef7d531da84d55498f2551c4e69efd4b1e1c83",
+      "fingerprint": "b7f43356ddcf4946a45c24fe87b2d5f1a251088c00ffa41e58c771344854d4b8",
       "snapshot": {
-        "packages/frame-borderless/src/omen/c.png": "b12111eaef57561cbceaee80a2b5aaaae262e76bc6bcfd063ccb473cdd1d24b5"
+        "packages/frame-borderless/src/omen/c.png": "7d01bc04dc60a3efe3c9789af6e4a3fc60126f8465c033439324edc4765798c9"
       },
-      "head": "305fc82fd611dc1818c15a7a7d2019a198f85fdd",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/omen/c.png at 305fc82fd611dc1818c15a7a7d2019a198f85fdd"
+        "Changed: packages/frame-borderless/src/omen/c.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/omen/config.ts": {
-      "fingerprint": "7c9d3e2c28057ec9038fe333b19a506d9b724d4b8e86fcea8aa61a3c8c12b6df",
+      "fingerprint": "fe657e3a4d660ec608ea9ccdfffb6b8a84cea4eec85c21b19a9bdb1d645ded51",
       "snapshot": {
-        "packages/frame-borderless/src/omen/config.ts": "c17ad9bb6d27b26b689789f5d6562a3c272cc899f0aeea956e3d4eda3efff963"
+        "packages/frame-borderless/src/omen/config.ts": "a2e57e47456e008ae8b1a933faa8577b72e40ccbc225f17fe84955a14564a70f"
       },
-      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/omen/config.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+        "Changed: packages/frame-borderless/src/omen/config.ts at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/omen/g.png": {
-      "fingerprint": "528dbf6de1431ba28fa22cae359e2115f4e82c6400da68d7bbde9a06c417e3b1",
+      "fingerprint": "9fdd55e9f3ca71bc124736a11d5fb13bedf7c2ec92d20b869c323ba38f90fc04",
       "snapshot": {
-        "packages/frame-borderless/src/omen/g.png": "1052e2711749bcf8e674cbe86b67ac3c5eeecc02758b72d153b6ef96154f61f4"
+        "packages/frame-borderless/src/omen/g.png": "6f1eafce9e34c56213d864c70d8ad0d60158343cb2a75a6662dd98521f20610d"
       },
-      "head": "305fc82fd611dc1818c15a7a7d2019a198f85fdd",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/omen/g.png at 305fc82fd611dc1818c15a7a7d2019a198f85fdd"
+        "Changed: packages/frame-borderless/src/omen/g.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/omen/m.png": {
-      "fingerprint": "c93cd10fe6512a86e7440214899bbd4f9e4fc9e7b58c76aa72f3c96a23f49579",
+      "fingerprint": "659edb46787cd831d725e1cf6a56cfe4022cacc829a3006669f654400ae13dd3",
       "snapshot": {
-        "packages/frame-borderless/src/omen/m.png": "448720ec142f4f357b6e24d847e19b899f30f02f108e49c6da409abbde8fb004"
+        "packages/frame-borderless/src/omen/m.png": "0ffe0c23db6e149a45689934382d3bb78b5f2805e5cfd1076981a2fe17652f3c"
       },
-      "head": "305fc82fd611dc1818c15a7a7d2019a198f85fdd",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/omen/m.png at 305fc82fd611dc1818c15a7a7d2019a198f85fdd"
+        "Changed: packages/frame-borderless/src/omen/m.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/omen/masks/adventureRules.png": {
-      "fingerprint": "113567895d70fe519c6431be8dd68d546066efb105a356716c9d694ff927473b",
+      "fingerprint": "9f3cc58f73f227625924f53ecccedb0747c743e571684b055f0408b24d39f54d",
       "snapshot": {
-        "packages/frame-borderless/src/omen/masks/adventureRules.png": "1f54897d9815069b475bfec31c050f51bec5dc62f23e4ad6cf21611346ce2067"
+        "packages/frame-borderless/src/omen/masks/adventureRules.png": "80fe40ab887b91b13d8d8a0185134e828dc06169068a6f4c0ad4914b349c103a"
       },
-      "head": "7dac92fa9eff294d3293c512a2291b2539a3fcda",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/omen/masks/adventureRules.png at 7dac92fa9eff294d3293c512a2291b2539a3fcda"
+        "Changed: packages/frame-borderless/src/omen/masks/adventureRules.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/omen/masks/adventureRulesRight.png": {
-      "fingerprint": "752ed3d6443ba7ca30363dfd92539c6bbae96dbef5a6f1cd72266e0f38d12846",
+      "fingerprint": "b03f602988d599b993c54e7f1084f1db06ec8673f4e0362f3c955c04d5bd1fe9",
       "snapshot": {
-        "packages/frame-borderless/src/omen/masks/adventureRulesRight.png": "f91922efbea76edecd38fdd2d5ac8793dcf92847bee6b0414927f31314e87eba"
+        "packages/frame-borderless/src/omen/masks/adventureRulesRight.png": "377ff73cb845fb22868af9424e0514c121dca23aa8b3b1945c3c475493fcc275"
       },
-      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/omen/masks/adventureRulesRight.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+        "Changed: packages/frame-borderless/src/omen/masks/adventureRulesRight.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/omen/masks/adventureTitleAndType.png": {
@@ -12572,111 +12572,111 @@
       ]
     },
     "source:packages/frame-borderless/src/omen/masks/pinlines.png": {
-      "fingerprint": "60672e3e87d4d4aec72fcb6e7d99451029c6fd362101bf3ae8c9abfda7a6c57e",
+      "fingerprint": "fa244c73679c6e82685e0b4c3321a1744173e68a57b730a48286d6f6da74bcd1",
       "snapshot": {
-        "packages/frame-borderless/src/omen/masks/pinlines.png": "93d3a850295f51b94642e675ebf0ab33cd27bcb12763fe50310c86fcd56b199b"
+        "packages/frame-borderless/src/omen/masks/pinlines.png": "7ac5e63a5030002d95306949ad663d1a69e630eee15f7afb3d06c1a1a9bdcc98"
       },
-      "head": "305fc82fd611dc1818c15a7a7d2019a198f85fdd",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/omen/masks/pinlines.png at 305fc82fd611dc1818c15a7a7d2019a198f85fdd"
+        "Changed: packages/frame-borderless/src/omen/masks/pinlines.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/omen/masks/rules.png": {
-      "fingerprint": "569ec2a38f272f9c688c7bfc973b67a2221b892a0c044d004c9cb01ca86e4d5e",
+      "fingerprint": "4512c14bb1b543bbf1f85b3fa9fcce5444ea52a8d43b074e76df44d558f1f4dc",
       "snapshot": {
-        "packages/frame-borderless/src/omen/masks/rules.png": "d6c1c13bb22a481e4dd1ea22a67904fe0d3a368cc582b120c13daadd2acb9beb"
+        "packages/frame-borderless/src/omen/masks/rules.png": "b58307418f10be443f5c2ab2939a393caef837e7e6e0d78e2508703003771a1b"
       },
-      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/omen/masks/rules.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+        "Changed: packages/frame-borderless/src/omen/masks/rules.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/omen/masks/rulesRight.png": {
-      "fingerprint": "6278f886106520ca4dd568eec7d9744f3afe76dab0d6762a571debf5c0460443",
+      "fingerprint": "0890abdcef088cb961a3d185738694e6f19584e35f54a099f34b5fd2e696254d",
       "snapshot": {
-        "packages/frame-borderless/src/omen/masks/rulesRight.png": "b2b86609051881496665dacfbe5795690e87efbaa78e869cb2f527dc4e10281e"
+        "packages/frame-borderless/src/omen/masks/rulesRight.png": "e7808f45be8a0dd29b07388efa871fc7c3cdb992fa223e7c74aa451f208747c1"
       },
-      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/omen/masks/rulesRight.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+        "Changed: packages/frame-borderless/src/omen/masks/rulesRight.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/omen/r.png": {
-      "fingerprint": "454782f19631d794b864268df29dc9ca5933d357da117fe06d6e31a1895f644f",
+      "fingerprint": "ddd4452e7d6bc5a98875af675bb3a123c574dd5e3f10a766969dc6e7e2143550",
       "snapshot": {
-        "packages/frame-borderless/src/omen/r.png": "f6967e1f7b970712865c8e31ffea38ce0ef367bff7046bef69f634caa003afde"
+        "packages/frame-borderless/src/omen/r.png": "abe5aaeb8d2e774f1c2f678f60218dbcc9351591babe16b0bb1526aec1b2e9c1"
       },
-      "head": "305fc82fd611dc1818c15a7a7d2019a198f85fdd",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/omen/r.png at 305fc82fd611dc1818c15a7a7d2019a198f85fdd"
+        "Changed: packages/frame-borderless/src/omen/r.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/omen/u.png": {
-      "fingerprint": "ad919e9a2a54e33e145107bf888b14639b4cdb6f0c9fd3aab9f153bba9fe21e5",
+      "fingerprint": "e1eed058ee110d94ef0abaece4d02b03165c2130e90e089ee0c36f0469386484",
       "snapshot": {
-        "packages/frame-borderless/src/omen/u.png": "4f4c835cdcea263db36dec02a158cc98e703c1f14cbde5a6031a37da260a0e83"
+        "packages/frame-borderless/src/omen/u.png": "d64772f9ad1fc325c177d718e84cabff79a1ed139222671df22a3f143ad7c0c4"
       },
-      "head": "305fc82fd611dc1818c15a7a7d2019a198f85fdd",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/omen/u.png at 305fc82fd611dc1818c15a7a7d2019a198f85fdd"
+        "Changed: packages/frame-borderless/src/omen/u.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/omen/w.png": {
-      "fingerprint": "eeb9812075846ace94b8aaef6e4f5f20f68e617ff6033ebe658f09c9dffd3b2e",
+      "fingerprint": "f76e6454e0906ffd1f62132ff96218c3027cebf5b10b8b56cc32f2bb340ca757",
       "snapshot": {
-        "packages/frame-borderless/src/omen/w.png": "80f7924ba7e12dcfa6d22c58266194ed06bd001b7865b84d6f96e08dbeeb1aec"
+        "packages/frame-borderless/src/omen/w.png": "125ec7c331798bce6e5d4eac27e2477729e8c025ac8a6cad1115bd54ebaf4104"
       },
-      "head": "305fc82fd611dc1818c15a7a7d2019a198f85fdd",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/omen/w.png at 305fc82fd611dc1818c15a7a7d2019a198f85fdd"
+        "Changed: packages/frame-borderless/src/omen/w.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/prepare/L.png": {
-      "fingerprint": "dd860368a5632ca6837c572c9b882714b9f279f9a3579c8d547a6f922890b490",
+      "fingerprint": "feaeb6563440cb58199c1f717d65c05627536f853f7b6e6e1eef10151d08d0fe",
       "snapshot": {
-        "packages/frame-borderless/src/prepare/L.png": "8ab46674eda4b5b673c041ef8b8da696cd498ce0e9e2c7c234884af086701731"
+        "packages/frame-borderless/src/prepare/L.png": "1f6954e1acdeacbbcf188ab8e7e578371940a06128fec8772cf448c958c09891"
       },
-      "head": "7dac92fa9eff294d3293c512a2291b2539a3fcda",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/prepare/L.png at 7dac92fa9eff294d3293c512a2291b2539a3fcda"
+        "Changed: packages/frame-borderless/src/prepare/L.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/prepare/a.png": {
-      "fingerprint": "02a2df2c4a12c935d39e0788b4ebff6616588abe010fe3ec08dc89329a908ad0",
+      "fingerprint": "5d0605fa73edd2401189524ac25bb482699c0ed1340fb1eac49be8bdd41c446b",
       "snapshot": {
-        "packages/frame-borderless/src/prepare/a.png": "043662923d801aff5301c4d1a901f21f3b90b5c44c7c131dcf6730ef6743eddb"
+        "packages/frame-borderless/src/prepare/a.png": "ecb514d99f6e75615c485e69fbf0b5c065ab3328fa165b618e519358f19d06b3"
       },
-      "head": "7dac92fa9eff294d3293c512a2291b2539a3fcda",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/prepare/a.png at 7dac92fa9eff294d3293c512a2291b2539a3fcda"
+        "Changed: packages/frame-borderless/src/prepare/a.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/prepare/b.png": {
-      "fingerprint": "56e7db7a10f13946e22edcce88a7586e9d8f1479e9849b743765e8e4930a15b5",
+      "fingerprint": "56958cb88304c94edd4718e955a0cf0df19118148dc691ac88bc272bf6cd9d0b",
       "snapshot": {
-        "packages/frame-borderless/src/prepare/b.png": "5ce2e97240dd33db3ba11e536fd385ca61b6fc8774f722e37e53dc3218626aaf"
+        "packages/frame-borderless/src/prepare/b.png": "6555770ded2b1e49913de89813567d2ef787437e52733b114dbcc1135ab48989"
       },
-      "head": "7dac92fa9eff294d3293c512a2291b2539a3fcda",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/prepare/b.png at 7dac92fa9eff294d3293c512a2291b2539a3fcda"
+        "Changed: packages/frame-borderless/src/prepare/b.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/prepare/base.ts": {
@@ -12692,75 +12692,75 @@
       ]
     },
     "source:packages/frame-borderless/src/prepare/c.png": {
-      "fingerprint": "92903d7cc5b8e56635d141760a39344649996325e201639a67f6ea9728bf9228",
+      "fingerprint": "f24bc1e1316b7c480a9f8402f30044e117c91cbe69148352b89c53bf0912a708",
       "snapshot": {
-        "packages/frame-borderless/src/prepare/c.png": "737ab42f4100f7ceba2e9b834a03d976616346dc659533787834229f21a944e4"
+        "packages/frame-borderless/src/prepare/c.png": "fbed8d3e431dd41aea243cb2f6141deb3046e7e23b74beb3fc24d49eaa391c67"
       },
-      "head": "7dac92fa9eff294d3293c512a2291b2539a3fcda",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/prepare/c.png at 7dac92fa9eff294d3293c512a2291b2539a3fcda"
+        "Changed: packages/frame-borderless/src/prepare/c.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/prepare/config.ts": {
-      "fingerprint": "666326ace0b326c43cf342e558542959f4ac91a37a5377420cb96707d85ee469",
+      "fingerprint": "df7fe7d180d5ce8006caa0b24453f2cd6ecff2fef60e1612c1e6533bece59b60",
       "snapshot": {
-        "packages/frame-borderless/src/prepare/config.ts": "4bf97c822999f88371948dcbc6802f4f2049d47cd40404841257c770182444a7"
+        "packages/frame-borderless/src/prepare/config.ts": "db99d531218401378cf54aa20f4649eef0c73121a0dac29246e7ec064cd81ce8"
       },
-      "head": "7dac92fa9eff294d3293c512a2291b2539a3fcda",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/prepare/config.ts at 7dac92fa9eff294d3293c512a2291b2539a3fcda"
+        "Changed: packages/frame-borderless/src/prepare/config.ts at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/prepare/g.png": {
-      "fingerprint": "a0851765a8d503113b591e723cb13607f709a163d75fd9842f1899a97463e47c",
+      "fingerprint": "aa68901d140b3fd4a1218520363e843007beb5054c1ebce47fe8034977a39b0c",
       "snapshot": {
-        "packages/frame-borderless/src/prepare/g.png": "1ca21b9678a3c0fafde142ba2adab7744b87b228a7b39567c912fd5d46a012dd"
+        "packages/frame-borderless/src/prepare/g.png": "7313f92538cd48354415dc09b808b9ab3e7d68cdfcb8b1a6771aff4b9016a00e"
       },
-      "head": "7dac92fa9eff294d3293c512a2291b2539a3fcda",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/prepare/g.png at 7dac92fa9eff294d3293c512a2291b2539a3fcda"
+        "Changed: packages/frame-borderless/src/prepare/g.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/prepare/m.png": {
-      "fingerprint": "12eb2465f2ba6a4a880d94b23d7f93d689c7ffd5610af80cc6fd4b43dc979dc5",
+      "fingerprint": "c3d278e887a879f4de22b88f0eb98cb31a6ef4c2ae1e956a338b532861de7cb1",
       "snapshot": {
-        "packages/frame-borderless/src/prepare/m.png": "3332be1ff66fa8bc9ee6c5451d21662244f7538059d9de0d97155dcc0da7fba4"
+        "packages/frame-borderless/src/prepare/m.png": "d0e3d3e84c2375db9134b677eb70f4fde053faeaf0dfc8021b23be77ac706eed"
       },
-      "head": "7dac92fa9eff294d3293c512a2291b2539a3fcda",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/prepare/m.png at 7dac92fa9eff294d3293c512a2291b2539a3fcda"
+        "Changed: packages/frame-borderless/src/prepare/m.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/prepare/masks/adventureRules.png": {
-      "fingerprint": "87cae09623391760dd97f7673eee509dbd9108bd6a671c63c2ba0cad11cd1d16",
+      "fingerprint": "6ab5ce12149230adf09b4be5e22a0de8f1dee464daaf953277651b2afab59ee6",
       "snapshot": {
-        "packages/frame-borderless/src/prepare/masks/adventureRules.png": "683d1016ce837189a690f55a292e72c5acc6a681433556e0d2637582edd47932"
+        "packages/frame-borderless/src/prepare/masks/adventureRules.png": "1a26cdefd226980a7de99c1cf791f3cbef4cb8356c46a36980b4a6cb57160b27"
       },
-      "head": "7dac92fa9eff294d3293c512a2291b2539a3fcda",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/prepare/masks/adventureRules.png at 7dac92fa9eff294d3293c512a2291b2539a3fcda"
+        "Changed: packages/frame-borderless/src/prepare/masks/adventureRules.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/prepare/masks/adventureRulesRight.png": {
-      "fingerprint": "a2e57644afa08b6e6ab21a416356f05f5a4acee1ed21be07f286ecb82aacd89b",
+      "fingerprint": "0fb4f7709eff412ae337a5e02b92b5ca7fad7b0c5122674a913759ed435b4f7a",
       "snapshot": {
-        "packages/frame-borderless/src/prepare/masks/adventureRulesRight.png": "dc64dd8b462f369d30a4c431198818dc97d8e9a83ceaedc5b23485dfb0f3c83f"
+        "packages/frame-borderless/src/prepare/masks/adventureRulesRight.png": "1a590d28567f41aba192a62b30fd90705c054ddbb9448560f7f92d6488d051ec"
       },
-      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/prepare/masks/adventureRulesRight.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+        "Changed: packages/frame-borderless/src/prepare/masks/adventureRulesRight.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/prepare/masks/adventureTitleAndType.png": {
@@ -12812,75 +12812,75 @@
       ]
     },
     "source:packages/frame-borderless/src/prepare/masks/pinlines.png": {
-      "fingerprint": "e32fa2ef4718b0e4300871efce9598c52fc7e408d389fecb9a81bf5afc609911",
+      "fingerprint": "69fb78b48a17c2e8f12b5cd7441d4b3d92db1166a75667dbff560b06ef6ba841",
       "snapshot": {
-        "packages/frame-borderless/src/prepare/masks/pinlines.png": "a295c13b7cb0cb2254755dbcdd14b90896f74189f90ca8ba31db28c0f21f9ac8"
+        "packages/frame-borderless/src/prepare/masks/pinlines.png": "8de9cdd7895b06d92ed4290ca5b8710d20532a71b343a2ba8c68578a77daa15e"
       },
-      "head": "7dac92fa9eff294d3293c512a2291b2539a3fcda",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/prepare/masks/pinlines.png at 7dac92fa9eff294d3293c512a2291b2539a3fcda"
+        "Changed: packages/frame-borderless/src/prepare/masks/pinlines.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/prepare/masks/rules.png": {
-      "fingerprint": "3d48ccd6a2db3f0b373e1433ea1ef8d9f0e073ed083c0fb330122e4c4e06744c",
+      "fingerprint": "2b5bdbfcefa4af20b7281c308c69b4f64d80568363b3093d2114c1022b92dfec",
       "snapshot": {
-        "packages/frame-borderless/src/prepare/masks/rules.png": "925eab025613919fc3a559a28ffc72642383647fb410ab8919c0a64e033a1d99"
+        "packages/frame-borderless/src/prepare/masks/rules.png": "63b44c89cd2ce00311cf17cb2d4e345e476455f340dfff1cbcc77513355f8b06"
       },
-      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/prepare/masks/rules.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+        "Changed: packages/frame-borderless/src/prepare/masks/rules.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/prepare/masks/rulesRight.png": {
-      "fingerprint": "43894ef3fa73215d1f0d36091f0660f401c5c77427d3553a1c803b40e86e67ff",
+      "fingerprint": "471425a160455c2588c84d0fb9bf37be2799cca0e72d86db3de7f83ab9c53fe7",
       "snapshot": {
-        "packages/frame-borderless/src/prepare/masks/rulesRight.png": "5a46641d86fd17fd4de8bfd14104b17be85c0a517d9ab4997b4a20ec3b46ad78"
+        "packages/frame-borderless/src/prepare/masks/rulesRight.png": "efc80f7a45448e715bb575edc0a37d5a11790da86cd9e54ab5b242cbfa78b7e5"
       },
-      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/prepare/masks/rulesRight.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+        "Changed: packages/frame-borderless/src/prepare/masks/rulesRight.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/prepare/r.png": {
-      "fingerprint": "f4e894d1a8a076de11fdea97bf544c59bd30fb0424fb505fd0f53b532e420701",
+      "fingerprint": "32e07467a79862b5b9f9cc6687314e9467679ce82c296c860f0007858c936081",
       "snapshot": {
-        "packages/frame-borderless/src/prepare/r.png": "d37a7e521d97ae7071670be014e56595cc09fc4e71586d15114c462a62592281"
+        "packages/frame-borderless/src/prepare/r.png": "b90dacdee89e9e61dd2509c5b4e259562a4e014fe29edf04e22dea332b8d9f14"
       },
-      "head": "7dac92fa9eff294d3293c512a2291b2539a3fcda",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/prepare/r.png at 7dac92fa9eff294d3293c512a2291b2539a3fcda"
+        "Changed: packages/frame-borderless/src/prepare/r.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/prepare/u.png": {
-      "fingerprint": "f3c2275bbe9cecebcd16f53f3d61f730099a03c541454b830a46617a48ad65f0",
+      "fingerprint": "ad5f31b2e71d0ac4864a4249fe8120d7b436c4c5b6200945edca606069540873",
       "snapshot": {
-        "packages/frame-borderless/src/prepare/u.png": "debfc08f9584df64319c8b0b7a11f40a4cd789ee697b3c4acb77e7705cfd62b0"
+        "packages/frame-borderless/src/prepare/u.png": "464af57bfaee0c9ddc21f18b21349fb9771b6896bd50265d4367340cfe44fe6b"
       },
-      "head": "7dac92fa9eff294d3293c512a2291b2539a3fcda",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/prepare/u.png at 7dac92fa9eff294d3293c512a2291b2539a3fcda"
+        "Changed: packages/frame-borderless/src/prepare/u.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-borderless/src/prepare/w.png": {
-      "fingerprint": "c525e383577e429eb331eb6fbaf008afaf0b516319f657377a2c8181569ac394",
+      "fingerprint": "3d8d8d3579f1d65da06f6fb8e9529f8bbf2f9b8f8fb16561c94d6cbeab6cbfdb",
       "snapshot": {
-        "packages/frame-borderless/src/prepare/w.png": "b1bd777cb7b73357255275aa7d050ec9928aaa9096f999871ef68601e9eb690a"
+        "packages/frame-borderless/src/prepare/w.png": "625cd4e78b14624b7fff6a6b22a335d4c7e9c63681b0481db4d815dac321b8aa"
       },
-      "head": "7dac92fa9eff294d3293c512a2291b2539a3fcda",
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
       "outcome": "no-change",
-      "reason": "Changes frame art and masks only; the PSD import steps and recipe format are unchanged.",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/prepare/w.png at 7dac92fa9eff294d3293c512a2291b2539a3fcda"
+        "Changed: packages/frame-borderless/src/prepare/w.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     },
     "source:packages/frame-m15/src/adventure/L.png": {
@@ -13685,6 +13685,246 @@
       "reason": "Adds layout settings that pick between layouts the frames already have; the PSD import steps and recipe format are unchanged.",
       "evidence": [
         "Changed: packages/frame-m15/src/spellStyles.ts at f5f373c0e4332434b7cd3bd11f4f32d7746368b3"
+      ]
+    },
+    "source:packages/frame-borderless/src/omen/translucent/L.png": {
+      "fingerprint": "4d6926132032fffcac9cb9ee18b664ff6e933a0f1c58dd8f8d520a1adb660bb8",
+      "snapshot": {
+        "packages/frame-borderless/src/omen/translucent/L.png": "26313d56297c35b0841fb07aa37875774587ffd6fceed041e43652838fd67821"
+      },
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
+      "outcome": "no-change",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/omen/translucent/L.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
+      ]
+    },
+    "source:packages/frame-borderless/src/omen/translucent/a.png": {
+      "fingerprint": "a0feb06b5f87769440b51d283101c2b23bb8ac9e6596e358a2c3c104ff9f68d6",
+      "snapshot": {
+        "packages/frame-borderless/src/omen/translucent/a.png": "9ed19d520f728aaf3f3ebe72788ef2a04847909d6dec7867da65f9746927cc91"
+      },
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
+      "outcome": "no-change",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/omen/translucent/a.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
+      ]
+    },
+    "source:packages/frame-borderless/src/omen/translucent/b.png": {
+      "fingerprint": "679e38040b2c4082cac4dc92d571aee24574e9c59bf7699ebc567e447d2c075b",
+      "snapshot": {
+        "packages/frame-borderless/src/omen/translucent/b.png": "cd5a6975abd22f373f689f28aa4ba6c0922fff8f92c7a63222adecfd67249a35"
+      },
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
+      "outcome": "no-change",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/omen/translucent/b.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
+      ]
+    },
+    "source:packages/frame-borderless/src/omen/translucent/base.ts": {
+      "fingerprint": "58379dcd1b39b7790ec63d1aff87c85f1c5428841749f74d92e1086238374511",
+      "snapshot": {
+        "packages/frame-borderless/src/omen/translucent/base.ts": "896caeedfc26124f102034fb3c8374d4a481d345aabda9803b7b307f7caf021c"
+      },
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
+      "outcome": "no-change",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/omen/translucent/base.ts at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
+      ]
+    },
+    "source:packages/frame-borderless/src/omen/translucent/c.png": {
+      "fingerprint": "03a5109216dd384b0dd8435fa9f6db06a568e70d4cf06a75235f8fb6826b8417",
+      "snapshot": {
+        "packages/frame-borderless/src/omen/translucent/c.png": "723a5cda49d799dff4e49e7977f424754754fbdbd8b3460ea22f57093a5a4bc5"
+      },
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
+      "outcome": "no-change",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/omen/translucent/c.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
+      ]
+    },
+    "source:packages/frame-borderless/src/omen/translucent/g.png": {
+      "fingerprint": "9c35ae5413e4081bfb44dc2fcc9323d7f707e4c5b85beecf59f1d0d660de2268",
+      "snapshot": {
+        "packages/frame-borderless/src/omen/translucent/g.png": "e39b40879fdf5a60d975e91d2a737c5f209c3a9bb70c415c7a23558cdcd119c8"
+      },
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
+      "outcome": "no-change",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/omen/translucent/g.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
+      ]
+    },
+    "source:packages/frame-borderless/src/omen/translucent/m.png": {
+      "fingerprint": "033b0c48bd4f548b2954560ab7a6b797f7a3f1ced029a0d861e3221d0a09fb29",
+      "snapshot": {
+        "packages/frame-borderless/src/omen/translucent/m.png": "daa19e56a1d92aee849fc4b24c3d19f2983cdac67657ddae638cb76780d4b6e1"
+      },
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
+      "outcome": "no-change",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/omen/translucent/m.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
+      ]
+    },
+    "source:packages/frame-borderless/src/omen/translucent/r.png": {
+      "fingerprint": "4343999784226e66fcd47437806808d4809480d7f67ed961db95152c46198780",
+      "snapshot": {
+        "packages/frame-borderless/src/omen/translucent/r.png": "00608fd9df35d7aad184befd96865475b79fc9dd3e49ba97cb112fa5904d95b8"
+      },
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
+      "outcome": "no-change",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/omen/translucent/r.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
+      ]
+    },
+    "source:packages/frame-borderless/src/omen/translucent/u.png": {
+      "fingerprint": "85f091a4c3d8685e8360afffaacc8ba82659d7773ab2de444976c87a7485d9b0",
+      "snapshot": {
+        "packages/frame-borderless/src/omen/translucent/u.png": "b515b44fdb15da3cc88d21061d4e744e618513b5f5e056e7f54dbad90b5c1bd9"
+      },
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
+      "outcome": "no-change",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/omen/translucent/u.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
+      ]
+    },
+    "source:packages/frame-borderless/src/omen/translucent/w.png": {
+      "fingerprint": "5d31b0a2619c9a77a8c37724a33e900919db78f087f699adc9264886d646ef05",
+      "snapshot": {
+        "packages/frame-borderless/src/omen/translucent/w.png": "00a5072b225f65f85582de119c0c7ade7711d2cf7460fbdd14b83a4c03121e9f"
+      },
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
+      "outcome": "no-change",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/omen/translucent/w.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
+      ]
+    },
+    "source:packages/frame-borderless/src/prepare/translucent/L.png": {
+      "fingerprint": "82d079dfb929dd4339dd45e5a22edacd4905b37a3eb855718245f2d7a7319cea",
+      "snapshot": {
+        "packages/frame-borderless/src/prepare/translucent/L.png": "971fd2c74633651fe191946f34a90a485d6725a896f5e3774f68a2d145776c28"
+      },
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
+      "outcome": "no-change",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/prepare/translucent/L.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
+      ]
+    },
+    "source:packages/frame-borderless/src/prepare/translucent/a.png": {
+      "fingerprint": "b11b689f20cce113612f73a5120b9794705360bab3062f346c6d7900dd1c2222",
+      "snapshot": {
+        "packages/frame-borderless/src/prepare/translucent/a.png": "8987a814bb099311abc062615511ec743731ee4145931bc6881d2048546cf430"
+      },
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
+      "outcome": "no-change",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/prepare/translucent/a.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
+      ]
+    },
+    "source:packages/frame-borderless/src/prepare/translucent/b.png": {
+      "fingerprint": "9dce4bdd0796bc67568b8104f4e5c5c0f51f28647a9d1e7ffc9546147928b8ef",
+      "snapshot": {
+        "packages/frame-borderless/src/prepare/translucent/b.png": "1fe211731eb9e34c6ae08d689a777168b610c586cecb8f4dd415b1936bb29968"
+      },
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
+      "outcome": "no-change",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/prepare/translucent/b.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
+      ]
+    },
+    "source:packages/frame-borderless/src/prepare/translucent/base.ts": {
+      "fingerprint": "c9eb797f05d8f3575ac1089aacabed3117207b14275810fe817a959e8f23a70b",
+      "snapshot": {
+        "packages/frame-borderless/src/prepare/translucent/base.ts": "896caeedfc26124f102034fb3c8374d4a481d345aabda9803b7b307f7caf021c"
+      },
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
+      "outcome": "no-change",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/prepare/translucent/base.ts at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
+      ]
+    },
+    "source:packages/frame-borderless/src/prepare/translucent/c.png": {
+      "fingerprint": "b8345786299f24e90dfecffb1b28bc7d5d8096e35e5e84b258947f8c02126f20",
+      "snapshot": {
+        "packages/frame-borderless/src/prepare/translucent/c.png": "2ccf385afd5e9f3e8d2bbe92fbc77b5db54df72fd39ac02508462769b11c2f90"
+      },
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
+      "outcome": "no-change",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/prepare/translucent/c.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
+      ]
+    },
+    "source:packages/frame-borderless/src/prepare/translucent/g.png": {
+      "fingerprint": "a5f33dac4b59bc49427cd069331ec204dcb9e6c7678bd0461082031bac519da8",
+      "snapshot": {
+        "packages/frame-borderless/src/prepare/translucent/g.png": "207d06eb971a46453753de2b03b023fc56c117063a6b3ce7f0b4e7f059b82462"
+      },
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
+      "outcome": "no-change",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/prepare/translucent/g.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
+      ]
+    },
+    "source:packages/frame-borderless/src/prepare/translucent/m.png": {
+      "fingerprint": "4a4d3cb9e8e6b05e802d80caa65facc694eeaf52349e4e35242a55214ea38cd9",
+      "snapshot": {
+        "packages/frame-borderless/src/prepare/translucent/m.png": "270afb4bad520869d27098c35f9460c727563f80fc9410251586090290da628f"
+      },
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
+      "outcome": "no-change",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/prepare/translucent/m.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
+      ]
+    },
+    "source:packages/frame-borderless/src/prepare/translucent/r.png": {
+      "fingerprint": "c3e4c6976db621363f9bb220e4e3e1ce7d639a52705d410240f671baf0559272",
+      "snapshot": {
+        "packages/frame-borderless/src/prepare/translucent/r.png": "af77c7406fbd0872c28fd49d7b5de4cc0757ce672ea883b0b8859d34f42098d3"
+      },
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
+      "outcome": "no-change",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/prepare/translucent/r.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
+      ]
+    },
+    "source:packages/frame-borderless/src/prepare/translucent/u.png": {
+      "fingerprint": "5bcf734c03b0337f008108b31f5aae73a91937f0c873564fec9d73e869667d6c",
+      "snapshot": {
+        "packages/frame-borderless/src/prepare/translucent/u.png": "eda19a6669493a5fe30b23177fc7609b57edcc3dc635286781517e6ccfa548b5"
+      },
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
+      "outcome": "no-change",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/prepare/translucent/u.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
+      ]
+    },
+    "source:packages/frame-borderless/src/prepare/translucent/w.png": {
+      "fingerprint": "80e464a1360e031852d511de9083cdfd4164d84fcf7bd618f76e51e7bbd29342",
+      "snapshot": {
+        "packages/frame-borderless/src/prepare/translucent/w.png": "4ad8723ea7dcaabbd47b0ace7e37191a6305bb4a9fd4cd74a05c8a23115d940e"
+      },
+      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
+      "outcome": "no-change",
+      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/prepare/translucent/w.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
       ]
     }
   }
