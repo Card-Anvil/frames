@@ -93,6 +93,13 @@ A full-canvas copy. **Fails** if any pixel inside `artWindow` has alpha > 0.
 - **crops** take the bounds of each render's pixels with alpha > 0.
 - **crowns** keep only the pixels where `with` differs from `without` by more
   than 2 in any RGBA channel, and take their bounds.
+  - A pixel that differs for any crown in the `group` is kept in all of them, so
+    a white crown over a white frame has no holes. Card Anvil draws the first
+    colour's crown whole under the second's, and it would show through one.
+    Put only the colours of one decoration in a group.
+  - A hole every colour shares, or one in a crown with no other colour in its
+    group, stays. Cut those against a marker: a `without` render that shows the
+    crown layer with a `fill` colour the art doesn't use, such as `#ff00ff`.
   - Use a crown for decoration under other layers, such as a legendary crown
     beneath the title bar. A crop would carry along whatever covers it.
 - Every member of a `group`, crops and crowns together, is cut to the union of

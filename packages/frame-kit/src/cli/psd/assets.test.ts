@@ -172,6 +172,73 @@ describe("crops and crowns", () => {
     expect([...crown.data.subarray(0, 4)]).toEqual(BLUE);
   });
 
+  it("keeps a crown whole where it matches its own sheet", async () => {
+    const colors: [string, Rgba][] = [
+      ["w", RED],
+      ["u", BLUE],
+    ];
+    for (const [c, color] of colors) {
+      const base: Fill = { x: 0, y: 4, width: 16, height: 12, color: RED };
+      await render(`base/${c}`, 16, 16, [base]);
+      // Rows 1 to 6: the lower three cover the sheet, which w's crown matches.
+      await render(`crown/${c}`, 16, 16, [
+        base,
+        { x: 3, y: 1, width: 10, height: 6, color },
+      ]);
+    }
+    const report = await build(
+      {
+        canvas: [16, 16],
+        crowns: [
+          {
+            with: "crown/{c}",
+            without: "base/{c}",
+            to: "crowns/{c}.png",
+            each: "colors",
+            group: "crown",
+          },
+        ],
+      },
+      { colors: [{ c: "w" }, { c: "u" }] },
+    );
+    expect(report.failures).toEqual([]);
+    expect(report.placements.crown).toEqual({
+      x: 3,
+      y: 1,
+      width: 10,
+      height: 6,
+    });
+    for (const [c, color] of colors) {
+      const crown = await asset(`crowns/${c}.png`);
+      expect([crown.width, crown.height]).toEqual([10, 6]);
+      expect([...crown.data]).toEqual(Array(60).fill(color).flat());
+    }
+  });
+
+  it("keeps the shapes of different groups apart", async () => {
+    const base: Fill = { x: 0, y: 8, width: 16, height: 8, color: RED };
+    await render("base", 16, 16, [base]);
+    await render("crown", 16, 16, [
+      base,
+      { x: 2, y: 0, width: 4, height: 2, color: BLUE },
+    ]);
+    await render("nyx", 16, 16, [
+      base,
+      { x: 10, y: 8, width: 3, height: 3, color: BLUE },
+    ]);
+    const report = await build({
+      canvas: [16, 16],
+      crowns: [
+        { with: "crown", without: "base", to: "crown.png", group: "crown" },
+        { with: "nyx", without: "base", to: "nyx.png", group: "nyx" },
+      ],
+    });
+    expect(report.placements).toEqual({
+      crown: { x: 2, y: 0, width: 4, height: 2 },
+      nyx: { x: 10, y: 8, width: 3, height: 3 },
+    });
+  });
+
   it("fails a crown that adds nothing", async () => {
     await render("base/w", 16, 16, [
       { x: 0, y: 0, width: 16, height: 16, color: RED },
