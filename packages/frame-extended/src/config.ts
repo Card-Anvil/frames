@@ -1,35 +1,115 @@
-import { borderlessNormalLayoutConfig } from "@cardanvil/frame-borderless/extend";
-import { LayoutConfig } from "@cardanvil/frame-kit";
-import { regularLayoutConfig } from "@cardanvil/frame-m15/extend";
+import {
+  borderlessNormalLayoutConfig,
+  borderlessTransformLayoutConfig,
+} from "@cardanvil/frame-borderless/extend";
+import { CardBoxes, LayoutConfig } from "@cardanvil/frame-kit";
+import {
+  mdfcLayoutConfig,
+  normalLayoutConfig,
+  transformLayoutConfig,
+} from "@cardanvil/frame-m15/extend";
 
+import modalMask from "./doubleFaced/modal.png";
+import modalOverlay from "./doubleFaced/modalOverlay.png";
+import transformBackMask from "./doubleFaced/transformBack.png";
+import transformBackOverlay from "./doubleFaced/transformBackOverlay.png";
+import transformFrontMask from "./doubleFaced/transformFront.png";
+import transformFrontOverlay from "./doubleFaced/transformFrontOverlay.png";
 import extendedMask from "./extended.png";
 import extendedOverlay from "./extendedOverlay.png";
 
+type Crown = LayoutConfig["frameAssets"]["crown"];
+
+/** M15's boxes, with the art out to the sides and the type on a dark bar. */
+const extendedBoxes = (boxes: CardBoxes): CardBoxes => ({
+  ...boxes,
+  art: { x: 0, y: 412, width: 3264, height: 2344 },
+  type: { ...boxes.type, color: "white" },
+});
+
+/**
+ * M15's art under `overlay`: the see-through type bar, and the shadow the name
+ * bar casts on the art, which follows the bar's own outline.
+ */
+const extendedAssets = (
+  frameAssets: LayoutConfig["frameAssets"],
+  crown: Crown,
+  overlay: string,
+): LayoutConfig["frameAssets"] => ({
+  ...frameAssets,
+  crown,
+  extendedOverlay: overlay,
+});
+
+// The colorless and devoid frames are see-through, and the art runs behind all
+// of them.
+const seeThroughArt = { x: 0, y: 240, width: 3264, height: 3800 };
+
+// The M15 frame is cut away beside the art, down to its name bar. Its crown is
+// Borderless's, which has no side pieces to hang over the cut.
+const shared = {
+  colorArtOverrides: { c: seeThroughArt },
+  crownConfig: { x: 226, y: 217 },
+} satisfies Partial<LayoutConfig>;
+
 export const extendedLayoutConfig: LayoutConfig = {
-  ...regularLayoutConfig,
-  boxes: {
-    ...regularLayoutConfig.boxes,
-    art: {
-      x: 0,
-      y: 412,
-      width: 3264,
-      height: 2344,
-    },
-    type: {
-      ...regularLayoutConfig.boxes.type,
-      color: "white",
-    },
-  },
-  frameAssets: {
-    ...regularLayoutConfig.frameAssets,
-    crown: borderlessNormalLayoutConfig.frameAssets.crown,
+  ...normalLayoutConfig,
+  ...shared,
+  devoidArt: seeThroughArt,
+  boxes: extendedBoxes(normalLayoutConfig.boxes),
+  frameAssets: extendedAssets(
+    normalLayoutConfig.frameAssets,
+    borderlessNormalLayoutConfig.frameAssets.crown,
     extendedOverlay,
-  },
-  masks: { ...regularLayoutConfig.masks, extended: extendedMask },
-  // The colorless frame is see-through, and the art runs behind all of it.
-  colorArtOverrides: { c: { x: 0, y: 240, width: 3264, height: 3800 } },
-  crownConfig: {
-    x: 226,
-    y: 217,
-  },
+  ),
+  masks: { ...normalLayoutConfig.masks, extended: extendedMask },
+};
+
+const transform = transformLayoutConfig;
+const transformCrown = borderlessTransformLayoutConfig.frameAssets.crown;
+
+export const extendedTransformLayoutConfig: LayoutConfig = {
+  ...transform,
+  ...shared,
+  boxes: extendedBoxes(transform.boxes),
+  frameAssets: extendedAssets(
+    transform.frameAssets,
+    transformCrown,
+    transformFrontOverlay,
+  ),
+  // Cut round the circle at the left end of the name bar, and on the back at
+  // the right.
+  masks: { ...transform.masks, extended: transformFrontMask },
+  ...(transform.backBoxes && { backBoxes: extendedBoxes(transform.backBoxes) }),
+  ...(transform.backFrameAssets && {
+    backFrameAssets: extendedAssets(
+      transform.backFrameAssets,
+      borderlessTransformLayoutConfig.backFrameAssets?.crown,
+      transformBackOverlay,
+    ),
+  }),
+  backMasks: { ...transform.backMasks, extended: transformBackMask },
+  compositeMasks: { ...transform.compositeMasks, extended: extendedMask },
+};
+
+const modal = mdfcLayoutConfig;
+
+export const extendedMdfcLayoutConfig: LayoutConfig = {
+  ...modal,
+  ...shared,
+  devoidArt: seeThroughArt,
+  boxes: extendedBoxes(modal.boxes),
+  frameAssets: extendedAssets(modal.frameAssets, transformCrown, modalOverlay),
+  // Cut round the pointed circle, which both faces have at the left.
+  masks: { ...modal.masks, extended: modalMask },
+  ...(modal.backBoxes && { backBoxes: extendedBoxes(modal.backBoxes) }),
+  ...(modal.backFrameAssets && {
+    backFrameAssets: extendedAssets(
+      modal.backFrameAssets,
+      transformCrown,
+      modalOverlay,
+    ),
+  }),
+  backMasks: { ...modal.backMasks, extended: modalMask },
+  compositeMasks: { ...modal.compositeMasks, extended: extendedMask },
 };

@@ -2,4 +2,8 @@
  * Public API for frames that derive from Extended Art. See the note in
  * `@cardanvil/frame-m15/extend`.
  */
-export { extendedLayoutConfig } from "./config";
+export {
+  extendedLayoutConfig,
+  extendedMdfcLayoutConfig,
+  extendedTransformLayoutConfig,
+} from "./config";
