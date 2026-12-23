@@ -10,6 +10,12 @@ import * as masks from "./regular/masks";
 import * as tall from "./tall";
 import * as tallMasks from "./tall/masks";
 
+// Black's bars are dark and see-through, so what is on them is set in white.
+// Every other color's are light.
+const barText = {
+  overrides: [{ when: { frameColor: "b" }, style: { color: "white" } }],
+} satisfies Partial<CardBoxes["title"]>;
+
 // Shared non-ability box definitions (3264x4440 canvas). The title, type and
 // ability boxes sit where M15's do, so their text boxes carry over; collector
 // info comes from the frame's defaults like every other Borderless layout.
@@ -34,6 +40,7 @@ const sharedBoxes = {
     width: 2540,
     height: 172,
     fontSize: 120,
+    ...barText,
   },
   nicknameTitle: {
     x: 580,
@@ -54,6 +61,7 @@ const regularBoxes = {
     width: 2500,
     height: 144,
     fontSize: 110,
+    ...barText,
   },
   setSymbol: {
     x: 2506,
@@ -99,6 +107,7 @@ const boxes4: CardBoxes = {
     width: 2500,
     height: 144,
     fontSize: 110,
+    ...barText,
   },
   setSymbol: {
     x: 2506,
