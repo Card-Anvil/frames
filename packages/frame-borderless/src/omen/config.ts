@@ -10,7 +10,7 @@ import * as translucentBase from "./translucent/base";
 
 // Omen cards print the Omen on the left, in a small frame of its own colors:
 // a name bar (y 2768-2945), a type bar (y 2966-3144) and a text box
-// (y 3163-3946), between x 366 and 1604. The card's own text box is the right
+// (y 3163-3954), between x 366 and 1604. The card's own text box is the right
 // half (x 1632-2897). Everything above them is the regular layout's.
 const boxes = {
   ...borderlessNormalBoxes,
@@ -50,7 +50,7 @@ const boxes = {
     x: 400,
     y: 3180,
     width: 1190,
-    height: 750,
+    height: 758,
     fontSize: 98,
     color: "black",
   },
