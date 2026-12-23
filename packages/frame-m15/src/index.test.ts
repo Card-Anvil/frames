@@ -85,6 +85,35 @@ describe("M15 frame", () => {
     },
   );
 
+  // A back's bars and P/T plate are dark, and what is printed on them is white;
+  // the text box under them takes black text on either face.
+  it.each(["transform", "modal_dfc"] as const)(
+    "sets %s's back in white on its dark bars and P/T plate",
+    (layout) => {
+      const config = m15Frame.config.layouts[layout];
+      const { boxes, backBoxes, frameAssets, backFrameAssets } = config;
+      expect(boxes.title.color).toBeUndefined();
+      expect(backBoxes?.title.color).toBe("white");
+      expect(backBoxes?.type.color).toBe("white");
+      expect(backBoxes?.pt?.color).toBe("white");
+      expect(backBoxes?.rules?.color).toBeUndefined();
+      expect(backFrameAssets?.pt?.w).not.toBe(frameAssets.pt?.w);
+    },
+  );
+
+  // Lessons are drawn with the transform layout, and transforming modal cards
+  // with the modal one: each is two frames, cut by these masks.
+  it.each(["transform", "modal_dfc"] as const)(
+    "gives %s the two halves of a composited front",
+    (layout) => {
+      const { masks, compositeMasks, compositeFrameAssets } =
+        m15Frame.config.layouts[layout];
+      expect(masks?.topHalf).toBeDefined();
+      expect(compositeMasks?.bottomHalf).toBeDefined();
+      expect(compositeFrameAssets?.base.w).toBeDefined();
+    },
+  );
+
   // Planeswalkers ship no border mask, so no border color ever reaches them.
   it("never restyles the planeswalker's collector text", () => {
     const { boxes } = m15Frame.config.layouts.normal_planeswalker;

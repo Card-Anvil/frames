@@ -5,10 +5,12 @@ import {
   withSettingsDefaults,
 } from "@cardanvil/frame-kit";
 
+import { mdfcLayoutConfig } from "./mdfc/config";
 import { planeswalkerLayoutConfig } from "./planewalker/config";
 import normalPreview from "./preview.jpg";
 import { regularLayoutConfig } from "./regular/config";
 import { sagaLayoutConfig } from "./saga/config";
+import { transformLayoutConfig } from "./transform/config";
 
 export const defaultCollectorInfoBounds = {
   x: 333,
@@ -81,6 +83,14 @@ export const m15Frame = {
           omit(defaultCollectorInfoBounds, ["overrides"]),
         ),
         sagaSettings,
+      ),
+      transform: withCollectorInfoDefaults(
+        transformLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      modal_dfc: withCollectorInfoDefaults(
+        mdfcLayoutConfig,
+        defaultCollectorInfoBounds,
       ),
       // adventure: withCollectorInfoDefaults(
       //   regularLayoutConfig,
