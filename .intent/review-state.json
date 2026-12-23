@@ -806,14 +806,16 @@
       "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
     },
     "source:packages/frame-borderless/src/mdfc/config.ts": {
-      "fingerprint": "de1fe2733e6373ff87b0ab74483cb66370c583b23737a0ab0044e4e8a03f7892",
+      "fingerprint": "92b8b4ce18074a226fe62379edf8df5d15f17ee5c8218319081f92b6ff4a5267",
       "snapshot": {
-        "packages/frame-borderless/src/mdfc/config.ts": "841b1e2fb5e7ab35206a82cd53ae30bef00b56dec89ebcfc36c783cc45f13f7e"
+        "packages/frame-borderless/src/mdfc/config.ts": "471e0d1860572ce5e11e430b164ed8079f47d9d6f315cc09fcfa575d3a534093"
       },
-      "head": "c91570ef4c647276e89adf5a060213e42ea389e1",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "The color indicator is a layout render option the app draws. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no layout render options, so its guidance does not change.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/mdfc/config.ts at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
     },
     "source:packages/frame-borderless/src/planewalker/config.ts": {
       "fingerprint": "7a350110e0ab1aca9661d3ae3019d7e309aae2e5e3c6281b0a09eee52de6bc60",
@@ -828,36 +830,40 @@
       ]
     },
     "source:packages/frame-borderless/src/regular/config.ts": {
-      "fingerprint": "0211e7ad272ba26c639f4368fd121765983efe713b16b046be86045d71a9edc1",
+      "fingerprint": "4fc26a607531038debd75f67ed67aae6fbdc978b696f1f3ae6a549e7c743b9f7",
       "snapshot": {
-        "packages/frame-borderless/src/regular/config.ts": "b1e254fdeba12488d777364ce744e5746e194028e6b491fd4a2af0dacc51be34"
+        "packages/frame-borderless/src/regular/config.ts": "3d85924c6d8961fd733f6c5fcb365baa41cc629666124ce861a7dbd4216767aa"
       },
-      "head": "bff1884f2580d6f746af3a3805115ef1e4ec9d16",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "Borderless token title box (size, height, black on the white banner) and its test are frame data; the only shipped skill, psd-import, builds frames from PSD layers and names neither tokens nor title styling, so its guidance does not change.",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/regular/config.ts at bff1884f2580d6f746af3a3805115ef1e4ec9d16"
+        "Changed: packages/frame-borderless/src/regular/config.ts at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
       ]
     },
     "source:packages/frame-borderless/src/saga/config.ts": {
-      "fingerprint": "b95e0d81e3906d38210768be1266a68763000cc317fc22ab5509e1de004a892a",
+      "fingerprint": "4548a84824d7d15c07ed00bec64f6f5d0233ca5fcacd5ac78225f2d988825195",
       "snapshot": {
-        "packages/frame-borderless/src/saga/config.ts": "93ba68c0831f7914f368849fb873c6065aadc07b2616450e37cddf4217b99b51"
+        "packages/frame-borderless/src/saga/config.ts": "6702d261cbc6bd32c38a0e3943e5252b664d6370b9e2bd7689098f1da47c51f1"
       },
-      "head": "c91570ef4c647276e89adf5a060213e42ea389e1",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "The color indicator is a layout render option the app draws. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no layout render options, so its guidance does not change.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/saga/config.ts at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
     },
     "source:packages/frame-borderless/src/transform/config.ts": {
-      "fingerprint": "a780784f119df5ba0361d42b8afac891daeb2520a53d44a2cd852e5c86cd6158",
+      "fingerprint": "fd36c09d841a98907fecb0de381c241e64e89f28b3915844f1ad7c5edb7c5fe4",
       "snapshot": {
-        "packages/frame-borderless/src/transform/config.ts": "f9c1f9a43e5507c74295314c96739b53c37c2900786798f23957f066cbbdb9d9"
+        "packages/frame-borderless/src/transform/config.ts": "2e3b968c710852f57cf4a4f4583c76c0810ad9d19e587d03b149f724125cd975"
       },
-      "head": "c91570ef4c647276e89adf5a060213e42ea389e1",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "The color indicator is a layout render option the app draws. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no layout render options, so its guidance does not change.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/config.ts at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
     },
     "source:packages/frame-kit/src/layout/colorIndicator.test.ts": {
       "fingerprint": "27188728fc7ae76f92accc3fd7f9e0289fad962fa3346881ab7f485eb60a831d",
@@ -7376,63 +7382,63 @@
       ]
     },
     "source:packages/frame-m15/src/mdfc/regular/crowns/L.png": {
-      "fingerprint": "4eb3c56f40efed7d571f857e3f27d47da0d58fadfc3fabdaa6fc7e6ec9521549",
+      "fingerprint": "6e2ab0cf5c2f797e6d8fc533808169abf4d244a178db30baba777fe419c2188e",
       "snapshot": {
-        "packages/frame-m15/src/mdfc/regular/crowns/L.png": "caa26788fde7ef4ca2d92e72a9fa053cdcf67a1ac04eb0fbafe5825152c124c0"
+        "packages/frame-m15/src/mdfc/regular/crowns/L.png": "19feb1c98027acee4004ff1edad89c7af9712d441e7ba353ac5afc2860fa8386"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/mdfc/regular/crowns/L.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/mdfc/regular/crowns/L.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
       ]
     },
     "source:packages/frame-m15/src/mdfc/regular/crowns/a.png": {
-      "fingerprint": "e46277b851ee1cf620ab12471b11d576c445ab0267126b5d16a4ccf00faad779",
+      "fingerprint": "ddc1090dfb8befb8650a396eff49b108090f169e85f690ff391726ddb274fe2a",
       "snapshot": {
-        "packages/frame-m15/src/mdfc/regular/crowns/a.png": "030b034f8ead95adb0a736cee111c262bf644b5a64a9764ecee97b29c3a9b69a"
+        "packages/frame-m15/src/mdfc/regular/crowns/a.png": "dae67c7285d06b7690d6747a73531100dac14f0db199181cc2b3825c9493dc5f"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/mdfc/regular/crowns/a.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/mdfc/regular/crowns/a.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
       ]
     },
     "source:packages/frame-m15/src/mdfc/regular/crowns/b.png": {
-      "fingerprint": "a5cef6a966c8027c2560f28412c2884060ad0a630bae78fd1123c2ed5db26b05",
+      "fingerprint": "86ce1f376c4a5a8bb8c2570a15c28b42933b84463a2fcae2359430d9b2913801",
       "snapshot": {
-        "packages/frame-m15/src/mdfc/regular/crowns/b.png": "ad1dcb701b98b0590e84ee4182a124f6af7954f5a912cc1a31dc143b9eaa3bb7"
+        "packages/frame-m15/src/mdfc/regular/crowns/b.png": "d82d5c01c1686255774c47e7ebdf7a38347496907a0ed9bb9a13af5b855d8ef0"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/mdfc/regular/crowns/b.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/mdfc/regular/crowns/b.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
       ]
     },
     "source:packages/frame-m15/src/mdfc/regular/crowns/c.png": {
-      "fingerprint": "45ef3591abf264a9fe5d7dad35e856ee3e55ae3122470713d25d9dee827f2166",
+      "fingerprint": "b847127b73ff583eaa50161421abcc66f730b84f95fc193441f51fa98943fa82",
       "snapshot": {
-        "packages/frame-m15/src/mdfc/regular/crowns/c.png": "030b034f8ead95adb0a736cee111c262bf644b5a64a9764ecee97b29c3a9b69a"
+        "packages/frame-m15/src/mdfc/regular/crowns/c.png": "2a565a7278f6fcb58945d7e7a8ffb903344c59014282248bc179ff569fce3d5e"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/mdfc/regular/crowns/c.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/mdfc/regular/crowns/c.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
       ]
     },
     "source:packages/frame-m15/src/mdfc/regular/crowns/g.png": {
-      "fingerprint": "9cdca6445eaf7c64c38fa2ec6e29d6bae606e62a7d80a7f8797334e9a78a8c86",
+      "fingerprint": "fa03bde55865688247c4cc95cc5c3fa1f8aaa5b79746a2ac80b2b4f8e6bb7e92",
       "snapshot": {
-        "packages/frame-m15/src/mdfc/regular/crowns/g.png": "dbe60ebf2cd69c89464fee5e409c1eb1e331abd5e6fb740767551ca0c7ab9bec"
+        "packages/frame-m15/src/mdfc/regular/crowns/g.png": "c9d29204aaa05a3185fafc50dd82ca6f1469282501ad8ebb6292f576790d9c2e"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/mdfc/regular/crowns/g.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/mdfc/regular/crowns/g.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
       ]
     },
     "source:packages/frame-m15/src/mdfc/regular/crowns/index.ts": {
@@ -7448,51 +7454,51 @@
       ]
     },
     "source:packages/frame-m15/src/mdfc/regular/crowns/m.png": {
-      "fingerprint": "ea425eec3a0875045eedb7f9236da90e5d867dd3edb61ee05749c290668d2a77",
+      "fingerprint": "3ce1d6199c689d6e818756319f143fa0db45de4cbf35ac6adc79a8b2216a8de5",
       "snapshot": {
-        "packages/frame-m15/src/mdfc/regular/crowns/m.png": "4c8c76b540e1e9324fd61aa33761806e7abf2c2828d6bdc5f349821e5ffcec52"
+        "packages/frame-m15/src/mdfc/regular/crowns/m.png": "263f9a06cee9ed22ca815699b0a6b6d4e0fc0bc2c78fa70e892343bca6bf1919"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/mdfc/regular/crowns/m.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/mdfc/regular/crowns/m.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
       ]
     },
     "source:packages/frame-m15/src/mdfc/regular/crowns/r.png": {
-      "fingerprint": "5c99cfbf92cebc4387edceffc3e460a03b6a45f4b8005812414ae81b083a80f8",
+      "fingerprint": "5286c4fd7d2ef029c845099f2f58d3a5108cd6ab21f8367fe507cedce812fb23",
       "snapshot": {
-        "packages/frame-m15/src/mdfc/regular/crowns/r.png": "a9942c7559d141d37d4f395725db904f4e970c697f9e30d40d2dc69da0979342"
+        "packages/frame-m15/src/mdfc/regular/crowns/r.png": "d6f0091d3ce803cf4d0dd422abffa37590b4986ddfe76ea03938f1d670692752"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/mdfc/regular/crowns/r.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/mdfc/regular/crowns/r.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
       ]
     },
     "source:packages/frame-m15/src/mdfc/regular/crowns/u.png": {
-      "fingerprint": "cf092bbeb7468680af95b35fbf1734a55f6ba1430779d2f58d012d3aa9d0899a",
+      "fingerprint": "408ff665dca9a04253e39573b6cc40c521261f75a221dbdb03c74a6d2dffeab5",
       "snapshot": {
-        "packages/frame-m15/src/mdfc/regular/crowns/u.png": "030a8bdbc0cc8c8b3db46cdd16e353362abb2214ec2e507d5a015fa5ba3225fd"
+        "packages/frame-m15/src/mdfc/regular/crowns/u.png": "794b2f91fb14702343a24a9fd01c80f708725bb0dbc66d10fca983e6b5737e07"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/mdfc/regular/crowns/u.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/mdfc/regular/crowns/u.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
       ]
     },
     "source:packages/frame-m15/src/mdfc/regular/crowns/w.png": {
-      "fingerprint": "fa41a7787e250588b179bda3830a665124a42ebed270d4e256717933db14604b",
+      "fingerprint": "98f2f01993e7bb6e139b5296513c7b26e6db31bb29de9bbc23249ff2c00f2f2f",
       "snapshot": {
-        "packages/frame-m15/src/mdfc/regular/crowns/w.png": "7232d2a7d77d90376d5ad305a66fd21c05907c3c693112963ce6da1926dc3b4c"
+        "packages/frame-m15/src/mdfc/regular/crowns/w.png": "0b1152afb3bd10bef0cff2e93ecf1b056f7794eec9488f1922c7d54a9228cdf8"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/mdfc/regular/crowns/w.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/mdfc/regular/crowns/w.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
       ]
     },
     "source:packages/frame-m15/src/mdfc/regular/front/L.png": {
@@ -8084,63 +8090,63 @@
       ]
     },
     "source:packages/frame-m15/src/transform/regular/back/crowns/L.png": {
-      "fingerprint": "dca506a945e643bb228b16cf52ded5a8a4c42bde52d7634a0d838391019a576e",
+      "fingerprint": "59cd6350c41e47366a34bc398c713ce3b0487f38088a950db8f491465acd4fa1",
       "snapshot": {
-        "packages/frame-m15/src/transform/regular/back/crowns/L.png": "ace548aab499ead080df3d5b836a73802ad3cd3438356dcc47b0d6882e75c59c"
+        "packages/frame-m15/src/transform/regular/back/crowns/L.png": "b210a0bb30d8752f496f058ca0a3f6345283f149c3a758948cb84b407be2cdda"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/transform/regular/back/crowns/L.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/transform/regular/back/crowns/L.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
       ]
     },
     "source:packages/frame-m15/src/transform/regular/back/crowns/a.png": {
-      "fingerprint": "4119231da6619c9351cee410286b0102ba5c46b479da76b25c99488a6466b3ae",
+      "fingerprint": "71672ad8c7bcccf571104e3be446292b7dd967b21043847a55e3f8d95167729d",
       "snapshot": {
-        "packages/frame-m15/src/transform/regular/back/crowns/a.png": "1b71c9684084638616eccf4a6fcf105b3d73ad5d7aae8333c54b3892ffb9f8e0"
+        "packages/frame-m15/src/transform/regular/back/crowns/a.png": "d66248886f40f6a7824fba7232802754454131ffb62bbd0d10d5a14ff3e8fa54"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/transform/regular/back/crowns/a.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/transform/regular/back/crowns/a.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
       ]
     },
     "source:packages/frame-m15/src/transform/regular/back/crowns/b.png": {
-      "fingerprint": "aff7c45c3697745c5c22db5a852a2a80ad6375a451c9c2ac04b820dd2c942a01",
+      "fingerprint": "825cb347c6ca61e73a05c6efa9a9cc6cc496cf50587b97d8549446ee6bac7654",
       "snapshot": {
-        "packages/frame-m15/src/transform/regular/back/crowns/b.png": "81b571fec139f849f4eb34a4f0275071d743fbfe9330fb27c5877bc293761591"
+        "packages/frame-m15/src/transform/regular/back/crowns/b.png": "9b9278aba1722a4e96a889a58af7d6a7b3de1a1b61c0814c9ce7ec6b5649c6c6"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/transform/regular/back/crowns/b.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/transform/regular/back/crowns/b.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
       ]
     },
     "source:packages/frame-m15/src/transform/regular/back/crowns/c.png": {
-      "fingerprint": "e977b47825ec269a61f56513ec709997001d8242e9e5c8a58c1c7480b064e1bf",
+      "fingerprint": "75d13afd3c34c99468d4911828014ee280b92c32a8c016ec48a24230967aa295",
       "snapshot": {
-        "packages/frame-m15/src/transform/regular/back/crowns/c.png": "1b71c9684084638616eccf4a6fcf105b3d73ad5d7aae8333c54b3892ffb9f8e0"
+        "packages/frame-m15/src/transform/regular/back/crowns/c.png": "9627bf6252e37ae5e6e1ed9960fa8e8551c1a4d9a726cb1075d65526c5f247f9"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/transform/regular/back/crowns/c.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/transform/regular/back/crowns/c.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
       ]
     },
     "source:packages/frame-m15/src/transform/regular/back/crowns/g.png": {
-      "fingerprint": "36e3d1b826a6222d97ad889f2fa55f71a0fb35d84753e9e7068c93bc35a40606",
+      "fingerprint": "b3e1d0fd850cdf3df7b6023781bbbabbc86ed5f9a8f7b7caefc0c07d5318f57f",
       "snapshot": {
-        "packages/frame-m15/src/transform/regular/back/crowns/g.png": "20aacd696354030b72b0847f0de60bff5595022a76dc05a14aba0f1b394ca6d4"
+        "packages/frame-m15/src/transform/regular/back/crowns/g.png": "7b6affb55a16ba615f52ba9fb452cd6e2f7f4c0adb50300513fa0e88b568c5aa"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/transform/regular/back/crowns/g.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/transform/regular/back/crowns/g.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
       ]
     },
     "source:packages/frame-m15/src/transform/regular/back/crowns/index.ts": {
@@ -8156,51 +8162,51 @@
       ]
     },
     "source:packages/frame-m15/src/transform/regular/back/crowns/m.png": {
-      "fingerprint": "84bf2cbfcc1f3d5f80687ec787ff2c848614c0d0f5e134f5bff81433956ed187",
+      "fingerprint": "8f259b7522fb63e153aaa568c69c9b5a1788967b089384e235cfbbeb4758b414",
       "snapshot": {
-        "packages/frame-m15/src/transform/regular/back/crowns/m.png": "1403b547fcf08549a617a318db19813a14fcfb44e3f08166ff9b84a4bffca607"
+        "packages/frame-m15/src/transform/regular/back/crowns/m.png": "6d7ab3529221f1795224039e4d4fab50a17658e78fd1b127dd1998b6d51bfb38"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/transform/regular/back/crowns/m.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/transform/regular/back/crowns/m.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
       ]
     },
     "source:packages/frame-m15/src/transform/regular/back/crowns/r.png": {
-      "fingerprint": "b6ae2c91465f6ece1ddabb81308b8350aa6a364de18d961ad724160d8811aeca",
+      "fingerprint": "06f45284d1d1a77866811bd648ee7b63c0320889af286ec0033b548f0c2fb787",
       "snapshot": {
-        "packages/frame-m15/src/transform/regular/back/crowns/r.png": "8268bcc9db4631bf4ff29d141638d7bdd5731f1b1e8c4748519a80027c026a66"
+        "packages/frame-m15/src/transform/regular/back/crowns/r.png": "1f668a14b90f384c49a50f5fc6e1d7cac44136c76170645b4ff40b5482746f81"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/transform/regular/back/crowns/r.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/transform/regular/back/crowns/r.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
       ]
     },
     "source:packages/frame-m15/src/transform/regular/back/crowns/u.png": {
-      "fingerprint": "53eb7018f7fa28ac66faaa5a40e7f1aa5932d54b03a7e2af661d0a44cbb0a0d2",
+      "fingerprint": "0b6b3b18cd2e9ad7cb3b4f2a9b0ead50ab33ad8fa59f2023f7f9b467b5366325",
       "snapshot": {
-        "packages/frame-m15/src/transform/regular/back/crowns/u.png": "359646bdd0db47805b75fee435c96704a38ab1f411e6c41f459cc11fc0b872f1"
+        "packages/frame-m15/src/transform/regular/back/crowns/u.png": "6fa27e3fd76a20f41553f8dcb0bdb8d066b3e1122eee1252174bd5f315b38c56"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/transform/regular/back/crowns/u.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/transform/regular/back/crowns/u.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
       ]
     },
     "source:packages/frame-m15/src/transform/regular/back/crowns/w.png": {
-      "fingerprint": "581cf3821a83228048d56e0e52a3bf1e7a2c5f12008359895699011cd520cf48",
+      "fingerprint": "f48e3bfa1e563e046e4e20078ce1164952cfc45f9b5cbfaa7c193375dec911eb",
       "snapshot": {
-        "packages/frame-m15/src/transform/regular/back/crowns/w.png": "952611214c44114c0dc13336487b49876d44807d80379325e53226ffad3ecdcb"
+        "packages/frame-m15/src/transform/regular/back/crowns/w.png": "0b1b32fd7875fc1828a143e83b5c9ece084696b902827fda20ca86fbe9c17892"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/transform/regular/back/crowns/w.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/transform/regular/back/crowns/w.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
       ]
     },
     "source:packages/frame-m15/src/transform/regular/back/g.png": {
@@ -8600,63 +8606,63 @@
       ]
     },
     "source:packages/frame-m15/src/transform/regular/front/crowns/L.png": {
-      "fingerprint": "e0c42afb6a9c9d7c7d2a49886cd3b71a4c8f3d093f8f81b25eb08be7f659516b",
+      "fingerprint": "a9ffb0e7fc28b5ccecf87f8d57044eaa81bbaa17814b7050c6a33973cbb20572",
       "snapshot": {
-        "packages/frame-m15/src/transform/regular/front/crowns/L.png": "590c8716a9de22a6896287bbcb09b28c38522e11b1fa911b99cf2e5c0c97e4e3"
+        "packages/frame-m15/src/transform/regular/front/crowns/L.png": "55ec4155e661262f1b7eb217c69a2b84eb6eaeab3568a081049ceab8d11539e8"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/transform/regular/front/crowns/L.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/transform/regular/front/crowns/L.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
       ]
     },
     "source:packages/frame-m15/src/transform/regular/front/crowns/a.png": {
-      "fingerprint": "530f01ce1fba885b523653a14d0a77fbb9beea05583666cd89d36399aa86441d",
+      "fingerprint": "34f464df924127620422baef9945a098e7e9e86a2d8c920f78a71d672411b50c",
       "snapshot": {
-        "packages/frame-m15/src/transform/regular/front/crowns/a.png": "f3651f47356b23225a6bace4e77614860ef7f3532180300afe8218d7fbe49d8b"
+        "packages/frame-m15/src/transform/regular/front/crowns/a.png": "acb83275b3b417a8973e03886d26f9d4fab732420bbcabfc3e451bf150a8ffb6"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/transform/regular/front/crowns/a.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/transform/regular/front/crowns/a.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
       ]
     },
     "source:packages/frame-m15/src/transform/regular/front/crowns/b.png": {
-      "fingerprint": "cf7ef2e32b37aed6fa23c36b6f6aad9d8abadee0bdedddb4f6011a59c7e12406",
+      "fingerprint": "8723184d41e73d80d0a297765dd9a8dee0804ce3e1d98bd56762e4bbe54b6aae",
       "snapshot": {
-        "packages/frame-m15/src/transform/regular/front/crowns/b.png": "bc959253426bb1f8c411e0c6a0cb7f27e403727cd586bee359931804ead0da41"
+        "packages/frame-m15/src/transform/regular/front/crowns/b.png": "28f934fea844a91023c9af6fd1fb6694a3ce5e6f1960019dd47856e7744328e4"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/transform/regular/front/crowns/b.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/transform/regular/front/crowns/b.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
       ]
     },
     "source:packages/frame-m15/src/transform/regular/front/crowns/c.png": {
-      "fingerprint": "78b1ab9522eefc48efc7b8140a45ca36948e140f481aa6535c70f1edda7f159b",
+      "fingerprint": "bfcbd50a78f781b15f69bf0cbf5eb880f59ef08320a4e396a1a09aafd4e2a4fe",
       "snapshot": {
-        "packages/frame-m15/src/transform/regular/front/crowns/c.png": "f3651f47356b23225a6bace4e77614860ef7f3532180300afe8218d7fbe49d8b"
+        "packages/frame-m15/src/transform/regular/front/crowns/c.png": "11415b5b52fb5943b4f371dbd482977f044003e77a97f00d1974e4147097c93d"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/transform/regular/front/crowns/c.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/transform/regular/front/crowns/c.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
       ]
     },
     "source:packages/frame-m15/src/transform/regular/front/crowns/g.png": {
-      "fingerprint": "877adbd7d7a91f2a70e9c372220dda2c9716d50ecf8eb817ccef8d5d82a8ba34",
+      "fingerprint": "edafe1caac5ffe43b58c4b22b495300e62ca9055e377f00a5900552cacbe3e76",
       "snapshot": {
-        "packages/frame-m15/src/transform/regular/front/crowns/g.png": "46b37af28a15c6e70df97eae80833626d0744a643d7b8b7a8c23d9eb3213d7b8"
+        "packages/frame-m15/src/transform/regular/front/crowns/g.png": "65132c7e424c549f3337b7f47accad38532db2fff3c67bbc02ad9804770abff0"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/transform/regular/front/crowns/g.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/transform/regular/front/crowns/g.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
       ]
     },
     "source:packages/frame-m15/src/transform/regular/front/crowns/index.ts": {
@@ -8672,51 +8678,51 @@
       ]
     },
     "source:packages/frame-m15/src/transform/regular/front/crowns/m.png": {
-      "fingerprint": "33bd7fa4021befbf8e616452cf1a6600826369f3428653e233a11ae8e44d4e67",
+      "fingerprint": "f9a072a41e8312d56f5e3cf7690a3bf4a4163f0b6be6796e1716188a109a2a97",
       "snapshot": {
-        "packages/frame-m15/src/transform/regular/front/crowns/m.png": "9bb9a42cc7e537a9f7c473df4f4c10192a17e482259dfaa04fd7e2e678dc7d16"
+        "packages/frame-m15/src/transform/regular/front/crowns/m.png": "2ac88f5f5d335bc43c59efdc2a8fa8cdd45e3f7a0e1b3c06abc125265a47cd0a"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/transform/regular/front/crowns/m.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/transform/regular/front/crowns/m.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
       ]
     },
     "source:packages/frame-m15/src/transform/regular/front/crowns/r.png": {
-      "fingerprint": "1c4cef324fee3ee358ad07aecafdebae7f02918bf4231c5f9bbd0b4e8fd2d793",
+      "fingerprint": "9f7a95804e309522b529d5a1c0819cff90879f9b11a130874438b15fdeaa3498",
       "snapshot": {
-        "packages/frame-m15/src/transform/regular/front/crowns/r.png": "dfbf34d817295c3d528bfd570f93239bbfcc037f33033e09f26d01b0e7e148df"
+        "packages/frame-m15/src/transform/regular/front/crowns/r.png": "e7d0802949a405ff053664f65700b4dff63f6f2e53db15f971ba5c82d1202756"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/transform/regular/front/crowns/r.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/transform/regular/front/crowns/r.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
       ]
     },
     "source:packages/frame-m15/src/transform/regular/front/crowns/u.png": {
-      "fingerprint": "6259ad4e96bfb9b3eb379724d29d52f8601a500cb3d3efcf16cea7f17106b091",
+      "fingerprint": "d325abc5ffae9b7ee9a481a9171735758dc2768a3ee9e46443482e43b3fe5afc",
       "snapshot": {
-        "packages/frame-m15/src/transform/regular/front/crowns/u.png": "b3b7e2c61c347b4636a785cad730fd40d0c7b8b1e1ab463c8d8da966b6ae04de"
+        "packages/frame-m15/src/transform/regular/front/crowns/u.png": "47fdf42d1ebd51349be7f1fccc2cf9c6eb4b50f91c52dc8c93483c30f01c5ec6"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/transform/regular/front/crowns/u.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/transform/regular/front/crowns/u.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
       ]
     },
     "source:packages/frame-m15/src/transform/regular/front/crowns/w.png": {
-      "fingerprint": "463a094d69825e0e6e446f46f451aec3cd65e0180c0a5eade312252310f3ff40",
+      "fingerprint": "e700cf8bbf645e18c994bb46149b27b3cf4672d0bdc22558e69d156c805395f1",
       "snapshot": {
-        "packages/frame-m15/src/transform/regular/front/crowns/w.png": "e0cd3f7e8b8d8ac7c80870764bb8a86613629f9bf73a94e59d2b5dd31e22d378"
+        "packages/frame-m15/src/transform/regular/front/crowns/w.png": "2e6d345359968a56131c13a9ff1c9e3f61c3e29c034634f8b64e00e223640e43"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/transform/regular/front/crowns/w.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/transform/regular/front/crowns/w.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
       ]
     },
     "source:packages/frame-m15/src/transform/regular/front/g.png": {
@@ -11420,15 +11426,15 @@
       ]
     },
     "source:packages/frame-extended/src/config.ts": {
-      "fingerprint": "0d62738bd531da036bf6049575c6ca7c01a4ca2658d213bf18d9b205237303e8",
+      "fingerprint": "479192caf39731d101859840230218ace35b83845b1742f13875aef2ca9ad705",
       "snapshot": {
-        "packages/frame-extended/src/config.ts": "68583065a29b580fb3ced90be5ac7f0eade11c3577fecc0d50729bebeb034571"
+        "packages/frame-extended/src/config.ts": "83a4e1b8d309a08d10b961459c85c8df3fb5bd0f406fdb73df144d413a1d237b"
       },
-      "head": "f973441258c031eceb6403758402bc0e420b029c",
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
       "outcome": "no-change",
-      "reason": "New Extended Art layouts and redrawn Extended Art images. They use frame options the skills already cover, and nothing about authoring a frame changed.",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-extended/src/config.ts at f973441258c031eceb6403758402bc0e420b029c"
+        "Changed: packages/frame-extended/src/config.ts at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
       ]
     },
     "source:packages/frame-kit/src/layout/resolveFrameAsset.ts": {
@@ -13925,6 +13931,1734 @@
       "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
         "Changed: packages/frame-borderless/src/prepare/translucent/w.png at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/L.png": {
+      "fingerprint": "a998b6ec300e7b3f6fb7a36c179e415d616108c89e910a6464326caca38ae100",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/L.png": "f521d991d2ebf17d0f0826ddff8f75d39e8900e5fa4ca88619b72f19a9664f4f"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/L.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/a.png": {
+      "fingerprint": "e9a05bf4d827e75854d0eef5c33df3d464fbeec73b03fdbfa3df260fc5564ff8",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/a.png": "5b4a876299850e6e626dc6189345d2b6051339275949c79acb3af9df5995fbb0"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/a.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/b.png": {
+      "fingerprint": "1ef30ecf914e7f4cf92a35ce9496d274bb8ac2ea58d0d1e167cbc06f1b71d0bd",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/b.png": "12b098a48da6c2295b2d33b497da6b70eaeab49a36d990de4661fd0e6689ee62"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/b.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/c.png": {
+      "fingerprint": "6e63c2327cfaa46d09283b5f660a40c35d0b394181a515c9236e688625bce239",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/c.png": "6a2e7b60532324d8cc3339897a3fefee0a4de95293d7c3147e1efbb5c746c0be"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/c.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/g.png": {
+      "fingerprint": "24ef1ab784518d890ffbd54d9b85f72b729a5c3b8a7f24f587f299b4d9f9c799",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/g.png": "1edb4fc0cc5b5bc9e7aaf51d0e7f6ba21b490494e05ca29fcfc33eddc4912a26"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/g.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/m.png": {
+      "fingerprint": "d479f8899c19677456269802458ffc1ea1d75b772d0b9530d9442ea7ee739979",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/m.png": "40736f9121f3022b1e8f401607e2103b7449c013979c17802413bee0eb5128a6"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/m.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nickname/L.png": {
+      "fingerprint": "00f80c786ab66b5a7c5060b696e11108c859944affaed263b67048f1d2dbd1c3",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nickname/L.png": "84de6d87394bb0985f4e7616375b1038b69fb9890942b16d67427b5900f7e72f"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nickname/L.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nickname/a.png": {
+      "fingerprint": "971cc094be5b1801f3f0fdddfaa5e5be44533f9a53d93935cae40cf228c10d4f",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nickname/a.png": "8af8d577d181e2c01acc460996fe8185cccd072fe26d8b81230d18bf6ad7ee79"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nickname/a.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nickname/b.png": {
+      "fingerprint": "99cecb2d349e41455633f79589da96593fa9131355172c8f703551a187c78867",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nickname/b.png": "bf8a4a513dae22098d9925b928d789920ac30d527f4a26d1e2d30cd7b7e5814f"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nickname/b.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nickname/c.png": {
+      "fingerprint": "1b3bb21b7e8c52ba90e1cbabe9048d26a467f38d81fccb36bfa7b518dbd7902e",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nickname/c.png": "e6513ae897d7e826e78ba9839c167f160b68e8b8fad15cd0dac27710f32d6819"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nickname/c.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nickname/g.png": {
+      "fingerprint": "d49948cbc2c41c2cab4712a91261e542a4d5b4b8cda04cd0e4d531ff783daadd",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nickname/g.png": "d5180e6065dfbc100525b37adc2d69d345799732143c091df603fa03dccca801"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nickname/g.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nickname/m.png": {
+      "fingerprint": "7eaa6897c26cbe89e35eac640298598557212f8e75eac63fc5922a1e086af2f1",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nickname/m.png": "540c329a48bf48cfb914851e3660b0b2e4b0cf84d43516f9fc437de1dce54dd9"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nickname/m.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nickname/r.png": {
+      "fingerprint": "e129b06f0340b3676a1f85ed5874b30a40d0fc1addbb2d4a9fbbe03ea7422474",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nickname/r.png": "9669a4be1b18ef1a720aafc5e452bc155a1d4c4ff63a09d0e7da48edc1704e0b"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nickname/r.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nickname/u.png": {
+      "fingerprint": "d650501834de3207fb066a0251135ba73561ad42bdbd0762ea069a13b9023713",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nickname/u.png": "8b1c41d4de8c3c96938824e1e9e8b994c03605468cefdb1f7c370a2457088de1"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nickname/u.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nickname/ub/L.png": {
+      "fingerprint": "287ce8ec5e0eec8518e27a474d649e676b27a3e00405ec724d6dbbab9c4e38cd",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nickname/ub/L.png": "54fdcf231cfd4349b7616d1b4292aa738ef193294bed7fbf4f932e39efa043c1"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nickname/ub/L.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nickname/ub/a.png": {
+      "fingerprint": "b67a134906b5ab14de0b0392641cc45cadb16b7193f6a96b97cb9f05b994f23a",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nickname/ub/a.png": "ae5f75741a01faf25ef31daff5db7f4378e76c260c9035619cfeb707fbab30be"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nickname/ub/a.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nickname/ub/b.png": {
+      "fingerprint": "dfe2e6d82804e19c0e0f4a4b9f061b2ad467f5fed34a0b83a57e5ac8a6c31d22",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nickname/ub/b.png": "b97b0679ac8f49ba4cbf88639b165caf2b33e3c0ecc96fc87bde005ddb4bbeba"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nickname/ub/b.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nickname/ub/c.png": {
+      "fingerprint": "8e26451d4ab645ee6d6259cff7cdc954b40fbb88e9caf2b3fbca58143dbe56fd",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nickname/ub/c.png": "48fa2d1597a4a10deb1bc672d4ac39d95d5b731b0e9420b56643731e3ad362b1"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nickname/ub/c.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nickname/ub/g.png": {
+      "fingerprint": "fd43ae7eae9b008fb44e5dc64ee9e7dfd2c1a64caaec3d0a4a54d92e35f1f2c2",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nickname/ub/g.png": "9bf0c4de7969d538fa1365c7fa438d5236fef5398577f78971efdcae4a939d6c"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nickname/ub/g.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nickname/ub/m.png": {
+      "fingerprint": "57c675addfb9f90e0558b55e2df371327e55adcf230ba4b28f85bc651662bcbc",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nickname/ub/m.png": "18001e8c29b428a03dd9c7695b242301a73a9c726737e68ec1304575ab70f163"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nickname/ub/m.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nickname/ub/r.png": {
+      "fingerprint": "0dd6b2272a3f2e79edf21c3b6e33d423f06fb9a661297a3f8e97631724788601",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nickname/ub/r.png": "3ae17c2ec13d7b22a1314f8194bbacfc724f599e2a2e95f4305d4c3ba8e7bfcc"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nickname/ub/r.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nickname/ub/u.png": {
+      "fingerprint": "c6727f3ad42f3fbf7bb78654edfd46b3b26e1da4635103edd1ca6743c561553b",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nickname/ub/u.png": "c834e68c718dc9bb16092e529f49e6064f662887693fdaed5bbef44948f4d2d3"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nickname/ub/u.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nickname/ub/w.png": {
+      "fingerprint": "21c50c4b67c3d0aa345f8e11dd32632fdddaeead9e184125de8781e5bd667989",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nickname/ub/w.png": "c25d3b1747f20933af1a13222c71de69113e4c15751f6d9d48c8ae24a7397111"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nickname/ub/w.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nickname/w.png": {
+      "fingerprint": "a19799e84cddb6c14cfa7d5df5a9aa81df3bfd22f7767e43b1102687b77467f6",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nickname/w.png": "f0437a7637296039f21d0121d1a85c5d601441902839e9678e909c4d99bfc2da"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nickname/w.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nyxInsert/L.png": {
+      "fingerprint": "9e0dde96fd00df3ff501a7b79aeb1d5b19ec6f18240517eadb65c62ccad4a1cc",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nyxInsert/L.png": "afc47f3f887d5bcdd85ef2ff3838ca8265461abbfa68b46b482b4f7e76ec95ec"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nyxInsert/L.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nyxInsert/a.png": {
+      "fingerprint": "875560bc04d660cd862ac41a6ca8948ea72942aecf21dbd851ee2fda0810b06d",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nyxInsert/a.png": "003a6acd1ad0dd6110a7b52ae6976154c4aa7f0c8ece4a2c08ad1682463a6ebb"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nyxInsert/a.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nyxInsert/b.png": {
+      "fingerprint": "5336cb207468c957db4e27187db9597caa9bf8248289b295316da6a6f3b99c05",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nyxInsert/b.png": "9b7e491527a95b0b9ef1a0bec55b58aa9cf31b38046f6f7a610be1e04bee1ff2"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nyxInsert/b.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nyxInsert/c.png": {
+      "fingerprint": "4d20458135021592351ce47d993d905884379d75e6e3b6cc93a30870b9094150",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nyxInsert/c.png": "67e33fa091e751440d1233500809e21f32a81e5ad0b41b1cf1d9bfae1c265b04"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nyxInsert/c.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nyxInsert/g.png": {
+      "fingerprint": "fa0756166649e198512c4d6a8c26bb8a2633a880aebe7d749db5efc449a6d743",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nyxInsert/g.png": "02a0ab3fd0e461deb4accba55418976dda38bc428c3b71df977e419c192fd08e"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nyxInsert/g.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nyxInsert/m.png": {
+      "fingerprint": "beb208dfbf2835d87574be085a663cc5660228ab8a42fb80b29cab058b28af0e",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nyxInsert/m.png": "c9e04412fe6a6488f6a6e5ca0c8b45f8d1e69896a066f3a0e051aba13c74441f"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nyxInsert/m.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nyxInsert/r.png": {
+      "fingerprint": "aeccaf385035804526390ce53f0b731a10d0ed03b74e539b8c67c523b9e6dd1e",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nyxInsert/r.png": "76c5508a4deabf7e445531ee4a196f19898eb5f999ec34186dcb034a0b05c3df"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nyxInsert/r.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nyxInsert/u.png": {
+      "fingerprint": "5357bcc87809b7f41e6a91cee77b44332be7cbd2a007e5f4b4ad05d1c2b059d0",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nyxInsert/u.png": "5c62e8e5c79d43069acc9272c6ac5830fbaaf4a12e0bf463ba5053a80855b768"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nyxInsert/u.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nyxInsert/ub/L.png": {
+      "fingerprint": "ca65496450a0929056c8c463e99ec99a54ae11afeea4a8d0316d7cb532faaa39",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nyxInsert/ub/L.png": "6ed458376f23785c45aab5eb526f79368e6a3a63680c6c5f7af9ac55bc330a2d"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nyxInsert/ub/L.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nyxInsert/ub/a.png": {
+      "fingerprint": "faf16d1cc877e28ed072815921a700bd11f10713c4ca3d8c734da37e12943c2b",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nyxInsert/ub/a.png": "7e8eecf74035515f02de668bbcd1e10ac9a13190d62b4468d78bf1ea5aba65c3"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nyxInsert/ub/a.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nyxInsert/ub/b.png": {
+      "fingerprint": "61a3f23ad5bf566a34d75a0a750eb3266daaff7260a28712ea19ecab0d05e24e",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nyxInsert/ub/b.png": "621dc487c155bce5d55ab20d853b6fb1994a6e74e6a76e1291c7886c28073ee2"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nyxInsert/ub/b.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nyxInsert/ub/c.png": {
+      "fingerprint": "65c96f524d83b6b17f9aec9c394f4bedf71f11d7d9f91d3a976c5ee3174acefa",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nyxInsert/ub/c.png": "fcaf2abe40014a2b49fc9d8c90e47d3d40f65c57788f7fea6f4c5c5ac2c6ad81"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nyxInsert/ub/c.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nyxInsert/ub/g.png": {
+      "fingerprint": "dc68c42344c6fac80d6d2cd6fe6c55044fffae2386e1e2d913e30241423c4fcb",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nyxInsert/ub/g.png": "0445a075afebb5fe399052728e2b49adba69682ddab926c6f7f379a64a3bd2f8"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nyxInsert/ub/g.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nyxInsert/ub/m.png": {
+      "fingerprint": "981f00ba37a17d6e446c0e908e12643607cf4300eadf0932690d221742b84ef9",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nyxInsert/ub/m.png": "f27bed8ddb879f32a9658d6a34185ef036f42e648c88c17c6f81562988804285"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nyxInsert/ub/m.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nyxInsert/ub/r.png": {
+      "fingerprint": "a0fcdb9d2ee093119288e8078cff9f84c894b666d5dced57230bea648cc489ca",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nyxInsert/ub/r.png": "a68535dd488a8612694babc41a2cdf97f518189d2e3419c1e567889f023d3c0c"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nyxInsert/ub/r.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nyxInsert/ub/u.png": {
+      "fingerprint": "7b433a911c3e92e82ddfe33dd593c61b084021802c0f001b4b592730a855c2ae",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nyxInsert/ub/u.png": "8f39c42b7e0ae1a5f3d3971ce5c35d2f95c1e0f65aae42e58c5e7123bcf243ab"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nyxInsert/ub/u.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nyxInsert/ub/w.png": {
+      "fingerprint": "df4a22d366448f9c735d51bab9d94b9aae6932244d341e63e58dca9a828f4554",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nyxInsert/ub/w.png": "34883308ba23eb5bbd769e9dfac87e954a93d321e3fc0b0c61feab9aa9ebd915"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nyxInsert/ub/w.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/nyxInsert/w.png": {
+      "fingerprint": "000575ba967c16c68101f4b47f4b2a09b745a3b6705c4e9c361df5cab1644883",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/nyxInsert/w.png": "72ad5b701b4fec69b9089a3d51fb7b8feed15722a8f5463e807f9559350e01ab"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/nyxInsert/w.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/r.png": {
+      "fingerprint": "49c75c796b88c06a7afbe7f34a14b6c5268fbb21b844ceae68ae137e75dbda7b",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/r.png": "a2786e73e640db68b76b2ea2832bdee123993301d56908aa610983c2bf678f0b"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/r.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/u.png": {
+      "fingerprint": "e71ff600964df13231e89f199f75b63aa4825b46e06557e1d05cfbe9320e6177",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/u.png": "ab1487ec98645df76e0ac76f904da955ad5535452ba4d14101c40c2f6a2d69dc"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/u.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/ub/L.png": {
+      "fingerprint": "3ab6f7fd23844f52451ae473fea1ee0be110fdc840fa718d188ef5c16d89dcd4",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/ub/L.png": "e3daff40b5135e09494fbe632af94d319e75d1a99ced7af7c800a5a7f117e4a9"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/ub/L.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/ub/a.png": {
+      "fingerprint": "26286d267df3fe6881a4ce1253b88f27738bac2e395b75ba421acf6e7c5458a7",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/ub/a.png": "0eca4283101f0bc63c1fb5355132e5df9a41c8f7b9ccd8e3f42b13ba6f30e648"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/ub/a.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/ub/b.png": {
+      "fingerprint": "371ac67123d164217139922a7e86f539847199a9cd7c44a8e3c76486057cfa62",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/ub/b.png": "bb8b250b9a4a25223bb438290110eb0136b96cd06986b1785a8dad13324de55d"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/ub/b.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/ub/c.png": {
+      "fingerprint": "5024b235b3eb8711a615ad20e0f73825f0352cc4cd166ca2134b1d2cca1a0155",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/ub/c.png": "20c989c230666e1421f414ca0523be08c1f7d4be5b4d6f8c6611c23cecc2eae1"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/ub/c.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/ub/g.png": {
+      "fingerprint": "83acdbbc0af5e5b5934797d95e4759888ef6a3c5746e3e636a6b80c55d2d87f9",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/ub/g.png": "151e78f1d75cef79d944b92480c756bbcf2ed5c920869584a59dbe477eee45d6"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/ub/g.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/ub/m.png": {
+      "fingerprint": "ca47db42e4ea8a33943b50bc00f281b36c70ac12287eae0920a52901add7ed5e",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/ub/m.png": "86215ba93d3aab7f2d9e6003fadb846dd30fcce242d274ae6ee2368d3110367d"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/ub/m.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/ub/r.png": {
+      "fingerprint": "9d922c64f7a34b552f532d83241d12743cce7bc5316463d747a847ff0b1828da",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/ub/r.png": "ddb767971921bb70ec93384f373749d7a79828d62d835636aac5c605ad0830f9"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/ub/r.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/ub/u.png": {
+      "fingerprint": "230c86b3fc933f50310c55312f293d6fa74a8faf74b88773cf01ffaab8e3a3f6",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/ub/u.png": "e962e8f53fa9423b9fc8a32a05087b78ac098b9e0b51b71662c6078bbad6f5a9"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/ub/u.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/ub/w.png": {
+      "fingerprint": "48a365a8baed2d29e4046647972ab63d30d2cabc2d5a20ac344e79ed3cb09d56",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/ub/w.png": "18a6272df472762dd60d5ca393d975b41f322af20bcc042bd51fe438a599042c"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/ub/w.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/w.png": {
+      "fingerprint": "b8f06c4ec33a910c28c82fdaad6b2cc25195a91395806bde393e9b1e7bd1125e",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/w.png": "339e9494757be2a4fe76e755aaed40f00f85117b7b6b6be6c3b3d860dad6f366"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/w.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/L.png": {
+      "fingerprint": "0c64c8cdcfd719168545e830110b6b62cafe256300bca0a1be82791c346c5230",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/L.png": "d8acc38ea56e19c879ed9a54895e861ffd3d6ac42de83c4d9eda4a0d2b695d2e"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/L.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/a.png": {
+      "fingerprint": "5ff1d9b0c7de558963689dd3186f6c0f1f8c9b60895bd2253eb7dacacfc09128",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/a.png": "5bfb2e253c641212cae3c3997bdeb21b8fda4b444903151c45f781d8cd2225fc"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/a.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/b.png": {
+      "fingerprint": "8fc1f4a08d7bf7f7286b0253f9997a6ac0cdfdaf0a1147e346b74cd29fd21b66",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/b.png": "bb9f4b3fec832e47c1aca3e7acd1e8129d0818a20e7e30e76164b687a55d4f32"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/b.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/c.png": {
+      "fingerprint": "bda9a224da4dd76d52e0641b212c658d303bda680c250f18c9d233c0ad7299bb",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/c.png": "10571450f22c2163531632a9536d7ccf2443c311867e9719e9933a80ab76637f"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/c.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/g.png": {
+      "fingerprint": "c282446aa4d82fa9607af892a199ecc9aaab3331e1b02a544249dec46c44e327",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/g.png": "b7014431d6cc15eb34248341a11bbab1f6c08ad04893aa1b9aa2477ea6f6c6d2"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/g.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/m.png": {
+      "fingerprint": "a67d5120b739135ec72be60ff549cc094e126810d6011f2a3157da340218ae71",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/m.png": "8cda659eb75b47ce2eb912c43657254f4e61d3c47ea9846638ac2d9cf50ac9a0"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/m.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/nickname/L.png": {
+      "fingerprint": "861b419e4d34662b2893c4a834530de9abe0f52462cfe1ee71fdbce79e7658a2",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/nickname/L.png": "5242185a867e71b7215bd790ad1e10445f6b4a3f90a932e6e0d81f6eaf910bb0"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/nickname/L.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/nickname/a.png": {
+      "fingerprint": "fb88d1ae16c01df4a710bd5199a5554ed5633c7d312a518f8e432ec72c1c8944",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/nickname/a.png": "a28e9e8aae9479f6b46d4961bf80c0d84f1c5dc667ef5fbd5e2effc77ff234dc"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/nickname/a.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/nickname/b.png": {
+      "fingerprint": "90f13811fe45bc99f5fa6469da79cf0088264539fb81ea6569798af3f10a2a8b",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/nickname/b.png": "94e2d86c045062fc5fc1cd0fb2bd299cf209b4557074ccdacb00afa22f6614ee"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/nickname/b.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/nickname/c.png": {
+      "fingerprint": "780d934f30379c31918391df5878471a27e6f3ba6def5e54f38b8f429c9fa7b5",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/nickname/c.png": "8cf25021f3df7272891e501f72cdb3b4ab6214450083e4d1c0dba776c67d8e1c"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/nickname/c.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/nickname/g.png": {
+      "fingerprint": "0eea7abb6d3ec6ce5fa71cd2405c185b982bda5cd7ab54be0adf965bffca3fae",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/nickname/g.png": "ec848a5f88bf882a0e9c18ec6c74d39cd69ada532098ccbbd0d3ebd0c2312994"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/nickname/g.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/nickname/m.png": {
+      "fingerprint": "f6375208ccc1e4fc6be8bd648c7ff5aab19d8bb27318a99af149c4c279f8e276",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/nickname/m.png": "cb8949495111e152771eccb47368904c07f32a0991d03a3923b4540cfac37592"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/nickname/m.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/nickname/r.png": {
+      "fingerprint": "5c11fcdd177bd809e2e38145f91e57c8d26d587d348ba4923c955b75c5996553",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/nickname/r.png": "a0ff8fe83d9b1db72ff0485713b898977fb094e760417da334edf42b205b5123"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/nickname/r.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/nickname/u.png": {
+      "fingerprint": "9cb6d088b5e7eb360493f1235b4a51e63ce3fdf1bd9d78daf33a5457608c2e92",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/nickname/u.png": "ad393745eca3ae9c78a2fb995ab7de5d5873c2f92a217893906dc5887d8f66cc"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/nickname/u.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/nickname/ub/L.png": {
+      "fingerprint": "40347232a585a7b13532baffbc29ceb8a5313e1582e0e9972d59b29501a7e070",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/nickname/ub/L.png": "46857a067fcfd5c049572ae0debcf97e5d6edcb956da450af29fa0a4985a1035"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/nickname/ub/L.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/nickname/ub/a.png": {
+      "fingerprint": "0e9718a437c07a0c02bdea8e6da860f5f58e727910fdb997e9be4aea57c37513",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/nickname/ub/a.png": "16416454c677792777e7be78523723acd963f8617a3680be751c0500e84586a7"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/nickname/ub/a.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/nickname/ub/b.png": {
+      "fingerprint": "f4ce77eea5fb19faa96accd07cd350a62c0681441f6f3bea8cd6507687a5befb",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/nickname/ub/b.png": "5195c3f7fe67a8c5cbc8bfbf45dad695decdc23882034e5159dd525a1613a14a"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/nickname/ub/b.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/nickname/ub/c.png": {
+      "fingerprint": "32834f5fe48ba3a1cb015350b4f10b27ba4dcef93b258bd1eba37918c6cf539b",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/nickname/ub/c.png": "47bcbba0de1207dc3a43b951909c395f105c915c59efa44cfd92e1bf2912404c"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/nickname/ub/c.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/nickname/ub/g.png": {
+      "fingerprint": "b2553c23b1e24e42207aa0d2364648ce3d010013e83cee7b1fc5f113ca033e30",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/nickname/ub/g.png": "94e02f33b741437a28899b011381515ab154736c69ca9ad53fe3345e111fea0a"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/nickname/ub/g.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/nickname/ub/m.png": {
+      "fingerprint": "2232d8af8eb4c58d12512cf8235550593babd37aed315e335c427d07b10f3380",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/nickname/ub/m.png": "53fe533de535825025362e96a1810758b0a9776b52fbe1cb95df594e83fc1431"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/nickname/ub/m.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/nickname/ub/r.png": {
+      "fingerprint": "e8cf806c94b11cfcfec3185d925775493f2b089c4fd8050df6f35b620f5122c9",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/nickname/ub/r.png": "507ad7b45a988a85d1038789b2a3685509a01529a8fe5a4701e44e8451c7294f"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/nickname/ub/r.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/nickname/ub/u.png": {
+      "fingerprint": "189f90f0a19e96fbc88bb367969d60887d6133a0b71d19a2ed554af6e343eaa5",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/nickname/ub/u.png": "005f2aafc27d12acacce699eda197d5f9d587f51d7817c5358c2899d8334ece2"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/nickname/ub/u.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/nickname/ub/w.png": {
+      "fingerprint": "6e9d832c3f564b5014576201e5e5c578e0ba9b3bd40f4c66dd63ab718e1fb317",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/nickname/ub/w.png": "bc60be9db336291da823a2d0d5af6c896d606cd42f19ae75b64444b16f5e955c"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/nickname/ub/w.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/nickname/w.png": {
+      "fingerprint": "dc0090f456193f7108e10e229d601df3ae7c77c74f9e7119129843d5f1a196c6",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/nickname/w.png": "c20b4a95de58436f46f2720f6208cfd50800cb0f2001a1de9d1be4d3596f0aed"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/nickname/w.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/r.png": {
+      "fingerprint": "6fe63e21407eb34865ba5dd2118ad56967fef6bd96ea1d5025d9516f9bc6b57e",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/r.png": "6331a0e07ade799ad7435ae2e59d2955749516c0a9908ce631baca3f9020c3b7"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/r.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/u.png": {
+      "fingerprint": "7ffa94724002d47b03df84ab8dce0e09ee16c72ca0afbf2d90fd791824408512",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/u.png": "e035a912857c0a1e7438b2f119c9dd247d97ac9fc8f425046d385226fde25826"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/u.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/ub/L.png": {
+      "fingerprint": "8ff389e3d891777b829f8797820920da5d1ecce00fed32ddcc7ab42ccd80d035",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/ub/L.png": "68cd9700092b305b38bb0ccc3de658378af9bc6e2218d0dc3b4d6cecdb7b5e66"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/ub/L.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/ub/a.png": {
+      "fingerprint": "de383a88e67dec1b33b1a77af5efc6b4ea5581ec4b89f6fa481d504739cb9768",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/ub/a.png": "2e826beddbf7a50e477826be20dc68b5564533218630c78d146f345241a931c9"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/ub/a.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/ub/b.png": {
+      "fingerprint": "f08bafc73cecf006231b70ccfcf16fd153b6774f95339d81c2ceeb1269b64bc7",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/ub/b.png": "21810c32506cdd53a621d0285a44fa95d663b0bd2b3b1b20f769d46761bebf8c"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/ub/b.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/ub/c.png": {
+      "fingerprint": "30736889c196f54597421c69d764047a495f34c3cc7096ada9e8a9dc7a1f3c1b",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/ub/c.png": "d0e8cd5cdc37d892804ad00f7ccfc5823e8cda0b4e581e443c0b9bb32c568ea7"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/ub/c.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/ub/g.png": {
+      "fingerprint": "c9c8c616942bc649b8d3b7c70d687dc06f4d956466489bf6f0302a65c5255ab6",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/ub/g.png": "d08e2ae44d0d16deb9db4f58608b26309ec879a332e5eeb51eb786469dc203c4"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/ub/g.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/ub/m.png": {
+      "fingerprint": "a337b765f3efcfa732a796fd6128afba3a3672d1962551a556529fadb36eaf9b",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/ub/m.png": "ad45cf237c2a42f89bda0530cbf42cd8f70432205f160e514f6ce1f31d7b9636"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/ub/m.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/ub/r.png": {
+      "fingerprint": "241d6c5e6a9e0840bd52c6ac74e1bbc2de94bc325acc948ed4fe0b0e7f7e6027",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/ub/r.png": "1e7e0d3585c19c9608c7330227d68856374e04cb7559795d03a353f06d2f0617"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/ub/r.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/ub/u.png": {
+      "fingerprint": "9bf393a18c4a4bef6a05537ff36d2a9a8d7ce1f43183c21b92ffc62c9a03a59b",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/ub/u.png": "bf8b1e3ade2bc9f9b4bd838ee626aabcf804e50d478a6e8ada0fe96bae4d91c9"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/ub/u.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/ub/w.png": {
+      "fingerprint": "2b3064ac2d9e948af7134ccf3e0547a87748b9b1a02fd00ee548267e8ef153fa",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/ub/w.png": "cffc41fd8981453512b98d079ac2601ee5a9a5c51b156be2d158d7fa0be64931"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/ub/w.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/back/crowns/w.png": {
+      "fingerprint": "968a8bdb7af76ec0c3fb415b5eff4b6a22315c4df4a1fb6ff05d669549e13f11",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/back/crowns/w.png": "06691d92d0285d26bfaceff26294ff480fb917b63481ebd20b5bc871481b79ea"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/back/crowns/w.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/L.png": {
+      "fingerprint": "db72ae74a0e3b2f73183677b6bcbfb4977d378c755ed62f1328757173cdf16db",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/L.png": "c235b0848fe3ff008974fc5389157bce62ca492e61bfebde224b3b9f45bc4c98"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/L.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/a.png": {
+      "fingerprint": "5fa2d772a4cfd6150358faa4dc6722712d88ce5ce191dfcec7aaec067f66179d",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/a.png": "4830d56a8241895574fce21d071382d86df02a2a4d09849cb7d3ae643462d2f0"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/a.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/b.png": {
+      "fingerprint": "dfb6d81e33fb3488f762a5e9de61626cb2274fb8da7f5ecade00e699cd8ce630",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/b.png": "255515639559aa40743c24cedca19589a35d54de72208d0ad6c7ab6096a324e6"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/b.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/c.png": {
+      "fingerprint": "ba2dfc72568a7484573ed296f337801f7b181987cda9159871b2eb6d72a467b4",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/c.png": "1dd4696c7801375321bb40047d45650e45c161b97dbdb0c436b1ae9aa03ccf5b"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/c.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/g.png": {
+      "fingerprint": "4c5ebb0636496156bf21c9e3c2e14c6bf389ea517f0c7497a6d64c1904e03b12",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/g.png": "2c831d1e53dbb6f63e52dc325a4790455c718793b7ff6cc9427e2454011a593a"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/g.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/m.png": {
+      "fingerprint": "186e1330c9b614f5fe50e552efe7b7627e862bf8d79231b00eabad4c70e07d77",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/m.png": "82c5d61709ba93d9782535992347d80b0bf4c138413f268f6ebd2859f732e350"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/m.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/nickname/L.png": {
+      "fingerprint": "1dd0d3b336d681f48c9429e5a7490a1e344b166e4f33270e0df54d169696fa62",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/nickname/L.png": "26c0d03ef296a4d76d93f0936336db2457afb0f69118c7e6cf91011a4ebbe825"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/nickname/L.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/nickname/a.png": {
+      "fingerprint": "cc4b6bf1af6cd92e1103bd8613fc7ba6b0a424bd19dde9223fdd8fc927a66dee",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/nickname/a.png": "0f0a6a7975b43c9c52f40c8358963c181fc276340da2e4554df833bd0d5a6d41"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/nickname/a.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/nickname/b.png": {
+      "fingerprint": "0b2f78f5f4c8b2d2ad356da7854335838c413ac0ba9271a1c3d05d957716c4d3",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/nickname/b.png": "8e600489edcae5c1c7d8d9b5302b7227b4dd7320c7093839e196581ec057ecd9"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/nickname/b.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/nickname/c.png": {
+      "fingerprint": "6133015bfb3065a829398280bf785707a2f230f1864ecad6cbcd0704e2c62a83",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/nickname/c.png": "b72872eee25c716c7e0bcd0169b804257e39d2bca8fa648d1fd9fd5b97112585"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/nickname/c.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/nickname/g.png": {
+      "fingerprint": "44610bfd433ee0f23cfdb5854210de976edbad9cc66a8fd4d4065403098b2958",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/nickname/g.png": "cdf92d4d491b0b22cfb0f345af2da9648a6b5842c150a34c97814ba013ecf7ad"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/nickname/g.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/nickname/m.png": {
+      "fingerprint": "e72857a49a28c1007b202047eecfd22cc9673e6d37d60d91f80027c832b6691a",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/nickname/m.png": "fff34f2f4e1a13bbf411db3b08e6a8b902688c9c2acf16fa748bef75cc5c2e08"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/nickname/m.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/nickname/r.png": {
+      "fingerprint": "8e1c478b934181c85fe1d2a693b159097497d656fac5553a6c92c42dcf29bc93",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/nickname/r.png": "91538ce01a1de9eddb05e58e6cabd301972dea0823f1dabf95b3868041974a68"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/nickname/r.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/nickname/u.png": {
+      "fingerprint": "e7f77d2958231583464de46b6024286ed5d2e8a717da466b6082912cda9b4e5a",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/nickname/u.png": "f2ffba5dfa89b6b5f9522c2262ed48d45c5ad96cc6f3a4e9f3c4fbf73483b3e1"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/nickname/u.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/nickname/ub/L.png": {
+      "fingerprint": "84a9ef7b51f39b054c5b261666de25bd9ffb8e84db3c373fd5788e43215cb7cb",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/nickname/ub/L.png": "9771a20b15cd488f1a077b123daa90c2139a6dbee8f6a926210699282af5cf2a"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/nickname/ub/L.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/nickname/ub/a.png": {
+      "fingerprint": "99b2638ac2c75e96ae487334ef51a7e12c90a3159b479e3533dd1c4963ce7ec9",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/nickname/ub/a.png": "30d1caccb2395c668162fc438f2109392d1542822753587d891e3d004cb77e69"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/nickname/ub/a.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/nickname/ub/b.png": {
+      "fingerprint": "1b0655cf0509e1f1913f8d2d81a3220226504799f34a3e17325bbd3ec02fa796",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/nickname/ub/b.png": "2577b5a487b588b719ab6233458337e3366951232fc2d75a2dc4f498dc614d06"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/nickname/ub/b.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/nickname/ub/c.png": {
+      "fingerprint": "6008cdd4653acf6c05aaa8b20326900f789a5628ee1733cd73f64eb2f4318080",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/nickname/ub/c.png": "d38a9751db666ffc8ae26aec6d96ec817b0ead92481c2a483f83828d68d270e2"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/nickname/ub/c.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/nickname/ub/g.png": {
+      "fingerprint": "d1b3b07397800805dcf0ecba85e22bbd6ab2d7b7acb866d2f969cda1c5b2e5ae",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/nickname/ub/g.png": "b759d5ffef76ef126e445ae89ab3ad3e37eb8814d4680c81e0e09416667105fb"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/nickname/ub/g.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/nickname/ub/m.png": {
+      "fingerprint": "d81b2cb7b429af9895ef477600a25061c71adb4983215c5df1f38696d842fdc7",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/nickname/ub/m.png": "104f7da117136abaab91c75fcc17450c8c843b879a9e66ddb7be644259a15628"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/nickname/ub/m.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/nickname/ub/r.png": {
+      "fingerprint": "bdd1bfb5444828aa8dff178b33a825e09a3d9931f8d9b69503125417c9abbcd6",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/nickname/ub/r.png": "cc1f4bf2381e7d9b8485c6f3b727d00c57984e263b2360f1804adfb72af8714c"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/nickname/ub/r.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/nickname/ub/u.png": {
+      "fingerprint": "207936f835d2a23a8c3d87235cd3363fd297ac5ead44ef6d90ca8aa3a4a96cd5",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/nickname/ub/u.png": "cce045aec8833efb46de6300948cea52c94a4951b9bdf39ac50bb8b436f37666"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/nickname/ub/u.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/nickname/ub/w.png": {
+      "fingerprint": "d9bb2287eb3e08830193b01bbce689e1ca6604bfff2ece80749c1f2178d7afc3",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/nickname/ub/w.png": "0b11c2b905291a09906ac8746df114c1a52fc3a3266b47ab4c0b89e353a76714"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/nickname/ub/w.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/nickname/w.png": {
+      "fingerprint": "b42ae1691df29d30bbf7575034e8a34530b9f12f5d520dbfb5e59fd4e4a2caa8",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/nickname/w.png": "426e858f293f6b917c3902d6adc42680b6dda22d9d5d68d124ebf137fe887ea3"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/nickname/w.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/r.png": {
+      "fingerprint": "19de563974aee124aeef348589d22f0a92b93ce628b1ed3884c41128d8147bf8",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/r.png": "fefabc66834f118fd9e1ca0edbbac813dc2d42f162b841986bb0b6fef07c14cb"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/r.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/u.png": {
+      "fingerprint": "a015320fcbbe34bf8e18c6d1dbb6b3d858190df3c01ed01a3dfa12fd84b44388",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/u.png": "364a02dc38eb60d131f554d10f866432ab88124e5ca061062dee23e8cc020521"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/u.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/ub/L.png": {
+      "fingerprint": "023b932efa4c8ff774ad45129402f14b89e230816eaf6b1aba53e57a5827c64b",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/ub/L.png": "d2f69195ab27abdb1f16385bf5cd3a1890cdfe0f07d2effd8377866a88709135"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/ub/L.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/ub/a.png": {
+      "fingerprint": "91bc29132ae79733d0b59904b7fc8a7217867280544512f4cdeacce6686ae877",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/ub/a.png": "8f7810f9bbc2913a4c0ba3e4c9d27770abfdf3078c8d1a365610540e57689e82"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/ub/a.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/ub/b.png": {
+      "fingerprint": "3dc324dcab16e3054a193b8129d4b7710bfdf6d0026223b61faf6969cf3a3108",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/ub/b.png": "ec6f0b449a801dd4b150bb583dc705208b10cac102bb41b321f3e50f1ba29c59"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/ub/b.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/ub/c.png": {
+      "fingerprint": "c04d04a9af2f3e41e6b886ae3e90af061e7ac879c4ac78333b022a1912bef95d",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/ub/c.png": "9aef49436c97b5965e1ae417288f8208ceec01de8a0fd919476f9fdf06ff18f4"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/ub/c.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/ub/g.png": {
+      "fingerprint": "3f2475b26b15d69acc73342af2780dd004cc0a92ae6e650cddc64b16336e2bef",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/ub/g.png": "a3941029a31532c3ca6e02ec720ea99e099435056ab28e2deca6d1e6cdea1403"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/ub/g.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/ub/m.png": {
+      "fingerprint": "c4ce928850e5bb7fd9252f7293089a6facf6774f6f2be8aa8be75771febefc4d",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/ub/m.png": "8d1c4339f78cd4501ec72efa0883b1887e05de688addc0972b01e9a710b15440"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/ub/m.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/ub/r.png": {
+      "fingerprint": "e29c2769ecc04402a4d59eb77a20c79c9431ebb510b4939d35d6405c36d56d0c",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/ub/r.png": "efba3904e88a9d8a8b714869dc285be04a5e9c5eb49e201aa81d18f022097139"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/ub/r.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/ub/u.png": {
+      "fingerprint": "602f7b52ef8b5bcc37d1800e0588905b8ee66679d81f5d3f558785adbbabc288",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/ub/u.png": "ba1af1da968514d94e555828f6a328c9310c155284b140198d5d5d76769a7085"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/ub/u.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/ub/w.png": {
+      "fingerprint": "39b52d4fee8ca8e397cbdbac0f80def44866952b3a5e7dcdff4f94abc8c73606",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/ub/w.png": "ebf3e7db36fd1917ad2101b7c991f49f77d6a8380659990e67d1f297988571ac"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/ub/w.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-borderless/src/transform/regular/front/crowns/w.png": {
+      "fingerprint": "2565dcc12029f6efd7f5b2e6ef0e4dd84fe4b075d3e0b3620b188027ce42bd8b",
+      "snapshot": {
+        "packages/frame-borderless/src/transform/regular/front/crowns/w.png": "3d17101a6a2ef127f893a834b2acaf6094850c2027b67580d3e5b66d7ca2cbf8"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/transform/regular/front/crowns/w.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/L.png": {
+      "fingerprint": "3adf3bf6a8b50e012786974dbd2db859b30b8c636897cec5763336b53cc2608d",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/L.png": "bfd9f63d16869d65b5d8f3852377ef9082d6e35e8000073cd09e023265ff498f"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/L.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/a.png": {
+      "fingerprint": "b6a24695fe73e681c7ad75f03144679be24ec8554da16182123f2c116cbfe149",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/a.png": "000fef7bd552653d0eb47d8edf6c048faf7a5a219f2ac70f260954c61faa6c8e"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/a.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/b.png": {
+      "fingerprint": "553583b43fc6570e415f6a5311615b13bb85063ac1c7ff1ef0fa8ca2778eca6a",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/b.png": "a9188ea6ec9432d1ee8bee50d19ca29fad50e5634d4daadbc4bb3eaed1d774f1"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/b.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/c.png": {
+      "fingerprint": "a9d1c5c7df15317cc03b776371f50025a761b3c3d47ffb0b7b59979e9f8b29b6",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/c.png": "edb44cab3b4d1693646908f67cd83e1d369ee338eb5e398c69afb69d83ffc297"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/c.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/g.png": {
+      "fingerprint": "9ef3be19c6a86a25275ff07e44b5a970dcdf42f5f0a61712b94c0e6ec75a6e15",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/g.png": "36bb9d23cd20f3c02425f07d6b545577324de65b576e2b94dd822cfb252f50d0"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/g.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/m.png": {
+      "fingerprint": "2d816f7ef67379342124556bb999e361d2c2990b66500ee3e984ad6fffcd2860",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/m.png": "f86d72dbac3fd4a6f16916d8dfb7db6eb6f48f972d6636d13c41ca1fbddb48f5"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/m.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/nyxInsert/L.png": {
+      "fingerprint": "93b24a5268cb72f0d0ab069bb652dc55353d2fe26c7f93859bdd55b86a40a1b9",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/nyxInsert/L.png": "dc9cd0ae570a69b42a7cd6e3424fc8ae0899a24b8b100c5f4a369691770e8925"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/nyxInsert/L.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/nyxInsert/a.png": {
+      "fingerprint": "a3103eadc6d283de625116f92a562a6e110d89060965c566eaf86868a0ee4c21",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/nyxInsert/a.png": "5d6a84dcee962137002d3d9ce79f655b2ed8fb856659b3f8ca9fecf90f5e36a1"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/nyxInsert/a.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/nyxInsert/b.png": {
+      "fingerprint": "7e091c7ab3d0e42fdfbcbc0ed7a89eb6975bfc98c3803036cd138f5e5b986d7d",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/nyxInsert/b.png": "f08d782133dd2ae45fbe1ec241623ba1dbb42946ce8ba503efa9cdb39bb85729"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/nyxInsert/b.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/nyxInsert/c.png": {
+      "fingerprint": "a11ab0f5a6fdd30f86ebd9869f4b5af390522e93c8015f1923dea66d7463553e",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/nyxInsert/c.png": "0846a95ccdbe052e3cb1b45f5e215ccbd927587fbde1a9fb37888b1218e15999"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/nyxInsert/c.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/nyxInsert/g.png": {
+      "fingerprint": "d7b01ca40bbba81fabd97bffd44f7ab3b97c27ba9dc7665c600bf8d506c64c1f",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/nyxInsert/g.png": "4d3e9007c9d78af4558a18b6c4bf3dd7dabeba044dfcf00605fc9f55d8aad44a"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/nyxInsert/g.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/nyxInsert/m.png": {
+      "fingerprint": "3cc796ea125a3ede97ba19323543d1d4be8327dd5eb9e25ae691e91c87895b23",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/nyxInsert/m.png": "f1090cb73019d56ab2b0eecf27e38715417071976c975b122f7460013ad77458"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/nyxInsert/m.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/nyxInsert/r.png": {
+      "fingerprint": "d54ff4d875e72d436680eea556e8790d6e8d7886e2956fc5be0894007b3baf20",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/nyxInsert/r.png": "4067d3be20979cf721287da50baacf18b558070fa101775cb964bc56f9382f43"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/nyxInsert/r.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/nyxInsert/u.png": {
+      "fingerprint": "34d9f4bb25f8d38df6bc5b34eed722fa8d48b6bbc449a7ce26861d10f66e94f4",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/nyxInsert/u.png": "25201105cfe8a23532bcc53ac8d2c8670d1b7e4d14d35ebbd4f2d7f892116e2f"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/nyxInsert/u.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/nyxInsert/w.png": {
+      "fingerprint": "8b718ee4246c922e6725a3a26dd8bcab279362402162c4fe079f070db004bd75",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/nyxInsert/w.png": "857094897a6514a1459bdc400bc6a1c2f1b29397a3ff35e7b7d57d4577189b86"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/nyxInsert/w.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/r.png": {
+      "fingerprint": "00d855eba3a072b0e0df11fd5a9cb12452d3161921d1bf3da7cd7ec503791974",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/r.png": "16154d1c7e18d580516d006b0ba62d5a8743e434aea4266a3e825c881897f41b"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/r.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/u.png": {
+      "fingerprint": "f8b37a40ec6b6d6939fef74627732a82efa28d1abbafc10a22b089170d16e79e",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/u.png": "b555bd341d62a5b2e06842c2f0e59575ffded3160fa59da164b6711e93692a97"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/u.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/w.png": {
+      "fingerprint": "95c371d63b217442cd4a0512d92e0df6301244341e60d3550d7dd5073d0857d4",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/w.png": "85dde91bb3e6020c8e9944511b7108849a2b3fb6de8e9e366bc070c2fd4b2cd0"
+      },
+      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "outcome": "no-change",
+      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/w.png at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
       ]
     }
   }
