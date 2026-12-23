@@ -170,6 +170,9 @@ export function composite(input: CompositeInput): CompositeResult {
       ? { hybridTitleMask: "title" as const }
       : {}),
     sectionColors: decided,
+    hasPinlineMask: maskUrl("pinlines") !== undefined,
+    hasAdventureTitleMask: maskUrl("adventureTitleAndType") !== undefined,
+    isAdventureHybrid: details.isHybrid,
   };
   // A storybook Adventure colours its pages on their own, as the renderer
   // does for a layout with an `adventureRules` mask. A shape has no adventure
@@ -177,10 +180,7 @@ export function composite(input: CompositeInput): CompositeResult {
   const selected =
     maskUrl("adventureRules") !== undefined
       ? kitLayout.selectStorybookFrameLayers(details, "", selectOptions)
-      : kitLayout.selectFrameLayers(details, {
-          ...selectOptions,
-          hasPinlineMask: maskUrl("pinlines") !== undefined,
-        });
+      : kitLayout.selectFrameLayers(details, selectOptions);
 
   const layers: ArtLayer[] = [];
 
