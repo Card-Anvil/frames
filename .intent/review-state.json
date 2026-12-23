@@ -3,52 +3,52 @@
   "baseline": "7a35b7236c5eda9a0ee7abc75aac5f20e4e5c255",
   "items": {
     "skill:packages/frame-kit/skills/psd-import/SKILL.md": {
-      "fingerprint": "099f6c8eea189051623b9f9180071909cc5892f44a0a2d06cacb21cabc0a5960",
+      "fingerprint": "34993a80571a194f4f184e449449dc6b8c5e8f3e8566bcaa5755e30e0869b480",
       "snapshot": {
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
-        "packages/frame-kit/skills/psd-import/SKILL.md": "9a14f418ebd7ec972096c6907e5c3190be0e94e57cc15ed0a1665871df1cd0ef",
-        "packages/frame-kit/skills/psd-import/references/recipe.md": "68c508d3fe24fe5e00b6ab29231431f488950ac2b73e827c37ef8a4e021a7fe8",
+        "packages/frame-kit/skills/psd-import/SKILL.md": "d1a29954bf2780f28d7e9026f24b3d26704a0c3a7c77c7e21b705e10c09e9bb6",
+        "packages/frame-kit/skills/psd-import/references/recipe.md": "9bb07a07628a7064d06b0ccc4e87c05613dd17c375751955582f8878d6bed889",
         "packages/frame-kit/src/cli/psd/assets.test.ts": "8371ab920d4a9f279685a50f93a7a31ea26cbe36a4dc7ff3db1788f922f5f5eb",
-        "packages/frame-kit/src/cli/psd/assets.ts": "188b2c5803e0e2164c7caa5517eb0eed61b7717cbd1227f700c56f1e1267b81c",
+        "packages/frame-kit/src/cli/psd/assets.ts": "c2dfea421eeb27d0c838e1c2499e02a612d1f4eb129d2e7117eb2f6bce08b510",
         "packages/frame-kit/src/cli/psd/command.ts": "14301f852f5d0e924d00b00c03dd2aa749e48c7b871025cbd0b91aa12ac07dda",
         "packages/frame-kit/src/cli/psd/export.test.ts": "4b139698c8c394b12080bf5fa8a069cd246cdb437f8fdad79821a8e229adeaa1",
         "packages/frame-kit/src/cli/psd/export.ts": "20ff509324c6b6d4a100171685dcb2b1a296acb7e30792ad7a4e1bb7b4d4967d",
         "packages/frame-kit/src/cli/psd/png.ts": "dac3540669f68979a4a6e5f9022e8e6177f2498b8d9e9577a49be4a8b2668522",
         "packages/frame-kit/src/cli/psd/recipe.test.ts": "a00c0a2b9431f33a5d22baeb384aea83e09450662d13959d56e060530f708bc3",
-        "packages/frame-kit/src/cli/psd/recipe.ts": "6d54c7e3a49f45214af48ae4af0df65b3e6189c5fb714998f8f659dcdb2dbdec",
+        "packages/frame-kit/src/cli/psd/recipe.ts": "346f1f5336661f92d1c028e4717e029d85e39e9b2c02f08244a03b3b03dd597b",
         "packages/frame-kit/src/layout/frameLayers.ts": "068f69a7f01061b8b931a810a22f427afbf4851e41509dfba419206736d01f3a"
       },
-      "head": "072ea2ccf07acb55dd1375abb16488d3c4901dbf",
-      "outcome": "no-change",
-      "reason": "New frames, redrawn art, a setting and optional schema fields for tokens, Classes, Cases, transforming Sagas and double-faced planeswalkers; the PSD import steps and recipe format are unchanged.",
+      "head": "de7f747c4e336e5466a13155d2c78f974d386412",
+      "outcome": "updated",
+      "reason": "The recipe reference and skill spec say when a frame ships its own rightHalf, which crowns follow since contract 1.29; the set symbol align field is outside the skill",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/frameLayers.ts at 072ea2ccf07acb55dd1375abb16488d3c4901dbf"
+        "Changed: packages/frame-kit/skills/psd-import/SKILL.md, packages/frame-kit/skills/psd-import/references/recipe.md, packages/frame-kit/src/cli/psd/assets.ts, packages/frame-kit/src/cli/psd/recipe.ts at de7f747c4e336e5466a13155d2c78f974d386412"
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "a5d5ff0a0268febb4bea7be7423973777ae87a80b373646d9a02b6d5a040eeeb",
+      "fingerprint": "9ef904c8db0311d74931675e219d9cecd83399a43ea09c3fc006d55b506f4302",
       "snapshot": {
         "_artifacts/domain_map.yaml": "2075725799e1e1556f61a94d1a800f40ec771ac4221a25be65779663a96f536e",
-        "_artifacts/skill_spec.md": "90dc46cb6ca360c2e033ca00403faed9de5060b5b94f681a8cfb4a26c4114eee",
+        "_artifacts/skill_spec.md": "80d628206ffc0c64ddba7f60867ebafd4c43d3232aaf4d5ea71891a1dc5588ea",
         "_artifacts/skill_tree.yaml": "5bf490aa3455044522f06260e6d0c42f1a51ba6ce112f140f8223fb03471e3cf",
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
-        "packages/frame-kit/skills/psd-import/SKILL.md": "9a14f418ebd7ec972096c6907e5c3190be0e94e57cc15ed0a1665871df1cd0ef",
-        "packages/frame-kit/skills/psd-import/references/recipe.md": "68c508d3fe24fe5e00b6ab29231431f488950ac2b73e827c37ef8a4e021a7fe8",
+        "packages/frame-kit/skills/psd-import/SKILL.md": "d1a29954bf2780f28d7e9026f24b3d26704a0c3a7c77c7e21b705e10c09e9bb6",
+        "packages/frame-kit/skills/psd-import/references/recipe.md": "9bb07a07628a7064d06b0ccc4e87c05613dd17c375751955582f8878d6bed889",
         "packages/frame-kit/src/cli/psd/assets.test.ts": "8371ab920d4a9f279685a50f93a7a31ea26cbe36a4dc7ff3db1788f922f5f5eb",
-        "packages/frame-kit/src/cli/psd/assets.ts": "188b2c5803e0e2164c7caa5517eb0eed61b7717cbd1227f700c56f1e1267b81c",
+        "packages/frame-kit/src/cli/psd/assets.ts": "c2dfea421eeb27d0c838e1c2499e02a612d1f4eb129d2e7117eb2f6bce08b510",
         "packages/frame-kit/src/cli/psd/command.ts": "14301f852f5d0e924d00b00c03dd2aa749e48c7b871025cbd0b91aa12ac07dda",
         "packages/frame-kit/src/cli/psd/export.test.ts": "4b139698c8c394b12080bf5fa8a069cd246cdb437f8fdad79821a8e229adeaa1",
         "packages/frame-kit/src/cli/psd/export.ts": "20ff509324c6b6d4a100171685dcb2b1a296acb7e30792ad7a4e1bb7b4d4967d",
         "packages/frame-kit/src/cli/psd/png.ts": "dac3540669f68979a4a6e5f9022e8e6177f2498b8d9e9577a49be4a8b2668522",
         "packages/frame-kit/src/cli/psd/recipe.test.ts": "a00c0a2b9431f33a5d22baeb384aea83e09450662d13959d56e060530f708bc3",
-        "packages/frame-kit/src/cli/psd/recipe.ts": "6d54c7e3a49f45214af48ae4af0df65b3e6189c5fb714998f8f659dcdb2dbdec",
+        "packages/frame-kit/src/cli/psd/recipe.ts": "346f1f5336661f92d1c028e4717e029d85e39e9b2c02f08244a03b3b03dd597b",
         "packages/frame-kit/src/layout/frameLayers.ts": "068f69a7f01061b8b931a810a22f427afbf4851e41509dfba419206736d01f3a"
       },
-      "head": "072ea2ccf07acb55dd1375abb16488d3c4901dbf",
-      "outcome": "no-change",
-      "reason": "New frames, redrawn art, a setting and optional schema fields for tokens, Classes, Cases, transforming Sagas and double-faced planeswalkers; the PSD import steps and recipe format are unchanged.",
+      "head": "de7f747c4e336e5466a13155d2c78f974d386412",
+      "outcome": "updated",
+      "reason": "The recipe reference and skill spec say when a frame ships its own rightHalf, which crowns follow since contract 1.29; the set symbol align field is outside the skill",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/frameLayers.ts at 072ea2ccf07acb55dd1375abb16488d3c4901dbf"
+        "Changed: _artifacts/skill_spec.md, packages/frame-kit/skills/psd-import/SKILL.md, packages/frame-kit/skills/psd-import/references/recipe.md, packages/frame-kit/src/cli/psd/assets.ts, packages/frame-kit/src/cli/psd/recipe.ts at de7f747c4e336e5466a13155d2c78f974d386412"
       ]
     },
     "source:.prettierignore": {
@@ -208,15 +208,15 @@
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "5cf65e154eac23aa21cc939db9e495e0668e1a7cb49d356a07c45a7227ed3ea3",
+      "fingerprint": "7e2c894474abcb2ff591c75ae927bd606c2cab076b13e3a89aa43000ddce1444",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "2389b78854209111a61222e8a41a6fa2aca90b0704b4c44bcf210698b43ddc5c"
+        "packages/frame-kit/src/manifest/contract.ts": "44ec62aa8fd749752d7946594e5546274aa0e10939de609610f14ad60f2af4b4"
       },
-      "head": "64a1d45716648f6d8023635125576514193df5d0",
-      "outcome": "no-change",
-      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "head": "de7f747c4e336e5466a13155d2c78f974d386412",
+      "outcome": "updated",
+      "reason": "The recipe reference and skill spec say when a frame ships its own rightHalf, which crowns follow since contract 1.29; the set symbol align field is outside the skill",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at 64a1d45716648f6d8023635125576514193df5d0"
+        "Changed: packages/frame-kit/src/manifest/contract.ts at de7f747c4e336e5466a13155d2c78f974d386412"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
@@ -280,15 +280,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frame.ts": {
-      "fingerprint": "7f2a6abaee0de730b044db18c1a7f648728907fa7185b42847fbeb836ec2cc72",
+      "fingerprint": "118f809713587a7b8a71decb383d479a147d10f030d120d5369e99566e47297f",
       "snapshot": {
-        "packages/frame-kit/src/schema/frame.ts": "bbd11b8acb4c02bc1cfcf903eddb73ec63262363ad49f022d7a32bb2d63dd13e"
+        "packages/frame-kit/src/schema/frame.ts": "a830241baa8e834ac13f8cd23accdb0ebb03d7a007798d63ff9a14b1bd728638"
       },
-      "head": "64a1d45716648f6d8023635125576514193df5d0",
-      "outcome": "no-change",
-      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "head": "de7f747c4e336e5466a13155d2c78f974d386412",
+      "outcome": "updated",
+      "reason": "The recipe reference and skill spec say when a frame ships its own rightHalf, which crowns follow since contract 1.29; the set symbol align field is outside the skill",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts at 64a1d45716648f6d8023635125576514193df5d0"
+        "Changed: packages/frame-kit/src/schema/frame.ts at de7f747c4e336e5466a13155d2c78f974d386412"
       ]
     },
     "source:packages/frame-kit/src/schema/index.ts": {
@@ -784,15 +784,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frameAssets.ts": {
-      "fingerprint": "defcd39b8bb7d03c9abb922cd22749fe87ba14a1b461abfb5db5e11e3637995f",
+      "fingerprint": "61f75e2b242c580c9459c9f5b06d76490676dbdad856e15b56dbb81196d806b1",
       "snapshot": {
-        "packages/frame-kit/src/schema/frameAssets.ts": "6ac00ea5b03a36a747f8df949c9e6bb3bb873f0b9e88eeeb475f4085877352bc"
+        "packages/frame-kit/src/schema/frameAssets.ts": "db8ee748f1215dd8225506bc322842b98ee1fbfbb0196f4c5ab106bdeca6b3a6"
       },
-      "head": "072ea2ccf07acb55dd1375abb16488d3c4901dbf",
-      "outcome": "no-change",
-      "reason": "New frames, redrawn art, a setting and optional schema fields for tokens, Classes, Cases, transforming Sagas and double-faced planeswalkers; the PSD import steps and recipe format are unchanged.",
+      "head": "de7f747c4e336e5466a13155d2c78f974d386412",
+      "outcome": "updated",
+      "reason": "The recipe reference and skill spec say when a frame ships its own rightHalf, which crowns follow since contract 1.29; the set symbol align field is outside the skill",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frameAssets.ts at 072ea2ccf07acb55dd1375abb16488d3c4901dbf"
+        "Changed: packages/frame-kit/src/schema/frameAssets.ts at de7f747c4e336e5466a13155d2c78f974d386412"
       ]
     },
     "source:packages/frame-kit/src/schema/layout.ts": {
@@ -6194,15 +6194,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/coverage.ts": {
-      "fingerprint": "dd3182c0d791b3b8471676b7e994e9567eab9e7738b789a294ebc9fd42bec83b",
+      "fingerprint": "c2a98efee859e3e8535df7a55d092a08254d0ad58c269b3ea68c1e94198d5302",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "828f2f6c433410ba56bafb2fa60f8ce5132959723e7b187f24e30eee2afa835a"
+        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "ecb95c2adbd89c0e35ee8d60d67b15b509937abace2650b530e594e20a7237ee"
       },
-      "head": "64a1d45716648f6d8023635125576514193df5d0",
-      "outcome": "no-change",
-      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "head": "de7f747c4e336e5466a13155d2c78f974d386412",
+      "outcome": "updated",
+      "reason": "The recipe reference and skill spec say when a frame ships its own rightHalf, which crowns follow since contract 1.29; the set symbol align field is outside the skill",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 64a1d45716648f6d8023635125576514193df5d0"
+        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at de7f747c4e336e5466a13155d2c78f974d386412"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/encodePng.test.ts": {

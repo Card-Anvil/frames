@@ -83,6 +83,15 @@ The report (placements, mask coverage, rightHalf profile and RMS) matched exactl
   Etched, Double Feature and Crimson Fang, rebuilt with `psd assets` from recipes that cut
   against the plain sheet, had no wrong pixels in any two-colour pair.
 
+**A frame's own `rightHalf` (contract 1.29):**
+
+- Evidence: Card Anvil split two-colour crowns, nyx inserts and nickname banners with its own
+  fade whatever a frame shipped, so a frame with its own mask did not match its crown. Sketch
+  prints a paint splatter that runs through both.
+- Decision: the app now splits those with the layout's `rightHalf` too. The skill still says to
+  ship none by default; the reference names the exception, a join that is not a plain fade.
+- Verification: Sketch rendered in Card Anvil with a splatter mask against its MH2 printing.
+
 **Remaining:** none recorded. A fresh-consumer run of the skill has not been done.
 
 ## Coverage and batch history
@@ -96,3 +105,5 @@ The report (placements, mask coverage, rightHalf profile and RMS) matched exactl
   against frame-kit 0.9.0 plus `sectionColors`; for the next minor release.
 - Described the shared crown shape, the marker render and gold title bars in `psd-import`,
   against frame-kit 0.14.1 plus the shared shape; for the next release.
+- Described when a frame ships its own `rightHalf` in `psd-import`, against frame-kit 0.15.0 plus
+  contract 1.29; for the next release.
