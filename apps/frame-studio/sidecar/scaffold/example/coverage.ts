@@ -19,7 +19,7 @@ const EXEMPT_FIELDS: Readonly<Record<string, string>> = {
   textFillThreshold: "deprecated: planeswalker abilities fill their box",
   // Added after the frame-kit the template pins (`template/package.json.tmpl`), which is the
   // oldest a frame from the example is offered to: there, a frame using it would not
-  // type-check. Show it, and drop this, once the template pins a frame-kit that has it.
+  // type-check. Show each, and drop it here, once the template pins a frame-kit that has it.
   hybrid: "newer than the frame-kit the template pins",
   backTallBoxes: "newer than the frame-kit the template pins",
   backTwoAbilityBoxes: "newer than the frame-kit the template pins",
@@ -36,6 +36,7 @@ const EXEMPT_FIELDS: Readonly<Record<string, string>> = {
   reminderFontSize: "newer than the frame-kit the template pins",
   reminder: "newer than the frame-kit the template pins",
   dividerSpan: "newer than the frame-kit the template pins",
+  align: "newer than the frame-kit the template pins",
 };
 
 /** Layouts the example does not draw, and why. Every other layout must be in it. */
