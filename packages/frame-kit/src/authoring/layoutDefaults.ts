@@ -69,6 +69,19 @@ export function withCollectorInfoDefaults<T extends LayoutConfig>(
           collectorInfo: config.backBoxes.collectorInfo ?? collectorInfo,
         }
       : undefined,
+    backTallBoxes: config.backTallBoxes
+      ? {
+          ...config.backTallBoxes,
+          collectorInfo: config.backTallBoxes.collectorInfo ?? collectorInfo,
+        }
+      : undefined,
+    backTwoAbilityBoxes: config.backTwoAbilityBoxes
+      ? {
+          ...config.backTwoAbilityBoxes,
+          collectorInfo:
+            config.backTwoAbilityBoxes.collectorInfo ?? collectorInfo,
+        }
+      : undefined,
     sagaFrontBoxes: config.sagaFrontBoxes
       ? {
           ...config.sagaFrontBoxes,

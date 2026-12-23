@@ -14,6 +14,8 @@ describe("layoutSlots", () => {
     expect(byKind("boxes")).toEqual([
       "backBoxes",
       "backCreatureBoxes",
+      "backTallBoxes",
+      "backTwoAbilityBoxes",
       "boxes",
       "creatureBoxes",
       "flipsidePtBoxes",
@@ -35,6 +37,7 @@ describe("layoutSlots", () => {
     expect(byKind("masks")).toEqual([
       "backCreatureMasks",
       "backMasks",
+      "backTallMasks",
       "compositeMasks",
       "creatureMasks",
       "masks",
@@ -86,7 +89,7 @@ describe("layoutSlots", () => {
 
   it("boxSlots is the boxes subset", () => {
     expect(boxSlots().every((slot) => slot.kind === "boxes")).toBe(true);
-    expect(boxSlots()).toHaveLength(12);
+    expect(boxSlots()).toHaveLength(14);
   });
 });
 

@@ -67,6 +67,8 @@ const COLLECTOR_BOX_SETS = new Set([
   "boxes",
   "tallBoxes",
   "backBoxes",
+  "backTallBoxes",
+  "backTwoAbilityBoxes",
   "creatureBoxes",
   "backCreatureBoxes",
   "flipsidePtBoxes",

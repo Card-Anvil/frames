@@ -929,6 +929,14 @@ export const LayoutConfigSchema = z.object({
   /** Text box positions for the back face of double-faced cards. */
   backBoxes: CardBoxesSchema.optional(),
   /**
+   * `tallBoxes`, `twoAbilityBoxes` and `tallMasks` for a planeswalker on the
+   * back face, whose title or text colors differ from the front's. Each one
+   * left out is the front's. Used only with `backFrameAssets`.
+   */
+  backTallBoxes: CardBoxesSchema.optional(),
+  backTwoAbilityBoxes: CardBoxesSchema.optional(),
+  backTallMasks: LayoutMasksSchema.optional(),
+  /**
    * Boxes to use instead of `boxes`/`backBoxes` (or their saga-front/back
    * counterparts below) when the textless creature frame is in play — it
    * repositions the type/setSymbol/pt boxes. See `renderCardToCanvas.ts`.
@@ -1027,6 +1035,9 @@ export const TemplateConfigSchema = z.object({
   // can name one too, for that layout alone: Borderless's "Adventure" setting
   // set to "inset" draws an Adventure from `alternateLayouts.inset.adventure`.
   // The frame variant wins where both name a config for the card's layout.
+  // Failing both, a variant named for the card's double-faced frame effect
+  // (`DFC_ICON_EFFECTS`) draws it: `alternateLayouts.originpwdfc.transform_planeswalker` is M15's
+  // Magic Origins planeswalkers, whose backs are printed unlike the rest.
   alternateLayouts: z
     .record(z.string(), z.partialRecord(LayoutEnum, LayoutConfigSchema))
     .optional(),

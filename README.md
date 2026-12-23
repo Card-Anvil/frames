@@ -260,12 +260,15 @@ other edges each runs on under the frame, as a lone art does.
 The card has one art, placed by `boxes.art`.
 
 `config.alternateLayouts` holds named variants selected by a template setting —
-this is how Borderless offers its textless variants.
+this is how Borderless offers its textless variants. One named for a card's
+double-faced frame effect draws the cards that have it, with no setting: M15's
+`originpwdfc` holds the Magic Origins planeswalkers, whose backs are light.
 
 A `LayoutConfig` carries `boxes` and `frameAssets` (both required) plus optional
 parallel sets the renderer picks between: `backBoxes` for the far face,
 `creatureBoxes` when the card has power/toughness, `tallBoxes` for four-ability
-planeswalkers, the `sagaFront*`/`sagaBack*` families for transforming sagas, and
+planeswalkers (and `backTallBoxes` for one on a back face), the
+`sagaFront*`/`sagaBack*` families for transforming sagas, and
 so on. The commented schema in
 [`packages/frame-kit/src/schema/frame.ts`](packages/frame-kit/src/schema/frame.ts)
 is the reference for what each one does.
