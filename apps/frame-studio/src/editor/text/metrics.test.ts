@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import {
   PREVIEWABLE,
   PT_TO_PX,
+  asDrawnIn,
   boxFont,
   isPreviewable,
   ptToPx,
@@ -87,5 +88,23 @@ describe("boxFont", () => {
     expect(
       boxFont("type", { textAlign: "center", letterSpacing: 7 }),
     ).toMatchObject({ align: "center", letterSpacing: 7 });
+  });
+});
+
+describe("a box with its own weight or capitals", () => {
+  it("swaps the weight and keeps a nickname's slant", () => {
+    expect(boxFont("type", {}).fontStyle).toBe("bold");
+    expect(boxFont("type", { fontWeight: "normal" }).fontStyle).toBe("normal");
+    expect(boxFont("nicknameTitle", { fontWeight: "bold" }).fontStyle).toBe(
+      "italic bold",
+    );
+    expect(boxFont("nicknameTitle", { fontWeight: "normal" }).fontStyle).toBe(
+      "italic",
+    );
+  });
+
+  it("draws capitals only when asked", () => {
+    expect(asDrawnIn({}, "Time Lord")).toBe("Time Lord");
+    expect(asDrawnIn({ uppercase: true }, "Time Lord")).toBe("TIME LORD");
   });
 });

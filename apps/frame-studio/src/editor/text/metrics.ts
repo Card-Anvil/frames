@@ -42,7 +42,7 @@ export const isPreviewable = (key: string): key is PreviewableBox =>
  */
 interface BoxTextSpec {
   readonly family: string;
-  readonly fontStyle: "bold" | "italic" | "normal";
+  readonly fontStyle: "bold" | "italic" | "italic bold" | "normal";
   readonly align: "left" | "center" | "right";
 }
 
@@ -68,12 +68,33 @@ export interface BoxFontFields {
   readonly fontFamily?: string;
   readonly textAlign?: "left" | "center" | "right";
   readonly letterSpacing?: number;
+  readonly fontWeight?: "normal" | "bold";
 }
+
+/** `fontStyle` in the weight a box asks for (`fontWeight`), if it does. */
+function inWeight(
+  fontStyle: BoxTextSpec["fontStyle"],
+  weight: BoxFontFields["fontWeight"],
+): BoxTextSpec["fontStyle"] {
+  if (weight === undefined) {
+    return fontStyle;
+  }
+  if (fontStyle.startsWith("italic")) {
+    return weight === "bold" ? "italic bold" : "italic";
+  }
+  return weight;
+}
+
+/** A line as its box draws it: in capitals when the box asks for them. */
+export const asDrawnIn = (
+  box: { readonly uppercase?: boolean },
+  text: string,
+): string => (box.uppercase === true ? text.toUpperCase() : text);
 
 /**
  * How the renderer sets a box's line: the box's own `fontFamily`, else the
  * renderer's for that box, as `drawCardToStage` does for every one of them;
- * its style; its own `textAlign`, else the box's default; and its own
+ * its style, in the box's own `fontWeight` if it has one; its own `textAlign`, else the box's default; and its own
  * `letterSpacing` in px, which at the authored size, the size drawn here, the
  * renderer applies as it is.
  */
@@ -89,7 +110,7 @@ export function boxFont(
   const spec = SPECS[key];
   return {
     family: box.fontFamily ?? spec.family,
-    fontStyle: spec.fontStyle,
+    fontStyle: inWeight(spec.fontStyle, box.fontWeight),
     align: box.textAlign ?? spec.align,
     letterSpacing: box.letterSpacing ?? 0,
   };

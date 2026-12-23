@@ -15,11 +15,16 @@ import { FrameSchema } from "../schema/frame.js";
  *   render with reduced fidelity.
  *
  * Version history:
- * - 1.29: added the optional `align` on the set symbol box, which centers a
- *   narrow symbol in it or puts it on the left; and a layout's own
- *   `rightHalf` mask now splits its two-color crowns, nyx inserts and
- *   nickname banners too. An older app keeps the symbol on the right and
- *   splits those three with its own fade.
+ * - 1.29: added, all optional:
+ *   - `align` on the set symbol box, which centers a narrow symbol in it or
+ *     puts it on the left;
+ *   - `uppercase` and `fontWeight` on text boxes, which draw a one-line field
+ *     in capitals and in a weight other than its own.
+ *
+ *   A layout's own `rightHalf` mask now splits its two-color crowns, nyx
+ *   inserts and nickname banners too. An older app keeps the symbol on the
+ *   right, draws text as written in the field's own weight, and splits those
+ *   three with its own fade.
  * - 1.28: added the optional `reminder` box, where a Saga's reminder text is
  *   set when the frame prints it apart from the chapters, and `dividerSpan` on
  *   a layout's `sagaConfig`, where its dividers run. An older app sets the

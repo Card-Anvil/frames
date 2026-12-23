@@ -21,6 +21,8 @@ export interface TextBox extends Bounds {
   textAlign?: "left" | "center" | "right";
   letterSpacing?: number;
   fontFamily?: string;
+  uppercase?: boolean;
+  fontWeight?: "normal" | "bold";
   opacity?: number;
   shadow?: boolean;
   shadowOffsetX?: number;
