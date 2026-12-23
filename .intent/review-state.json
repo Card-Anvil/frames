@@ -3,7 +3,7 @@
   "baseline": "7a35b7236c5eda9a0ee7abc75aac5f20e4e5c255",
   "items": {
     "skill:packages/frame-kit/skills/psd-import/SKILL.md": {
-      "fingerprint": "e2053b5f7d659eb079a65302644e9347382652cbbdd97ec0c956858749946242",
+      "fingerprint": "1e8b9f6f58fda7f839e13072deb96e5c518ea1fb2964cf35b1e99e5a806b1135",
       "snapshot": {
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
         "packages/frame-kit/skills/psd-import/SKILL.md": "9a14f418ebd7ec972096c6907e5c3190be0e94e57cc15ed0a1665871df1cd0ef",
@@ -16,17 +16,17 @@
         "packages/frame-kit/src/cli/psd/png.ts": "dac3540669f68979a4a6e5f9022e8e6177f2498b8d9e9577a49be4a8b2668522",
         "packages/frame-kit/src/cli/psd/recipe.test.ts": "a00c0a2b9431f33a5d22baeb384aea83e09450662d13959d56e060530f708bc3",
         "packages/frame-kit/src/cli/psd/recipe.ts": "6d54c7e3a49f45214af48ae4af0df65b3e6189c5fb714998f8f659dcdb2dbdec",
-        "packages/frame-kit/src/layout/frameLayers.ts": "3548e13d4458ee24e9e5ed08c44766e3976a195710f81670cc4bf79c1e7e74d5"
+        "packages/frame-kit/src/layout/frameLayers.ts": "8ae8c6da5b790ac98e26cf6b97c03e126c5ceb83827c845610f4dd290d91eb13"
       },
-      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
       "outcome": "no-change",
-      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/frameLayers.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+        "Changed: packages/frame-kit/src/layout/frameLayers.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "3b64d46d31f8de7480ff1d2531f2cc662738fc7e0dc15aab2669397f1e078fc5",
+      "fingerprint": "812e52aa7ab5a9d4723cb5754dbde48038d88ac836a7fcfdfbe19ab09de6b0b4",
       "snapshot": {
         "_artifacts/domain_map.yaml": "2075725799e1e1556f61a94d1a800f40ec771ac4221a25be65779663a96f536e",
         "_artifacts/skill_spec.md": "90dc46cb6ca360c2e033ca00403faed9de5060b5b94f681a8cfb4a26c4114eee",
@@ -42,13 +42,13 @@
         "packages/frame-kit/src/cli/psd/png.ts": "dac3540669f68979a4a6e5f9022e8e6177f2498b8d9e9577a49be4a8b2668522",
         "packages/frame-kit/src/cli/psd/recipe.test.ts": "a00c0a2b9431f33a5d22baeb384aea83e09450662d13959d56e060530f708bc3",
         "packages/frame-kit/src/cli/psd/recipe.ts": "6d54c7e3a49f45214af48ae4af0df65b3e6189c5fb714998f8f659dcdb2dbdec",
-        "packages/frame-kit/src/layout/frameLayers.ts": "3548e13d4458ee24e9e5ed08c44766e3976a195710f81670cc4bf79c1e7e74d5"
+        "packages/frame-kit/src/layout/frameLayers.ts": "8ae8c6da5b790ac98e26cf6b97c03e126c5ceb83827c845610f4dd290d91eb13"
       },
-      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
       "outcome": "no-change",
-      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/frameLayers.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+        "Changed: packages/frame-kit/src/layout/frameLayers.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
       ]
     },
     "source:.prettierignore": {
@@ -64,15 +64,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "cad9e914488766b0a6f843c1738906c105eec736cc6a5354127214efe525359a",
+      "fingerprint": "7d02b533f82b700a6ac3efba266f58e473a1998fff0fbd39744ed8bf9f865eb7",
       "snapshot": {
-        "README.md": "82d594c6e835f1786a1bc18917ba16cfcf5eb2b1f0b1f0ff8559e39fca57be74"
+        "README.md": "d2140c866657a215d4ae747e0382cdb99d4421738108732e1b5f539a26915b9a"
       },
-      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
       "outcome": "no-change",
-      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: README.md at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+        "Changed: README.md at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -184,15 +184,15 @@
       ]
     },
     "source:packages/frame-kit/src/layout/frameLayers.test.ts": {
-      "fingerprint": "1e682dcd6efaf8768ad0769c27c52ae1ca2cb010802f158a9642abd0782a4324",
+      "fingerprint": "2d37ab3aea0ee295b89dd42d10ada384dcf22963a9c921e9bd3628728663c32f",
       "snapshot": {
-        "packages/frame-kit/src/layout/frameLayers.test.ts": "0367e83bdbe6b977f4e9c401bd638ef496898279882969e9a4bc9bc2080c2fe3"
+        "packages/frame-kit/src/layout/frameLayers.test.ts": "b361e3db0786210f60be4858c0b2855f412aebe3833dd6455bd8a90229b9bdcd"
       },
-      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
       "outcome": "no-change",
-      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/frameLayers.test.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+        "Changed: packages/frame-kit/src/layout/frameLayers.test.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
       ]
     },
     "source:packages/frame-kit/src/layout/index.ts": {
@@ -208,15 +208,15 @@
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "bb069322c07012d907b134facc989f603ca8e5bed5c892d575c43e90f66f5619",
+      "fingerprint": "cba7f0a472193acb9d439ac5a71cb01dc75934ceaec381503499d5f730c1b56a",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "e34d0071920c0294ff3a26c2a2a39cb476d0fb8a78969934ec237d8f4351937d"
+        "packages/frame-kit/src/manifest/contract.ts": "70a3f183f312dadd5d3b48bb8aeef389bb2308461acad188c7e6f8e6666bb20e"
       },
-      "head": "7cf4dacbc2a35785331bbef8930970998a045631",
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
       "outcome": "no-change",
-      "reason": "Adds one optional planeswalker knob, documented in the schema and contract history; the skills describe neither the planeswalker knobs nor the contract version.",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at 7cf4dacbc2a35785331bbef8930970998a045631"
+        "Changed: packages/frame-kit/src/manifest/contract.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
@@ -304,15 +304,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/sectionColors.ts": {
-      "fingerprint": "d3eea8f9914b5aa3b878e1d53c7de8d8c8c947b94f2cf6285fec2b6435c3fab7",
+      "fingerprint": "01faf55a7aa51e3248bfa87b4a0a34d8c1b95a98f58890477fd22d7aca5b1e85",
       "snapshot": {
-        "packages/frame-kit/src/schema/sectionColors.ts": "8b7e0089d651be30da7a706644914d962c74dfbcdd36a5f6b5bb3c367915aff0"
+        "packages/frame-kit/src/schema/sectionColors.ts": "89434d4525fd520a3d5ca3b0ed8bd3010a6f2e1ee2fa1a34b61d6eeb99bd6683"
       },
-      "head": "dc6205c0302ac3881808c2056659fb1de6d967ee",
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
       "outcome": "no-change",
-      "reason": "Re-recorded after merging trunk's crown cutting. This PR's hybrid condition on RenderCondition lets a sectionColors rule reach hybrids and halve a base, Retro gains a Multicolor Frame setting, and Frame Studio falls back on a shared right-half mask. psd-import already tells authors to ship no rightHalf and says nothing about sectionColors rules or render conditions, and trunk's crown guidance is untouched, so no skill guidance changes.",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/sectionColors.ts at dc6205c0302ac3881808c2056659fb1de6d967ee"
+        "Changed: packages/frame-kit/src/schema/sectionColors.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
       ]
     },
     "source:packages/frame-studio/src/lib/composite.test.ts": {
@@ -694,26 +694,28 @@
       "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
     },
     "source:packages/frame-borderless/src/index.test.ts": {
-      "fingerprint": "dac4c58df208bd5c18150ee07427be63363032db496bd3d366cc6d3792d7b5d1",
+      "fingerprint": "89564a754a8bf4d096ab815dd41b3245395d39f3220fe9c442b1a0f17fdba051",
       "snapshot": {
-        "packages/frame-borderless/src/index.test.ts": "92870835fe68898c7daf8fa29fd419fa679a7b4cd459b26eda858d9afe8eb3ed"
+        "packages/frame-borderless/src/index.test.ts": "09ec2b7a7bf0245ccd793263e459a43aaff0c53f3fce125323dcd198bef1d553"
       },
-      "head": "939c4a93769315c7188fae535f3a6fe2ad5934fd",
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
       "outcome": "no-change",
-      "reason": "Art, boxes and masks of the planeswalker layouts only; no schema, helper or workflow the skills describe changed.",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/index.test.ts at 939c4a93769315c7188fae535f3a6fe2ad5934fd"
+        "Changed: packages/frame-borderless/src/index.test.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
       ]
     },
     "source:packages/frame-borderless/src/index.ts": {
-      "fingerprint": "dcb9e2390eca6e4ffa727c8a7ef5d94346085bcb9e0ab2a52d1e0cec8f901da1",
+      "fingerprint": "4b5bc8a820c3815e77ba47ceb01eb010d0978e9dbb611d60f5b13f1768711524",
       "snapshot": {
-        "packages/frame-borderless/src/index.ts": "16981da3042c648c6f43dc7e1a3eb2583e34f91f0f170d8ce4bf6100af9b0c3e"
+        "packages/frame-borderless/src/index.ts": "b40ff28332e7934c0148af3a929192ee726a0b2e1fad20a92d0b4090e2f9e528"
       },
-      "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
       "outcome": "no-change",
-      "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/index.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
     },
     "source:packages/frame-borderless/src/station/badges/index.ts": {
       "fingerprint": "4e1f71cdcf36cddb22f7498b82f34ced06aab6eb0dcdddb142f0f9754192dcb1",
@@ -782,15 +784,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frameAssets.ts": {
-      "fingerprint": "d1a602877694fff1ade99629e34137d6735a5ce81f6624104ffff12a5ca35a17",
+      "fingerprint": "e2be044bc61b6811bf46f22e976f42a1ea017e7b14e7a8e183695ff9727923e8",
       "snapshot": {
-        "packages/frame-kit/src/schema/frameAssets.ts": "08e14bd440fe51197ffc10ef9d07562513a341d8acb2283ee80c0cb0b5938221"
+        "packages/frame-kit/src/schema/frameAssets.ts": "488a47fd56960977478d10ba8d99a6bd9650a70a06a4fbab69d0ba77c6b7c0da"
       },
-      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
       "outcome": "no-change",
-      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frameAssets.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+        "Changed: packages/frame-kit/src/schema/frameAssets.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
       ]
     },
     "source:packages/frame-kit/src/schema/layout.ts": {
@@ -2730,15 +2732,15 @@
       ]
     },
     "source:apps/frame-studio/src/editor/lib/composite.ts": {
-      "fingerprint": "2487e67a46bd570d71170931b45115bea6652bfdfb80330f7906f2d747060348",
+      "fingerprint": "3bf8933b1703b47a6fd5844a7f9ef25b0134fb08184e532f133d263f7d35c8bd",
       "snapshot": {
-        "apps/frame-studio/src/editor/lib/composite.ts": "e6a8d15ea3d31d39c1542703d9559de4e7ebd96cc81ba9d7b5035241f9d4ed2d"
+        "apps/frame-studio/src/editor/lib/composite.ts": "fd9f3fe68f5e52bfc1e9a8f7673a8e88a29c0101839c2e76c0a5e233da36828d"
       },
-      "head": "dc6205c0302ac3881808c2056659fb1de6d967ee",
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
       "outcome": "no-change",
-      "reason": "Re-recorded after merging trunk's crown cutting. This PR's hybrid condition on RenderCondition lets a sectionColors rule reach hybrids and halve a base, Retro gains a Multicolor Frame setting, and Frame Studio falls back on a shared right-half mask. psd-import already tells authors to ship no rightHalf and says nothing about sectionColors rules or render conditions, and trunk's crown guidance is untouched, so no skill guidance changes.",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/lib/composite.ts at dc6205c0302ac3881808c2056659fb1de6d967ee"
+        "Changed: apps/frame-studio/src/editor/lib/composite.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
       ]
     },
     "source:apps/frame-studio/src/editor/lib/frameModel.test.ts": {
@@ -6186,15 +6188,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/coverage.ts": {
-      "fingerprint": "54cd3ff90d92a20014b344f58cfd0f581b8959f8d31ec582be936c44ad795c97",
+      "fingerprint": "b1215d16400160190c9ef113c48432c24a07c68a74a7e7943d1e1cd2f172b905",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "2aed2b6e577a805b3cc10ba3a56738ecf53de1ffa41e5d36744c48f8c2acc67a"
+        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "a811c76ae1ce95743952e2fdc82a5438f236c83cf9f7fedb9b5ebdd4980e4b38"
       },
-      "head": "7cf4dacbc2a35785331bbef8930970998a045631",
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
       "outcome": "no-change",
-      "reason": "Adds one optional planeswalker knob, documented in the schema and contract history; the skills describe neither the planeswalker knobs nor the contract version.",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 7cf4dacbc2a35785331bbef8930970998a045631"
+        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/encodePng.test.ts": {
@@ -6654,27 +6656,27 @@
       ]
     },
     "source:packages/frame-m15/src/index.test.ts": {
-      "fingerprint": "d3dacbb95c43420c9eff0011810355b3924582ca9e0f25e47cf5897189c0f48e",
+      "fingerprint": "7dcb12661f6127bb22840173e3d4c56f26eb71ae4ca0c3ffb0c961fe1acf80cd",
       "snapshot": {
-        "packages/frame-m15/src/index.test.ts": "e7b951e68e229f95db38b01f0cf5f065fa828f9561e3dbb985b2bb11eaf16ffe"
+        "packages/frame-m15/src/index.test.ts": "8d505edba7aa80c199ed88609a4adc5f8595e87ee7ede044ba00ea53e02f0cbf"
       },
-      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
       "outcome": "no-change",
-      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.test.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+        "Changed: packages/frame-m15/src/index.test.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
       ]
     },
     "source:packages/frame-m15/src/index.ts": {
-      "fingerprint": "bf45fef9105bb800978882f59b16fc0ff25b9d5ec41aa537158d116cd55ad988",
+      "fingerprint": "b7386e6839ca7ce2aaedcee2a9a031bb34d326ef1ec24b812790f8fb8f366cb7",
       "snapshot": {
-        "packages/frame-m15/src/index.ts": "a6e2a3f0a4c2ebceb722edfd5b21e878ed2451f39cc0d3a9dfd5540ecff1ebda"
+        "packages/frame-m15/src/index.ts": "de29a273cab997f3bfae33037fb3802a91694e1f866b135f84b18f2d2444e0b3"
       },
-      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
       "outcome": "no-change",
-      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+        "Changed: packages/frame-m15/src/index.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
       ]
     },
     "source:packages/frame-m15/src/mdfc/config.ts": {
@@ -12267,6 +12269,1410 @@
       "reason": "Art, boxes and masks of the planeswalker layouts only; no schema, helper or workflow the skills describe changed.",
       "evidence": [
         "Changed: packages/frame-m15/src/planewalker/tall/a.png at 939c4a93769315c7188fae535f3a6fe2ad5934fd"
+      ]
+    },
+    "source:packages/frame-borderless/src/adventureStorybooks/L.png": {
+      "fingerprint": "365642d9ad3c0e335754e1195671022b0483d27695fbd65c1233ad8332155db1",
+      "snapshot": {
+        "packages/frame-borderless/src/adventureStorybooks/L.png": "80b1ef90e7645a8dce9ea38d9e623318adb115064f6aaac873e8430412cf8672"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/adventureStorybooks/L.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/adventureStorybooks/a.png": {
+      "fingerprint": "d1317564427b5e6e32339fc985837421c208f07f3c01b3e2cd04d9bf5cb4c79b",
+      "snapshot": {
+        "packages/frame-borderless/src/adventureStorybooks/a.png": "5c100b882c1a190d29d2b470f14850bd98f9b9e4da97e4038a01fc4151bd6afe"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/adventureStorybooks/a.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/adventureStorybooks/b.png": {
+      "fingerprint": "25114818fe901dc452471cba382d95f94918edab75f7ed8abb5a3ecacb1ed0f9",
+      "snapshot": {
+        "packages/frame-borderless/src/adventureStorybooks/b.png": "34ffb5228008f6a73294bbe43c847bb67aa521608aec76668b68df8b51a33377"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/adventureStorybooks/b.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/adventureStorybooks/c.png": {
+      "fingerprint": "4a52f6b926c725cbb4396f3968ab462998646f28189ed6cb78e9bd8b7720985c",
+      "snapshot": {
+        "packages/frame-borderless/src/adventureStorybooks/c.png": "281ed0b4ceacb95e1b4988e7059b7f51d4a9716767d6662d6e58827365c2a4f4"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/adventureStorybooks/c.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/adventureStorybooks/config.ts": {
+      "fingerprint": "1fac9635f7f1ffd72458202a0e62ae28e2fc8b00ee8b991d4a543a552f3229e1",
+      "snapshot": {
+        "packages/frame-borderless/src/adventureStorybooks/config.ts": "c1dcf6c6c57cffb11fa955abb1c0c2917e93b7bc30b5c5b5bdb1b6620a99e93e"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/adventureStorybooks/config.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/adventureStorybooks/g.png": {
+      "fingerprint": "8f989b66d566577c30c1b0bcb461e0d49bf8099781fc81f506852ffee1d691db",
+      "snapshot": {
+        "packages/frame-borderless/src/adventureStorybooks/g.png": "8e017492e8c9e6cfb10aac3445e849561869bb323672380f4722c71185c864b5"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/adventureStorybooks/g.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/adventureStorybooks/m.png": {
+      "fingerprint": "69b6ae9ef3845d9a15cb95d67db1cf153c7f81c203537424c010662184a26671",
+      "snapshot": {
+        "packages/frame-borderless/src/adventureStorybooks/m.png": "c4f43198b37b265c6d651914b605932b9cbaf5108de211c32484a5a2714dfa1d"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/adventureStorybooks/m.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/adventureStorybooks/r.png": {
+      "fingerprint": "bd7408b3cb1c5379fda5ed3d2c38f00c4569b2f3aab845ea21c295a122ae0f92",
+      "snapshot": {
+        "packages/frame-borderless/src/adventureStorybooks/r.png": "80673aa54b6f184644a81ce5b16741f30970ed5b33339bba58c5b3d54adcd5fc"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/adventureStorybooks/r.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/adventureStorybooks/u.png": {
+      "fingerprint": "4fbd0fe7fd865e62ae2577b60be04d51415bf7506c95bc2a974c44518d421f39",
+      "snapshot": {
+        "packages/frame-borderless/src/adventureStorybooks/u.png": "14d7ad899e4762a264de23eaf76fe8792995f9ab6a942a4a09bab9220d846210"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/adventureStorybooks/u.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/adventureStorybooks/w.png": {
+      "fingerprint": "1618407e31c2e17cbc74f3303d223ceaa94597353fbe4d32fc92a51395bf4d35",
+      "snapshot": {
+        "packages/frame-borderless/src/adventureStorybooks/w.png": "99f709c4a79ea0c2407e14e36574ef0ef41bdf0125b0c3029214df03ba991390"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/adventureStorybooks/w.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/inset/config.ts": {
+      "fingerprint": "eb6c35ea717f61a04b4fa80ff6e581f170d0787478e08e56e5785b5e57b7cedc",
+      "snapshot": {
+        "packages/frame-borderless/src/inset/config.ts": "2c8e4f4651ab8f63261a14cb6b00990b33b40724b04490e981be2c56d86ff09a"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/inset/config.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/omen/L.png": {
+      "fingerprint": "7140df07aeb389f73df2c80fe4cce64b916adcc527ba93622bead0369321e151",
+      "snapshot": {
+        "packages/frame-borderless/src/omen/L.png": "aa06785ef0112f277b266cf44150347fec4fbe1c687745e454e6c8b0f6a6461f"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/omen/L.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/omen/a.png": {
+      "fingerprint": "a6f9dc721d14e3c657a3c8656a336420798226fad4f04e403429d96781e6cce6",
+      "snapshot": {
+        "packages/frame-borderless/src/omen/a.png": "6910c3eb9b1bddc3ecfd721c848a201817e5d873692e6e6e7124303db92aefc3"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/omen/a.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/omen/b.png": {
+      "fingerprint": "203c8dae98690d804517f0a301770b40467af3d426f7f98670205d548a0996f1",
+      "snapshot": {
+        "packages/frame-borderless/src/omen/b.png": "11a03b801f08295b6a319cc8550619a65dc15d424f3cbaac989aed0d9f965d1e"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/omen/b.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/omen/base.ts": {
+      "fingerprint": "2d380007b5bfed572ad3ab5f4a67a5df1cf2501be528d12e7f6a017a9ced1d21",
+      "snapshot": {
+        "packages/frame-borderless/src/omen/base.ts": "65ffc06d881fb65c8df65b8e82752e65a4255c87819560c5d696d33d314d7700"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/omen/base.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/omen/c.png": {
+      "fingerprint": "a24bc2a59a3742e7450e1315ce0ee81b9d49ad3162846e96b9784640b35c7502",
+      "snapshot": {
+        "packages/frame-borderless/src/omen/c.png": "814a9f5294bb6f3eb084785d50e1a3102a8c83aa3d87913b37c37c6fdeba6d50"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/omen/c.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/omen/config.ts": {
+      "fingerprint": "7c9d3e2c28057ec9038fe333b19a506d9b724d4b8e86fcea8aa61a3c8c12b6df",
+      "snapshot": {
+        "packages/frame-borderless/src/omen/config.ts": "c17ad9bb6d27b26b689789f5d6562a3c272cc899f0aeea956e3d4eda3efff963"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/omen/config.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/omen/g.png": {
+      "fingerprint": "9cdfc160e0495cc7964c90047f2ac6c93b34d5d7976f6638749f6d18d82320b2",
+      "snapshot": {
+        "packages/frame-borderless/src/omen/g.png": "f56f7d3155b0e0d624ef10534cd087a4bc0e085b9ea59e89ef41d4e168352bb8"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/omen/g.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/omen/m.png": {
+      "fingerprint": "3dee901125c2a2c5f03c94f675277ba70464d31b362346ffdc44786579c411b7",
+      "snapshot": {
+        "packages/frame-borderless/src/omen/m.png": "f9510a35e153182caa05a6b5cb3a35c29d84e2636b153904d396c20ba89686cd"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/omen/m.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/omen/masks/adventureRules.png": {
+      "fingerprint": "1520121d260ae0cffea8bf971ed4cb83b3468b43b84f2949510bc4c66b1ebbd3",
+      "snapshot": {
+        "packages/frame-borderless/src/omen/masks/adventureRules.png": "a2984168a1a468d158740ea7f0e664bfa8e8eae72586bebee43fe7dc06fe05f1"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/omen/masks/adventureRules.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/omen/masks/adventureRulesRight.png": {
+      "fingerprint": "752ed3d6443ba7ca30363dfd92539c6bbae96dbef5a6f1cd72266e0f38d12846",
+      "snapshot": {
+        "packages/frame-borderless/src/omen/masks/adventureRulesRight.png": "f91922efbea76edecd38fdd2d5ac8793dcf92847bee6b0414927f31314e87eba"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/omen/masks/adventureRulesRight.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/omen/masks/adventureTitleAndType.png": {
+      "fingerprint": "a9ad7989cc0030bfacf5067ace35d9aa10f0a0542f38b688547ce46b3182f5a1",
+      "snapshot": {
+        "packages/frame-borderless/src/omen/masks/adventureTitleAndType.png": "eccbc836e8718f8b5f099fde9509455fefa254c05ba862c5c8c8999132df7ee5"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/omen/masks/adventureTitleAndType.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/omen/masks/index.ts": {
+      "fingerprint": "3cc39f6a0a6400a3d3c6880076959a66a07a06fd8837b71f8098c1156394d9ae",
+      "snapshot": {
+        "packages/frame-borderless/src/omen/masks/index.ts": "119488319ed1bc7941f6d46d1e916c3c47b71d338cdfc2b36762b38e5b465941"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/omen/masks/index.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/omen/masks/legendary.png": {
+      "fingerprint": "1460c12d1640a886772c4b3c3700667d940094a75e5db5d3107597df7dcf25bf",
+      "snapshot": {
+        "packages/frame-borderless/src/omen/masks/legendary.png": "a01db8e0d9c0763a755ee2a7ec20f92a63316afbc110102749c5051d997e0339"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/omen/masks/legendary.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/omen/masks/noBorder.png": {
+      "fingerprint": "cde108565464b516cae63fbe30d3195e359cc4b271324317596eb48eb8eb8d5b",
+      "snapshot": {
+        "packages/frame-borderless/src/omen/masks/noBorder.png": "af743ad0d77a763be67ed492c8a8e05be8ed3aeb4d092862383993fdebcca6ba"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/omen/masks/noBorder.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/omen/masks/pinlines.png": {
+      "fingerprint": "bc076c0a40e84f71af4970c78b6099de42268c96310b8b8819cd25cc0c734e9a",
+      "snapshot": {
+        "packages/frame-borderless/src/omen/masks/pinlines.png": "8aed77d03e3baa4e753349a79f0efe0288edde189332e94df8f008903c0f46b7"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/omen/masks/pinlines.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/omen/masks/rules.png": {
+      "fingerprint": "569ec2a38f272f9c688c7bfc973b67a2221b892a0c044d004c9cb01ca86e4d5e",
+      "snapshot": {
+        "packages/frame-borderless/src/omen/masks/rules.png": "d6c1c13bb22a481e4dd1ea22a67904fe0d3a368cc582b120c13daadd2acb9beb"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/omen/masks/rules.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/omen/masks/rulesRight.png": {
+      "fingerprint": "6278f886106520ca4dd568eec7d9744f3afe76dab0d6762a571debf5c0460443",
+      "snapshot": {
+        "packages/frame-borderless/src/omen/masks/rulesRight.png": "b2b86609051881496665dacfbe5795690e87efbaa78e869cb2f527dc4e10281e"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/omen/masks/rulesRight.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/omen/r.png": {
+      "fingerprint": "16a5b11045eb428bc7e08a11a08a750e4cd064cea6559b14eefb1a557d865755",
+      "snapshot": {
+        "packages/frame-borderless/src/omen/r.png": "938b9d9d7db26245fefd0dc2b9036bc75bd5c544d770d787e960cf9335444c1b"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/omen/r.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/omen/u.png": {
+      "fingerprint": "0129c56d67436ff7c9250949103aa55e6307f29919b099b0cbb6983017edc864",
+      "snapshot": {
+        "packages/frame-borderless/src/omen/u.png": "41b9b9361596eb4f68f26e8ace37f735a094332a3be1d51fd1b49246d726819e"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/omen/u.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/omen/w.png": {
+      "fingerprint": "c147627840657347c08ea1dacec3482c446467e73c9e0e8036530d4e3d83788e",
+      "snapshot": {
+        "packages/frame-borderless/src/omen/w.png": "bde176ca2a873d6c121d85819d6a730aaf2b27902bac2c01ef7a4cec42d979b4"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/omen/w.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/prepare/L.png": {
+      "fingerprint": "b99355126be2c30ee1c45049e9f06628d9816280803dc83f4b50b3e112cebadf",
+      "snapshot": {
+        "packages/frame-borderless/src/prepare/L.png": "592324ddb312947ecb70f48149ac97894593a40276df957962ff9da53dc04aaa"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/prepare/L.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/prepare/a.png": {
+      "fingerprint": "c8f8a47270447a69f4c6e5025ea2b299d20eb51855d3a1b24e28c7bedc276cf6",
+      "snapshot": {
+        "packages/frame-borderless/src/prepare/a.png": "29733aa6b1a9e05bf44df2a4747b2f219bb087b229092229502e9cac5aa04b26"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/prepare/a.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/prepare/b.png": {
+      "fingerprint": "bdd6687b54d17e0e20960915be8555c0e45e8f33f3c52fd169a03f864be3dfc1",
+      "snapshot": {
+        "packages/frame-borderless/src/prepare/b.png": "7da6985b112aed8b4757ac696b5d986dc8e6f750f6dbb693986fffa6600ca78e"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/prepare/b.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/prepare/base.ts": {
+      "fingerprint": "17c226a9f6663417c05ef3ffc9fec5a224084ca5079e18fe5aa6a130e934bfd3",
+      "snapshot": {
+        "packages/frame-borderless/src/prepare/base.ts": "65ffc06d881fb65c8df65b8e82752e65a4255c87819560c5d696d33d314d7700"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/prepare/base.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/prepare/c.png": {
+      "fingerprint": "1c39bfefea5e4b56a9c683af2a60446503f2b6ad99fcb8fb5482da186ccef4ff",
+      "snapshot": {
+        "packages/frame-borderless/src/prepare/c.png": "02ebdaa640783d3a547a1925579d870179e530850b13c284355b030bd36bf387"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/prepare/c.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/prepare/config.ts": {
+      "fingerprint": "c64029df5d26ccda521ad5aacd301e9eb41606133429e3a47825cc4e67c518ba",
+      "snapshot": {
+        "packages/frame-borderless/src/prepare/config.ts": "867629a80a278d099a5c96914c73e6b38d8264c172513521a4a31d97c326e58e"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/prepare/config.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/prepare/g.png": {
+      "fingerprint": "e54337897f6410d3d914c79c5d2dc5232ec807df54a607300bc12f48f713b5ff",
+      "snapshot": {
+        "packages/frame-borderless/src/prepare/g.png": "59c529b2711d60e9754f5690e33e21629d0dd3f3d972b4ee0f0ed9fcd3f70df7"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/prepare/g.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/prepare/m.png": {
+      "fingerprint": "9bcbe16fc2e11bae8149de20029f719eac04f24686088b5099fc0e011c4fd166",
+      "snapshot": {
+        "packages/frame-borderless/src/prepare/m.png": "5dea969d64bb90fbc026de3ad3f1b0b3f454a392b4b3e05b483f9142100ceb1c"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/prepare/m.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/prepare/masks/adventureRules.png": {
+      "fingerprint": "5fbc1a4c6dbecdb1ee82d3ade811357d99e62787dfefe1985d9b03eaeb9278fb",
+      "snapshot": {
+        "packages/frame-borderless/src/prepare/masks/adventureRules.png": "da7616ed9eada884b5c31f0b390e44fedda46bea3d9a35e653dcbd294874c583"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/prepare/masks/adventureRules.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/prepare/masks/adventureRulesRight.png": {
+      "fingerprint": "a2e57644afa08b6e6ab21a416356f05f5a4acee1ed21be07f286ecb82aacd89b",
+      "snapshot": {
+        "packages/frame-borderless/src/prepare/masks/adventureRulesRight.png": "dc64dd8b462f369d30a4c431198818dc97d8e9a83ceaedc5b23485dfb0f3c83f"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/prepare/masks/adventureRulesRight.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/prepare/masks/adventureTitleAndType.png": {
+      "fingerprint": "419177f21aaf2c6f751c997c3b00a121bb7a27908c469ed06f3738465cb4fb66",
+      "snapshot": {
+        "packages/frame-borderless/src/prepare/masks/adventureTitleAndType.png": "824cd17b266611000ee5857d9dea55b634b2ccf8d562712bb42c48f6136a493c"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/prepare/masks/adventureTitleAndType.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/prepare/masks/index.ts": {
+      "fingerprint": "197794abb78adf7189f47cbe1b8e824e4c9457d8e9e4f7fa392f60ae5f0e804d",
+      "snapshot": {
+        "packages/frame-borderless/src/prepare/masks/index.ts": "119488319ed1bc7941f6d46d1e916c3c47b71d338cdfc2b36762b38e5b465941"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/prepare/masks/index.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/prepare/masks/legendary.png": {
+      "fingerprint": "49ab7ce2b49c68fd80687a41282753f6e01c72c904f698bd657ce0b3bc8b884d",
+      "snapshot": {
+        "packages/frame-borderless/src/prepare/masks/legendary.png": "3726e0e6976b3f592a0842a4b4f5b79e0a449865cfd7443df91897c6cda53fc3"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/prepare/masks/legendary.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/prepare/masks/noBorder.png": {
+      "fingerprint": "9b61fe9c7d8c7e106afca1803c2f202db08cbd6954a3e8ec71aa13a5c80ba8aa",
+      "snapshot": {
+        "packages/frame-borderless/src/prepare/masks/noBorder.png": "47adbbe3fe250be7515c9fa7802f926388311922c0b4133b914af076c20cf6d4"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/prepare/masks/noBorder.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/prepare/masks/pinlines.png": {
+      "fingerprint": "990535a20f1457600ab068a86d3261f674f5695d30807b81e07b3cbeddd2f014",
+      "snapshot": {
+        "packages/frame-borderless/src/prepare/masks/pinlines.png": "4c1b82b236960a969876609ba321dd6700c65e4fb36087d1788bab6296aaa8b5"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/prepare/masks/pinlines.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/prepare/masks/rules.png": {
+      "fingerprint": "3d48ccd6a2db3f0b373e1433ea1ef8d9f0e073ed083c0fb330122e4c4e06744c",
+      "snapshot": {
+        "packages/frame-borderless/src/prepare/masks/rules.png": "925eab025613919fc3a559a28ffc72642383647fb410ab8919c0a64e033a1d99"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/prepare/masks/rules.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/prepare/masks/rulesRight.png": {
+      "fingerprint": "43894ef3fa73215d1f0d36091f0660f401c5c77427d3553a1c803b40e86e67ff",
+      "snapshot": {
+        "packages/frame-borderless/src/prepare/masks/rulesRight.png": "5a46641d86fd17fd4de8bfd14104b17be85c0a517d9ab4997b4a20ec3b46ad78"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/prepare/masks/rulesRight.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/prepare/r.png": {
+      "fingerprint": "6187cd1b9850b88f6a34be7936b89ee30bb91a08f449875b70563d783733aa68",
+      "snapshot": {
+        "packages/frame-borderless/src/prepare/r.png": "88f1584a139a99857152b70f6a8b8e18daa0f9f87ef70883760b29ad2122f966"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/prepare/r.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/prepare/u.png": {
+      "fingerprint": "0675c7b7a24eea4214932466f02a38eb24a3bb72e171c470445bc9141018a448",
+      "snapshot": {
+        "packages/frame-borderless/src/prepare/u.png": "f1e21412cc9e7144f375b2d74adb62594eea79ec1a9d3ee7574f7da60ed77a4f"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/prepare/u.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-borderless/src/prepare/w.png": {
+      "fingerprint": "da6af5411bd147cd78923455b9f6599076e70721eecdcee7e71fdae25d7d7bb4",
+      "snapshot": {
+        "packages/frame-borderless/src/prepare/w.png": "aebbfb842d11782b1ce1b3bbf7ef7235138eae75f29ae0228493dc0d18154de4"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/prepare/w.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/adventure/L.png": {
+      "fingerprint": "d93b34a3762a81234ca48e93ae6d064e678f5561d6e9d1f8494325dbd7c5d834",
+      "snapshot": {
+        "packages/frame-m15/src/adventure/L.png": "9f92457537fb9d86ea9f07bae537858b8aba9c6a963ba816141b4a79ba58908e"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/adventure/L.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/adventure/a.png": {
+      "fingerprint": "6c7166c1bee335c49ed75ae372601c9035b6545374caa5f17a992559e7f9f290",
+      "snapshot": {
+        "packages/frame-m15/src/adventure/a.png": "a4c0784775b2e53748333b867e1f5a80749e88b5d14fb31c187a7df495d601dd"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/adventure/a.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/adventure/b.png": {
+      "fingerprint": "a3a4198573acd64052d00b202c63d3730f7d9ed2a1b00ad461ead183aaf921f9",
+      "snapshot": {
+        "packages/frame-m15/src/adventure/b.png": "f086d83dae3b7aef04b71825f0338ee1baf1389d1bdd2ddd12cf296842985690"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/adventure/b.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/adventure/base.ts": {
+      "fingerprint": "512601ce171c9d2ae0f928590d03ea40c5441579866cc592743897ebbd6b4b87",
+      "snapshot": {
+        "packages/frame-m15/src/adventure/base.ts": "72fdeb2822061d279ec18bc1b48c4ac02869d553b74a228873754ff7f44e2ae0"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/adventure/base.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/adventure/c.png": {
+      "fingerprint": "86943647062dd45fd9fe12367aa807c0dc8a3d8d7481a4106714638c056d6dba",
+      "snapshot": {
+        "packages/frame-m15/src/adventure/c.png": "8cc95aa6548178772ec7e12120d74ee2cbeda61a56c93a8b6db5c7eff8642c21"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/adventure/c.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/adventure/config.ts": {
+      "fingerprint": "7d072523d446cd0373e4f010562685abcd57370a6facfa60458c77f5fbfc0036",
+      "snapshot": {
+        "packages/frame-m15/src/adventure/config.ts": "c6dd62eab6f4223bed3de26e837c6853d52aeb52e7ebcfb3f1ff30a423fe4d23"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/adventure/config.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/adventure/g.png": {
+      "fingerprint": "fa0831e81b8772dd5b22436b6324e7d55a4572df14b1515bc720e282e553e39d",
+      "snapshot": {
+        "packages/frame-m15/src/adventure/g.png": "4838f25ba4cf500b4cf941279061c8e6cc6088027cfe37f2423803f61d8f96ec"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/adventure/g.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/adventure/land/b.png": {
+      "fingerprint": "d044b7140b7c4aad523a003d9f8a8c2d6cfe65c994ac4c301849371bd3294641",
+      "snapshot": {
+        "packages/frame-m15/src/adventure/land/b.png": "60fcf3d3f92819352d807a9bfa10a84d29d3a777832632e61e9eaf75e0715c96"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/adventure/land/b.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/adventure/land/g.png": {
+      "fingerprint": "871a688382046fe520c805b4f398fdcabe5db47e5ec91ffe4bf72fefe68c6ca6",
+      "snapshot": {
+        "packages/frame-m15/src/adventure/land/g.png": "781afe00acdc6cc4f730bacc9ee3c732304b27dccf608d670779242fd28f0ff8"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/adventure/land/g.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/adventure/land/index.ts": {
+      "fingerprint": "8dfb1b39e8c1dadbffd09e7c50a191ea2e19926bd4e5c9b71d31b9387579460c",
+      "snapshot": {
+        "packages/frame-m15/src/adventure/land/index.ts": "cc4da8d63bf17c6bfea9d018812ebd4fab022a477bded2079757dcc49d73506c"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/adventure/land/index.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/adventure/land/m.png": {
+      "fingerprint": "36fa31ab9c2f28364e788437d7844053a503bb395534523ce2b1f41b4862ab7e",
+      "snapshot": {
+        "packages/frame-m15/src/adventure/land/m.png": "0668bd7f8289f57caa39ed438b9455cadb9a07bff2c4b4ab05e11b665c1cc3ab"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/adventure/land/m.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/adventure/land/r.png": {
+      "fingerprint": "624ca9dccaa1a6ba9321ae95c6733afd104f1567a0f74618f42f952442058f9a",
+      "snapshot": {
+        "packages/frame-m15/src/adventure/land/r.png": "fe7581849fd8fd0e72eeb9466f33287f671ea7eab9aab234fb1f5d4b2019a287"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/adventure/land/r.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/adventure/land/u.png": {
+      "fingerprint": "3c53a9f6ef4cfa77c685e79118eb9268c74c16b7bee3173e3972146017960d04",
+      "snapshot": {
+        "packages/frame-m15/src/adventure/land/u.png": "858cde2c351611bbed0e51793307afcd53ce35be8f271b934f6b12e7164b1af5"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/adventure/land/u.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/adventure/land/w.png": {
+      "fingerprint": "2908fc16b90e8c2b9194af7ba15743d07262242f55082f9acd3f367beb11da16",
+      "snapshot": {
+        "packages/frame-m15/src/adventure/land/w.png": "af196e207a334699753971760992291e890a316bf69076b36bd75ce0130d80a8"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/adventure/land/w.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/adventure/m.png": {
+      "fingerprint": "2e985a4a00efc67ed813d5fc0ca1f2ff41ece9e3c60312e28570abc1ee47b8f4",
+      "snapshot": {
+        "packages/frame-m15/src/adventure/m.png": "0d39e734e9910112917218fdf945811832e89a6e53a40ba094e2b34a1aea6b2a"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/adventure/m.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/adventure/masks/adventureRules.png": {
+      "fingerprint": "6c9c2d6c2c18149b9333a0f6a835ff728abaa1ae8ca2a83fbfd0fb2b01a81952",
+      "snapshot": {
+        "packages/frame-m15/src/adventure/masks/adventureRules.png": "88aaafb1e9dc44158fffa354219d6754e77ac160d6156a2b5b30a38b90ba2f2a"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/adventure/masks/adventureRules.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/adventure/masks/adventureRulesRight.png": {
+      "fingerprint": "a7b0e71abf7710ed17f2f18e972e821dc0f1559c5e9e0a7ab601448a6edb12d9",
+      "snapshot": {
+        "packages/frame-m15/src/adventure/masks/adventureRulesRight.png": "4e7c943810ed87a6b372160f52f765abf77e0691b09e56ee67ec3bc2d4d85686"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/adventure/masks/adventureRulesRight.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/adventure/masks/border.png": {
+      "fingerprint": "147a5f17137bbf19573fb253797adaa5068b71ff666f4f6a5d868a84dd472b0d",
+      "snapshot": {
+        "packages/frame-m15/src/adventure/masks/border.png": "baf4750fbf8931f02468933f4fcb4d251e1dea023b197e061905e0e986a12e2e"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/adventure/masks/border.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/adventure/masks/borderFull.png": {
+      "fingerprint": "99dbaf277721d398abab1d7db930cd44e9caa575a74428b2e5cd615cfcb9bd2a",
+      "snapshot": {
+        "packages/frame-m15/src/adventure/masks/borderFull.png": "933d3cbb7f33d351c0d249848f5ad59de29cb3028fedd2a291de9eab1c639d1a"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/adventure/masks/borderFull.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/adventure/masks/index.ts": {
+      "fingerprint": "fb996da8a5fca18c0c07d8b0ddf7c4b61c50362e94c6fca30510313e348b7210",
+      "snapshot": {
+        "packages/frame-m15/src/adventure/masks/index.ts": "51c7be81ff623018b26ad9b0468279d6b503acb70b785d471d46952d26531472"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/adventure/masks/index.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/adventure/masks/pinlines.png": {
+      "fingerprint": "ecc33caef715e6800f6403e9f716dfa2449f308c5cb878c2dabf56ae9eb439de",
+      "snapshot": {
+        "packages/frame-m15/src/adventure/masks/pinlines.png": "f61a3526e6afb09479ea2ed2bb1d7e28fd66831a2fc11c24aaf33e01a263b187"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/adventure/masks/pinlines.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/adventure/masks/rules.png": {
+      "fingerprint": "f182012e886cb1e50147856e8cc7e0805470ec346d39cdf2f47d27abe3cea8ad",
+      "snapshot": {
+        "packages/frame-m15/src/adventure/masks/rules.png": "0faad37c146437e093b823f0535a7d366d0348d1deb0a631e6d291f6a9db0890"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/adventure/masks/rules.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/adventure/masks/rulesRight.png": {
+      "fingerprint": "8cd433f54228ade69a6c7d1a5264299c57228391eca9132f56dc93ca958fb522",
+      "snapshot": {
+        "packages/frame-m15/src/adventure/masks/rulesRight.png": "340dad328b7635dcdb84c81424857a56eedbd22d1f6c30d0ab13f73aa42480eb"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/adventure/masks/rulesRight.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/adventure/masks/wings.png": {
+      "fingerprint": "23bb3cf6409453caba80c3a5e034506daaf88372cc8b71be14a175fa5de8083b",
+      "snapshot": {
+        "packages/frame-m15/src/adventure/masks/wings.png": "42ba2b1893bd0076efb40d69686c9199b3cbb866f75ef6f12b166887cfea3115"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/adventure/masks/wings.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/adventure/r.png": {
+      "fingerprint": "70b6f2a059f75e0c66afc94b86d23e19d9452d7c74cb9dcc0da712079c48f4ee",
+      "snapshot": {
+        "packages/frame-m15/src/adventure/r.png": "d7f3c2f78ef7b3dbcb788ea9135b84fd31f08ee41ea7d9fe6f60fb5fc4ae9c71"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/adventure/r.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/adventure/u.png": {
+      "fingerprint": "3427e87b662b8599a94e2fa57eaf8bf1ca63d9040171cddf87ae25f598d41e87",
+      "snapshot": {
+        "packages/frame-m15/src/adventure/u.png": "2ddee7b0696c4b59194c17d1ec00f29e87763b65718620f27c590455d5934cdd"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/adventure/u.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/adventure/v.png": {
+      "fingerprint": "bdc4770abec96d17815ebd213b717319bbc120a6902b32994c14aee1ab9c7cbb",
+      "snapshot": {
+        "packages/frame-m15/src/adventure/v.png": "d88b6c2eab5fdb6fa0cc52da52b5783d31241d562900474794a6f42d7606a3b5"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/adventure/v.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/adventure/w.png": {
+      "fingerprint": "9aaba25b887f4ff169dae5af703d1bb8ee1366ac1a8c6283e913750eb71998ce",
+      "snapshot": {
+        "packages/frame-m15/src/adventure/w.png": "6d82565faf0575b9ee92caa688ff0d4746fb5e3666f34dd3f409afd37626a06c"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/adventure/w.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/omen/L.png": {
+      "fingerprint": "9f5e0b7413f6984219107db210b71183ad0e266f88115b88d4ee230f5217c4f6",
+      "snapshot": {
+        "packages/frame-m15/src/omen/L.png": "6d689b2270c7e2f30374e47266a9715c005b1060c825b32dc4ebeb49edb84422"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/omen/L.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/omen/a.png": {
+      "fingerprint": "66fe82194d816360182a675fd8380b24e77a428aadaf461488fce6e306674b47",
+      "snapshot": {
+        "packages/frame-m15/src/omen/a.png": "81e184e47aec76fa5db499e36d420e3ce4306b9c6d75f8fd137a63f8d60cfe1f"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/omen/a.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/omen/b.png": {
+      "fingerprint": "3bad99906062452c259f18ed7116180425b2d68bf35a29eae75cbcff580bff8b",
+      "snapshot": {
+        "packages/frame-m15/src/omen/b.png": "3ab13bbe06b08a775df56bf0e1a9e73323be55581a767cfdda54ac11fb29c003"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/omen/b.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/omen/base.ts": {
+      "fingerprint": "c60a949b7de764352b6587fb5add98aafebef4c569df55821d255db54f7401b5",
+      "snapshot": {
+        "packages/frame-m15/src/omen/base.ts": "72fdeb2822061d279ec18bc1b48c4ac02869d553b74a228873754ff7f44e2ae0"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/omen/base.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/omen/c.png": {
+      "fingerprint": "1c20d8911e9c4b30310535671a201ee552f23f4dbc10ac19d607d16065aed702",
+      "snapshot": {
+        "packages/frame-m15/src/omen/c.png": "8391e8cf83ae381b606496b1535429905611aa8acd39fa8a6579d9b80c4575c7"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/omen/c.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/omen/config.ts": {
+      "fingerprint": "b7d3689df7679b5c25824e9841665fbfa6bdfea28968d943d58834c4f7345609",
+      "snapshot": {
+        "packages/frame-m15/src/omen/config.ts": "fc2bd7407d7e2a3de4ecec9147c2df66e82faf5146e6266010a87412145b12b7"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/omen/config.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/omen/g.png": {
+      "fingerprint": "eca4be6b0b48f5823a835727f35cb3cf6c289757d3bd97f57950f895c9fbb1d0",
+      "snapshot": {
+        "packages/frame-m15/src/omen/g.png": "c5f5253d62516cbc1206770964a4c56b67091244a7548276a5850af0c4cde249"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/omen/g.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/omen/m.png": {
+      "fingerprint": "9b240f99b80564b582b03d863dafbe4694e6b3954a283682734b45872e1f9f69",
+      "snapshot": {
+        "packages/frame-m15/src/omen/m.png": "af2e8dc1012ae27fd1fbca267659552ab5f845a7100459696aa2f944a1b8d39c"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/omen/m.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/omen/masks/adventureRules.png": {
+      "fingerprint": "5081bec335213402db62c19a6d1fd42214f00560060856eafd4b4d22490e63f7",
+      "snapshot": {
+        "packages/frame-m15/src/omen/masks/adventureRules.png": "a2984168a1a468d158740ea7f0e664bfa8e8eae72586bebee43fe7dc06fe05f1"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/omen/masks/adventureRules.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/omen/masks/adventureRulesRight.png": {
+      "fingerprint": "13283cb162689b5e9e62c4239a31eecad702319246ab575b9847b7a5a8d707e1",
+      "snapshot": {
+        "packages/frame-m15/src/omen/masks/adventureRulesRight.png": "f91922efbea76edecd38fdd2d5ac8793dcf92847bee6b0414927f31314e87eba"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/omen/masks/adventureRulesRight.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/omen/masks/adventureTitleAndType.png": {
+      "fingerprint": "ed6cba6b59897856966ab99b52518f5f9475005d2eec388308bf31136dade80c",
+      "snapshot": {
+        "packages/frame-m15/src/omen/masks/adventureTitleAndType.png": "eccbc836e8718f8b5f099fde9509455fefa254c05ba862c5c8c8999132df7ee5"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/omen/masks/adventureTitleAndType.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/omen/masks/index.ts": {
+      "fingerprint": "649e9541d8dc5f85fb881a80535d14375237ae8d7666403db4a7ea081bcaf4ac",
+      "snapshot": {
+        "packages/frame-m15/src/omen/masks/index.ts": "727aad26802a3c5b9c5dc8b9f1451d79216e1eefabe51584e11f335a21e28b10"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/omen/masks/index.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/omen/masks/pinlines.png": {
+      "fingerprint": "95809169aba33b07db200e692999b8f7afd7cf44fd3b8161c6c3eb33c4d25895",
+      "snapshot": {
+        "packages/frame-m15/src/omen/masks/pinlines.png": "795cf8321c83392ed79da98b1930e2d63058c16e9069e2d6d9199d48517dea4c"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/omen/masks/pinlines.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/omen/masks/rules.png": {
+      "fingerprint": "551e2b24b9069226574cfa01bab20e05272ec3392e202227bcf5d89b303b93af",
+      "snapshot": {
+        "packages/frame-m15/src/omen/masks/rules.png": "d6c1c13bb22a481e4dd1ea22a67904fe0d3a368cc582b120c13daadd2acb9beb"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/omen/masks/rules.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/omen/masks/rulesRight.png": {
+      "fingerprint": "d40ea5c7a3da2ce61fc2026aef2992200665090d440c4b06855353f636616910",
+      "snapshot": {
+        "packages/frame-m15/src/omen/masks/rulesRight.png": "b2b86609051881496665dacfbe5795690e87efbaa78e869cb2f527dc4e10281e"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/omen/masks/rulesRight.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/omen/r.png": {
+      "fingerprint": "625a58ab378da78bfc0c15c469b51c40d08197a2d46100f955a77567e55fb276",
+      "snapshot": {
+        "packages/frame-m15/src/omen/r.png": "9320412296ee32b76c9ee506db5605eebbe99ccc0c55e22ae474d3e8c411a677"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/omen/r.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/omen/u.png": {
+      "fingerprint": "fd7cbe58e3cf5ccbf689081abaf06ac08a340166fec55b2d52acb0ca0cde9a13",
+      "snapshot": {
+        "packages/frame-m15/src/omen/u.png": "a34310c74c033172b9b6d46111d09f0e52d49a3d39783330a6489c0fb10e724e"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/omen/u.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/omen/v.png": {
+      "fingerprint": "ec9fa68ee05767471cabb2aa0ddc5a78c8ad8e09602fa01253004251bef8b2bb",
+      "snapshot": {
+        "packages/frame-m15/src/omen/v.png": "fbcb53fa99bf2d3a433207ed40b724ae6b615cea57fff8a11d3fd14b5951c394"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/omen/v.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/omen/w.png": {
+      "fingerprint": "735718f9102d4160de0776f0b4d4115c81d1be5e8f3e48f210a31cc1b061e591",
+      "snapshot": {
+        "packages/frame-m15/src/omen/w.png": "644d19b82d562c2b142108fe42f6fca6becb9170f574484c0957c2a9a9c0d40d"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/omen/w.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/prepare/L.png": {
+      "fingerprint": "b1be3259b043a8c9b758664f88004bbca0953dc8c3792122971daa5ae016f11a",
+      "snapshot": {
+        "packages/frame-m15/src/prepare/L.png": "06d74dc0a56d9c4a273a35dcfa4ff3b489ea7d76d5de0cfcd3b81a933a89ac96"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prepare/L.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/prepare/a.png": {
+      "fingerprint": "f1953134eeea63819bd34f9fbfa8ae74fc4c14812a7651917c2277696f46ca3d",
+      "snapshot": {
+        "packages/frame-m15/src/prepare/a.png": "58d2121b5c7aef2f971f79a1ccc4ddd9b70663f94328a15bc27a6691a55acae4"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prepare/a.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/prepare/b.png": {
+      "fingerprint": "941572ac3489b89f3d2f032410da1e38251b6efd0a2d2888ac5a0c7bfea36537",
+      "snapshot": {
+        "packages/frame-m15/src/prepare/b.png": "8d06b206534ce85b567e0c2c5a59fb07ac38250285a072012196e893aaf3bb43"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prepare/b.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/prepare/base.ts": {
+      "fingerprint": "5c4621ce59a12c71ca20e0c2d16acfdbb0bba5f1565d5540cefa31d718f0c453",
+      "snapshot": {
+        "packages/frame-m15/src/prepare/base.ts": "72fdeb2822061d279ec18bc1b48c4ac02869d553b74a228873754ff7f44e2ae0"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prepare/base.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/prepare/c.png": {
+      "fingerprint": "b38b7a948849e19422a67bd1e9f49d2fa3eb2d0d1cab1ce90bc47c2e711a6526",
+      "snapshot": {
+        "packages/frame-m15/src/prepare/c.png": "190884342fc3ccfd432811cdd047018d5d999fec75dad7e46a233f60dc3cb150"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prepare/c.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/prepare/config.ts": {
+      "fingerprint": "c1dba66ed621678a03282651be4d5a859a110ef4064750df71c00da0e666e873",
+      "snapshot": {
+        "packages/frame-m15/src/prepare/config.ts": "e0ba08fea4b366118dce461de6740c1b87e54113a7b610aba28244f7530cd361"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prepare/config.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/prepare/g.png": {
+      "fingerprint": "8ce44d650de525b5f1d58b54871cc1cd0c545074b764bc2752f340698b0dcbe5",
+      "snapshot": {
+        "packages/frame-m15/src/prepare/g.png": "637a73ecb012338056741f7f952af565b81e184409b71ec6fd8c1a6f77e40413"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prepare/g.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/prepare/m.png": {
+      "fingerprint": "6187e8b9d60deb6cfd9dad6e530f954d14813dcd77643fb15e135305a801cc74",
+      "snapshot": {
+        "packages/frame-m15/src/prepare/m.png": "bf1ef7d7aa81f354489dbd93cad588741758a3afcd6c5b20f5ff281854ae70f0"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prepare/m.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/prepare/masks/adventureRules.png": {
+      "fingerprint": "a3cc090f3d71e5d26c451285b27c3b50c085fdb36e53b6709149991f125f0002",
+      "snapshot": {
+        "packages/frame-m15/src/prepare/masks/adventureRules.png": "da7616ed9eada884b5c31f0b390e44fedda46bea3d9a35e653dcbd294874c583"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prepare/masks/adventureRules.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/prepare/masks/adventureRulesRight.png": {
+      "fingerprint": "0ef9ebca8b82a779a99a9d0904be908ba3d5633e92a625344664070795c66134",
+      "snapshot": {
+        "packages/frame-m15/src/prepare/masks/adventureRulesRight.png": "dc64dd8b462f369d30a4c431198818dc97d8e9a83ceaedc5b23485dfb0f3c83f"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prepare/masks/adventureRulesRight.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/prepare/masks/adventureTitleAndType.png": {
+      "fingerprint": "031748584ec9effe1244278154049395cc160dd440bc24f12bf527064650ed35",
+      "snapshot": {
+        "packages/frame-m15/src/prepare/masks/adventureTitleAndType.png": "824cd17b266611000ee5857d9dea55b634b2ccf8d562712bb42c48f6136a493c"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prepare/masks/adventureTitleAndType.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/prepare/masks/index.ts": {
+      "fingerprint": "08b57f0b40ae190c0e31606f81f74b5fbb70ad4be5a254d03ef95bbf96f6908c",
+      "snapshot": {
+        "packages/frame-m15/src/prepare/masks/index.ts": "727aad26802a3c5b9c5dc8b9f1451d79216e1eefabe51584e11f335a21e28b10"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prepare/masks/index.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/prepare/masks/pinlines.png": {
+      "fingerprint": "fcd9cbfc55c9342c81b93ce43228806823f352ec43b5f99ea409a33f421a70d9",
+      "snapshot": {
+        "packages/frame-m15/src/prepare/masks/pinlines.png": "a5f186d2279d99859bcf1e1cd26f7044a4eae0da00603b21c3678b8dadafb3f4"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prepare/masks/pinlines.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/prepare/masks/rules.png": {
+      "fingerprint": "c3da1982dab526b03c4d3b5a919af2993bf7d139ca3a4f5ea36472e76e388f46",
+      "snapshot": {
+        "packages/frame-m15/src/prepare/masks/rules.png": "925eab025613919fc3a559a28ffc72642383647fb410ab8919c0a64e033a1d99"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prepare/masks/rules.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/prepare/masks/rulesRight.png": {
+      "fingerprint": "010b80ab5983a1408b4389816e76ae4a3edcb68a08d11dc187a23e206ffc8cfb",
+      "snapshot": {
+        "packages/frame-m15/src/prepare/masks/rulesRight.png": "5a46641d86fd17fd4de8bfd14104b17be85c0a517d9ab4997b4a20ec3b46ad78"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prepare/masks/rulesRight.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/prepare/r.png": {
+      "fingerprint": "9f67cb7accaed81255542c14104bc13d763d4a9a0d82a2d745990ebdbfc434a8",
+      "snapshot": {
+        "packages/frame-m15/src/prepare/r.png": "322489bedb71dc901918ebbf9032bc906a53cdee69e42be33d6cc606cb5d96e9"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prepare/r.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/prepare/u.png": {
+      "fingerprint": "be53448008666f5251917bfb06d95188e721f448cd733b50be1c8942c75f4e1b",
+      "snapshot": {
+        "packages/frame-m15/src/prepare/u.png": "ae63273702fd40a40f03601227d05ccf0b4c6339e46d9fedb96763e3be5f0a08"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prepare/u.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/prepare/v.png": {
+      "fingerprint": "300e495bfefcd37728ca0a4154294f2a691f66ae3a519b72845bd02f459ac4f9",
+      "snapshot": {
+        "packages/frame-m15/src/prepare/v.png": "a0ce2a1e1f9ce804c27345116fa040345515a787d2addcaa24f09ce840eb6e6e"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prepare/v.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+      ]
+    },
+    "source:packages/frame-m15/src/prepare/w.png": {
+      "fingerprint": "51bdfd9b84488fc7eda3b367f7af8ee39aaa914a442ab62a5f48a7aa39c5dd8d",
+      "snapshot": {
+        "packages/frame-m15/src/prepare/w.png": "10db4d87f01309c02cc1ae9dfca58c86d048c4602cb87123541b02be21cc2c27"
+      },
+      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "outcome": "no-change",
+      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prepare/w.png at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
       ]
     }
   }
