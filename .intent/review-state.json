@@ -208,15 +208,15 @@
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "ba18b8a2b7da75488c03298f98803b6042f6835a52b6bf64c7e26295d65d977c",
+      "fingerprint": "bb069322c07012d907b134facc989f603ca8e5bed5c892d575c43e90f66f5619",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "8444c04dc468d2fa2b036645074456d1fef8b1e229144decd736d5ee43b2a822"
+        "packages/frame-kit/src/manifest/contract.ts": "e34d0071920c0294ff3a26c2a2a39cb476d0fb8a78969934ec237d8f4351937d"
       },
-      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "head": "7cf4dacbc2a35785331bbef8930970998a045631",
       "outcome": "no-change",
-      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "reason": "Adds one optional planeswalker knob, documented in the schema and contract history; the skills describe neither the planeswalker knobs nor the contract version.",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+        "Changed: packages/frame-kit/src/manifest/contract.ts at 7cf4dacbc2a35785331bbef8930970998a045631"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
@@ -280,15 +280,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frame.ts": {
-      "fingerprint": "b097f68a50f77ae0b4110220d998c23436c9130f7b02a522248bf5777d5b1a99",
+      "fingerprint": "3617358f4febd56226f22202f0698bd58f2e30c51ec7793c6660ccf2962898c2",
       "snapshot": {
-        "packages/frame-kit/src/schema/frame.ts": "2a2bcdf641f19a452ddea73a29e1f888339c19c5ac981e9052ae29aa9880aa9b"
+        "packages/frame-kit/src/schema/frame.ts": "704919f60dfec9f16caff77202a3a7676b9220c91e35b0b347514156f9e60ba0"
       },
-      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "head": "7cf4dacbc2a35785331bbef8930970998a045631",
       "outcome": "no-change",
-      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "reason": "Adds one optional planeswalker knob, documented in the schema and contract history; the skills describe neither the planeswalker knobs nor the contract version.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+        "Changed: packages/frame-kit/src/schema/frame.ts at 7cf4dacbc2a35785331bbef8930970998a045631"
       ]
     },
     "source:packages/frame-kit/src/schema/index.ts": {
@@ -6186,15 +6186,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/coverage.ts": {
-      "fingerprint": "42a1d48f0f9ea729f6a974ed86f3af4ebba712817ec44add8b080a5bfad8c28b",
+      "fingerprint": "54cd3ff90d92a20014b344f58cfd0f581b8959f8d31ec582be936c44ad795c97",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "a8f6097662bd4fa28434e98445c6e50a642713be0f25b8bab549687a122b217d"
+        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "2aed2b6e577a805b3cc10ba3a56738ecf53de1ffa41e5d36744c48f8c2acc67a"
       },
-      "head": "a51c62ecac043d75edc9e63f627b1b12f0b19a18",
+      "head": "7cf4dacbc2a35785331bbef8930970998a045631",
       "outcome": "no-change",
-      "reason": "The example frame's coverage check exempts the keys of an option it already skips. No skill covers that check.",
+      "reason": "Adds one optional planeswalker knob, documented in the schema and contract history; the skills describe neither the planeswalker knobs nor the contract version.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at a51c62ecac043d75edc9e63f627b1b12f0b19a18"
+        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 7cf4dacbc2a35785331bbef8930970998a045631"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/encodePng.test.ts": {
@@ -11742,15 +11742,15 @@
       ]
     },
     "source:packages/frame-extended/src/index.test.ts": {
-      "fingerprint": "57b29142d145211f8dba558a828b95e560bae8d523255f0e0f7870128efb0533",
+      "fingerprint": "d37c84748d0a6b646e6fd30be8a4f240a66b0a85f54f90f43c2b537152f67eeb",
       "snapshot": {
-        "packages/frame-extended/src/index.test.ts": "0d229a7331a8c5fd2870d3a706e7e72c46287c204aa1faede2de865ebeb66ff2"
+        "packages/frame-extended/src/index.test.ts": "1205eb4dc0a5bc4cb65fed3c10763fc75fb835c56ea602b75ff5a2b575aa0253"
       },
-      "head": "939c4a93769315c7188fae535f3a6fe2ad5934fd",
+      "head": "7cf4dacbc2a35785331bbef8930970998a045631",
       "outcome": "no-change",
-      "reason": "Art, boxes and masks of the planeswalker layouts only; no schema, helper or workflow the skills describe changed.",
+      "reason": "Adds one optional planeswalker knob, documented in the schema and contract history; the skills describe neither the planeswalker knobs nor the contract version.",
       "evidence": [
-        "Changed: packages/frame-extended/src/index.test.ts at 939c4a93769315c7188fae535f3a6fe2ad5934fd"
+        "Changed: packages/frame-extended/src/index.test.ts at 7cf4dacbc2a35785331bbef8930970998a045631"
       ]
     },
     "source:packages/frame-extended/src/index.ts": {
@@ -11946,15 +11946,15 @@
       ]
     },
     "source:packages/frame-extended/src/planeswalker/config.ts": {
-      "fingerprint": "8dc0c0ad41d8ce3476337a07cef2541c43d9c1630fdee2e127d14a11fb86e6f8",
+      "fingerprint": "c2a3f8ecc3623ecfd187af78cefd714923354c5412b972e95049a727605b9ad3",
       "snapshot": {
-        "packages/frame-extended/src/planeswalker/config.ts": "3bf98dd27d7bf92fbb7e6e07efcec9831541ccdc8d7c1d3a4d7fc55bf4149ca8"
+        "packages/frame-extended/src/planeswalker/config.ts": "21ead75f93dd90f2aecb3cdab1b468ec383b542432e016e33820c79df8f54f51"
       },
-      "head": "939c4a93769315c7188fae535f3a6fe2ad5934fd",
+      "head": "7cf4dacbc2a35785331bbef8930970998a045631",
       "outcome": "no-change",
-      "reason": "Art, boxes and masks of the planeswalker layouts only; no schema, helper or workflow the skills describe changed.",
+      "reason": "Adds one optional planeswalker knob, documented in the schema and contract history; the skills describe neither the planeswalker knobs nor the contract version.",
       "evidence": [
-        "Changed: packages/frame-extended/src/planeswalker/config.ts at 939c4a93769315c7188fae535f3a6fe2ad5934fd"
+        "Changed: packages/frame-extended/src/planeswalker/config.ts at 7cf4dacbc2a35785331bbef8930970998a045631"
       ]
     },
     "source:packages/frame-extended/src/planeswalker/regular/b.png": {
