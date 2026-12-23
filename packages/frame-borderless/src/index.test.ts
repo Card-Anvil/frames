@@ -178,14 +178,30 @@ describe("Borderless frame's second spells", () => {
       );
     });
 
-    it("offers each layout inset on the regular frame", () => {
+    it("offers each layout every style, starting on its own", () => {
       const { layouts, alternateLayouts } = borderlessFrame.config;
+      const own = {
+        storybook: "adventure",
+        omen: "omen",
+        prepare: "prepare",
+      } as const;
+      const alternates: Record<
+        string,
+        Record<string, LayoutConfig | undefined> | undefined
+      > = alternateLayouts;
       for (const layout of ["adventure", "omen", "prepare"] as const) {
-        const { options } = layouts[layout].templateSettings.style;
-        expect(options).toContain("inset");
-        expect(alternateLayouts.inset[layout].frameAssets.base).toBe(
-          layouts.normal.frameAssets.base,
-        );
+        const { options, defaultValue } =
+          layouts[layout].templateSettings.style;
+        expect(own[defaultValue]).toBe(layout);
+        for (const style of options) {
+          const drawn =
+            style === defaultValue
+              ? layouts[layout]
+              : alternates[style]?.[layout];
+          expect(drawn?.frameAssets.base, `${layout} as ${style}`).toBe(
+            layouts[style === "inset" ? "normal" : own[style]].frameAssets.base,
+          );
+        }
       }
     });
   });

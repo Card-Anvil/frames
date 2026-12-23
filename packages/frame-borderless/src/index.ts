@@ -201,9 +201,39 @@ export const borderlessFrame = {
           defaultCollectorInfoBounds,
         ),
       },
-      // Not a frame variant: named by the Adventure, Omen and Prepare layouts'
-      // own settings, which draw the spell inset on the regular frame instead
-      // of as it is printed.
+      // Not frame variants: named by the Adventure, Omen and Prepare layouts'
+      // own settings, which draw one as another of them is printed, or its
+      // spell inset on the regular frame.
+      storybook: {
+        omen: withCollectorInfoDefaults(
+          borderlessAdventureLayoutConfig,
+          defaultCollectorInfoBounds,
+        ),
+        prepare: withCollectorInfoDefaults(
+          borderlessAdventureLayoutConfig,
+          defaultCollectorInfoBounds,
+        ),
+      },
+      omen: {
+        adventure: withCollectorInfoDefaults(
+          borderlessOmenLayoutConfig,
+          defaultCollectorInfoBounds,
+        ),
+        prepare: withCollectorInfoDefaults(
+          borderlessOmenLayoutConfig,
+          defaultCollectorInfoBounds,
+        ),
+      },
+      prepare: {
+        adventure: withCollectorInfoDefaults(
+          borderlessPrepareLayoutConfig,
+          defaultCollectorInfoBounds,
+        ),
+        omen: withCollectorInfoDefaults(
+          borderlessPrepareLayoutConfig,
+          defaultCollectorInfoBounds,
+        ),
+      },
       inset: {
         adventure: withCollectorInfoDefaults(
           borderlessInsetLayoutConfig,

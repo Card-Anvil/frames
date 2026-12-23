@@ -129,16 +129,19 @@ export const borderlessPrepareInsetLayoutConfig: LayoutConfig = {
   sectionDividers: insetDividers(RIGHT_X, RIGHT_WIDTH),
 };
 
-// Each layout's style: drawn as it is printed, or inset on the regular frame.
-// The renderer looks the value up in the frame's `alternateLayouts`, so
-// "inset" draws an Adventure from `alternateLayouts.inset.adventure`.
-
+/**
+ * How a card with a second spell can be drawn: as an Adventure, an Omen or a
+ * Prepare card is printed, or inset on the regular frame. Each layout offers
+ * them all and starts on its own. The renderer looks any other up in the
+ * frame's `alternateLayouts`, so "inset" draws an Adventure from
+ * `alternateLayouts.inset.adventure`.
+ */
 export const adventureStyleSettings = {
   style: {
     type: "select",
     label: "Adventure",
     defaultValue: "storybook",
-    options: ["storybook", "inset"],
+    options: ["storybook", "omen", "prepare", "inset"],
   },
 } as const satisfies TemplateSettingsConfig;
 
@@ -146,8 +149,8 @@ export const omenStyleSettings = {
   style: {
     type: "select",
     label: "Omen",
-    defaultValue: "official",
-    options: ["official", "inset"],
+    defaultValue: "omen",
+    options: ["storybook", "omen", "prepare", "inset"],
   },
 } as const satisfies TemplateSettingsConfig;
 
@@ -155,7 +158,7 @@ export const prepareStyleSettings = {
   style: {
     type: "select",
     label: "Prepare",
-    defaultValue: "official",
-    options: ["official", "inset"],
+    defaultValue: "prepare",
+    options: ["storybook", "omen", "prepare", "inset"],
   },
 } as const satisfies TemplateSettingsConfig;

@@ -10,14 +10,19 @@ import { mdfcLayoutConfig } from "./mdfc/config";
 import { omenLayoutConfig } from "./omen/config";
 import { planeswalkerLayoutConfig } from "./planewalker/config";
 import { mdfcPlaneswalkerLayoutConfig } from "./planewalker/mdfc/config";
-import { prepareLayoutConfig } from "./prepare/config";
 import {
   originTransformPlaneswalkerLayoutConfig,
   transformPlaneswalkerLayoutConfig,
 } from "./planewalker/transform/config";
+import { prepareLayoutConfig } from "./prepare/config";
 import normalPreview from "./preview.jpg";
 import { normalLayoutConfig } from "./regular/config";
 import { sagaLayoutConfig } from "./saga/config";
+import {
+  adventureStyleSettings,
+  omenStyleSettings,
+  prepareStyleSettings,
+} from "./spellStyles";
 import { transformLayoutConfig } from "./transform/config";
 
 export const defaultCollectorInfoBounds = {
@@ -80,15 +85,15 @@ export const m15Frame = {
         defaultCollectorInfoBounds,
       ),
       adventure: withCollectorInfoDefaults(
-        adventureLayoutConfig,
+        { ...adventureLayoutConfig, templateSettings: adventureStyleSettings },
         defaultCollectorInfoBounds,
       ),
       omen: withCollectorInfoDefaults(
-        omenLayoutConfig,
+        { ...omenLayoutConfig, templateSettings: omenStyleSettings },
         defaultCollectorInfoBounds,
       ),
       prepare: withCollectorInfoDefaults(
-        prepareLayoutConfig,
+        { ...prepareLayoutConfig, templateSettings: prepareStyleSettings },
         defaultCollectorInfoBounds,
       ),
       normal_planeswalker: withCollectorInfoDefaults(
@@ -124,6 +129,38 @@ export const m15Frame = {
       ),
     },
     alternateLayouts: {
+      // Named by the Adventure, Omen and Prepare layouts' own settings, which
+      // draw one as another of them is printed.
+      storybook: {
+        omen: withCollectorInfoDefaults(
+          adventureLayoutConfig,
+          defaultCollectorInfoBounds,
+        ),
+        prepare: withCollectorInfoDefaults(
+          adventureLayoutConfig,
+          defaultCollectorInfoBounds,
+        ),
+      },
+      omen: {
+        adventure: withCollectorInfoDefaults(
+          omenLayoutConfig,
+          defaultCollectorInfoBounds,
+        ),
+        prepare: withCollectorInfoDefaults(
+          omenLayoutConfig,
+          defaultCollectorInfoBounds,
+        ),
+      },
+      prepare: {
+        adventure: withCollectorInfoDefaults(
+          prepareLayoutConfig,
+          defaultCollectorInfoBounds,
+        ),
+        omen: withCollectorInfoDefaults(
+          prepareLayoutConfig,
+          defaultCollectorInfoBounds,
+        ),
+      },
       // Named for a frame effect: cards that have it are drawn with these.
       originpwdfc: {
         transform_planeswalker: withCollectorInfoDefaults(
