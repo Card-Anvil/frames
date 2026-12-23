@@ -15,6 +15,9 @@ import { FrameSchema } from "../schema/frame.js";
  *   render with reduced fidelity.
  *
  * Version history:
+ * - 1.23: added the optional `frameAssets.devoid`, frames for devoid cards, and
+ *   `devoidArt` on a layout, the art box behind them. An older app draws a
+ *   devoid card in the frame of its colors.
  * - 1.22: added the optional `backTallBoxes`, `backTwoAbilityBoxes` and
  *   `backTallMasks` on a layout, for a planeswalker on a back face; and an
  *   `alternateLayouts` entry named for a card's double-faced frame effect,
@@ -111,7 +114,7 @@ import { FrameSchema } from "../schema/frame.js";
  * - 1.2: added the optional `mask` asset URL on text boxes (shaped text).
  * - 1.1: added the optional `license` field on the manifest.
  */
-export const CONTRACT_VERSION = "1.22";
+export const CONTRACT_VERSION = "1.23";
 
 /** The only manifest kind any loader understands today. */
 export const DECLARATIVE_KIND = "declarative";

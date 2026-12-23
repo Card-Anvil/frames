@@ -24,6 +24,8 @@ const EXEMPT_FIELDS: Readonly<Record<string, string>> = {
   backTallBoxes: "newer than the frame-kit the template pins",
   backTwoAbilityBoxes: "newer than the frame-kit the template pins",
   backTallMasks: "newer than the frame-kit the template pins",
+  devoid: "newer than the frame-kit the template pins",
+  devoidArt: "newer than the frame-kit the template pins",
 };
 
 /** Layouts the example does not draw, and why. Every other layout must be in it. */

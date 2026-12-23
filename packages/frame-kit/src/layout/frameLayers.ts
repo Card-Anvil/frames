@@ -88,6 +88,12 @@ export interface FrameDetails {
   identity: string;
   isColorless: boolean;
   isHybrid: boolean;
+  /**
+   * A devoid card's colour on a layout with devoid frames: a colour letter,
+   * `Gold`, or a pair (`GU`) for a card only hybrid mana gives two colours,
+   * which halves the frame between them. Left out for every other card.
+   */
+  devoid?: string;
 }
 
 /**
@@ -328,6 +334,66 @@ export interface SelectOptions {
    * halves, under whichever of its pinlines, text box and bars are decided.
    */
   readonly sectionColors?: ResolvedSectionColors;
+  /**
+   * Whether the layout ships `frameAssets.devoid`. A devoid card is drawn from
+   * it, and otherwise from the frame of its colours.
+   */
+  readonly hasDevoidFrames?: boolean;
+}
+
+/**
+ * The overlays of a devoid card's frame. Each colour's frame is whole, name
+ * bar included, so one colour needs none. A hybrid pair's right half is the
+ * second colour's, under bars that take neither.
+ */
+function devoidOverlays(
+  pair: [FrameColor, FrameColor] | null,
+  sectionColors: ResolvedSectionColors,
+  hybridTitleMask: "title" | "titleAndType",
+): FrameOverlay[] {
+  const decided = (mask: "pinlines" | "rules" | "titleAndType") => {
+    const color = sectionColors[mask];
+    return color === undefined
+      ? []
+      : maskOverlays(color, mask, "normal", undefined);
+  };
+  const bars = decided("titleAndType");
+  return [
+    ...(pair
+      ? [
+          {
+            frame: { family: "devoid", color: pair[1] },
+            mask: "rightHalf",
+            preserveAlpha: true,
+          } as const,
+        ]
+      : []),
+    ...decided("pinlines"),
+    ...decided("rules"),
+    ...(pair && bars.length === 0
+      ? [
+          {
+            frame: makeFamilyRef("c2", "normal"),
+            mask: hybridTitleMask,
+            preserveAlpha: true,
+          },
+        ]
+      : bars),
+  ];
+}
+
+/**
+ * The section colours to draw a card's crown, nickname banner and P/T plate
+ * with: `sectionColors`, and on a devoid frame colourless for those a rule
+ * left out, whatever colours the card's mana gives it.
+ */
+export function drawnSectionColors(
+  layers: FrameLayers,
+  sectionColors: ResolvedSectionColors,
+): ResolvedSectionColors {
+  return layers.baseFrame.family === "devoid"
+    ? { crown: "c", nickname: "c", pt: "c", ...sectionColors }
+    : sectionColors;
 }
 
 /**
@@ -347,7 +413,20 @@ export function selectFrameLayers(
     hybridTitleMask = "titleAndType",
     hasPinlineMask = true,
     sectionColors = {},
+    hasDevoidFrames = false,
   } = options;
+
+  if (hasDevoidFrames && details.devoid !== undefined) {
+    const pair = splitTwoColor(details.devoid);
+    const overlays = devoidOverlays(pair, sectionColors, hybridTitleMask);
+    return {
+      baseFrame: {
+        family: "devoid",
+        color: pair?.[0] ?? colorToken(details.devoid),
+      },
+      ...(overlays.length > 0 ? { overlays } : {}),
+    };
+  }
 
   const hybridPair = details.isHybrid ? splitTwoColor(details.pinlines) : null;
   if (hybridPair && sectionColors.base === undefined) {

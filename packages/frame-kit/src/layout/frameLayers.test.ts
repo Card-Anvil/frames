@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import {
   type CardShape,
   LAYERS,
+  drawnSectionColors,
   familyFor,
   frameDetailsFor,
   orderColors,
@@ -332,6 +333,66 @@ describe("selectFrameLayers", () => {
       { hasPinlineMask: false },
     );
     expect(layers.baseFrame).toEqual({ family: "base", color: "m" });
+  });
+});
+
+describe("selectFrameLayers for a devoid card", () => {
+  const blue = { ...details({ colors: ["u"] }), devoid: "U" };
+  const hasDevoidFrames = true;
+
+  it("draws the frame of its color, whole", () => {
+    expect(selectFrameLayers(blue, { hasDevoidFrames })).toEqual({
+      baseFrame: { family: "devoid", color: "u" },
+    });
+    expect(
+      selectFrameLayers(
+        { ...details({ colors: ["b", "g"] }), devoid: LAYERS.GOLD },
+        { hasDevoidFrames },
+      ),
+    ).toEqual({ baseFrame: { family: "devoid", color: "m" } });
+  });
+
+  it("halves the frame of a hybrid pair, under bars of neither color", () => {
+    const pair = { ...details({ colors: [] }), devoid: "GU" };
+    const bars = (color: "c2" | "l") => ({
+      baseFrame: { family: "devoid", color: "g" },
+      overlays: [
+        {
+          frame: { family: "devoid", color: "u" },
+          mask: "rightHalf",
+          preserveAlpha: true,
+        },
+        {
+          frame: { family: "base", color },
+          mask: "titleAndType",
+          preserveAlpha: true,
+        },
+      ],
+    });
+    expect(selectFrameLayers(pair, { hasDevoidFrames })).toEqual(bars("c2"));
+    expect(
+      selectFrameLayers(pair, {
+        hasDevoidFrames,
+        sectionColors: { titleAndType: "l" },
+      }),
+    ).toEqual(bars("l"));
+  });
+
+  it("draws the frame of its colors where the layout ships none", () => {
+    expect(selectFrameLayers(blue).baseFrame).toEqual({
+      family: "base",
+      color: "u",
+    });
+  });
+
+  it("has the colorless crown, banner and plate unless a rule says", () => {
+    const layers = selectFrameLayers(blue, { hasDevoidFrames });
+    expect(drawnSectionColors(layers, { crown: "a" })).toEqual({
+      crown: "a",
+      nickname: "c",
+      pt: "c",
+    });
+    expect(drawnSectionColors(selectFrameLayers(blue), {})).toEqual({});
   });
 });
 

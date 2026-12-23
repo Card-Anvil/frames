@@ -77,6 +77,7 @@ export {
   type OverlayMaskName,
   type SelectOptions,
   colorToken,
+  drawnSectionColors,
   familyFor,
   frameDetailsFor,
   frameFamily,

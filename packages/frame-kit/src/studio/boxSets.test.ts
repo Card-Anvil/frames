@@ -51,6 +51,7 @@ describe("layoutSlots", () => {
     // group added to the contract becomes editable with no change here.
     expect(byKind("knobs")).toEqual([
       "crownConfig",
+      "devoidArt",
       "nicknameConfig",
       "planeswalkerConfig",
       "powerToughnessRow",
