@@ -56,6 +56,24 @@ const TextBoxFieldsSchema = BoundsSchema.extend({
    * Read by the boxes that hold flavor text: `rules` and `keyword`.
    */
   flavorFontFamily: z.string().optional(),
+  /**
+   * Whether the box draws its text in capitals, as some printed frames set
+   * their names and type lines. The card's own text is not changed. Read by
+   * the boxes that hold one line: names, type lines, P/T and the like, not
+   * `rules`, `abilities` or collector info. Apps older than contract 1.29
+   * draw the text as it is written.
+   */
+  uppercase: z.boolean().optional(),
+  /**
+   * The weight a one-line box is drawn in, read by the same boxes as
+   * `uppercase`. Left out, it is the field's own: bold for type lines, P/T
+   * and most names, because Beleren only comes bold. Say `"normal"` for a
+   * font of several weights that should not be drawn in its bold, such as the
+   * app's Gill Sans, whose bold is condensed. A font a frame ships in one
+   * weight needs neither, as it is drawn as it is. Apps older than contract
+   * 1.29 use the field's own weight.
+   */
+  fontWeight: z.enum(["normal", "bold"]).optional(),
   opacity: z.number().min(0).max(1).optional(),
   /**
    * Whether this box's content gets a drop-shadow.

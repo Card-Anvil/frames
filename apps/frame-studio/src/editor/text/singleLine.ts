@@ -2,7 +2,7 @@ import Konva from "konva";
 
 import type { TextBox } from "../api/types.js";
 import { resolveFamily } from "./fonts.js";
-import { type PreviewableBox, boxFont, ptToPx } from "./metrics.js";
+import { type PreviewableBox, asDrawnIn, boxFont, ptToPx } from "./metrics.js";
 import { kitLayout } from "#/editor/kit";
 
 /**
@@ -69,8 +69,9 @@ export function measureLine(
   const context = measureContext();
   context.font = `${fontStyle} ${String(ptToPx(box.fontSize ?? 0))}px "${family}"`;
   // As Konva measures a line: its glyphs, and its spacing once per grapheme.
-  const graphemes = [...graphemeSegmenter.segment(text)].length;
-  return context.measureText(text).width + letterSpacing * graphemes;
+  const line = asDrawnIn(box, text);
+  const graphemes = [...graphemeSegmenter.segment(line)].length;
+  return context.measureText(line).width + letterSpacing * graphemes;
 }
 
 export interface PreviewText {
@@ -101,7 +102,7 @@ export function buildPreviewText(
   );
 
   const node = new Konva.Text({
-    text,
+    text: asDrawnIn(box, text),
     x: box.x,
     y: box.y,
     width: box.width,
