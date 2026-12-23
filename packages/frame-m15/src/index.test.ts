@@ -1,6 +1,10 @@
 import { describe, expect, it } from "vitest";
 
-import { FrameMetaSchema, FrameSchema } from "@cardanvil/frame-kit";
+import {
+  FrameMetaSchema,
+  FrameSchema,
+  type LayoutConfig,
+} from "@cardanvil/frame-kit";
 import { resolveBoxOverrides } from "@cardanvil/frame-kit/layout";
 
 import frameMeta from "../frame.meta.json";
@@ -319,6 +323,33 @@ describe("M15 frame", () => {
       expect((insetRules?.y ?? 0) + (insetRules?.height ?? 0)).toBeLessThan(
         ptImage?.y ?? 0,
       );
+    });
+
+    it("offers each layout every style, starting on its own", () => {
+      const { layouts, alternateLayouts } = m15Frame.config;
+      const own = {
+        storybook: "adventure",
+        omen: "omen",
+        prepare: "prepare",
+      } as const;
+      const alternates: Record<
+        string,
+        Record<string, LayoutConfig | undefined> | undefined
+      > = alternateLayouts;
+      for (const layout of ["adventure", "omen", "prepare"] as const) {
+        const { options, defaultValue } =
+          layouts[layout].templateSettings.style;
+        expect(own[defaultValue]).toBe(layout);
+        for (const style of options) {
+          const drawn =
+            style === defaultValue
+              ? layouts[layout]
+              : alternates[style]?.[layout];
+          expect(drawn?.frameAssets.base, `${layout} as ${style}`).toBe(
+            layouts[own[style]].frameAssets.base,
+          );
+        }
+      }
     });
   });
 
