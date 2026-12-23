@@ -64,15 +64,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "02fa5c7010f7ef38402c3e8ea1ef46a5315980494684b8c9b91cf03f171ca33d",
+      "fingerprint": "836b8e01a90cc3f15a40012fac5559da9c7350adec634441de455039af03d977",
       "snapshot": {
-        "README.md": "b79188737269bee6bc355846b026bcb84aaebc80c7baca7136c580edd55bc2fe"
+        "README.md": "f643dc572d4c8bd44df1f643056e45cb75d7c67a373d7528a83b7157c0b4b4ba"
       },
-      "head": "67e362c6ed74d3e7290b45c4bc29673684037643",
+      "head": "2f99ae5cc72d7ffe84e63a5a47552ac80d86ed1a",
       "outcome": "no-change",
-      "reason": "A hybrid a sectionColors rule reaches is drawn as the rule says, Frame Studio falls back on a shared right-half mask, and the example leaves halves and hybrids out until the template pins a frame-kit with them. psd-import already tells authors to ship no rightHalf and points at SectionColorsSchema, whose comments say what hybrids does, so no skill guidance changes.",
+      "reason": "Reworked how a sectionColors rule reaches hybrids and halves a base: a hybrid condition on RenderCondition replaces the halves and hybrids rule fields. The one shipped skill, psd-import, covers building art from a PSD and says nothing about sectionColors or render conditions, so its guidance does not change.",
       "evidence": [
-        "Changed: README.md at 67e362c6ed74d3e7290b45c4bc29673684037643"
+        "Changed: README.md at 2f99ae5cc72d7ffe84e63a5a47552ac80d86ed1a"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -160,39 +160,39 @@
       ]
     },
     "source:packages/frame-kit/src/layout/boxOverrides.test.ts": {
-      "fingerprint": "ab64c3c710d8dbe5579e8f4e2c67a7ef2110c9736135032c1dbed03145fc4b3f",
+      "fingerprint": "afbe9476e78e6e4234a74c3c9b42f50872f9f3a7c831c865da2edc9568bfa007",
       "snapshot": {
-        "packages/frame-kit/src/layout/boxOverrides.test.ts": "fb684b5c217d81b20be68ad781657c185f05739c9965e763d9e2982ef4499911"
+        "packages/frame-kit/src/layout/boxOverrides.test.ts": "a729ce7595229c32dd04dd909b4cd40da376a7a28249854afce0b7b7b540dc09"
       },
-      "head": "e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32",
+      "head": "2f99ae5cc72d7ffe84e63a5a47552ac80d86ed1a",
       "outcome": "no-change",
-      "reason": "Adds the pinlines render condition and its studio wiring; no shipped skill describes text overrides",
+      "reason": "Reworked how a sectionColors rule reaches hybrids and halves a base: a hybrid condition on RenderCondition replaces the halves and hybrids rule fields. The one shipped skill, psd-import, covers building art from a PSD and says nothing about sectionColors or render conditions, so its guidance does not change.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/boxOverrides.test.ts at e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32"
+        "Changed: packages/frame-kit/src/layout/boxOverrides.test.ts at 2f99ae5cc72d7ffe84e63a5a47552ac80d86ed1a"
       ]
     },
     "source:packages/frame-kit/src/layout/boxOverrides.ts": {
-      "fingerprint": "41ed6a6f85db10483e8c344f4d9b731852840ffa01e366cc823db4264b145e39",
+      "fingerprint": "448657e36d4e1d5aff212b0e14f34fd9e27910046e61f94612776e1107e4fc73",
       "snapshot": {
-        "packages/frame-kit/src/layout/boxOverrides.ts": "abff968561d7d0e12b4db5d1089608fa050904116716caf0494cc0da6069375d"
+        "packages/frame-kit/src/layout/boxOverrides.ts": "6ffb16e1cb0fd1653c59882dd77685c718f0fd633cf66eba66db48d6bdef8107"
       },
-      "head": "e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32",
+      "head": "2f99ae5cc72d7ffe84e63a5a47552ac80d86ed1a",
       "outcome": "no-change",
-      "reason": "Adds the pinlines render condition and its studio wiring; no shipped skill describes text overrides",
+      "reason": "Reworked how a sectionColors rule reaches hybrids and halves a base: a hybrid condition on RenderCondition replaces the halves and hybrids rule fields. The one shipped skill, psd-import, covers building art from a PSD and says nothing about sectionColors or render conditions, so its guidance does not change.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/boxOverrides.ts at e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32"
+        "Changed: packages/frame-kit/src/layout/boxOverrides.ts at 2f99ae5cc72d7ffe84e63a5a47552ac80d86ed1a"
       ]
     },
     "source:packages/frame-kit/src/layout/frameLayers.test.ts": {
-      "fingerprint": "3bd8e93eaf78c3f87c9978c1921a0e73bf0c58001f8a71b6d5ad5aded8230694",
+      "fingerprint": "36ba539d65d8c28a9c58ba97ddf648b2e75c0a5133dadaff0ff51a5d128ab0e2",
       "snapshot": {
-        "packages/frame-kit/src/layout/frameLayers.test.ts": "22093aa2d8a38b7ed4cfc2f42b1e3ea43d36fe0bdc45d9e8bc792d05a6f0ca37"
+        "packages/frame-kit/src/layout/frameLayers.test.ts": "7782fa763607e5c0691e2bc4dd8a01fbddec6dbc9f5f1328e5bdc980b87f159e"
       },
-      "head": "fc3c330e6cb9dd0a255e3a7713d99997ff476e90",
+      "head": "2f99ae5cc72d7ffe84e63a5a47552ac80d86ed1a",
       "outcome": "no-change",
-      "reason": "sectionColors rules gained the optional halves and hybrids (contract 1.21), used by Retro's Multicolor Frame setting. psd-import points authors at SectionColorsSchema for these rules, and its comments document both, so no skill guidance changes.",
+      "reason": "Reworked how a sectionColors rule reaches hybrids and halves a base: a hybrid condition on RenderCondition replaces the halves and hybrids rule fields. The one shipped skill, psd-import, covers building art from a PSD and says nothing about sectionColors or render conditions, so its guidance does not change.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/frameLayers.test.ts at fc3c330e6cb9dd0a255e3a7713d99997ff476e90"
+        "Changed: packages/frame-kit/src/layout/frameLayers.test.ts at 2f99ae5cc72d7ffe84e63a5a47552ac80d86ed1a"
       ]
     },
     "source:packages/frame-kit/src/layout/index.ts": {
@@ -206,27 +206,27 @@
       "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "338ed4c04ab6d0e694a9513398c5f55a15bc83ac10cb9b651d09052ccf8806c9",
+      "fingerprint": "1775215b0493d33fb2385a0ea3978a70bafe706f01684be0a65ee3d96af1b6b6",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "9cc1348fe99264caef0b9aea44b27bbddded488fdec5b23e3b48eeb7a84fce11"
+        "packages/frame-kit/src/manifest/contract.ts": "ee20ee73fe08417c71b0b36c80de78e74832a42dc3d59b5291c7660057415c5b"
       },
-      "head": "fc3c330e6cb9dd0a255e3a7713d99997ff476e90",
+      "head": "2f99ae5cc72d7ffe84e63a5a47552ac80d86ed1a",
       "outcome": "no-change",
-      "reason": "sectionColors rules gained the optional halves and hybrids (contract 1.21), used by Retro's Multicolor Frame setting. psd-import points authors at SectionColorsSchema for these rules, and its comments document both, so no skill guidance changes.",
+      "reason": "Reworked how a sectionColors rule reaches hybrids and halves a base: a hybrid condition on RenderCondition replaces the halves and hybrids rule fields. The one shipped skill, psd-import, covers building art from a PSD and says nothing about sectionColors or render conditions, so its guidance does not change.",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at fc3c330e6cb9dd0a255e3a7713d99997ff476e90"
+        "Changed: packages/frame-kit/src/manifest/contract.ts at 2f99ae5cc72d7ffe84e63a5a47552ac80d86ed1a"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
-      "fingerprint": "e2ace17376cab20127437e5f9414742f55de96abdd77c167308c5be1ec62c485",
+      "fingerprint": "a1f8ddc09cf02a5661cf1507e2321010975fe2e5257c045c75f71a835b22c8c5",
       "snapshot": {
-        "packages/frame-kit/src/schema/condition.ts": "aa051e44d24f12a3a7c119d2444d00009ed740d07be02dff4507ab2c3174e04d"
+        "packages/frame-kit/src/schema/condition.ts": "f33181230ebb610238e31a0f9bcbfe8c5b80ca243ea69c70a517ff6753f123dc"
       },
-      "head": "e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32",
+      "head": "2f99ae5cc72d7ffe84e63a5a47552ac80d86ed1a",
       "outcome": "no-change",
-      "reason": "Adds the pinlines render condition and its studio wiring; no shipped skill describes text overrides",
+      "reason": "Reworked how a sectionColors rule reaches hybrids and halves a base: a hybrid condition on RenderCondition replaces the halves and hybrids rule fields. The one shipped skill, psd-import, covers building art from a PSD and says nothing about sectionColors or render conditions, so its guidance does not change.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/condition.ts at e120aa2a5dfcaaea9638ca4cb05c7d4a31dedd32"
+        "Changed: packages/frame-kit/src/schema/condition.ts at 2f99ae5cc72d7ffe84e63a5a47552ac80d86ed1a"
       ]
     },
     "source:packages/frame-studio/src/App.tsx": {
@@ -254,27 +254,27 @@
       ]
     },
     "source:packages/frame-kit/src/layout/sectionColors.test.ts": {
-      "fingerprint": "bff3bbb5e9e190a342072efaa7609d59b92376591a5e267fec8de07c48b3bc4a",
+      "fingerprint": "154238035acf915f87dcc42964561c6d26b29d899b3e9308902d8db59e4d3846",
       "snapshot": {
-        "packages/frame-kit/src/layout/sectionColors.test.ts": "3b8220942a394c5af8b43fd34ccb2cc44b2647a427e29c28948912705a85783c"
+        "packages/frame-kit/src/layout/sectionColors.test.ts": "142c46ff0c88fbb67825c713670152e949d393372830c633e44a6a244551ef8b"
       },
-      "head": "67e362c6ed74d3e7290b45c4bc29673684037643",
+      "head": "2f99ae5cc72d7ffe84e63a5a47552ac80d86ed1a",
       "outcome": "no-change",
-      "reason": "A hybrid a sectionColors rule reaches is drawn as the rule says, Frame Studio falls back on a shared right-half mask, and the example leaves halves and hybrids out until the template pins a frame-kit with them. psd-import already tells authors to ship no rightHalf and points at SectionColorsSchema, whose comments say what hybrids does, so no skill guidance changes.",
+      "reason": "Reworked how a sectionColors rule reaches hybrids and halves a base: a hybrid condition on RenderCondition replaces the halves and hybrids rule fields. The one shipped skill, psd-import, covers building art from a PSD and says nothing about sectionColors or render conditions, so its guidance does not change.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/sectionColors.test.ts at 67e362c6ed74d3e7290b45c4bc29673684037643"
+        "Changed: packages/frame-kit/src/layout/sectionColors.test.ts at 2f99ae5cc72d7ffe84e63a5a47552ac80d86ed1a"
       ]
     },
     "source:packages/frame-kit/src/layout/sectionColors.ts": {
-      "fingerprint": "486e1f323ce71bc9b07987ae0346eb8ae4d9b15b85a1fa9e09a1cd556344fefa",
+      "fingerprint": "ee0460f6b8f439708e73b9e0e61b3d7f75f35b265bbc705e2cc830a74dd8564b",
       "snapshot": {
-        "packages/frame-kit/src/layout/sectionColors.ts": "695e7537857f00303fb7d36f8a6cd0a4f5fbbb997aa3b175be9faf2b10d5e40e"
+        "packages/frame-kit/src/layout/sectionColors.ts": "6bb3a4fd878fb8d30c16a86554e26aad45a0a60e0ab0aecbf6fa4a0220ddaf3e"
       },
-      "head": "fc3c330e6cb9dd0a255e3a7713d99997ff476e90",
+      "head": "2f99ae5cc72d7ffe84e63a5a47552ac80d86ed1a",
       "outcome": "no-change",
-      "reason": "sectionColors rules gained the optional halves and hybrids (contract 1.21), used by Retro's Multicolor Frame setting. psd-import points authors at SectionColorsSchema for these rules, and its comments document both, so no skill guidance changes.",
+      "reason": "Reworked how a sectionColors rule reaches hybrids and halves a base: a hybrid condition on RenderCondition replaces the halves and hybrids rule fields. The one shipped skill, psd-import, covers building art from a PSD and says nothing about sectionColors or render conditions, so its guidance does not change.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/sectionColors.ts at fc3c330e6cb9dd0a255e3a7713d99997ff476e90"
+        "Changed: packages/frame-kit/src/layout/sectionColors.ts at 2f99ae5cc72d7ffe84e63a5a47552ac80d86ed1a"
       ]
     },
     "source:packages/frame-kit/src/schema/frame.ts": {
@@ -302,15 +302,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/sectionColors.ts": {
-      "fingerprint": "e13c51f76d1b7fe8d351a8eb6bf06bd29c656b1cc2a5067ca6d6e81267678d38",
+      "fingerprint": "d3eea8f9914b5aa3b878e1d53c7de8d8c8c947b94f2cf6285fec2b6435c3fab7",
       "snapshot": {
-        "packages/frame-kit/src/schema/sectionColors.ts": "8d8c0b893b724e1016c0163af5837cbd773ebd415849c1b55b7158ae8eac56e1"
+        "packages/frame-kit/src/schema/sectionColors.ts": "8b7e0089d651be30da7a706644914d962c74dfbcdd36a5f6b5bb3c367915aff0"
       },
-      "head": "67e362c6ed74d3e7290b45c4bc29673684037643",
+      "head": "2f99ae5cc72d7ffe84e63a5a47552ac80d86ed1a",
       "outcome": "no-change",
-      "reason": "A hybrid a sectionColors rule reaches is drawn as the rule says, Frame Studio falls back on a shared right-half mask, and the example leaves halves and hybrids out until the template pins a frame-kit with them. psd-import already tells authors to ship no rightHalf and points at SectionColorsSchema, whose comments say what hybrids does, so no skill guidance changes.",
+      "reason": "Reworked how a sectionColors rule reaches hybrids and halves a base: a hybrid condition on RenderCondition replaces the halves and hybrids rule fields. The one shipped skill, psd-import, covers building art from a PSD and says nothing about sectionColors or render conditions, so its guidance does not change.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/sectionColors.ts at 67e362c6ed74d3e7290b45c4bc29673684037643"
+        "Changed: packages/frame-kit/src/schema/sectionColors.ts at 2f99ae5cc72d7ffe84e63a5a47552ac80d86ed1a"
       ]
     },
     "source:packages/frame-studio/src/lib/composite.test.ts": {
@@ -338,15 +338,15 @@
       ]
     },
     "source:packages/frame-retro/src/regular/config.ts": {
-      "fingerprint": "9a76cac2e42ad623c446ab82b9c61c3a2e1be641c2496f83087a0659058fe14a",
+      "fingerprint": "1d862bdc4b958618bb5882109de70ad4cc2bf37060a938969efc03bd9cc5713c",
       "snapshot": {
-        "packages/frame-retro/src/regular/config.ts": "8176c67543b0b5efabbe11fa700b99db8150a402ac78fd72e6795c62a00fa0ad"
+        "packages/frame-retro/src/regular/config.ts": "27d6bac4362dc8945dc831a4b1c9d8c773ecd6dc58c1e15bb37cc2e19a9339ab"
       },
-      "head": "fc3c330e6cb9dd0a255e3a7713d99997ff476e90",
+      "head": "2f99ae5cc72d7ffe84e63a5a47552ac80d86ed1a",
       "outcome": "no-change",
-      "reason": "sectionColors rules gained the optional halves and hybrids (contract 1.21), used by Retro's Multicolor Frame setting. psd-import points authors at SectionColorsSchema for these rules, and its comments document both, so no skill guidance changes.",
+      "reason": "Reworked how a sectionColors rule reaches hybrids and halves a base: a hybrid condition on RenderCondition replaces the halves and hybrids rule fields. The one shipped skill, psd-import, covers building art from a PSD and says nothing about sectionColors or render conditions, so its guidance does not change.",
       "evidence": [
-        "Changed: packages/frame-retro/src/regular/config.ts at fc3c330e6cb9dd0a255e3a7713d99997ff476e90"
+        "Changed: packages/frame-retro/src/regular/config.ts at 2f99ae5cc72d7ffe84e63a5a47552ac80d86ed1a"
       ]
     },
     "source:packages/frame-kit/src/layout/manaSlot.test.ts": {
@@ -2556,15 +2556,15 @@
       ]
     },
     "source:apps/frame-studio/src/editor/Editor.tsx": {
-      "fingerprint": "1099790f18688b1f35ac75262a04c066ef1b9fa74ee3dbb0d6e3f9550dd5da02",
+      "fingerprint": "3c88eca2583c204b7ce81f6e97b787e63b9b7bdf191f17bf80f1552ea0114dc6",
       "snapshot": {
-        "apps/frame-studio/src/editor/Editor.tsx": "7a51e557f51c56fa8a953d68bc021509a940f84ed6a1a83b96dc66e9cb40e7ed"
+        "apps/frame-studio/src/editor/Editor.tsx": "edaa137a6c9bcbd64c0cdd9fee3bd107c1fe04274c7ee220b1868fb1dbd914b6"
       },
-      "head": "de2e33ed05c8a5cf7ff27532c9836d0e9dba3759",
+      "head": "2f99ae5cc72d7ffe84e63a5a47552ac80d86ed1a",
       "outcome": "no-change",
-      "reason": "Frame Studio chooses the open frame in the Frames drawer only: the editor's toolbar picker is removed and its Frame drawer button names the open frame; the sample text preset moves beside the sample text. App-only UI. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names nothing in Frame Studio's window or its Git handling, so its guidance does not change.",
+      "reason": "Reworked how a sectionColors rule reaches hybrids and halves a base: a hybrid condition on RenderCondition replaces the halves and hybrids rule fields. The one shipped skill, psd-import, covers building art from a PSD and says nothing about sectionColors or render conditions, so its guidance does not change.",
       "evidence": [
-        "tsc --noEmit and pnpm test:apps pass, FrameDrawer and FramesDrawer stories included"
+        "Changed: apps/frame-studio/src/editor/Editor.tsx at 2f99ae5cc72d7ffe84e63a5a47552ac80d86ed1a"
       ]
     },
     "source:apps/frame-studio/src/editor/api/client.ts": {
@@ -2724,15 +2724,15 @@
       ]
     },
     "source:apps/frame-studio/src/editor/lib/composite.ts": {
-      "fingerprint": "daae54689871afc277bef8d04087f0dd1647cf624de805a18d4e910a00b0c647",
+      "fingerprint": "2487e67a46bd570d71170931b45115bea6652bfdfb80330f7906f2d747060348",
       "snapshot": {
-        "apps/frame-studio/src/editor/lib/composite.ts": "ec75700e0241345f30d81972149c13c2363ad786026e36ac80af82dcfba5beed"
+        "apps/frame-studio/src/editor/lib/composite.ts": "e6a8d15ea3d31d39c1542703d9559de4e7ebd96cc81ba9d7b5035241f9d4ed2d"
       },
-      "head": "67e362c6ed74d3e7290b45c4bc29673684037643",
+      "head": "2f99ae5cc72d7ffe84e63a5a47552ac80d86ed1a",
       "outcome": "no-change",
-      "reason": "A hybrid a sectionColors rule reaches is drawn as the rule says, Frame Studio falls back on a shared right-half mask, and the example leaves halves and hybrids out until the template pins a frame-kit with them. psd-import already tells authors to ship no rightHalf and points at SectionColorsSchema, whose comments say what hybrids does, so no skill guidance changes.",
+      "reason": "Reworked how a sectionColors rule reaches hybrids and halves a base: a hybrid condition on RenderCondition replaces the halves and hybrids rule fields. The one shipped skill, psd-import, covers building art from a PSD and says nothing about sectionColors or render conditions, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/lib/composite.ts at 67e362c6ed74d3e7290b45c4bc29673684037643"
+        "Changed: apps/frame-studio/src/editor/lib/composite.ts at 2f99ae5cc72d7ffe84e63a5a47552ac80d86ed1a"
       ]
     },
     "source:apps/frame-studio/src/editor/lib/frameModel.test.ts": {
@@ -6180,15 +6180,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/coverage.ts": {
-      "fingerprint": "3ff8d8a7b6e292cc05cf69e24963c17bf0172b24c404c1cff944000a1dc67c3b",
+      "fingerprint": "84292cf3a9cf474816365ac903e85b6ce3e0048c049a920d42ba0d07647e5c05",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "aef31042e667ab3921f73135bcd4c08486fa9f621fdc9da47b687f455956c97f"
+        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "33fcda70ee53e93c8e42043e3024cfe75c592a2b2b99a00d52316b89bb1c7f5c"
       },
-      "head": "67e362c6ed74d3e7290b45c4bc29673684037643",
+      "head": "2f99ae5cc72d7ffe84e63a5a47552ac80d86ed1a",
       "outcome": "no-change",
-      "reason": "A hybrid a sectionColors rule reaches is drawn as the rule says, Frame Studio falls back on a shared right-half mask, and the example leaves halves and hybrids out until the template pins a frame-kit with them. psd-import already tells authors to ship no rightHalf and points at SectionColorsSchema, whose comments say what hybrids does, so no skill guidance changes.",
+      "reason": "Reworked how a sectionColors rule reaches hybrids and halves a base: a hybrid condition on RenderCondition replaces the halves and hybrids rule fields. The one shipped skill, psd-import, covers building art from a PSD and says nothing about sectionColors or render conditions, so its guidance does not change.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 67e362c6ed74d3e7290b45c4bc29673684037643"
+        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 2f99ae5cc72d7ffe84e63a5a47552ac80d86ed1a"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/encodePng.test.ts": {
@@ -6612,15 +6612,15 @@
       ]
     },
     "source:packages/frame-retro/src/index.test.ts": {
-      "fingerprint": "2a03046f88d6d9683ec90151c3b08cd502b048ddfcaef7d5fbd8f797383be0ef",
+      "fingerprint": "ea2cbb0019e1d9d6f9d1f5fd5ce88b3c89dfc68745a801f30a6eac56a940c7f7",
       "snapshot": {
-        "packages/frame-retro/src/index.test.ts": "a95511b91b08935ceceb52b50789e2cfde7957dbdd0013340c1e53041947f612"
+        "packages/frame-retro/src/index.test.ts": "1e62e1c3a874c6aae602fa800848d56ac5746936703306210a9c8c44fcd09d7a"
       },
-      "head": "fc3c330e6cb9dd0a255e3a7713d99997ff476e90",
+      "head": "2f99ae5cc72d7ffe84e63a5a47552ac80d86ed1a",
       "outcome": "no-change",
-      "reason": "sectionColors rules gained the optional halves and hybrids (contract 1.21), used by Retro's Multicolor Frame setting. psd-import points authors at SectionColorsSchema for these rules, and its comments document both, so no skill guidance changes.",
+      "reason": "Reworked how a sectionColors rule reaches hybrids and halves a base: a hybrid condition on RenderCondition replaces the halves and hybrids rule fields. The one shipped skill, psd-import, covers building art from a PSD and says nothing about sectionColors or render conditions, so its guidance does not change.",
       "evidence": [
-        "Changed: packages/frame-retro/src/index.test.ts at fc3c330e6cb9dd0a255e3a7713d99997ff476e90"
+        "Changed: packages/frame-retro/src/index.test.ts at 2f99ae5cc72d7ffe84e63a5a47552ac80d86ed1a"
       ]
     },
     "source:packages/frame-retro/src/index.ts": {
