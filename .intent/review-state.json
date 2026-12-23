@@ -278,15 +278,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frame.ts": {
-      "fingerprint": "141620538f617e0213f33e6e73609f4bb0bd218d8500c60320439216f7ba4aa9",
+      "fingerprint": "f997ddee8f6516e2fc01b4aff0bfa6236285493ea21c733cf838cbaec743ec24",
       "snapshot": {
-        "packages/frame-kit/src/schema/frame.ts": "8394750bff37ecfdc75cb708aefb891c7320a1996d88d8b11334a7bd5607ff24"
+        "packages/frame-kit/src/schema/frame.ts": "b19abde3271826e13b9c7c8bc375274d80070545e28604662daa92eb41ec1239"
       },
-      "head": "c50db7aa9c524d5251fe8090f1a52c572f3b5691",
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
       "outcome": "no-change",
-      "reason": "The italicFallback schema comment documents slant as the default from 1.20. No frame-kit skill covers frame fonts or italics, so no skill guidance changes.",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
       "evidence": [
-        "grep -rln -i 'italic|fonts:' packages/frame-kit/skills returned no files."
+        "Changed: packages/frame-kit/src/schema/frame.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
       ]
     },
     "source:packages/frame-kit/src/schema/index.ts": {
@@ -6645,6 +6645,2466 @@
       "reason": "Re-recorded after merging trunk's crown cutting. This PR's hybrid condition on RenderCondition lets a sectionColors rule reach hybrids and halve a base, Retro gains a Multicolor Frame setting, and Frame Studio falls back on a shared right-half mask. psd-import already tells authors to ship no rightHalf and says nothing about sectionColors rules or render conditions, and trunk's crown guidance is untouched, so no skill guidance changes.",
       "evidence": [
         "Changed: packages/frame-retro/src/index.ts at dc6205c0302ac3881808c2056659fb1de6d967ee"
+      ]
+    },
+    "source:packages/frame-m15/src/index.test.ts": {
+      "fingerprint": "21339e9bc0b4ac17f44a1ff759cfa8327f9bc31c219198f911fe3e765acf3757",
+      "snapshot": {
+        "packages/frame-m15/src/index.test.ts": "e958d56a13b187377d220b3d37c9a8c00225f6c2ebd730483e6e684221bd3e3d"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/index.test.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/index.ts": {
+      "fingerprint": "bfc02f6283a519e88019bd7b36ad31cf78293b902ee2ee749a36caf99a430d11",
+      "snapshot": {
+        "packages/frame-m15/src/index.ts": "969aff701baaaf7c936572ec0715c6de5aa2d9b71b798bb1c46eb378a4a40965"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/index.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/config.ts": {
+      "fingerprint": "a9b1177a94055a541d3ac6f7dee28ea75824acded729b4bc78f1b7ba8f138845",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/config.ts": "71f132a9f64d0107d8312cf970cbeb5cf25229b37c4d94f28c04f9e95c5bdfe7"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/config.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/flipside/back/a.png": {
+      "fingerprint": "239dab864a2866f6e776402a9e0bba0d0d7dfcfed1cf581d349347f70bc14dcf",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/flipside/back/a.png": "dbd5b3ed0a7f77b121e8c51403c1b264ec5410bdbb608948fb096c9ef74e60f5"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/flipside/back/a.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/flipside/back/b.png": {
+      "fingerprint": "a22f5874a2a5a1b919fde290c96306e7371a259a0d973b3756093700f93a3a32",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/flipside/back/b.png": "1b7ff8e2b94a0333fbf21850ca74b0cb8efe1609f8108b9fd83f251a23e60656"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/flipside/back/b.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/flipside/back/c.png": {
+      "fingerprint": "33605da2cbdf9f6501479feab7a4495f277dda7a6a9c5594aa78ee669f87a2c6",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/flipside/back/c.png": "dbd5b3ed0a7f77b121e8c51403c1b264ec5410bdbb608948fb096c9ef74e60f5"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/flipside/back/c.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/flipside/back/g.png": {
+      "fingerprint": "02bfced97ce6a7c84f3f2b30cbadfa68d862033e455f53571caed61f4575792c",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/flipside/back/g.png": "396185cdf24de3169fb1a3d7d29860ebb00fcca35c21fcec210a8dc3c7be0a69"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/flipside/back/g.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/flipside/back/index.ts": {
+      "fingerprint": "adf0f016306bf0991f01469f5a4a0105e4f0611501f0320e3a794f7907cc2a9a",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/flipside/back/index.ts": "48c01f3555bf1138b223c6707873ac743ddbfc51c9794a5f5d21244393ee463f"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/flipside/back/index.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/flipside/back/m.png": {
+      "fingerprint": "e2ae7639abfed40b4a87584b4fe0e6051d6bef63ae6112001dba414deb402f38",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/flipside/back/m.png": "a5f986a50af99d2d51f4d00d811d30f9d0b1334883d6cf199980d69be4238576"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/flipside/back/m.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/flipside/back/r.png": {
+      "fingerprint": "47fe0b14f6d7900d0aeced668b2b080ebf50e7a692ec296bd106e76d8a868f18",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/flipside/back/r.png": "b07f37f38d81e2817314759b773ae1165373d1140cccc46482f7aad5ea23c765"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/flipside/back/r.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/flipside/back/u.png": {
+      "fingerprint": "82d63022c21b56c321c3a685fef3989388e795e5b039dbaf318128083c24af4c",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/flipside/back/u.png": "d14a209efc85bd68c855e0dfdb3bcfccfc042aa9cbcc2d2f51cffdf0c91ad0ec"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/flipside/back/u.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/flipside/back/w.png": {
+      "fingerprint": "96770465a17644acfb67057632718ab54d35cf1c48fe8781de96ec09ccb98dad",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/flipside/back/w.png": "632baec9e0d87ed33e2c5c04f49db54d79215b527645084ace01d85cda6a1883"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/flipside/back/w.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/flipside/front/L.png": {
+      "fingerprint": "e9606908126b3280c6dbe22a7d8731fab014d47f4236c1f537c61c964ee41c99",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/flipside/front/L.png": "e5e3d2f47cfda3f199fc3c46ff2b60bb1b75ad725b8e9e78f32b51d55366d9f9"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/flipside/front/L.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/flipside/front/a.png": {
+      "fingerprint": "746f39b5dc9a3b3956b89d397a68a1e43b87f55e11409b52b1feeef3d3029811",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/flipside/front/a.png": "8906e1582eac1294e43c9ad1b7708c408a45c92616fa8876d38208f1c5895ad3"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/flipside/front/a.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/flipside/front/b.png": {
+      "fingerprint": "7ae84717b9064940a11acdaa8cc8d2ce0b31e05034b37b64ece22832749ef647",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/flipside/front/b.png": "3e975a6ad3723399a8dada3680ee9e7a28ede57da4e311ff625f38ff8767f10f"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/flipside/front/b.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/flipside/front/c.png": {
+      "fingerprint": "f824558aeef14d6943d55a7822187c72679f3e7cc475c29a327b242cc299b7cc",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/flipside/front/c.png": "8906e1582eac1294e43c9ad1b7708c408a45c92616fa8876d38208f1c5895ad3"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/flipside/front/c.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/flipside/front/g.png": {
+      "fingerprint": "4e624ebe3915982992ea39cca0db5cd884a55d619bd55a06d3c90766599d6721",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/flipside/front/g.png": "0fc1421150a530d5b53aa0532906ac0270e3fc2e97e8340cd413d47728513216"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/flipside/front/g.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/flipside/front/index.ts": {
+      "fingerprint": "9c2d92cada89d39ab277c032dd51f5107f23a30cf1e8c1f18035e5b4f1f37fd5",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/flipside/front/index.ts": "c94768c7f4a525001ca1d2b0f51f7c8cafeb271fd613fa1ac51d45172e434490"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/flipside/front/index.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/flipside/front/m.png": {
+      "fingerprint": "377535bd7a77a9f5f92645c42d5bd3d9030f0818ed07eb8aea78c194d3b560a3",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/flipside/front/m.png": "537206b07d8a118afd69636ecc93797c85db291fbcf24f20581761dee1166dd2"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/flipside/front/m.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/flipside/front/r.png": {
+      "fingerprint": "81f878b2046c630970168d27d0da9916ff852aed95d7d8df906482f9d4c4aaef",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/flipside/front/r.png": "4e6d949a1944d2ac5bcc7b7c327a4b0297582a5e93efb838935723223b5f819e"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/flipside/front/r.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/flipside/front/u.png": {
+      "fingerprint": "591ef0106a68a6cce74596e8a04f1df9cad4866287adb13059f717c20b67d36a",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/flipside/front/u.png": "941b3b8abe9a9a990b6e1651cae52d34076d8aabbe877120310e471f4edc85f6"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/flipside/front/u.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/flipside/front/w.png": {
+      "fingerprint": "8482e4448ff70262e95be80b597d9432c28bad5513f40aef0716c992b653e315",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/flipside/front/w.png": "018257fe628e14f51980319dd63956f70af961bfc727576944523740eb5b3429"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/flipside/front/w.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/icons/back/L.png": {
+      "fingerprint": "841d2abc72e39cd9560c7dfbb31873db563569ce0a7b91403643a932aec3e54e",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/icons/back/L.png": "7e3b8e62477ee975df51b74406d1f4cd71d53d474f6a4c5351387816e41a6b2d"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/icons/back/L.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/icons/back/a.png": {
+      "fingerprint": "70a591634b1b0f0422d7f99d81d9bcfe0a5dfb59e5429b885129300298d6f7d8",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/icons/back/a.png": "21d24f0f024d27567cba6aed4042cfae86e8c08f18fa6e7de8c62908a41e1399"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/icons/back/a.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/icons/back/b.png": {
+      "fingerprint": "7d0f7c0c5846b6fbab2ceb834b5a1fbfdf390024efd3dd7916b6b6e984c3638a",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/icons/back/b.png": "47caa64596bc9db47e986708daae0fb1a16f3d6c32bd58bc8b00d077a320d07d"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/icons/back/b.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/icons/back/c.png": {
+      "fingerprint": "0abb3ce9fc389239f486fe3915c94158333d58a8a6b02ec50977906cb239bfe3",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/icons/back/c.png": "898a48b7e2b6fc96702b2a7fc0a86ab0f9f9f89fd54f0a4b54aa1bb66a633478"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/icons/back/c.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/icons/back/g.png": {
+      "fingerprint": "dbe9cce4c5e73fa60a38a0cf49b0b54255cc3f422eb08c99fe5fdb54e857ff66",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/icons/back/g.png": "2202569da1e773831ce2280d91784d5a86812188a6b65d91af0bf8365b59af83"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/icons/back/g.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/icons/back/index.ts": {
+      "fingerprint": "d5a8c880d85255ad7e4e431f66647c8360656b5a224547b6a4d0eb7af7af9db8",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/icons/back/index.ts": "c94768c7f4a525001ca1d2b0f51f7c8cafeb271fd613fa1ac51d45172e434490"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/icons/back/index.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/icons/back/m.png": {
+      "fingerprint": "dbafa2007e1ab95bac44ac94743b94ffa6a44059041400b1d89cc0cef6e5cb33",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/icons/back/m.png": "020894ce763a40a0690a532c07c4ade419ff9246448e0ff39bd891dbea4a6aa9"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/icons/back/m.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/icons/back/r.png": {
+      "fingerprint": "8608520de556fd246cf1431f97a16b2f9a2cb4596f25474382cd8a34e8db8ba6",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/icons/back/r.png": "ccb4b5030bdf40f94073ed5eedd85df346d04230c41313cad4332fb78093efcd"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/icons/back/r.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/icons/back/u.png": {
+      "fingerprint": "8aa6948a05bc97f6a537c616130b2dd752cee434d73ac619ef6f1691a178b28d",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/icons/back/u.png": "fb083e854475ba61a242256d10af042abe2de76293894186408bb06fceea1883"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/icons/back/u.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/icons/back/w.png": {
+      "fingerprint": "43420bcffc702ca7d6fa2248e696c6f67288f7a8a392407ec2767940673a2c65",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/icons/back/w.png": "a7809e08640aeaf388ca6134235807a86a05e5b29a023457764c6713556203d2"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/icons/back/w.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/icons/front/L.png": {
+      "fingerprint": "42981241971c8616f3f64d4df46730cd1a78428a0e264fa1c676b9ad23d7215f",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/icons/front/L.png": "b70720254ce51aa69b68c4ca234d1a6af9ba03e7f49cced18d5ff6ecddf2ab19"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/icons/front/L.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/icons/front/a.png": {
+      "fingerprint": "26eb7c93c0aaa7efecbe0abbd72091951fbd709b5756e64de0ab392f7bded93d",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/icons/front/a.png": "906655d6447f2569872d0ec490e739c2c000b26234e6908db25f2c576076a5d9"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/icons/front/a.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/icons/front/b.png": {
+      "fingerprint": "7d61ae2450ce2c42d5ac00925538b7edb85910a34d9d08469bd0d14d4ff7c80f",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/icons/front/b.png": "3c307134348a42203f935abf1ee6424b5e58477fee434b68700b90d0f3a2a61f"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/icons/front/b.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/icons/front/c.png": {
+      "fingerprint": "b0ce78f6b77c12b2b4c2f26c6130c7bb185aa6e49d8796e267b3d65882fa90dd",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/icons/front/c.png": "57af5e42b0d3b59dfdb9f7afec679594942dfe93db6dacdc564ade49d7b719e7"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/icons/front/c.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/icons/front/g.png": {
+      "fingerprint": "e44f4aaaf7f14843a2a9a7093ebf47bc93d724a1a17b0b2e59b0817cf9e92a3c",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/icons/front/g.png": "e9b72e9e13dd9a1f967b135ac3f4c9bd0f33a80aa5486a84f9e508196c47bef5"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/icons/front/g.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/icons/front/index.ts": {
+      "fingerprint": "6cf7ec3af579f4d6dae0a9d4323bdd3a8a3150eef3d1e461d397d5a2d9db76a8",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/icons/front/index.ts": "c94768c7f4a525001ca1d2b0f51f7c8cafeb271fd613fa1ac51d45172e434490"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/icons/front/index.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/icons/front/m.png": {
+      "fingerprint": "467fc181510e096e5a747499e1697e2ef3a77c8695cc62bf3dc6df578b2f935c",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/icons/front/m.png": "84b8ad555feabd904219402e4a80d81c3422a893eba172acca74f40e17399376"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/icons/front/m.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/icons/front/r.png": {
+      "fingerprint": "f28d5dea44a2bc9985a000ee1d7818ea54c81dc7cfd4b6db12e90730974fe6f7",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/icons/front/r.png": "9d1e8529704c855136ba020dda9f5fef2a6d082eefa9ca4dd1769baff24fc94c"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/icons/front/r.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/icons/front/u.png": {
+      "fingerprint": "5c11af01a2498871d4a5b5dea6c5f2990d22f2fd8b7f8eb5ae021a4de73b6ea8",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/icons/front/u.png": "ed1fe786a12714ae8fcc469fdb99375b52fa228d3e24ec35306c7cab8d3d7e27"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/icons/front/u.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/icons/front/w.png": {
+      "fingerprint": "da3cac0a72b1caeb4f13228a53cd53b5742e027555e8691a4bdb590fb06aaa52",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/icons/front/w.png": "785581195fa6cd85c2d4ac9bb7dc506d94130fc4fe41fe7cd81e0e778f968951"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/icons/front/w.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/back/L.png": {
+      "fingerprint": "a42020a60934be1df064ce9a5bdb722cfbfa342dfe76719210eb0f6ba90c4a9b",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/back/L.png": "50ec6d8e52890618808bd6cf5598dc538ab553729a26844c3aaa91ae815f490d"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/back/L.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/back/a.png": {
+      "fingerprint": "99f4c5618ca48817ce01022e069dac6713502849f32b94db96dd4b5949188eeb",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/back/a.png": "67096b6ef275bc0b76d27141b940260d1edebea6206a381f8c5d90165c3189be"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/back/a.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/back/b.png": {
+      "fingerprint": "1fd5a790218568c380c96d613ad0d1de0d128ce04c572441bd118bbffedfddeb",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/back/b.png": "d91d9ec74eeedd2999c7c515ff3e05adec6001d61ca6cfb30866b0c683cf6abc"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/back/b.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/back/c.png": {
+      "fingerprint": "f917a5939dc45757187a45c443335bdca29d210af0209d348b13f20099d09f96",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/back/c.png": "3379a626dc0db6df551affe724bafb147df6b2d016ea8fff7a4972bbcfc16e32"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/back/c.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/back/g.png": {
+      "fingerprint": "79416cec7aa0f98bb7cb3b58be307475f0b1715255e8f76948fce62e4b198048",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/back/g.png": "734e66ea7f07266e29a135eeb37bdc88a744dc4c3b7a9a00e47333f59f6c1971"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/back/g.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/back/index.ts": {
+      "fingerprint": "7d4d326ad14c48586860f1ca75587c021c56f8ebc8f4857ba72e14311a8e7063",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/back/index.ts": "72fdeb2822061d279ec18bc1b48c4ac02869d553b74a228873754ff7f44e2ae0"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/back/index.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/back/land/b.png": {
+      "fingerprint": "a1c9914ae9f84971768f57aaeb148b21ffb3b8c723f8a08635c60f8807975767",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/back/land/b.png": "d633e898783578512c9fdd9a14d9e3ae2bf4e065027e421ae8ae600fa080e2bf"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/back/land/b.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/back/land/g.png": {
+      "fingerprint": "fe603fd0c3d7baa48dc7fa9122105c1b8e1dd09a3374c25e1c41daf57047ab4d",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/back/land/g.png": "7631f7af988f62931925bf1511ef26a8f426e0fd2e959bf09ac0be40fdd025ac"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/back/land/g.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/back/land/index.ts": {
+      "fingerprint": "23cf51b280e99e230c1d3cafc35e1b59852395beed1d62efe0f322416a4bf5e0",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/back/land/index.ts": "cc4da8d63bf17c6bfea9d018812ebd4fab022a477bded2079757dcc49d73506c"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/back/land/index.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/back/land/m.png": {
+      "fingerprint": "4190db6b0a878ed9a1619244aeed8858da568844519fa25742dd226146d5d10a",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/back/land/m.png": "e5891a04145334f6f70a92bcdd82179aa41e186352e3c00fa2585eeaa8f45c07"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/back/land/m.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/back/land/r.png": {
+      "fingerprint": "7dbf5e087ab02d3af30b98a85b13d803679f5aadd598578600f1c9c15379b59f",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/back/land/r.png": "129368abc54db98c6b0230dcc36dab6e621bcea2de4bf92f491e546844ba6f95"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/back/land/r.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/back/land/u.png": {
+      "fingerprint": "a0514671d8aeea71012bd4eaeb570064fdab394e49e0645a43d9001c3a34127e",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/back/land/u.png": "b6a51f34356871afa1ee28cf003b2f0a7bd8babf4606dfc1e8a16a0c886419f9"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/back/land/u.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/back/land/w.png": {
+      "fingerprint": "01679bf11b5617372f85534cf4ade1b098b74bf0815b5411fe7347c33adb4dcb",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/back/land/w.png": "7dccc37187d2eeabcfae95daa290e70af9dc91684a932a72f697c83cf0fb3c77"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/back/land/w.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/back/m.png": {
+      "fingerprint": "0460a26e8396fc23323e0508a86794087a28e7fe6c14a1b3243811216e7691c7",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/back/m.png": "9d0fdcddbd808bfea1424ce1d8f844dca95c179c3d6643419bd4831ffaa8bed2"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/back/m.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/back/r.png": {
+      "fingerprint": "c12fa5949fcb31504dd1f47017294e1c0758bfa7fbc5d0d378841a8ccc7c2d8f",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/back/r.png": "b2b2ea8e00e649e6fd6093c623efab95dafd05864466dfd9bd20fd2786e064bc"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/back/r.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/back/u.png": {
+      "fingerprint": "a1a88ff2be7e28ed6308a872a7ae91d74a557f1c5390066690df7505011e2251",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/back/u.png": "8ddc60ce201a0c35db20a5967d7e61bbdae00b623d6c2aa65108708628de3709"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/back/u.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/back/v.png": {
+      "fingerprint": "96f6bd68599fb59ec8237140a8781cca8c2783ea97795ecd31587cf5401883e6",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/back/v.png": "16a76cc8c3de03e0588a061ff3bf33eb695cfcd311a64139ce3a814aee5d2498"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/back/v.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/back/w.png": {
+      "fingerprint": "9cf6961ebd9847753c2e471881bf4f83fe18882a2174c7c8defea31222e0a59c",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/back/w.png": "2592c8b23a62a77a927a5ccd44bf4f1126ed6c3da335b8f13f16b93d3b7eb052"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/back/w.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/crowns/L.png": {
+      "fingerprint": "4eb3c56f40efed7d571f857e3f27d47da0d58fadfc3fabdaa6fc7e6ec9521549",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/crowns/L.png": "caa26788fde7ef4ca2d92e72a9fa053cdcf67a1ac04eb0fbafe5825152c124c0"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/crowns/L.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/crowns/a.png": {
+      "fingerprint": "e46277b851ee1cf620ab12471b11d576c445ab0267126b5d16a4ccf00faad779",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/crowns/a.png": "030b034f8ead95adb0a736cee111c262bf644b5a64a9764ecee97b29c3a9b69a"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/crowns/a.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/crowns/b.png": {
+      "fingerprint": "a5cef6a966c8027c2560f28412c2884060ad0a630bae78fd1123c2ed5db26b05",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/crowns/b.png": "ad1dcb701b98b0590e84ee4182a124f6af7954f5a912cc1a31dc143b9eaa3bb7"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/crowns/b.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/crowns/c.png": {
+      "fingerprint": "45ef3591abf264a9fe5d7dad35e856ee3e55ae3122470713d25d9dee827f2166",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/crowns/c.png": "030b034f8ead95adb0a736cee111c262bf644b5a64a9764ecee97b29c3a9b69a"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/crowns/c.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/crowns/g.png": {
+      "fingerprint": "9cdca6445eaf7c64c38fa2ec6e29d6bae606e62a7d80a7f8797334e9a78a8c86",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/crowns/g.png": "dbe60ebf2cd69c89464fee5e409c1eb1e331abd5e6fb740767551ca0c7ab9bec"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/crowns/g.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/crowns/index.ts": {
+      "fingerprint": "7b91844c1ee8c66f0908121c5a6813b84ebe1fb1da906853d71e2946b94e79e0",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/crowns/index.ts": "5cd3112e16d613836bd530eb79a11289851686723f882ce2f48138d2801fe49c"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/crowns/index.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/crowns/m.png": {
+      "fingerprint": "ea425eec3a0875045eedb7f9236da90e5d867dd3edb61ee05749c290668d2a77",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/crowns/m.png": "4c8c76b540e1e9324fd61aa33761806e7abf2c2828d6bdc5f349821e5ffcec52"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/crowns/m.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/crowns/r.png": {
+      "fingerprint": "5c99cfbf92cebc4387edceffc3e460a03b6a45f4b8005812414ae81b083a80f8",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/crowns/r.png": "a9942c7559d141d37d4f395725db904f4e970c697f9e30d40d2dc69da0979342"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/crowns/r.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/crowns/u.png": {
+      "fingerprint": "cf092bbeb7468680af95b35fbf1734a55f6ba1430779d2f58d012d3aa9d0899a",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/crowns/u.png": "030a8bdbc0cc8c8b3db46cdd16e353362abb2214ec2e507d5a015fa5ba3225fd"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/crowns/u.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/crowns/w.png": {
+      "fingerprint": "fa41a7787e250588b179bda3830a665124a42ebed270d4e256717933db14604b",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/crowns/w.png": "7232d2a7d77d90376d5ad305a66fd21c05907c3c693112963ce6da1926dc3b4c"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/crowns/w.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/L.png": {
+      "fingerprint": "6312363cf82a59147d5e74f62cd92bd031bf9bc60e54dd0ee4192cddd2db5133",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/L.png": "66b861b024de8c1d851d480ec4a9c7768fca9ddb7a86e90f3df8860bdfedbb7a"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/L.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/a.png": {
+      "fingerprint": "c8496f16543d9db913ad1465186eaa6c31256ae25a05d2be88a2a5e37b3c8954",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/a.png": "515de5af195b9ab38ad9776a8fcdf418b9fe5fc75d418a64060c82d86339a0bb"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/a.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/b.png": {
+      "fingerprint": "5e6b2c0e0ec469b523dde391d16327b33e90dcc865362527a21d5f4562aa1010",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/b.png": "2b99bf5684f06519f4c7c5b42b9e65d67238a7b3c011a68f296ed2880792f11b"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/b.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/c.png": {
+      "fingerprint": "3ec60e00708656bcefae4743546a2c5ffeb4303b7e3dd31b788ac4d8966a0beb",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/c.png": "e0072256ea33dbcadee3dabe11216e1f0830238b066c21ae367dc5965e255ace"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/c.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/g.png": {
+      "fingerprint": "a302b3ddf76ff763f4e476951a72c3073687b54dc409fd2497384287a650d1d4",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/g.png": "4cb52477de88987718be178a83c77f181becdcfd7babd96a958cd622fa06fbc9"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/g.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/index.ts": {
+      "fingerprint": "8cd6cb4674ee3c268db06fcb34ed60caf0c1784ac2893725d1c4557083036614",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/index.ts": "72fdeb2822061d279ec18bc1b48c4ac02869d553b74a228873754ff7f44e2ae0"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/index.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/land/b.png": {
+      "fingerprint": "7e151541a115c21d161fe414d09a68ae1e3fee3d2434910e794d8962969dd89f",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/land/b.png": "1fa6ea086956899333836b97a7210d2d09bc5209a9e5beecb6534bcca1564b3b"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/land/b.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/land/g.png": {
+      "fingerprint": "61bc3a5d637a16fa8ec447e7c09376652cb570b748b3694bffd25b81fb934ac8",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/land/g.png": "91abda33466520a9ce8d3f670c831e0b294c83f30de6fcb48046032dae6f0589"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/land/g.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/land/index.ts": {
+      "fingerprint": "288adbc72a30348c7bf34a00630d4eb43f7cccac138685e59a6159eb651d080c",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/land/index.ts": "cc4da8d63bf17c6bfea9d018812ebd4fab022a477bded2079757dcc49d73506c"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/land/index.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/land/m.png": {
+      "fingerprint": "b6373b6fa82f1e9f26ed03c73e876eb5195a88c5fc8baf2106b2849d23b75a0e",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/land/m.png": "6ea871c5efd4986bf96cc07893c18c15ce25d8e5829de7747e939a86a03751e2"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/land/m.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/land/r.png": {
+      "fingerprint": "cd735be17c72144c8a370af02c6137569b04ab339bed7a02af62388655d8100b",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/land/r.png": "c7971dace329f198154c30a23483f2294196f13e5825b37ce0156b48749d784f"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/land/r.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/land/u.png": {
+      "fingerprint": "0efd3cc4b6d57054ad2b6578cb4efab6233ee9e7fdd1b79555585da3619161a6",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/land/u.png": "3c85465ed22e9e275085c591c2f1a8879137763625a90458cbc951318363fb18"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/land/u.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/land/w.png": {
+      "fingerprint": "bc88bd6078827aa5866d75e2f968a4dc838f12a7076bdffb53227271a2d3179f",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/land/w.png": "e5326749da34d3a9100f99a83fc803c938e41b06b93eb11e6325a2e163a79586"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/land/w.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/m.png": {
+      "fingerprint": "55c512037a7cc0aa8026e87ea9c555d129d5a0fe029fa03c910bd338e4e576fa",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/m.png": "fe4360aa2e42fcf05a55f80f5165640689f0ae285bf18e8d4a5bc6ef3e5635b3"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/m.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/masks/border.png": {
+      "fingerprint": "84f1d3e2c75d094199d91f187eb9afe379c726f3eb171334651da7cc8a22c899",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/masks/border.png": "066d3949a06de8ff7856cfed8c668b37b519777269863c5f5975933d718dd732"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/masks/border.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/masks/borderFull.png": {
+      "fingerprint": "7eb0046e57a70badb72d66d0e2805bc0631d99d701e8de041a3492bc4ee4d150",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/masks/borderFull.png": "6b235578af88931d86321bb50d1932b9c9c3959dda47ce1f87d0986f724293f4"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/masks/borderFull.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/masks/index.ts": {
+      "fingerprint": "561a83d73db4067cbc3f65da65fc5c296cc63b95c0c476b14eb943b431bca376",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/masks/index.ts": "05042d9cb01dd65e7ca67ffbe94a2d543fd21d6395185cb60bc9c2b5e62a93ce"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/masks/index.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/masks/pinlines.png": {
+      "fingerprint": "21d55a276a2ec1de2d03b08f7647bd8d91f83cd4816264d56d0417411fa8dc42",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/masks/pinlines.png": "dbbebfb4b171b923fd7ba85d25d0d2218ddf503346df1641d5f5fe34e44f58bb"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/masks/pinlines.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/masks/title.png": {
+      "fingerprint": "9e4775f566e9a64a7cdc48a8145d57ee62a54bcfdc0c9bb80246ebc53e09bdc7",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/masks/title.png": "51a919c43fe33d4e246cd1adcfe692a971bbb52c6f2d15b64ab1c9ae8286625c"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/masks/title.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/masks/titleAndType.png": {
+      "fingerprint": "3155ad36371d31637007205503be2d1068e027d6796b5d70bf4d3e57e9ef1744",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/masks/titleAndType.png": "84075aa8a9cda31ed1adc9d3f9e48f334ebf99b59580cb681a943de1fc4c8723"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/masks/titleAndType.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/masks/topHalf.png": {
+      "fingerprint": "34e61f0f5ae083ec16d813d3c795ab2cd4a430c971d8c1cbea5ebd78e27247a6",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/masks/topHalf.png": "25655b6cbec13984c7377c773bab3a6a2a746f3e781110b02d9fabb74e16c1e9"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/masks/topHalf.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/masks/type.png": {
+      "fingerprint": "e1f24eabe1279136654063a379f0230ae472e61a48bc74d75821025f612fcf15",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/masks/type.png": "576046ec16295cb1bbb23f92900ca6888d17dbcc3d3457f4e588c8cbc41c9aa9"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/masks/type.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/r.png": {
+      "fingerprint": "7211fcb0de4306a47b0a24d20d1cdf17ee695da12d00bb656f92d204173cd59e",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/r.png": "aa681c6de6322cdf6cf6b61ad0a71ff6ff6dd1b003538b96dfa70f25358d0441"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/r.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/u.png": {
+      "fingerprint": "f7238b527dbae3d1d8b821783e23d9364163e41f27c2c37fda8fe89e5b5258a9",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/u.png": "8270022de4fb28268ba51783558e6674f2daff21fda603e1861ea6b1182a4d1f"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/u.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/v.png": {
+      "fingerprint": "3b3b1db123f128302326ccde5983ae512c05459e29375021697dfe429140a6cb",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/v.png": "bfe23c9d83efeda67be622707796126fcbf1214b059ceb65f70bd0fa7a8d7339"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/v.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/w.png": {
+      "fingerprint": "f610e26c9eb9c284620215a1231068016fa3243a5b38e9729bffa9cb7838df7b",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/w.png": "cf17a58b2720d1cc451f990b594a49e333b713a74319c6aac81b9352080ac162"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/w.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/pt/dark/index.ts": {
+      "fingerprint": "66a96e01c761d68cb0747856072b7636f4feb242fefa405f3333f0c114701bbc",
+      "snapshot": {
+        "packages/frame-m15/src/regular/pt/dark/index.ts": "7a9633d5f98dabbbd29ae1cf395ed6cd65be92cd066bc3235e0c6ea8ed4014c9"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/pt/dark/index.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/config.ts": {
+      "fingerprint": "26c521060583cf4b9b2d1a2d21a6e523b566121300d2d70b77d784eb9afd2305",
+      "snapshot": {
+        "packages/frame-m15/src/transform/config.ts": "4790b04f225ba9b52976f398f9256bbf3a7f2a00faf12bd086266a5761cf96c5"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/config.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/icons/back/compasslanddfc.png": {
+      "fingerprint": "f846b122b825e5ba8c88d57c42e44f4153c6827162b2997cab084f568a449172",
+      "snapshot": {
+        "packages/frame-m15/src/transform/icons/back/compasslanddfc.png": "b595ab326c13d34f94c0d23835dc00709f3cbc33e56ee3fdcc0e17823d9476e8"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/icons/back/compasslanddfc.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/icons/back/convertdfc.png": {
+      "fingerprint": "e1686fd3baa80d5d2a03f1721740d8c5044b4ff62f9ddca36ffcafdebed9bd97",
+      "snapshot": {
+        "packages/frame-m15/src/transform/icons/back/convertdfc.png": "8d9a54219524cf80eab4cf19184f710d4b811c52bf0d1d82f0243c0d803ae17f"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/icons/back/convertdfc.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/icons/back/fandfc.png": {
+      "fingerprint": "5690f1a14433cc162ab2d7d6798f1cb33a8f8b047d5bccf8b39af2bf651627ea",
+      "snapshot": {
+        "packages/frame-m15/src/transform/icons/back/fandfc.png": "0455e52c4375cbada880c4fa0f5e783b4acfc61485bd25ace6d59cae5ee1eaba"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/icons/back/fandfc.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/icons/back/index.ts": {
+      "fingerprint": "c7909eb36cc16b9fc23620d5526e1144eb92fbec6167be6c62ec639663212215",
+      "snapshot": {
+        "packages/frame-m15/src/transform/icons/back/index.ts": "a9ae1df1e08535602a31975908c9240f15ba573c39bff0ce7a7d2eb7cc0b817b"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/icons/back/index.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/icons/back/mooneldrazidfc.png": {
+      "fingerprint": "3ea2d8a63abe6d01b412c9b06006803f2ac595d1817295c86fc9fabb9c4b701c",
+      "snapshot": {
+        "packages/frame-m15/src/transform/icons/back/mooneldrazidfc.png": "94daeb1548e533810fe501cae07242087230e2b84fd1863c9e4a12c0da8cda22"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/icons/back/mooneldrazidfc.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/icons/back/originpwdfc.png": {
+      "fingerprint": "04bcd8a0c72dc488d1a75a3e8efad14675c80cf4c2d023a98c73f6e08d6e5197",
+      "snapshot": {
+        "packages/frame-m15/src/transform/icons/back/originpwdfc.png": "7d857a722414fb19d26453a5a948a27ee46901865657cf34d7c1e51aeaf2779a"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/icons/back/originpwdfc.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/icons/back/sunmoondfc.png": {
+      "fingerprint": "9815bd13698c9266032d9beddea9d053c809fd84d651e7bd3b5596bc35464f11",
+      "snapshot": {
+        "packages/frame-m15/src/transform/icons/back/sunmoondfc.png": "e62c0d0352e9b9cfe3db304f91d5e159841fca3e3cfc73d6929482ce24388bde"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/icons/back/sunmoondfc.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/icons/back/upsidedowndfc.png": {
+      "fingerprint": "626df9b3f9a5f0851aa178d60ee1e6f64a2d630dc9b739f2c6510f130bfc6420",
+      "snapshot": {
+        "packages/frame-m15/src/transform/icons/back/upsidedowndfc.png": "b94522d2b02a75756dcf418d0e6dcf56e4c86b42aadaa9ea929dd4bd76e2ff92"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/icons/back/upsidedowndfc.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/icons/front/compasslanddfc.png": {
+      "fingerprint": "851f655e386321d0b629ff59c0aa4d4a39d88da3e06cdb292d1c27a39a09f1d5",
+      "snapshot": {
+        "packages/frame-m15/src/transform/icons/front/compasslanddfc.png": "41f883c1a5d6d1d745e34cb412eb6162dc09f65b78313c2f2178454971b67604"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/icons/front/compasslanddfc.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/icons/front/convertdfc.png": {
+      "fingerprint": "3b5cb13af0668ae3fd333f18bfedaf8bd539dd8b97c78bb0c4ea18e13ceff984",
+      "snapshot": {
+        "packages/frame-m15/src/transform/icons/front/convertdfc.png": "955fe120d30c66bbd2f44ff56aeb6265edf9485f50b0c23e3924c57bfa70b3d2"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/icons/front/convertdfc.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/icons/front/fandfc.png": {
+      "fingerprint": "eb3fd208a62f4e96c5f715ca22f82883e0ead27628fdd0cfafbc7b159b31b1cd",
+      "snapshot": {
+        "packages/frame-m15/src/transform/icons/front/fandfc.png": "c20f2fa7dbc8caef508dc6feaf15b7df03ce94b1f56aa49c493fddfeaf36a1a9"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/icons/front/fandfc.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/icons/front/index.ts": {
+      "fingerprint": "ba8c1c04c1f4485e3d5a2ff36072dce470a88c6edf6c0f69de7d7ed62bb3d479",
+      "snapshot": {
+        "packages/frame-m15/src/transform/icons/front/index.ts": "ce18d37dd91090add96131c54b421b476b781d46dc8b655ca37043e0417f0807"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/icons/front/index.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/icons/front/lesson.png": {
+      "fingerprint": "874165a7f067dbeae0ce9f207cf34e62828175c4b96c538817471662d6b3d136",
+      "snapshot": {
+        "packages/frame-m15/src/transform/icons/front/lesson.png": "bd3b62d121dae8f91058388f78bdb944ac75fc14793e5e8d87733bdc3ddbf69f"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/icons/front/lesson.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/icons/front/mooneldrazidfc.png": {
+      "fingerprint": "ad62d2a0d95c24519c95b551f19b11c5ce5d417d67f1b74d130b5f78e49862bf",
+      "snapshot": {
+        "packages/frame-m15/src/transform/icons/front/mooneldrazidfc.png": "e5f5bd5800f7e438eba936efb0cc9a3426bef9174727029b23e9177086fd03d7"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/icons/front/mooneldrazidfc.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/icons/front/originpwdfc.png": {
+      "fingerprint": "1b02942665ef4014fdabec27f96d047780229825c93a0a35c124ea592d61b88b",
+      "snapshot": {
+        "packages/frame-m15/src/transform/icons/front/originpwdfc.png": "e779255826c877a825e668ecd9844ffbd321cb1b39dee592e0fca0aa6e252f14"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/icons/front/originpwdfc.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/icons/front/sunmoondfc.png": {
+      "fingerprint": "0508a9155b5875435ea7b2712cdd2390a51856504853a3c04e5e51a0dc8d5e93",
+      "snapshot": {
+        "packages/frame-m15/src/transform/icons/front/sunmoondfc.png": "ac8fd79fd6519ce1a727112f47ee65478715595d2bc68733e0197484b008d9ac"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/icons/front/sunmoondfc.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/icons/front/upsidedowndfc.png": {
+      "fingerprint": "793442004959930f6bbf675b7f44f9f52a4d10c6a0bfd425bcd1f3829e0b12ec",
+      "snapshot": {
+        "packages/frame-m15/src/transform/icons/front/upsidedowndfc.png": "7ddbcbcc897e339bd2d2cf5760d7b99b2442cd7bd8f7e0d0066bac4f9a16b1ae"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/icons/front/upsidedowndfc.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/L.png": {
+      "fingerprint": "b63245ffd82085c33f48c9a9b840b979aa1d7db843071f4e18020e9f3f74d67a",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/L.png": "b7b8ed5afb178661dc8699aaff7543682c580cd798ab35fae4977a24c1963243"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/L.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/a.png": {
+      "fingerprint": "8294973dd07566e9fae50a93209a4f22893d6b772a3ec453f265b08cf64809d0",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/a.png": "03daec764c8e6e2557e07721c432166238b68fcb306755cf9018d5e704dbfb2c"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/a.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/b.png": {
+      "fingerprint": "f5848fc8d56f4491d4b7eab85f2154d4cc534208f385f9141944c5f2273cf10b",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/b.png": "f6291e7a7be8100b31b2c98e38ce34e54895eb3cb1cb4222ec55955892aeffde"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/b.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/c.png": {
+      "fingerprint": "2b971ce885b7c11f094919327ad8975e7060b10f63be470b09c84eea547f2184",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/c.png": "df8227f0bdb7528f800ad2c5f1e292a3850d675c31efd13052a97ae85c3c20db"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/c.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/crowns/L.png": {
+      "fingerprint": "dca506a945e643bb228b16cf52ded5a8a4c42bde52d7634a0d838391019a576e",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/crowns/L.png": "ace548aab499ead080df3d5b836a73802ad3cd3438356dcc47b0d6882e75c59c"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/crowns/L.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/crowns/a.png": {
+      "fingerprint": "4119231da6619c9351cee410286b0102ba5c46b479da76b25c99488a6466b3ae",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/crowns/a.png": "1b71c9684084638616eccf4a6fcf105b3d73ad5d7aae8333c54b3892ffb9f8e0"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/crowns/a.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/crowns/b.png": {
+      "fingerprint": "aff7c45c3697745c5c22db5a852a2a80ad6375a451c9c2ac04b820dd2c942a01",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/crowns/b.png": "81b571fec139f849f4eb34a4f0275071d743fbfe9330fb27c5877bc293761591"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/crowns/b.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/crowns/c.png": {
+      "fingerprint": "e977b47825ec269a61f56513ec709997001d8242e9e5c8a58c1c7480b064e1bf",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/crowns/c.png": "1b71c9684084638616eccf4a6fcf105b3d73ad5d7aae8333c54b3892ffb9f8e0"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/crowns/c.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/crowns/g.png": {
+      "fingerprint": "36e3d1b826a6222d97ad889f2fa55f71a0fb35d84753e9e7068c93bc35a40606",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/crowns/g.png": "20aacd696354030b72b0847f0de60bff5595022a76dc05a14aba0f1b394ca6d4"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/crowns/g.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/crowns/index.ts": {
+      "fingerprint": "36f719f26a02d9c0103c0079f4b5555f50babfe8980a1f50374634e121b1ce43",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/crowns/index.ts": "5cd3112e16d613836bd530eb79a11289851686723f882ce2f48138d2801fe49c"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/crowns/index.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/crowns/m.png": {
+      "fingerprint": "84bf2cbfcc1f3d5f80687ec787ff2c848614c0d0f5e134f5bff81433956ed187",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/crowns/m.png": "1403b547fcf08549a617a318db19813a14fcfb44e3f08166ff9b84a4bffca607"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/crowns/m.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/crowns/r.png": {
+      "fingerprint": "b6ae2c91465f6ece1ddabb81308b8350aa6a364de18d961ad724160d8811aeca",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/crowns/r.png": "8268bcc9db4631bf4ff29d141638d7bdd5731f1b1e8c4748519a80027c026a66"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/crowns/r.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/crowns/u.png": {
+      "fingerprint": "53eb7018f7fa28ac66faaa5a40e7f1aa5932d54b03a7e2af661d0a44cbb0a0d2",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/crowns/u.png": "359646bdd0db47805b75fee435c96704a38ab1f411e6c41f459cc11fc0b872f1"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/crowns/u.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/crowns/w.png": {
+      "fingerprint": "581cf3821a83228048d56e0e52a3bf1e7a2c5f12008359895699011cd520cf48",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/crowns/w.png": "952611214c44114c0dc13336487b49876d44807d80379325e53226ffad3ecdcb"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/crowns/w.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/g.png": {
+      "fingerprint": "5a667ec2d706eb9279886cedb412c4a28fe5dc12c60ae7d5d878aa350c62c002",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/g.png": "2c2d557cf186cb79a1ba5ae976be7d6c440f0277af20ec80e926b3852b3ecfb0"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/g.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/index.ts": {
+      "fingerprint": "a8818a52d5e2d545021bd2f90eba443b8cd0548e9c81949c20d3a977c7c2fd7c",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/index.ts": "72fdeb2822061d279ec18bc1b48c4ac02869d553b74a228873754ff7f44e2ae0"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/index.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/land/b.png": {
+      "fingerprint": "fc26478151eba4d8e81a615e7b607a56a50b73d2d28d845a6442181a43d023d9",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/land/b.png": "cbb4757f95a11dc13c4b36704c319e858fef3c594357c0158318de8bc854baa8"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/land/b.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/land/g.png": {
+      "fingerprint": "05ffec93ba8fcde2455e996c92ea936cb019e037c008f93c31f594322e7c7b7f",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/land/g.png": "bd0b3345da60ff2028c6aaf9c0387c30366f1e53e25e3f66121b8290194a0878"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/land/g.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/land/index.ts": {
+      "fingerprint": "d6229a2d454cb49f1e59339a0dbfd5be7475f033d2b982b05b4fab7db7199e3d",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/land/index.ts": "cc4da8d63bf17c6bfea9d018812ebd4fab022a477bded2079757dcc49d73506c"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/land/index.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/land/m.png": {
+      "fingerprint": "6ddc278f0332a9d70a1c2d4d618ef2df17f83087a776f2e0421077f774d64971",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/land/m.png": "49c5665662a9b629b719d5fbea3c0fe23ea073c8d952bc5a3e65c02bb6e7f7b4"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/land/m.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/land/r.png": {
+      "fingerprint": "2e6d5ba0ede0f7644dec6c4780ae546f587d94d25dd554a25865179ebbdc6956",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/land/r.png": "3979d1d5152279e067bae119e5bdac4e627c2a98d01859e32722e5fd7f55890d"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/land/r.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/land/u.png": {
+      "fingerprint": "080b3db0cc42f64020c826dd6e4059bea1372572f7208e8e8de62d4c440163ca",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/land/u.png": "09d3c3d1197216718ad42fb132f6ac7a97605be88057f3e85c9f024e24284387"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/land/u.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/land/w.png": {
+      "fingerprint": "718525a0f0f84b210523c519acab292cb81c57ed1e1741c8fc7c741ef1601502",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/land/w.png": "e5923cb5fd4884c2ee96c53c03e0e1dfd617a1b81da0005407ad5c308fdc8181"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/land/w.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/m.png": {
+      "fingerprint": "e92b26f71b3b7c78050e26fbdc289a47a406fa0832cfaa7a896cd37ad814c3cd",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/m.png": "9d820e9c0a3a5cce028835a8d81ef5af2afa39d23a4497b383e3a580798d2dca"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/m.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/masks/index.ts": {
+      "fingerprint": "78540512fc7d5cb6686816f3a110891e12604f6168814788dd0861f4558dcbdb",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/masks/index.ts": "c65a6d302ed0e5c69d4e5e8018a09aed82ac9773c066018fe1902120d0ab2d70"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/masks/index.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/masks/pinlines.png": {
+      "fingerprint": "2cfa18356a18bc50fc0ecd5707f512fa62809304101a73b1603ed958a727e86b",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/masks/pinlines.png": "a6fd924816e10e5723299c849dd13f8fd43e435e4f2a6ebee2804aa2e7c133cc"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/masks/pinlines.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/masks/rules.png": {
+      "fingerprint": "1fcbd09622e1f8bf50aac8e5ddc475ee862c29ccd9451cd4a87f2a106f437942",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/masks/rules.png": "84132274ae26c56cf8036a85e17154c0632a461d3aadc1923d42b6121639c39c"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/masks/rules.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/masks/title.png": {
+      "fingerprint": "66f27a4e7195bb98991176020ad5ad694ff134958e4d787b3abc8931ca4c983d",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/masks/title.png": "cf1e6ffdaf307f10262ec0d16b5cc83f2941c967b56a9d448b8140bb3db58818"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/masks/title.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/masks/titleAndType.png": {
+      "fingerprint": "b7f643abed08e810c8879d9261085d05e5e6473e3b563d60f823165b6ff912f1",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/masks/titleAndType.png": "85e924a787c6607b7b5e9abe429eb87a197aa502647a5f260f0a0f8301653b5c"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/masks/titleAndType.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/masks/type.png": {
+      "fingerprint": "14f1e9d7915eef921e6911ab055d48caa3d358f1caba8df8c68a5b19ac1f1c60",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/masks/type.png": "576046ec16295cb1bbb23f92900ca6888d17dbcc3d3457f4e588c8cbc41c9aa9"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/masks/type.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/nyx/a.png": {
+      "fingerprint": "9dc502a1d450d4921c6b6d7dcdaabf44c5cb4b9dca8645ff14a33630477073b3",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/nyx/a.png": "74144dbb3a3aa6e85344a7d4118cc262e8c24d5d1a417b6a5dd3b495fb39afcc"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/nyx/a.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/nyx/b.png": {
+      "fingerprint": "e34bfadaf782d3a74f70534658a530186cf258d66daba7043d79d9ca46f0bafc",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/nyx/b.png": "be331d3c7cce0f83914ef159061c7e4f4596a0e8194efd369b6ba49981fa6188"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/nyx/b.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/nyx/c.png": {
+      "fingerprint": "25b76a8456cba3c3959d84d05a16b03bea471fd56ab317b451a1f6f7e75a52d3",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/nyx/c.png": "854d8eeafcc6c165658e336f55926a6c11c9f877c5f272b2625c771e835cb758"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/nyx/c.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/nyx/g.png": {
+      "fingerprint": "4fbce1c9de8d9dc0043a0d74e0275d974e1f0509cbca004f20368e8df794aae5",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/nyx/g.png": "387e52be7930910fcf03126f6231aa446ddd2f396e8d035348fb557c9b8f7932"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/nyx/g.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/nyx/index.ts": {
+      "fingerprint": "fdf6ac2b2533472e209372c06aadf479c38d7521ee56e8a4d2a9a01c524146b7",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/nyx/index.ts": "b0036a12887c1608da961cc24d0d498eb2351d9d2cf6ec828a6732c1eed8b28a"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/nyx/index.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/nyx/m.png": {
+      "fingerprint": "29fc5d18fd5ebf0a349e37f247bc67a0e0b03d4ee37e7a3f24f41c4eb7e3574c",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/nyx/m.png": "1ae005cc108d3701f1e7e40462508e408315606a4ba571da5ece9d4cd5db19d0"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/nyx/m.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/nyx/r.png": {
+      "fingerprint": "b8f7b26f3e2695c5a196248ddf647dfc656442ef2e4e33943a71c8d4af3b2a08",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/nyx/r.png": "a1705c2d11ce2995caaaa0c20fbee4f6dc59cc180a6d0179c730d7bb39ac613c"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/nyx/r.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/nyx/u.png": {
+      "fingerprint": "eaedeab5bdae6840c9af816ca11b71572db81b4bed07b5b8f90aca7a2b52673e",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/nyx/u.png": "e931f3d41dfbb8461e64040efacd250577e21df107c0cee77cc344b78c2d5c63"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/nyx/u.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/nyx/w.png": {
+      "fingerprint": "3e32e2ca710543657c0698a72f78464da1770f22ee24694c93781d6d0554cb43",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/nyx/w.png": "4d0e6f0a5403a4fe2aa4fa7af3e4131bd6b51247811aa26d4680a0625c666423"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/nyx/w.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/r.png": {
+      "fingerprint": "8c58ae2fc4f4a7943bacf5cb436de189d643f1fc05fc9de626bba84c14cd95d4",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/r.png": "d40f97386ad2806cbeba07b1c14f391cca074e1b89be61b2e7dce8e83fbf2e3c"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/r.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/u.png": {
+      "fingerprint": "4a605a8b5bf3b519b2084ac462385e64cd9ae7ff22996b51d4e9f237b6153e1f",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/u.png": "8191abd7c8038c3806ba981371811f16b586382c7cd5c93a1a226ebaa3c9b370"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/u.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/v.png": {
+      "fingerprint": "3aaab1a1a2adbed94877582a34940b3d8e1c267408096f6d4a1dd0ecf34847e6",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/v.png": "75a9256fb585ce7f358a80ea34d7d36bde52859218d6934d2eb2dc16f2e5e375"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/v.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/w.png": {
+      "fingerprint": "a8f80f883ee45478fbb342b68220b4f56a8d4339923634a543b3c518ebfef138",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/w.png": "aa622426f6fff62f370638e1c29575c08cd0ab1bf92d7077b158c884855fabae"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/w.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/L.png": {
+      "fingerprint": "4748e6f16d39321558046ba2c968daba1c7be87350481a212b34c6353703d950",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/L.png": "3338f2eca57ca94468e37c05e257d292c243b9f885a11f8e82449319e3ce02ba"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/L.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/a.png": {
+      "fingerprint": "4437c676e3c58feff39dc223000a66e3913a3fb7a44d160e33767af219489593",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/a.png": "00dacc72c3f7293ab2f9688e8ba914e7468dca9ec39feec7c5f925a4e9d01b4e"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/a.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/b.png": {
+      "fingerprint": "6da5edd80a171b79b72187e8824c60320a6300cbbb76c748d24ceb4b56276afa",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/b.png": "c47d0ac38688a58a8f4479bafef1d1041e6ee5e60f3528790f5003a1e0c6b1b8"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/b.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/c.png": {
+      "fingerprint": "f322ac3862ea0064824e03d00541a52956ff3d00560bff1bc01be67c2d4efd29",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/c.png": "5c4d6cfc04818bfee5b4895fac9d29217238fe6e7e4dab6116a98ad69b363e38"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/c.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/crowns/L.png": {
+      "fingerprint": "e0c42afb6a9c9d7c7d2a49886cd3b71a4c8f3d093f8f81b25eb08be7f659516b",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/crowns/L.png": "590c8716a9de22a6896287bbcb09b28c38522e11b1fa911b99cf2e5c0c97e4e3"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/crowns/L.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/crowns/a.png": {
+      "fingerprint": "530f01ce1fba885b523653a14d0a77fbb9beea05583666cd89d36399aa86441d",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/crowns/a.png": "f3651f47356b23225a6bace4e77614860ef7f3532180300afe8218d7fbe49d8b"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/crowns/a.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/crowns/b.png": {
+      "fingerprint": "cf7ef2e32b37aed6fa23c36b6f6aad9d8abadee0bdedddb4f6011a59c7e12406",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/crowns/b.png": "bc959253426bb1f8c411e0c6a0cb7f27e403727cd586bee359931804ead0da41"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/crowns/b.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/crowns/c.png": {
+      "fingerprint": "78b1ab9522eefc48efc7b8140a45ca36948e140f481aa6535c70f1edda7f159b",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/crowns/c.png": "f3651f47356b23225a6bace4e77614860ef7f3532180300afe8218d7fbe49d8b"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/crowns/c.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/crowns/g.png": {
+      "fingerprint": "877adbd7d7a91f2a70e9c372220dda2c9716d50ecf8eb817ccef8d5d82a8ba34",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/crowns/g.png": "46b37af28a15c6e70df97eae80833626d0744a643d7b8b7a8c23d9eb3213d7b8"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/crowns/g.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/crowns/index.ts": {
+      "fingerprint": "7a69f5543720edec24dbbefdfedffe783cf3a3c8e1a307fb74d3a38b53740978",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/crowns/index.ts": "5cd3112e16d613836bd530eb79a11289851686723f882ce2f48138d2801fe49c"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/crowns/index.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/crowns/m.png": {
+      "fingerprint": "33bd7fa4021befbf8e616452cf1a6600826369f3428653e233a11ae8e44d4e67",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/crowns/m.png": "9bb9a42cc7e537a9f7c473df4f4c10192a17e482259dfaa04fd7e2e678dc7d16"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/crowns/m.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/crowns/r.png": {
+      "fingerprint": "1c4cef324fee3ee358ad07aecafdebae7f02918bf4231c5f9bbd0b4e8fd2d793",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/crowns/r.png": "dfbf34d817295c3d528bfd570f93239bbfcc037f33033e09f26d01b0e7e148df"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/crowns/r.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/crowns/u.png": {
+      "fingerprint": "6259ad4e96bfb9b3eb379724d29d52f8601a500cb3d3efcf16cea7f17106b091",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/crowns/u.png": "b3b7e2c61c347b4636a785cad730fd40d0c7b8b1e1ab463c8d8da966b6ae04de"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/crowns/u.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/crowns/w.png": {
+      "fingerprint": "463a094d69825e0e6e446f46f451aec3cd65e0180c0a5eade312252310f3ff40",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/crowns/w.png": "e0cd3f7e8b8d8ac7c80870764bb8a86613629f9bf73a94e59d2b5dd31e22d378"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/crowns/w.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/g.png": {
+      "fingerprint": "ce42305a8a57459670cb9ea5fd3b1e618c50301b1c16f58cf263866d449e09c3",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/g.png": "28957f13cd36947380ea583866817e76bd6b7c9b4c6eec1a2ec132589a948987"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/g.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/index.ts": {
+      "fingerprint": "ca54bd8c6b6306987bf6e71a0d719919ff1f6675ac9b32e5a6edba341abd1b21",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/index.ts": "72fdeb2822061d279ec18bc1b48c4ac02869d553b74a228873754ff7f44e2ae0"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/index.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/land/b.png": {
+      "fingerprint": "77086b5faca88b71baea68948df3201d4426a4fe10065c528fad9931a195a4db",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/land/b.png": "328a42b6f8762bba0920e0c2db8aa9f9f3a3a6ca835206b09f651f558f59e73e"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/land/b.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/land/g.png": {
+      "fingerprint": "43ef0c68e1753b6a42fe1bf4e45a0fc2520bc96b5341760dc2464bf552b93624",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/land/g.png": "969c903ca7279c666741b24322bfa1bc6db4a77e4549550f6734721d2b1fbb97"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/land/g.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/land/index.ts": {
+      "fingerprint": "3eb4dabc9ae741dcca05d8df5bfffcc15527092fef278bd04f82bb0f17182eca",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/land/index.ts": "cc4da8d63bf17c6bfea9d018812ebd4fab022a477bded2079757dcc49d73506c"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/land/index.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/land/m.png": {
+      "fingerprint": "44a944a014e8cf4911fc4f0a595c23e5d4e0933907f9caa7e7526068937f92b1",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/land/m.png": "184f05adf6fc445e94f2b778a779c41ad37014a441599f894b54cc0d21bf2ec7"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/land/m.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/land/r.png": {
+      "fingerprint": "10cf11ec9674170d1c8c1207a53bebb868bcbd722b17f9752c85d984a2e21b8b",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/land/r.png": "fd3c2fa579022304be797c520d4c1a40a87c84e66e2854c6e1bb9ba460b4a739"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/land/r.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/land/u.png": {
+      "fingerprint": "fa659d85e43f38d1389fffbc1bf4e4e700f37add8550420d0722639903ebe448",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/land/u.png": "51136b833e4c31c6e881ff2fb5d53f7f4333f2eb884f35c151802b5e9cc031b1"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/land/u.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/land/w.png": {
+      "fingerprint": "23493bbe76ef50a7a72aed8a9d14355cc80c3ba172029aa611efa5f90b1abbf6",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/land/w.png": "247587a40e171fe1e0acb8941f7a883ceff4f0cab3fab6f294ff5b8f0a66befd"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/land/w.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/m.png": {
+      "fingerprint": "df2598febbc88e68d933ef243acc91740bcbf3ec3622a41387a3041cf560beb8",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/m.png": "5a21f4e8165ab96eafe52427ea2e9c495d2171998bcf253b3e5ddafa6145d3a3"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/m.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/masks/border.png": {
+      "fingerprint": "ed235e224c912c6d5c8b2a14a934503161ad4928a834a9b94ea3ff70872e2a0a",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/masks/border.png": "7f8d3b522482c8f5fe663c3b630dac9c86f9ca9ca03e90ef5ad2a79e638ee39d"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/masks/border.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/masks/borderFull.png": {
+      "fingerprint": "83b9829f9af93e5b3496d3428b0d46e3a858714d462d1bde3d55d1afefdcaa69",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/masks/borderFull.png": "a4c6b3e0ea96b5b51ce96428e0a419e1356c361d29e6cf8afbc32b5503cd7d8c"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/masks/borderFull.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/masks/bottomHalf.png": {
+      "fingerprint": "2ccc4d246827042b1f9326a66a7f350840033cf078407764ced4e2f4ca1889b5",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/masks/bottomHalf.png": "2824685b53015ea19739f14b08b6d304e805af0579fb81f833940c382fbf2559"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/masks/bottomHalf.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/masks/index.ts": {
+      "fingerprint": "358eb7c24fa56303d4e291581fd4671df72d5d26eb4f71cd0c8778ed627d116a",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/masks/index.ts": "73b4058c34a4ce1416c555df5bc4a47c5ce9413dd8d17b11d307b6a4f4f6dc84"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/masks/index.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/masks/pinlines.png": {
+      "fingerprint": "d53919debe7edc57529bbd47ebf3623e255560e1a563dd5646c90d21e870f85e",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/masks/pinlines.png": "e8bd7b397da011f0b8e986286167373f33decba68cceca62b7aa778d00c172e6"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/masks/pinlines.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/masks/rules.png": {
+      "fingerprint": "27d52cff4ef44d541dc4a1d8e9dfb321222bb16205af5a33934d0f3fc9366eff",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/masks/rules.png": "3abbbdd6e1ea04a01ccd1b90596156203090238ffc03f93b5c873348d907bdad"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/masks/rules.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/masks/title.png": {
+      "fingerprint": "e3496c8433a093f05cd9262bc1b7f689ad62f5e6cd7835b19189f1262d407970",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/masks/title.png": "51a919c43fe33d4e246cd1adcfe692a971bbb52c6f2d15b64ab1c9ae8286625c"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/masks/title.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/masks/titleAndType.png": {
+      "fingerprint": "fff003d8ec9488e9cd5106886bd589ac527a2dcfb22b998a73de43d0ac035365",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/masks/titleAndType.png": "84075aa8a9cda31ed1adc9d3f9e48f334ebf99b59580cb681a943de1fc4c8723"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/masks/titleAndType.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/masks/topHalf.png": {
+      "fingerprint": "d8478bdd48c4aaf4d20bbc99d8a2aa81c0062e0b3e17d345bea35c58bbfa9a79",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/masks/topHalf.png": "25655b6cbec13984c7377c773bab3a6a2a746f3e781110b02d9fabb74e16c1e9"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/masks/topHalf.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/masks/type.png": {
+      "fingerprint": "8fd73f0ea84910ac61542374ff3e6f32d94a5b27e728a128dca99b3b3a9ef83f",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/masks/type.png": "576046ec16295cb1bbb23f92900ca6888d17dbcc3d3457f4e588c8cbc41c9aa9"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/masks/type.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/nyx/a.png": {
+      "fingerprint": "dd9000b4a11c5248ddc471f3ee7ffd6e247f2623d06269511e6b5d285fe11c26",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/nyx/a.png": "071919a1dce5a4c5b2e01aa9530942f2d88368b20344c8d5dd23e10180a50363"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/nyx/a.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/nyx/b.png": {
+      "fingerprint": "74bc4c2978c23142eef15e6fdb164b8d950a30ca11ebc4d740b87566da4646f0",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/nyx/b.png": "aff1d5fae8270dff06601d2adef491ffc00dedfe7dd297d9234fcb2be668b67b"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/nyx/b.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/nyx/c.png": {
+      "fingerprint": "64abf2382bcbd302d52ea363fb8340c238c9c2fa0c6ea88f2122d26f0eafe246",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/nyx/c.png": "447a148cbc44dc447c1b8997ed9a54b5a864a5de7de76408bd25b377aa8dd09c"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/nyx/c.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/nyx/g.png": {
+      "fingerprint": "a9233219164288ec7c289ec5d2e607bf0697f5ed9e32e89cd30a302d7450fd3b",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/nyx/g.png": "ea98fe6e8e023d520c3c416ce3747bf76f9398208684bf60612a22e111487922"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/nyx/g.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/nyx/index.ts": {
+      "fingerprint": "0af223002dec39c163586640f75acc844b593778ef1f67635a662692709f12bf",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/nyx/index.ts": "b0036a12887c1608da961cc24d0d498eb2351d9d2cf6ec828a6732c1eed8b28a"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/nyx/index.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/nyx/m.png": {
+      "fingerprint": "0d664aa69e333bde6aac306430e68a4a8dfff954d071ed7881ebcb6b30df64ac",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/nyx/m.png": "6f5dc06f0988f5f18311ecb5d018b00737d154e8a7e4cccfd7f5a97e2b87b546"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/nyx/m.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/nyx/r.png": {
+      "fingerprint": "fa02627c1ec97ebdbb01e4f5bd8b7d88d11a46d7374a5bef282b2d6d12f8f7bc",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/nyx/r.png": "17a6f795dd27efca0de35910962ddc82282cbd02a592a968d1d39c227c02d304"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/nyx/r.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/nyx/u.png": {
+      "fingerprint": "08dd0f6b4de4bf1ffe290e79fe7f0ebefc9e4e3eadaf27a16ba40d083ba186e8",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/nyx/u.png": "3bd34f2c38dddea8d935dabeb109b2ab2779587137e45ab225fa2d9ae23704b5"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/nyx/u.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/nyx/w.png": {
+      "fingerprint": "3addf7be2c984301b5108dab815ce1173e3956705357158934bad5de92f43803",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/nyx/w.png": "ab8aaaa1aabfeca5489b10bea593109a84c42caaece285c7b386bc6e9d03dbd3"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/nyx/w.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/r.png": {
+      "fingerprint": "9a445653b463fe71ee72317ae0b216da0b2e4c5752fd8dc6b1cb425162ade634",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/r.png": "14a3f966714626bc77f6ee85f88f159cb8aee94107f6ddec3ffef8fbafbfd4df"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/r.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/u.png": {
+      "fingerprint": "c0c5770808f825f76411a8f4350861c05c7027535a3b294aea02c0aa1990322b",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/u.png": "6fc223a9e4291958bda1d74e0fb62c279ecb758f83647aedd75d8d98cd421696"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/u.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/v.png": {
+      "fingerprint": "27984cfa17bfa80e9b848348605640042d6f0321d9080ed57dd0caecade6822e",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/v.png": "10510b6c4c51d3a51deb46ef70f3f7992c027bd1aa963d35031aac48c7fdaa98"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/v.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/w.png": {
+      "fingerprint": "1e29ccbd92c0da5ce8de0767e1e7bb807a71a1bc8313c2cc455389e5be36d2c8",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/w.png": "3d061ebbbfb324f642268038c0f72485a8f0d3d3200fa4f2cb7c8bccecd34f5b"
+      },
+      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "outcome": "no-change",
+      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/w.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
       ]
     }
   }
