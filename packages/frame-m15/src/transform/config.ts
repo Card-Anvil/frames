@@ -91,6 +91,7 @@ export const transformLayoutConfig: LayoutConfig = {
     ...backMasks,
     border: regular.masks?.border,
     borderFull: regular.masks?.borderFull,
+    noBorder: regular.masks?.noBorder,
   },
   // A Lesson has the circle but no other face, so no arrow: it is this frame
   // down to the art, and the regular one below.

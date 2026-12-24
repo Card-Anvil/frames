@@ -1,4 +1,4 @@
-export { border, borderFull } from "../../../regular/masks";
+export { border, borderFull, noBorder } from "../../../regular/masks";
 export { default as pinlines } from "./pinlines.png";
 export { default as titleAndType } from "./titleAndType.png";
 export { title } from "../../normal/masks";

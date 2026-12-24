@@ -240,6 +240,32 @@ describe("M15 frame", () => {
     expect(masks?.secondFace).toBeDefined();
   });
 
+  // "No Border" cuts the frame with a face's own `noBorder` mask, so one that
+  // can color its border and has none would keep it.
+  it("can cut the border off every face that has one", () => {
+    const missing: string[] = [];
+    const check = (value: unknown, path: string) => {
+      if (!value || typeof value !== "object") {
+        return;
+      }
+      const names = Object.keys(value);
+      if (
+        /masks$/i.test(path) &&
+        names.includes("border") &&
+        !names.includes("noBorder")
+      ) {
+        missing.push(path);
+      }
+      for (const [key, child] of Object.entries(value)) {
+        check(child, `${path}.${key}`);
+      }
+    };
+    check(m15Frame.config.layouts, "layouts");
+    check(m15Frame.config.alternateLayouts, "alternateLayouts");
+    expect(missing).toEqual([]);
+    expect(m15Frame.templateSettings.useNoBorder.defaultValue).toBe(false);
+  });
+
   // A devoid card's frame is see-through, so its art has to reach behind it.
   it.each(["normal", "modal_dfc"] as const)(
     "ships %s's devoid frames, with the art behind them",
