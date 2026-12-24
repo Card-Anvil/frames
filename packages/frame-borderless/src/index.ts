@@ -70,6 +70,13 @@ export const borderlessSettings = {
     label: "Use Nyx Insert For Legendary Enchantments",
     defaultValue: false,
   },
+  /** Whether an enchantment's name bar has stars, as printed tokens' do. */
+  nyxTitle: {
+    type: "select",
+    label: "Starry Name Bar",
+    defaultValue: "tokens only",
+    options: ["off", "tokens only", "all enchantments"],
+  },
   useUBCrowns: {
     type: "boolean",
     label: "Use Universes Beyond Crowns",

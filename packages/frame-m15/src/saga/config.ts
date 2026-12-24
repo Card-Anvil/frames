@@ -3,6 +3,7 @@ import { CardBoxes, LayoutConfig } from "@cardanvil/frame-kit";
 import * as crowns from "../regular/crowns";
 import * as crownNyxInsert from "../regular/crowns/nyxInsert";
 import blackOverlay from "../regular/misc/black.png";
+import titleNyx from "../regular/misc/nyxTitle.png";
 // Crowns + nicknames are shared with the regular layout.
 import * as nickname from "../regular/nickname";
 import * as abilities from "./abilities";
@@ -94,6 +95,7 @@ export const sagaLayoutConfig = {
     crown: { base: crowns, nyxInsert: crownNyxInsert },
     nickname,
     black: blackOverlay,
+    titleNyx,
     saga: {
       ...abilities,
       banner,

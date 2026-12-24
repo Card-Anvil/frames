@@ -353,6 +353,45 @@ describe("M15 frame", () => {
     });
   });
 
+  describe("tokens", () => {
+    const { layouts, alternateLayouts } = m15Frame.config;
+    const sizes = {
+      normal: alternateLayouts.normal.token,
+      short: layouts.token,
+      textless: alternateLayouts.textless.token,
+    };
+
+    it("draws a different frame at every size its setting offers", () => {
+      const { options, defaultValue } = layouts.token.templateSettings.size;
+      expect([...options].sort()).toEqual(Object.keys(sizes).sort());
+      expect(defaultValue).toBe("short");
+      const frames = options.map((size) => sizes[size].frameAssets.base.w);
+      expect(new Set(frames).size).toBe(options.length);
+    });
+
+    it("sets the type line lower and the text shorter at each size", () => {
+      const { normal, short, textless } = sizes;
+      expect(short.boxes.type.y).toBeGreaterThan(normal.boxes.type.y);
+      expect(textless.boxes.type.y).toBeGreaterThan(short.boxes.type.y);
+      const bottom = (box?: { y: number; height: number }) =>
+        (box?.y ?? 0) + (box?.height ?? 0);
+      expect(bottom(short.boxes.rules)).toBe(bottom(normal.boxes.rules));
+      expect(textless.boxes.rules).toBeUndefined();
+      // The type line clears the P/T plate below it.
+      expect(bottom(textless.boxes.type)).toBeLessThan(
+        textless.boxes.ptImage?.y ?? 0,
+      );
+    });
+
+    it("colors a two-color token's type bar apart from its name bar", () => {
+      for (const { masks, frameAssets } of Object.values(sizes)) {
+        expect(masks?.title).toBeDefined();
+        expect(masks?.titleAndType).not.toBe(masks?.title);
+        expect(frameAssets.base.c2).toBeDefined();
+      }
+    });
+  });
+
   it("lays a modal planeswalker's abilities out above its badge", () => {
     const config = m15Frame.config.layouts.modal_dfc_planeswalker;
     const reserve = config.planeswalkerConfig?.loyaltyReserve ?? 0;
