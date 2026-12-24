@@ -24,6 +24,8 @@ import { prepareLayoutConfig } from "./prepare/config";
 import normalPreview from "./preview.jpg";
 import { normalLayoutConfig } from "./regular/config";
 import { sagaLayoutConfig } from "./saga/config";
+import { sagaCreatureLayoutConfig } from "./saga/creature/config";
+import { sagaTransformCreatureLayoutConfig } from "./saga/creature/transform/config";
 import { sagaTransformLayoutConfig } from "./saga/transform";
 import {
   adventureStyleSettings,
@@ -138,9 +140,17 @@ export const m15Frame = {
         ),
         sagaSettings,
       ),
+      saga_creature: withCollectorInfoDefaults(
+        sagaCreatureLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
       // A Saga on either face; the other is drawn as `transform` draws it.
       saga_transform: withCollectorInfoDefaults(
         sagaTransformLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      saga_transform_creature: withCollectorInfoDefaults(
+        sagaTransformCreatureLayoutConfig,
         defaultCollectorInfoBounds,
       ),
       class: withCollectorInfoDefaults(

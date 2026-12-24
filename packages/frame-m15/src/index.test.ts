@@ -169,6 +169,7 @@ describe("M15 frame", () => {
     "normal",
     "normal_planeswalker",
     "saga",
+    "saga_creature",
     "transform",
     "modal_dfc",
   ] as const)("runs the art behind %s's colorless frame", (layout) => {
@@ -428,6 +429,53 @@ describe("M15 frame", () => {
     it("keeps a saga's chapters clear of its back's power and toughness", () => {
       const { abilities, flipsidePt } =
         layouts.saga_transform.flipsidePtBoxes ?? {};
+      expect((abilities?.y ?? 0) + (abilities?.height ?? 0)).toBeLessThan(
+        flipsidePt?.y ?? 0,
+      );
+    });
+  });
+
+  describe("saga creatures", () => {
+    const { layouts } = m15Frame.config;
+
+    it("sets the reminder above the art, and the chapters beside it", () => {
+      const { art, reminder, abilities, type, keyword } =
+        layouts.saga_creature.boxes;
+      expect(reminder.x + reminder.width).toBeGreaterThan(
+        art.x + art.width / 2,
+      );
+      expect(reminder.y + reminder.height).toBeLessThan(art.y);
+      expect(abilities.y).toBeGreaterThan(reminder.y + reminder.height);
+      expect(abilities.y + abilities.height).toBeLessThan(type.y);
+      expect(keyword.y).toBeGreaterThan(type.y + type.height);
+    });
+
+    it("ships a banner of its own, and one shape for a two-color rules box", () => {
+      const { saga_creature: creature, saga } = layouts;
+      expect(creature.frameAssets.saga.banner.w).not.toBe(
+        saga.frameAssets.saga.banner.w,
+      );
+      expect(creature.masks).not.toHaveProperty("rulesRight");
+      expect(creature.masks.borderFull).toBeDefined();
+    });
+
+    it("draws one on either face, and the plain face as transform does", () => {
+      const config = layouts.saga_transform_creature;
+      expect(config.boxes).toEqual(layouts.transform.boxes);
+      expect(config.sagaFrontFrameAssets?.base.w).not.toBe(
+        config.sagaBackFrameAssets?.base.w,
+      );
+      expect(config.sagaBackFrameAssets?.pt).toBe(
+        layouts.transform.backFrameAssets?.pt,
+      );
+      expect(config.sagaBackBoxes?.title.color).toBe("white");
+      expect(config.sagaBackBoxes?.type.color).toBe("white");
+      expect(config.sagaBackBoxes?.pt?.color).toBe("white");
+    });
+
+    it("keeps the chapters clear of the back's power and toughness", () => {
+      const { abilities, flipsidePt } =
+        layouts.saga_transform_creature.flipsidePtBoxes ?? {};
       expect((abilities?.y ?? 0) + (abilities?.height ?? 0)).toBeLessThan(
         flipsidePt?.y ?? 0,
       );
