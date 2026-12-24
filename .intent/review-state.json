@@ -6662,27 +6662,27 @@
       ]
     },
     "source:packages/frame-m15/src/index.test.ts": {
-      "fingerprint": "ed1697201683ddc53494c6fdb7bc3af4a6c549a1689b96b7f04f4a197b4a9843",
+      "fingerprint": "412d03a4ae87676907dd8acfcf34a696b0a6e194ebc82a89b5e65e32b9fc54a8",
       "snapshot": {
-        "packages/frame-m15/src/index.test.ts": "c7b7638884b6294f62c335f88be31ec365fbf8e846496bf7525e504c0e791539"
+        "packages/frame-m15/src/index.test.ts": "092d03804fcaefb87b2f30d64d2b947afd66d1d0acc95f03377ccca68581587c"
       },
-      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
       "outcome": "no-change",
-      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.test.ts at 64a1d45716648f6d8023635125576514193df5d0"
+        "Changed: packages/frame-m15/src/index.test.ts at 619225c332e6f526db1d45613f43e40b538375a8"
       ]
     },
     "source:packages/frame-m15/src/index.ts": {
-      "fingerprint": "9b9eb2fa171fdfa666e55248c63b0420350a7377c8ac88d9b2323719c8b02197",
+      "fingerprint": "c62604641e0772d6c456d9edc303f94f049be768118bdb04794f7d51cb4f6586",
       "snapshot": {
-        "packages/frame-m15/src/index.ts": "171a6c5929d4bd263d3253b4aac3fefcedd49f07d653ee584cf5da1933cff632"
+        "packages/frame-m15/src/index.ts": "312326088a91841c3b2fbcbd6dc650218f43ca02ae2d7c6e6b74ae3edd8bd955"
       },
-      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
       "outcome": "no-change",
-      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.ts at 64a1d45716648f6d8023635125576514193df5d0"
+        "Changed: packages/frame-m15/src/index.ts at 619225c332e6f526db1d45613f43e40b538375a8"
       ]
     },
     "source:packages/frame-m15/src/mdfc/config.ts": {
@@ -20027,6 +20027,462 @@
       "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
       "evidence": [
         "Changed: packages/frame-m15/src/saga/creature/w.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/L.png": {
+      "fingerprint": "a9fbdc078163cc09eb05b8656b69fb5dc7b00d88b7d8b95f3cb7de32aefc537e",
+      "snapshot": {
+        "packages/frame-m15/src/battle/L.png": "a07ce715250f852a6c78f1385521aa558cba41eeaaec614e7436bd4874f3369e"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/L.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/a.png": {
+      "fingerprint": "1d30fea348a59947ba7473db6b85e2199532212ee4c18d60fe93b2a27ca0fba1",
+      "snapshot": {
+        "packages/frame-m15/src/battle/a.png": "fd07e80bbe74bbc39657b672335bb84a27eb95d818ca5b608ad3e60103e2b065"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/a.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/b.png": {
+      "fingerprint": "f864b5508acb9c6ecb1b0ceb963f803f66b8075ac7533b3fdbef323fb0511553",
+      "snapshot": {
+        "packages/frame-m15/src/battle/b.png": "8bfb5096ef84b9b29d510e1f9e6d8e2578f35858ae206e8f4d2ba1143e6fd8c3"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/b.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/c.png": {
+      "fingerprint": "804b8d3645739b2647e2adf9a86594a105b4c39f75114b41df1576094312c78f",
+      "snapshot": {
+        "packages/frame-m15/src/battle/c.png": "0f8f86f605750eb7fb90bd86529d28062fe9c3de9f56740b9a23b3b3414e2faf"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/c.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/config.ts": {
+      "fingerprint": "560fac2b99fc1eda4d4bc6008e98433b4319936e33688fe6a6a62d34ddcc9e1e",
+      "snapshot": {
+        "packages/frame-m15/src/battle/config.ts": "ba2abedd836096fe81b5b95386168bfb8045c3a4761538c46d43a4896bef8e9f"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/config.ts at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/g.png": {
+      "fingerprint": "c154c7cbe3aa125709cb6ac6093e951425a2838edc55d1e12d3d4bd8b3069579",
+      "snapshot": {
+        "packages/frame-m15/src/battle/g.png": "007871bad4842fb8795922025b85a204ffa7ba79b1f41528e711ac7ec4a6339b"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/g.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/icons/compasslanddfc.png": {
+      "fingerprint": "99a8c9b33c62ada1036bd0827d6e3e80179dd71ed3818cfa81ce934ae48281f5",
+      "snapshot": {
+        "packages/frame-m15/src/battle/icons/compasslanddfc.png": "f0252480231af843427316a159e66aa517b77e1033ad67f75cb564a2bf3c7027"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/icons/compasslanddfc.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/icons/convertdfc.png": {
+      "fingerprint": "09f997ba3c8a766d53a5f1b062b75504d5e6f008686c88b5588ff1bce283d924",
+      "snapshot": {
+        "packages/frame-m15/src/battle/icons/convertdfc.png": "1563af83294a0e049c4cac09e7c9d4b1e6e42e65df1117b450b26e7ae4a50e4c"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/icons/convertdfc.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/icons/fandfc.png": {
+      "fingerprint": "4b792aa8ad0835baf6194e1c063a50d635907be3e135231d8002d4a40be18479",
+      "snapshot": {
+        "packages/frame-m15/src/battle/icons/fandfc.png": "ff90b1945408fc91acc557e1d4c6d0f1fb71f0844e2547e909c38c34d5cb2997"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/icons/fandfc.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/icons/index.ts": {
+      "fingerprint": "34e02fcee0c84471789b6dec61b36ad22795cca99adf466055c6188c2fce5659",
+      "snapshot": {
+        "packages/frame-m15/src/battle/icons/index.ts": "a9ae1df1e08535602a31975908c9240f15ba573c39bff0ce7a7d2eb7cc0b817b"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/icons/index.ts at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/icons/mooneldrazidfc.png": {
+      "fingerprint": "65315abe181b6efd36b96622843b3c7a2e6d6fc6b4672b0d64bad2e2fdd90330",
+      "snapshot": {
+        "packages/frame-m15/src/battle/icons/mooneldrazidfc.png": "324083b146f314296bb33666df4a596e8a5ae31c053302db7b87f824912d3315"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/icons/mooneldrazidfc.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/icons/originpwdfc.png": {
+      "fingerprint": "b7ff47ad80c2b2f0898e66471ec5329399772c267f9ee6cbedb4e468149b1e19",
+      "snapshot": {
+        "packages/frame-m15/src/battle/icons/originpwdfc.png": "9c51802c1769338c41f5db901362330d2625b62ffbba8a1e3ebbd385c9ecb5aa"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/icons/originpwdfc.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/icons/sunmoondfc.png": {
+      "fingerprint": "63e3fcc3d3e60e725b07fd019b8e777fa69f0165978629fae912a3801f77c0e0",
+      "snapshot": {
+        "packages/frame-m15/src/battle/icons/sunmoondfc.png": "7cb06fc37ceb21776f78c99498f065edcb045300218c3a02c78770176752ac40"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/icons/sunmoondfc.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/icons/upsidedowndfc.png": {
+      "fingerprint": "7c2c757a77de27f07e8b54aaf2981fcbedff3a312977fbd0bfba76e92a7570ed",
+      "snapshot": {
+        "packages/frame-m15/src/battle/icons/upsidedowndfc.png": "7adc29e04a2b423cba29454d83f05400405e5839020d6d5c676287a4d6546b5b"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/icons/upsidedowndfc.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/index.ts": {
+      "fingerprint": "318b1873b9f77635cea10f6a0ba1cce25c5bdd6825ca748a5f5a667818639e2e",
+      "snapshot": {
+        "packages/frame-m15/src/battle/index.ts": "5cd3112e16d613836bd530eb79a11289851686723f882ce2f48138d2801fe49c"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/index.ts at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/m.png": {
+      "fingerprint": "ec6efb469ada0a5ac81ccd8d7048a08c5ef6568b82d43e67137e14b9b3611991",
+      "snapshot": {
+        "packages/frame-m15/src/battle/m.png": "ac34be78cad8c1f24d656619446a2b16a3074cdb931d8d0b8e9b7dce6920d097"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/m.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/masks/border.png": {
+      "fingerprint": "deaf307cfc3c35f3830a31ea6d6d7542cb5b59d14de4fe8a8a2cdd3048380418",
+      "snapshot": {
+        "packages/frame-m15/src/battle/masks/border.png": "2145f17486ca6390ef4aabc6cb9cd7cd81a2917fb3f4ebc5fda4ff3352997e01"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/masks/border.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/masks/borderFull.png": {
+      "fingerprint": "7f11f4237a4716d834c4621ec85bdbb205f4c8b43eac1a5f5d4b2474ea47c1ea",
+      "snapshot": {
+        "packages/frame-m15/src/battle/masks/borderFull.png": "e76b0c4459b7b2d14f08536712debf89cb280d70db8bf58ef628f49f80c53b0b"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/masks/borderFull.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/masks/index.ts": {
+      "fingerprint": "d3833b263767e94d8af0ff15b852dafd39fe95864dbbd9747006c6ede3bab201",
+      "snapshot": {
+        "packages/frame-m15/src/battle/masks/index.ts": "1985e68001c8d85caae9527a4c876e6c4ed171e616114cc1b233e9a4a27dbda9"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/masks/index.ts at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/masks/pinlines.png": {
+      "fingerprint": "d0226c8f1ba2046311d59c73c7c2648c98f8138cfea95372922d55cedca583d0",
+      "snapshot": {
+        "packages/frame-m15/src/battle/masks/pinlines.png": "2ce1486df3b8562f1af2ce242dc2e7f4f0a4be84648e4116c66571eacdc5ce23"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/masks/pinlines.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/masks/rightHalf.png": {
+      "fingerprint": "4babfb75cefd0828dccba87c239420e1cd540dc242b67d3e41690e069096bb05",
+      "snapshot": {
+        "packages/frame-m15/src/battle/masks/rightHalf.png": "ed3572153fe63910360c6c52e2fa915d5546a868b6dcaa67091d28fc26244a74"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/masks/rightHalf.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/masks/rules.png": {
+      "fingerprint": "012407c63c6ee75bf2237ba96d4242ffd575612f1acfc48f65a18bdd8906d6c7",
+      "snapshot": {
+        "packages/frame-m15/src/battle/masks/rules.png": "0c13c81e13adef0f8e511b1800407b0c5b6d6c3550f0458e69e40db1905a82d8"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/masks/rules.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/masks/title.png": {
+      "fingerprint": "f20054a96bdef060e403e5c8a044de8f92d5ff68d80066e61703354243846391",
+      "snapshot": {
+        "packages/frame-m15/src/battle/masks/title.png": "5ac300878e1379eb63784627bcae31eb8d951351291ea33a34fd169ab1063f6e"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/masks/title.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/masks/titleAndType.png": {
+      "fingerprint": "946debda506331490ba3117e954bfa2fa39269d3cae72b65a078f0f0ff12565b",
+      "snapshot": {
+        "packages/frame-m15/src/battle/masks/titleAndType.png": "2655c81224355158e71b3b3f5446c394f623041685eb277d937bc00d4797cfb5"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/masks/titleAndType.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/masks/type.png": {
+      "fingerprint": "f545b6897914f09bca72500ab01af34c4a6fdc42a2b7ce4ccea5bbe386b431c6",
+      "snapshot": {
+        "packages/frame-m15/src/battle/masks/type.png": "44feffadedde96e6580b1a6ef567ee0ebda8cc63726f6ea559d7d4bcec58fa06"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/masks/type.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/nickname/L.png": {
+      "fingerprint": "d7bf91d50259e42b978ef4066fc86c1711ff94cb7e09eb35fa6d239a6bc3d1ba",
+      "snapshot": {
+        "packages/frame-m15/src/battle/nickname/L.png": "e3dcd5a0800a4f0a9fbf1de362fc6af8f534ae4eec112b6e1af1955cb4dfbaa5"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/nickname/L.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/nickname/a.png": {
+      "fingerprint": "b4e5dfdd431b8f8778495fcd5c5a62cfcd5b90ccb07d76507d1827fe8331242d",
+      "snapshot": {
+        "packages/frame-m15/src/battle/nickname/a.png": "9b53c75484a661b9aeec7f58bf97d0c15010df748bcdb49c484a6bb2594eb689"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/nickname/a.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/nickname/b.png": {
+      "fingerprint": "fdc9f6e8d7262b59a2c656ba79a53af8f5a975d8c9b71856d19147e0f18518cf",
+      "snapshot": {
+        "packages/frame-m15/src/battle/nickname/b.png": "9f36b66d23b0d352a05ba9801994cf48a3ac086de7301d3c703bb030b5f2d6b1"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/nickname/b.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/nickname/c.png": {
+      "fingerprint": "ae2a93ab8aaf20eab089a04a07fae14470864d482a90c112e2f82a79a4373764",
+      "snapshot": {
+        "packages/frame-m15/src/battle/nickname/c.png": "9b53c75484a661b9aeec7f58bf97d0c15010df748bcdb49c484a6bb2594eb689"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/nickname/c.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/nickname/g.png": {
+      "fingerprint": "e343e01a446f03edcf0abb49dea3ee5afb533cd8da1a06dc011cebb8ba0c6326",
+      "snapshot": {
+        "packages/frame-m15/src/battle/nickname/g.png": "eabf550afc5e24fb0b6aa0c339c723ea925d4f0012e1ea9c75d57615c44a13b7"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/nickname/g.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/nickname/index.ts": {
+      "fingerprint": "1f4c40afd4b2b0bbb6dca587ade46c6d947e8fade20e549376538ed12b3ee757",
+      "snapshot": {
+        "packages/frame-m15/src/battle/nickname/index.ts": "5cd3112e16d613836bd530eb79a11289851686723f882ce2f48138d2801fe49c"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/nickname/index.ts at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/nickname/m.png": {
+      "fingerprint": "74523f508cc3007c05c7789e93521a9003664e024f06d3d59a515a1d43e4699c",
+      "snapshot": {
+        "packages/frame-m15/src/battle/nickname/m.png": "91efb51114a1c0157812c46d2ed594194e487c09dc3e9cd184f6c04cd366eeab"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/nickname/m.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/nickname/r.png": {
+      "fingerprint": "2ac01103edfe3c670453378df79e90d8f7afcdea7060d392a7765b4d55329608",
+      "snapshot": {
+        "packages/frame-m15/src/battle/nickname/r.png": "346a3c30e7a682dadfc044689da4582a7f629bd273e3e25f1ca7c151a7e44eda"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/nickname/r.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/nickname/u.png": {
+      "fingerprint": "0a2069d52358544c7bdc7f9eec2ec4d530c387cccd9b3b69bdfebb3a6e6199e2",
+      "snapshot": {
+        "packages/frame-m15/src/battle/nickname/u.png": "51dc5568436723dcaea290d1c0fdcf99e846bf8fa374665e294536cfa91cff43"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/nickname/u.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/nickname/w.png": {
+      "fingerprint": "26af4b33e3d89410a1dc466cfd5fad62b5a9bcc391b59736faf340254cf852de",
+      "snapshot": {
+        "packages/frame-m15/src/battle/nickname/w.png": "28b6f2f276a1c9d1b5a4dbc6c1658cc28d0ee3aa24c932f94ea8944687b45228"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/nickname/w.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/r.png": {
+      "fingerprint": "5f5ac44bfe35cd2851ae7c84b48280f034cc8fbe1ac68576c13b84cb0df64e43",
+      "snapshot": {
+        "packages/frame-m15/src/battle/r.png": "4fa3a804ce304afce98ae629609385364edabaedb4cd3b9fb4cac6405a6cf331"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/r.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/u.png": {
+      "fingerprint": "4003c3b8655fd792e7b6fce30239ac126171fe82a746353dfe54067f868d95bc",
+      "snapshot": {
+        "packages/frame-m15/src/battle/u.png": "ce5d08c92fae92c8f328d4723eddd122f28c4b59aa2b75ff15593ad647ecc3b5"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/u.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/w.png": {
+      "fingerprint": "c812f1e01081755d4a693eb952d90963e0aa88de12f32c536a2207ee4a1f822f",
+      "snapshot": {
+        "packages/frame-m15/src/battle/w.png": "015a461e1fbb6f552e25d2b6dcb436f7486f16990cdc34336390c3dc4fd0bd28"
+      },
+      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "outcome": "no-change",
+      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/w.png at 619225c332e6f526db1d45613f43e40b538375a8"
       ]
     }
   }
