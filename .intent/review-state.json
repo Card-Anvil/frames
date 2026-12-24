@@ -11426,15 +11426,15 @@
       ]
     },
     "source:packages/frame-extended/src/config.ts": {
-      "fingerprint": "479192caf39731d101859840230218ace35b83845b1742f13875aef2ca9ad705",
+      "fingerprint": "5e099b93f978982bbf30f5ed40a397f3d426976da7165f732ff00325bc344812",
       "snapshot": {
-        "packages/frame-extended/src/config.ts": "83a4e1b8d309a08d10b961459c85c8df3fb5bd0f406fdb73df144d413a1d237b"
+        "packages/frame-extended/src/config.ts": "9cee8a0a8472116290f7ef6e8746944f396ed072aa45c7f602855e716d061b99"
       },
-      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "head": "15c16a2413af44affc1c987d7a96c84e721dad3d",
       "outcome": "no-change",
-      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "reason": "Extended Art layouts for second spells, built from M15's existing ones; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-extended/src/config.ts at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+        "Changed: packages/frame-extended/src/config.ts at 15c16a2413af44affc1c987d7a96c84e721dad3d"
       ]
     },
     "source:packages/frame-kit/src/layout/resolveFrameAsset.ts": {
@@ -11714,15 +11714,15 @@
       ]
     },
     "source:packages/frame-extended/src/extend.ts": {
-      "fingerprint": "4c746f68a02e9f17262180f0dacbfedf7095abb98bca7b2b9afa2b2a90adabcc",
+      "fingerprint": "59e79ca503d8a93abdf577c1f3df731f3fdd0ae208101cc295ea2484fe44d272",
       "snapshot": {
-        "packages/frame-extended/src/extend.ts": "ba80067321f47f3dd7f9f88d99c7498bb20679b4ee0ee372ca970f9bb00e3bd5"
+        "packages/frame-extended/src/extend.ts": "00a76081786d01c536e5233528bc4e8022be96c51bb3c396ebaacca7217c2a52"
       },
-      "head": "072ea2ccf07acb55dd1375abb16488d3c4901dbf",
+      "head": "15c16a2413af44affc1c987d7a96c84e721dad3d",
       "outcome": "no-change",
-      "reason": "New frames, redrawn art, a setting and optional schema fields for tokens, Classes, Cases, transforming Sagas and double-faced planeswalkers; the PSD import steps and recipe format are unchanged.",
+      "reason": "Extended Art layouts for second spells, built from M15's existing ones; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-extended/src/extend.ts at 072ea2ccf07acb55dd1375abb16488d3c4901dbf"
+        "Changed: packages/frame-extended/src/extend.ts at 15c16a2413af44affc1c987d7a96c84e721dad3d"
       ]
     },
     "source:packages/frame-extended/src/extended.png": {
@@ -11750,39 +11750,39 @@
       ]
     },
     "source:packages/frame-extended/src/index.test.ts": {
-      "fingerprint": "d5170ee78050feade975a88ff455f47c55f55c1691eb596b678148e28a0da228",
+      "fingerprint": "6d6799cee53d6a853dfe1203fe27380a7e7f0967315b60b0f58f948d9561ba1c",
       "snapshot": {
-        "packages/frame-extended/src/index.test.ts": "994af1501cd5f79a48b13a407678b356c52fe2b393014c47895d20a93e75f0ad"
+        "packages/frame-extended/src/index.test.ts": "3f95a9529b35c2a9160986f838c4c9d167195c64c9252013f82ccc16e70c8abd"
       },
-      "head": "072ea2ccf07acb55dd1375abb16488d3c4901dbf",
+      "head": "15c16a2413af44affc1c987d7a96c84e721dad3d",
       "outcome": "no-change",
-      "reason": "New frames, redrawn art, a setting and optional schema fields for tokens, Classes, Cases, transforming Sagas and double-faced planeswalkers; the PSD import steps and recipe format are unchanged.",
+      "reason": "Extended Art layouts for second spells, built from M15's existing ones; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-extended/src/index.test.ts at 072ea2ccf07acb55dd1375abb16488d3c4901dbf"
+        "Changed: packages/frame-extended/src/index.test.ts at 15c16a2413af44affc1c987d7a96c84e721dad3d"
       ]
     },
     "source:packages/frame-extended/src/index.ts": {
-      "fingerprint": "805c5569a13066ef7f1e26cbe8b5faa41e9189c9216b6388367cce9119dd048f",
+      "fingerprint": "47ed08390aa6f895fb8d3bfff1e067ef354e02420b807c3661a400e6b6e8c66f",
       "snapshot": {
-        "packages/frame-extended/src/index.ts": "8a8a0891994ccd0ef69008d89d64a23d31a2d00aace205cd26d80530e40e17ef"
+        "packages/frame-extended/src/index.ts": "a9f9af59ddd11387da46c94e867155442f2000397d333aa821dca72e58fee1c5"
       },
-      "head": "072ea2ccf07acb55dd1375abb16488d3c4901dbf",
+      "head": "15c16a2413af44affc1c987d7a96c84e721dad3d",
       "outcome": "no-change",
-      "reason": "New frames, redrawn art, a setting and optional schema fields for tokens, Classes, Cases, transforming Sagas and double-faced planeswalkers; the PSD import steps and recipe format are unchanged.",
+      "reason": "Extended Art layouts for second spells, built from M15's existing ones; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-extended/src/index.ts at 072ea2ccf07acb55dd1375abb16488d3c4901dbf"
+        "Changed: packages/frame-extended/src/index.ts at 15c16a2413af44affc1c987d7a96c84e721dad3d"
       ]
     },
     "source:packages/frame-m15/src/extend.ts": {
-      "fingerprint": "7a6fb9049d3937a708f34f6164eba8fc6fd1b5ef671077b41b4b0c10c3023d3b",
+      "fingerprint": "d24fd750471b5d7cd11376c262722de4fbfefcfcfcb3420035798a3e5629553d",
       "snapshot": {
-        "packages/frame-m15/src/extend.ts": "79b266053852382c20ca5123cdcabdd5f6ae6f8b2f2dc2eac3765bf19129e7b0"
+        "packages/frame-m15/src/extend.ts": "b16e8ee1c1273734f03b1551eeec18794e4c32144f3d73962cb128b3c9b805b5"
       },
-      "head": "072ea2ccf07acb55dd1375abb16488d3c4901dbf",
+      "head": "15c16a2413af44affc1c987d7a96c84e721dad3d",
       "outcome": "no-change",
-      "reason": "New frames, redrawn art, a setting and optional schema fields for tokens, Classes, Cases, transforming Sagas and double-faced planeswalkers; the PSD import steps and recipe format are unchanged.",
+      "reason": "Extended Art layouts for second spells, built from M15's existing ones; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/extend.ts at 072ea2ccf07acb55dd1375abb16488d3c4901dbf"
+        "Changed: packages/frame-m15/src/extend.ts at 15c16a2413af44affc1c987d7a96c84e721dad3d"
       ]
     },
     "source:packages/frame-borderless/src/planewalker/regular/b.png": {
