@@ -55,6 +55,43 @@ describe("Extended Art frame", () => {
     expect(color(true)).toBe("black");
   });
 
+  // Most of them come along with M15's masks. A face that can color its border
+  // and has none would keep it.
+  it("can cut the border off every face that has one", () => {
+    const missing: string[] = [];
+    const check = (value: unknown, path: string) => {
+      if (!value || typeof value !== "object") {
+        return;
+      }
+      const names = Object.keys(value);
+      if (
+        /masks$/i.test(path) &&
+        names.includes("border") &&
+        !names.includes("noBorder")
+      ) {
+        missing.push(path);
+      }
+      for (const [key, child] of Object.entries(value)) {
+        check(child, `${path}.${key}`);
+      }
+    };
+    check(extendedFrame.config.layouts, "layouts");
+    check(extendedFrame.config.alternateLayouts, "alternateLayouts");
+    expect(missing).toEqual([]);
+    expect(extendedFrame.templateSettings.useNoBorder.defaultValue).toBe(false);
+  });
+
+  // Its crowns are Borderless's, which come in both styles.
+  it("ships the crowns its Universes Beyond setting names", () => {
+    const { normal, transform, modal_dfc } =
+      FrameSchema.parse(extendedFrame).config.layouts;
+    for (const layout of [normal, transform, modal_dfc]) {
+      expect(layout?.frameAssets.crown?.ub).toBeDefined();
+    }
+    expect(transform?.backFrameAssets?.crown?.ub).toBeDefined();
+    expect(extendedFrame.templateSettings.useUBCrowns.defaultValue).toBe(false);
+  });
+
   it("draws second spells, rules in parts, planeswalkers and two faces", () => {
     expect(Object.keys(extendedFrame.config.layouts).sort()).toEqual([
       "adventure",

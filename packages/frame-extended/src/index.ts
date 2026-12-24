@@ -138,5 +138,16 @@ export const extendedFrame = {
   },
   templateSettings: {
     ...defaultSettings,
+    useUBCrowns: {
+      type: "boolean",
+      label: "Use Universes Beyond Crowns",
+      defaultValue: false,
+    },
+    useNoBorder: {
+      type: "boolean",
+      label: "No Border",
+      helperText: "Cuts away the border so the art runs to the card edge.",
+      defaultValue: false,
+    },
   },
 } as const satisfies Frame;
