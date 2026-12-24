@@ -172,15 +172,15 @@
       ]
     },
     "source:packages/frame-kit/src/layout/boxOverrides.ts": {
-      "fingerprint": "448657e36d4e1d5aff212b0e14f34fd9e27910046e61f94612776e1107e4fc73",
+      "fingerprint": "4d63d3d232e6bd2dccffaed225ed9967886d654bff201ea871c0a41b099979fd",
       "snapshot": {
-        "packages/frame-kit/src/layout/boxOverrides.ts": "6ffb16e1cb0fd1653c59882dd77685c718f0fd633cf66eba66db48d6bdef8107"
+        "packages/frame-kit/src/layout/boxOverrides.ts": "f249b3b426c645b78bf6e23273faf4f947fba76337ef4fafc1e06bf063263235"
       },
-      "head": "dc6205c0302ac3881808c2056659fb1de6d967ee",
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
       "outcome": "no-change",
-      "reason": "Re-recorded after merging trunk's crown cutting. This PR's hybrid condition on RenderCondition lets a sectionColors rule reach hybrids and halve a base, Retro gains a Multicolor Frame setting, and Frame Studio falls back on a shared right-half mask. psd-import already tells authors to ship no rightHalf and says nothing about sectionColors rules or render conditions, and trunk's crown guidance is untouched, so no skill guidance changes.",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/boxOverrides.ts at dc6205c0302ac3881808c2056659fb1de6d967ee"
+        "Changed: packages/frame-kit/src/layout/boxOverrides.ts at 64a1d45716648f6d8023635125576514193df5d0"
       ]
     },
     "source:packages/frame-kit/src/layout/frameLayers.test.ts": {
@@ -208,15 +208,15 @@
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "20b4af051d55c81af7eaf1f50979fa21eff003803126e03e1544f256852e1591",
+      "fingerprint": "5cf65e154eac23aa21cc939db9e495e0668e1a7cb49d356a07c45a7227ed3ea3",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "ccc1802f35ed744462258a30d78075ea695d7830c864047e9e459fadc18b64e1"
+        "packages/frame-kit/src/manifest/contract.ts": "2389b78854209111a61222e8a41a6fa2aca90b0704b4c44bcf210698b43ddc5c"
       },
-      "head": "072ea2ccf07acb55dd1375abb16488d3c4901dbf",
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
       "outcome": "no-change",
-      "reason": "New frames, redrawn art, a setting and optional schema fields for tokens, Classes, Cases, transforming Sagas and double-faced planeswalkers; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at 072ea2ccf07acb55dd1375abb16488d3c4901dbf"
+        "Changed: packages/frame-kit/src/manifest/contract.ts at 64a1d45716648f6d8023635125576514193df5d0"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
@@ -280,15 +280,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frame.ts": {
-      "fingerprint": "c4a4d2df6deba416d141e7a1f4ee57730770886c0e64c7d95007d706e075b77f",
+      "fingerprint": "7f2a6abaee0de730b044db18c1a7f648728907fa7185b42847fbeb836ec2cc72",
       "snapshot": {
-        "packages/frame-kit/src/schema/frame.ts": "fee2d7b5287fc4f0ad43db0092e77c4fdeac88b1079974b8445557cc510d2abc"
+        "packages/frame-kit/src/schema/frame.ts": "bbd11b8acb4c02bc1cfcf903eddb73ec63262363ad49f022d7a32bb2d63dd13e"
       },
-      "head": "072ea2ccf07acb55dd1375abb16488d3c4901dbf",
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
       "outcome": "no-change",
-      "reason": "New frames, redrawn art, a setting and optional schema fields for tokens, Classes, Cases, transforming Sagas and double-faced planeswalkers; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts at 072ea2ccf07acb55dd1375abb16488d3c4901dbf"
+        "Changed: packages/frame-kit/src/schema/frame.ts at 64a1d45716648f6d8023635125576514193df5d0"
       ]
     },
     "source:packages/frame-kit/src/schema/index.ts": {
@@ -6194,15 +6194,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/coverage.ts": {
-      "fingerprint": "6115294d8422448f5ebcd0dace8170119efdf67c481a56d03206b710151b2923",
+      "fingerprint": "dd3182c0d791b3b8471676b7e994e9567eab9e7738b789a294ebc9fd42bec83b",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "50b336502c5d3462beedecda7b1c2ca3c034d763cafc0bac237a2947966c8fab"
+        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "828f2f6c433410ba56bafb2fa60f8ce5132959723e7b187f24e30eee2afa835a"
       },
-      "head": "072ea2ccf07acb55dd1375abb16488d3c4901dbf",
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
       "outcome": "no-change",
-      "reason": "New frames, redrawn art, a setting and optional schema fields for tokens, Classes, Cases, transforming Sagas and double-faced planeswalkers; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 072ea2ccf07acb55dd1375abb16488d3c4901dbf"
+        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 64a1d45716648f6d8023635125576514193df5d0"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/encodePng.test.ts": {
@@ -6662,27 +6662,27 @@
       ]
     },
     "source:packages/frame-m15/src/index.test.ts": {
-      "fingerprint": "65a9fade4101c9430366a4749a9d1758224cf4fa36bd9b2cd7f4fa957299f66a",
+      "fingerprint": "ed1697201683ddc53494c6fdb7bc3af4a6c549a1689b96b7f04f4a197b4a9843",
       "snapshot": {
-        "packages/frame-m15/src/index.test.ts": "fd036590295049a784d13fa7aecf0840bac23570d294406d70f7c9731ac74b67"
+        "packages/frame-m15/src/index.test.ts": "c7b7638884b6294f62c335f88be31ec365fbf8e846496bf7525e504c0e791539"
       },
-      "head": "072ea2ccf07acb55dd1375abb16488d3c4901dbf",
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
       "outcome": "no-change",
-      "reason": "New frames, redrawn art, a setting and optional schema fields for tokens, Classes, Cases, transforming Sagas and double-faced planeswalkers; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.test.ts at 072ea2ccf07acb55dd1375abb16488d3c4901dbf"
+        "Changed: packages/frame-m15/src/index.test.ts at 64a1d45716648f6d8023635125576514193df5d0"
       ]
     },
     "source:packages/frame-m15/src/index.ts": {
-      "fingerprint": "8113a2f5a2c11ec68db3f69836f53a307150d5fe0aacbc05ba001bccc146d86e",
+      "fingerprint": "9b9eb2fa171fdfa666e55248c63b0420350a7377c8ac88d9b2323719c8b02197",
       "snapshot": {
-        "packages/frame-m15/src/index.ts": "d27e478cdf2bb0f5b556cb9f2d224d192c50f98f292ef2024c075d4a75088e1c"
+        "packages/frame-m15/src/index.ts": "171a6c5929d4bd263d3253b4aac3fefcedd49f07d653ee584cf5da1933cff632"
       },
-      "head": "072ea2ccf07acb55dd1375abb16488d3c4901dbf",
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
       "outcome": "no-change",
-      "reason": "New frames, redrawn art, a setting and optional schema fields for tokens, Classes, Cases, transforming Sagas and double-faced planeswalkers; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.ts at 072ea2ccf07acb55dd1375abb16488d3c4901dbf"
+        "Changed: packages/frame-m15/src/index.ts at 64a1d45716648f6d8023635125576514193df5d0"
       ]
     },
     "source:packages/frame-m15/src/mdfc/config.ts": {
@@ -18923,6 +18923,1110 @@
       "reason": "New frames, redrawn art, a setting and optional schema fields for tokens, Classes, Cases, transforming Sagas and double-faced planeswalkers; the PSD import steps and recipe format are unchanged.",
       "evidence": [
         "Changed: packages/frame-m15/src/token/textless/w.png at 072ea2ccf07acb55dd1375abb16488d3c4901dbf"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/L.png": {
+      "fingerprint": "8ad34be44c64c207a018a38133321ecf82f64c83b809ebe04f81441742360c91",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/L.png": "383e063871798e55dc928411f7c078cac2a013859cec0c382846e9c953c8a682"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/L.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/a.png": {
+      "fingerprint": "98feecfff41f8a1cbc4ee87928505ee9492891007eca7778d699c92dcdbf63de",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/a.png": "e9473b8df17a0d325f73afb868ced5055133b80f9ec3e8b6ffc79bd291421963"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/a.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/b.png": {
+      "fingerprint": "033f05f1a61691938911d5adaa0632574d07cf7d7ed46d71466d542f69db458a",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/b.png": "d5ae3a3da9c95aee76677378b8cb36138009d65d07c340c05eefa16eee89d508"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/b.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/banner/L.png": {
+      "fingerprint": "556ddbb15eae785109dcb912d778c268324f8261c86636628a7e599c0d15874a",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/banner/L.png": "3532e3f8b6a0a7ae67285d64eaf1b6bab47ae2aa5205bf8a9ec30e77c99d17dd"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/banner/L.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/banner/a.png": {
+      "fingerprint": "4bde92a145c42fd1d79a3d40a9fd6e16f0a5a1cbe3296aaa8884d3548f41c467",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/banner/a.png": "d0b555775c9f9eaf1e5bc810b58c77aae5067bfb83dc7cc27c8ea429e66256e4"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/banner/a.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/banner/b.png": {
+      "fingerprint": "df2dfe9776991405aa115d2af63e0579fb2c44dda0b0d2d31e2c5e0f82875577",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/banner/b.png": "6a79d72457b6e1c1087408daab2be5d6d5f358703e8472c8e9c0148842ec9d6d"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/banner/b.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/banner/g.png": {
+      "fingerprint": "28673e28713a9820f405dd3a041e41fb4a00dd1e6605affa0ac31737f20d4a0f",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/banner/g.png": "a67a225fa9766072093caf41fdb7e5c41dc156239bbf637dbeace09a66b2505a"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/banner/g.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/banner/index.ts": {
+      "fingerprint": "d54549d45a7dd5648dde525dfb2ea1246188111876cc04e1e90d227072f17e3f",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/banner/index.ts": "cbee535c2a2455ed21cc9356e840f641cc21786c083180376aaa0e027b10d42e"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/banner/index.ts at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/banner/m.png": {
+      "fingerprint": "8aa7d40d506d1de9dba4d2a3da389c866d9d56f6a549fb4b7b03676f2ef15940",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/banner/m.png": "913eeea15a97725c293c03b65461a2b27dd513fd0afe198885699e398f4b4254"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/banner/m.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/banner/masks/index.ts": {
+      "fingerprint": "55fe4aaf9d7d045b9d40bf97b879bf4a1f0a55eeb689ff6f2653b20acd816031",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/banner/masks/index.ts": "4fa12e38ac63c4b0055493e8523594ee3386e411eba3384d03d5809b4e3ef755"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/banner/masks/index.ts at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/banner/masks/right.png": {
+      "fingerprint": "9453164b9474323cc7a79e2450bb9c1e0dd19865dc7b290964df519dae4b0506",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/banner/masks/right.png": "8140ca120105232221f33e6bd752a0046dca3505574938aedc3dc4a0225084e0"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/banner/masks/right.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/banner/masks/stripe.png": {
+      "fingerprint": "a3aa8677eea08ac406a5b2fb4c9c7469f783b9afbb597ed580348d3adaafa496",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/banner/masks/stripe.png": "301feea48f5582c7defc5a9ca8253ec474f10fed3f1bfb8fcaf864f96e3ba1f0"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/banner/masks/stripe.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/banner/r.png": {
+      "fingerprint": "08ac5ffa7d86493a6f981637cd41b103e1688cad6052570ab81e284cf6806624",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/banner/r.png": "12a9c8808dd5bca2f3c2030bb963e84ba36450f50597b2798d36bd0a0902b9b4"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/banner/r.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/banner/transform/L.png": {
+      "fingerprint": "4f3122182d0690aee0d6dbc5d3fcccb887baa0b871bd14fd1c623bc8c53d053e",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/banner/transform/L.png": "bb7d2d1f474e70b79df6ef15725acd51ca8ec4e6592f087e6dadfc1228672838"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/banner/transform/L.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/banner/transform/a.png": {
+      "fingerprint": "d0904c7a8ad301a0bae15e2e93c9551c1da92deea091d18c386e8db1e8a83bd3",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/banner/transform/a.png": "50fdb8e7c1e9107bcdbd68be49e80de1b4c7d6d590882ff5b62b5c495b5d924b"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/banner/transform/a.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/banner/transform/b.png": {
+      "fingerprint": "b9bf6228b9f41f22a1a84d67497affc611682f946ebeb234a7f5b710bdffe0f0",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/banner/transform/b.png": "bedd7e9bda531a2de61a21721f60ab652f67ecca448f2c91c3a419a456d3f028"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/banner/transform/b.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/banner/transform/g.png": {
+      "fingerprint": "8be1864387a5a76abcebdf6b2f872ee85ded598713823e855e7971d578e2ea14",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/banner/transform/g.png": "a5d729a39311887badfaa21c529f89b1affab61fae361ea4fab0cd088e2694c6"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/banner/transform/g.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/banner/transform/index.ts": {
+      "fingerprint": "66dc75777beb7804b1a0265b09baf16e18d444c8060fe8590ec7d623e27f666b",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/banner/transform/index.ts": "cbee535c2a2455ed21cc9356e840f641cc21786c083180376aaa0e027b10d42e"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/banner/transform/index.ts at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/banner/transform/m.png": {
+      "fingerprint": "8d6ea45bb152b16d573406fa98a54348afad453ffcbbb4e9222e79eaf591615a",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/banner/transform/m.png": "a49c4c981628fd954fd68fbfa91358aa27ee288b0921744b20ceeed7020d0276"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/banner/transform/m.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/banner/transform/masks/index.ts": {
+      "fingerprint": "079052208e648c90a66194800f45f91f1643724a99cd699f673f7755f16f4cdd",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/banner/transform/masks/index.ts": "4fa12e38ac63c4b0055493e8523594ee3386e411eba3384d03d5809b4e3ef755"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/banner/transform/masks/index.ts at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/banner/transform/masks/right.png": {
+      "fingerprint": "f29c6f20da578e0919276874b9842de506b503dac9aac6c51695fb4de5efc9ec",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/banner/transform/masks/right.png": "4e903654f7beaf53ac0851d726ba51b088460a20f7e74d034385fc285c8fd924"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/banner/transform/masks/right.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/banner/transform/masks/stripe.png": {
+      "fingerprint": "1779d4323fed7caf36e436e6cc48711b20f523d511163a122099b31e626a69d8",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/banner/transform/masks/stripe.png": "9415d079c158a9edd5d3f0fdfa5921106379e3aba7013eecbd5092bfce76390e"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/banner/transform/masks/stripe.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/banner/transform/r.png": {
+      "fingerprint": "a49b8b7b50668428cacc981be8243800050905adaf467be62bb9134d9e1dec13",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/banner/transform/r.png": "d7b37d44f1fb81431e178a2e23c054815ef25d38d7d2ba20bda42a8766b47a73"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/banner/transform/r.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/banner/transform/u.png": {
+      "fingerprint": "94184d3828fcadfeca81f4c13fea9d96523f260224dba3c106cc7ed0ac102c33",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/banner/transform/u.png": "5ad3aa4689303bd33e5201286a4b52c2910981dd6ee7795174488bf36a9a50ab"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/banner/transform/u.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/banner/transform/w.png": {
+      "fingerprint": "6f88ee6b4fbd318c4db66bc1e2e5f8a62efba26047d0661ec96f698ba96d8079",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/banner/transform/w.png": "dfde4c571cd93e9f4aed0fc79153cc13a9028dfc57a583bd02bc004e5675e72b"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/banner/transform/w.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/banner/u.png": {
+      "fingerprint": "79222abcdd3299f01a25ae5873d5505190a5e33fda6fe370fc83e8974b513c71",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/banner/u.png": "617159c0598628ab2a8ed9c64f7d44d0ae43b8746f6482e1a1e926979e958e4b"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/banner/u.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/banner/w.png": {
+      "fingerprint": "c2a644f8935dc48af8eff78543072c402596b94bd61abf0e0a26d4b723f0c3c4",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/banner/w.png": "7370c4dda3a33e199454c2b30526badb73d67eb419ea1f8010c7e35010697442"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/banner/w.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/c.png": {
+      "fingerprint": "a0eb95d020912e49d4ede62dd2dbe5b63f2e2d541e5d172bbc47e4eb6dd5a1fe",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/c.png": "13199ef3861cd45d1bef0a14292ea5fdca0a71010ae60c51406555f25c799963"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/c.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/config.ts": {
+      "fingerprint": "24ccc212a8aeb0879ad62a537fd9d9d3d9cfd0c4010f60a7576dd018e9476cc1",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/config.ts": "291d638a5f71cae42e7294f4cad18efae4872b3bc84f8d79551a2ecedd617137"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/config.ts at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/g.png": {
+      "fingerprint": "b8be5edd15b460919ba2cd467872b27a88018c517f76b88e7945c6763c0d255e",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/g.png": "6f7b49c79ea184988e735e70196085aa970faf8af54a46d5a0c0ef19a64939aa"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/g.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/index.ts": {
+      "fingerprint": "f896be234f486278df04410e32c69d795223f4abd3bb0f2d1397f2cce2acd66c",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/index.ts": "5cd3112e16d613836bd530eb79a11289851686723f882ce2f48138d2801fe49c"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/index.ts at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/m.png": {
+      "fingerprint": "f572c31ef6457872fc31c51345a25f25c366546bf72d100b006eb2ba8db04243",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/m.png": "dd05d3fa020ebe1d7d2cf0be28082bc8e606152150345c0163fab7beb545fcb7"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/m.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/masks/index.ts": {
+      "fingerprint": "a1e143eaa9f21930bc84c2d17f27751dd11fde60b7fdbc5d88c0ba2ff0a9c6ab",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/masks/index.ts": "6817665489812c2b6e36acbb18bff1943262dd9e4fc64d9611dc7c7187ed864c"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/masks/index.ts at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/masks/pinlines.png": {
+      "fingerprint": "0e8d8a5566e56a1acd9a60c110cdd831c79f2aa8a8519b69a874948e9e4a37f9",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/masks/pinlines.png": "898dd4572de7fb3fb10294d79b3c782ea94ad6882d2d98144ed6edd43921bcc2"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/masks/pinlines.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/masks/rules.png": {
+      "fingerprint": "1d50ece3f46452a6f32df6160fd60bd9ebb9e3fd69800f1944ba4135e4f920d1",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/masks/rules.png": "f0ef8c7ba2f9a888128b9755e98bb64d7e9d183cf59b0e647c53cdfed55b3cdc"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/masks/rules.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/masks/titleAndType.png": {
+      "fingerprint": "f63fb29a82b1ce95cde95542042158d0449228527d4b575d9f867693810e2011",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/masks/titleAndType.png": "767589aa9083ea01cb3d8895b38fb6c7043c0ea014667460955a4efc47db25f8"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/masks/titleAndType.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/masks/type.png": {
+      "fingerprint": "a0c75b0fc59dbf1c90413cdcf468f0ecbb3c6cf60de0484454cc943008c3b4df",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/masks/type.png": "e1d41fba1342d9a477b8cb8b158dc3cb3e313857d707f4c8a909b27388ed9969"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/masks/type.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/nyx/L.png": {
+      "fingerprint": "58c83e1ca48518aa0ee119fa493b08fb46c3480384c6c8c214affb9e57609a95",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/nyx/L.png": "dcfc0f18dda833434370a30fc514b68e689ce083ba3bc52493cdd188c6be7335"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/nyx/L.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/nyx/a.png": {
+      "fingerprint": "ab1ee0a6c302e2e66bf782c1209e368311ba8e0eb63c3886a260202058fc9f29",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/nyx/a.png": "8add06f547858230c35485a07ba4dffea2b9fe2aee69228ccd058e4d5491c2e3"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/nyx/a.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/nyx/b.png": {
+      "fingerprint": "e499cd2345d2c6c4de5f6cffc2a0652b00269d89c4e9bfa479b6722b3bfb9943",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/nyx/b.png": "94b3ed3e5393de7ec1298a37efa3c425f595aca7b84565ca5497c22d2e361132"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/nyx/b.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/nyx/c.png": {
+      "fingerprint": "9310ca994f8c9fb993a569ef600dfba6c2042f6dc3fd59dcb21b164c31d78c83",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/nyx/c.png": "b78950f886fd9d307c4b04adf9a23a1b887fad562253a2e1113d876c452d4e5f"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/nyx/c.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/nyx/g.png": {
+      "fingerprint": "16724677701833aa2da9898f2c55ff423813781cf68c9774e7c158888b1a6b93",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/nyx/g.png": "7321f9c05aa4b84f7ade72cf086e4ffc93537b61d8a7abb5f54d24476f6b5832"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/nyx/g.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/nyx/index.ts": {
+      "fingerprint": "7a2620c70d98fd720b28316cca7f6eb5123bab8010b81dd5ac091c0b0eb5e175",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/nyx/index.ts": "5cd3112e16d613836bd530eb79a11289851686723f882ce2f48138d2801fe49c"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/nyx/index.ts at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/nyx/m.png": {
+      "fingerprint": "d6c5666294350a6ef9fd85e953027a572ee26236686408d2f4a6aaa3dd375b44",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/nyx/m.png": "df5e2a9af90355103b9074cfb39ff5ad799a000bc5aeeff7b99d78d648a6fd67"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/nyx/m.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/nyx/r.png": {
+      "fingerprint": "b871e3656097650c6660fc7898fd90ad6bddd1646526d5de3e0632a7b29e3a3f",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/nyx/r.png": "b394e3bab4a21f16421f781affadb7541ebfaaee660960ff47325a85355d1842"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/nyx/r.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/nyx/u.png": {
+      "fingerprint": "81e8562db41241a68de27ce9beeb5e48214e563348c2c52d1f08aadb78179a20",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/nyx/u.png": "ae16885744c0cdfff8f697fd51d88f0015fe5737ae4378c0f381d964a06d8d31"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/nyx/u.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/nyx/w.png": {
+      "fingerprint": "9775ce8daa124734ed93f1708ac51cc05deaeb29dc56bfa97f189a032946f4b4",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/nyx/w.png": "386528a77c70af909ce602feb31f396c6ffc854be1a620c27319063e9cb4462e"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/nyx/w.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/r.png": {
+      "fingerprint": "1240e929772c2560e9f79e4353ec9eb17a862ec8781f168f462ceca51813db33",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/r.png": "c8eb8399051f1501d81e9727ffe9c4c5118f8f02932d62a5d6fb239883735e06"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/r.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/back/a.png": {
+      "fingerprint": "cd62461a5735dcccb388583a5e0b113f16c9c5e13f8c39c678dab4b53b773962",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/back/a.png": "9c3a84ae0fd6f07a278904ab396271d43353de15cd2d8d1b7bfc3c7babe32ef3"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/back/a.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/back/b.png": {
+      "fingerprint": "1a6841ccdb3b4e905ef97136029228f1ecb4f81e1aaaaffaa5c113d65a059a01",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/back/b.png": "49e4d8fc0e25fab57c560826e677958a5f91fd4a7257490c3d6743447b988a26"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/back/b.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/back/g.png": {
+      "fingerprint": "abc5ecc1b640ab1ba681e32c7149393282cc1b205da1652ff9dc093d30dc4053",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/back/g.png": "653da753cba98d640cc5bd18feee1002dcc71955cc8cdd41325b639b5c90cb77"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/back/g.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/back/index.ts": {
+      "fingerprint": "66443ea1771d2bb3e5449b3c380f1c712790498068cc18684f9786fe254f4600",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/back/index.ts": "325c8a96e96198091511275e03f49a64003f5eaa09b85dbb71665a28eb8cf5c3"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/back/index.ts at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/back/m.png": {
+      "fingerprint": "d7518e31ebff7a7e6c754d85169a813c9ee990912ad5bc8cd46f41f96de4c935",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/back/m.png": "947142e65bd417ec5ad1cb8119c560742bab7c45d2c46705f605161930c8af89"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/back/m.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/back/masks/index.ts": {
+      "fingerprint": "0381fbcc15311b1a5866d1d94e01ee68021e3a1beca53ef9afbae5748c479bbd",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/back/masks/index.ts": "8229e562541fab74f0e8737f8f1621be1f2d2c8a08a4c4ead9409d8c96a7090b"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/back/masks/index.ts at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/back/masks/pinlines.png": {
+      "fingerprint": "3cb29893b080405601b2a1f28e558a5f1a4a10118549459eab6b64799ec956c6",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/back/masks/pinlines.png": "f11e1826972233d99580a727c276031d538d0d54a5e73634b6b7e93b08da7c54"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/back/masks/pinlines.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/back/masks/rules.png": {
+      "fingerprint": "7f57916f2af3e4145225aa57deda3a99705edd8ef1d211dfc7bef175e0fc46b2",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/back/masks/rules.png": "f0ef8c7ba2f9a888128b9755e98bb64d7e9d183cf59b0e647c53cdfed55b3cdc"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/back/masks/rules.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/back/masks/titleAndType.png": {
+      "fingerprint": "48ac7659122ff0bd5e2f197be7232c31e443bfba5b89e34aa97852d0650fb9ea",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/back/masks/titleAndType.png": "a6146be5f7d8fab343b8621450b3fea2ed434daec7a290e27ad24773e7e65bdf"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/back/masks/titleAndType.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/back/nyx/a.png": {
+      "fingerprint": "62f0a79c4a55dfe68108717084b2491cdc8256c92ea06d87f4c0a2bfe302ceee",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/back/nyx/a.png": "944a8e5d5faa6b7d184acedfb5cddeefc693278b8bd82e6b421c91d073ba5b4b"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/back/nyx/a.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/back/nyx/b.png": {
+      "fingerprint": "6abc9b4908c4988c32d1ce7b71a059c104a93eec9a3d4963594fcd61b1a2b695",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/back/nyx/b.png": "140bdd5ec8ce8a3147edbdf6b56eefda1deb1f4e8fc32f5ec43bf621568134b1"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/back/nyx/b.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/back/nyx/g.png": {
+      "fingerprint": "f8975f932814f854a0420e628fc0953d491833208db8f2b27e0f7cfb8184fdbf",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/back/nyx/g.png": "e2709dafeecb17d8cd2c4cc6f15cf162cbda7632ba07082bbc85e5d8dc699a2a"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/back/nyx/g.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/back/nyx/index.ts": {
+      "fingerprint": "1fae528e937624909d0224b928e5cc50ecbf452fa1d9069198ec4f70ee5db928",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/back/nyx/index.ts": "b49fd306fcbc396fcfa3ab05a8ab8a1437301e60f8847182e0175a716994c66b"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/back/nyx/index.ts at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/back/nyx/m.png": {
+      "fingerprint": "c8fb5c25eb7780bde7ffc1b6447d43c8d94502b9a5ab9e954e638f2b11e09d15",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/back/nyx/m.png": "75cde4da0d34e77205ef2a4f3ef98fd3ee464cd2c1fcf71dd0ad790c75c9e26a"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/back/nyx/m.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/back/nyx/r.png": {
+      "fingerprint": "52d31660577683831fa59b6d4f654ba1ad65198d72a40b11aa3b9db60cc0c7fc",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/back/nyx/r.png": "69eea3fe71971339a61aba97291b14ca9bb79ece04ca88acc302068560ba020b"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/back/nyx/r.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/back/nyx/u.png": {
+      "fingerprint": "317f32c3607d1b13467535d1ef74af63593a6a8b70a004b574cd66acb53074af",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/back/nyx/u.png": "ebfa7bdee95145a5e2b5a7504e97bb1a3fa204d53e53043bf7a53fe46ed542aa"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/back/nyx/u.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/back/nyx/w.png": {
+      "fingerprint": "dd38dfe2aba9314e4ddb94c346881fb45d06c5641b5d5d7f0586596ee55db2bc",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/back/nyx/w.png": "d54c9fa3d5d1f6747379a5368128918569e24a85ed86193d3e85edab3b9efb68"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/back/nyx/w.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/back/r.png": {
+      "fingerprint": "48a54db7502667c2684130618e9df5d16404c39a8c50cf37c82979e32acfbec1",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/back/r.png": "d4485d457cd9ddf20915f6d1520f745a9ccf41588cd956488e4b2f4d27cb0c42"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/back/r.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/back/u.png": {
+      "fingerprint": "6246731d453b5231661d65647e9e9db2958960299c1968fde5b0ea7ca17e566c",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/back/u.png": "7f2365272dca368d123e9f273433a242fd25c0e300be178a499d35aa7b39c703"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/back/u.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/back/w.png": {
+      "fingerprint": "985eade99e9c21939a0f47a51b1253ed862e9f8635cb6bcc5aacd183e567c652",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/back/w.png": "137fbd8d7a1bf3fa575f07d2e21688adf55a299d7c4e33ea951b2cccdc3cbe88"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/back/w.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/config.ts": {
+      "fingerprint": "0b0fbba3b5253e6093cf0f37e0cdcf69c4cda1a97c110149333a02824d7c4913",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/config.ts": "093e31cbc32e47ee52a20f67e0429b0943c7ebe0ffdf8361baee4a3239e00d31"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/config.ts at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/front/L.png": {
+      "fingerprint": "9231258ba27c4b7fe745d707ffb5eee88f2abbd2f7476049f100ce225608f0b8",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/front/L.png": "109464149ecd22abf2d635f3193ee2fd6eb6c5e61d90b347d06fd5f00cf779d3"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/front/L.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/front/a.png": {
+      "fingerprint": "c91efc98fdc628513e385df7b7fe6c889df79129df860535a7f07eeacbd7696e",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/front/a.png": "201bdadc363738370fe28e3181910edd3b1aa74315dc05bd1e2c5259de40e6e5"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/front/a.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/front/b.png": {
+      "fingerprint": "35450aea50db1ede697ced36029ded542d9801a6df19dedaac1d5ec6d6c14126",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/front/b.png": "c368bf8bce5ee571e70f8edefb361cb0c961bc323cace0a5bcbe961fd35e94b1"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/front/b.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/front/g.png": {
+      "fingerprint": "0f349182da206255f966ad0a4f4abade65604672ce0476284c4bda19b74d097c",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/front/g.png": "0ceb01814190d7bba2092ee503175440a7da7b6a4c3dcc238b6666bac8095f3b"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/front/g.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/front/index.ts": {
+      "fingerprint": "a21c82587bbad51beaa9b12883529b67e5efdcf776624f0e185cbd7d83f2a747",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/front/index.ts": "acb9dde32340340ef5db823ec0d8ed76694f0310ed225d3f7cd00df1a5141dbd"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/front/index.ts at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/front/m.png": {
+      "fingerprint": "402056389c029126737f73de50b2c2877357ea3854a7c31b5026e413738bdab7",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/front/m.png": "5a59d6a120a735a0cf1496b8c320774749942fbfcfcb30adc615b88ca94f191a"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/front/m.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/front/masks/index.ts": {
+      "fingerprint": "860e45ce1abbc400e43e0610e066de0f03e2b0d3fe3c78b286806df4be8bf5a0",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/front/masks/index.ts": "d78158508bf6d66b12ea7184ac5fd86bb2184a3fa7e8426e6e4791cc2b2b7c63"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/front/masks/index.ts at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/front/masks/pinlines.png": {
+      "fingerprint": "89849a7d994b5f93244d84b19425c3d066a36e67e6e5680e8291ec815ac85475",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/front/masks/pinlines.png": "6c2ee6fa674803e364e5fb8145fcb657a6f39b70830f37cd893f53c70f9570e3"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/front/masks/pinlines.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/front/masks/rules.png": {
+      "fingerprint": "005e201950a70b1df1445829adfc09f0c19a3f16586f0443fefc104c32228051",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/front/masks/rules.png": "554928d6bfb8f19ef3dffff6b6e75b6d69d102968a52830b710e34d6ad488b01"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/front/masks/rules.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/front/masks/titleAndType.png": {
+      "fingerprint": "75e31343e052fcd2e196a4eb91fa0075527ef644a40252ecaa8b925e70b41d5d",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/front/masks/titleAndType.png": "1b3746985af7bfdd1f24b8bf8958f7e590609273c7719596da23ed6362963516"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/front/masks/titleAndType.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/front/nyx/a.png": {
+      "fingerprint": "a56764c6875ebef9a3aedef00371e78a835be4c093af9bfadfcd9fe5a2112755",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/front/nyx/a.png": "8e32f0fd2f378781ede5207d276acbd415bcd975a121b2794ae322c67ab66b98"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/front/nyx/a.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/front/nyx/b.png": {
+      "fingerprint": "137b0abf253c75e48cb22373735b759c8710c369bc4f51e85a7254428e183eff",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/front/nyx/b.png": "5de8cb20d21e4c22318915b475c17afa31d8592583ea08808c53a6a975de926f"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/front/nyx/b.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/front/nyx/g.png": {
+      "fingerprint": "a34af9e8d903d906ef10b9bf614d4bafdee6586b3e47baea635ca27455827dae",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/front/nyx/g.png": "054e22fa74636952f1d88610b2bc6aa0dbf4cb47a7e405b5b53601a5b36116f3"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/front/nyx/g.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/front/nyx/index.ts": {
+      "fingerprint": "abd671656c3eab58060f6389af770bde7879635d7d6ee5cab7ed0fb54b19e594",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/front/nyx/index.ts": "2ac7168d8ecfcfc79b1115405f81e4a080c7938c725aed7dc03dbcfb0c8ed97a"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/front/nyx/index.ts at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/front/nyx/m.png": {
+      "fingerprint": "87fe316fb89f44043d3a229e68c0940038cd68a0f87039d6c9c5a35d2d169b74",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/front/nyx/m.png": "4de6dc1400ca8f920e8f64632448c76553dca7c7587c7688ae27fd15efd838c9"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/front/nyx/m.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/front/nyx/r.png": {
+      "fingerprint": "4647b04034c7bb24d3d7b076af0b4430c92a12dc8b256061a23b95601ca0dc11",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/front/nyx/r.png": "ac16962f6556340ee89dd495e5e24603aab44230c37731a090b6ebafcbfabc5c"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/front/nyx/r.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/front/nyx/u.png": {
+      "fingerprint": "cc8842a657a81c80e8c39e3fe0ea1661884312a7de2ee000b5d8e91e1c547855",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/front/nyx/u.png": "ef23e06005e73fc902ed1a2dc9ea8c0ccc13379b28044f3868bc24acfdc40bf4"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/front/nyx/u.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/front/nyx/w.png": {
+      "fingerprint": "128b00e01ff87b5124b61cf141e6c6cb8384cb835c87655538b9f40f7f1602d7",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/front/nyx/w.png": "a53f43cfa85f2d62e13a39bf04cb407d49e34313ca3555ed5acb49c759f6299c"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/front/nyx/w.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/front/r.png": {
+      "fingerprint": "ca51af31d7335db2a9d0f8e0cd40905c2ff7eeefd9d5d2e4e14e3492e38b3001",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/front/r.png": "296823306b0b73be4558c9661cb7b9acd7e54ae330771e79977ceb363999b735"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/front/r.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/front/u.png": {
+      "fingerprint": "57a7e7a157b1b26cf8f1f09b9d044d8a7709bea62b66fb075cf46b49209eb62c",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/front/u.png": "47a6907e660c24eef1b701446103e3d12220c8d2b5fc856c6f174534be64cac1"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/front/u.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/transform/front/w.png": {
+      "fingerprint": "33032a6ed2ccb6a646f375a66ec6dcf4bca0bcf3c1be2febf2a010483f096161",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/transform/front/w.png": "9ca8427975c5b5df880895d32e1bab0f2ef0775e4542ba5d15046a43c2f34bb7"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/transform/front/w.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/u.png": {
+      "fingerprint": "1b51b584aecc14a59264493dcd15bd263b4e43004ef5dd15a795a38b5d64eac1",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/u.png": "b8a62e49efcb9459abd605dec2dc2b8dd036155a24f0030a9096dfbf463deaea"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/u.png at 64a1d45716648f6d8023635125576514193df5d0"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/creature/w.png": {
+      "fingerprint": "fb52499646e089ddf271cdfaedec9fe462d9ed5df3ff83599c1154bd465eed88",
+      "snapshot": {
+        "packages/frame-m15/src/saga/creature/w.png": "e4d77d4cd04e9330c562012fb6870a37e39641a8827e59ed63670617a7b4c511"
+      },
+      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "outcome": "no-change",
+      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/creature/w.png at 64a1d45716648f6d8023635125576514193df5d0"
       ]
     }
   }
