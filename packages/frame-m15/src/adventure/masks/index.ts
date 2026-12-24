@@ -1,5 +1,6 @@
 export { default as border } from "./border.png";
 export { default as borderFull } from "./borderFull.png";
+export { default as noBorder } from "./noBorder.png";
 export { default as pinlines } from "./pinlines.png";
 // The book's pages: the right holds the card's own rules, the left its
 // adventure. Each `Right` mask fades a page's second color in.

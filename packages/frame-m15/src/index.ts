@@ -59,8 +59,12 @@ export const defaultCollectorInfoBounds = {
   letterSpacing: 7.5,
   // `masks.border` stops short of the collector strip, so the strip only takes
   // a border color once "Color Entire Border" swaps in `masks.borderFull`.
-  // Replaces the helper's on-border default — M15 has no "No Border" either.
+  // These replace the helper's on-border defaults, which leave that out.
   overrides: [
+    {
+      when: { border: "none" },
+      style: { outlineColor: "black", outlineWidth: 19 },
+    },
     {
       when: { border: "light", settings: { useFullBorder: true } },
       style: { color: "black" },
@@ -288,6 +292,12 @@ export const m15Frame = {
   },
   templateSettings: {
     ...defaultSettings,
+    useNoBorder: {
+      type: "boolean",
+      label: "No Border",
+      helperText: "Cuts away the border so the art runs to the card edge.",
+      defaultValue: false,
+    },
   },
   tags: ["M15"],
 } as const satisfies Frame;
