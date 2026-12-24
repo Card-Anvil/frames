@@ -67,6 +67,7 @@ const TEXT_BOX_KEYS = [
   "type",
   "rules",
   "abilities",
+  "reminder",
   "pt",
   "power",
   "toughness",

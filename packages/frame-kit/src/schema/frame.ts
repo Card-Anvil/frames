@@ -257,6 +257,14 @@ export const CardBoxesSchema = z.object({
   setSymbol: SetSymbolBoxSchema,
   rules: TextBoxSchema.optional(),
   abilities: TextBoxSchema.optional(),
+  /**
+   * Where a Saga's reminder text is set, for a frame that prints it apart from
+   * the chapters: across the whole width above the art, as a Saga creature's
+   * is. It shrinks from this box's `fontSize` to fit and is centered top to
+   * bottom, and the chapters start at the top of `abilities`. Without it, the
+   * reminder opens the `abilities` box.
+   */
+  reminder: TextBoxSchema.optional(),
   pt: TextBoxSchema.optional(),
   ptImage: z.object({ x: z.number(), y: z.number() }).optional(),
   /**
@@ -489,6 +497,11 @@ export const SagaRenderConfigSchema = z.object({
   skipReminder: z.boolean().optional(),
   /** Horizontal offset applied to badge X position in pixels */
   badgeOffsetX: z.number().optional(),
+  /**
+   * Where the dividers between the chapters run, in px on the sheet. Without
+   * it, they span nine tenths of the abilities box, centered.
+   */
+  dividerSpan: z.object({ x: z.number(), width: z.number() }).optional(),
 });
 
 export type SagaRenderConfig = z.infer<typeof SagaRenderConfigSchema>;
