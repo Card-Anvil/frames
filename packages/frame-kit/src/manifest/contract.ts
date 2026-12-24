@@ -15,6 +15,10 @@ import { FrameSchema } from "../schema/frame.js";
  *   render with reduced fidelity.
  *
  * Version history:
+ * - 1.28: added the optional `reminder` box, where a Saga's reminder text is
+ *   set when the frame prints it apart from the chapters, and `dividerSpan` on
+ *   a layout's `sagaConfig`, where its dividers run. An older app sets the
+ *   reminder at the top of the `abilities` box, and centers the dividers there.
  * - 1.27: added the optional `frameAssets.sectionHeading`, the bar a Class's
  *   level line is set in, with `heading` on a layout's `sectionConfig` to place
  *   it; and `reminderFontSize` there, which holds a Class's reminder to one
@@ -129,7 +133,7 @@ import { FrameSchema } from "../schema/frame.js";
  * - 1.2: added the optional `mask` asset URL on text boxes (shaped text).
  * - 1.1: added the optional `license` field on the manifest.
  */
-export const CONTRACT_VERSION = "1.27";
+export const CONTRACT_VERSION = "1.28";
 
 /** The only manifest kind any loader understands today. */
 export const DECLARATIVE_KIND = "declarative";
