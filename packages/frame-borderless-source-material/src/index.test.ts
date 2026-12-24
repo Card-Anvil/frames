@@ -21,7 +21,13 @@ import { borderlessSourceMaterialFrame } from "./index";
 const SHEET = { width: 3264, height: 4440 };
 
 /** The layouts whose text does not all read upright on one side. */
-const TURNED_LAYOUTS = ["battle", "split", "aftermath", "flip"] as const;
+const TURNED_LAYOUTS = [
+  "battle",
+  "split",
+  "room",
+  "aftermath",
+  "flip",
+] as const;
 type TurnedLayout = (typeof TURNED_LAYOUTS)[number];
 
 /** A box set as a plain record, for checks that walk whatever it places. */
@@ -194,6 +200,12 @@ describe("Borderless Source Material frame", () => {
     expect(battle.backBoxes?.title).toBe(normal.boxes.title);
     expect(battle.backFrameAssets).toBe(normal.frameAssets);
     expect(battle.backMasks).toBe(normal.masks);
+  });
+
+  // Told apart from a split card so that a frame which only draws those
+  // doesn't draw Rooms; this one draws them alike.
+  it("draws a Room as a split card", () => {
+    expect(setsOf("room")).toEqual(setsOf("split"));
   });
 
   // A Fuse line runs under both halves of a split card, so its box has to

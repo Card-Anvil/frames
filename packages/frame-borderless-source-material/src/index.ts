@@ -78,8 +78,13 @@ export const borderlessSourceMaterialFrame = {
         borderlessSourceMaterialBattleLayoutConfig,
         defaultCollectorInfoBounds,
       ),
-      // Rooms and Fuse cards are split cards to Scryfall and to this frame.
+      // Rooms and Fuse cards are split cards to Scryfall and to this frame. A
+      // Fuse card is drawn with `split` unless a frame says otherwise.
       split: withCollectorInfoDefaults(
+        borderlessSourceMaterialSplitLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      room: withCollectorInfoDefaults(
         borderlessSourceMaterialSplitLayoutConfig,
         defaultCollectorInfoBounds,
       ),
