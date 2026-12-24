@@ -200,6 +200,12 @@ export const FrameAssetsSchema = z.object({
   saga: SagaAssetConfigSchema.optional(),
   station: StationAssetConfigSchema.optional(),
   /**
+   * The plate under a prototype's cost, by the cost's color, placed by
+   * `manaPlate` in the layout's `rulesParts`. Drawn as long as the cost makes
+   * it, so its image is as long as any cost could need.
+   */
+  partCost: z.partialRecord(FrameColorEnum, AssetUrlSchema).optional(),
+  /**
    * Drawn between the sections of a column — a Case's steps, a Class's
    * levels — the way a Saga's divider is drawn between its chapters: across
    * nine tenths of the `abilities` box, centered, at its own aspect ratio.
@@ -344,6 +350,9 @@ export const LayoutMasksSchema = z.object({
    *
    * Without it, and in an app older than contract 1.30, the whole frame takes
    * the first face's colors.
+   *
+   * On a `prototype` layout, where the prototype's own box is, which is drawn
+   * in the colors of its cost.
    */
   secondFace: AssetUrlSchema.optional(),
   /**

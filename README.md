@@ -187,9 +187,34 @@ differently: `section` around the rules, `marked` around each threshold's text,
 `lastBelow` under the last band's, and `lineHeight` and `paragraph` for the
 lines. A station P/T plate is the layout's own `frameAssets.pt` and `ptImage`, as
 on any creature; Card Anvil draws it beside the threshold the card becomes a
-creature at, centered on its badge.
+creature at, centered on its badge. A threshold in a badge is
+always white, so draw the badge dark.
 The last band's text wraps around the `pt` box, so a Spacecraft's power and
 toughness stay clear; a Planet has none, and its text runs the full width.
+
+### Rules printed in parts
+
+A mutate card, a prototype and a leveler each print some of their rules apart
+from the rest. `rulesParts` on a `mutate`, `prototype` or `leveler` layout says
+where, one entry for each part in the order the card has them. Card Anvil takes
+the part's text out of the card's rules, and what is left goes in `boxes.rules`.
+Without `rulesParts` the rules are all set there as one text.
+
+| Layout      | Parts                        | What a part can place                       |
+| ----------- | ---------------------------- | ------------------------------------------- |
+| `mutate`    | The mutate ability           | `rules`                                     |
+| `prototype` | The prototype's box          | `rules`, `mana`, `manaPlate`, `pt`          |
+| `leveler`   | One for each level, in order | `rules`, `label` (`LEVEL` over `2-3`), `pt` |
+
+A prototype's box takes the colors of its own cost: give the layout a
+`secondFace` mask that covers it, and draw the box in every frame image. The
+plate under the cost is a separate image, `frameAssets.partCost`, one for each
+color. Card Anvil cuts it as long as the cost needs, from `manaPlate.padding`
+left of the cost to `manaPlate.right`.
+
+A leveler's bands, arrows and power and toughness plates are at the same
+heights on every printed card, so draw them in the frame image. See
+`packages/frame-m15/src/mutate`, `prototype` and `leveler`.
 
 ### Cards read turned
 
@@ -218,14 +243,15 @@ text above it reads. And frame art and masks are the sheet as printed: a battle
 frame's PNG is the portrait sheet with the frame lying on its side.
 
 **A second face can share the side.** `secondFaceBoxes` is a set of its own for
-the card's second face — `title` and `type`, plus `mana`, `rules`, `pt` and
-`setSymbol` where the face has them — with its own `rotation`, also measured
+the card's second face — `title`, plus `type`, `mana`, `rules`, `pt`, `ptImage`
+and `setSymbol` where the face has them — with its own `rotation`, also measured
 against the sheet. `boxes` keeps describing the first face.
 
 | Layout      | `boxes`   | `secondFaceBoxes` | Covers                          |
 | ----------- | --------- | ----------------- | ------------------------------- |
 | `battle`    | turned 90 | —                 | Battles; `backBoxes` is upright |
-| `split`     | turned 90 | turned 90         | Split cards, Fuse, Rooms        |
+| `split`     | turned 90 | turned 90         | Split cards, Fuse               |
+| `room`      | turned 90 | turned 90         | Rooms                           |
 | `aftermath` | upright   | turned 270        | Aftermath cards                 |
 | `flip`      | upright   | turned 180        | Kamigawa flip cards             |
 
@@ -235,10 +261,12 @@ under `split`. Card Anvil tells them apart by the front face's type line and
 the Aftermath keyword, and a frame without a `battle` or `aftermath` layout
 draws them through `transform` or `split` instead.
 
-Two boxes on `boxes` belong to these cards. `defense` is a battle's defense, and
+Three boxes on `boxes` belong to these cards. `defense` is a battle's defense, and
 rules text wraps around it the way it does around `pt`. `fuse` is the Fuse line
 a Fuse card prints once under both halves: with the box, the line is drawn there
-and dropped from each half's rules; without it, it stays in both.
+and dropped from each half's rules; without it, it stays in both. `reminder`
+does the same for the reminder both doors of a Room end with. A Room prints one
+type line for both doors, so its `secondFaceBoxes` leaves `type` out.
 
 **Each half can have its own art.** Give `secondFaceBoxes` an `art` window and a
 card of that layout can take a second art, drawn there and turned with the set,

@@ -41,6 +41,8 @@ const EXEMPT_FIELDS: Readonly<Record<string, string>> = {
   fontWeight: "newer than the frame-kit the template pins",
   secondFace: "newer than the frame-kit the template pins",
   secondFaceRightHalf: "newer than the frame-kit the template pins",
+  rulesParts: "newer than the frame-kit the template pins",
+  partCost: "newer than the frame-kit the template pins",
 };
 
 /** Layouts the example does not draw, and why. Every other layout must be in it. */
