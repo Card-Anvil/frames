@@ -8,3 +8,8 @@ export {
   extendedTransformLayoutConfig,
 } from "./config";
 export { extendedPlaneswalkerLayoutConfig } from "./planeswalker/config";
+export {
+  extendedMdfcPlaneswalkerLayoutConfig,
+  extendedOriginTransformPlaneswalkerLayoutConfig,
+  extendedTransformPlaneswalkerLayoutConfig,
+} from "./planeswalker/doubleFaced";
