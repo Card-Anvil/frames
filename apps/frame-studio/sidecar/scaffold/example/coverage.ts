@@ -39,6 +39,8 @@ const EXEMPT_FIELDS: Readonly<Record<string, string>> = {
   align: "newer than the frame-kit the template pins",
   uppercase: "newer than the frame-kit the template pins",
   fontWeight: "newer than the frame-kit the template pins",
+  secondFace: "newer than the frame-kit the template pins",
+  secondFaceRightHalf: "newer than the frame-kit the template pins",
 };
 
 /** Layouts the example does not draw, and why. Every other layout must be in it. */
@@ -60,6 +62,9 @@ export function skippedLayouts(all: readonly string[]): ReadonlySet<string> {
     "reversible_card",
     // Card Anvil draws a double-faced token's faces with `token`.
     "double_faced_token",
+    // Newer than the frame-kit the template pins.
+    "split_fuse",
+    "room",
     // Card Anvil keys every Case under `case`.
     ...all.filter((layout) => layout.endsWith("_case")),
     // Only these crossings are cards that exist.
