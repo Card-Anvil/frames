@@ -11,6 +11,7 @@ import {
 } from "@cardanvil/frame-kit";
 
 import { adventureLayoutConfig } from "./adventure/config";
+import { battleLayoutConfig } from "./battle/config";
 import { caseLayoutConfig, classLayoutConfig } from "./caseClass/config";
 import { mdfcLayoutConfig } from "./mdfc/config";
 import { omenLayoutConfig } from "./omen/config";
@@ -164,6 +165,11 @@ export const m15Frame = {
       ),
       transform: withCollectorInfoDefaults(
         transformLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      // Its front alone is the battle; `transform` draws a planeswalker back.
+      battle: withCollectorInfoDefaults(
+        battleLayoutConfig,
         defaultCollectorInfoBounds,
       ),
       modal_dfc: withCollectorInfoDefaults(

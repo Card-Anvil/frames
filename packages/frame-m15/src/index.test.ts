@@ -482,6 +482,41 @@ describe("M15 frame", () => {
     });
   });
 
+  describe("battles", () => {
+    const { battle, transform } = m15Frame.config.layouts;
+
+    it("reads the front sideways, and the back upright", () => {
+      expect(battle.boxes.rotation).toBe(90);
+      expect(battle.backBoxes?.rotation).toBeUndefined();
+      expect(battle.backBoxes).toEqual(transform.backBoxes);
+      expect(battle.backMasks).toEqual(transform.backMasks);
+    });
+
+    it("keeps every box on the sheet as it lies on its side", () => {
+      for (const box of Object.values(battle.boxes)) {
+        // The collector line is measured on the upright sheet.
+        if (typeof box !== "object" || box === battle.boxes.collectorInfo) {
+          continue;
+        }
+        if (!("width" in box)) {
+          continue;
+        }
+        expect(box.x + box.width).toBeLessThan(4440);
+        expect(box.y + box.height).toBeLessThan(3264);
+      }
+    });
+
+    it("splits two colors along the card as it is read", () => {
+      expect(battle.masks?.rightHalf).toBeDefined();
+      expect(battle.backMasks).not.toHaveProperty("rightHalf");
+    });
+
+    it("draws a colorless back in the artifact frame", () => {
+      const base = battle.backFrameAssets?.base;
+      expect(base?.c).toBe(base?.a);
+    });
+  });
+
   it("lays a modal planeswalker's abilities out above its badge", () => {
     const config = m15Frame.config.layouts.modal_dfc_planeswalker;
     const reserve = config.planeswalkerConfig?.loyaltyReserve ?? 0;
