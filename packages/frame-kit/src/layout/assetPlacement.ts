@@ -75,6 +75,8 @@ export function placeAsset(
     case "tall":
     case "creature":
     case "tokenTitle":
+    case "tokenTitlePair":
+    case "tokenTitleNyx":
     case "extendedOverlay":
       return { kind: "center" };
 

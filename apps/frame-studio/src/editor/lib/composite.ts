@@ -202,7 +202,10 @@ export function composite(input: CompositeInput): CompositeResult {
   if (!usedFallback) {
     for (const overlay of selected.overlays ?? []) {
       const url = kitLayout.resolveFrameAsset(assets, overlay.frame);
-      const primary = maskUrl(overlay.mask);
+      const { mask, secondaryMask } = kitLayout.overlayMasks(overlay, {
+        rulesRight: maskUrl("rulesRight"),
+      });
+      const primary = maskUrl(mask);
       if (url === undefined || primary === undefined) {
         continue; // a frame without that art or that mask simply skips it
       }
@@ -214,9 +217,7 @@ export function composite(input: CompositeInput): CompositeResult {
         ),
         part: "frame",
         maskUrl: primary,
-        ...(overlay.secondaryMask
-          ? { secondaryMaskUrl: maskUrl(overlay.secondaryMask) }
-          : {}),
+        ...(secondaryMask ? { secondaryMaskUrl: maskUrl(secondaryMask) } : {}),
         ...(overlay.preserveAlpha === true ? { preserveAlpha: true } : {}),
       });
     }

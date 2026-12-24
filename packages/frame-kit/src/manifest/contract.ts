@@ -15,6 +15,16 @@ import { FrameSchema } from "../schema/frame.js";
  *   render with reduced fidelity.
  *
  * Version history:
+ * - 1.27: added the optional `frameAssets.sectionHeading`, the bar a Class's
+ *   level line is set in, with `heading` on a layout's `sectionConfig` to place
+ *   it; and `reminderFontSize` there, which holds a Class's reminder to one
+ *   size. A two-color text box now fades through `rulesRight` on any layout
+ *   that has one. An older app draws the level line as text, and the divider
+ *   above it, and fades the box at the middle of the sheet.
+ * - 1.26: added the optional `frameAssets.tokenTitlePair`, a color's token name
+ *   bar beside another color; `tokenTitleNyx`, its bar on an enchantment; and
+ *   `titleNyx`, stars over any other enchantment's name bar. An older app
+ *   draws `tokenTitle`, and no stars.
  * - 1.25: added the optional mask `adventureTitleAndType`, the bars of a spell
  *   inset in a frame of its own. An older app draws a two-color spell's bars
  *   split between its colors.
@@ -119,7 +129,7 @@ import { FrameSchema } from "../schema/frame.js";
  * - 1.2: added the optional `mask` asset URL on text boxes (shaped text).
  * - 1.1: added the optional `license` field on the manifest.
  */
-export const CONTRACT_VERSION = "1.25";
+export const CONTRACT_VERSION = "1.27";
 
 /** The only manifest kind any loader understands today. */
 export const DECLARATIVE_KIND = "declarative";
