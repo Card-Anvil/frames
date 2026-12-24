@@ -81,6 +81,16 @@ describe("Extended Art frame", () => {
     expect(extendedFrame.templateSettings.useNoBorder.defaultValue).toBe(false);
   });
 
+  // Printed in Extended Art too, cut as its other cards are.
+  it("draws snow cards in M15's snow frames", () => {
+    const { frameAssets } = extendedFrame.config.layouts.normal;
+    const m15 = m15Frame.config.layouts.normal.frameAssets;
+    expect(m15.snow).toBeDefined();
+    expect(frameAssets.snow).toBe(m15.snow);
+    expect(frameAssets.snowLand).toBe(m15.snowLand);
+    expect(extendedFrame.templateSettings.useSnowFrame.defaultValue).toBe(true);
+  });
+
   // Its crowns are Borderless's, which come in both styles.
   it("ships the crowns its Universes Beyond setting names", () => {
     const { normal, transform, modal_dfc } =

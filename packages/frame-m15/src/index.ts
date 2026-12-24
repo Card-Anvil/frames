@@ -89,6 +89,12 @@ export const defaultSettings = {
     label: "Use Nyx Border For Enchantments",
     defaultValue: true,
   },
+  /** Cards printed since Kaldheim with "Snow" in their type line. */
+  useSnowFrame: {
+    type: "boolean",
+    label: "Use Snow Frame For Snow Cards",
+    defaultValue: true,
+  },
   nyxTitle,
   /**
    * Off by default: `masks.border` colors only the region outside the
