@@ -11,6 +11,11 @@ import {
   extendedTransformLayoutConfig,
 } from "./config";
 import { extendedPlaneswalkerLayoutConfig } from "./planeswalker/config";
+import {
+  extendedMdfcPlaneswalkerLayoutConfig,
+  extendedOriginTransformPlaneswalkerLayoutConfig,
+  extendedTransformPlaneswalkerLayoutConfig,
+} from "./planeswalker/doubleFaced";
 import extendedPreview from "./preview.jpg";
 
 export const extendedFrame = {
@@ -36,6 +41,23 @@ export const extendedFrame = {
         extendedMdfcLayoutConfig,
         defaultCollectorInfoBounds,
       ),
+      transform_planeswalker: withCollectorInfoDefaults(
+        extendedTransformPlaneswalkerLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      modal_dfc_planeswalker: withCollectorInfoDefaults(
+        extendedMdfcPlaneswalkerLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+    },
+    alternateLayouts: {
+      // Named for a frame effect, as M15's is.
+      originpwdfc: {
+        transform_planeswalker: withCollectorInfoDefaults(
+          extendedOriginTransformPlaneswalkerLayoutConfig,
+          defaultCollectorInfoBounds,
+        ),
+      },
     },
   },
   templateSettings: {

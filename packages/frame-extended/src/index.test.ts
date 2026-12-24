@@ -1,7 +1,11 @@
 import { describe, expect, it } from "vitest";
 
 import { borderlessPlaneswalkerLayoutConfig } from "@cardanvil/frame-borderless/extend";
-import { FrameMetaSchema, FrameSchema } from "@cardanvil/frame-kit";
+import {
+  FrameMetaSchema,
+  FrameSchema,
+  type LayoutConfig,
+} from "@cardanvil/frame-kit";
 import { resolveBoxOverrides } from "@cardanvil/frame-kit/layout";
 
 import frameMeta from "../frame.meta.json";
@@ -56,7 +60,56 @@ describe("Extended Art frame", () => {
       "normal_planeswalker",
       "transform",
       "modal_dfc",
+      "transform_planeswalker",
+      "modal_dfc_planeswalker",
     ]);
+  });
+
+  // Every face of a double-faced planeswalker ends its name bar in its own way,
+  // and a tall one's type bar sits higher.
+  it("cuts each face of a double-faced planeswalker with a mask of its own", () => {
+    const { layouts, alternateLayouts } =
+      FrameSchema.parse(extendedFrame).config;
+    const regular = layouts.normal_planeswalker;
+    const transform = layouts.transform_planeswalker;
+    const origin = alternateLayouts?.originpwdfc?.transform_planeswalker;
+    const modal = layouts.modal_dfc_planeswalker;
+    const cuts = [
+      regular?.masks,
+      regular?.tallMasks,
+      transform?.masks,
+      transform?.tallMasks,
+      transform?.backMasks,
+      transform?.backTallMasks,
+      origin?.backMasks,
+      origin?.backTallMasks,
+      modal?.masks,
+      modal?.tallMasks,
+    ].map((masks) => masks?.extended);
+    expect(cuts).not.toContain(undefined);
+    expect(new Set(cuts).size).toBe(cuts.length);
+    // Both modal faces have the point at the left.
+    expect(modal?.backMasks).toEqual(modal?.masks);
+    expect(modal?.backTallMasks).toEqual(modal?.tallMasks);
+  });
+
+  it("sets a double-faced planeswalker's name to suit its bar", () => {
+    const { layouts, alternateLayouts } = extendedFrame.config;
+    const colors = ({ boxes, backBoxes }: LayoutConfig) =>
+      [boxes, backBoxes].map((set) => set?.title.color ?? "black");
+    expect(colors(layouts.transform_planeswalker)).toEqual(["black", "white"]);
+    expect(colors(layouts.modal_dfc_planeswalker)).toEqual(["black", "white"]);
+    // Magic Origins' backs are light.
+    expect(colors(alternateLayouts.originpwdfc.transform_planeswalker)).toEqual(
+      ["black", "black"],
+    );
+  });
+
+  it("keeps a modal planeswalker's abilities clear of its badge", () => {
+    const { modal_dfc_planeswalker: modal } = extendedFrame.config.layouts;
+    expect(modal.frameAssets.flipside).toBeDefined();
+    expect(modal.planeswalkerConfig?.loyaltyReserve).toBeGreaterThan(0);
+    expect(modal.planeswalkerConfig?.bandFade).toBe(100);
   });
 
   // The cut and the shadow follow the name bar, which has the circle at one

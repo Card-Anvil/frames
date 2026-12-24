@@ -13,7 +13,7 @@ const borderless = borderlessPlaneswalkerLayoutConfig;
  * Borderless's boxes, with the art kept to the card's face. The name bar is
  * light in every color here, black included, and the type bar is dark.
  */
-const planeswalkerBoxes = (boxes: CardBoxes): CardBoxes => ({
+export const planeswalkerBoxes = (boxes: CardBoxes): CardBoxes => ({
   ...boxes,
   art: { x: 0, y: 240, width: 3264, height: 3800 },
   title: { ...boxes.title, overrides: [] },

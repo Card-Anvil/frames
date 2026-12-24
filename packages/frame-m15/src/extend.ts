@@ -16,6 +16,11 @@ export {
   planeswalkerAbilityIcons,
   planeswalkerLayoutConfig,
 } from "./planewalker/config";
+export { mdfcPlaneswalkerLayoutConfig } from "./planewalker/mdfc/config";
+export {
+  originTransformPlaneswalkerLayoutConfig,
+  transformPlaneswalkerLayoutConfig,
+} from "./planewalker/transform/config";
 export { normalLayoutConfig, regularLayoutConfig } from "./regular/config";
 export { sagaLayoutConfig } from "./saga/config";
 export { transformLayoutConfig } from "./transform/config";
