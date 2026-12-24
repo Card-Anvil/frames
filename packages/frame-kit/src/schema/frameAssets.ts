@@ -161,6 +161,15 @@ export const FrameAssetsSchema = z.object({
    */
   devoid: ColorSetSchema.optional(),
   /**
+   * Whole frames for snow cards, the ones with "Snow" in their type line. Each
+   * takes the place of `base`'s frame of the same color, and a color left out
+   * keeps that one. A snow enchantment is drawn from these too, not from `nyx`.
+   * A template setting named `useSnowFrame` turns them off.
+   */
+  snow: ColorSetSchema.optional(),
+  /** As `snow`, for lands: these take the place of `land`'s frames. */
+  snowLand: ColorSetSchema.optional(),
+  /**
    * Textless creature variant of the base frames — has a baked-in PT plate
    * notch, used instead of `base` when the card has power/toughness (see
    * `renderCardToCanvas`).

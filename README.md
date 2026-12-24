@@ -434,6 +434,12 @@ rest prints colorless and see-through, so give the layout a `devoidArt` box that
 runs the art behind it. Its crown, nickname banner and P/T plate are the
 colorless ones, and a pair of hybrid colors halves the frame between them.
 
+A snow card is drawn in its ordinary frame unless the layout ships snowy ones,
+`frameAssets.snow` and, for lands, `frameAssets.snowLand`. They are whole frames
+like the ones in `base` and `land`, and take their place on any card with "Snow"
+in its type line. Give the frame a `useSnowFrame` setting to let people turn them
+off.
+
 A layout with no `pinlines` mask cannot split a two-color card's pinlines, so
 it halves the base frame into the card's two colors instead. A rule that
 decides `base` stops that. Retro, whose two-color cards are printed on gold:
