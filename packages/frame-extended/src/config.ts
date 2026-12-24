@@ -4,8 +4,11 @@ import {
 } from "@cardanvil/frame-borderless/extend";
 import { CardBoxes, LayoutConfig } from "@cardanvil/frame-kit";
 import {
+  adventureLayoutConfig,
   mdfcLayoutConfig,
   normalLayoutConfig,
+  omenLayoutConfig,
+  prepareLayoutConfig,
   transformLayoutConfig,
 } from "@cardanvil/frame-m15/extend";
 
@@ -52,18 +55,29 @@ const shared = {
   crownConfig: { x: 224, y: 215, nyxInsertY: 216 },
 } satisfies Partial<LayoutConfig>;
 
-export const extendedLayoutConfig: LayoutConfig = {
-  ...normalLayoutConfig,
+/** An M15 layout with the regular name and type bars, cut as print cuts it. */
+const extendedLayout = (m15: LayoutConfig): LayoutConfig => ({
+  ...m15,
   ...shared,
   devoidArt: seeThroughArt,
-  boxes: extendedBoxes(normalLayoutConfig.boxes),
+  boxes: extendedBoxes(m15.boxes),
   frameAssets: extendedAssets(
-    normalLayoutConfig.frameAssets,
+    m15.frameAssets,
     borderlessNormalLayoutConfig.frameAssets.crown,
     extendedOverlay,
   ),
-  masks: { ...normalLayoutConfig.masks, extended: extendedMask },
-};
+  masks: { ...m15.masks, extended: extendedMask },
+});
+
+export const extendedLayoutConfig = extendedLayout(normalLayoutConfig);
+
+export const extendedAdventureLayoutConfig = extendedLayout(
+  adventureLayoutConfig,
+);
+
+export const extendedOmenLayoutConfig = extendedLayout(omenLayoutConfig);
+
+export const extendedPrepareLayoutConfig = extendedLayout(prepareLayoutConfig);
 
 const transform = transformLayoutConfig;
 const transformCrown = borderlessTransformLayoutConfig.frameAssets.crown;

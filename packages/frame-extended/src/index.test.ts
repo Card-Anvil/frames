@@ -54,15 +54,47 @@ describe("Extended Art frame", () => {
     expect(color(true)).toBe("black");
   });
 
-  it("draws planeswalkers and both double-faced layouts", () => {
+  it("draws second spells, planeswalkers and the double-faced layouts", () => {
     expect(Object.keys(extendedFrame.config.layouts)).toEqual([
       "normal",
+      "adventure",
+      "omen",
+      "prepare",
       "normal_planeswalker",
       "transform",
       "modal_dfc",
       "transform_planeswalker",
       "modal_dfc_planeswalker",
     ]);
+  });
+
+  // Print cuts an Adventure or a Prepare card as it does any other card.
+  it("cuts a card with a second spell as it does a regular one", () => {
+    const { normal, adventure, omen, prepare } =
+      FrameSchema.parse(extendedFrame).config.layouts;
+    for (const layout of [adventure, omen, prepare]) {
+      expect(layout?.masks?.extended).toBe(normal?.masks?.extended);
+      expect(layout?.frameAssets.extendedOverlay).toBe(
+        normal?.frameAssets.extendedOverlay,
+      );
+      expect(layout?.boxes.art).toEqual(normal?.boxes.art);
+      expect(layout?.boxes.type.color).toBe("white");
+      expect(layout?.boxes.insetTitle).toBeDefined();
+    }
+  });
+
+  it("draws a second spell in every style its setting offers", () => {
+    const { layouts, alternateLayouts } = extendedFrame.config;
+    const own = { adventure: "storybook", omen: "omen", prepare: "prepare" };
+    for (const key of ["adventure", "omen", "prepare"] as const) {
+      const { options, defaultValue } = layouts[key].templateSettings.style;
+      expect(defaultValue).toBe(own[key]);
+      for (const style of options) {
+        if (style !== defaultValue) {
+          expect(alternateLayouts[style]).toHaveProperty(key);
+        }
+      }
+    }
   });
 
   // Every face of a double-faced planeswalker ends its name bar in its own way,
