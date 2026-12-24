@@ -11756,27 +11756,27 @@
       ]
     },
     "source:packages/frame-extended/src/index.test.ts": {
-      "fingerprint": "8160c84b3fbf473a23f640bc1602d9e287d71bf6ee7d5cde48e81e8a1305c41d",
+      "fingerprint": "b698b45dd94e40f66993f308f8c51544153e15a3072b947ae5280629aa6523e2",
       "snapshot": {
-        "packages/frame-extended/src/index.test.ts": "10f999e8eae81f5735aa6a10d666a035d00910f857a51f40b9ebe912d5b307e1"
+        "packages/frame-extended/src/index.test.ts": "48526f500cd6870737f940780e63d10b1cb26b4e80e78d658d08b5a2170ea39c"
       },
-      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "head": "421ef79c6bcf649b6e42fe7d318fc251e4c38eae",
       "outcome": "no-change",
-      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "reason": "Extended Art gained two settings for masks and crowns it already shares; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-extended/src/index.test.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+        "Changed: packages/frame-extended/src/index.test.ts at 421ef79c6bcf649b6e42fe7d318fc251e4c38eae"
       ]
     },
     "source:packages/frame-extended/src/index.ts": {
-      "fingerprint": "95d1681abc2748e7f58f5eea352d40bedfc8f628458bc92e18b693252d8c1985",
+      "fingerprint": "f13bc445791fec187cadcc9ef2146e6d16b16cb9249b354c72279263d4dfae94",
       "snapshot": {
-        "packages/frame-extended/src/index.ts": "b56b2b97bc207ab85e217374286b56a67ebc7c5df8dbf74ea021b79c790b3fa7"
+        "packages/frame-extended/src/index.ts": "0c6dd45eed6d8074f25e69c7ca3bd4066ff1c26ac24690d326b6083a218c8ae9"
       },
-      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "head": "421ef79c6bcf649b6e42fe7d318fc251e4c38eae",
       "outcome": "no-change",
-      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "reason": "Extended Art gained two settings for masks and crowns it already shares; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-extended/src/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+        "Changed: packages/frame-extended/src/index.ts at 421ef79c6bcf649b6e42fe7d318fc251e4c38eae"
       ]
     },
     "source:packages/frame-m15/src/extend.ts": {
