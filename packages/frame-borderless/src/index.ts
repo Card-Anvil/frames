@@ -2,7 +2,10 @@ import { Frame, TemplateSettingsConfig, TextBox } from "@cardanvil/frame-kit";
 import { withCollectorInfoDefaults } from "@cardanvil/frame-kit";
 
 import { borderlessAdventureLayoutConfig } from "./adventureStorybooks/config";
-import { borderlessCaseLayoutConfig } from "./caseClass/config";
+import {
+  borderlessCaseLayoutConfig,
+  borderlessClassLayoutConfig,
+} from "./caseClass/config";
 import {
   adventureStyleSettings,
   borderlessInsetLayoutConfig,
@@ -121,6 +124,10 @@ export const borderlessFrame = {
           ...borderlessPrepareLayoutConfig,
           templateSettings: prepareStyleSettings,
         },
+        defaultCollectorInfoBounds,
+      ),
+      class: withCollectorInfoDefaults(
+        borderlessClassLayoutConfig,
         defaultCollectorInfoBounds,
       ),
       case: withCollectorInfoDefaults(

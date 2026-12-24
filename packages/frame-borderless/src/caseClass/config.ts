@@ -1,4 +1,4 @@
-import { CardBoxes, LayoutConfig, omit } from "@cardanvil/frame-kit";
+import { CardBoxes, LayoutConfig, TextBox, omit } from "@cardanvil/frame-kit";
 
 import {
   borderlessNormalBoxes,
@@ -6,6 +6,7 @@ import {
 } from "../regular/config";
 import sectionDivider from "../saga/abilities/divider.png";
 import * as base from "./base";
+import sectionHeading from "./levelBar.png";
 import * as caseClassMasks from "./masks";
 
 // Cases print their text as a column of sections down the right of the card —
@@ -16,17 +17,19 @@ import * as caseClassMasks from "./masks";
 // The column (x 1628–2900, y 612–3630) takes the place of the rules box; the
 // type bar runs from y 3650 to 3898. The type line and set symbol sit as far
 // into that bar as they do into the regular layout's (y 2477–2725).
+const caseAbilities = {
+  x: 1690,
+  y: 650,
+  width: 1150,
+  height: 2940,
+  fontSize: 100,
+  color: "white",
+} as const satisfies TextBox;
+
 const caseBoxes: CardBoxes = omit(
   {
     ...borderlessNormalBoxes,
-    abilities: {
-      x: 1690,
-      y: 650,
-      width: 1150,
-      height: 2940,
-      fontSize: 100,
-      color: "white",
-    },
+    abilities: caseAbilities,
     type: {
       ...borderlessNormalBoxes.type,
       y: 3705,
@@ -52,4 +55,22 @@ export const borderlessCaseLayoutConfig: LayoutConfig = {
     sectionDivider,
   },
   masks: caseClassMasks,
+};
+
+/**
+ * A Class is a Case with a bar above each level from the second, the level's
+ * cost and number in it, and its reminder held to one size.
+ */
+export const borderlessClassLayoutConfig: LayoutConfig = {
+  ...borderlessCaseLayoutConfig,
+  // As wide as printed Classes set their column, to the same line breaks.
+  boxes: {
+    ...caseBoxes,
+    abilities: { ...caseAbilities, x: 1668, width: 1176 },
+  },
+  frameAssets: { ...borderlessCaseLayoutConfig.frameAssets, sectionHeading },
+  sectionConfig: {
+    reminderFontSize: 82,
+    heading: { x: 1639, baseline: 140, fontSize: 85 },
+  },
 };
