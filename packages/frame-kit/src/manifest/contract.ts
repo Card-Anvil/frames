@@ -15,6 +15,9 @@ import { FrameSchema } from "../schema/frame.js";
  *   render with reduced fidelity.
  *
  * Version history:
+ * - 1.32: added the optional frame assets `snow` and `snowLand`, the frames of
+ *   cards with "Snow" in their type line, and the `useSnowFrame` setting that
+ *   turns them off. An older app draws those cards in their ordinary frames.
  * - 1.31: added, all optional:
  *   - `ptImage` on a second face's set, a power and toughness plate of its own;
  *   - `rulesParts` on a layout, the boxes of the rules a `mutate`, `prototype`
@@ -160,7 +163,7 @@ import { FrameSchema } from "../schema/frame.js";
  * - 1.2: added the optional `mask` asset URL on text boxes (shaped text).
  * - 1.1: added the optional `license` field on the manifest.
  */
-export const CONTRACT_VERSION = "1.31";
+export const CONTRACT_VERSION = "1.32";
 
 /** The only manifest kind any loader understands today. */
 export const DECLARATIVE_KIND = "declarative";
