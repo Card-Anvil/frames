@@ -289,6 +289,9 @@ export const CardBoxesSchema = z.object({
    * is. It shrinks from this box's `fontSize` to fit and is centered top to
    * bottom, and the chapters start at the top of `abilities`. Without it, the
    * reminder opens the `abilities` box.
+   *
+   * On a Room, where the reminder both its doors end with is set once. Without
+   * it, each door's rules end with it.
    */
   reminder: TextBoxSchema.optional(),
   pt: TextBoxSchema.optional(),
@@ -368,16 +371,61 @@ export const SecondFaceBoxesSchema = z.object({
   art: BoundsSchema.optional(),
   title: TextBoxSchema,
   mana: TextBoxSchema.optional(),
-  type: TextBoxSchema,
+  /** Left out where the first face's type line is both faces', as a Room's is. */
+  type: TextBoxSchema.optional(),
   setSymbol: SetSymbolBoxSchema.optional(),
   rules: TextBoxSchema.optional(),
   pt: TextBoxSchema.optional(),
+  /**
+   * Where this face's `frameAssets.pt` plate goes, drawn turned with the set
+   * and in the card's own P/T color. Left out, the face has no plate: its
+   * power and toughness are set straight on the frame.
+   */
+  ptImage: z.object({ x: z.number(), y: z.number() }).optional(),
   /** Power and toughness apart, as on the first face's set. */
   power: TextBoxSchema.optional(),
   toughness: TextBoxSchema.optional(),
 });
 
 export type SecondFaceBoxes = z.infer<typeof SecondFaceBoxesSchema>;
+
+/**
+ * Where one part of a card's rules goes when it is printed apart from the
+ * rest: the mutate ability, a prototype's own box, or one level of a leveler.
+ * Its text comes out of the card's rules, which keep the `rules` box for what
+ * is left, and all of a card's rules are drawn at one size: the largest every
+ * box can hold. A part the card doesn't have is left out.
+ *
+ * Measured like the first face's set.
+ */
+export const RulesPartBoxesSchema = z.object({
+  rules: TextBoxSchema,
+  /**
+   * A level's name, `LEVEL`, over the counters it takes, `2-3`: centered in
+   * the box, the counters at its `fontSize` and the name smaller.
+   */
+  label: TextBoxSchema.optional(),
+  /** A prototype's mana cost. */
+  mana: TextBoxSchema.optional(),
+  /**
+   * Where the plate under the cost goes, `frameAssets.partCost` in the colors
+   * the cost has. It is as wide as the cost makes it: from `padding` px left
+   * of the cost to `right`, its image cut to that, all but its last `end` px.
+   * `y` is its top.
+   */
+  manaPlate: z
+    .object({
+      right: z.number(),
+      y: z.number(),
+      padding: z.number(),
+      end: z.number(),
+    })
+    .optional(),
+  /** A prototype's or a level's power and toughness. */
+  pt: TextBoxSchema.optional(),
+});
+
+export type RulesPartBoxes = z.infer<typeof RulesPartBoxesSchema>;
 
 /**
  * Configuration for planeswalker ability rendering.
@@ -936,6 +984,13 @@ export const LayoutConfigSchema = z.object({
    * the first face. See `SecondFaceBoxesSchema`.
    */
   secondFaceBoxes: SecondFaceBoxesSchema.optional(),
+  /**
+   * The parts of the rules a `mutate`, `prototype` or `leveler` card prints
+   * apart from the rest, in the order the card has them: one for the mutate
+   * ability or the prototype, and one for each level. Left out, the rules are
+   * all drawn in `boxes.rules`. See `RulesPartBoxesSchema`.
+   */
+  rulesParts: z.array(RulesPartBoxesSchema).readonly().optional(),
   frameAssets: FrameAssetsSchema,
   masks: LayoutMasksSchema.optional(),
   /**

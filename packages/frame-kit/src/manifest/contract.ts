@@ -15,6 +15,18 @@ import { FrameSchema } from "../schema/frame.js";
  *   render with reduced fidelity.
  *
  * Version history:
+ * - 1.31: added, all optional:
+ *   - `ptImage` on a second face's set, a power and toughness plate of its own;
+ *   - `rulesParts` on a layout, the boxes of the rules a `mutate`, `prototype`
+ *     or `leveler` card prints apart, which an app could not draw before. A
+ *     `prototype` layout's `secondFace` mask is where its own colors go, and
+ *     `frameAssets.partCost` the plate under its cost.
+ *
+ *   A second face's `type` became optional, so a frame that leaves it out needs
+ *   a 1.31 loader; and a Room's reminder now goes in the `reminder` box, where
+ *   the layout has one. An older app draws no second plate, a Room's reminder in
+ *   both doors' rules, and a threshold in its badge in the text's color rather
+ *   than white.
  * - 1.30: added the optional mask `secondFace`, with which a card that prints
  *   both faces on one side has each in its own colors, and beside it
  *   `secondFaceRightHalf`; and the `split_fuse` and `room` layouts, for a split
@@ -148,7 +160,7 @@ import { FrameSchema } from "../schema/frame.js";
  * - 1.2: added the optional `mask` asset URL on text boxes (shaped text).
  * - 1.1: added the optional `license` field on the manifest.
  */
-export const CONTRACT_VERSION = "1.30";
+export const CONTRACT_VERSION = "1.31";
 
 /** The only manifest kind any loader understands today. */
 export const DECLARATIVE_KIND = "declarative";
