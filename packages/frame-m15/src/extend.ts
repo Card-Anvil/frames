@@ -11,7 +11,9 @@ export {
   sagaSettings,
 } from "./index";
 
+export { adventureLayoutConfig } from "./adventure/config";
 export { mdfcLayoutConfig } from "./mdfc/config";
+export { omenLayoutConfig } from "./omen/config";
 export {
   planeswalkerAbilityIcons,
   planeswalkerLayoutConfig,
@@ -21,6 +23,12 @@ export {
   originTransformPlaneswalkerLayoutConfig,
   transformPlaneswalkerLayoutConfig,
 } from "./planewalker/transform/config";
+export { prepareLayoutConfig } from "./prepare/config";
 export { normalLayoutConfig, regularLayoutConfig } from "./regular/config";
 export { sagaLayoutConfig } from "./saga/config";
+export {
+  adventureStyleSettings,
+  omenStyleSettings,
+  prepareStyleSettings,
+} from "./spellStyles";
 export { transformLayoutConfig } from "./transform/config";

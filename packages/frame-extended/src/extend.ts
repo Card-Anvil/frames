@@ -3,8 +3,11 @@
  * `@cardanvil/frame-m15/extend`.
  */
 export {
+  extendedAdventureLayoutConfig,
   extendedLayoutConfig,
   extendedMdfcLayoutConfig,
+  extendedOmenLayoutConfig,
+  extendedPrepareLayoutConfig,
   extendedTransformLayoutConfig,
 } from "./config";
 export { extendedPlaneswalkerLayoutConfig } from "./planeswalker/config";
