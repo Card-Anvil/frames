@@ -381,7 +381,7 @@ export const SecondFaceBoxesSchema = z.object({
    * and in the card's own P/T color. Left out, the face has no plate: its
    * power and toughness are set straight on the frame.
    */
-  ptImage: z.object({ x: z.number(), y: z.number() }).optional(),
+  ptImage: CardBoxesSchema.shape.ptImage,
   /** Power and toughness apart, as on the first face's set. */
   power: TextBoxSchema.optional(),
   toughness: TextBoxSchema.optional(),
