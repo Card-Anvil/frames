@@ -11,6 +11,8 @@ import titleNyx from "./misc/nyxTitle.png";
 import * as nickname from "./nickname";
 import * as nyx from "./nyx";
 import * as pt from "./pt";
+import * as snow from "./snow";
+import * as snowLand from "./snow/land";
 
 // Text box boundaries for normal M15 frame (3264x4440 canvas)
 const boxes: CardBoxes = {
@@ -105,11 +107,16 @@ export const regularLayoutConfig: LayoutConfig = {
 };
 
 /**
- * The `normal` layout. Its devoid frames are kept out of `regularLayoutConfig`,
- * which frames of other shapes are built from.
+ * The `normal` layout. Its devoid and snow frames are kept out of
+ * `regularLayoutConfig`, which frames of other shapes are built from.
  */
 export const normalLayoutConfig: LayoutConfig = {
   ...regularLayoutConfig,
-  frameAssets: { ...regularLayoutConfig.frameAssets, devoid },
+  frameAssets: {
+    ...regularLayoutConfig.frameAssets,
+    devoid,
+    snow,
+    snowLand,
+  },
   devoidArt: seeThroughArt,
 };
