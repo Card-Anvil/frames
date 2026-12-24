@@ -11,6 +11,7 @@ import {
 } from "@cardanvil/frame-kit";
 
 import { adventureLayoutConfig } from "./adventure/config";
+import { caseLayoutConfig, classLayoutConfig } from "./caseClass/config";
 import { mdfcLayoutConfig } from "./mdfc/config";
 import { omenLayoutConfig } from "./omen/config";
 import { planeswalkerLayoutConfig } from "./planewalker/config";
@@ -23,6 +24,7 @@ import { prepareLayoutConfig } from "./prepare/config";
 import normalPreview from "./preview.jpg";
 import { normalLayoutConfig } from "./regular/config";
 import { sagaLayoutConfig } from "./saga/config";
+import { sagaTransformLayoutConfig } from "./saga/transform";
 import {
   adventureStyleSettings,
   omenStyleSettings,
@@ -135,6 +137,20 @@ export const m15Frame = {
           omit(defaultCollectorInfoBounds, ["overrides"]),
         ),
         sagaSettings,
+      ),
+      // A Saga on either face; the other is drawn as `transform` draws it.
+      saga_transform: withCollectorInfoDefaults(
+        sagaTransformLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      class: withCollectorInfoDefaults(
+        classLayoutConfig,
+        // As the Saga's, whose `border` mask these share.
+        omit(defaultCollectorInfoBounds, ["overrides"]),
+      ),
+      case: withCollectorInfoDefaults(
+        caseLayoutConfig,
+        omit(defaultCollectorInfoBounds, ["overrides"]),
       ),
       transform: withCollectorInfoDefaults(
         transformLayoutConfig,

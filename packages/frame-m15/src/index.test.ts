@@ -392,6 +392,48 @@ describe("M15 frame", () => {
     });
   });
 
+  describe("classes, cases and transforming sagas", () => {
+    const { layouts } = m15Frame.config;
+
+    it("sets the text beside the art, inside the rules mask's column", () => {
+      for (const { boxes } of [layouts.class, layouts.case]) {
+        const { art, abilities } = boxes;
+        expect(abilities?.x).toBeGreaterThan(art.x + art.width - 12);
+        expect(boxes.rules).toBeUndefined();
+      }
+    });
+
+    it("gives a class, and not a case, the bars its levels are set in", () => {
+      expect(layouts.class.frameAssets.sectionHeading).toBeDefined();
+      expect(layouts.class.sectionConfig.heading).toBeDefined();
+      expect(layouts.case.frameAssets).not.toHaveProperty("sectionHeading");
+      expect(layouts.case.frameAssets.sectionDivider).toBeDefined();
+    });
+
+    it("draws a saga on either face, and the plain face as transform does", () => {
+      const config = layouts.saga_transform;
+      const { transform } = layouts;
+      expect(config.boxes).toEqual(transform.boxes);
+      expect(config.backFrameAssets?.base).toBe(
+        transform.backFrameAssets?.base,
+      );
+      const front = config.sagaFrontFrameAssets;
+      const back = config.sagaBackFrameAssets;
+      expect(front?.base.w).not.toBe(back?.base.w);
+      expect(front?.saga?.banner?.w).not.toBe(back?.saga?.banner?.w);
+      expect(config.sagaBackBoxes?.title.color).toBe("white");
+      expect(config.sagaBackBoxes?.type.color).toBe("white");
+    });
+
+    it("keeps a saga's chapters clear of its back's power and toughness", () => {
+      const { abilities, flipsidePt } =
+        layouts.saga_transform.flipsidePtBoxes ?? {};
+      expect((abilities?.y ?? 0) + (abilities?.height ?? 0)).toBeLessThan(
+        flipsidePt?.y ?? 0,
+      );
+    });
+  });
+
   it("lays a modal planeswalker's abilities out above its badge", () => {
     const config = m15Frame.config.layouts.modal_dfc_planeswalker;
     const reserve = config.planeswalkerConfig?.loyaltyReserve ?? 0;
