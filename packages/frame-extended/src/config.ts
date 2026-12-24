@@ -5,10 +5,14 @@ import {
 import { CardBoxes, LayoutConfig } from "@cardanvil/frame-kit";
 import {
   adventureLayoutConfig,
+  levelerLayoutConfig,
   mdfcLayoutConfig,
+  mutateLayoutConfig,
   normalLayoutConfig,
   omenLayoutConfig,
   prepareLayoutConfig,
+  prototypeLayoutConfig,
+  stationLayoutConfig,
   transformLayoutConfig,
 } from "@cardanvil/frame-m15/extend";
 
@@ -78,6 +82,25 @@ export const extendedAdventureLayoutConfig = extendedLayout(
 export const extendedOmenLayoutConfig = extendedLayout(omenLayoutConfig);
 
 export const extendedPrepareLayoutConfig = extendedLayout(prepareLayoutConfig);
+
+export const extendedPrototypeLayoutConfig = extendedLayout(
+  prototypeLayoutConfig,
+);
+
+export const extendedLevelerLayoutConfig = extendedLayout(levelerLayoutConfig);
+
+// The art shows through the top of its text box as well.
+export const extendedMutateLayoutConfig: LayoutConfig = (() => {
+  const layout = extendedLayout(mutateLayoutConfig);
+  const art = { x: 0, y: 412, width: 3264, height: 2867 };
+  return { ...layout, boxes: { ...layout.boxes, art } };
+})();
+
+// Its frame is see-through whatever its color, so the art runs behind it all.
+export const extendedStationLayoutConfig: LayoutConfig = (() => {
+  const layout = extendedLayout(stationLayoutConfig);
+  return { ...layout, boxes: { ...layout.boxes, art: seeThroughArt } };
+})();
 
 const transform = transformLayoutConfig;
 const transformCrown = borderlessTransformLayoutConfig.frameAssets.crown;

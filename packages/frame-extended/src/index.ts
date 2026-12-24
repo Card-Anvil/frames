@@ -11,9 +11,13 @@ import {
 import {
   extendedAdventureLayoutConfig,
   extendedLayoutConfig,
+  extendedLevelerLayoutConfig,
   extendedMdfcLayoutConfig,
+  extendedMutateLayoutConfig,
   extendedOmenLayoutConfig,
   extendedPrepareLayoutConfig,
+  extendedPrototypeLayoutConfig,
+  extendedStationLayoutConfig,
   extendedTransformLayoutConfig,
 } from "./config";
 import { extendedPlaneswalkerLayoutConfig } from "./planeswalker/config";
@@ -51,6 +55,22 @@ export const extendedFrame = {
           ...extendedPrepareLayoutConfig,
           templateSettings: prepareStyleSettings,
         },
+        defaultCollectorInfoBounds,
+      ),
+      mutate: withCollectorInfoDefaults(
+        extendedMutateLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      prototype: withCollectorInfoDefaults(
+        extendedPrototypeLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      leveler: withCollectorInfoDefaults(
+        extendedLevelerLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      normal_station: withCollectorInfoDefaults(
+        extendedStationLayoutConfig,
         defaultCollectorInfoBounds,
       ),
       normal_planeswalker: withCollectorInfoDefaults(
