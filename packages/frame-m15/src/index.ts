@@ -33,6 +33,7 @@ import {
   omenStyleSettings,
   prepareStyleSettings,
 } from "./spellStyles";
+import { splitFuseLayoutConfig, splitLayoutConfig } from "./split/config";
 import {
   tokenLayoutConfig,
   tokenShortLayoutConfig,
@@ -170,6 +171,14 @@ export const m15Frame = {
       // Its front alone is the battle; `transform` draws a planeswalker back.
       battle: withCollectorInfoDefaults(
         battleLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      split: withCollectorInfoDefaults(
+        splitLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      split_fuse: withCollectorInfoDefaults(
+        splitFuseLayoutConfig,
         defaultCollectorInfoBounds,
       ),
       modal_dfc: withCollectorInfoDefaults(

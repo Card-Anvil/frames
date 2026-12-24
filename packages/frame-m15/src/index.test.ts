@@ -147,6 +147,48 @@ describe("M15 frame", () => {
     expect(origin.frameAssets).toBe(ordinary.frameAssets);
   });
 
+  // Each half of a split card is drawn in its own colors, through the mask
+  // that says which half is the second's.
+  it.each(["split", "split_fuse"] as const)(
+    "gives %s two halves the same size, side by side",
+    (layout) => {
+      const { boxes, secondFaceBoxes, masks } = m15Frame.config.layouts[layout];
+      expect(masks?.secondFace).toBeDefined();
+      expect(boxes.rotation).toBe(90);
+      expect(secondFaceBoxes?.rotation).toBe(90);
+      for (const name of ["mana", "title", "type", "setSymbol"] as const) {
+        expect(secondFaceBoxes?.[name]).toEqual({
+          ...boxes[name],
+          x: boxes[name].x + 1902,
+        });
+      }
+      expect(secondFaceBoxes?.art?.width).toBe(boxes.firstArt?.width);
+      // One art runs behind both windows.
+      expect(boxes.art.x + boxes.art.width).toBe(
+        (secondFaceBoxes?.art?.x ?? 0) + (secondFaceBoxes?.art?.width ?? 0),
+      );
+    },
+  );
+
+  // The Fuse line prints in a bar of its own under both text boxes.
+  it("keeps a Fuse card's rules clear of its bar", () => {
+    const { boxes, secondFaceBoxes } = m15Frame.config.layouts.split_fuse;
+    const bottom = (box?: { y: number; height: number }) =>
+      box ? box.y + box.height : Infinity;
+    expect(bottom(boxes.rules)).toBeLessThanOrEqual(boxes.fuse?.y ?? 0);
+    expect(bottom(secondFaceBoxes?.rules)).toBeLessThanOrEqual(
+      boxes.fuse?.y ?? 0,
+    );
+    expect(m15Frame.config.layouts.split.boxes.fuse).toBeUndefined();
+  });
+
+  // A Room prints one wide art and one type line, which needs a frame of its
+  // own, and an aftermath card's halves are turned different ways.
+  it("leaves Rooms and aftermath cards to frames made for them", () => {
+    expect(m15Frame.config.layouts).not.toHaveProperty("room");
+    expect(m15Frame.config.layouts).not.toHaveProperty("aftermath");
+  });
+
   // A devoid card's frame is see-through, so its art has to reach behind it.
   it.each(["normal", "modal_dfc"] as const)(
     "ships %s's devoid frames, with the art behind them",
