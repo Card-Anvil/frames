@@ -11,9 +11,13 @@ import {
 } from "@cardanvil/frame-kit";
 
 import { adventureLayoutConfig } from "./adventure/config";
+import { aftermathLayoutConfig } from "./aftermath/config";
 import { battleLayoutConfig } from "./battle/config";
 import { caseLayoutConfig, classLayoutConfig } from "./caseClass/config";
+import { flipLayoutConfig } from "./flip/config";
+import { levelerLayoutConfig } from "./leveler/config";
 import { mdfcLayoutConfig } from "./mdfc/config";
+import { mutateLayoutConfig } from "./mutate/config";
 import { omenLayoutConfig } from "./omen/config";
 import { planeswalkerLayoutConfig } from "./planewalker/config";
 import { mdfcPlaneswalkerLayoutConfig } from "./planewalker/mdfc/config";
@@ -24,6 +28,8 @@ import {
 import { prepareLayoutConfig } from "./prepare/config";
 import normalPreview from "./preview.jpg";
 import { normalLayoutConfig } from "./regular/config";
+import { prototypeLayoutConfig } from "./prototype/config";
+import { roomLayoutConfig } from "./room/config";
 import { sagaLayoutConfig } from "./saga/config";
 import { sagaCreatureLayoutConfig } from "./saga/creature/config";
 import { sagaTransformCreatureLayoutConfig } from "./saga/creature/transform/config";
@@ -40,6 +46,7 @@ import {
   tokenSizeSettings,
   tokenTextlessLayoutConfig,
 } from "./token/config";
+import { stationLayoutConfig } from "./station/config";
 import { transformLayoutConfig } from "./transform/config";
 
 export const defaultCollectorInfoBounds = {
@@ -129,6 +136,22 @@ export const m15Frame = {
         { ...tokenShortLayoutConfig, templateSettings: tokenSizeSettings },
         defaultCollectorInfoBounds,
       ),
+      mutate: withCollectorInfoDefaults(
+        mutateLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      prototype: withCollectorInfoDefaults(
+        prototypeLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      leveler: withCollectorInfoDefaults(
+        levelerLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      normal_station: withCollectorInfoDefaults(
+        stationLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
       normal_planeswalker: withCollectorInfoDefaults(
         planeswalkerLayoutConfig,
         defaultCollectorInfoBounds,
@@ -179,6 +202,18 @@ export const m15Frame = {
       ),
       split_fuse: withCollectorInfoDefaults(
         splitFuseLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      room: withCollectorInfoDefaults(
+        roomLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      aftermath: withCollectorInfoDefaults(
+        aftermathLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      flip: withCollectorInfoDefaults(
+        flipLayoutConfig,
         defaultCollectorInfoBounds,
       ),
       modal_dfc: withCollectorInfoDefaults(

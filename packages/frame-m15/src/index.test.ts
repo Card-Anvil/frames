@@ -182,11 +182,62 @@ describe("M15 frame", () => {
     expect(m15Frame.config.layouts.split.boxes.fuse).toBeUndefined();
   });
 
-  // A Room prints one wide art and one type line, which needs a frame of its
-  // own, and an aftermath card's halves are turned different ways.
-  it("leaves Rooms and aftermath cards to frames made for them", () => {
-    expect(m15Frame.config.layouts).not.toHaveProperty("room");
-    expect(m15Frame.config.layouts).not.toHaveProperty("aftermath");
+  // Both halves of a Room read the same way, over one type line.
+  it("gives a Room's halves one type line and one reminder", () => {
+    const { boxes, secondFaceBoxes, masks } = m15Frame.config.layouts.room;
+    expect(boxes.rotation).toBe(90);
+    expect(secondFaceBoxes?.rotation).toBe(90);
+    expect(secondFaceBoxes).not.toHaveProperty("type");
+    expect(boxes.reminder).toBeDefined();
+    expect(masks?.secondFace).toBeDefined();
+  });
+
+  it("turns the second face of aftermath and flip cards as they print", () => {
+    const { aftermath, flip } = m15Frame.config.layouts;
+    expect(aftermath.boxes).not.toHaveProperty("rotation");
+    expect(aftermath.secondFaceBoxes?.rotation).toBe(270);
+    expect(aftermath.secondFaceBoxes?.art).toBeDefined();
+    expect(flip.boxes).not.toHaveProperty("rotation");
+    expect(flip.secondFaceBoxes?.rotation).toBe(180);
+    // A flip card's second creature is a creature too, with a plate of its own.
+    expect(flip.secondFaceBoxes?.pt).toBeDefined();
+    expect(flip.secondFaceBoxes?.ptImage).toBeDefined();
+  });
+
+  // The parts are read down the text box, so none may run into the next.
+  it.each(["prototype", "leveler"] as const)(
+    "keeps %s's text boxes clear of each other",
+    (layout) => {
+      const { boxes, rulesParts = [] } = m15Frame.config.layouts[layout];
+      const texts = [boxes.rules, ...rulesParts.map((part) => part.rules)]
+        .filter((box) => box !== undefined)
+        .sort((a, b) => a.y - b.y);
+      expect(texts).toHaveLength(rulesParts.length + 1);
+      let bottom = 0;
+      for (const { y, height } of texts) {
+        expect(y).toBeGreaterThanOrEqual(bottom);
+        bottom = y + height;
+      }
+    },
+  );
+
+  it("gives each of a leveler's levels a label and a size", () => {
+    const { rulesParts = [] } = m15Frame.config.layouts.leveler;
+    expect(rulesParts).toHaveLength(2);
+    for (const part of rulesParts) {
+      expect(part.label).toBeDefined();
+      expect(part.pt).toBeDefined();
+    }
+  });
+
+  it("prints a prototype's cost on a plate, in the prototype's colors", () => {
+    const { rulesParts, frameAssets, masks } =
+      m15Frame.config.layouts.prototype;
+    expect(rulesParts?.[0]?.manaPlate).toBeDefined();
+    expect(Object.keys(frameAssets.partCost ?? {}).sort()).toEqual(
+      ["a", "b", "c", "g", "l", "m", "r", "u", "w"].sort(),
+    );
+    expect(masks?.secondFace).toBeDefined();
   });
 
   // A devoid card's frame is see-through, so its art has to reach behind it.
