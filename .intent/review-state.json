@@ -208,15 +208,15 @@
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "e27aae6ce54391a5ab908ebd9dd11e8f6f6cc5784c59b4074f72e1b8c5430f37",
+      "fingerprint": "fbe57ca277ceeeeb788d31a79006ad78a0ef43a7accdcdc3c7b1998c56aec8c4",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "51226f16b8427a3c22498af8c9ac3d3f2de85453d6a8cca986c8f5340e693a68"
+        "packages/frame-kit/src/manifest/contract.ts": "e1861c752c003c1a34d633a5fa4406d94c6184b31f7938bc70e840e13088e71f"
       },
-      "head": "6a92a5b787ecff66aa6dde49c74a2d51361faa5d",
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
       "outcome": "no-change",
-      "reason": "uppercase and fontWeight are box fields for fonts; psd-import does not describe text box styling",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at 6a92a5b787ecff66aa6dde49c74a2d51361faa5d"
+        "Changed: packages/frame-kit/src/manifest/contract.ts at bef5733081566d939583184e886eb64fa06a3d16"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
@@ -664,24 +664,28 @@
       ]
     },
     "source:packages/frame-borderless-source-material/src/index.test.ts": {
-      "fingerprint": "fb925e3d0c862fe6a0997d8173f7355bfad9fd361490dec868de14b89c1a7f7c",
+      "fingerprint": "011b3c92d40f5b1034e8da873bbe66bc33e6c29584652dd46a044c09f2b6f584",
       "snapshot": {
-        "packages/frame-borderless-source-material/src/index.test.ts": "67ca7ddbd5bbfc388e8a22d6a928d77161ab16fa4eebcfafe1f245b0c3c3c097"
+        "packages/frame-borderless-source-material/src/index.test.ts": "7dc37bbe57eebc5dd84f26eb18113f45d0be115c80cd557d6b91404b85372005"
       },
-      "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
       "outcome": "no-change",
-      "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless-source-material/src/index.test.ts at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
     },
     "source:packages/frame-borderless-source-material/src/index.ts": {
-      "fingerprint": "7d5eba401c0ee794c9e6c039f03a4d8c016fd65619689452210e3a46a5b050f2",
+      "fingerprint": "c5b29b22eaf2df9e7e094d781d48b98e4bebd4ccf9b91a16404eab0fbb25c769",
       "snapshot": {
-        "packages/frame-borderless-source-material/src/index.ts": "338ac4ef5e17871fe1b74b3f73e96472e4df1f6ec4d646daf6e8ce55d65faf34"
+        "packages/frame-borderless-source-material/src/index.ts": "b88b7d8636f8348683c463bd333fc165f4f89c9bcb2a9a228a895efcb2fdcb28"
       },
-      "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
       "outcome": "no-change",
-      "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless-source-material/src/index.ts at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
     },
     "source:packages/frame-borderless-source-material/src/station/config.ts": {
       "fingerprint": "54126910d0a6c4aa7cda60588dc8bcec4787b10405a5a95621937e27b6bf7095",
@@ -784,26 +788,28 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frameAssets.ts": {
-      "fingerprint": "61f75e2b242c580c9459c9f5b06d76490676dbdad856e15b56dbb81196d806b1",
+      "fingerprint": "afbd1b9f20b5ec06f2560ee087b283f8df8c991350b166af16731719f0cbae2a",
       "snapshot": {
-        "packages/frame-kit/src/schema/frameAssets.ts": "db8ee748f1215dd8225506bc322842b98ee1fbfbb0196f4c5ab106bdeca6b3a6"
+        "packages/frame-kit/src/schema/frameAssets.ts": "b9d338d385999a9c94927925f1fd3e1d5174fbd4926de8d3856ee1fdb4ba97ad"
       },
-      "head": "de7f747c4e336e5466a13155d2c78f974d386412",
-      "outcome": "updated",
-      "reason": "The recipe reference and skill spec say when a frame ships its own rightHalf, which crowns follow since contract 1.29; the set symbol align field is outside the skill",
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frameAssets.ts at de7f747c4e336e5466a13155d2c78f974d386412"
+        "Changed: packages/frame-kit/src/schema/frameAssets.ts at bef5733081566d939583184e886eb64fa06a3d16"
       ]
     },
     "source:packages/frame-kit/src/schema/layout.ts": {
-      "fingerprint": "67aad745bb316c99db9b6f41f05ee77dc8db436b171fd6dc327404c5cfd24168",
+      "fingerprint": "72c3cd21785e92bdf56c65a2eaf4983b2793727db0717f7aee2f89c6acd09cde",
       "snapshot": {
-        "packages/frame-kit/src/schema/layout.ts": "5977b0a932689411b272869c3fd9c108c022f9f76f454412be811ade52c0376b"
+        "packages/frame-kit/src/schema/layout.ts": "acfa67ce0b6471b7fbb1d6ae7b7ee55e32fc50fff7c5bfc851ad4db7ea13033f"
       },
-      "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
       "outcome": "no-change",
-      "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/schema/layout.ts at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
     },
     "source:packages/frame-borderless/src/mdfc/config.ts": {
       "fingerprint": "92b8b4ce18074a226fe62379edf8df5d15f17ee5c8218319081f92b6ff4a5267",
@@ -6194,15 +6200,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/coverage.ts": {
-      "fingerprint": "35ae4deef2280af72be61b612089d508fc4a5437cb1f77dbe792b7699e1d0690",
+      "fingerprint": "527fd4596bf17894a872ed8a7b7c1dd2b03981216bea7ba525484757868ad981",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "25c8d4250cca3dd2fb7a49985f8cc4d728795ad98c9efbf15e669976dac2b1f0"
+        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "b51b51aec6bed9dc1330328788ec16ee1cc9bd8e992100536547b2fc7b510e80"
       },
-      "head": "6a92a5b787ecff66aa6dde49c74a2d51361faa5d",
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
       "outcome": "no-change",
-      "reason": "uppercase and fontWeight are box fields for fonts; psd-import does not describe text box styling",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 6a92a5b787ecff66aa6dde49c74a2d51361faa5d"
+        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at bef5733081566d939583184e886eb64fa06a3d16"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/encodePng.test.ts": {
@@ -6662,27 +6668,27 @@
       ]
     },
     "source:packages/frame-m15/src/index.test.ts": {
-      "fingerprint": "412d03a4ae87676907dd8acfcf34a696b0a6e194ebc82a89b5e65e32b9fc54a8",
+      "fingerprint": "f12f665f2bdad6dd81ea53aa1668dd8e2a5735c3b57c7914c863bf25c9733365",
       "snapshot": {
-        "packages/frame-m15/src/index.test.ts": "092d03804fcaefb87b2f30d64d2b947afd66d1d0acc95f03377ccca68581587c"
+        "packages/frame-m15/src/index.test.ts": "bc76321e98e10f34026860bff7a47de1a3f2ff05f4c6086de2c522016b7356fb"
       },
-      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
       "outcome": "no-change",
-      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.test.ts at 619225c332e6f526db1d45613f43e40b538375a8"
+        "Changed: packages/frame-m15/src/index.test.ts at bef5733081566d939583184e886eb64fa06a3d16"
       ]
     },
     "source:packages/frame-m15/src/index.ts": {
-      "fingerprint": "c62604641e0772d6c456d9edc303f94f049be768118bdb04794f7d51cb4f6586",
+      "fingerprint": "3317b6219c9fee41d383183a2bc5e37dd6fc421732fad6ee6269d47fdb1ee0ab",
       "snapshot": {
-        "packages/frame-m15/src/index.ts": "312326088a91841c3b2fbcbd6dc650218f43ca02ae2d7c6e6b74ae3edd8bd955"
+        "packages/frame-m15/src/index.ts": "7acfdf5204360d87e4d46404089a8df51d5ea11302cb6d4e2b7d05eb8d1a03c5"
       },
-      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
       "outcome": "no-change",
-      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.ts at 619225c332e6f526db1d45613f43e40b538375a8"
+        "Changed: packages/frame-m15/src/index.ts at bef5733081566d939583184e886eb64fa06a3d16"
       ]
     },
     "source:packages/frame-m15/src/mdfc/config.ts": {
@@ -20483,6 +20489,510 @@
       "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
       "evidence": [
         "Changed: packages/frame-m15/src/battle/w.png at 619225c332e6f526db1d45613f43e40b538375a8"
+      ]
+    },
+    "source:packages/frame-m15/src/split/L.png": {
+      "fingerprint": "1db48a07127091e61667329917e828ffcf1286e64f8ffb33f1f1d6d061475d0b",
+      "snapshot": {
+        "packages/frame-m15/src/split/L.png": "bf219c78f81684a7ac11dce22f5b434b7dbe06431520917aad2662271448c7ba"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/L.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/a.png": {
+      "fingerprint": "fc2dbed0c6fc1f454f9705f52080d0560c1cbe9ed984064a58a4ca62a6af162c",
+      "snapshot": {
+        "packages/frame-m15/src/split/a.png": "6261dcc638004dd28966a7a212e44b2823a4f7bc0aeabba690cd4927f8bda835"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/a.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/b.png": {
+      "fingerprint": "b84a6a023327749caec50c6851bad49675687700007693227cf8daae5b48121a",
+      "snapshot": {
+        "packages/frame-m15/src/split/b.png": "0a94cefbed51940fb9402b6f5da01bbccc68248df880ecc231ba6eb71a8a3d5e"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/b.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/c.png": {
+      "fingerprint": "812ef32ad38e4b6021f730211b20b79aee2bc011e28cbb9f4c93c059303cbc2f",
+      "snapshot": {
+        "packages/frame-m15/src/split/c.png": "0f50f9fff4597e110ffd118ea667b027d682fd8b657ba15164cdb60359ec9d28"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/c.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/config.ts": {
+      "fingerprint": "67a9ba011398f23a200116b2d8eaf6e0a43d1b7cde0e96eecd1fd451840b4a55",
+      "snapshot": {
+        "packages/frame-m15/src/split/config.ts": "c94019ec6115043cfe3b044d9ac310cb981586efbff7f47f8201c9db01327a67"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/config.ts at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/fuse/L.png": {
+      "fingerprint": "be66224253c0d5c03b0d05e5a1a24027a5dff2cca1d140de657377260fc9ed23",
+      "snapshot": {
+        "packages/frame-m15/src/split/fuse/L.png": "1de6372b99e5fc3420cee6ef8b24f602335647982a24c8d9be40a75d1885112b"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/fuse/L.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/fuse/a.png": {
+      "fingerprint": "e97eb94d325b3d4211507713f5cb557114ed87c5597afb44d02cc8e76cb2bbc0",
+      "snapshot": {
+        "packages/frame-m15/src/split/fuse/a.png": "0ca5baaa446f4f153cea3dff9f10b83fecdd3db95ae0484ebb9d00bbdeeb4e19"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/fuse/a.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/fuse/b.png": {
+      "fingerprint": "324bfed67a27965ba5c2f73385aea9ba9f297f4e39f5f7ba34195f8ccadcf239",
+      "snapshot": {
+        "packages/frame-m15/src/split/fuse/b.png": "15f99c91393f7fbc487b979c558ff260f3f33722689c405c36c88d23ac97e760"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/fuse/b.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/fuse/c.png": {
+      "fingerprint": "b9124f748f54580892f28c59472474ad83717f3f85161ebedfbe27f4bdab3309",
+      "snapshot": {
+        "packages/frame-m15/src/split/fuse/c.png": "818d012a12fe370dbef9a8f66027a6578204b75b032c8bbaf33f1a21eb49f3ec"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/fuse/c.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/fuse/g.png": {
+      "fingerprint": "82339dfeac7f0fd4a1162ed1c21df1f0629725116918abd553467981c52feca4",
+      "snapshot": {
+        "packages/frame-m15/src/split/fuse/g.png": "4253fb9e3541cf1bec129554ceaf0b1b343446817338809d85a64f3df304759d"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/fuse/g.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/fuse/index.ts": {
+      "fingerprint": "373a32be9508735ef0e161bfe250590b4c8d3e577080656873a7dabe200ad9d2",
+      "snapshot": {
+        "packages/frame-m15/src/split/fuse/index.ts": "62ff9c0e8b8c111acae2eb60dfdfcf0a410b916fa8a8b57eeff77a8ee94579c4"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/fuse/index.ts at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/fuse/m.png": {
+      "fingerprint": "b38ceee2e3c82d174eee2687ac014ac1829189f849a4e8116c17dce7f323f287",
+      "snapshot": {
+        "packages/frame-m15/src/split/fuse/m.png": "6b4223e2d9a24f1b275f8bdf7701d40bcbf0b5dff09e75f72e16c57a145afe4d"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/fuse/m.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/fuse/masks/border.png": {
+      "fingerprint": "bc6599bf45330b5e20149eef373b8a752225a170b0956d0b8e3e90c5400ab2c9",
+      "snapshot": {
+        "packages/frame-m15/src/split/fuse/masks/border.png": "5bfffafacc40df1c782b5a1b41c8dc1e42c7682cae74c3323ec7299d7921f83e"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/fuse/masks/border.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/fuse/masks/borderFull.png": {
+      "fingerprint": "2e2f6d3c50db41aeaded2fff7415f0638a45ca024eb95c3deefbae3617840e89",
+      "snapshot": {
+        "packages/frame-m15/src/split/fuse/masks/borderFull.png": "f6bb0a94d0fe3a69d5f1615222f905c4874ae26bd8cf72224b55df4ff696246a"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/fuse/masks/borderFull.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/fuse/masks/index.ts": {
+      "fingerprint": "60961dc4fe4becb9b9886618b432d6acfb279177849310966882c594bcf8cda0",
+      "snapshot": {
+        "packages/frame-m15/src/split/fuse/masks/index.ts": "305a938c01198a0804e7f75c1d15b33c4b03f342419bfb98acc02337f3c9cfbd"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/fuse/masks/index.ts at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/fuse/masks/pinlines.png": {
+      "fingerprint": "236aa7345040ef03daca046853a1ac40442bda436f225792a59ed0dfbcabecfd",
+      "snapshot": {
+        "packages/frame-m15/src/split/fuse/masks/pinlines.png": "8a399925fa3791a3aabb7a7291889f4bf4461aeb49e9b27a62ce28eb7d764899"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/fuse/masks/pinlines.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/fuse/masks/rightHalf.png": {
+      "fingerprint": "dd346cdd80af42cd05ab1efb8b210e6afdb5de3b45a0c9c6d2aace6cf061c2ac",
+      "snapshot": {
+        "packages/frame-m15/src/split/fuse/masks/rightHalf.png": "8ad1d6eae29ce2947c4e2019d0b24743c2445b054cea0a3a94dc1764776f8438"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/fuse/masks/rightHalf.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/fuse/masks/rules.png": {
+      "fingerprint": "006b595bb694e68a05613d213601eb27552a5ed3b0b8fd35fb4bb2687bfd34ba",
+      "snapshot": {
+        "packages/frame-m15/src/split/fuse/masks/rules.png": "48930e3e9c4f95cebeb7eaa9ed318b73c4cd9e80dd883b9e456ee8d24b80b77a"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/fuse/masks/rules.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/fuse/masks/secondFace.png": {
+      "fingerprint": "07d5917625209f76ca7e002565c330167efd23e3c53dff7f4bce037c0c1e0832",
+      "snapshot": {
+        "packages/frame-m15/src/split/fuse/masks/secondFace.png": "1f24e7134b298ac28e9d086d242b3a2a26b88a7342a62194fbd9cb64b891567b"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/fuse/masks/secondFace.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/fuse/masks/secondFaceRightHalf.png": {
+      "fingerprint": "c3cc0233f8de94425494900ce51025ab937d3bc490f2bb89c0b85419642b1afd",
+      "snapshot": {
+        "packages/frame-m15/src/split/fuse/masks/secondFaceRightHalf.png": "dcce4e57a885a94a4655159103d66958569887c3d3667e1d14a3628af39c9ec0"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/fuse/masks/secondFaceRightHalf.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/fuse/masks/title.png": {
+      "fingerprint": "6e8302893b5aae7b6c21777450d3f9d59875c809c373ed53e226a997f22c6414",
+      "snapshot": {
+        "packages/frame-m15/src/split/fuse/masks/title.png": "b4a25eb9f3aee0e63ba8ff3408438af694ce6676467bdc264245d2a960b52daa"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/fuse/masks/title.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/fuse/masks/titleAndType.png": {
+      "fingerprint": "928965fbe2c4c783e11ccbb3f34258ae8790d4a671bbd233d0276df8d60654cb",
+      "snapshot": {
+        "packages/frame-m15/src/split/fuse/masks/titleAndType.png": "150c1052243bb6e7f2ad243444a2e85ad0da8b7441b2476d044e10ea7ff965b5"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/fuse/masks/titleAndType.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/fuse/masks/type.png": {
+      "fingerprint": "dc35d6542a2012514f10989385c26ba44279a12011ced157745c16e14c27d011",
+      "snapshot": {
+        "packages/frame-m15/src/split/fuse/masks/type.png": "2a9cb0abf481d51702f58a36ad16353800ee10b5fd45fec495b70c21d22fdc05"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/fuse/masks/type.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/fuse/r.png": {
+      "fingerprint": "cc65a80985ff46decc654f8a0abf2cdf975920060567bdd9d55d4966309cf0f4",
+      "snapshot": {
+        "packages/frame-m15/src/split/fuse/r.png": "30194c3ef50472d55f0f59f42076c1ffdd327b6f9bb3314505385364cdf3bc1d"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/fuse/r.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/fuse/u.png": {
+      "fingerprint": "27d516b012288e78201281769ce318aa995bfe8db6d21004b3fa5367cbd44dc2",
+      "snapshot": {
+        "packages/frame-m15/src/split/fuse/u.png": "4ff7246fcb2aa4b5de9e78727591f33a8225991bf05162e8d34be53163074f1b"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/fuse/u.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/fuse/w.png": {
+      "fingerprint": "d9f6cac9b3e8cf5ff9d9b4cee82d67dd95ad03905ad5a2f5d99d7ecd1322c77c",
+      "snapshot": {
+        "packages/frame-m15/src/split/fuse/w.png": "88eb715ce96c3bb0066f487ebeab6d6e5abe3260c85ce20a17bf95cace1ef40e"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/fuse/w.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/g.png": {
+      "fingerprint": "61409abf1f3f94c877373c15aacf4c6895f7c23eb9423e9ee76f8b0bf56aaab2",
+      "snapshot": {
+        "packages/frame-m15/src/split/g.png": "095533a3dbe2103ed8e0f8992cf58d7ce54393abb27fcc8468e440d020840c14"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/g.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/index.ts": {
+      "fingerprint": "0b94f984aa8ba4994ee3630d754d5eea174694dfc4f383e4505a6e55738ae0f0",
+      "snapshot": {
+        "packages/frame-m15/src/split/index.ts": "62ff9c0e8b8c111acae2eb60dfdfcf0a410b916fa8a8b57eeff77a8ee94579c4"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/index.ts at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/m.png": {
+      "fingerprint": "b4733536ae5e3d2cc0559d1e821a2d6236b5ebcc5fceafa6bea1bbbedd01fe86",
+      "snapshot": {
+        "packages/frame-m15/src/split/m.png": "d6248e1a8b64ca077ba1434698e54fc574f952e83ec69a98b40ec9c1bd89d61b"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/m.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/masks/border.png": {
+      "fingerprint": "5db94d59217a255cc6288ee62ad865fc9d3dec9e5bc7759a6a55190aa8161b97",
+      "snapshot": {
+        "packages/frame-m15/src/split/masks/border.png": "b07c0fa1c15ac64dcfdf0b1bc79c77a6e7c0eaf758d87583f1ff2585cf7c1ea2"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/masks/border.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/masks/borderFull.png": {
+      "fingerprint": "94447428058d796aac872bd188efc40c7944d7b57ac71ca907bdfbacf9672b68",
+      "snapshot": {
+        "packages/frame-m15/src/split/masks/borderFull.png": "3de434eea81a6350e7c7ec89fc4cfcbf98d55196a5b78b0772f3a3f6889d2f02"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/masks/borderFull.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/masks/index.ts": {
+      "fingerprint": "381274aab47a815ef2dbda3accea0dedfe270cb9914a5db8ab809b9496955825",
+      "snapshot": {
+        "packages/frame-m15/src/split/masks/index.ts": "3e090a57e92b58a2181b0976676518f0211182cfbe8bad5746f15b76fa335d57"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/masks/index.ts at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/masks/pinlines.png": {
+      "fingerprint": "84ba1984da6605989b755b0dd2b43eb07491a68a9c02a6e74d82feba864a8096",
+      "snapshot": {
+        "packages/frame-m15/src/split/masks/pinlines.png": "16fb707158ca6d8b4001c1a1800319cc7f9cb07aaf30d0ab4d659ab5ae538d07"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/masks/pinlines.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/masks/rightHalf.png": {
+      "fingerprint": "0fbf305684e96f504b8674b032d2616f1887c4c611c3423003ec590f773abf26",
+      "snapshot": {
+        "packages/frame-m15/src/split/masks/rightHalf.png": "2ae69f9f160f4ce4d12cb08468c5cce8da30b5d91260bf68fed6db201f6e0b60"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/masks/rightHalf.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/masks/rules.png": {
+      "fingerprint": "deca54c90f276208a0ec9a10964db367ee3e6439a0512ef1f87362c69ecc28fb",
+      "snapshot": {
+        "packages/frame-m15/src/split/masks/rules.png": "fba8c05ca71323eb98c7218aeeed09a3ee1741d7759ac29154f9932e4f235ca2"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/masks/rules.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/masks/secondFace.png": {
+      "fingerprint": "4c1a8d8369fdbe8d933307f7f9c0828d4badc07a8c98f9aa20785886b5597c8f",
+      "snapshot": {
+        "packages/frame-m15/src/split/masks/secondFace.png": "1dabeee1204b96b47ec19a3672718d48454a625a4b7975a8e3fd1857ab8b1c75"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/masks/secondFace.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/masks/title.png": {
+      "fingerprint": "d44cb1a2fb0b8474a5273c6db59a7cd4c1e663f094f1aead5395c4dfe33c3004",
+      "snapshot": {
+        "packages/frame-m15/src/split/masks/title.png": "7ff438c509336204cf34c022bd352d8fefcdd335d94570534f92c4eff38ed609"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/masks/title.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/masks/titleAndType.png": {
+      "fingerprint": "10bc845fa00d4335e39489c946b94a12d9580a4fae4b63373d34751d01811266",
+      "snapshot": {
+        "packages/frame-m15/src/split/masks/titleAndType.png": "06beb7235a8f1152019d2d8adc90e3a68f93cb8aa5ca91bacc3516290bcec9a3"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/masks/titleAndType.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/masks/type.png": {
+      "fingerprint": "1661c7977e58561bfa66afadef1ff67c122b1143f03af270081898a9349e5a07",
+      "snapshot": {
+        "packages/frame-m15/src/split/masks/type.png": "0f75eb3a953dd99bdb65a03bbacbda420ffea0a531bb8fe4fe359d38afb54932"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/masks/type.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/r.png": {
+      "fingerprint": "a39fd3c744741beb282d831c553be552456cd9a672cdc9c408b1ac828851e2f6",
+      "snapshot": {
+        "packages/frame-m15/src/split/r.png": "81e0a338351bca033db163693e6fa79a68d1a7ca25f1b410297b02977baacfb6"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/r.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/u.png": {
+      "fingerprint": "0681b2eabdc15f6a8eff2e0f7e7bcd463841b3828a373d1d2457059192594b42",
+      "snapshot": {
+        "packages/frame-m15/src/split/u.png": "d5e3bbba69feae41d635483967f9a73a0e452e3dfc67750c877269d57ca60e0d"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/u.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/split/w.png": {
+      "fingerprint": "63532937c2d040d55f5fdef396e6fb1418156d526262d703808903cd6f04c4e4",
+      "snapshot": {
+        "packages/frame-m15/src/split/w.png": "3aeacceda154f8996c7402b9e07c25735cea83720da74e6ae7eaf4ee2b8dc14a"
+      },
+      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "outcome": "no-change",
+      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/w.png at bef5733081566d939583184e886eb64fa06a3d16"
       ]
     }
   }
