@@ -334,6 +334,25 @@ export const LayoutMasksSchema = z.object({
    * three with their own fade whatever the layout ships.
    */
   rightHalf: AssetUrlSchema.optional(),
+  /**
+   * Where a card that prints both faces on one side is its second face:
+   * opaque there and clear over the first, on the upright sheet. With it, the
+   * frame is drawn once in each face's own colors, and the second is laid
+   * over the first through this. Every other mask covers both faces, so
+   * `rightHalf` fades once across each. Where the two faces' colors share a
+   * part, such as a Fuse card's bar, this can fade there.
+   *
+   * Without it, and in an app older than contract 1.30, the whole frame takes
+   * the first face's colors.
+   */
+  secondFace: AssetUrlSchema.optional(),
+  /**
+   * The second face's `rightHalf`, for a frame whose faces share a part: a
+   * Fuse card's bar is the end of one face's fade and the start of the
+   * other's, which one mask cannot be both of. Without it, `rightHalf` does
+   * for both.
+   */
+  secondFaceRightHalf: AssetUrlSchema.optional(),
   title: AssetUrlSchema.optional(),
   type: AssetUrlSchema.optional(),
   keyword: AssetUrlSchema.optional(),

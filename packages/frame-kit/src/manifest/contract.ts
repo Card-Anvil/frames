@@ -15,6 +15,11 @@ import { FrameSchema } from "../schema/frame.js";
  *   render with reduced fidelity.
  *
  * Version history:
+ * - 1.30: added the optional mask `secondFace`, with which a card that prints
+ *   both faces on one side has each in its own colors, and beside it
+ *   `secondFaceRightHalf`; and the `split_fuse` and `room` layouts, for a split
+ *   card with Fuse and for a Room. An older app draws the whole frame in the
+ *   first face's colors, and a Fuse card or a Room with the `split` layout.
  * - 1.29: added, all optional:
  *   - `align` on the set symbol box, which centers a narrow symbol in it or
  *     puts it on the left;
@@ -143,7 +148,7 @@ import { FrameSchema } from "../schema/frame.js";
  * - 1.2: added the optional `mask` asset URL on text boxes (shaped text).
  * - 1.1: added the optional `license` field on the manifest.
  */
-export const CONTRACT_VERSION = "1.29";
+export const CONTRACT_VERSION = "1.30";
 
 /** The only manifest kind any loader understands today. */
 export const DECLARATIVE_KIND = "declarative";

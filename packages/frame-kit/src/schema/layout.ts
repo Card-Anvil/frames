@@ -77,6 +77,15 @@ const customLayouts = SCRYFALL_LAYOUTS.flatMap((layout) =>
  * it prints its first half upright and its second sideways where a split card
  * turns both.
  *
+ * `split_fuse` is a split card with Fuse, which Scryfall tells apart only by
+ * its keyword too. Its Fuse line prints once, in a bar under both halves, and
+ * a frame that draws the bar needs frames, masks and boxes of its own for it.
+ * Without this layout such a card is drawn with `split`.
+ *
+ * `room` is a Room (Bottomless Pool // Locker Room): a `split` to Scryfall
+ * too, but printed with one wide art over both doors and one type line under
+ * it. A frame without this layout does not draw Rooms.
+ *
  * `case` is a layout Scryfall returns for Case cards (e.g. Case of the Burning
  * Masks), listed here rather than in `SCRYFALL_LAYOUTS` for the reason
  * `prepare` is: `@scryfall/api-types` predates it.
@@ -88,6 +97,8 @@ export const additionalLayouts = [
   "omen",
   "prepare",
   "aftermath",
+  "split_fuse",
+  "room",
   "case",
 ] as const;
 
