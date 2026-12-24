@@ -1,4 +1,9 @@
-import { Frame, TemplateSettingsConfig, TextBox } from "@cardanvil/frame-kit";
+import {
+  Frame,
+  TemplateSettingConfig,
+  TemplateSettingsConfig,
+  TextBox,
+} from "@cardanvil/frame-kit";
 import {
   omit,
   withCollectorInfoDefaults,
@@ -23,6 +28,12 @@ import {
   omenStyleSettings,
   prepareStyleSettings,
 } from "./spellStyles";
+import {
+  tokenLayoutConfig,
+  tokenShortLayoutConfig,
+  tokenSizeSettings,
+  tokenTextlessLayoutConfig,
+} from "./token/config";
 import { transformLayoutConfig } from "./transform/config";
 
 export const defaultCollectorInfoBounds = {
@@ -44,12 +55,24 @@ export const defaultCollectorInfoBounds = {
   ],
 } as const satisfies TextBox;
 
+/**
+ * Whether an enchantment's name bar has stars through it. Printed tokens are
+ * the only cards that do.
+ */
+const nyxTitle = {
+  type: "select",
+  label: "Starry Name Bar",
+  defaultValue: "tokens only",
+  options: ["off", "tokens only", "all enchantments"],
+} as const satisfies TemplateSettingConfig;
+
 export const defaultSettings = {
   useNyxBorder: {
     type: "boolean",
     label: "Use Nyx Border For Enchantments",
     defaultValue: true,
   },
+  nyxTitle,
   /**
    * Off by default: `masks.border` colors only the region outside the
    * collector strip, and turning this on swaps in `masks.borderFull` to color
@@ -94,6 +117,10 @@ export const m15Frame = {
       ),
       prepare: withCollectorInfoDefaults(
         { ...prepareLayoutConfig, templateSettings: prepareStyleSettings },
+        defaultCollectorInfoBounds,
+      ),
+      token: withCollectorInfoDefaults(
+        { ...tokenShortLayoutConfig, templateSettings: tokenSizeSettings },
         defaultCollectorInfoBounds,
       ),
       normal_planeswalker: withCollectorInfoDefaults(
@@ -158,6 +185,19 @@ export const m15Frame = {
         ),
         omen: withCollectorInfoDefaults(
           prepareLayoutConfig,
+          defaultCollectorInfoBounds,
+        ),
+      },
+      // Named by the token layout's own setting.
+      normal: {
+        token: withCollectorInfoDefaults(
+          tokenLayoutConfig,
+          defaultCollectorInfoBounds,
+        ),
+      },
+      textless: {
+        token: withCollectorInfoDefaults(
+          tokenTextlessLayoutConfig,
           defaultCollectorInfoBounds,
         ),
       },

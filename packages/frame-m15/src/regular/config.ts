@@ -7,6 +7,7 @@ import * as devoid from "./devoid";
 import * as land from "./land";
 import * as masks from "./masks";
 import black from "./misc/black.png";
+import titleNyx from "./misc/nyxTitle.png";
 import * as nickname from "./nickname";
 import * as nyx from "./nyx";
 import * as pt from "./pt";
@@ -89,6 +90,7 @@ export const regularLayoutConfig: LayoutConfig = {
     crown: { base: crowns, nyxInsert: crownNyxInsert },
     nickname,
     black,
+    titleNyx,
   },
   masks,
   colorArtOverrides: { c: seeThroughArt },

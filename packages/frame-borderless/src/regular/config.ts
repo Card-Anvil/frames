@@ -2,6 +2,7 @@ import {
   CardBoxes,
   ColorIndicator,
   LayoutConfig,
+  SectionColors,
   TextBox,
 } from "@cardanvil/frame-kit";
 import type { LayoutMasks } from "@cardanvil/frame-kit";
@@ -25,7 +26,10 @@ import * as pt from "./pt";
 import * as shortBase from "./short";
 import * as shortLand from "./short/land";
 import * as borderlessShortMasks from "./short/masks";
+import titleNyx from "./misc/nyxTitle.png";
 import * as tokenTitle from "./tokenTitle";
+import * as tokenTitleNyx from "./tokenTitle/nyx";
+import * as tokenTitlePair from "./tokenTitle/pair";
 
 // Text box boundaries for borderless normal layout (3264x4440 canvas).
 // Exported (typed via `satisfies` rather than `: CardBoxes`) so sibling packs
@@ -121,6 +125,9 @@ export const borderlessNormalLayoutConfig: LayoutConfig = {
     },
     nickname,
     tokenTitle,
+    tokenTitlePair,
+    tokenTitleNyx,
+    titleNyx,
   },
   masks: borderlessRegularMasks,
   crownConfig: {
@@ -195,13 +202,30 @@ export const borderlessTokenBoxes: CardBoxes = {
   },
 };
 
+/**
+ * An artifact token of two colors keeps the artifact's name bar and shows its
+ * colors in the pinlines, as Golem [TLCI] does, rather than being halved.
+ */
+const tokenSectionColors: SectionColors = [
+  {
+    sections: ["base", "titleAndType", "rules", "pt"],
+    color: { from: "background" },
+    when: {
+      frameColor: ["a", "v"],
+      pinlines: { 1: ["w", "u", "b", "r", "g"] },
+    },
+  },
+];
+
 export const borderlessTokenLayoutConfig: LayoutConfig = {
   ...borderlessNormalLayoutConfig,
   boxes: borderlessTokenBoxes,
+  sectionColors: tokenSectionColors,
 };
 
 export const borderlessTokenShortLayoutConfig: LayoutConfig = {
   ...borderlessShortLayoutConfig,
+  sectionColors: tokenSectionColors,
   boxes: {
     ...borderlessShortBoxes,
     title: borderlessTokenBoxes.title,
@@ -451,6 +475,7 @@ export const borderlessNormalTextlessLayoutConfig = withTextlessOverrides(
 // title style applies whether or not the card uses the creature frame swap.
 export const borderlessTokenTextlessLayoutConfig: LayoutConfig = {
   ...borderlessNormalTextlessLayoutConfig,
+  sectionColors: tokenSectionColors,
   boxes: {
     ...borderlessNormalTextlessLayoutConfig.boxes,
     title: borderlessTokenBoxes.title,
