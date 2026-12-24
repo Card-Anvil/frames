@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "baseline": "7a35b7236c5eda9a0ee7abc75aac5f20e4e5c255",
+  "baseline": "3ecd657590f1cfe8a5a1d550d2798e0b1b815450",
   "items": {
     "skill:packages/frame-kit/skills/psd-import/SKILL.md": {
-      "fingerprint": "34993a80571a194f4f184e449449dc6b8c5e8f3e8566bcaa5755e30e0869b480",
+      "fingerprint": "2e00c2e9691f1393fd7dc5dc681f3a1008c7b52a4a8e203729822ecd589423bd",
       "snapshot": {
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
-        "packages/frame-kit/skills/psd-import/SKILL.md": "d1a29954bf2780f28d7e9026f24b3d26704a0c3a7c77c7e21b705e10c09e9bb6",
+        "packages/frame-kit/skills/psd-import/SKILL.md": "fbcbbcc809d73c9c91e6c7bf77070e83ef48bcf2485e876ba432cb4e69d998c9",
         "packages/frame-kit/skills/psd-import/references/recipe.md": "9bb07a07628a7064d06b0ccc4e87c05613dd17c375751955582f8878d6bed889",
         "packages/frame-kit/src/cli/psd/assets.test.ts": "8371ab920d4a9f279685a50f93a7a31ea26cbe36a4dc7ff3db1788f922f5f5eb",
         "packages/frame-kit/src/cli/psd/assets.ts": "c2dfea421eeb27d0c838e1c2499e02a612d1f4eb129d2e7117eb2f6bce08b510",
@@ -18,21 +18,21 @@
         "packages/frame-kit/src/cli/psd/recipe.ts": "346f1f5336661f92d1c028e4717e029d85e39e9b2c02f08244a03b3b03dd597b",
         "packages/frame-kit/src/layout/frameLayers.ts": "068f69a7f01061b8b931a810a22f427afbf4851e41509dfba419206736d01f3a"
       },
-      "head": "de7f747c4e336e5466a13155d2c78f974d386412",
-      "outcome": "updated",
-      "reason": "The recipe reference and skill spec say when a frame ships its own rightHalf, which crowns follow since contract 1.29; the set symbol align field is outside the skill",
+      "head": "3ecd657590f1cfe8a5a1d550d2798e0b1b815450",
+      "outcome": "no-change",
+      "reason": "Release frame-kit 0.16.0: version and library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
       "evidence": [
-        "Changed: packages/frame-kit/skills/psd-import/SKILL.md, packages/frame-kit/skills/psd-import/references/recipe.md, packages/frame-kit/src/cli/psd/assets.ts, packages/frame-kit/src/cli/psd/recipe.ts at de7f747c4e336e5466a13155d2c78f974d386412"
+        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 3ecd657590f1cfe8a5a1d550d2798e0b1b815450"
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "9ef904c8db0311d74931675e219d9cecd83399a43ea09c3fc006d55b506f4302",
+      "fingerprint": "67c84b5a9d690b50d30e22e96894a253a1ad74cc4886f3ef1be5acf0762b4105",
       "snapshot": {
         "_artifacts/domain_map.yaml": "2075725799e1e1556f61a94d1a800f40ec771ac4221a25be65779663a96f536e",
         "_artifacts/skill_spec.md": "80d628206ffc0c64ddba7f60867ebafd4c43d3232aaf4d5ea71891a1dc5588ea",
         "_artifacts/skill_tree.yaml": "5bf490aa3455044522f06260e6d0c42f1a51ba6ce112f140f8223fb03471e3cf",
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
-        "packages/frame-kit/skills/psd-import/SKILL.md": "d1a29954bf2780f28d7e9026f24b3d26704a0c3a7c77c7e21b705e10c09e9bb6",
+        "packages/frame-kit/skills/psd-import/SKILL.md": "fbcbbcc809d73c9c91e6c7bf77070e83ef48bcf2485e876ba432cb4e69d998c9",
         "packages/frame-kit/skills/psd-import/references/recipe.md": "9bb07a07628a7064d06b0ccc4e87c05613dd17c375751955582f8878d6bed889",
         "packages/frame-kit/src/cli/psd/assets.test.ts": "8371ab920d4a9f279685a50f93a7a31ea26cbe36a4dc7ff3db1788f922f5f5eb",
         "packages/frame-kit/src/cli/psd/assets.ts": "c2dfea421eeb27d0c838e1c2499e02a612d1f4eb129d2e7117eb2f6bce08b510",
@@ -44,11 +44,11 @@
         "packages/frame-kit/src/cli/psd/recipe.ts": "346f1f5336661f92d1c028e4717e029d85e39e9b2c02f08244a03b3b03dd597b",
         "packages/frame-kit/src/layout/frameLayers.ts": "068f69a7f01061b8b931a810a22f427afbf4851e41509dfba419206736d01f3a"
       },
-      "head": "de7f747c4e336e5466a13155d2c78f974d386412",
-      "outcome": "updated",
-      "reason": "The recipe reference and skill spec say when a frame ships its own rightHalf, which crowns follow since contract 1.29; the set symbol align field is outside the skill",
+      "head": "3ecd657590f1cfe8a5a1d550d2798e0b1b815450",
+      "outcome": "no-change",
+      "reason": "Release frame-kit 0.16.0: version and library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
       "evidence": [
-        "Changed: _artifacts/skill_spec.md, packages/frame-kit/skills/psd-import/SKILL.md, packages/frame-kit/skills/psd-import/references/recipe.md, packages/frame-kit/src/cli/psd/assets.ts, packages/frame-kit/src/cli/psd/recipe.ts at de7f747c4e336e5466a13155d2c78f974d386412"
+        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 3ecd657590f1cfe8a5a1d550d2798e0b1b815450"
       ]
     },
     "source:.prettierignore": {
