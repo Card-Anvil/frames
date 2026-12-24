@@ -7,6 +7,7 @@ import {
   type LayoutConfig,
 } from "@cardanvil/frame-kit";
 import { resolveBoxOverrides } from "@cardanvil/frame-kit/layout";
+import { m15Frame } from "@cardanvil/frame-m15";
 
 import frameMeta from "../frame.meta.json";
 import * as exported from "./index";
@@ -54,19 +55,35 @@ describe("Extended Art frame", () => {
     expect(color(true)).toBe("black");
   });
 
-  it("draws second spells, planeswalkers and the double-faced layouts", () => {
-    expect(Object.keys(extendedFrame.config.layouts)).toEqual([
-      "normal",
+  it("draws second spells, rules in parts, planeswalkers and two faces", () => {
+    expect(Object.keys(extendedFrame.config.layouts).sort()).toEqual([
       "adventure",
+      "leveler",
+      "modal_dfc",
+      "modal_dfc_planeswalker",
+      "mutate",
+      "normal",
+      "normal_planeswalker",
+      "normal_station",
       "omen",
       "prepare",
-      "normal_planeswalker",
+      "prototype",
       "transform",
-      "modal_dfc",
       "transform_planeswalker",
-      "modal_dfc_planeswalker",
     ]);
   });
+
+  it.each(["normal_station", "mutate", "prototype", "leveler"] as const)(
+    "cuts %s as it does a regular card, keeping M15's text box",
+    (layout) => {
+      const { normal, [layout]: config } = extendedFrame.config.layouts;
+      const m15 = m15Frame.config.layouts[layout];
+      expect(config.masks?.extended).toBeDefined();
+      expect(config.masks?.extended).toBe(normal.masks?.extended);
+      expect(config.boxes.rules).toEqual(m15.boxes.rules);
+      expect(config.frameAssets.base).toBe(m15.frameAssets.base);
+    },
+  );
 
   // Print cuts an Adventure or a Prepare card as it does any other card.
   it("cuts a card with a second spell as it does a regular one", () => {
