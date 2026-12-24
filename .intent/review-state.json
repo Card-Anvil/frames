@@ -64,15 +64,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "7d02b533f82b700a6ac3efba266f58e473a1998fff0fbd39744ed8bf9f865eb7",
+      "fingerprint": "92f5153761ff5fb35c74aa59cc50346fd788d42a681865e993ed592ada7860d6",
       "snapshot": {
-        "README.md": "d2140c866657a215d4ae747e0382cdb99d4421738108732e1b5f539a26915b9a"
+        "README.md": "9794ac5743f4e1cda4b409f1a78e96e805ece0111db0ccb65de82cceff340295"
       },
-      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
       "outcome": "no-change",
-      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: README.md at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+        "Changed: README.md at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -208,15 +208,15 @@
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "fbe57ca277ceeeeb788d31a79006ad78a0ef43a7accdcdc3c7b1998c56aec8c4",
+      "fingerprint": "d680375eb9cb9bd214defb8f0bab3f58754f79e2b563ec963c11abdc5ce89afa",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "e1861c752c003c1a34d633a5fa4406d94c6184b31f7938bc70e840e13088e71f"
+        "packages/frame-kit/src/manifest/contract.ts": "700ea4937b094f6355dd7543ee00eb0c805aec6543e9436cf923e5e9c1a80fa6"
       },
-      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
       "outcome": "no-change",
-      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at bef5733081566d939583184e886eb64fa06a3d16"
+        "Changed: packages/frame-kit/src/manifest/contract.ts at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
@@ -280,15 +280,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frame.ts": {
-      "fingerprint": "1f6c36d6133459774adb13adbc21a1de4b46f39c0ea8305ff6534c63bf62b1c1",
+      "fingerprint": "c4c5d77cbc435c8087b6062392e08d3fb287f7cc6e5c7020f264f1c8e9d6866f",
       "snapshot": {
-        "packages/frame-kit/src/schema/frame.ts": "c3ccd353847730abd9acdb6867b344cdb5b5f7e4c7272a6d28180018d3033507"
+        "packages/frame-kit/src/schema/frame.ts": "23cfc321d2a507fea4277bee6bdfaf191592152e7554ff62ea65db909f5c35b9"
       },
-      "head": "6a92a5b787ecff66aa6dde49c74a2d51361faa5d",
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
       "outcome": "no-change",
-      "reason": "uppercase and fontWeight are box fields for fonts; psd-import does not describe text box styling",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts at 6a92a5b787ecff66aa6dde49c74a2d51361faa5d"
+        "Changed: packages/frame-kit/src/schema/frame.ts at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     },
     "source:packages/frame-kit/src/schema/index.ts": {
@@ -788,15 +788,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frameAssets.ts": {
-      "fingerprint": "afbd1b9f20b5ec06f2560ee087b283f8df8c991350b166af16731719f0cbae2a",
+      "fingerprint": "71ab969d466c53833cfb0eb41cf2984a52086ac42eede764141acf077ca8b430",
       "snapshot": {
-        "packages/frame-kit/src/schema/frameAssets.ts": "b9d338d385999a9c94927925f1fd3e1d5174fbd4926de8d3856ee1fdb4ba97ad"
+        "packages/frame-kit/src/schema/frameAssets.ts": "a5425f86b4df680220c3b8f9f81ae343dffb2ec2efee40fa85232d876a7e9e10"
       },
-      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
       "outcome": "no-change",
-      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frameAssets.ts at bef5733081566d939583184e886eb64fa06a3d16"
+        "Changed: packages/frame-kit/src/schema/frameAssets.ts at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     },
     "source:packages/frame-kit/src/schema/layout.ts": {
@@ -6200,15 +6200,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/coverage.ts": {
-      "fingerprint": "527fd4596bf17894a872ed8a7b7c1dd2b03981216bea7ba525484757868ad981",
+      "fingerprint": "4d5f667ca7f41828149efcfda80085ef4833eb5224af8cf03a2a0b5d4ee077ea",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "b51b51aec6bed9dc1330328788ec16ee1cc9bd8e992100536547b2fc7b510e80"
+        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "9e9e59c3c75b46da93afde0ad2d4bba7566da9c4643c7e5419b80af828ee48fa"
       },
-      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
       "outcome": "no-change",
-      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at bef5733081566d939583184e886eb64fa06a3d16"
+        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/encodePng.test.ts": {
@@ -6668,27 +6668,27 @@
       ]
     },
     "source:packages/frame-m15/src/index.test.ts": {
-      "fingerprint": "f12f665f2bdad6dd81ea53aa1668dd8e2a5735c3b57c7914c863bf25c9733365",
+      "fingerprint": "4870164743e6cbdba1fa8ea981934d0a94af8616a0f8ae7c9664ab1e5b1979d3",
       "snapshot": {
-        "packages/frame-m15/src/index.test.ts": "bc76321e98e10f34026860bff7a47de1a3f2ff05f4c6086de2c522016b7356fb"
+        "packages/frame-m15/src/index.test.ts": "1cf65ed465887f1436984099c17a400386efd18e000e5154238abaa68b5ec934"
       },
-      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
       "outcome": "no-change",
-      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.test.ts at bef5733081566d939583184e886eb64fa06a3d16"
+        "Changed: packages/frame-m15/src/index.test.ts at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     },
     "source:packages/frame-m15/src/index.ts": {
-      "fingerprint": "3317b6219c9fee41d383183a2bc5e37dd6fc421732fad6ee6269d47fdb1ee0ab",
+      "fingerprint": "05b7d5423cfdb2408b88227f2df104b4646fedb325074af88b00a287793fbc13",
       "snapshot": {
-        "packages/frame-m15/src/index.ts": "7acfdf5204360d87e4d46404089a8df51d5ea11302cb6d4e2b7d05eb8d1a03c5"
+        "packages/frame-m15/src/index.ts": "cec1cb6b85860ecbc7090ada06afb0f3f315fb1940934eab4bc63242ca277ebc"
       },
-      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
       "outcome": "no-change",
-      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.ts at bef5733081566d939583184e886eb64fa06a3d16"
+        "Changed: packages/frame-m15/src/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     },
     "source:packages/frame-m15/src/mdfc/config.ts": {
@@ -7700,15 +7700,15 @@
       ]
     },
     "source:packages/frame-m15/src/mdfc/regular/front/masks/index.ts": {
-      "fingerprint": "561a83d73db4067cbc3f65da65fc5c296cc63b95c0c476b14eb943b431bca376",
+      "fingerprint": "6822a553e2b57f956f13e13ef79b6e593e40a4f5f947a35ff18961eb12785a30",
       "snapshot": {
-        "packages/frame-m15/src/mdfc/regular/front/masks/index.ts": "05042d9cb01dd65e7ca67ffbe94a2d543fd21d6395185cb60bc9c2b5e62a93ce"
+        "packages/frame-m15/src/mdfc/regular/front/masks/index.ts": "4fb51799a84112783926eccab59b34890ed3a31d1afbfaa8af71cb77fe221b2c"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/mdfc/regular/front/masks/index.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/mdfc/regular/front/masks/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     },
     "source:packages/frame-m15/src/mdfc/regular/front/masks/pinlines.png": {
@@ -7832,15 +7832,15 @@
       ]
     },
     "source:packages/frame-m15/src/transform/config.ts": {
-      "fingerprint": "e358abaa944d8dd08977e20c4e50c20ac9377a82b1611f70b267c4f903d80a8a",
+      "fingerprint": "3cd872d3fab3b21012e6553922d15e3322718ccc21c478c2249674add10f3b2e",
       "snapshot": {
-        "packages/frame-m15/src/transform/config.ts": "def758eda19c3e2f525603c32d7654e2dbc4052b21d0d0f092191433c53f63b6"
+        "packages/frame-m15/src/transform/config.ts": "1dfc249e6e49ea1d5ac2e3172c9d320a1ec6e437f02ec555c46ae8e9c90d1ced"
       },
-      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
       "outcome": "no-change",
-      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/transform/config.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+        "Changed: packages/frame-m15/src/transform/config.ts at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     },
     "source:packages/frame-m15/src/transform/icons/back/compasslanddfc.png": {
@@ -8888,15 +8888,15 @@
       ]
     },
     "source:packages/frame-m15/src/transform/regular/front/masks/index.ts": {
-      "fingerprint": "358eb7c24fa56303d4e291581fd4671df72d5d26eb4f71cd0c8778ed627d116a",
+      "fingerprint": "decef2eaa465a633118b2af17886013c99189e72edcbe8daf49b7b4e886d66cf",
       "snapshot": {
-        "packages/frame-m15/src/transform/regular/front/masks/index.ts": "73b4058c34a4ce1416c555df5bc4a47c5ce9413dd8d17b11d307b6a4f4f6dc84"
+        "packages/frame-m15/src/transform/regular/front/masks/index.ts": "9a9f90631251a2b192c8cb46c3d4f3c90fe4770dcf19b1a55103b42128eb0b5d"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/transform/regular/front/masks/index.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/transform/regular/front/masks/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     },
     "source:packages/frame-m15/src/transform/regular/front/masks/pinlines.png": {
@@ -11432,15 +11432,15 @@
       ]
     },
     "source:packages/frame-extended/src/config.ts": {
-      "fingerprint": "5e099b93f978982bbf30f5ed40a397f3d426976da7165f732ff00325bc344812",
+      "fingerprint": "779dd6c76b8941e7f238a9c8cc0990137b4e61ad2036be1c4257e7b64ee37b03",
       "snapshot": {
-        "packages/frame-extended/src/config.ts": "9cee8a0a8472116290f7ef6e8746944f396ed072aa45c7f602855e716d061b99"
+        "packages/frame-extended/src/config.ts": "373021f20a7d7f58577339118a1a445ec1080b536822cccf145a2e135f767b39"
       },
-      "head": "15c16a2413af44affc1c987d7a96c84e721dad3d",
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
       "outcome": "no-change",
-      "reason": "Extended Art layouts for second spells, built from M15's existing ones; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-extended/src/config.ts at 15c16a2413af44affc1c987d7a96c84e721dad3d"
+        "Changed: packages/frame-extended/src/config.ts at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     },
     "source:packages/frame-kit/src/layout/resolveFrameAsset.ts": {
@@ -11756,39 +11756,39 @@
       ]
     },
     "source:packages/frame-extended/src/index.test.ts": {
-      "fingerprint": "6d6799cee53d6a853dfe1203fe27380a7e7f0967315b60b0f58f948d9561ba1c",
+      "fingerprint": "8160c84b3fbf473a23f640bc1602d9e287d71bf6ee7d5cde48e81e8a1305c41d",
       "snapshot": {
-        "packages/frame-extended/src/index.test.ts": "3f95a9529b35c2a9160986f838c4c9d167195c64c9252013f82ccc16e70c8abd"
+        "packages/frame-extended/src/index.test.ts": "10f999e8eae81f5735aa6a10d666a035d00910f857a51f40b9ebe912d5b307e1"
       },
-      "head": "15c16a2413af44affc1c987d7a96c84e721dad3d",
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
       "outcome": "no-change",
-      "reason": "Extended Art layouts for second spells, built from M15's existing ones; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-extended/src/index.test.ts at 15c16a2413af44affc1c987d7a96c84e721dad3d"
+        "Changed: packages/frame-extended/src/index.test.ts at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     },
     "source:packages/frame-extended/src/index.ts": {
-      "fingerprint": "47ed08390aa6f895fb8d3bfff1e067ef354e02420b807c3661a400e6b6e8c66f",
+      "fingerprint": "95d1681abc2748e7f58f5eea352d40bedfc8f628458bc92e18b693252d8c1985",
       "snapshot": {
-        "packages/frame-extended/src/index.ts": "a9f9af59ddd11387da46c94e867155442f2000397d333aa821dca72e58fee1c5"
+        "packages/frame-extended/src/index.ts": "b56b2b97bc207ab85e217374286b56a67ebc7c5df8dbf74ea021b79c790b3fa7"
       },
-      "head": "15c16a2413af44affc1c987d7a96c84e721dad3d",
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
       "outcome": "no-change",
-      "reason": "Extended Art layouts for second spells, built from M15's existing ones; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-extended/src/index.ts at 15c16a2413af44affc1c987d7a96c84e721dad3d"
+        "Changed: packages/frame-extended/src/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     },
     "source:packages/frame-m15/src/extend.ts": {
-      "fingerprint": "d24fd750471b5d7cd11376c262722de4fbfefcfcfcb3420035798a3e5629553d",
+      "fingerprint": "8a3e7a720590f58d13915e34db5a65806a75b6a37594c6744f470305ada335a3",
       "snapshot": {
-        "packages/frame-m15/src/extend.ts": "b16e8ee1c1273734f03b1551eeec18794e4c32144f3d73962cb128b3c9b805b5"
+        "packages/frame-m15/src/extend.ts": "35ad916217c89ac7fd97e29758d23dd8b9a622f392e154a22e435c830e319fe1"
       },
-      "head": "15c16a2413af44affc1c987d7a96c84e721dad3d",
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
       "outcome": "no-change",
-      "reason": "Extended Art layouts for second spells, built from M15's existing ones; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/extend.ts at 15c16a2413af44affc1c987d7a96c84e721dad3d"
+        "Changed: packages/frame-m15/src/extend.ts at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     },
     "source:packages/frame-borderless/src/planewalker/regular/b.png": {
@@ -13124,15 +13124,15 @@
       ]
     },
     "source:packages/frame-m15/src/adventure/masks/index.ts": {
-      "fingerprint": "fb996da8a5fca18c0c07d8b0ddf7c4b61c50362e94c6fca30510313e348b7210",
+      "fingerprint": "525342601309fce971d02b8f6020dc8ac09362acbe61029d85397391e755ac44",
       "snapshot": {
-        "packages/frame-m15/src/adventure/masks/index.ts": "51c7be81ff623018b26ad9b0468279d6b503acb70b785d471d46952d26531472"
+        "packages/frame-m15/src/adventure/masks/index.ts": "688db3bd04c65d6177ddddfc1b197943e69e11c7f02c032c1facfedd96c74464"
       },
-      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
       "outcome": "no-change",
-      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/adventure/masks/index.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+        "Changed: packages/frame-m15/src/adventure/masks/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     },
     "source:packages/frame-m15/src/adventure/masks/pinlines.png": {
@@ -13364,15 +13364,15 @@
       ]
     },
     "source:packages/frame-m15/src/omen/masks/index.ts": {
-      "fingerprint": "649e9541d8dc5f85fb881a80535d14375237ae8d7666403db4a7ea081bcaf4ac",
+      "fingerprint": "40cb1c1d005629ee170867f4cef04b0fc61ad80f2e61b7f5be3fb022c71a8ce5",
       "snapshot": {
-        "packages/frame-m15/src/omen/masks/index.ts": "727aad26802a3c5b9c5dc8b9f1451d79216e1eefabe51584e11f335a21e28b10"
+        "packages/frame-m15/src/omen/masks/index.ts": "6362bbdd136d5958f091ef3426512933b3ece1825e87455e9a2ad4a477ee6b4e"
       },
-      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
       "outcome": "no-change",
-      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/omen/masks/index.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+        "Changed: packages/frame-m15/src/omen/masks/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     },
     "source:packages/frame-m15/src/omen/masks/pinlines.png": {
@@ -13592,15 +13592,15 @@
       ]
     },
     "source:packages/frame-m15/src/prepare/masks/index.ts": {
-      "fingerprint": "08b57f0b40ae190c0e31606f81f74b5fbb70ad4be5a254d03ef95bbf96f6908c",
+      "fingerprint": "b61f298474cc86906fcb89a0f82b3d91a52b23a0295e46e8a736a626216a12b4",
       "snapshot": {
-        "packages/frame-m15/src/prepare/masks/index.ts": "727aad26802a3c5b9c5dc8b9f1451d79216e1eefabe51584e11f335a21e28b10"
+        "packages/frame-m15/src/prepare/masks/index.ts": "6362bbdd136d5958f091ef3426512933b3ece1825e87455e9a2ad4a477ee6b4e"
       },
-      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
       "outcome": "no-change",
-      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/prepare/masks/index.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+        "Changed: packages/frame-m15/src/prepare/masks/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     },
     "source:packages/frame-m15/src/prepare/masks/pinlines.png": {
@@ -17696,15 +17696,15 @@
       ]
     },
     "source:packages/frame-m15/src/caseClass/masks/index.ts": {
-      "fingerprint": "081825e75431f0bbbdd96681c0adc832d3339f7094df975d1ef067e7be6aed5d",
+      "fingerprint": "33e907939bed7f27ba03b6b09a4445b6c4f27e09b533a9044b535fbc592098cd",
       "snapshot": {
-        "packages/frame-m15/src/caseClass/masks/index.ts": "970c7a4f0ad090bdce48ae1fc265e4fd96edd179a3d4195e83834289678cd02a"
+        "packages/frame-m15/src/caseClass/masks/index.ts": "d121cd46c2ef7f66343da56cff191d0a68cbe1b5b7ffc68d613e8207552e336e"
       },
-      "head": "072ea2ccf07acb55dd1375abb16488d3c4901dbf",
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
       "outcome": "no-change",
-      "reason": "New frames, redrawn art, a setting and optional schema fields for tokens, Classes, Cases, transforming Sagas and double-faced planeswalkers; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/caseClass/masks/index.ts at 072ea2ccf07acb55dd1375abb16488d3c4901dbf"
+        "Changed: packages/frame-m15/src/caseClass/masks/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     },
     "source:packages/frame-m15/src/caseClass/masks/pinlines.png": {
@@ -17780,15 +17780,15 @@
       ]
     },
     "source:packages/frame-m15/src/saga/regular/masks/index.ts": {
-      "fingerprint": "952d56e55c4b0f6700a1af9da88af38ef6a10068f0c1f4adf6322510f8a072b1",
+      "fingerprint": "b63612f74496e80e10ac712b00b1b240882c78ecbeeeb54931544241d70a7937",
       "snapshot": {
-        "packages/frame-m15/src/saga/regular/masks/index.ts": "f7ff17f1880706203f91d4d217b63983a55f966a57c49e7ba7c699dda63aa03d"
+        "packages/frame-m15/src/saga/regular/masks/index.ts": "75867170e6f5ed6a848ff4282498305f0982a4181c77af2174bfa89c0bb52e5b"
       },
-      "head": "072ea2ccf07acb55dd1375abb16488d3c4901dbf",
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
       "outcome": "no-change",
-      "reason": "New frames, redrawn art, a setting and optional schema fields for tokens, Classes, Cases, transforming Sagas and double-faced planeswalkers; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/saga/regular/masks/index.ts at 072ea2ccf07acb55dd1375abb16488d3c4901dbf"
+        "Changed: packages/frame-m15/src/saga/regular/masks/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     },
     "source:packages/frame-m15/src/saga/regular/masks/rulesRight.png": {
@@ -17828,15 +17828,15 @@
       ]
     },
     "source:packages/frame-m15/src/saga/regular/transform/back/masks/index.ts": {
-      "fingerprint": "d521d8a1ec5717a7ece8a5ab2cd849f5e4c8659666c0577b7dfa7020b0af235e",
+      "fingerprint": "b076652896b333edb3f4b560e29c3845d74fdcd8f3fb7f6ed87173879c1f7c5d",
       "snapshot": {
-        "packages/frame-m15/src/saga/regular/transform/back/masks/index.ts": "b023c0899a973398d1e55bce3b0cc23c13b527e4e4b8aa4e7334f59c8ad2d046"
+        "packages/frame-m15/src/saga/regular/transform/back/masks/index.ts": "d31ae7946583e0eff3b8fbfd3a0e7e93ea4684cfb34496f6e489eb1719ef6bc7"
       },
-      "head": "072ea2ccf07acb55dd1375abb16488d3c4901dbf",
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
       "outcome": "no-change",
-      "reason": "New frames, redrawn art, a setting and optional schema fields for tokens, Classes, Cases, transforming Sagas and double-faced planeswalkers; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/saga/regular/transform/back/masks/index.ts at 072ea2ccf07acb55dd1375abb16488d3c4901dbf"
+        "Changed: packages/frame-m15/src/saga/regular/transform/back/masks/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     },
     "source:packages/frame-m15/src/saga/regular/transform/back/masks/pinlines.png": {
@@ -17936,15 +17936,15 @@
       ]
     },
     "source:packages/frame-m15/src/saga/regular/transform/front/masks/index.ts": {
-      "fingerprint": "cca4e51c394fd2279cf525f75d074cd0d555f99fd159307c21a93910bd559183",
+      "fingerprint": "327a3cc10b94b9a4e8732131e371f9b7b80ed9ff5bf97369e074e89f9d14e5e4",
       "snapshot": {
-        "packages/frame-m15/src/saga/regular/transform/front/masks/index.ts": "2552b435b0060dcd07c223399af804b58933f1d93d9171f43a15d728216b59d1"
+        "packages/frame-m15/src/saga/regular/transform/front/masks/index.ts": "292cb51ed1e38c886f4ff8410ad8989840802f5d54455a92380685a68e71c000"
       },
-      "head": "072ea2ccf07acb55dd1375abb16488d3c4901dbf",
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
       "outcome": "no-change",
-      "reason": "New frames, redrawn art, a setting and optional schema fields for tokens, Classes, Cases, transforming Sagas and double-faced planeswalkers; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/saga/regular/transform/front/masks/index.ts at 072ea2ccf07acb55dd1375abb16488d3c4901dbf"
+        "Changed: packages/frame-m15/src/saga/regular/transform/front/masks/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     },
     "source:packages/frame-m15/src/saga/regular/transform/front/masks/pinlines.png": {
@@ -18488,15 +18488,15 @@
       ]
     },
     "source:packages/frame-m15/src/token/normal/masks/index.ts": {
-      "fingerprint": "5c9ea2112e241e76a7cf098fec7d2e6047eb8ab266e4ba9d2b8fa1ac89edf0a5",
+      "fingerprint": "3c31b9d2a1faaf5b7c99578ead77a84a5c20127b1518600243d2858194bd4367",
       "snapshot": {
-        "packages/frame-m15/src/token/normal/masks/index.ts": "063f68081dd087c5168697ffc105f45eacb887a51a5cd3ba37775cafacd7341f"
+        "packages/frame-m15/src/token/normal/masks/index.ts": "d4126e1c8c55c109b15b9e377ab3cc3d5191bd3c013875e6968315d7a1b6abbd"
       },
-      "head": "072ea2ccf07acb55dd1375abb16488d3c4901dbf",
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
       "outcome": "no-change",
-      "reason": "New frames, redrawn art, a setting and optional schema fields for tokens, Classes, Cases, transforming Sagas and double-faced planeswalkers; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/token/normal/masks/index.ts at 072ea2ccf07acb55dd1375abb16488d3c4901dbf"
+        "Changed: packages/frame-m15/src/token/normal/masks/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     },
     "source:packages/frame-m15/src/token/normal/masks/pinlines.png": {
@@ -18680,15 +18680,15 @@
       ]
     },
     "source:packages/frame-m15/src/token/short/masks/index.ts": {
-      "fingerprint": "f9d65629e52b06278842c15ea404f3c010d811b01639eb11a929c2ada8f15df2",
+      "fingerprint": "f527c9dfe3562879bcd96791d024107696a3413614e5d143bad5741f07f5046e",
       "snapshot": {
-        "packages/frame-m15/src/token/short/masks/index.ts": "ca183c70b8d2217706337b891fd5eebf656553854bb65c6f1db579813d327810"
+        "packages/frame-m15/src/token/short/masks/index.ts": "113ec10c86df9161251d48e25eb967e122f8a6176caa5d366622e5ac1a899d3d"
       },
-      "head": "072ea2ccf07acb55dd1375abb16488d3c4901dbf",
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
       "outcome": "no-change",
-      "reason": "New frames, redrawn art, a setting and optional schema fields for tokens, Classes, Cases, transforming Sagas and double-faced planeswalkers; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/token/short/masks/index.ts at 072ea2ccf07acb55dd1375abb16488d3c4901dbf"
+        "Changed: packages/frame-m15/src/token/short/masks/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     },
     "source:packages/frame-m15/src/token/short/masks/pinlines.png": {
@@ -18860,15 +18860,15 @@
       ]
     },
     "source:packages/frame-m15/src/token/textless/masks/index.ts": {
-      "fingerprint": "95e67b55f180ae58eca3f2462f9b2b7f5e38d1349e577a18ffd78c62f82467ac",
+      "fingerprint": "1f1f10eb69a478977c37bd40273f0b7acd8806f1ebb10bacf334d68930a875be",
       "snapshot": {
-        "packages/frame-m15/src/token/textless/masks/index.ts": "d782c642227ea44d656979cd5a029148cecbea3dab924bdac9c0e110f2fd5b23"
+        "packages/frame-m15/src/token/textless/masks/index.ts": "70f68d7f3db807f6760d346221aadfcc24a42a34a7bcc723ca679dcfa898e6e8"
       },
-      "head": "072ea2ccf07acb55dd1375abb16488d3c4901dbf",
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
       "outcome": "no-change",
-      "reason": "New frames, redrawn art, a setting and optional schema fields for tokens, Classes, Cases, transforming Sagas and double-faced planeswalkers; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/token/textless/masks/index.ts at 072ea2ccf07acb55dd1375abb16488d3c4901dbf"
+        "Changed: packages/frame-m15/src/token/textless/masks/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     },
     "source:packages/frame-m15/src/token/textless/masks/pinlines.png": {
@@ -19316,15 +19316,15 @@
       ]
     },
     "source:packages/frame-m15/src/saga/creature/masks/index.ts": {
-      "fingerprint": "a1e143eaa9f21930bc84c2d17f27751dd11fde60b7fdbc5d88c0ba2ff0a9c6ab",
+      "fingerprint": "f3ba97ea47c16e747722230bbac3189b7ed2f59a78c3a2d75e2bfef9d838f359",
       "snapshot": {
-        "packages/frame-m15/src/saga/creature/masks/index.ts": "6817665489812c2b6e36acbb18bff1943262dd9e4fc64d9611dc7c7187ed864c"
+        "packages/frame-m15/src/saga/creature/masks/index.ts": "e7552512d532a6703448a292bb98fe071c0663bd60d864927bf0d0f81d7224bb"
       },
-      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
       "outcome": "no-change",
-      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/saga/creature/masks/index.ts at 64a1d45716648f6d8023635125576514193df5d0"
+        "Changed: packages/frame-m15/src/saga/creature/masks/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     },
     "source:packages/frame-m15/src/saga/creature/masks/pinlines.png": {
@@ -19568,15 +19568,15 @@
       ]
     },
     "source:packages/frame-m15/src/saga/creature/transform/back/masks/index.ts": {
-      "fingerprint": "0381fbcc15311b1a5866d1d94e01ee68021e3a1beca53ef9afbae5748c479bbd",
+      "fingerprint": "f978889a44b151d188e22ae1dda765cd4007115cf7c62bacb4ad4e0ba0bfdc3e",
       "snapshot": {
-        "packages/frame-m15/src/saga/creature/transform/back/masks/index.ts": "8229e562541fab74f0e8737f8f1621be1f2d2c8a08a4c4ead9409d8c96a7090b"
+        "packages/frame-m15/src/saga/creature/transform/back/masks/index.ts": "da118b38d1884eaefed92f6197268a031f8b197597bae642201e714e4b917edb"
       },
-      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
       "outcome": "no-change",
-      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/saga/creature/transform/back/masks/index.ts at 64a1d45716648f6d8023635125576514193df5d0"
+        "Changed: packages/frame-m15/src/saga/creature/transform/back/masks/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     },
     "source:packages/frame-m15/src/saga/creature/transform/back/masks/pinlines.png": {
@@ -19832,15 +19832,15 @@
       ]
     },
     "source:packages/frame-m15/src/saga/creature/transform/front/masks/index.ts": {
-      "fingerprint": "860e45ce1abbc400e43e0610e066de0f03e2b0d3fe3c78b286806df4be8bf5a0",
+      "fingerprint": "e00c01ec1a35db0fe08daaaf4a7a91bc38361c60b04eaea29754139cf96a22f9",
       "snapshot": {
-        "packages/frame-m15/src/saga/creature/transform/front/masks/index.ts": "d78158508bf6d66b12ea7184ac5fd86bb2184a3fa7e8426e6e4791cc2b2b7c63"
+        "packages/frame-m15/src/saga/creature/transform/front/masks/index.ts": "138c57792573a83d0701c361385bc899ee365ea168e586df0fcd3cc09e81c85c"
       },
-      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
       "outcome": "no-change",
-      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/saga/creature/transform/front/masks/index.ts at 64a1d45716648f6d8023635125576514193df5d0"
+        "Changed: packages/frame-m15/src/saga/creature/transform/front/masks/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     },
     "source:packages/frame-m15/src/saga/creature/transform/front/masks/pinlines.png": {
@@ -20252,15 +20252,15 @@
       ]
     },
     "source:packages/frame-m15/src/battle/masks/index.ts": {
-      "fingerprint": "d3833b263767e94d8af0ff15b852dafd39fe95864dbbd9747006c6ede3bab201",
+      "fingerprint": "74b0760f4c79e3f456429eb657847873854320835206965c2123792e5434762e",
       "snapshot": {
-        "packages/frame-m15/src/battle/masks/index.ts": "1985e68001c8d85caae9527a4c876e6c4ed171e616114cc1b233e9a4a27dbda9"
+        "packages/frame-m15/src/battle/masks/index.ts": "f02ee6e23d9ac79e11637892798672f2e858fac93768e8b80776b14ad1ec29fd"
       },
-      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
       "outcome": "no-change",
-      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/battle/masks/index.ts at 619225c332e6f526db1d45613f43e40b538375a8"
+        "Changed: packages/frame-m15/src/battle/masks/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     },
     "source:packages/frame-m15/src/battle/masks/pinlines.png": {
@@ -20660,15 +20660,15 @@
       ]
     },
     "source:packages/frame-m15/src/split/fuse/masks/index.ts": {
-      "fingerprint": "60961dc4fe4becb9b9886618b432d6acfb279177849310966882c594bcf8cda0",
+      "fingerprint": "718fb36dc47069371322b8a5a2a424751ac281a130bdc73e918fcafed5124abc",
       "snapshot": {
-        "packages/frame-m15/src/split/fuse/masks/index.ts": "305a938c01198a0804e7f75c1d15b33c4b03f342419bfb98acc02337f3c9cfbd"
+        "packages/frame-m15/src/split/fuse/masks/index.ts": "abc9404623e1fdc58e4113fe4f9bf515fa700d9046796c43950c3482609de097"
       },
-      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
       "outcome": "no-change",
-      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/split/fuse/masks/index.ts at bef5733081566d939583184e886eb64fa06a3d16"
+        "Changed: packages/frame-m15/src/split/fuse/masks/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     },
     "source:packages/frame-m15/src/split/fuse/masks/pinlines.png": {
@@ -20864,15 +20864,15 @@
       ]
     },
     "source:packages/frame-m15/src/split/masks/index.ts": {
-      "fingerprint": "381274aab47a815ef2dbda3accea0dedfe270cb9914a5db8ab809b9496955825",
+      "fingerprint": "db4575485f9ecc5434897d9d6b9d1465aadecfdc3adb6ec99962686895073046",
       "snapshot": {
-        "packages/frame-m15/src/split/masks/index.ts": "3e090a57e92b58a2181b0976676518f0211182cfbe8bad5746f15b76fa335d57"
+        "packages/frame-m15/src/split/masks/index.ts": "d60a488f2de09417e8a1462d3858b7e713829ba3449f15590923a6e9a779448c"
       },
-      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
       "outcome": "no-change",
-      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/split/masks/index.ts at bef5733081566d939583184e886eb64fa06a3d16"
+        "Changed: packages/frame-m15/src/split/masks/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     },
     "source:packages/frame-m15/src/split/masks/pinlines.png": {
@@ -20993,6 +20993,1878 @@
       "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
       "evidence": [
         "Changed: packages/frame-m15/src/split/w.png at bef5733081566d939583184e886eb64fa06a3d16"
+      ]
+    },
+    "source:packages/frame-m15/src/adventure/masks/noBorder.png": {
+      "fingerprint": "97fec6fb8109053a16e63e6fc325d3e5bdb2a40dac654b8d715d4d7bbaa3a02f",
+      "snapshot": {
+        "packages/frame-m15/src/adventure/masks/noBorder.png": "25bda7a77dcbb39dbae25196552b99f51b76780b82652524735c8341e3e3739d"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/adventure/masks/noBorder.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/aftermath/L.png": {
+      "fingerprint": "9f859f52128e45f14bed584f175935aeefeb0b35a60abd77491d0850e59bf2cf",
+      "snapshot": {
+        "packages/frame-m15/src/aftermath/L.png": "e6bd9eef23e78b335649ae54a995b91da8c861a9602c4b65f5c72b5085c7bfa7"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/aftermath/L.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/aftermath/a.png": {
+      "fingerprint": "1ce29b334e33dfe702c3e12bf85e307f8be5399e51cd010fbdbec53c3e227ded",
+      "snapshot": {
+        "packages/frame-m15/src/aftermath/a.png": "163444d374f21647224153a176bd5ec078b4aa09030e66cbfbda6b989a6ec67e"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/aftermath/a.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/aftermath/b.png": {
+      "fingerprint": "6c8bcfbf6b744e61867995e8672b36a67351b07f5189758b319ccb3ea9af6b02",
+      "snapshot": {
+        "packages/frame-m15/src/aftermath/b.png": "2d61a3f2052f7a7c47a1fbe2d91ff486bbb4ef0fc6c28125443725cf79e8c7e9"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/aftermath/b.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/aftermath/c.png": {
+      "fingerprint": "49e0d79cb82afb6c37cc096b8f7cd00df713c91e5d58926a78a8f4bb23c00ccf",
+      "snapshot": {
+        "packages/frame-m15/src/aftermath/c.png": "76c89a059c4db70ab01da10e2f123538c73af80ddff375ce67f1a33801aa08fe"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/aftermath/c.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/aftermath/config.ts": {
+      "fingerprint": "9a17f5dc5b1ee905ac8790c621a8e6768c78b5710908342281ccbdcce12f2484",
+      "snapshot": {
+        "packages/frame-m15/src/aftermath/config.ts": "d400feb1a352ad0dd9a28188504587ea3780123c1294c29fb669650b88bccc6c"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/aftermath/config.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/aftermath/g.png": {
+      "fingerprint": "2aaac4f33ac5bdc2e48c716811adbeda2f0ceb6f393d5ec03a44f527bf167617",
+      "snapshot": {
+        "packages/frame-m15/src/aftermath/g.png": "18c58cc85f88eacab22892eb7a55bb0e94a4c946dc81f253f9dc303f14f7f009"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/aftermath/g.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/aftermath/index.ts": {
+      "fingerprint": "07b39afa12f6e1c7c15dcafc0bf058fba2f5356a1385f36f3720ea8c9bfd6f9f",
+      "snapshot": {
+        "packages/frame-m15/src/aftermath/index.ts": "62ff9c0e8b8c111acae2eb60dfdfcf0a410b916fa8a8b57eeff77a8ee94579c4"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/aftermath/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/aftermath/m.png": {
+      "fingerprint": "0a29bd864c9ead6cb44cba663a46816b2b5c973ca0d0c619f5e6d3f45eeee86c",
+      "snapshot": {
+        "packages/frame-m15/src/aftermath/m.png": "ae3b26638c03956f3e078cc55bf1f7e33b123cfe2a8d82b87b7c4d8122840b63"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/aftermath/m.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/aftermath/masks/border.png": {
+      "fingerprint": "614c4714826528e6f6cac62290822c804628c1f0b1cfad80f36aaece1326fb2c",
+      "snapshot": {
+        "packages/frame-m15/src/aftermath/masks/border.png": "7ea92fe32274f84b11ad8e11bbe62c6261d2a2dc968e3b8b1cf698f98111de27"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/aftermath/masks/border.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/aftermath/masks/borderFull.png": {
+      "fingerprint": "b1f206568ec5d2e5c00b7e91fd751a75cba864ddb998c48df26f9facf4dc4412",
+      "snapshot": {
+        "packages/frame-m15/src/aftermath/masks/borderFull.png": "74b519f2274ee0819c3e21269b90c04a90ba526fe7db344006d35bbcd02e5b38"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/aftermath/masks/borderFull.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/aftermath/masks/index.ts": {
+      "fingerprint": "48517155bd2cac9ea1af7f33c5c44674910154234743f8a5056319d47207009b",
+      "snapshot": {
+        "packages/frame-m15/src/aftermath/masks/index.ts": "7b383d910010e0fa449d8fe0a7210da53839030af8eb84dd8c3a4afd52e29d50"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/aftermath/masks/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/aftermath/masks/noBorder.png": {
+      "fingerprint": "3cd65d54d1565da95937990e85292e34bc4a8a48a3f962a04423924493ac0e79",
+      "snapshot": {
+        "packages/frame-m15/src/aftermath/masks/noBorder.png": "5fed8ef4ae545c177ab394530af25adc5c1c1cfbc5d20726a6dc533a13b2552c"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/aftermath/masks/noBorder.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/aftermath/masks/pinlines.png": {
+      "fingerprint": "c5f02862d028bcf57c3a94f4cd4872a0444471f3d753b82b24cfb333c6e471e2",
+      "snapshot": {
+        "packages/frame-m15/src/aftermath/masks/pinlines.png": "d2f6237c07f8b5c053b844f2aeac29409d74dca81b83f94f8834abca64512924"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/aftermath/masks/pinlines.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/aftermath/masks/rules.png": {
+      "fingerprint": "10d6431a6be898716450e1cbeec313ca9a63b88654b30c6a7eadb8109067d600",
+      "snapshot": {
+        "packages/frame-m15/src/aftermath/masks/rules.png": "9498fd7f65186c3f32b30dc9dd07bdcaea34933f5191d36fb50a097f7f9f1333"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/aftermath/masks/rules.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/aftermath/masks/secondFace.png": {
+      "fingerprint": "14d3b13bf82df007403fbee11fc2d280234f48a895e51b9e7861838098a0189b",
+      "snapshot": {
+        "packages/frame-m15/src/aftermath/masks/secondFace.png": "e9ddadef189884d93373778ee090eee61976bc59ae8b87262bdf414713a5f66d"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/aftermath/masks/secondFace.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/aftermath/masks/secondFaceRightHalf.png": {
+      "fingerprint": "335109038d56f4204b7644a21b8139868d50d1a08d194ea803afa6eab500d9c7",
+      "snapshot": {
+        "packages/frame-m15/src/aftermath/masks/secondFaceRightHalf.png": "0f96c355c9d886676de0a5cb7988bbfa48597e6bcb844d0fbc907c3dfbb44de1"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/aftermath/masks/secondFaceRightHalf.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/aftermath/masks/title.png": {
+      "fingerprint": "ef19e8f84a6de983fec4689b29bb01ce49ea7e6c32e8dc971372cc887e5abcd8",
+      "snapshot": {
+        "packages/frame-m15/src/aftermath/masks/title.png": "30755a231f2fdc23196640f19454f21077b51cee74d03ee35883b612ce6ed76e"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/aftermath/masks/title.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/aftermath/masks/titleAndType.png": {
+      "fingerprint": "df5d7fb89532b413990b5de2c76f26403768d33d45ee0335003b23d5f3f6d2b5",
+      "snapshot": {
+        "packages/frame-m15/src/aftermath/masks/titleAndType.png": "baab6386ad29560506437587289cdea60d6bad3595341ad485febd19587b9134"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/aftermath/masks/titleAndType.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/aftermath/masks/type.png": {
+      "fingerprint": "7091c3f77c7b9c468ba411577d6a10a4222c4327d4738b18c032f38da68819e4",
+      "snapshot": {
+        "packages/frame-m15/src/aftermath/masks/type.png": "c42dccdbf960652c152608bc6c65463bb25f87b6c9e12f5175d5e138000b2ffa"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/aftermath/masks/type.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/aftermath/r.png": {
+      "fingerprint": "30f0224002f95579d0100af7fb6d390642969afff07fd053439c68295ad930b2",
+      "snapshot": {
+        "packages/frame-m15/src/aftermath/r.png": "2f2c73574f2796c3add7b63ccf4b3dc98bc4759c423354a8b5959bbb72f05861"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/aftermath/r.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/aftermath/u.png": {
+      "fingerprint": "8e6d36007e1908746bb32cea0e1bf2d085d1b65ecfe5d05668ea089c285d8cc0",
+      "snapshot": {
+        "packages/frame-m15/src/aftermath/u.png": "4ec48f4e3bfb31ba6c69b999cd868673932d9148845a0efb1f604f3fd5357538"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/aftermath/u.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/aftermath/w.png": {
+      "fingerprint": "6e792ec8f7ee0fb77e619cb2fbee9c505e19d8d9388cad192f8f2659eba1f9fb",
+      "snapshot": {
+        "packages/frame-m15/src/aftermath/w.png": "99024e273e91be7c78c62d5c8ee026b8473314ee1ac7421f1a503f062bf6a577"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/aftermath/w.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/battle/masks/noBorder.png": {
+      "fingerprint": "977cf07c138983e1aae4d4d5a0c5477b00e809322ab8fdf1eda0ea906b3aad7c",
+      "snapshot": {
+        "packages/frame-m15/src/battle/masks/noBorder.png": "144ea72523031f8c766b218b2f356a83da6ab1ba87c2f27320ba7361d80d2862"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/battle/masks/noBorder.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/flip/L.png": {
+      "fingerprint": "40b121a37273ce4acf352ead1c795aa3fe516e8ad04afbd2f3c44510373bc908",
+      "snapshot": {
+        "packages/frame-m15/src/flip/L.png": "3de85b55e412c6a0df278acfa8c75d95109aa88813534b4071cdf2d21e27f8d8"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/flip/L.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/flip/a.png": {
+      "fingerprint": "fdb973877cb150d7286cd03a66b0d695978bf7772c3a44c5157254a2be375df0",
+      "snapshot": {
+        "packages/frame-m15/src/flip/a.png": "2e785ac9cebc91efcb7e99f793014e96cb983122b1ed7068aba4e297c1982c68"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/flip/a.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/flip/b.png": {
+      "fingerprint": "8f5ce4f4b807f5610620d64bc98c90d4f597d0c644e62f07d4436d82288af6fc",
+      "snapshot": {
+        "packages/frame-m15/src/flip/b.png": "55f6ec4385f96ec3deb5c142dd09ab2bbc9d3b6dadcb2c28dc357fdccaab31ed"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/flip/b.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/flip/c.png": {
+      "fingerprint": "d6d03437dbae6f6fdc7d1e594b4c5004ed520ae2c822c7c76f934b641597095f",
+      "snapshot": {
+        "packages/frame-m15/src/flip/c.png": "887ebc03ee694f7a4829093dabf36dac2be61e88674f2a62e218076224a205e3"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/flip/c.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/flip/config.ts": {
+      "fingerprint": "9a8ec2fbbf945625c8d4b044152bc6704d4d6c807d82a945379e56939e6442a6",
+      "snapshot": {
+        "packages/frame-m15/src/flip/config.ts": "c2e40bb00fa7ab10f87dfe61a85e74fd3e4e612d62730a6e9165064265004a1c"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/flip/config.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/flip/g.png": {
+      "fingerprint": "66b82ce70e5d7c072fccae4448c068a8ceba7f4bd3ee5776c0f0507b59ba2855",
+      "snapshot": {
+        "packages/frame-m15/src/flip/g.png": "4c8538d2d50d8e023f86efb66b07c5cc3fb03cf96a2ada4e0fae48023fcd8904"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/flip/g.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/flip/index.ts": {
+      "fingerprint": "13bccc96e2b5184414bb87d78f272a6c7b3ab3bb1661444dfc17adf2c45c266b",
+      "snapshot": {
+        "packages/frame-m15/src/flip/index.ts": "5cd3112e16d613836bd530eb79a11289851686723f882ce2f48138d2801fe49c"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/flip/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/flip/m.png": {
+      "fingerprint": "fe7d5803c1bc592c8c097d0fe758faa8449445f98c9466552640450efa0f4405",
+      "snapshot": {
+        "packages/frame-m15/src/flip/m.png": "f21e1be72b82d65b2615ee7f4fdafb4388a15dd9ec5f6d6e1324edd8109c91bb"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/flip/m.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/flip/masks/border.png": {
+      "fingerprint": "ab423fd7ec349df13202f42e6b9e38119fb14262b227d5d8b390e8e5d5132536",
+      "snapshot": {
+        "packages/frame-m15/src/flip/masks/border.png": "9c88a524017b97f9ada03386b7a354e0fedd337c9099200231ae8b20c39cf716"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/flip/masks/border.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/flip/masks/borderFull.png": {
+      "fingerprint": "63f2c309e312c60950f05907852780bc9030d008a8f12c750fb72ffd33b75009",
+      "snapshot": {
+        "packages/frame-m15/src/flip/masks/borderFull.png": "1b028c06e25eb7e31ec98bd6e06ce22d50eae817179f261c0e40493023286e33"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/flip/masks/borderFull.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/flip/masks/index.ts": {
+      "fingerprint": "017113a6bee38349787a77fb867ca656cddd77817183eebe6c4efaa916e53f56",
+      "snapshot": {
+        "packages/frame-m15/src/flip/masks/index.ts": "4c2178d255819e86b98d81d3388f240a88429273a37d837e65527464052be9bf"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/flip/masks/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/flip/masks/noBorder.png": {
+      "fingerprint": "8d0cdfd92c4df8f798d2390dcf45afdc87a72f8074aa31eb69aa890a6d118363",
+      "snapshot": {
+        "packages/frame-m15/src/flip/masks/noBorder.png": "71962202c75a99c2ec0346ff9fb4226f9dcd0826f43efa4c42eec0a7dcf314c1"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/flip/masks/noBorder.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/flip/masks/pinlines.png": {
+      "fingerprint": "0ec2b7b65a5b82475221c64cfedb4175f01912057bc5f0540dbaa0038e480113",
+      "snapshot": {
+        "packages/frame-m15/src/flip/masks/pinlines.png": "d7ed5f0f621f395f483909ae9d5e3cfc71661d03f5b9c8b99106a0eb19074195"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/flip/masks/pinlines.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/flip/masks/rules.png": {
+      "fingerprint": "a1570dee18d376ce64c516314e5a7378e7bfd4d5f46a666b169e8825312f955e",
+      "snapshot": {
+        "packages/frame-m15/src/flip/masks/rules.png": "6d3129ddd9fb82fac3a4337c741f8e6d4b60ca3c087ee755e99603015f3056be"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/flip/masks/rules.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/flip/masks/title.png": {
+      "fingerprint": "fa4b64fcabab3f5ae7e9684e7a81e53ae90ab9889bc409050558a0dbc3c7378c",
+      "snapshot": {
+        "packages/frame-m15/src/flip/masks/title.png": "6a241f9e6da27fbea13040342e81d731e6f6421de84ae18dfc1a795daa5aba36"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/flip/masks/title.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/flip/masks/titleAndType.png": {
+      "fingerprint": "98c9b274e0fee0704357a332a0338bb565f08130387af50315f95d2e12a7ae30",
+      "snapshot": {
+        "packages/frame-m15/src/flip/masks/titleAndType.png": "1d7dd6fa8471d7d16d40e1f9a214b0923646da8eb18802319b8516d90d2a1a74"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/flip/masks/titleAndType.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/flip/masks/type.png": {
+      "fingerprint": "dd0ded885c4d43da310147a5c40484d32742c95abb35b935100bcfc90a7f5da7",
+      "snapshot": {
+        "packages/frame-m15/src/flip/masks/type.png": "aab4733cd4372c062e09dbdba861e1d120c92c6bf29e9cd824164e4c4c70afbf"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/flip/masks/type.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/flip/pt/L.png": {
+      "fingerprint": "c609b4b88fae8339641c13e4d63755dacec90d60bcec9bb64c3292888962d01a",
+      "snapshot": {
+        "packages/frame-m15/src/flip/pt/L.png": "3ce29b05aef29b0be6730c4e0de01f34f5dc0007d2ec5ea70776cb2e5fef8602"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/flip/pt/L.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/flip/pt/a.png": {
+      "fingerprint": "093e8b174309dfae18186e183853a7d4369de1ad877428c08d7240a2de6cd6ee",
+      "snapshot": {
+        "packages/frame-m15/src/flip/pt/a.png": "4e40e36eb4b49555085cd0ced798307927830e1657fa770020c6b90d3790de70"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/flip/pt/a.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/flip/pt/b.png": {
+      "fingerprint": "212a29f46a296bf1219b46a754ca5026b679533ff181144bfc69b29411076876",
+      "snapshot": {
+        "packages/frame-m15/src/flip/pt/b.png": "ef2b432a42b47a8e443b381791c27cbb4512e07ff0979591c80ee117ad088a88"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/flip/pt/b.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/flip/pt/c.png": {
+      "fingerprint": "f1914aeced2ca1f130ddf07265269914b34c4be1503871aa2b1c983b449327b7",
+      "snapshot": {
+        "packages/frame-m15/src/flip/pt/c.png": "361d0118486e9c9559d490dca1bc6e14287f33c90f0fb340e9739d460b14ea0a"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/flip/pt/c.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/flip/pt/g.png": {
+      "fingerprint": "a0472a14c74d057a79e44e25345c4b597a6a286be76159ae9e338abaa24005c0",
+      "snapshot": {
+        "packages/frame-m15/src/flip/pt/g.png": "b3bcdfd282a7147dc1dc4f185fbd68a25f3523c45c6daeb545ef4c9465347470"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/flip/pt/g.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/flip/pt/index.ts": {
+      "fingerprint": "f717069d1c2a1a1d2bfaffb969fdfdc24b26d6b6c75e138e08e94d937b6c5f44",
+      "snapshot": {
+        "packages/frame-m15/src/flip/pt/index.ts": "5cd3112e16d613836bd530eb79a11289851686723f882ce2f48138d2801fe49c"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/flip/pt/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/flip/pt/m.png": {
+      "fingerprint": "ba70dc84a2c3f8719e6884207f678adcc54d0195d736f074a6308102b74221c0",
+      "snapshot": {
+        "packages/frame-m15/src/flip/pt/m.png": "fcdc145f647f48a8f84507e8ec248c1f65fae51ae3ff61b5118fe51e6dc095fd"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/flip/pt/m.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/flip/pt/r.png": {
+      "fingerprint": "6d24274841f69b0b1b1f41d992e2cd5a78f5479ca5718e033afdd9df521b816f",
+      "snapshot": {
+        "packages/frame-m15/src/flip/pt/r.png": "0b0603cf941eaa25fe8833484c2cfc1ec11c0f152322db6e5456ada36f733b76"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/flip/pt/r.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/flip/pt/u.png": {
+      "fingerprint": "31ce30ffd44b16d27e8caa71af8601d3e70d8618fb5162ffea805ae6253bb2a5",
+      "snapshot": {
+        "packages/frame-m15/src/flip/pt/u.png": "e7efc5bb01a8072b539c3c1ff30662e6dba419851776a46d1e1c76df71830b62"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/flip/pt/u.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/flip/pt/w.png": {
+      "fingerprint": "c85f6eac1407a72804f4a390ecf4483f4e20c5102a8109045fdec9e8999dd28e",
+      "snapshot": {
+        "packages/frame-m15/src/flip/pt/w.png": "b2f3c3b4381e86d44002ab8f4ca40742323539e3bf7cd9798c1ed140404d8600"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/flip/pt/w.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/flip/r.png": {
+      "fingerprint": "8c34537b0638838b324883a76b98445c43b6b4204be52bfdea13a5e0f880a0da",
+      "snapshot": {
+        "packages/frame-m15/src/flip/r.png": "6ccb7d39bbfa59280546f4c8112638c3ae0442a11a111ec981c945703c5a362e"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/flip/r.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/flip/u.png": {
+      "fingerprint": "88a3f07c6af93c6a5c92a40e088560599b15c9196104be3bea830a950efb0575",
+      "snapshot": {
+        "packages/frame-m15/src/flip/u.png": "7de879e76751ecaf6f60ef1170333d9b2fcd5c2dd73cf83d7c000b55df1fca9d"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/flip/u.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/flip/w.png": {
+      "fingerprint": "9031b1bb9aa47a8d5e4361c8203d8aad1b812c64d4d2723b6596b973824d85f4",
+      "snapshot": {
+        "packages/frame-m15/src/flip/w.png": "055c717947f652427762d73f6596bc5c970cd3ad5c4c562a5629a4f75072e9ec"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/flip/w.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/leveler/L.png": {
+      "fingerprint": "c713d82ccccc3bde67b5b843d6520cc847f8af06f7be01aed5d1794dae83c07b",
+      "snapshot": {
+        "packages/frame-m15/src/leveler/L.png": "1ec6d4a2a6641ffc7b1792ffe1f0e807ac32af5ea90ce23ce0108c6fab99e117"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/leveler/L.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/leveler/a.png": {
+      "fingerprint": "fc920c5593c9d20957760bdf2ea155e8631509bfb7ed47c3140894017a9553ad",
+      "snapshot": {
+        "packages/frame-m15/src/leveler/a.png": "61b23cbea8552b1a3961fcb851513cfbbcd817e15ef132a38417e0097cd49e6f"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/leveler/a.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/leveler/b.png": {
+      "fingerprint": "d0e962a05e8186586af86f783acdb061e70269a730d0c2fac9bf5bcc9ecbefea",
+      "snapshot": {
+        "packages/frame-m15/src/leveler/b.png": "c675fd2b8fd10a9ab7bbd3dcba25a4f4081e6b57bea6682a5b64880c934a4ddc"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/leveler/b.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/leveler/c.png": {
+      "fingerprint": "55dfacfb367c412ce93d87ef3029fe105fdc5a6faa96ea96492a62a140711907",
+      "snapshot": {
+        "packages/frame-m15/src/leveler/c.png": "4ab5ce704d711fe2e99d88cfc34c001481526c73eb40f68766d763b4de69903e"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/leveler/c.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/leveler/config.ts": {
+      "fingerprint": "853daf754fd2fcd256dba9a7467c5837798357710c43dfeb8a1342cfb14af532",
+      "snapshot": {
+        "packages/frame-m15/src/leveler/config.ts": "4912f5c8d8e86a7fee13a56f23e5cde6852f7676b1a3e5918883b0eb251dc156"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/leveler/config.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/leveler/g.png": {
+      "fingerprint": "8e22a31ed2ecd919ad3a7ff462912b663e84420afa547ec8881665958098992b",
+      "snapshot": {
+        "packages/frame-m15/src/leveler/g.png": "24ba183761150dc1462adf3badc7f798dc394a25e70e456e5cc7a9a5b28fc33e"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/leveler/g.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/leveler/index.ts": {
+      "fingerprint": "96235735c592dffadd1abc71b7edda9e4e984d371f8a75073cd163edd32e1c2d",
+      "snapshot": {
+        "packages/frame-m15/src/leveler/index.ts": "5cd3112e16d613836bd530eb79a11289851686723f882ce2f48138d2801fe49c"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/leveler/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/leveler/m.png": {
+      "fingerprint": "6a5d841201cda3af264b9968a26146585eaac24b019e5d2bf1a6ffa98a4c847d",
+      "snapshot": {
+        "packages/frame-m15/src/leveler/m.png": "3a0c17eaa46636c89522305c8e999f8d0cd0bf1858c766a28db34d78015e9345"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/leveler/m.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/leveler/r.png": {
+      "fingerprint": "2eb3b184db4e8a1d3442f1d18ac3bff55b47f62fd4d3051a450557b6516d3953",
+      "snapshot": {
+        "packages/frame-m15/src/leveler/r.png": "1d650c3cff06c9b0d65299b120d3b054a3c48c292a6b810e5b3b3a75fc5492b1"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/leveler/r.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/leveler/u.png": {
+      "fingerprint": "d0aa83bcfb9feb6d67e26977208afc5e811cc65d507cd237b7f59b1b1c08483c",
+      "snapshot": {
+        "packages/frame-m15/src/leveler/u.png": "860fb9a827d94b196e7763cb16216e5947f6aeef9778a095dc490d44eb17ab3d"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/leveler/u.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/leveler/w.png": {
+      "fingerprint": "7be2f795e878915bc8e187d02ff44112ff914cf3c355b8187c6d1fe5daa1c86f",
+      "snapshot": {
+        "packages/frame-m15/src/leveler/w.png": "c4837d33cdc0a84e7807eb081ad9e05fb90971fa2337124c3896138825968eb5"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/leveler/w.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/masks/noBorder.png": {
+      "fingerprint": "cb67ab2904756c171a56a4d94d08172b4ce18307bc3cf277decc0dcaabd4f318",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/masks/noBorder.png": "80406a783fcd93925da14b8e9f0da4d31e330e068071a086447eb2b793b28f46"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/masks/noBorder.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/mutate/L.png": {
+      "fingerprint": "49656be57f2b86361242ad91a10d5923362834fe99b9402f6581023f497a63ee",
+      "snapshot": {
+        "packages/frame-m15/src/mutate/L.png": "af44bae429179bf2d1c9324a5fe559d370f22393af87344e1e69821a69646b87"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mutate/L.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/mutate/a.png": {
+      "fingerprint": "3e31fd7663fd235ddd7c2fa25ac3fdeccbbe89baf9911022eac641fbb140a4e1",
+      "snapshot": {
+        "packages/frame-m15/src/mutate/a.png": "bd87a1ee709305c878c36a9d5115307823fd18df3a7ba9ac562b9092a349b542"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mutate/a.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/mutate/b.png": {
+      "fingerprint": "dfa7b82986ec352b0e133b7803ea3bc2b514f8435425fa82a687116f3ba2ea23",
+      "snapshot": {
+        "packages/frame-m15/src/mutate/b.png": "bb1540c75826660a3dffcc4bd55406612c63b3829236d27311bc86c88916a3cf"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mutate/b.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/mutate/c.png": {
+      "fingerprint": "9fd68cb825da48695d4f79c040ba50213cfe1d4fc0a4d352efe1f6fdcc1766e2",
+      "snapshot": {
+        "packages/frame-m15/src/mutate/c.png": "811812ba95410742097f913fabdb2e5f77a3309b5e62131194a2fa3358ed56c7"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mutate/c.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/mutate/config.ts": {
+      "fingerprint": "73f4438f034460bd845f11b8fc63957a119cac76fe479287540a84f69262e8f1",
+      "snapshot": {
+        "packages/frame-m15/src/mutate/config.ts": "520fbfa1e51596c16eb8fba31cb75e55842bd7185e2d6335d9dfb5840a70ffb3"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mutate/config.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/mutate/g.png": {
+      "fingerprint": "f85ccdce2c8d230041b8fc9743d06607e3237f66ca56896637b6d9ac6173eb9c",
+      "snapshot": {
+        "packages/frame-m15/src/mutate/g.png": "d8cee05b89558e6aff9baed82b0b5965224e17512b7b07f2d6890f330939c1d0"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mutate/g.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/mutate/index.ts": {
+      "fingerprint": "ffff52577a090035311e21388c4daf4f405e692f81b65aa7873a95c9ac4b47ed",
+      "snapshot": {
+        "packages/frame-m15/src/mutate/index.ts": "5cd3112e16d613836bd530eb79a11289851686723f882ce2f48138d2801fe49c"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mutate/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/mutate/m.png": {
+      "fingerprint": "18d71ca303b95c3560ec7d9b11bcff1ab041a80cb6efbeaf36569b79196aade1",
+      "snapshot": {
+        "packages/frame-m15/src/mutate/m.png": "af1759cde02b52cba135f119d7233dd7d8e0abdd663d27265bd018b0c0743567"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mutate/m.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/mutate/r.png": {
+      "fingerprint": "bd1a2e68703e76e5a2897d0bac3a43e98eac20c4331045847508b187b7a89a9d",
+      "snapshot": {
+        "packages/frame-m15/src/mutate/r.png": "61dfba0bcda6dd28aa398eb45df5c4c08cd7f57c788b852d45c4789434ce9c60"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mutate/r.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/mutate/u.png": {
+      "fingerprint": "556d25c5b28a40985f2ab4ff4d8f0151ec25b2e511dc6a54e02d08c3db3d8b04",
+      "snapshot": {
+        "packages/frame-m15/src/mutate/u.png": "13d288a06410910457d86c8511eb519802bf51da88e69ebd341e0eb18ef5426c"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mutate/u.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/mutate/w.png": {
+      "fingerprint": "276143ad660b497a2cb3fb713928b6dbaf929e098daffffc1f88866a79c10cd4",
+      "snapshot": {
+        "packages/frame-m15/src/mutate/w.png": "7677686713c536ddfc64a20f65d9719f1b1b2aa57e63597a343b91ac87c6e073"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mutate/w.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/prototype/L.png": {
+      "fingerprint": "8ffd17a5695b6ce150c298aa14c80cac10952a4496b17a060b22da860d53e1db",
+      "snapshot": {
+        "packages/frame-m15/src/prototype/L.png": "9ff29ae08ef9e21895981aae1099304668a025b4c56b01d94dca137a7f334f05"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prototype/L.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/prototype/a.png": {
+      "fingerprint": "70c72d8b5032e6714b905db52a7b0a7de90721ef1a3803d971761c25d06a94a8",
+      "snapshot": {
+        "packages/frame-m15/src/prototype/a.png": "43421b46b000149006110343f92963e2cc9450993df69b2a20ab5df750c04b72"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prototype/a.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/prototype/b.png": {
+      "fingerprint": "b8ce4d6fd5c85f2afc52f07c6030574c845e7931e2dc359741db2ed2bd8a677c",
+      "snapshot": {
+        "packages/frame-m15/src/prototype/b.png": "2d651f18448e083ddbe962d8d7b0a4271f2ed3fa81b17fde748f0832b25029d3"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prototype/b.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/prototype/box.png": {
+      "fingerprint": "91a0a242b1b6ed546adc36a12fa35692de523d23a4e9004c0153a41a4389e64a",
+      "snapshot": {
+        "packages/frame-m15/src/prototype/box.png": "d47ef12f45559ca823ed7df4aa26945aea6daa480534ac9417719cc0188ecfe2"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prototype/box.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/prototype/c.png": {
+      "fingerprint": "5ff4bd700914173a08d2c2b3188336c74429d38e03c9734cbbb7d7c1bb660d11",
+      "snapshot": {
+        "packages/frame-m15/src/prototype/c.png": "87d781b58f13e3c64a87825ef7f18db56df738c47044306cbdc9818bbe80b940"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prototype/c.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/prototype/config.ts": {
+      "fingerprint": "cad18f0dc4fdecae32523f2232afe1791489c74ef2e135524aae914addb2591b",
+      "snapshot": {
+        "packages/frame-m15/src/prototype/config.ts": "575f7c2cb26f0d60d8f97e7f4ab9ef8f42a4173960ffb2dfdc7d6c7adfdfa373"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prototype/config.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/prototype/cost/L.png": {
+      "fingerprint": "a1bdd429c5ff15deb89ab1fde1e812501ea24bbd3aa2643f1f653cf35bdf04ee",
+      "snapshot": {
+        "packages/frame-m15/src/prototype/cost/L.png": "96e56bed1d7ca3bcc3a575193afcb4b7bd201be11b18f9af4f063b39a1c41927"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prototype/cost/L.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/prototype/cost/a.png": {
+      "fingerprint": "2e15ce167d50d8436f991c6ddf3c47e970271d81903ae9464c4eab70ad8b0239",
+      "snapshot": {
+        "packages/frame-m15/src/prototype/cost/a.png": "6602e55727de042e2820872b01c49ef2e0224acec26bc4c5f1ca69707bb9e5df"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prototype/cost/a.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/prototype/cost/b.png": {
+      "fingerprint": "a30c97905ba8e0d64432f8b0cf6055ca8353d06cb15ca0d65f73c07a1c4e04d1",
+      "snapshot": {
+        "packages/frame-m15/src/prototype/cost/b.png": "3c342c877ad370cfe95d7bba2f3920b27e26aa035e0e2533293e105e682be5a8"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prototype/cost/b.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/prototype/cost/c.png": {
+      "fingerprint": "c0543cdf7511076ac0536a8b2d1681d3eafea0ad134dc99e8cb5ec0f5ab6702e",
+      "snapshot": {
+        "packages/frame-m15/src/prototype/cost/c.png": "7b8c3cc51408d7b7daa30c1bbe24fb9b9cca048a95601ca4a1fa391808237c59"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prototype/cost/c.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/prototype/cost/g.png": {
+      "fingerprint": "d19f86fac1f06f5dd5bcfc2df8b3169c2fb907e44f7eeb9ff3b4f62722a8de1a",
+      "snapshot": {
+        "packages/frame-m15/src/prototype/cost/g.png": "313f5d03fb23fef2f11699adc951e103f5aa915edb2e3aa708da210d8e8485aa"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prototype/cost/g.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/prototype/cost/index.ts": {
+      "fingerprint": "8fd8e1d49651e00dc39e9e8d6f08bf2c6f7a51b973612acd7bdd8c55fb613653",
+      "snapshot": {
+        "packages/frame-m15/src/prototype/cost/index.ts": "5cd3112e16d613836bd530eb79a11289851686723f882ce2f48138d2801fe49c"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prototype/cost/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/prototype/cost/m.png": {
+      "fingerprint": "ebd97eae5b1779c9d28c09ea64b12838cda31dcc2b2535902366f33f58688b09",
+      "snapshot": {
+        "packages/frame-m15/src/prototype/cost/m.png": "822f02e97222885a1fa42daa64ca8c318dae9cce302af40da963e0a80d4d1498"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prototype/cost/m.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/prototype/cost/r.png": {
+      "fingerprint": "a15d69aff47d3fb37736b25ed37ce0f07fa019fceff6a29b6176cb024678295d",
+      "snapshot": {
+        "packages/frame-m15/src/prototype/cost/r.png": "2229c93e61cafaba54589ac79982adc9820162a08e129ff76c1edd660af6feb7"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prototype/cost/r.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/prototype/cost/u.png": {
+      "fingerprint": "160f3ba790f3d5a119ef6da9ababb57a1c30165025b38f10753853a033492904",
+      "snapshot": {
+        "packages/frame-m15/src/prototype/cost/u.png": "3928d70c26c47d241243d18f99a597384c6a8d25ed5fcae177c7d066419bc21d"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prototype/cost/u.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/prototype/cost/w.png": {
+      "fingerprint": "17bb47d4e0470e6c6ca40fb0896b0a8fbc7ae11543592126bcf446bb482d35ac",
+      "snapshot": {
+        "packages/frame-m15/src/prototype/cost/w.png": "909bb9ae7dac63545e5e4cfa489b2c91b964d4bf51764f993ac34cf46981d4b8"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prototype/cost/w.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/prototype/g.png": {
+      "fingerprint": "5473a1456748c02b5e54f0c596e53a8ecf8370864c90ae903259f975ff73bbb9",
+      "snapshot": {
+        "packages/frame-m15/src/prototype/g.png": "9d46c0f6296dd6114775454ffdd1aaca8b39cf54051721b37fd30db1ec5de482"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prototype/g.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/prototype/index.ts": {
+      "fingerprint": "9b988e4c5c964a013e5ebab736856a2267abe1d748fc1ea7e99a34305ab6a06f",
+      "snapshot": {
+        "packages/frame-m15/src/prototype/index.ts": "5cd3112e16d613836bd530eb79a11289851686723f882ce2f48138d2801fe49c"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prototype/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/prototype/m.png": {
+      "fingerprint": "c859830fb30035209c0f009ebe2dd72786ffc31c5c7db5e57c5eb24e18468e5e",
+      "snapshot": {
+        "packages/frame-m15/src/prototype/m.png": "d560f472b8cb72e1ec02b0c4f8ce610eb52cc09196a9ca159e1e59f0768aa442"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prototype/m.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/prototype/r.png": {
+      "fingerprint": "a9a9f13244ef882e4396f754aefe41279417968a8daaf96cbce0d5be3faa45c2",
+      "snapshot": {
+        "packages/frame-m15/src/prototype/r.png": "4f9fd27c6fa760aa2ca62d21d99d9a0c576f867f71b9a37e89d07969a0fd8927"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prototype/r.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/prototype/u.png": {
+      "fingerprint": "356ee6cdb9ed6f3057b2ffa40fdd56e971398aa6e90473e55ee326da27be84b9",
+      "snapshot": {
+        "packages/frame-m15/src/prototype/u.png": "81b3d7a369650b133eb25a168ad8afa9fa2e71f337d2f7a6e9be4b9fbe96a79f"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prototype/u.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/prototype/w.png": {
+      "fingerprint": "d93b1487354710044b6c019c1c7354e09093f13a994839d982e8ed547a06e9a1",
+      "snapshot": {
+        "packages/frame-m15/src/prototype/w.png": "121d3e83aa522baa016bae968f18bfea03dff79f063071ea0502530cc670dae0"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/prototype/w.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/masks/index.ts": {
+      "fingerprint": "f51906a54e7bb0a6224ca5818d744a643b4821ad1baa4fd2323e99f6fd1e1ec6",
+      "snapshot": {
+        "packages/frame-m15/src/regular/masks/index.ts": "9098da1697abdbbee84ed811956f301167e4dda6dc10ed742c565289ad1fd55b"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/masks/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/masks/noBorder.png": {
+      "fingerprint": "9bedbf08eef2baa25924e67890c5550c6e4ad60b268065703e40fe0bdd405198",
+      "snapshot": {
+        "packages/frame-m15/src/regular/masks/noBorder.png": "1dd312e1d7d5d1052d5449987632f1e86537a2dd660f3273e3f78b5c02e02fcb"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/masks/noBorder.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/room/L.png": {
+      "fingerprint": "5a746d08e3ce695fbe607a87eb5a2fe1a156266a76ccdc29e39c97519219f52b",
+      "snapshot": {
+        "packages/frame-m15/src/room/L.png": "3bc2586c98e71d2f25aa487b6c18153675623063b41acdedf10eab8cc3154c8b"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/room/L.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/room/a.png": {
+      "fingerprint": "7feb3fa2ce241d225884381622ec5d326d7fdea24cf3940152cbf7ca16c95696",
+      "snapshot": {
+        "packages/frame-m15/src/room/a.png": "432000cbaf3da705a2f23d4779999b919d684a800baf66a98a5d1404a459e838"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/room/a.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/room/b.png": {
+      "fingerprint": "d736527fb5797edcf0a05d9fe19313fdd89064a04166a22da5e3130cf5406720",
+      "snapshot": {
+        "packages/frame-m15/src/room/b.png": "10e0b21b634b2c946af8a57dc217b6db0a6ba27e3d3bfe4d378dd931f23080db"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/room/b.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/room/c.png": {
+      "fingerprint": "d747aefda1c43876e911011c7b31e036f567fffa0d3eafd1eb24f5d2af37a3f9",
+      "snapshot": {
+        "packages/frame-m15/src/room/c.png": "903e450173f3ffe0b55eeba6b33a6f561ffba548100412d2006eacd2e1105fd0"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/room/c.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/room/config.ts": {
+      "fingerprint": "5088835ee4d9e57cac27228d87fdd3846a415d60847e6c7ed032b9d4a64e4525",
+      "snapshot": {
+        "packages/frame-m15/src/room/config.ts": "a6b41505a4e886614857cfc77cf056fa1e0a83be8d874ec22a4a2bc99a1d59e0"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/room/config.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/room/g.png": {
+      "fingerprint": "972ef47c3e8ae1aa7edfd50be8be6f01567d94ba1d742064edbe708c7b24e358",
+      "snapshot": {
+        "packages/frame-m15/src/room/g.png": "a2a951e93d18e3b3c01b016c66ccebd51baa353b27f7019e9d290122c3cb5a71"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/room/g.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/room/glass/dark.png": {
+      "fingerprint": "ac8ac36f276789ba7f890fe43492a5b1a80a1eddab4b81c0cf7fd1fc3d714fc0",
+      "snapshot": {
+        "packages/frame-m15/src/room/glass/dark.png": "24c8e9ac9096f77b71e1408467d26fd0cc0e9a89d540f254b24519cf1292cd4a"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/room/glass/dark.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/room/glass/light.png": {
+      "fingerprint": "e55f56e39d03cca36c15c6e0890bba2421bb3d1061eb8d542ea2d5753a66dd9d",
+      "snapshot": {
+        "packages/frame-m15/src/room/glass/light.png": "5ebeaed27acafed6ea82ea74ca2e45e6f78d860aa486761891c9d649b16aa463"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/room/glass/light.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/room/index.ts": {
+      "fingerprint": "0b86e77ec81da3ab60cb9f4fb2a18c79f910e911180f832040f9b51385a1c470",
+      "snapshot": {
+        "packages/frame-m15/src/room/index.ts": "62ff9c0e8b8c111acae2eb60dfdfcf0a410b916fa8a8b57eeff77a8ee94579c4"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/room/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/room/m.png": {
+      "fingerprint": "131f208631e0d3cdfea911e35728f6f1ff1e01bec3e3ae85f92d98da2b073bf5",
+      "snapshot": {
+        "packages/frame-m15/src/room/m.png": "ef077e134716f4e797aa9691756f0f88813dd66896d587c6cc2f47e0424b81d7"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/room/m.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/room/masks/border.png": {
+      "fingerprint": "03fcce41728413e581bbedfdf48634edc3f1d6af5f092d39f0f2b72f94d4522e",
+      "snapshot": {
+        "packages/frame-m15/src/room/masks/border.png": "e4a95c10b7a9311b3be5ef854140a09bac3234a60a38681272814153317d522a"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/room/masks/border.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/room/masks/borderFull.png": {
+      "fingerprint": "326d347f9d004ed3942f08dc4e030193f57ae8744d1261028f1a4752d36618a4",
+      "snapshot": {
+        "packages/frame-m15/src/room/masks/borderFull.png": "beefe8b6209439f1d165b4c6c25e2282fbfb8b3699413d5f47f19918d53e9a33"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/room/masks/borderFull.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/room/masks/index.ts": {
+      "fingerprint": "836786004b2fcfff12740b30f27931826a912b529296019873bc8512bce5e634",
+      "snapshot": {
+        "packages/frame-m15/src/room/masks/index.ts": "3401fba8de02b4758421a4e6d96f113360b73b7528359dd7566e54a05316fe94"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/room/masks/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/room/masks/noBorder.png": {
+      "fingerprint": "84c64395020cfa36da19e9df010e011d60899832ba972664f05c4a5cbc035df2",
+      "snapshot": {
+        "packages/frame-m15/src/room/masks/noBorder.png": "5b44fdc8acaf0dd943d39acbe758264137d61d4af949c864e8117d017eaed225"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/room/masks/noBorder.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/room/masks/pinlines.png": {
+      "fingerprint": "4c9df247c54fd44cde0126edecfb8ade75fa2cfd84d6cad5a4e6deedc4fe2715",
+      "snapshot": {
+        "packages/frame-m15/src/room/masks/pinlines.png": "ead8898d6ebdb98682ac526da3f074c47f245637329bd1c4c0bca2c0a6dcd9a1"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/room/masks/pinlines.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/room/masks/rules.png": {
+      "fingerprint": "45ead56df1d961e4977dffbbc230d0df91f5d9f0c64f8cab8fe8ef21d979e9b1",
+      "snapshot": {
+        "packages/frame-m15/src/room/masks/rules.png": "a1dbd4c5f50b021ca53b6563c4648c57c0bfbb8cb97d829e5d53d8a295e222f0"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/room/masks/rules.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/room/masks/secondFace.png": {
+      "fingerprint": "3127b87bd9dae4b59729665d8435593db23a25affae437f9b26caff2be13e5c3",
+      "snapshot": {
+        "packages/frame-m15/src/room/masks/secondFace.png": "eaf25c79fe228a45f7aeabcf8906be628601298d98f5754b2bd4607134432660"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/room/masks/secondFace.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/room/masks/title.png": {
+      "fingerprint": "75cd2131bac99fd3682282c832adc6ffa04123f2c694bc248715b093d18fc342",
+      "snapshot": {
+        "packages/frame-m15/src/room/masks/title.png": "20e18ba8575a989f80503ec6c55901eab68efcd3d28dcb7030ac1e842308b7e7"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/room/masks/title.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/room/masks/titleAndType.png": {
+      "fingerprint": "9688d4e5ce45d5a8904d9a0fd66bb527beaab2a27914151ba71e2dbc53408ff0",
+      "snapshot": {
+        "packages/frame-m15/src/room/masks/titleAndType.png": "4f2fb6807a12b71c5aaedf4bc57ef7e381fb95e3bd1331200b103dcd7cc6e0eb"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/room/masks/titleAndType.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/room/masks/type.png": {
+      "fingerprint": "588c2d30aa6075cba92d81e7bdadb7050f1baab5892da390a0f128953145abf4",
+      "snapshot": {
+        "packages/frame-m15/src/room/masks/type.png": "e2f686eabf07f717ecdaef2464e50adea1fc10c793d5f21587b4ed1ba4b8294d"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/room/masks/type.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/room/r.png": {
+      "fingerprint": "0c2cba65b55b2529c323873f79f2109884722a9196c22b3e1c8ef35b04a10ddf",
+      "snapshot": {
+        "packages/frame-m15/src/room/r.png": "d1e391c6e3f2066bafaa08f1286c2e601c191540661bcd147c003ccc8a5be792"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/room/r.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/room/u.png": {
+      "fingerprint": "dc6666d8f1ac219dd06d0f55773fd3f32853a2223d9afb24a27756ecb9950132",
+      "snapshot": {
+        "packages/frame-m15/src/room/u.png": "63483a374fa86b6b538395dd9224372cf46db3d35c65242a1b143df5c6ff677b"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/room/u.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/room/w.png": {
+      "fingerprint": "a545f657c71f6daa3f517937eff856dfd91b4f98503e3cdf98844bbf4aaf9546",
+      "snapshot": {
+        "packages/frame-m15/src/room/w.png": "1cdb8b36761c5c1b6c56ace2e4ec7afd39ce3c280b44caf273516fae06cc42d0"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/room/w.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/regular/masks/noBorder.png": {
+      "fingerprint": "bb32c1c6a10f5a4c959c3576dc836be48359d3ddd8abba84567fd035ca3c73bd",
+      "snapshot": {
+        "packages/frame-m15/src/saga/regular/masks/noBorder.png": "06268644b7ffef37d5822bf85bacc7d4150cf74272cf683fc65b8f5a1c6f359a"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/regular/masks/noBorder.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/split/fuse/masks/noBorder.png": {
+      "fingerprint": "abda0269dea01a8482df58efe6dc848c5f4b822798f9aca3c2b0d903ed1d1682",
+      "snapshot": {
+        "packages/frame-m15/src/split/fuse/masks/noBorder.png": "a5324876aa9b618aaa18362c380388f342526cace03185fa6996d7d78274b0b0"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/fuse/masks/noBorder.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/split/masks/noBorder.png": {
+      "fingerprint": "473bb0fc5661facf50633fdb9c03f7d515905c775c38bf8b63628c3dbbfc5fa5",
+      "snapshot": {
+        "packages/frame-m15/src/split/masks/noBorder.png": "f5509d1f8e7fbf8088cdea89bfcb829ce79979d90b98e9f48a1a348ddacc4fb0"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/split/masks/noBorder.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/station/L.png": {
+      "fingerprint": "0ac576c27e219320a681219a299a6c07a47cb3fa2fa3a9afad9da6f64614bdfb",
+      "snapshot": {
+        "packages/frame-m15/src/station/L.png": "61df916b62c07c795c2e8e0bfcc2252a8b93bc507bfbe116e747a64e0dbbbae1"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/station/L.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/station/a.png": {
+      "fingerprint": "9f3a3e5af8337dc8d8affde9e9e91249838caa68ee2053d3d138af90980861e2",
+      "snapshot": {
+        "packages/frame-m15/src/station/a.png": "3062d4f27d6d29f65cf7ebbc13855937547207fcd164b3c5e8f7d397895e9a97"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/station/a.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/station/b.png": {
+      "fingerprint": "60e1ae7ef54b50e9617858e858da007f5c582484657234b3e42f369ed45f8ffc",
+      "snapshot": {
+        "packages/frame-m15/src/station/b.png": "cd068a15f9c17474bc8896fe3db8f7953e507aca46da64e68ef83f42f8e91eaf"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/station/b.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/station/badges/a.png": {
+      "fingerprint": "640e220b67f2e63df60040e13051f038d392583b6b8e14b42de32277ea202105",
+      "snapshot": {
+        "packages/frame-m15/src/station/badges/a.png": "b962879e9159a5f2bc6c7af7d7403101f589d1dee8991ea15604c016275b4972"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/station/badges/a.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/station/badges/b.png": {
+      "fingerprint": "bd114eafba48f58b6c9ddf7124f3adfffee63fcb46ae9cc60b8a611b6cf6c9e2",
+      "snapshot": {
+        "packages/frame-m15/src/station/badges/b.png": "56951bd73729fe55d83a06d06007c93b8277fb913b24ff5e6dacb74525ae1564"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/station/badges/b.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/station/badges/c.png": {
+      "fingerprint": "67d2bd919cd17fce425ce5bd4edf22c4d41185a25dcf0a86481ba2d4ed89a4e8",
+      "snapshot": {
+        "packages/frame-m15/src/station/badges/c.png": "b962879e9159a5f2bc6c7af7d7403101f589d1dee8991ea15604c016275b4972"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/station/badges/c.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/station/badges/g.png": {
+      "fingerprint": "5355e3f8fb28237f6ab55be01d556d0e76d1ab0c7357e45d7c2e70603c0cead6",
+      "snapshot": {
+        "packages/frame-m15/src/station/badges/g.png": "5f9eb53f90f2f81a2f9ce22001c228c642bc241e49abe7033f056d64119ec605"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/station/badges/g.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/station/badges/index.ts": {
+      "fingerprint": "75181bb050b298a430c770035b1c01a1e756ac5304158cc2f1ff602d3ab03136",
+      "snapshot": {
+        "packages/frame-m15/src/station/badges/index.ts": "b0036a12887c1608da961cc24d0d498eb2351d9d2cf6ec828a6732c1eed8b28a"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/station/badges/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/station/badges/m.png": {
+      "fingerprint": "ed6c4d50537f1a6a6f473dca431ee0b1b62fc01fcb960f9183a3401517ea58a2",
+      "snapshot": {
+        "packages/frame-m15/src/station/badges/m.png": "693ea29e9372fbad55297a141dc9dd521289dc490feabe08ebdc29b894941e4b"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/station/badges/m.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/station/badges/r.png": {
+      "fingerprint": "01cfccafdd68cb62aa3148d16f214b3628221223d0c8aa56ba969493700f9271",
+      "snapshot": {
+        "packages/frame-m15/src/station/badges/r.png": "3038ded2e027383e4cb6a95f7cf53fd1ccecb46e81c2cca84f80f57f0fa70fe6"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/station/badges/r.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/station/badges/u.png": {
+      "fingerprint": "1b7052090880681f813dd5ee65b03b5d2076eb01d7e77fba6ac282e89ee94d2d",
+      "snapshot": {
+        "packages/frame-m15/src/station/badges/u.png": "b695c215ecfd495ea880188c979496f81eda62efad5e13a550b1165f2536e47b"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/station/badges/u.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/station/badges/w.png": {
+      "fingerprint": "9319d1e7cd7937d8e9bd90d824a3f75667d691422c248e9b4fa185f4f08b6666",
+      "snapshot": {
+        "packages/frame-m15/src/station/badges/w.png": "51544ca5a237c740e0687a26522f2a0d3a47d197a3a520235393fe7054d38c26"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/station/badges/w.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/station/base.ts": {
+      "fingerprint": "e6109af8b5c5a5904f5ea9b5d140cb6d70384762b3f5ad250fd81a2f82517da5",
+      "snapshot": {
+        "packages/frame-m15/src/station/base.ts": "3c6f2fac36b0b9c148a380084d99bde79edcb32664e621855ff4b41aec7eafb0"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/station/base.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/station/config.ts": {
+      "fingerprint": "956095f19c43cdd5b02702cf37f0f5c3538cc2b60451d5fd905eccd114673e05",
+      "snapshot": {
+        "packages/frame-m15/src/station/config.ts": "8a6947747774c1ecca372a6ad21a05a8234168abd884ab042d0839ec43edbc69"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/station/config.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/station/g.png": {
+      "fingerprint": "0ac7a87e898fd7aa1b47b951be35e5ff5a1f819cd8489e12d6570598adc713cf",
+      "snapshot": {
+        "packages/frame-m15/src/station/g.png": "d96062a85261478b2b2a01ffbf6976308ad1b76db2deb09d3ef4d83c4b7fb635"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/station/g.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/station/m.png": {
+      "fingerprint": "8645a38a9a8c0c8b226b96f42bf8732006d9e5affe6ec1486bca572092a3d410",
+      "snapshot": {
+        "packages/frame-m15/src/station/m.png": "372c87b833f5f71ad5f1bd5c2e313d79e4ff6b27f55c5bc6fef6f2d7423278df"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/station/m.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/station/pt/a.png": {
+      "fingerprint": "c7e706c14c672f4e02a1a8e4585812585f86f8c0f7b8f95aa50c78c5323c6ec4",
+      "snapshot": {
+        "packages/frame-m15/src/station/pt/a.png": "61002ad4dd01fd25813c32da70f190d3c411639db9ab88ca40cc5087d0778410"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/station/pt/a.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/station/pt/b.png": {
+      "fingerprint": "b3e58bcf282fc86cfbae85d7f6e867a5d2377f34b8c806fbdc0dc36c3c9fd3d0",
+      "snapshot": {
+        "packages/frame-m15/src/station/pt/b.png": "9691e7829191a4921c9183952ddf71f029c9000f33b001d2ef0aa4f24f031fc0"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/station/pt/b.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/station/pt/c.png": {
+      "fingerprint": "fb78617797bf4d129cbcc77f7571d7590fe21e2cd8757df1140ead6a131daa41",
+      "snapshot": {
+        "packages/frame-m15/src/station/pt/c.png": "61002ad4dd01fd25813c32da70f190d3c411639db9ab88ca40cc5087d0778410"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/station/pt/c.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/station/pt/g.png": {
+      "fingerprint": "e7a5628049dd6b50b70490919d4f22c600192327b93f91594dafd108f9fa4f86",
+      "snapshot": {
+        "packages/frame-m15/src/station/pt/g.png": "1f9b0b06a6abdae468eb9ce9a53103a8b871214eeb9c2344d9c4167c5bd3684c"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/station/pt/g.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/station/pt/index.ts": {
+      "fingerprint": "3f8c033e3dce20a47c03643596f13a12ee0eec38afa1c3c90c551b3f6a2fb324",
+      "snapshot": {
+        "packages/frame-m15/src/station/pt/index.ts": "b0036a12887c1608da961cc24d0d498eb2351d9d2cf6ec828a6732c1eed8b28a"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/station/pt/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/station/pt/m.png": {
+      "fingerprint": "18a943937c48bb4e8cbc7ca6dedecebe981e048b92cf3ef06c9438eaa1b01d9a",
+      "snapshot": {
+        "packages/frame-m15/src/station/pt/m.png": "fea3308ce3b01a1e02924918a6549ac4be726e49518f96ed605b9d5823a9c1b4"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/station/pt/m.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/station/pt/r.png": {
+      "fingerprint": "848d091af0e84dedfd7815031ba5ca97937cfdad0bbcc83e646ea3e64b533e34",
+      "snapshot": {
+        "packages/frame-m15/src/station/pt/r.png": "59a0ceae072de1cc1e39e75ca4a3a6398c4efd6a0920c102edec2856468a3dbc"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/station/pt/r.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/station/pt/u.png": {
+      "fingerprint": "f9accbed6451484a70b332ff78b0cd105e06cf580a38c66f87cb441676948b3d",
+      "snapshot": {
+        "packages/frame-m15/src/station/pt/u.png": "19bf031ba4b33334e6f7f59a4377c38fd77f26beb7de1441fda07063b7109888"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/station/pt/u.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/station/pt/w.png": {
+      "fingerprint": "0ead3a843a6aa05592439f2b821a1c81522152093077fa808a6cd0e97b34c000",
+      "snapshot": {
+        "packages/frame-m15/src/station/pt/w.png": "4a715706c5d5ab2b349a61b634994f3684e2cebc8e6b2cc19815d430f2e4181b"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/station/pt/w.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/station/r.png": {
+      "fingerprint": "4881c30ee8b19967e55586a5c164cb08dbc0bf65a3beeff4e9738fe135dfa3bd",
+      "snapshot": {
+        "packages/frame-m15/src/station/r.png": "7d2ec613de77bb5ef6a6329be7a54394d93b4a137545bc6b35c43cd2910ded31"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/station/r.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/station/u.png": {
+      "fingerprint": "da1be9f1ef4d3abf6581e8d557ffd055537158f3d7067a02b57aa3d90df5191a",
+      "snapshot": {
+        "packages/frame-m15/src/station/u.png": "16db476d777c5496ec795cf22cbf7a0f7745208d3a68e8ed6c017d37f39ed4d2"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/station/u.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/station/w.png": {
+      "fingerprint": "c35d238db2d2866e0f111f9302e03d347513113d0f218155ccf8261f9157e2a4",
+      "snapshot": {
+        "packages/frame-m15/src/station/w.png": "426e5489461542f0115d9f417a3d73583cc9b63028148bf4a5ca72965b4c376d"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/station/w.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/masks/noBorder.png": {
+      "fingerprint": "e1f1063fa34bb7dd3b641889aace545e2533949cd685651a2e2c134079c4a72f",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/masks/noBorder.png": "f6538be69a0a778a37b23137f48b827b24b43de4a248287b636d1024e2efd2d1"
+      },
+      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "outcome": "no-change",
+      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/masks/noBorder.png at 5f5a842d9407489a9441c439493a35344b644eed"
       ]
     }
   }
