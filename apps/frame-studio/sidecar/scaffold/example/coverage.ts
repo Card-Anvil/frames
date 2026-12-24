@@ -28,6 +28,12 @@ const EXEMPT_FIELDS: Readonly<Record<string, string>> = {
   devoidArt: "newer than the frame-kit the template pins",
   bandFade: "newer than the frame-kit the template pins",
   adventureTitleAndType: "newer than the frame-kit the template pins",
+  tokenTitlePair: "newer than the frame-kit the template pins",
+  tokenTitleNyx: "newer than the frame-kit the template pins",
+  titleNyx: "newer than the frame-kit the template pins",
+  sectionHeading: "newer than the frame-kit the template pins",
+  heading: "newer than the frame-kit the template pins",
+  reminderFontSize: "newer than the frame-kit the template pins",
 };
 
 /** Layouts the example does not draw, and why. Every other layout must be in it. */
@@ -300,7 +306,10 @@ export function unusedOptions(
             });
           }
         }
-        visit(field, `${path}.${name}`);
+        // What only a field left out holds is left out with it.
+        if (!(name in EXEMPT_FIELDS)) {
+          visit(field, `${path}.${name}`);
+        }
       }
       if (catchall) {
         visit(catchall, `${path}.*`);

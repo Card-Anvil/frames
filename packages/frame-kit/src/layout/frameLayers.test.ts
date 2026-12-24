@@ -7,6 +7,7 @@ import {
   familyFor,
   frameDetailsFor,
   orderColors,
+  overlayMasks,
   pinlineColors,
   printedColorOrder,
   selectFrameLayers,
@@ -560,6 +561,28 @@ describe("selectStorybookFrameLayers", () => {
 
   it("gives a colourless adventure the card's colours", () => {
     expect(storybook({ colors: ["u"] }, "").overlays).toBeUndefined();
+  });
+});
+
+describe("overlayMasks", () => {
+  const second = { mask: "rules", secondaryMask: "rightHalf" } as const;
+
+  it("fades a text box's second colour through the layout's own mask", () => {
+    expect(overlayMasks(second, { rulesRight: "column" })).toEqual({
+      mask: "rulesRight",
+    });
+  });
+
+  it("halves it at the middle of the sheet without one", () => {
+    expect(overlayMasks(second, {})).toEqual(second);
+    expect(overlayMasks(second, undefined)).toEqual(second);
+  });
+
+  it("leaves the first colour, and any other section, alone", () => {
+    const masks = { rulesRight: "column" };
+    expect(overlayMasks({ mask: "rules" }, masks)).toEqual({ mask: "rules" });
+    const pinlines = { ...second, mask: "pinlines" } as const;
+    expect(overlayMasks(pinlines, masks)).toEqual(pinlines);
   });
 });
 

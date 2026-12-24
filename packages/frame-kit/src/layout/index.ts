@@ -88,6 +88,7 @@ export {
   selectFrameLayers,
   selectStorybookFrameLayers,
   splitTwoColor,
+  overlayMasks,
 } from "./frameLayers.js";
 export {
   type PaintStop,

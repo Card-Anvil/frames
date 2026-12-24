@@ -559,6 +559,27 @@ export const SectionRenderConfigSchema = z.object({
    */
   skipReminder: z.boolean().optional(),
   /**
+   * The largest size that reminder is drawn at, in points: printed Classes
+   * set it at one size, however large their levels' text is. Without it, it
+   * is the size of the rest.
+   */
+  reminderFontSize: z.number().positive().optional(),
+  /**
+   * Where `frameAssets.sectionHeading` goes, and how a Class's level line
+   * ("{2}{U}: Level 2") is set in it: the cost from the `abilities` box's left
+   * edge, the level against its right one. Needed for the bar to be drawn.
+   */
+  heading: z
+    .object({
+      /** The bar's left edge on the sheet. It is drawn at its own size. */
+      x: z.number(),
+      /** How far below the bar's top the line's baseline is, in px. */
+      baseline: z.number(),
+      /** The line's size, in points, whatever size the levels' text is. */
+      fontSize: z.number().positive(),
+    })
+    .optional(),
+  /**
    * How the column is spaced, for a frame whose printings are spaced
    * otherwise than Card Anvil sets them. Card Anvil spaces a station card as
    * printed ones are measured: lines 1.315 of the font size, a blank line

@@ -1,4 +1,8 @@
-import type { FrameColor, FrameRef } from "../schema/frameAssets.js";
+import type {
+  FrameColor,
+  FrameRef,
+  LayoutMasks,
+} from "../schema/frameAssets.js";
 // Types only: the resolver imports this module's colour helpers.
 import type { ResolvedSectionColors, SectionColor } from "./sectionColors.js";
 
@@ -279,6 +283,20 @@ function maskOverlays(
   return baseRef !== undefined && sameRef(ref, baseRef)
     ? []
     : [{ frame: ref, mask, preserveAlpha: true }];
+}
+
+/**
+ * The masks an overlay is drawn through on a layout with `masks`: its own,
+ * but for a text box's second colour, which fades in through the layout's
+ * `rulesRight` where it has one.
+ */
+export function overlayMasks(
+  { mask, secondaryMask }: Pick<FrameOverlay, "mask" | "secondaryMask">,
+  masks: LayoutMasks | undefined,
+): Pick<FrameOverlay, "mask" | "secondaryMask"> {
+  return mask === "rules" && secondaryMask && masks?.rulesRight
+    ? { mask: "rulesRight" }
+    : { mask, ...(secondaryMask && { secondaryMask }) };
 }
 
 /**

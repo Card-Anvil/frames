@@ -169,8 +169,31 @@ export const FrameAssetsSchema = z.object({
   pt: ColorSetSchema.optional(),
   crown: CrownAssetsSchema.optional(),
   nickname: ColorSetSchema.optional(),
-  /** Token name-plate banner, drawn over the frame in place of the normal title. */
+  /**
+   * A token's name bar. Where the layout has a `title` mask, it takes the place
+   * of the frame's own under that mask, see-through parts included, and a
+   * two-color hybrid's fades from one color's to the other's. Without one, it
+   * is drawn over the frame.
+   */
   tokenTitle: ColorSetSchema.optional(),
+  /**
+   * `tokenTitle` for a color beside another on a two-color hybrid, for those
+   * that differ: white's bar is light where it is alone, but darkens toward
+   * the name beside another color, as every other's does.
+   */
+  tokenTitlePair: ColorSetSchema.optional(),
+  /**
+   * `tokenTitle` for an enchantment token, starry as its frame's border would
+   * be, unless a `nyxTitle` setting is `"off"`. A color left out keeps its
+   * `tokenTitle`.
+   */
+  tokenTitleNyx: ColorSetSchema.optional(),
+  /**
+   * Stars for the name bar of any other enchantment: one see-through image,
+   * laid over the bar of any color inside the `title` mask. Drawn only where
+   * a `nyxTitle` setting is `"all enchantments"`, as only tokens print it.
+   */
+  titleNyx: AssetUrlSchema.optional(),
   /** Crown black backing strip. */
   black: AssetUrlSchema.optional(),
   planeswalker: PlaneswalkerAssetConfigSchema.optional(),
@@ -183,6 +206,14 @@ export const FrameAssetsSchema = z.object({
    * Without it the sections keep only their gaps.
    */
   sectionDivider: AssetUrlSchema.optional(),
+  /**
+   * The bar a Class prints above each level after the first, with the level's
+   * cost and number set in it, in place of the `sectionDivider` there. One
+   * image for every color, see-through where the text box shows, placed by
+   * the layout's `sectionConfig.heading`. Without it, a level's line is the
+   * first of its text.
+   */
+  sectionHeading: AssetUrlSchema.optional(),
   /** Extended-art overlay drawn on top of the masked frame. */
   extendedOverlay: AssetUrlSchema.optional(),
   /**
@@ -315,7 +346,9 @@ export const LayoutMasksSchema = z.object({
    * colour over the first through `rulesRight`/`adventureRulesRight`, a copy
    * of the page's mask faded in towards its right edge. A layout that ships
    * `adventureRules` has its pages coloured this way — see
-   * `selectStorybookFrameLayers`.
+   * `selectStorybookFrameLayers`. Any other layout that ships `rulesRight`
+   * fades a two-colour text box through it, in place of `rightHalf`: for a
+   * box that does not straddle the middle of the sheet, as a Saga's column.
    */
   rulesRight: AssetUrlSchema.optional(),
   adventureRules: AssetUrlSchema.optional(),
