@@ -300,6 +300,17 @@ describe("M15 frame", () => {
     });
   });
 
+  it("ships a snow frame for every color a snow card can be", () => {
+    const { frameAssets } = m15Frame.config.layouts.normal;
+    const colors = ["b", "g", "m", "r", "u", "w"];
+    expect(Object.keys(frameAssets.snow ?? {}).sort()).toEqual(
+      [...colors, "a", "l"].sort(),
+    );
+    expect(Object.keys(frameAssets.snowLand ?? {}).sort()).toEqual(colors);
+    expect(m15Frame.templateSettings.useSnowFrame.defaultValue).toBe(true);
+    expect(regularLayoutConfig.frameAssets.snow).toBeUndefined();
+  });
+
   // Its other layouts, and the frames built from this one, are other shapes.
   it("keeps the normal devoid frames out of the config others spread", () => {
     expect(regularLayoutConfig.frameAssets.devoid).toBeUndefined();
