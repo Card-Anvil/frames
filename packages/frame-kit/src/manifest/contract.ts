@@ -15,6 +15,14 @@ import { FrameSchema } from "../schema/frame.js";
  *   render with reduced fidelity.
  *
  * Version history:
+ * - 1.33: added the optional frame assets `basicLandMark` and
+ *   `snowBasicLandMark`, the mana symbol a basic land has in its text box, with
+ *   the `useBasicLandMark` setting that turns it off, and `snowTokenTitle`, a
+ *   snow token's name bar. An older app sets a basic land's rules text there,
+ *   and gives a snow token the name bar of any other. Also `backCrownConfig`
+ *   on a layout, where a back face's crown goes; an older app puts it where the
+ *   front's does. A meld card is now drawn with the `meld` layout: a part as
+ *   its front, and the card its parts make as its back.
  * - 1.32: added the optional frame assets `snow`, `snowLand` and `snowPt`, the
  *   frames and power and toughness plates of cards with "Snow" in their type
  *   line, the `useSnowFrame` setting that turns them off, and the `snow`
@@ -168,7 +176,7 @@ import { FrameSchema } from "../schema/frame.js";
  * - 1.2: added the optional `mask` asset URL on text boxes (shaped text).
  * - 1.1: added the optional `license` field on the manifest.
  */
-export const CONTRACT_VERSION = "1.32";
+export const CONTRACT_VERSION = "1.33";
 
 /** The only manifest kind any loader understands today. */
 export const DECLARATIVE_KIND = "declarative";

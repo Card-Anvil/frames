@@ -1,6 +1,10 @@
 import { describe, expect, it } from "vitest";
 
-import { isCompanionCard, isMiracleCard } from "./treatments.js";
+import {
+  basicLandMarkColor,
+  isCompanionCard,
+  isMiracleCard,
+} from "./treatments.js";
 
 describe("isMiracleCard", () => {
   it("takes Scryfall's frame effect", () => {
@@ -39,5 +43,44 @@ describe("isCompanionCard", () => {
     const oracleText = "Reveal a companion from outside the game.";
     expect(isCompanionCard({ oracleText })).toBe(false);
     expect(isCompanionCard({})).toBe(false);
+  });
+});
+
+describe("basicLandMarkColor", () => {
+  it.each([
+    ["Basic Land — Plains", "({T}: Add {W}.)", "w"],
+    ["Basic Land — Island", "({T}: Add {U}.)", "u"],
+    ["Basic Land — Swamp", "", "b"],
+    ["Basic Land — Mountain", "({T}: Добавьте {R}.)", "r"],
+    ["Basic Snow Land — Forest", "G", "g"],
+    ["Basic Land", "{T}: Add {C}.", "c"],
+  ])("gives %s with %j its symbol", (typeLine, oracleText, color) => {
+    expect(basicLandMarkColor({ typeLine, oracleText })).toBe(color);
+  });
+
+  it("gives none to a card that isn't a basic land", () => {
+    const oracleText = "({T}: Add {G} or {W}.)";
+    expect(
+      basicLandMarkColor({ typeLine: "Land — Forest Plains", oracleText }),
+    ).toBeUndefined();
+    expect(
+      basicLandMarkColor({ typeLine: "Land", oracleText: "{T}: Add {C}." }),
+    ).toBeUndefined();
+  });
+
+  it("gives none to a basic land with text of its own", () => {
+    const typeLine = "Basic Land — Forest";
+    expect(
+      basicLandMarkColor({ typeLine, oracleText: "{T}: Add {G}{G}." }),
+    ).toBeUndefined();
+    expect(
+      basicLandMarkColor({ typeLine, flavorText: "Quiet, but for the owls." }),
+    ).toBeUndefined();
+  });
+
+  it("gives none to a basic land of two types", () => {
+    expect(
+      basicLandMarkColor({ typeLine: "Basic Land — Forest Plains" }),
+    ).toBeUndefined();
   });
 });

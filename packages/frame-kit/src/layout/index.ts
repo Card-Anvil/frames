@@ -123,8 +123,12 @@ export {
 } from "./powerToughnessRow.js";
 export { rulesSlideOffset, slideBoxes } from "./rulesSlide.js";
 export { isSnowCard, usesSnowFrames, withSnowFrames } from "./snow.js";
-export { isCompanionCard, isMiracleCard } from "./treatments.js";
-export type { TreatmentSource } from "./treatments.js";
+export {
+  basicLandMarkColor,
+  isCompanionCard,
+  isMiracleCard,
+} from "./treatments.js";
+export type { BasicLandSource, TreatmentSource } from "./treatments.js";
 export {
   type TypeLineDashLayout,
   type TypeLineDashMetrics,

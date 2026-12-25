@@ -54,6 +54,34 @@ describe("withSnowFrames", () => {
     expect(drawn.pt).toEqual({ u: "pt/u", m: "pt/dark/m" });
   });
 
+  it("swaps a basic land's mana symbol", () => {
+    const drawn = withSnowFrames(
+      { ...assets, basicLandMark: { u: "u" }, snowBasicLandMark: { u: "s/u" } },
+      "Basic Snow Land — Island",
+    );
+    expect(drawn.basicLandMark).toEqual({ u: "s/u" });
+  });
+
+  it("gives a snow token one name bar, starry or beside another color", () => {
+    const token = {
+      ...assets,
+      tokenTitle: { u: "bar/u", l: "bar/l" },
+      tokenTitlePair: { u: "bar/pair/u" },
+      tokenTitleNyx: { u: "bar/nyx/u" },
+    };
+    const drawn = withSnowFrames(
+      { ...token, snowTokenTitle: { u: "bar/snow/u" } },
+      "Token Snow Enchantment",
+    );
+    expect(drawn.tokenTitle).toEqual({ u: "bar/snow/u", l: "bar/l" });
+    expect(drawn.tokenTitlePair).toBeUndefined();
+    expect(drawn.tokenTitleNyx).toBeUndefined();
+    // Without snow bars a snow token keeps those it has.
+    expect(withSnowFrames(token, "Token Snow Enchantment").tokenTitleNyx).toBe(
+      token.tokenTitleNyx,
+    );
+  });
+
   it("leaves everything else alone", () => {
     const { snow: _snow, snowLand: _snowLand, ...plain } = assets;
     expect(withSnowFrames(assets, "Creature — Giant")).toBe(assets);
