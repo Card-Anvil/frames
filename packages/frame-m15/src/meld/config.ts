@@ -1,4 +1,9 @@
-import { CardBoxes, LayoutConfig, omit } from "@cardanvil/frame-kit";
+import {
+  CardBoxes,
+  LayoutConfig,
+  omit,
+  TemplateSettingsConfig,
+} from "@cardanvil/frame-kit";
 
 import { regularLayoutConfig, seeThroughArt } from "../regular/config";
 import * as pt from "../regular/pt";
@@ -10,9 +15,10 @@ import * as resultBase from "./result";
 import * as resultMasks from "./result/masks";
 
 // The parts of a meld card are the front of a double-faced card, with an icon of
-// their own. The card they make, printed across both their backs, is drawn whole
-// here, as its own Scryfall image is: a token's frame, with the art behind it and
-// no line down its sides, and the dark bars of a back.
+// their own. The card they make is drawn whole here, as its own Scryfall image
+// is: a token's frame, with the art behind it and no line down its sides, and the
+// dark bars of a back. Printed across both parts' backs it is this same card,
+// larger, so Card Anvil cuts each back's half out of it.
 
 const regular = regularLayoutConfig;
 
@@ -31,6 +37,20 @@ const resultBoxes: CardBoxes = {
     pt: { ...darkBoxes.pt, overrides: [blackOnColorless] },
   }),
 };
+
+/**
+ * What a part has on its back: half of the card it makes, as printed, or with
+ * this on the whole of it, at the size of any other card.
+ */
+export const meldBackSettings = {
+  useFullMeldBack: {
+    type: "boolean",
+    label: "Full Melded Card On Backs",
+    helperText:
+      "Puts the whole melded card on the back of each part, at normal size, in place of the half printed there.",
+    defaultValue: false,
+  },
+} as const satisfies TemplateSettingsConfig;
 
 export const meldLayoutConfig: LayoutConfig = {
   ...omit(transformLayoutConfig, [
