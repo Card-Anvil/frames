@@ -170,6 +170,12 @@ export const FrameAssetsSchema = z.object({
   /** As `snow`, for lands: these take the place of `land`'s frames. */
   snowLand: ColorSetSchema.optional(),
   /**
+   * As `snow`, for the power and toughness plate: these take the place of
+   * `pt`'s. For a back face whose own plate is dark and whose snow frames are
+   * light.
+   */
+  snowPt: ColorSetSchema.optional(),
+  /**
    * Textless creature variant of the base frames — has a baked-in PT plate
    * notch, used instead of `base` when the card has power/toughness (see
    * `renderCardToCanvas`).

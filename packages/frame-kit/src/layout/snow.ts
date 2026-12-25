@@ -11,9 +11,29 @@ export function isSnowCard(typeLine: string): boolean {
 }
 
 /**
- * The frame art to draw a card with: `assets`, and for a snow card its `snow`
- * and `snowLand` frames in place of `base` and `land`, color by color. A color
- * with no snow frame keeps its ordinary one.
+ * Whether a face is drawn in snow frames: it is a snow card's, the setting is
+ * on, and `assets` has snow frames to draw it in. This is what a `snow`
+ * condition matches (see `OverrideState`).
+ *
+ * @param typeLine - The type line of the face being drawn
+ * @param useSnowFrame - The `useSnowFrame` setting
+ */
+export function usesSnowFrames(
+  assets: FrameAssets,
+  typeLine: string,
+  useSnowFrame = true,
+): boolean {
+  return (
+    useSnowFrame &&
+    (assets.snow !== undefined || assets.snowLand !== undefined) &&
+    isSnowCard(typeLine)
+  );
+}
+
+/**
+ * The frame art to draw a card with: `assets`, and for a snow card its `snow`,
+ * `snowLand` and `snowPt` art in place of `base`, `land` and `pt`, color by
+ * color. A color with no snow frame keeps its ordinary one.
  *
  * A snow enchantment prints in the snow frame rather than the starry one, so
  * the nyx frames and crown insert are left out as well.
@@ -29,11 +49,7 @@ export function withSnowFrames(
   typeLine: string,
   useSnowFrame = true,
 ): FrameAssets {
-  if (
-    !useSnowFrame ||
-    (assets.snow === undefined && assets.snowLand === undefined) ||
-    !isSnowCard(typeLine)
-  ) {
+  if (!usesSnowFrames(assets, typeLine, useSnowFrame)) {
     return assets;
   }
   const { nyx: _nyx, crown, ...rest } = assets;
@@ -44,6 +60,7 @@ export function withSnowFrames(
     ...((assets.land ?? assets.snowLand) && {
       land: { ...assets.land, ...assets.snowLand },
     }),
+    ...(assets.snowPt && { pt: { ...assets.pt, ...assets.snowPt } }),
     ...(crown && { crown: crowns }),
   };
 }
