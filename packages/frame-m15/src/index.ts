@@ -14,13 +14,20 @@ import { adventureLayoutConfig } from "./adventure/config";
 import { aftermathLayoutConfig } from "./aftermath/config";
 import { battleLayoutConfig } from "./battle/config";
 import { caseLayoutConfig, classLayoutConfig } from "./caseClass/config";
+import {
+  emblemLayoutConfig,
+  emblemStyleSettings,
+  emblemSymbolLayoutConfig,
+} from "./emblem/config";
 import { flipLayoutConfig } from "./flip/config";
 import { levelerLayoutConfig } from "./leveler/config";
 import { mdfcLayoutConfig } from "./mdfc/config";
+import { meldLayoutConfig } from "./meld/config";
 import { mutateLayoutConfig } from "./mutate/config";
 import { omenLayoutConfig } from "./omen/config";
 import { planeswalkerLayoutConfig } from "./planewalker/config";
 import { mdfcPlaneswalkerLayoutConfig } from "./planewalker/mdfc/config";
+import { meldPlaneswalkerLayoutConfig } from "./planewalker/meld/config";
 import {
   originTransformPlaneswalkerLayoutConfig,
   transformPlaneswalkerLayoutConfig,
@@ -107,6 +114,14 @@ export const defaultSettings = {
     label: "Use Companion Crown For Companions",
     defaultValue: true,
   },
+  /** The mana symbol a basic land has in its text box in place of rules. */
+  useBasicLandMark: {
+    type: "boolean",
+    label: "Show Mana Symbol On Basic Lands",
+    helperText:
+      "Off, a basic land has its reminder text there instead, as any land does.",
+    defaultValue: true,
+  },
   nyxTitle,
   /**
    * Off by default: `masks.border` colors only the region outside the
@@ -156,6 +171,10 @@ export const m15Frame = {
       ),
       token: withCollectorInfoDefaults(
         { ...tokenShortLayoutConfig, templateSettings: tokenSizeSettings },
+        defaultCollectorInfoBounds,
+      ),
+      emblem: withCollectorInfoDefaults(
+        { ...emblemLayoutConfig, templateSettings: emblemStyleSettings },
         defaultCollectorInfoBounds,
       ),
       mutate: withCollectorInfoDefaults(
@@ -242,6 +261,15 @@ export const m15Frame = {
         mdfcLayoutConfig,
         defaultCollectorInfoBounds,
       ),
+      // Its front is a part of a meld card, and its back the card they make.
+      meld: withCollectorInfoDefaults(
+        meldLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      meld_planeswalker: withCollectorInfoDefaults(
+        meldPlaneswalkerLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
       // The planeswalker face of a double-faced planeswalker; its other face,
       // when it is not one, is drawn through `transform` or `modal_dfc`.
       transform_planeswalker: withCollectorInfoDefaults(
@@ -296,6 +324,13 @@ export const m15Frame = {
       textless: {
         token: withCollectorInfoDefaults(
           tokenTextlessLayoutConfig,
+          defaultCollectorInfoBounds,
+        ),
+      },
+      // Named by the emblem layout's own setting.
+      symbol: {
+        emblem: withCollectorInfoDefaults(
+          emblemSymbolLayoutConfig,
           defaultCollectorInfoBounds,
         ),
       },

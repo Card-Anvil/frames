@@ -1,6 +1,8 @@
 import { CardBoxes, LayoutConfig } from "@cardanvil/frame-kit";
 
 import * as base from "./base";
+import * as basicMark from "./basicMark";
+import * as basicMarkSnow from "./basicMark/snow";
 import * as crowns from "./crowns";
 import * as crownCompanionInsert from "./crowns/companionInsert";
 import * as crownNyxInsert from "./crowns/nyxInsert";
@@ -113,8 +115,9 @@ export const regularLayoutConfig: LayoutConfig = {
 };
 
 /**
- * The `normal` layout. Its devoid and snow frames and its miracle art are kept
- * out of `regularLayoutConfig`, which frames of other shapes are built from.
+ * The `normal` layout. Its devoid and snow frames, its miracle art and its basic
+ * lands' mana symbols are kept out of `regularLayoutConfig`, which frames of
+ * other shapes are built from.
  */
 export const normalLayoutConfig: LayoutConfig = {
   ...regularLayoutConfig,
@@ -124,6 +127,8 @@ export const normalLayoutConfig: LayoutConfig = {
     snow,
     snowLand,
     miracle,
+    basicLandMark: basicMark,
+    snowBasicLandMark: basicMarkSnow,
   },
   devoidArt: seeThroughArt,
 };
