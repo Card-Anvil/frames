@@ -122,7 +122,7 @@ export {
   powerToughnessRow,
 } from "./powerToughnessRow.js";
 export { rulesSlideOffset, slideBoxes } from "./rulesSlide.js";
-export { isSnowCard, withSnowFrames } from "./snow.js";
+export { isSnowCard, usesSnowFrames, withSnowFrames } from "./snow.js";
 export {
   type TypeLineDashLayout,
   type TypeLineDashMetrics,

@@ -440,6 +440,19 @@ like the ones in `base` and `land`, and take their place on any card with "Snow"
 in its type line. Give the frame a `useSnowFrame` setting to let people turn them
 off.
 
+A back face usually has dark bars and white text, and a printed snow card's back
+has the same light bars as its front. `frameAssets.snowPt` swaps the plate under
+the power and toughness, and a box's `overrides` can match `snow`, which holds
+for a face drawn in its snow frames:
+
+```ts
+title: {
+  ...title,
+  color: "white",
+  overrides: [{ when: { snow: true }, style: { color: "black" } }],
+},
+```
+
 A layout with no `pinlines` mask cannot split a two-color card's pinlines, so
 it halves the base frame into the card's two colors instead. A rule that
 decides `base` stops that. Retro, whose two-color cards are printed on gold:
