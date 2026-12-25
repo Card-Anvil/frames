@@ -5,7 +5,7 @@ import type {
   CardColors,
   Gradient,
   OpacityStop,
-  TintedImage,
+  Tint,
 } from "../schema/paint.js";
 import { type OverrideState, overrideMatches } from "./boxOverrides.js";
 import { type RgbColor, parseNormalizedCssColor } from "./color.js";
@@ -205,14 +205,17 @@ export function paintedFor<
   };
 }
 
-/** The color a tinted image is painted for one card, if its palette has one. */
+/**
+ * The color a tinted image, or anything else with a `Tint`, is painted for one
+ * card, if its palette has one.
+ */
 export function tintColor(
-  image: TintedImage,
+  { color }: { readonly color: Tint },
   details: FrameDetails,
 ): string | undefined {
-  if (typeof image.color === "string") {
-    return image.color;
+  if (typeof color === "string") {
+    return color;
   }
-  const hexes = paletteColors(image.color, details);
-  return hexes[Math.min(image.color.part ?? 0, hexes.length - 1)];
+  const hexes = paletteColors(color, details);
+  return hexes[Math.min(color.part ?? 0, hexes.length - 1)];
 }

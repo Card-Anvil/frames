@@ -14,6 +14,7 @@ import {
   GradientSchema,
   HexColorSchema,
   SlidingBoxEnum,
+  TintSchema,
   TintedImageSchema,
   TypeLineDashSchema,
 } from "./paint.js";
@@ -534,6 +535,25 @@ export const PlaneswalkerRenderConfigSchema = z.object({
   plusCostOffsetY: z.number().optional(),
   minusCostOffsetY: z.number().optional(),
   zeroCostOffsetY: z.number().optional(),
+  /**
+   * The size of the loyalty costs, in px, on every badge alike. Without it,
+   * each is half as tall as its badge.
+   */
+  costFontSize: z.number().positive().optional(),
+  /**
+   * What the loyalty badges are painted, as a `tintedImages` color is: their
+   * own color is replaced and their alpha kept, so badge art that is one shape
+   * takes the card's color. Without it, and on a card its palette leaves out,
+   * they are drawn as they are. The starting loyalty is not one of them: tint
+   * its badge with `tintedImages`.
+   */
+  badgeColor: TintSchema.optional(),
+  /**
+   * How large the badges, their costs and their offsets are on a planeswalker
+   * with four or more abilities, against their size on any other. Defaults to
+   * 1.
+   */
+  tallBadgeScale: z.number().positive().optional(),
 });
 
 export type PlaneswalkerRenderConfig = z.infer<
