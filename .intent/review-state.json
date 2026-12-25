@@ -64,15 +64,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "92f5153761ff5fb35c74aa59cc50346fd788d42a681865e993ed592ada7860d6",
+      "fingerprint": "a18b96226e0baac51d032b7d70ebe6b17f5ffa895ea8246427b85ca0832c1300",
       "snapshot": {
-        "README.md": "9794ac5743f4e1cda4b409f1a78e96e805ece0111db0ccb65de82cceff340295"
+        "README.md": "5087d0d9619e49ae5bb3c20d2142cb697d1ab655a9d52343f230695827fcd2c9"
       },
-      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
       "outcome": "no-change",
-      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: README.md at 5f5a842d9407489a9441c439493a35344b644eed"
+        "Changed: README.md at b3df4243fe400011341ab192d547fdb884b256e1"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -196,27 +196,27 @@
       ]
     },
     "source:packages/frame-kit/src/layout/index.ts": {
-      "fingerprint": "334b632a56b5c92fe1e1e061f748aa39e6dc442cc2b8ffde241471e63d0e3f24",
+      "fingerprint": "a497490950cc031bd1e96f4af4c2ecd6471fd09bc1f4ba48aa94cf4302a7b1fc",
       "snapshot": {
-        "packages/frame-kit/src/layout/index.ts": "98e9c1cdb71d9240d70626941a089733ac329dec539de33bfc4ad9cb74457ef7"
+        "packages/frame-kit/src/layout/index.ts": "42fa0bfcc6575fc9736d343ed65a0c18bfe95585320a88404c7edb95775d0271"
       },
-      "head": "072ea2ccf07acb55dd1375abb16488d3c4901dbf",
+      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
       "outcome": "no-change",
-      "reason": "New frames, redrawn art, a setting and optional schema fields for tokens, Classes, Cases, transforming Sagas and double-faced planeswalkers; the PSD import steps and recipe format are unchanged.",
+      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/index.ts at 072ea2ccf07acb55dd1375abb16488d3c4901dbf"
+        "Changed: packages/frame-kit/src/layout/index.ts at b3df4243fe400011341ab192d547fdb884b256e1"
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "d680375eb9cb9bd214defb8f0bab3f58754f79e2b563ec963c11abdc5ce89afa",
+      "fingerprint": "e30f2cc6bc90821be9388886f7aad144a2d424878517e23608de7f05816dbe7e",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "700ea4937b094f6355dd7543ee00eb0c805aec6543e9436cf923e5e9c1a80fa6"
+        "packages/frame-kit/src/manifest/contract.ts": "8257cb0c6157bca916d91fb7a192deffb1d6150d455b08c657873cfed0ea61e1"
       },
-      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
       "outcome": "no-change",
-      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+        "Changed: packages/frame-kit/src/manifest/contract.ts at b3df4243fe400011341ab192d547fdb884b256e1"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
@@ -788,15 +788,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frameAssets.ts": {
-      "fingerprint": "71ab969d466c53833cfb0eb41cf2984a52086ac42eede764141acf077ca8b430",
+      "fingerprint": "5d1f14f117622fbe6ec067d3e4d96ea56bc7095e798d9c05046e29906bebfe3b",
       "snapshot": {
-        "packages/frame-kit/src/schema/frameAssets.ts": "a5425f86b4df680220c3b8f9f81ae343dffb2ec2efee40fa85232d876a7e9e10"
+        "packages/frame-kit/src/schema/frameAssets.ts": "d5c58c0238649156e908e33336e8ef2ec04fc321316aea4ae45026d1ce1785dc"
       },
-      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
       "outcome": "no-change",
-      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frameAssets.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+        "Changed: packages/frame-kit/src/schema/frameAssets.ts at b3df4243fe400011341ab192d547fdb884b256e1"
       ]
     },
     "source:packages/frame-kit/src/schema/layout.ts": {
@@ -6200,15 +6200,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/coverage.ts": {
-      "fingerprint": "4d5f667ca7f41828149efcfda80085ef4833eb5224af8cf03a2a0b5d4ee077ea",
+      "fingerprint": "3f5520747c3b62e850f457380fe65397b5434c6352264dffd4cf93082d677109",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "9e9e59c3c75b46da93afde0ad2d4bba7566da9c4643c7e5419b80af828ee48fa"
+        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "1cf7cc55fd42d3ea78ad5ed3640b36b0301414c96a5f189f19452f03153832fe"
       },
-      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
       "outcome": "no-change",
-      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at b3df4243fe400011341ab192d547fdb884b256e1"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/encodePng.test.ts": {
@@ -6668,27 +6668,27 @@
       ]
     },
     "source:packages/frame-m15/src/index.test.ts": {
-      "fingerprint": "4870164743e6cbdba1fa8ea981934d0a94af8616a0f8ae7c9664ab1e5b1979d3",
+      "fingerprint": "26b43e148099a920180e145bc7dfd2f1f393308e63d9a4aba898b72c0cbfda11",
       "snapshot": {
-        "packages/frame-m15/src/index.test.ts": "1cf65ed465887f1436984099c17a400386efd18e000e5154238abaa68b5ec934"
+        "packages/frame-m15/src/index.test.ts": "e7e316ec84729a5698d6e4ab7324b17e2940ece830d06f30302d4e67838d581c"
       },
-      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
       "outcome": "no-change",
-      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.test.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+        "Changed: packages/frame-m15/src/index.test.ts at b3df4243fe400011341ab192d547fdb884b256e1"
       ]
     },
     "source:packages/frame-m15/src/index.ts": {
-      "fingerprint": "05b7d5423cfdb2408b88227f2df104b4646fedb325074af88b00a287793fbc13",
+      "fingerprint": "45e71c68fe7824930fa41988873bd9122524fac9253788898b32abe747e448ef",
       "snapshot": {
-        "packages/frame-m15/src/index.ts": "cec1cb6b85860ecbc7090ada06afb0f3f315fb1940934eab4bc63242ca277ebc"
+        "packages/frame-m15/src/index.ts": "1368be9cda4a04dc7534db61e2c696d747a27260ae644c3d5480d5ec0513c06c"
       },
-      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
       "outcome": "no-change",
-      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+        "Changed: packages/frame-m15/src/index.ts at b3df4243fe400011341ab192d547fdb884b256e1"
       ]
     },
     "source:packages/frame-m15/src/mdfc/config.ts": {
@@ -11540,15 +11540,15 @@
       ]
     },
     "source:packages/frame-m15/src/regular/config.ts": {
-      "fingerprint": "f36f85609085f2a960e83a534080223bec81d3d1a276b3e5736463fa35ecb0b1",
+      "fingerprint": "53be31f7b3564fd44c17c47ffd8d87d74d53ee835efbb8d292b6e890046cd055",
       "snapshot": {
-        "packages/frame-m15/src/regular/config.ts": "c5ef169382f12dc1997eb88986cec97d8fe9a3cce4972b43315c2edbe257bf46"
+        "packages/frame-m15/src/regular/config.ts": "895e8f8e9f8eaba1b0f09840bb4750415c9e2c80d98d0fee19009bd7e7af8c2e"
       },
-      "head": "072ea2ccf07acb55dd1375abb16488d3c4901dbf",
+      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
       "outcome": "no-change",
-      "reason": "New frames, redrawn art, a setting and optional schema fields for tokens, Classes, Cases, transforming Sagas and double-faced planeswalkers; the PSD import steps and recipe format are unchanged.",
+      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/regular/config.ts at 072ea2ccf07acb55dd1375abb16488d3c4901dbf"
+        "Changed: packages/frame-m15/src/regular/config.ts at b3df4243fe400011341ab192d547fdb884b256e1"
       ]
     },
     "source:packages/frame-m15/src/regular/devoid/b.png": {
@@ -11756,15 +11756,15 @@
       ]
     },
     "source:packages/frame-extended/src/index.test.ts": {
-      "fingerprint": "b698b45dd94e40f66993f308f8c51544153e15a3072b947ae5280629aa6523e2",
+      "fingerprint": "7ff1a7b386c528b4efe00a3fa0ee378a475f858a2717253517c88d417000ce38",
       "snapshot": {
-        "packages/frame-extended/src/index.test.ts": "48526f500cd6870737f940780e63d10b1cb26b4e80e78d658d08b5a2170ea39c"
+        "packages/frame-extended/src/index.test.ts": "1b7ef1a4a969b30fba6ba9e4ac0b893265452498cc0ff69721665515ddd674c4"
       },
-      "head": "421ef79c6bcf649b6e42fe7d318fc251e4c38eae",
+      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
       "outcome": "no-change",
-      "reason": "Extended Art gained two settings for masks and crowns it already shares; the PSD import steps and recipe format are unchanged.",
+      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-extended/src/index.test.ts at 421ef79c6bcf649b6e42fe7d318fc251e4c38eae"
+        "Changed: packages/frame-extended/src/index.test.ts at b3df4243fe400011341ab192d547fdb884b256e1"
       ]
     },
     "source:packages/frame-extended/src/index.ts": {
@@ -22865,6 +22865,222 @@
       "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
       "evidence": [
         "Changed: packages/frame-m15/src/transform/regular/front/masks/noBorder.png at 5f5a842d9407489a9441c439493a35344b644eed"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/snow.test.ts": {
+      "fingerprint": "6327ae3fa499b5cb995f0a50fc8280e2a680c2d48c30fbe99751c3e0fd263f28",
+      "snapshot": {
+        "packages/frame-kit/src/layout/snow.test.ts": "9652c2e24781de03c4619740dba43ee8ed9b2ba50c5c92d6d3c8ac8a04ac1e2e"
+      },
+      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
+      "outcome": "no-change",
+      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/snow.test.ts at b3df4243fe400011341ab192d547fdb884b256e1"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/snow.ts": {
+      "fingerprint": "321274e0bc3db40d0aca6b3920d5d938498dfa6a01cc05727ccf1930b0c9e49f",
+      "snapshot": {
+        "packages/frame-kit/src/layout/snow.ts": "4a84cbf1eb5e7212a7e5f68690847af5c3618182e76308777308cb51edc5ed2e"
+      },
+      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
+      "outcome": "no-change",
+      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/snow.ts at b3df4243fe400011341ab192d547fdb884b256e1"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/snow/L.png": {
+      "fingerprint": "828416bee9583faa1e738b206e1c3efad444802940bec1cc765c7b3d1ce80a1e",
+      "snapshot": {
+        "packages/frame-m15/src/regular/snow/L.png": "9b5e9b1a22a3d847366585c9978279a4ebd0585a13f97166ceb30ba4647c01ea"
+      },
+      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
+      "outcome": "no-change",
+      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/snow/L.png at b3df4243fe400011341ab192d547fdb884b256e1"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/snow/a.png": {
+      "fingerprint": "b2b29831eca0443cba2202b12e51f3876b979fbb07106e628ee3faddf3d5b626",
+      "snapshot": {
+        "packages/frame-m15/src/regular/snow/a.png": "452d32e9e7b150b1395d5b83634e933b429306962187581b24d0d2943a261371"
+      },
+      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
+      "outcome": "no-change",
+      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/snow/a.png at b3df4243fe400011341ab192d547fdb884b256e1"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/snow/b.png": {
+      "fingerprint": "91908b0669854b4a241fd64f2f843a5ab49925816f23b4b93d1d4789b5cfda37",
+      "snapshot": {
+        "packages/frame-m15/src/regular/snow/b.png": "1386ee594a7b4a93f73ca5a96b385ae191a983bc4c7ce1da2136767bd818c761"
+      },
+      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
+      "outcome": "no-change",
+      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/snow/b.png at b3df4243fe400011341ab192d547fdb884b256e1"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/snow/g.png": {
+      "fingerprint": "55c5e1a00a3ee32e3e9927256f2f25253b9090f856b0ab15b4dd0d5c6678cbf0",
+      "snapshot": {
+        "packages/frame-m15/src/regular/snow/g.png": "0011a95757857a69326a6a8e564abf20d1b9c30c4ea64003dae67e0aa49fe06f"
+      },
+      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
+      "outcome": "no-change",
+      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/snow/g.png at b3df4243fe400011341ab192d547fdb884b256e1"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/snow/index.ts": {
+      "fingerprint": "a17d46dde84424ab5be0018db51b2c4220923c1c6aef1db831e7ca0fb201773d",
+      "snapshot": {
+        "packages/frame-m15/src/regular/snow/index.ts": "df7f2b05aff25d9ad34fc196f4565894d1202418fe54315071b2107edb535167"
+      },
+      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
+      "outcome": "no-change",
+      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/snow/index.ts at b3df4243fe400011341ab192d547fdb884b256e1"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/snow/land/b.png": {
+      "fingerprint": "c7b636b8f9c1bc10295baa31e405334b422fd2c54610d25dc54ee52d57a1c101",
+      "snapshot": {
+        "packages/frame-m15/src/regular/snow/land/b.png": "13df63c78382dbd88e64be476b41e7625da4b0777391704e8f17454b6069d583"
+      },
+      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
+      "outcome": "no-change",
+      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/snow/land/b.png at b3df4243fe400011341ab192d547fdb884b256e1"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/snow/land/g.png": {
+      "fingerprint": "529e3d412f8a24a0bad317a8b873d7009e05049c9a5099b6de5ee983702da099",
+      "snapshot": {
+        "packages/frame-m15/src/regular/snow/land/g.png": "16534cfa2730ae10db887df4ab332baaba74f095195758f4786ac1ef45e408d2"
+      },
+      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
+      "outcome": "no-change",
+      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/snow/land/g.png at b3df4243fe400011341ab192d547fdb884b256e1"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/snow/land/index.ts": {
+      "fingerprint": "70d381a43eb093156121108dc3953aa06fc686028eca3f1a74ad2028aab791c4",
+      "snapshot": {
+        "packages/frame-m15/src/regular/snow/land/index.ts": "cc4da8d63bf17c6bfea9d018812ebd4fab022a477bded2079757dcc49d73506c"
+      },
+      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
+      "outcome": "no-change",
+      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/snow/land/index.ts at b3df4243fe400011341ab192d547fdb884b256e1"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/snow/land/m.png": {
+      "fingerprint": "0348a152083ca95ae9d6c55670c01e634a41e0bd7f58f6a96054cb79b2d73dce",
+      "snapshot": {
+        "packages/frame-m15/src/regular/snow/land/m.png": "52466fa8597730c94315e569e786272cd09aec3ae67e5bd1898e2eea2adeb5e4"
+      },
+      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
+      "outcome": "no-change",
+      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/snow/land/m.png at b3df4243fe400011341ab192d547fdb884b256e1"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/snow/land/r.png": {
+      "fingerprint": "49a5c753bfe570a04731bc76a57f2eb66642e1e7dbc08959023b0e11ed7757ad",
+      "snapshot": {
+        "packages/frame-m15/src/regular/snow/land/r.png": "418fb10a931cabb9748170bbdb35a11cb09b8300c72fff07db5396ee61dced17"
+      },
+      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
+      "outcome": "no-change",
+      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/snow/land/r.png at b3df4243fe400011341ab192d547fdb884b256e1"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/snow/land/u.png": {
+      "fingerprint": "b78bd0f5be13f676ffd8426e3c3b3e727ec7242ca3d59be96395e19cabc031dd",
+      "snapshot": {
+        "packages/frame-m15/src/regular/snow/land/u.png": "650a3a94db8e35ab8bc89dffa99894f05db61bc6dd1e0de4c487b4ddf1267efa"
+      },
+      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
+      "outcome": "no-change",
+      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/snow/land/u.png at b3df4243fe400011341ab192d547fdb884b256e1"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/snow/land/w.png": {
+      "fingerprint": "fb202c9a68a42d535a23618004dc049b29f7a51d6c197907a129b42e03664080",
+      "snapshot": {
+        "packages/frame-m15/src/regular/snow/land/w.png": "6f5bf8e262b1225fd502f353b51de71e91dcf4b7513a2abced31176d4bc7c6c9"
+      },
+      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
+      "outcome": "no-change",
+      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/snow/land/w.png at b3df4243fe400011341ab192d547fdb884b256e1"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/snow/m.png": {
+      "fingerprint": "d788e3d9c3f1e5a38d30214db0359f2542dacd0b7bf20f7575181e6d1ce6b9d9",
+      "snapshot": {
+        "packages/frame-m15/src/regular/snow/m.png": "2fa5df294c31069b291e5b3d437f25eb43626e9b57ff5179c90c3c230586f6af"
+      },
+      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
+      "outcome": "no-change",
+      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/snow/m.png at b3df4243fe400011341ab192d547fdb884b256e1"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/snow/r.png": {
+      "fingerprint": "244a39c00b1c5535dbabbaae45f894a639b1edbed531ac6c55de213be1c9a45d",
+      "snapshot": {
+        "packages/frame-m15/src/regular/snow/r.png": "18a2ddf788f4adb8310d80aeb1ff21d0ed7a8c2c425e5b63319a3767be370ddc"
+      },
+      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
+      "outcome": "no-change",
+      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/snow/r.png at b3df4243fe400011341ab192d547fdb884b256e1"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/snow/u.png": {
+      "fingerprint": "2afa5749c1a7c938ec992c04813d55c721f6a81999e906b4dfd817560d28c9fc",
+      "snapshot": {
+        "packages/frame-m15/src/regular/snow/u.png": "6796555688c38f14faf6017cb852a4269965bb3c3f23719389f412398943552b"
+      },
+      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
+      "outcome": "no-change",
+      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/snow/u.png at b3df4243fe400011341ab192d547fdb884b256e1"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/snow/w.png": {
+      "fingerprint": "5bb052c16dbf15b4c3da846aae7751d73c3ae2bf6c5465b7946c76c063d1b0d1",
+      "snapshot": {
+        "packages/frame-m15/src/regular/snow/w.png": "09512ec35ae0fe5a40af65360da1255ad4449003b7c0ef82bd232706f2bd9516"
+      },
+      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
+      "outcome": "no-change",
+      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/snow/w.png at b3df4243fe400011341ab192d547fdb884b256e1"
       ]
     }
   }
