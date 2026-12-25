@@ -91,6 +91,19 @@ describe("Extended Art frame", () => {
     expect(extendedFrame.templateSettings.useSnowFrame.defaultValue).toBe(true);
   });
 
+  // Miracle cards are printed in Extended Art too, their rays cut with the
+  // frame beside the art.
+  it("lays M15's miracle art over its frame", () => {
+    const { frameAssets } = extendedFrame.config.layouts.normal;
+    expect(frameAssets.miracle).toBeDefined();
+    expect(frameAssets.miracle).toBe(
+      m15Frame.config.layouts.normal.frameAssets.miracle,
+    );
+    expect(extendedFrame.templateSettings.useMiracleFrame.defaultValue).toBe(
+      true,
+    );
+  });
+
   // The type bar is dark on every Extended Art card, a snow card's back too.
   it("draws double-faced snow cards in M15's, the type still in white", () => {
     const { transform, modal_dfc } = extendedFrame.config.layouts;

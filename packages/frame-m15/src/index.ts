@@ -95,6 +95,18 @@ export const defaultSettings = {
     label: "Use Snow Frame For Snow Cards",
     defaultValue: true,
   },
+  /** The rays and the point on the name bar of a card with a miracle cost. */
+  useMiracleFrame: {
+    type: "boolean",
+    label: "Use Miracle Frame For Miracle Cards",
+    defaultValue: true,
+  },
+  /** What a companion has inside its crown. */
+  useCompanionCrown: {
+    type: "boolean",
+    label: "Use Companion Crown For Companions",
+    defaultValue: true,
+  },
   nyxTitle,
   /**
    * Off by default: `masks.border` colors only the region outside the
