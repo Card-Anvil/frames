@@ -443,7 +443,8 @@ export const extendedTokenLayout = {
 
 // ---------------------------------------------------------------------------
 // A planeswalker with no bands behind its abilities, so the art shows through;
-// a rule is painted where each two meet, and the text is outlined.
+// a rule is painted where each two meet, and the text is outlined. Its badges
+// are painted in the card's color, with every cost at one size.
 
 export const openPlaneswalkerLayout = {
   ...planeswalkerLayout,
@@ -459,6 +460,8 @@ export const openPlaneswalkerLayout = {
   planeswalkerConfig: {
     ...planeswalkerConfig,
     abilityBacking: false,
+    badgeColor: { palette },
+    costFontSize: 110,
     abilityDivider: {
       x: 450,
       y: -6,

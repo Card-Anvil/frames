@@ -31,6 +31,18 @@ export const CardColorsSchema = z.object({
 
 export type CardColors = z.infer<typeof CardColorsSchema>;
 
+/**
+ * What an image's own color is replaced with: one color, or one of the card's
+ * (see `CardColorsSchema`). `part` 0 is the first, and a card with fewer
+ * colors paints its last.
+ */
+export const TintSchema = z.union([
+  HexColorSchema,
+  CardColorsSchema.extend({ part: z.number().int().min(0).optional() }),
+]);
+
+export type Tint = z.infer<typeof TintSchema>;
+
 /** One opacity along a gradient: `opacity` (0–1) at `at` (0 start, 1 end). */
 export const OpacityStopSchema = z.object({
   at: z.number().min(0).max(1),
@@ -97,14 +109,7 @@ export const TintedImageSchema = z.object({
   y: z.number(),
   width: z.number().optional(),
   height: z.number().optional(),
-  /**
-   * One color, or one of the card's (see `CardColorsSchema`): `part` 0 is
-   * the first, and a card with fewer colors paints its last.
-   */
-  color: z.union([
-    HexColorSchema,
-    CardColorsSchema.extend({ part: z.number().int().min(0).optional() }),
-  ]),
+  color: TintSchema,
   /** Drawn only on a card with power and toughness, as the P/T is. */
   showWith: z.literal("powerToughness").optional(),
   /**
