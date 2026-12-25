@@ -46,6 +46,8 @@ const EXEMPT_FIELDS: Readonly<Record<string, string>> = {
   snow: "newer than the frame-kit the template pins",
   snowLand: "newer than the frame-kit the template pins",
   snowPt: "newer than the frame-kit the template pins",
+  miracle: "newer than the frame-kit the template pins",
+  companionInsert: "newer than the frame-kit the template pins",
 };
 
 /** Layouts the example does not draw, and why. Every other layout must be in it. */
