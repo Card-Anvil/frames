@@ -1022,6 +1022,11 @@ export const LayoutConfigSchema = z.object({
   powerToughnessRow: PowerToughnessRowSchema.optional(),
   manaSymbols: ManaSymbolStyleSchema.optional(),
   crownConfig: CrownRenderConfigSchema.optional(),
+  /**
+   * `crownConfig` for the back face, where its crown sits in another place
+   * than the front's. Used only with `backFrameAssets`.
+   */
+  backCrownConfig: CrownRenderConfigSchema.optional(),
   nicknameConfig: NicknameRenderConfigSchema.optional(),
   templateSettings: TemplateSettingsConfigSchema.optional(),
   /** Per-color art box overrides (e.g. colorless planeswalkers need different art bounds). */

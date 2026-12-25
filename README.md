@@ -448,6 +448,19 @@ with Scryfall's `miracle` and `companion` frame effects, or with rules that say
 so (`isMiracleCard`, `isCompanionCard`). Settings named `useMiracleFrame` and
 `useCompanionCrown` let people turn them off.
 
+A basic land has its mana symbol in the text box in place of rules:
+`frameAssets.basicLandMark`, by the mana it makes, drawn as `miracle` is, with
+`snowBasicLandMark` for snow ones. The app leaves out the reminder text under it,
+and draws text instead of the symbol for a basic land that has any of its own
+(`basicLandMarkColor`). A `useBasicLandMark` setting lets people turn it off. A
+snow token's name bar is `frameAssets.snowTokenTitle`.
+
+A meld card is drawn with the `meld` layout. Its parts are the front: `boxes` and
+`frameAssets`, with `flipsidePt` showing the power and toughness of the card they
+make. That card is the back: `backBoxes`, `backFrameAssets` and `backMasks`, with
+`backCrownConfig` where its crown sits elsewhere. One that is a planeswalker is
+drawn with `meld_planeswalker`.
+
 A back face usually has dark bars and white text, and a printed snow card's back
 has the same light bars as its front. `frameAssets.snowPt` swaps the plate under
 the power and toughness, and a box's `overrides` can match `snow`, which holds

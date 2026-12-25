@@ -1,3 +1,4 @@
+import { omit } from "../authoring/omit.js";
 import type { FrameAssets } from "../schema/frameAssets.js";
 
 /**
@@ -33,10 +34,11 @@ export function usesSnowFrames(
 /**
  * The frame art to draw a card with: `assets`, and for a snow card its `snow`,
  * `snowLand` and `snowPt` art in place of `base`, `land` and `pt`, color by
- * color. A color with no snow frame keeps its ordinary one.
+ * color, and so for a basic land's mana symbol and a token's name bar. A color
+ * with no snow frame keeps its ordinary one.
  *
  * A snow enchantment prints in the snow frame rather than the starry one, so
- * the nyx frames and crown insert are left out as well.
+ * the nyx frames, crown insert and token name bar are left out as well.
  *
  * Call it before anything reads the assets: everything after that draws a snow
  * card as it draws any other.
@@ -55,12 +57,20 @@ export function withSnowFrames(
   const { nyx: _nyx, crown, ...rest } = assets;
   const { nyxInsert: _insert, nyxInsertUb: _insertUb, ...crowns } = crown ?? {};
   return {
-    ...rest,
+    ...(assets.snowTokenTitle
+      ? {
+          ...omit(rest, ["tokenTitlePair", "tokenTitleNyx"]),
+          tokenTitle: { ...assets.tokenTitle, ...assets.snowTokenTitle },
+        }
+      : rest),
     base: { ...assets.base, ...assets.snow },
     ...((assets.land ?? assets.snowLand) && {
       land: { ...assets.land, ...assets.snowLand },
     }),
     ...(assets.snowPt && { pt: { ...assets.pt, ...assets.snowPt } }),
+    ...(assets.snowBasicLandMark && {
+      basicLandMark: { ...assets.basicLandMark, ...assets.snowBasicLandMark },
+    }),
     ...(crown && { crown: crowns }),
   };
 }

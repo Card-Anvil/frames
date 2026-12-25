@@ -191,6 +191,20 @@ export const FrameAssetsSchema = z.object({
    */
   miracle: ColorSetSchema.optional(),
   /**
+   * The mana symbol a basic land has in its text box in place of rules, by the
+   * mana it makes: `w`/`u`/`b`/`r`/`g`, or `c` for Wastes. Each is the size of
+   * the frame and see-through but for the symbol, laid over the frame as
+   * `miracle` is. A basic land with rules or flavor text of its own is drawn
+   * with that instead. A template setting named `useBasicLandMark` turns the
+   * symbol off, and the land's reminder text is set there.
+   */
+  basicLandMark: ColorSetSchema.optional(),
+  /**
+   * As `snow`, for the mana symbol: these take the place of `basicLandMark`'s
+   * on a snow basic land.
+   */
+  snowBasicLandMark: ColorSetSchema.optional(),
+  /**
    * Textless creature variant of the base frames — has a baked-in PT plate
    * notch, used instead of `base` when the card has power/toughness (see
    * `renderCardToCanvas`).
@@ -218,6 +232,11 @@ export const FrameAssetsSchema = z.object({
    * `tokenTitle`.
    */
   tokenTitleNyx: ColorSetSchema.optional(),
+  /**
+   * As `snow`, for a token's name bar: these take the place of `tokenTitle`'s,
+   * beside another color and on an enchantment too.
+   */
+  snowTokenTitle: ColorSetSchema.optional(),
   /**
    * Stars for the name bar of any other enchantment: one see-through image,
    * laid over the bar of any color inside the `title` mask. Drawn only where

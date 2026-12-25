@@ -73,6 +73,12 @@ export const borderlessSettings = {
     label: "Use Nyx Insert For Legendary Enchantments",
     defaultValue: false,
   },
+  /** What a companion has inside its crown. */
+  useCompanionCrown: {
+    type: "boolean",
+    label: "Use Companion Crown For Companions",
+    defaultValue: true,
+  },
   /** Whether an enchantment's name bar has stars, as printed tokens' do. */
   nyxTitle: {
     type: "select",
