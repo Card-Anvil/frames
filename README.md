@@ -440,6 +440,14 @@ like the ones in `base` and `land`, and take their place on any card with "Snow"
 in its type line. Give the frame a `useSnowFrame` setting to let people turn them
 off.
 
+A miracle card's rays and the point on its name bar are `frameAssets.miracle`:
+one image per frame color, the size of the frame and see-through but for what it
+adds, laid over the frame and cut as the frame is. A companion's crown is
+`crown.companionInsert`, placed as `nyxInsert` is. The app draws them on cards
+with Scryfall's `miracle` and `companion` frame effects, or with rules that say
+so (`isMiracleCard`, `isCompanionCard`). Settings named `useMiracleFrame` and
+`useCompanionCrown` let people turn them off.
+
 A back face usually has dark bars and white text, and a printed snow card's back
 has the same light bars as its front. `frameAssets.snowPt` swaps the plate under
 the power and toughness, and a box's `overrides` can match `snow`, which holds

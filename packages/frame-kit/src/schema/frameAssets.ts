@@ -72,6 +72,13 @@ export const CrownAssetsSchema = z.object({
   nicknameUb: ColorSetSchema.optional(),
   nyxInsert: ColorSetSchema.optional(),
   nyxInsertUb: ColorSetSchema.optional(),
+  /**
+   * What a companion has inside its crown, placed as the Nyx insert is and
+   * drawn in its place: on a card with the `companion` frame effect, or with
+   * rules that begin a line "Companion —". A template setting named
+   * `useCompanionCrown` turns it off.
+   */
+  companionInsert: ColorSetSchema.optional(),
 });
 export type CrownAssets = z.infer<typeof CrownAssetsSchema>;
 
@@ -175,6 +182,14 @@ export const FrameAssetsSchema = z.object({
    * light.
    */
   snowPt: ColorSetSchema.optional(),
+  /**
+   * Art laid over the frame of a miracle card, by its frame color: a card with
+   * the `miracle` frame effect, or with a miracle cost in its rules. Each is
+   * the size of the frame and see-through but for what it adds, and is cut by
+   * the same cutouts as the frame. A template setting named `useMiracleFrame`
+   * turns it off.
+   */
+  miracle: ColorSetSchema.optional(),
   /**
    * Textless creature variant of the base frames — has a baked-in PT plate
    * notch, used instead of `base` when the card has power/toughness (see
