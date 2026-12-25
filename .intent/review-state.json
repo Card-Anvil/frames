@@ -64,15 +64,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "dbbbfc392a48c06b66769c7f8964e920d916b37e1e4d0ab26bd4e5ee2aaf38f4",
+      "fingerprint": "1a31cb5313d5c70973dafc7367a996cdbb56e7e900c3e1d186ef8e50b9240079",
       "snapshot": {
-        "README.md": "e9f9edf78385beeead00f324b694459cbbef5e3dd890aaa3efa890a637942fe0"
+        "README.md": "c541a8c1f555470b6e43f22a23ba5d49adfccdf019abe77e226f129a73107bf6"
       },
-      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
       "outcome": "no-change",
-      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: README.md at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+        "Changed: README.md at f9eccdfc71605254b991e57ee6dcd117adab2463"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -196,27 +196,27 @@
       ]
     },
     "source:packages/frame-kit/src/layout/index.ts": {
-      "fingerprint": "1b08422780b1644abd87cadcd697847abac79d5ffcbf0e7a7e7b9a1801368e9f",
+      "fingerprint": "29eaab346cc5b27223b015404f46edefd4de3784bbe14f8b8a06ffcc60689950",
       "snapshot": {
-        "packages/frame-kit/src/layout/index.ts": "0cef799adc2d5d7abdecd4ee7653f8be743581f35f2028ec767a5c77311800f4"
+        "packages/frame-kit/src/layout/index.ts": "7efd76170821ff71aff4bc9fe0a651a239891f404a41e68d7b8fcf3ae9425ba4"
       },
-      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
       "outcome": "no-change",
-      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/index.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+        "Changed: packages/frame-kit/src/layout/index.ts at f9eccdfc71605254b991e57ee6dcd117adab2463"
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "0132485f22716a871994dd6e0a7ca5cd634fb4efcba3f81f857a9055dc9e96ee",
+      "fingerprint": "8e125fd54eec34caa5e409ed79e96207aed372cf4f37e15a7d67e7d06e9abe38",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "53d2712879a4c20ef8870805e715010b653018a0f4431571f2dadc12dcac7b6c"
+        "packages/frame-kit/src/manifest/contract.ts": "be5a6c8255f2bb7efe584cf48f3a652805c4941f308eaaeffb42c0d447d460bc"
       },
-      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
       "outcome": "no-change",
-      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+        "Changed: packages/frame-kit/src/manifest/contract.ts at f9eccdfc71605254b991e57ee6dcd117adab2463"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
@@ -788,15 +788,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frameAssets.ts": {
-      "fingerprint": "34a378a39067b961dd7dec8dcddf3fa10c4ca91cd5209d3a437a67493f4e6797",
+      "fingerprint": "0c782a6042c601a94ef79bab9f5719d66887658f3274c85b88336af14b31c672",
       "snapshot": {
-        "packages/frame-kit/src/schema/frameAssets.ts": "8a8d106034981cfefb3e2eb0f240b4dd11bcce8e87cca2bd15fd788111647ee6"
+        "packages/frame-kit/src/schema/frameAssets.ts": "6cbece93b7ceb9e4dcdd67649f18aa4ccf5f2dd58fb7b27d4ade11b7a8f193a4"
       },
-      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
       "outcome": "no-change",
-      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frameAssets.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+        "Changed: packages/frame-kit/src/schema/frameAssets.ts at f9eccdfc71605254b991e57ee6dcd117adab2463"
       ]
     },
     "source:packages/frame-kit/src/schema/layout.ts": {
@@ -6200,15 +6200,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/coverage.ts": {
-      "fingerprint": "8b9f5964ea3619ccb6bd2371837a8b41ced1ca85643c13d7a3867c470b20d842",
+      "fingerprint": "7510475e450347c9349e976bd93aaa149d4a38a1b0ff318c133a8c3e73fbd5a6",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "0624a44ccef7c02e299d76b451a9370731716cfaf6cac4b1d71023f248e203ad"
+        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "9677e9b0822180c684e619653ac745869ad5f0b6c44d98ceaa826c4914bbd550"
       },
-      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
       "outcome": "no-change",
-      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at f9eccdfc71605254b991e57ee6dcd117adab2463"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/encodePng.test.ts": {
@@ -6668,27 +6668,27 @@
       ]
     },
     "source:packages/frame-m15/src/index.test.ts": {
-      "fingerprint": "46530b0d4e43655fe529d572a58f09fc483a8a67a3b335fb2ffd57e7d119c505",
+      "fingerprint": "1ac0acc4896a85073162e3d27f49cd330bf1e36d303fdd482db50d3686669753",
       "snapshot": {
-        "packages/frame-m15/src/index.test.ts": "b19b16e5a01950c8d4f810384b5aa26ec1a21eb0d6ed76c5c066e8a48dfe8528"
+        "packages/frame-m15/src/index.test.ts": "08192e90e4dbf5eb94e3af8e207354ac4833f4d9010c1ef9e7eb97ca458af325"
       },
-      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
       "outcome": "no-change",
-      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.test.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+        "Changed: packages/frame-m15/src/index.test.ts at f9eccdfc71605254b991e57ee6dcd117adab2463"
       ]
     },
     "source:packages/frame-m15/src/index.ts": {
-      "fingerprint": "45e71c68fe7824930fa41988873bd9122524fac9253788898b32abe747e448ef",
+      "fingerprint": "c76b177878f21641462862443ec1046218b43f6a4659063b9200060f55dd9587",
       "snapshot": {
-        "packages/frame-m15/src/index.ts": "1368be9cda4a04dc7534db61e2c696d747a27260ae644c3d5480d5ec0513c06c"
+        "packages/frame-m15/src/index.ts": "23952d3a90e00f90aedb9db4bbe3395a06a21607f364d6d720a3eec4fe6fa032"
       },
-      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
+      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
       "outcome": "no-change",
-      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.ts at b3df4243fe400011341ab192d547fdb884b256e1"
+        "Changed: packages/frame-m15/src/index.ts at f9eccdfc71605254b991e57ee6dcd117adab2463"
       ]
     },
     "source:packages/frame-m15/src/mdfc/config.ts": {
@@ -11540,15 +11540,15 @@
       ]
     },
     "source:packages/frame-m15/src/regular/config.ts": {
-      "fingerprint": "53be31f7b3564fd44c17c47ffd8d87d74d53ee835efbb8d292b6e890046cd055",
+      "fingerprint": "9db72f3e778d69cd69eb93e9c7ff0f4ab67bc011fc75fd2c511efa8b0a220a40",
       "snapshot": {
-        "packages/frame-m15/src/regular/config.ts": "895e8f8e9f8eaba1b0f09840bb4750415c9e2c80d98d0fee19009bd7e7af8c2e"
+        "packages/frame-m15/src/regular/config.ts": "15cb4639605e93970f10afa0d4417f7e40e7ecfc3dc678af0acf09240e5636bd"
       },
-      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
+      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
       "outcome": "no-change",
-      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/regular/config.ts at b3df4243fe400011341ab192d547fdb884b256e1"
+        "Changed: packages/frame-m15/src/regular/config.ts at f9eccdfc71605254b991e57ee6dcd117adab2463"
       ]
     },
     "source:packages/frame-m15/src/regular/devoid/b.png": {
@@ -11756,15 +11756,15 @@
       ]
     },
     "source:packages/frame-extended/src/index.test.ts": {
-      "fingerprint": "562048407fbd3caaa334663ad7d225ec781c5d90aa56cdf8840eb66e1558d54f",
+      "fingerprint": "87971830ac27f56fb94a8e15d6da0a7c9895ef0d3e2235255e3f3d90de210c36",
       "snapshot": {
-        "packages/frame-extended/src/index.test.ts": "449ee2702cea7fda6f3446b60b6d9dcdcae48dbd64c20c0cb88f8a261eb2a86f"
+        "packages/frame-extended/src/index.test.ts": "89cce40ab292a12c9e85aae08c2fc1e25da4ebf6e52ac5e6026fbd9506f40a4f"
       },
-      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
       "outcome": "no-change",
-      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-extended/src/index.test.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+        "Changed: packages/frame-extended/src/index.test.ts at f9eccdfc71605254b991e57ee6dcd117adab2463"
       ]
     },
     "source:packages/frame-extended/src/index.ts": {
@@ -23657,6 +23657,198 @@
       "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
       "evidence": [
         "Changed: packages/frame-m15/src/transform/regular/front/snow/w.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/treatments.test.ts": {
+      "fingerprint": "0edad44f1d397a2032bed46fa0f68870b6e102fafaf4f3fbcdc34ec190cdfae3",
+      "snapshot": {
+        "packages/frame-kit/src/layout/treatments.test.ts": "ec9e01072bc4e81f9063bd0b29f098ebb694b779c4f7e09f06a5a878cda5597e"
+      },
+      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
+      "outcome": "no-change",
+      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/treatments.test.ts at f9eccdfc71605254b991e57ee6dcd117adab2463"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/treatments.ts": {
+      "fingerprint": "816ec744d96994fd29e996ce38bb58dcd9c38b8eec6ff5d989b1b68ad9d94ae4",
+      "snapshot": {
+        "packages/frame-kit/src/layout/treatments.ts": "421a24de857342d673c6a51a631dd42ca076d1f65ef59205e58030ba2c44b10d"
+      },
+      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
+      "outcome": "no-change",
+      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/treatments.ts at f9eccdfc71605254b991e57ee6dcd117adab2463"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/companionInsert/b.png": {
+      "fingerprint": "cd15aafc1416cf25129fe0c68b04c0aa8b8f900381f50d14e15c5ce0e9d3988c",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/companionInsert/b.png": "9dff731f76b3183a5a03d81b692a854fb2293b0529f107e3450bbd859e04b5c9"
+      },
+      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
+      "outcome": "no-change",
+      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/companionInsert/b.png at f9eccdfc71605254b991e57ee6dcd117adab2463"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/companionInsert/g.png": {
+      "fingerprint": "79e3a5cfa2bccd3198e25911281f7c2ba2029c522ba52f3857ca6284363960c5",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/companionInsert/g.png": "7ecfd1a1d778ed0962734d4dd3e28e32f2bc375ca2c775978df1806a47b58a48"
+      },
+      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
+      "outcome": "no-change",
+      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/companionInsert/g.png at f9eccdfc71605254b991e57ee6dcd117adab2463"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/companionInsert/index.ts": {
+      "fingerprint": "88a01d484b40ef14b56aab9f8bb17e43f5cebcd75afbfe7a3fafb16e1fa1b7a6",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/companionInsert/index.ts": "789d383fae9f64910d1670743a103eb251a3a418d3dbe886b174caa301022e76"
+      },
+      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
+      "outcome": "no-change",
+      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/companionInsert/index.ts at f9eccdfc71605254b991e57ee6dcd117adab2463"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/companionInsert/r.png": {
+      "fingerprint": "dcfc7b4c9d9e886e087d1f0700152c558e6668455563ed17d7bc93dfb791fa1a",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/companionInsert/r.png": "054df9dd97e8b529f8f029fadbb69663e74bff0ea51408c6b8d5d463cd70752d"
+      },
+      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
+      "outcome": "no-change",
+      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/companionInsert/r.png at f9eccdfc71605254b991e57ee6dcd117adab2463"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/companionInsert/u.png": {
+      "fingerprint": "a55fa8c9c18531fb40b0059b264464d00c4d5b53057cded30f57d7600d706640",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/companionInsert/u.png": "47cd2019a144dc5e5c9e2ee31fc4e69854b5174cf5c3833cb1961760ffd3305c"
+      },
+      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
+      "outcome": "no-change",
+      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/companionInsert/u.png at f9eccdfc71605254b991e57ee6dcd117adab2463"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/companionInsert/w.png": {
+      "fingerprint": "dbc969bab6a0157b4d69d215b0e35a9f4fe6623b4fdaf4f38fece1d9188b8141",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/companionInsert/w.png": "8db9aa62c9a6bf5cbc75933bd1e7532cd2ec0c95d5d0f564958f2874f355e57e"
+      },
+      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
+      "outcome": "no-change",
+      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/companionInsert/w.png at f9eccdfc71605254b991e57ee6dcd117adab2463"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/miracle/a.png": {
+      "fingerprint": "65933503c8e4e43a1db654ed3c3af7fe4eb5fea2f8ddb34a30367aa8e38784da",
+      "snapshot": {
+        "packages/frame-m15/src/regular/miracle/a.png": "d68b5d17a3b8c740d029802d5fcda74bcc078b936409ff391dae78d8a6887e8c"
+      },
+      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
+      "outcome": "no-change",
+      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/miracle/a.png at f9eccdfc71605254b991e57ee6dcd117adab2463"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/miracle/b.png": {
+      "fingerprint": "fc25dae2254bb9d260f4d47a288a7c23ece6374e8a1b64472af8f404b3070ce1",
+      "snapshot": {
+        "packages/frame-m15/src/regular/miracle/b.png": "ed9f561ea9a8c29578ec0f40a01a6d6ec7c289430ed7bdc1971b3fde9456d506"
+      },
+      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
+      "outcome": "no-change",
+      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/miracle/b.png at f9eccdfc71605254b991e57ee6dcd117adab2463"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/miracle/g.png": {
+      "fingerprint": "f95134425284296f7a9bacfde4bed8e327d690c752b2e1d818e10e45c586658f",
+      "snapshot": {
+        "packages/frame-m15/src/regular/miracle/g.png": "4e1e6783bdd624facae9a4c38986a605ed378a3fe46d08fe2e6b6e808d4228bb"
+      },
+      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
+      "outcome": "no-change",
+      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/miracle/g.png at f9eccdfc71605254b991e57ee6dcd117adab2463"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/miracle/index.ts": {
+      "fingerprint": "0dc47725d26acd5be0a7a9b540d8bdde468511f7b6c6b9f4480a352f5a70c0ce",
+      "snapshot": {
+        "packages/frame-m15/src/regular/miracle/index.ts": "0d33716826b4f03c449d9bce514e55f189d9a0ad27a8b35ca724b7e536178bd9"
+      },
+      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
+      "outcome": "no-change",
+      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/miracle/index.ts at f9eccdfc71605254b991e57ee6dcd117adab2463"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/miracle/m.png": {
+      "fingerprint": "fff9726da0b952dc64e252878b702be5fd767779b073459617948c74eeab6738",
+      "snapshot": {
+        "packages/frame-m15/src/regular/miracle/m.png": "30b83244a1cea58a8105168f0c1495399da45cc5b51ba1eec9b234e0091e242f"
+      },
+      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
+      "outcome": "no-change",
+      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/miracle/m.png at f9eccdfc71605254b991e57ee6dcd117adab2463"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/miracle/r.png": {
+      "fingerprint": "d1710a8b35cda9b074c489ecf6c2b9b070189bda2df8f0bc474d6a1ec722b756",
+      "snapshot": {
+        "packages/frame-m15/src/regular/miracle/r.png": "e89ee30aaedc5c105d5f92a6bdf209c64f39518340fa4d343a534c5233caee00"
+      },
+      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
+      "outcome": "no-change",
+      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/miracle/r.png at f9eccdfc71605254b991e57ee6dcd117adab2463"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/miracle/u.png": {
+      "fingerprint": "6657b88d459c5f0d2f374bf2c18f8f58363401ecc3b22f0c316c5f4440618063",
+      "snapshot": {
+        "packages/frame-m15/src/regular/miracle/u.png": "7d58fdd9c95f10624b3116b434484b671b62bf93e03934cfcfbde77396841fbf"
+      },
+      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
+      "outcome": "no-change",
+      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/miracle/u.png at f9eccdfc71605254b991e57ee6dcd117adab2463"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/miracle/w.png": {
+      "fingerprint": "e8e955306c2e39047e9600801a24d6c8868618914c96f282bad20f052e759aba",
+      "snapshot": {
+        "packages/frame-m15/src/regular/miracle/w.png": "878d9aa43217ff1f3c26dbca2f402b9f0589b959896042b382b65bc1b5b0eba6"
+      },
+      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
+      "outcome": "no-change",
+      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/miracle/w.png at f9eccdfc71605254b991e57ee6dcd117adab2463"
       ]
     }
   }
