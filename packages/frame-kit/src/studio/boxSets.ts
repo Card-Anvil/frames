@@ -65,7 +65,8 @@ const KIND_BY_SCHEMA = new Map<z.ZodType, SlotKind>([
  * Whether a schema is an object of numbers — a layout's render knobs
  * (`planeswalkerConfig`, `sagaConfig`, `sectionConfig`, `crownConfig`,
  * `nicknameConfig`, `powerToughnessRow`). A group may also hold objects, such
- * as `planeswalkerConfig.abilityDivider`; the studio edits only its numbers.
+ * as `planeswalkerConfig.abilityDivider`, or a color, as `badgeColor`; the
+ * studio edits only its numbers.
  *
  * Recognised by shape rather than by name, so a knob group added to the
  * contract is editable in the studio without a change here. Records and enums
@@ -84,7 +85,7 @@ function isNumericObject(schema: z.ZodType): boolean {
   const isKnob = (type: string) => type === "number" || type === "boolean";
   return (
     types.some(isKnob) &&
-    types.every((type) => isKnob(type) || type === "object")
+    types.every((type) => isKnob(type) || type === "object" || type === "union")
   );
 }
 

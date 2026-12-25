@@ -163,6 +163,15 @@ describe("tintColor", () => {
     expect(tintColor(shield, details({ pinlines: "G" }))).toBe(palette.g);
   });
 
+  it("paints any other tint, and none its palette leaves out", () => {
+    const badges = { color: { palette: { u: palette.u, m: palette.m } } };
+    expect(tintColor(badges, details({ pinlines: "U" }))).toBe(palette.u);
+    expect(tintColor(badges, details({ pinlines: "UB", identity: "UB" }))).toBe(
+      palette.m,
+    );
+    expect(tintColor(badges, details({ pinlines: "R" }))).toBeUndefined();
+  });
+
   it("takes a fixed color as it is", () => {
     expect(tintColor({ ...sword, color: "#123456" }, details({}))).toBe(
       "#123456",

@@ -64,15 +64,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "f53781e6fee42d85ece114cc94e528855a61c5898d5845d69a8f0b136c1c20cc",
+      "fingerprint": "5c02b5f3ea1cd32067ee0e0c6f1ce792ad6f9b7eba05063e05ecc00a2b520f81",
       "snapshot": {
-        "README.md": "3adfebaa6724ac6ee93cc3cb8ed9851fc363ca744a14ba6537408d76a9fe681e"
+        "README.md": "4fdb1e670eaa3dee3c327517ffdb16bbfb8ca98a82d31323dfac9dd50da8e689"
       },
-      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "head": "ca90ea5a2c8eb8445d56f0b345332f78b5995453",
       "outcome": "no-change",
-      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "reason": "The psd-import skill covers exporting art from Photoshop. Painting loyalty badges in the card's color, their size on a card with four abilities and the size of their costs change none of its steps.",
       "evidence": [
-        "Changed: README.md at 99881b790b3d8409d39183656c2765ffbff1d975"
+        "Changed: README.md at ca90ea5a2c8eb8445d56f0b345332f78b5995453"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -208,15 +208,15 @@
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "318371e64340c9c79aa30cfa2ce0515b7a7cdd50e8ada99aa973ba1bc9e954e2",
+      "fingerprint": "5114949d2adb676ca270013d7df3755c665b80e830f548be55983d65f26b16b1",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "cd53bd8a0c41ea0fd3ec8b0786a4a1d7dedc4da84273830af3b99323f2a13bcf"
+        "packages/frame-kit/src/manifest/contract.ts": "3047bba68a1de3820691c38f29f1575e8d31c26f8926d7641fc11cf3db3f0079"
       },
-      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "head": "ca90ea5a2c8eb8445d56f0b345332f78b5995453",
       "outcome": "no-change",
-      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "reason": "The psd-import skill covers exporting art from Photoshop. Painting loyalty badges in the card's color, their size on a card with four abilities and the size of their costs change none of its steps.",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
+        "Changed: packages/frame-kit/src/manifest/contract.ts at ca90ea5a2c8eb8445d56f0b345332f78b5995453"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
@@ -280,15 +280,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frame.ts": {
-      "fingerprint": "14398d6df9c48fcbd389a16d36d072d308c2a071a1c1cfd99cc0f80a4ed1d5e5",
+      "fingerprint": "21232353ef931c4c934f1919ccbf32385f2815a1d718bdb84f409e930f4cf00e",
       "snapshot": {
-        "packages/frame-kit/src/schema/frame.ts": "eae97478c58505e7eaaf042ac9afca740f1643b5e4139ed7a131c0a17350a825"
+        "packages/frame-kit/src/schema/frame.ts": "11f6abaa5d33880d36e7c1fd35b91b90d6ea3bd5111fa3a819d565f40771d998"
       },
-      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "head": "ca90ea5a2c8eb8445d56f0b345332f78b5995453",
       "outcome": "no-change",
-      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "reason": "The psd-import skill covers exporting art from Photoshop. Painting loyalty badges in the card's color, their size on a card with four abilities and the size of their costs change none of its steps.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
+        "Changed: packages/frame-kit/src/schema/frame.ts at ca90ea5a2c8eb8445d56f0b345332f78b5995453"
       ]
     },
     "source:packages/frame-kit/src/schema/index.ts": {
@@ -424,15 +424,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/paint.ts": {
-      "fingerprint": "2c523c75ce3d682bab874f015ec9d8dcfaf96832f8ba2de693a6b35d9885b129",
+      "fingerprint": "c1ab3e81c5130bcb4df373ba8f7fcfbc09574cc027ea0e39348eaafb04a6450b",
       "snapshot": {
-        "packages/frame-kit/src/schema/paint.ts": "7cec60b0249d587dddd89f641fe7ec4eff5fdb5e2cd30c1d6f0811ce59856efb"
+        "packages/frame-kit/src/schema/paint.ts": "1fd52515217b7dd61798544e7561f86468035dc4f187fda65356119e9f9a0dd1"
       },
-      "head": "f6e167ce6e6d24c57768d74fdd5ecebcf531b063",
+      "head": "ca90ea5a2c8eb8445d56f0b345332f78b5995453",
       "outcome": "no-change",
-      "reason": "The outlined type box's color indicator gap now runs clear of both outlines. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no layout render options, so its guidance does not change; the README's authoring reference is updated alongside.",
+      "reason": "The psd-import skill covers exporting art from Photoshop. Painting loyalty badges in the card's color, their size on a card with four abilities and the size of their costs change none of its steps.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/paint.ts at f6e167ce6e6d24c57768d74fdd5ecebcf531b063"
+        "Changed: packages/frame-kit/src/schema/paint.ts at ca90ea5a2c8eb8445d56f0b345332f78b5995453"
       ]
     },
     "source:packages/frame-kit/src/schema/manaSymbolFont.test.ts": {
@@ -3320,15 +3320,15 @@
       ]
     },
     "source:packages/frame-kit/src/studio/boxSets.ts": {
-      "fingerprint": "eb4f410e96d94449ce16e0eed2cef071ca2ec30329be793988de92ce66079084",
+      "fingerprint": "9c446ff5bf85e0691ea29ee74266183e39767304bd42364e6d65cd5704533260",
       "snapshot": {
-        "packages/frame-kit/src/studio/boxSets.ts": "74a3c525e9fe9dd3e2a086d1e9ce3f93c587b16c817bde71ab7bae60714b7c7e"
+        "packages/frame-kit/src/studio/boxSets.ts": "5af95f3be49733a3004c92f6995a50df2209d8ed84512d240e8fd934bbbbbf6c"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "ca90ea5a2c8eb8445d56f0b345332f78b5995453",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "The psd-import skill covers exporting art from Photoshop. Painting loyalty badges in the card's color, their size on a card with four abilities and the size of their costs change none of its steps.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: packages/frame-kit/src/studio/boxSets.ts at ca90ea5a2c8eb8445d56f0b345332f78b5995453"
       ]
     },
     "source:packages/frame-kit/src/studio/edit/__fixtures__/shape1-boxes.ts": {
@@ -6416,15 +6416,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/source/planeswalker/config.ts.tmpl": {
-      "fingerprint": "973c7f15985b49ea723684bc2ed512f1cc7f6bfd546ac8ee179653a7a8ef87da",
+      "fingerprint": "b0d4dfd15178d6df404845304be7bd89110928b9bd442f3c7a7b407327c623b2",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/source/planeswalker/config.ts.tmpl": "d04fa3bedac946c5bb1cf41b0fbf2407c26b258e9c25ad20ce0e2b1b51c3796f"
+        "apps/frame-studio/sidecar/scaffold/example/source/planeswalker/config.ts.tmpl": "bab945f48f607c85dc597cf9eacebe2e5c003836b950caf797dbe1c886fec0fe"
       },
-      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "head": "ca90ea5a2c8eb8445d56f0b345332f78b5995453",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "reason": "The psd-import skill covers exporting art from Photoshop. Painting loyalty badges in the card's color, their size on a card with four abilities and the size of their costs change none of its steps.",
       "evidence": [
-        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+        "Changed: apps/frame-studio/sidecar/scaffold/example/source/planeswalker/config.ts.tmpl at ca90ea5a2c8eb8445d56f0b345332f78b5995453"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/source/regular/config.ts.tmpl": {
@@ -6476,15 +6476,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/source/showcase/config.ts.tmpl": {
-      "fingerprint": "b4ae17cd8e730b8cffa505822ea766519d3c87ee99e3dc86abcca6fb444d02b4",
+      "fingerprint": "229119fa16ac23d07b3eca110c8cbee903c80ceaf9e5e99db1d208b56b4e6b27",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/source/showcase/config.ts.tmpl": "c6fca2e7db6f65de7fd150d6a3c40a3bf456478832c8e43de308d8b2e1237a1a"
+        "apps/frame-studio/sidecar/scaffold/example/source/showcase/config.ts.tmpl": "aef30c259f11514258f14c4104f9f43f22d2e31350f71a2edd33a20243d444af"
       },
-      "head": "3e1cc3a55f9ff65392a71eaed1fb6f7061ccf88e",
+      "head": "ca90ea5a2c8eb8445d56f0b345332f78b5995453",
       "outcome": "no-change",
-      "reason": "Frame Studio's scaffold now writes its every-layout example frame, its art drawn at create time by the sidecar's own canvas (example/art.ts, canvas.ts, raster.ts, encodePng.ts), and New frame writes that example cut to the layouts and variants picked (example/prune.ts) instead of a frame per layout from layouts.ts. The template pins frame-kit ^0.14.1, its docs describe the example, frameStudio.api is raised to 1.2 for the new-frame source's shape, and studio-ui's Storybook dedupes React as the app does. All of it is Frame Studio's scaffold, window and test setup. The only shipped skill, psd-import, is for frame authors turning a PSD into frame art and boxes; it names neither the scaffold's example nor the new-frame form, so its guidance does not change.",
+      "reason": "The psd-import skill covers exporting art from Photoshop. Painting loyalty badges in the card's color, their size on a card with four abilities and the size of their costs change none of its steps.",
       "evidence": [
-        "sidecar example.test.ts writes the whole example and 25 picks, which pass frame-kit validate, tsc under the template's tsconfig and oxfmt --check, and the example uses every option frame-kit offers; a repository made through the built sidecar passes its own validate, typecheck, lint and format:ci on frame-kit 0.14.1 from npm; its example renders in Card Anvil match the 'Example frame renders' artifact; pnpm test, test:apps, typecheck and lint pass"
+        "Changed: apps/frame-studio/sidecar/scaffold/example/source/showcase/config.ts.tmpl at ca90ea5a2c8eb8445d56f0b345332f78b5995453"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/source/station/config.ts.tmpl": {
@@ -24893,6 +24893,30 @@
       "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
       "evidence": [
         "Changed: packages/frame-m15/src/transform/icons/front/meld.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/paint.test.ts": {
+      "fingerprint": "5ae941e209038c7c9d620ff9f9f91fddf8ea9efba8173269366d3c46d867ec45",
+      "snapshot": {
+        "packages/frame-kit/src/layout/paint.test.ts": "6d8bfd695f527f9005c420d23bf533aa0137140f880779ad177cd0733f55b3e9"
+      },
+      "head": "ca90ea5a2c8eb8445d56f0b345332f78b5995453",
+      "outcome": "no-change",
+      "reason": "The psd-import skill covers exporting art from Photoshop. Painting loyalty badges in the card's color, their size on a card with four abilities and the size of their costs change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/paint.test.ts at ca90ea5a2c8eb8445d56f0b345332f78b5995453"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/paint.ts": {
+      "fingerprint": "afcb23c8810f62d1fa9af4697b188a4ae20c26fa379d93afe05c2c9ea8c1c2c3",
+      "snapshot": {
+        "packages/frame-kit/src/layout/paint.ts": "5a03a249d8d3ca3c77562a0f04c2620f3426f1e637321d18874713ad7fe2ecc5"
+      },
+      "head": "ca90ea5a2c8eb8445d56f0b345332f78b5995453",
+      "outcome": "no-change",
+      "reason": "The psd-import skill covers exporting art from Photoshop. Painting loyalty badges in the card's color, their size on a card with four abilities and the size of their costs change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/paint.ts at ca90ea5a2c8eb8445d56f0b345332f78b5995453"
       ]
     }
   }
