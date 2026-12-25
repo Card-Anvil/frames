@@ -20,6 +20,8 @@ import * as base from "./regular/front";
 import * as devoid from "./regular/front/devoid";
 import * as land from "./regular/front/land";
 import * as mdfcMasks from "./regular/front/masks";
+import * as snow from "./regular/front/snow";
+import * as snowLand from "./regular/front/snow/land";
 
 const regular = regularLayoutConfig;
 
@@ -83,6 +85,10 @@ export const mdfcLayoutConfig: LayoutConfig = {
     land,
     nyx: base,
     devoid,
+    // Both faces of a snow card: Jorn, God of Winter's back has the light bars
+    // of its front.
+    snow,
+    snowLand,
     pt,
     crown,
     dfcIconColorSet: frontIcons,
@@ -93,7 +99,7 @@ export const mdfcLayoutConfig: LayoutConfig = {
   backBoxes: {
     ...boxes,
     ...darkBoxes,
-    title: { ...frontTitle, color: "white" },
+    title: { ...darkBoxes.title, ...frontTitle, color: "white" },
     // The front's badge is light.
     flipsideType: { ...boxes.flipsideType, color: "black" },
     flipsideRules: { ...boxes.flipsideRules, color: "black" },
@@ -103,6 +109,9 @@ export const mdfcLayoutConfig: LayoutConfig = {
     base: backBase,
     land: backLand,
     nyx: backBase,
+    snow,
+    snowLand,
+    snowPt: pt,
     pt: darkPt,
     crown,
     dfcIconColorSet: backIcons,

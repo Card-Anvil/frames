@@ -11,11 +11,15 @@ import * as backCrowns from "./regular/back/crowns";
 import * as backLand from "./regular/back/land";
 import * as backMasks from "./regular/back/masks";
 import * as backNyx from "./regular/back/nyx";
+import * as backSnow from "./regular/back/snow";
+import * as backSnowLand from "./regular/back/snow/land";
 import * as base from "./regular/front";
 import * as crowns from "./regular/front/crowns";
 import * as land from "./regular/front/land";
 import * as masks from "./regular/front/masks";
 import * as nyx from "./regular/front/nyx";
+import * as snow from "./regular/front/snow";
+import * as snowLand from "./regular/front/snow/land";
 
 const regular = regularLayoutConfig;
 
@@ -26,11 +30,22 @@ export const frontTitle = {
   width: 2310,
 };
 
+// A snow card's back has the light bars and plate of its front, as Kaldring,
+// the Rimestaff is printed, so what is on them is black again.
+const blackOnSnow = { when: { snow: true }, style: { color: "black" } };
+
 /** A back face's bars and P/T plate are dark, so what is on them is white. */
 export const darkBoxes = {
-  title: { ...regular.boxes.title, color: "white" },
-  type: { ...regular.boxes.type, color: "white" },
-  ...(regular.boxes.pt && { pt: { ...regular.boxes.pt, color: "white" } }),
+  title: { ...regular.boxes.title, color: "white", overrides: [blackOnSnow] },
+  type: { ...regular.boxes.type, color: "white", overrides: [blackOnSnow] },
+  ...(regular.boxes.pt && {
+    pt: {
+      ...regular.boxes.pt,
+      color: "white",
+      // Before the vehicle's, whose plate is dark on a snow card too.
+      overrides: [blackOnSnow, ...(regular.boxes.pt.overrides ?? [])],
+    },
+  }),
 } satisfies Partial<CardBoxes>;
 
 const boxes: CardBoxes = {
@@ -70,6 +85,8 @@ export const transformLayoutConfig: LayoutConfig = {
     base,
     land,
     nyx,
+    snow,
+    snowLand,
     pt,
     crown: { base: crowns, nyxInsert: crownNyxInsert },
     // Keyed by `frame_effects`, which has no Lesson: that icon is its own.
@@ -83,6 +100,10 @@ export const transformLayoutConfig: LayoutConfig = {
     base: backBase,
     land: backLand,
     nyx: backNyx,
+    // Light, like the front's: no snow card was printed with a dark back.
+    snow: backSnow,
+    snowLand: backSnowLand,
+    snowPt: pt,
     pt: darkPt,
     crown: { base: backCrowns, nyxInsert: crownNyxInsert },
     dfcIconSet: backIcons,

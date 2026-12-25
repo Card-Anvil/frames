@@ -2,7 +2,7 @@ import {
   borderlessNormalLayoutConfig,
   borderlessTransformLayoutConfig,
 } from "@cardanvil/frame-borderless/extend";
-import { CardBoxes, LayoutConfig } from "@cardanvil/frame-kit";
+import { CardBoxes, LayoutConfig, omit } from "@cardanvil/frame-kit";
 import {
   adventureLayoutConfig,
   levelerLayoutConfig,
@@ -31,7 +31,8 @@ type Crown = LayoutConfig["frameAssets"]["crown"];
 const extendedBoxes = (boxes: CardBoxes): CardBoxes => ({
   ...boxes,
   art: { x: 0, y: 412, width: 3264, height: 2344 },
-  type: { ...boxes.type, color: "white" },
+  // On every card, so nothing M15 changes the color of its type for applies.
+  type: { ...omit(boxes.type, ["overrides"]), color: "white" },
 });
 
 /**
