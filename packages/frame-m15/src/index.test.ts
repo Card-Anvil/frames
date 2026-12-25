@@ -311,6 +311,21 @@ describe("M15 frame", () => {
     expect(regularLayoutConfig.frameAssets.snow).toBeUndefined();
   });
 
+  // Miracle cards are mono-colored or artifacts' colors; every companion is a
+  // hybrid of two colors, its crown split between them.
+  it("ships the miracle art and the companion crown", () => {
+    const { frameAssets } = m15Frame.config.layouts.normal;
+    expect(Object.keys(frameAssets.miracle ?? {}).sort()).toEqual(
+      ["a", "b", "g", "m", "r", "u", "w"].sort(),
+    );
+    expect(
+      Object.keys(frameAssets.crown?.companionInsert ?? {}).sort(),
+    ).toEqual(["b", "g", "r", "u", "w"]);
+    expect(regularLayoutConfig.frameAssets.miracle).toBeUndefined();
+    expect(m15Frame.templateSettings.useMiracleFrame.defaultValue).toBe(true);
+    expect(m15Frame.templateSettings.useCompanionCrown.defaultValue).toBe(true);
+  });
+
   // Kaldring, the Rimestaff, the back of the one printed double-faced snow
   // card, has the light bars of its front and its name in black.
   it("draws both faces of a double-faced snow card in light snow frames", () => {
