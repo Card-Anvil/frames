@@ -15,6 +15,9 @@ import { FrameSchema } from "../schema/frame.js";
  *   render with reduced fidelity.
  *
  * Version history:
+ * - 1.35: added the optional `config.printSize`, the size of the card a frame
+ *   is printed as when that isn't 63 x 88 mm. An older app draws the card the
+ *   same, but trims and prints it as an ordinary one.
  * - 1.34: added, all optional on `planeswalkerConfig`: `badgeColor`, which
  *   paints the loyalty badges in the card's color, `tallBadgeScale`, their size
  *   on a card with four or more abilities, and `costFontSize`, the size of the
@@ -180,7 +183,7 @@ import { FrameSchema } from "../schema/frame.js";
  * - 1.2: added the optional `mask` asset URL on text boxes (shaped text).
  * - 1.1: added the optional `license` field on the manifest.
  */
-export const CONTRACT_VERSION = "1.34";
+export const CONTRACT_VERSION = "1.35";
 
 /** The only manifest kind any loader understands today. */
 export const DECLARATIVE_KIND = "declarative";
