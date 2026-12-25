@@ -326,6 +326,88 @@ describe("M15 frame", () => {
     expect(m15Frame.templateSettings.useCompanionCrown.defaultValue).toBe(true);
   });
 
+  // Forest and the rest, and Wastes; a snow basic land has its own.
+  it("ships a mana symbol for every basic land", () => {
+    const { frameAssets } = m15Frame.config.layouts.normal;
+    const colors = ["b", "c", "g", "r", "u", "w"];
+    expect(Object.keys(frameAssets.basicLandMark ?? {}).sort()).toEqual(colors);
+    expect(Object.keys(frameAssets.snowBasicLandMark ?? {}).sort()).toEqual(
+      colors,
+    );
+    expect(regularLayoutConfig.frameAssets.basicLandMark).toBeUndefined();
+    expect(m15Frame.templateSettings.useBasicLandMark.defaultValue).toBe(true);
+  });
+
+  it("ships snow frames and name bars for tokens of every size", () => {
+    const { layouts, alternateLayouts } = m15Frame.config;
+    const colors = ["a", "b", "g", "m", "r", "u", "v", "w"];
+    const sizes = [
+      layouts.token,
+      alternateLayouts.normal.token,
+      alternateLayouts.textless.token,
+    ];
+    for (const { boxes, frameAssets } of sizes) {
+      expect(Object.keys(frameAssets.snow ?? {}).sort()).toEqual(colors);
+      expect(Object.keys(frameAssets.snowTokenTitle ?? {}).sort()).toEqual(
+        colors,
+      );
+      const { title } = resolveBoxOverrides(boxes, {
+        border: "default",
+        settings: {},
+        frameColor: "u",
+        snow: true,
+      });
+      expect(title.color).toBe("black");
+    }
+  });
+
+  it("draws every emblem in the one frame, whatever its colors", () => {
+    const { layouts, alternateLayouts } = m15Frame.config;
+    for (const { frameAssets, boxes } of [
+      layouts.emblem,
+      alternateLayouts.symbol.emblem,
+    ]) {
+      expect(new Set(Object.values(frameAssets.base)).size).toBe(1);
+      expect(Object.keys(frameAssets.base)).toHaveLength(10);
+      expect(boxes).not.toHaveProperty("pt");
+    }
+    expect(alternateLayouts.symbol.emblem.frameAssets.base.u).not.toBe(
+      layouts.emblem.frameAssets.base.u,
+    );
+  });
+
+  it("draws a meld part as a front and what it makes as a back", () => {
+    const { meld, transform, meld_planeswalker } = m15Frame.config.layouts;
+    expect(meld.boxes.flipsidePt).toBeDefined();
+    expect(meld.frameAssets.base).toBe(transform.frameAssets.base);
+    // An icon of its own, but for Eldritch Moon's.
+    const icons = meld.frameAssets.dfcIconSet;
+    expect(Object.keys(icons ?? {}).sort()).toEqual([
+      "convertdfc",
+      "mooneldrazidfc",
+    ]);
+    expect(icons?.convertdfc).not.toBe(
+      transform.frameAssets.dfcIconSet?.convertdfc,
+    );
+    // The result has no icon, and the art behind it. Its bars are dark, but a
+    // colorless one's.
+    expect(meld.backFrameAssets?.dfcIconSet).toBeUndefined();
+    expect(meld.backBoxes?.art.height).toBeGreaterThan(
+      transform.boxes.art.height,
+    );
+    const result = (frameColor: "g" | "c") =>
+      resolveBoxOverrides(meld.backBoxes ?? meld.boxes, {
+        border: "default",
+        settings: {},
+        frameColor,
+        snow: false,
+      });
+    expect(result("g").title.color).toBe("white");
+    expect(result("c").title.color).toBe("black");
+    expect(result("c").pt?.color).toBe("black");
+    expect(meld_planeswalker.boxes.title.color).toBe("white");
+  });
+
   // Kaldring, the Rimestaff, the back of the one printed double-faced snow
   // card, has the light bars of its front and its name in black.
   it("draws both faces of a double-faced snow card in light snow frames", () => {

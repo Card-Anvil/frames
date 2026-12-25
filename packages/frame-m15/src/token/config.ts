@@ -10,15 +10,19 @@ import * as crowns from "./crowns";
 import * as nameBar from "./nameBar";
 import * as nameBarNyx from "./nameBar/nyx";
 import * as nameBarPair from "./nameBar/pair";
+import * as nameBarSnow from "./nameBar/snow";
 import * as normalBase from "./normal/base";
 import * as normalLand from "./normal/land";
 import * as normalMasks from "./normal/masks";
+import * as normalSnow from "./normal/snow";
 import * as shortBase from "./short/base";
 import * as shortLand from "./short/land";
 import * as shortMasks from "./short/masks";
+import * as shortSnow from "./short/snow";
 import * as textlessBase from "./textless/base";
 import * as textlessLand from "./textless/land";
 import * as textlessMasks from "./textless/masks";
+import * as textlessSnow from "./textless/snow";
 
 // Tokens as printed since 2019: the art runs behind the whole frame, under a
 // name bar whose color darkens toward the name. They come in three sizes, told
@@ -60,7 +64,11 @@ const normalBoxes: CardBoxes = {
     textAlign: "center",
     fontFamily: "Beleren Small Caps",
     color: "white",
-    overrides: [{ when: { frameColor: "w" }, style: { color: "black" } }],
+    overrides: [
+      { when: { frameColor: "w" }, style: { color: "black" } },
+      // A snow token's bar is as light as its type bar.
+      { when: { snow: true }, style: { color: "black" } },
+    ],
   },
 };
 
@@ -88,12 +96,14 @@ export const tokenLayoutConfig: LayoutConfig = {
     ...omit(regularLayoutConfig.frameAssets, ["nyx"]),
     base: normalBase,
     land: normalLand,
+    snow: normalSnow,
     // A crown with a curved lower edge and no sides, as there are no pinlines
     // down the art for them to follow.
     crown: { base: crowns },
     tokenTitle: nameBar,
     tokenTitlePair: nameBarPair,
     tokenTitleNyx: nameBarNyx,
+    snowTokenTitle: nameBarSnow,
   },
   crownConfig: { x: 227, y: 217 },
   // `titleAndType` covers the type bar alone. A two-color token is drawn as a
@@ -127,6 +137,7 @@ export const tokenShortLayoutConfig: LayoutConfig = {
     ...tokenLayoutConfig.frameAssets,
     base: shortBase,
     land: shortLand,
+    snow: shortSnow,
   },
   masks: shortMasks,
 };
@@ -138,6 +149,7 @@ export const tokenTextlessLayoutConfig: LayoutConfig = {
     ...tokenLayoutConfig.frameAssets,
     base: textlessBase,
     land: textlessLand,
+    snow: textlessSnow,
   },
   masks: textlessMasks,
 };
