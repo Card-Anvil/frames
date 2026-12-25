@@ -27,6 +27,11 @@ export interface OverrideState {
    * card. A condition on it never matches without one.
    */
   hybrid?: boolean;
+  /**
+   * Whether the face is drawn in its snow frames (see `usesSnowFrames`), when
+   * there is a card. A condition on it never matches without one.
+   */
+  snow?: boolean;
 }
 
 /** Whether a card's pinline colors satisfy a `pinlines` condition. */
@@ -131,6 +136,9 @@ export function overrideMatches(
     return false;
   }
   if (when.hybrid !== undefined && state.hybrid !== when.hybrid) {
+    return false;
+  }
+  if (when.snow !== undefined && state.snow !== when.snow) {
     return false;
   }
   return Object.entries(when.settings ?? {}).every(

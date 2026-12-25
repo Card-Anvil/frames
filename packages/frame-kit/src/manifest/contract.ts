@@ -15,9 +15,11 @@ import { FrameSchema } from "../schema/frame.js";
  *   render with reduced fidelity.
  *
  * Version history:
- * - 1.32: added the optional frame assets `snow` and `snowLand`, the frames of
- *   cards with "Snow" in their type line, and the `useSnowFrame` setting that
- *   turns them off. An older app draws those cards in their ordinary frames.
+ * - 1.32: added the optional frame assets `snow`, `snowLand` and `snowPt`, the
+ *   frames and power and toughness plates of cards with "Snow" in their type
+ *   line, the `useSnowFrame` setting that turns them off, and the `snow`
+ *   condition, which holds for a face drawn in them. An older app draws those
+ *   cards in their ordinary frames.
  * - 1.31: added, all optional:
  *   - `ptImage` on a second face's set, a power and toughness plate of its own;
  *   - `rulesParts` on a layout, the boxes of the rules a `mutate`, `prototype`

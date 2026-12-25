@@ -87,6 +87,19 @@ describe("resolveBoxOverrides", () => {
     expect(collector(byHybrid(false))?.color).toBe("white");
   });
 
+  it("matches whether the face is in its snow frames, and never without a card", () => {
+    const bySnow = (snow: boolean) =>
+      ({
+        ...text,
+        overrides: [{ when: { snow }, style: { color: "orange" } }],
+      }) satisfies TextBox;
+    expect(collector(bySnow(true), { snow: true })?.color).toBe("orange");
+    expect(collector(bySnow(true), { snow: false })?.color).toBe("white");
+    expect(collector(bySnow(false), { snow: false })?.color).toBe("orange");
+    expect(collector(bySnow(true))?.color).toBe("white");
+    expect(collector(bySnow(false))?.color).toBe("white");
+  });
+
   it("matches the pinlines as a whole, exactly and in order", () => {
     const byWhole = {
       ...text,

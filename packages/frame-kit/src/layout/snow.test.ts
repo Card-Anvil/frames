@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 
 import type { FrameAssets } from "../schema/frameAssets.js";
-import { isSnowCard, withSnowFrames } from "./snow.js";
+import { isSnowCard, usesSnowFrames, withSnowFrames } from "./snow.js";
 
 const assets: FrameAssets = {
   base: { u: "u", m: "m", c: "c", l: "l" },
@@ -44,10 +44,30 @@ describe("withSnowFrames", () => {
     expect(drawn.crown).toEqual({ base: { u: "crown/u" } });
   });
 
+  it("swaps the power and toughness plate where the layout has a snow one", () => {
+    const back = { ...assets, pt: { u: "pt/dark/u", m: "pt/dark/m" } };
+    expect(withSnowFrames(back, "Snow Creature — Giant").pt).toBe(back.pt);
+    const drawn = withSnowFrames(
+      { ...back, snowPt: { u: "pt/u" } },
+      "Snow Creature — Giant",
+    );
+    expect(drawn.pt).toEqual({ u: "pt/u", m: "pt/dark/m" });
+  });
+
   it("leaves everything else alone", () => {
     const { snow: _snow, snowLand: _snowLand, ...plain } = assets;
     expect(withSnowFrames(assets, "Creature — Giant")).toBe(assets);
     expect(withSnowFrames(assets, "Snow Creature — Giant", false)).toBe(assets);
     expect(withSnowFrames(plain, "Snow Creature — Giant")).toBe(plain);
+  });
+});
+
+describe("usesSnowFrames", () => {
+  it("holds for a snow card in a layout with snow frames, the setting on", () => {
+    const { snow: _snow, snowLand: _snowLand, ...plain } = assets;
+    expect(usesSnowFrames(assets, "Snow Creature — Giant")).toBe(true);
+    expect(usesSnowFrames(assets, "Creature — Giant")).toBe(false);
+    expect(usesSnowFrames(assets, "Snow Creature — Giant", false)).toBe(false);
+    expect(usesSnowFrames(plain, "Snow Creature — Giant")).toBe(false);
   });
 });

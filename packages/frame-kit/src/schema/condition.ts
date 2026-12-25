@@ -100,6 +100,13 @@ export const RenderConditionSchema = z.object({
    * `base`.
    */
   hybrid: z.boolean().optional(),
+  /**
+   * Whether the face is drawn in its snow frames (see `frameAssets.snow`): a
+   * snow card's, with the `useSnowFrame` setting on, in a layout that has
+   * them. A back face whose own bars are dark and whose snow frames are light
+   * uses it to put its text back in black.
+   */
+  snow: z.boolean().optional(),
 });
 
 export type RenderCondition = z.infer<typeof RenderConditionSchema>;
