@@ -91,6 +91,29 @@ describe("Extended Art frame", () => {
     expect(extendedFrame.templateSettings.useSnowFrame.defaultValue).toBe(true);
   });
 
+  // The type bar is dark on every Extended Art card, a snow card's back too.
+  it("draws double-faced snow cards in M15's, the type still in white", () => {
+    const { transform, modal_dfc } = extendedFrame.config.layouts;
+    const m15 = m15Frame.config.layouts;
+    expect(transform.frameAssets.snow).toBe(m15.transform.frameAssets.snow);
+    expect(transform.backFrameAssets?.snow).toBe(
+      m15.transform.backFrameAssets?.snow,
+    );
+    expect(modal_dfc.backFrameAssets?.snow).toBe(
+      m15.modal_dfc.backFrameAssets?.snow,
+    );
+    for (const layout of [transform, modal_dfc]) {
+      const back = resolveBoxOverrides(layout.backBoxes ?? layout.boxes, {
+        border: "default",
+        settings: {},
+        frameColor: "u",
+        snow: true,
+      });
+      expect(back.title.color).toBe("black");
+      expect(back.type.color).toBe("white");
+    }
+  });
+
   // Its crowns are Borderless's, which come in both styles.
   it("ships the crowns its Universes Beyond setting names", () => {
     const { normal, transform, modal_dfc } =

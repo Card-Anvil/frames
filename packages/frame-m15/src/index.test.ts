@@ -311,6 +311,43 @@ describe("M15 frame", () => {
     expect(regularLayoutConfig.frameAssets.snow).toBeUndefined();
   });
 
+  // Kaldring, the Rimestaff, the back of the one printed double-faced snow
+  // card, has the light bars of its front and its name in black.
+  it("draws both faces of a double-faced snow card in light snow frames", () => {
+    const { transform, modal_dfc } = m15Frame.config.layouts;
+    const colors = ["b", "g", "m", "r", "u", "w"];
+    for (const layout of [transform, modal_dfc]) {
+      for (const assets of [layout.frameAssets, layout.backFrameAssets]) {
+        expect(Object.keys(assets?.snow ?? {}).sort()).toEqual(
+          [...colors, "a", "l"].sort(),
+        );
+        expect(Object.keys(assets?.snowLand ?? {}).sort()).toEqual(colors);
+      }
+      expect(layout.backFrameAssets?.snowPt).toBe(layout.frameAssets.pt);
+      const back = (snow: boolean, frameColor: "u" | "v" = "u") =>
+        resolveBoxOverrides(layout.backBoxes ?? layout.boxes, {
+          border: "default",
+          settings: {},
+          frameColor,
+          snow,
+        });
+      expect(back(false).title.color).toBe("white");
+      expect(back(true).title.color).toBe("black");
+      expect(back(true).type.color).toBe("black");
+      expect(back(true).pt?.color).toBe("black");
+      // A vehicle's plate is dark on a snow card too.
+      expect(back(true, "v").pt?.color).toBe("white");
+      // The name still starts where the back's name does.
+      expect(back(true).title.x).toBe(layout.backBoxes?.title.x);
+    }
+    // The modal back's bars are its front's on a snow card, the transform
+    // back's are cut round a circle of their own.
+    expect(modal_dfc.backFrameAssets?.snow).toBe(modal_dfc.frameAssets.snow);
+    expect(transform.backFrameAssets?.snow).not.toBe(
+      transform.frameAssets.snow,
+    );
+  });
+
   // Its other layouts, and the frames built from this one, are other shapes.
   it("keeps the normal devoid frames out of the config others spread", () => {
     expect(regularLayoutConfig.frameAssets.devoid).toBeUndefined();
