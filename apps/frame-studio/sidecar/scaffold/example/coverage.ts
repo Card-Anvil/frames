@@ -20,6 +20,7 @@ const EXEMPT_FIELDS: Readonly<Record<string, string>> = {
   // Added after the frame-kit the template pins (`template/package.json.tmpl`), which is the
   // oldest a frame from the example is offered to: there, a frame using it would not
   // type-check. Show each, and drop it here, once the template pins a frame-kit that has it.
+  printSize: "only for a frame that isn't printed as a 63 x 88 mm card",
   hybrid: "newer than the frame-kit the template pins",
   backTallBoxes: "newer than the frame-kit the template pins",
   backTwoAbilityBoxes: "newer than the frame-kit the template pins",
