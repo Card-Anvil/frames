@@ -64,15 +64,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "a18b96226e0baac51d032b7d70ebe6b17f5ffa895ea8246427b85ca0832c1300",
+      "fingerprint": "dbbbfc392a48c06b66769c7f8964e920d916b37e1e4d0ab26bd4e5ee2aaf38f4",
       "snapshot": {
-        "README.md": "5087d0d9619e49ae5bb3c20d2142cb697d1ab655a9d52343f230695827fcd2c9"
+        "README.md": "e9f9edf78385beeead00f324b694459cbbef5e3dd890aaa3efa890a637942fe0"
       },
-      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
       "outcome": "no-change",
-      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: README.md at b3df4243fe400011341ab192d547fdb884b256e1"
+        "Changed: README.md at 63e76962c4b0c55e3a035692a4a5eebceea33425"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -160,27 +160,27 @@
       ]
     },
     "source:packages/frame-kit/src/layout/boxOverrides.test.ts": {
-      "fingerprint": "afbe9476e78e6e4234a74c3c9b42f50872f9f3a7c831c865da2edc9568bfa007",
+      "fingerprint": "d69849fc1bf6b1b9b00356d716ac22524427f01b79763833c28f2a6aa6fd31c9",
       "snapshot": {
-        "packages/frame-kit/src/layout/boxOverrides.test.ts": "a729ce7595229c32dd04dd909b4cd40da376a7a28249854afce0b7b7b540dc09"
+        "packages/frame-kit/src/layout/boxOverrides.test.ts": "3589c3af9916c84f623bcc7124ea015808299269aa3db34bd543487767c0687d"
       },
-      "head": "dc6205c0302ac3881808c2056659fb1de6d967ee",
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
       "outcome": "no-change",
-      "reason": "Re-recorded after merging trunk's crown cutting. This PR's hybrid condition on RenderCondition lets a sectionColors rule reach hybrids and halve a base, Retro gains a Multicolor Frame setting, and Frame Studio falls back on a shared right-half mask. psd-import already tells authors to ship no rightHalf and says nothing about sectionColors rules or render conditions, and trunk's crown guidance is untouched, so no skill guidance changes.",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/boxOverrides.test.ts at dc6205c0302ac3881808c2056659fb1de6d967ee"
+        "Changed: packages/frame-kit/src/layout/boxOverrides.test.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
       ]
     },
     "source:packages/frame-kit/src/layout/boxOverrides.ts": {
-      "fingerprint": "4d63d3d232e6bd2dccffaed225ed9967886d654bff201ea871c0a41b099979fd",
+      "fingerprint": "e4e979356fbc5d7520b0d64765a06e21dc4311a3c7ea69b92a86f43b6c2c4123",
       "snapshot": {
-        "packages/frame-kit/src/layout/boxOverrides.ts": "f249b3b426c645b78bf6e23273faf4f947fba76337ef4fafc1e06bf063263235"
+        "packages/frame-kit/src/layout/boxOverrides.ts": "9fb6e8887207b0f1adec4732a4540757e0b712d39f6989624e2cf44ec4747727"
       },
-      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
       "outcome": "no-change",
-      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/boxOverrides.ts at 64a1d45716648f6d8023635125576514193df5d0"
+        "Changed: packages/frame-kit/src/layout/boxOverrides.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
       ]
     },
     "source:packages/frame-kit/src/layout/frameLayers.test.ts": {
@@ -196,39 +196,39 @@
       ]
     },
     "source:packages/frame-kit/src/layout/index.ts": {
-      "fingerprint": "a497490950cc031bd1e96f4af4c2ecd6471fd09bc1f4ba48aa94cf4302a7b1fc",
+      "fingerprint": "1b08422780b1644abd87cadcd697847abac79d5ffcbf0e7a7e7b9a1801368e9f",
       "snapshot": {
-        "packages/frame-kit/src/layout/index.ts": "42fa0bfcc6575fc9736d343ed65a0c18bfe95585320a88404c7edb95775d0271"
+        "packages/frame-kit/src/layout/index.ts": "0cef799adc2d5d7abdecd4ee7653f8be743581f35f2028ec767a5c77311800f4"
       },
-      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
       "outcome": "no-change",
-      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/index.ts at b3df4243fe400011341ab192d547fdb884b256e1"
+        "Changed: packages/frame-kit/src/layout/index.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "e30f2cc6bc90821be9388886f7aad144a2d424878517e23608de7f05816dbe7e",
+      "fingerprint": "0132485f22716a871994dd6e0a7ca5cd634fb4efcba3f81f857a9055dc9e96ee",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "8257cb0c6157bca916d91fb7a192deffb1d6150d455b08c657873cfed0ea61e1"
+        "packages/frame-kit/src/manifest/contract.ts": "53d2712879a4c20ef8870805e715010b653018a0f4431571f2dadc12dcac7b6c"
       },
-      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
       "outcome": "no-change",
-      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at b3df4243fe400011341ab192d547fdb884b256e1"
+        "Changed: packages/frame-kit/src/manifest/contract.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
-      "fingerprint": "a1f8ddc09cf02a5661cf1507e2321010975fe2e5257c045c75f71a835b22c8c5",
+      "fingerprint": "a678ce78e43efe3adb3cdc4978a6fb3eb6336d455a1c5610046b275cf7ce54cb",
       "snapshot": {
-        "packages/frame-kit/src/schema/condition.ts": "f33181230ebb610238e31a0f9bcbfe8c5b80ca243ea69c70a517ff6753f123dc"
+        "packages/frame-kit/src/schema/condition.ts": "3ffb8b36b12829fcd87bf84e1efd429ee1d66fc2476270901f90f6f750250bb4"
       },
-      "head": "dc6205c0302ac3881808c2056659fb1de6d967ee",
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
       "outcome": "no-change",
-      "reason": "Re-recorded after merging trunk's crown cutting. This PR's hybrid condition on RenderCondition lets a sectionColors rule reach hybrids and halve a base, Retro gains a Multicolor Frame setting, and Frame Studio falls back on a shared right-half mask. psd-import already tells authors to ship no rightHalf and says nothing about sectionColors rules or render conditions, and trunk's crown guidance is untouched, so no skill guidance changes.",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/condition.ts at dc6205c0302ac3881808c2056659fb1de6d967ee"
+        "Changed: packages/frame-kit/src/schema/condition.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
       ]
     },
     "source:packages/frame-studio/src/App.tsx": {
@@ -788,15 +788,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frameAssets.ts": {
-      "fingerprint": "5d1f14f117622fbe6ec067d3e4d96ea56bc7095e798d9c05046e29906bebfe3b",
+      "fingerprint": "34a378a39067b961dd7dec8dcddf3fa10c4ca91cd5209d3a437a67493f4e6797",
       "snapshot": {
-        "packages/frame-kit/src/schema/frameAssets.ts": "d5c58c0238649156e908e33336e8ef2ec04fc321316aea4ae45026d1ce1785dc"
+        "packages/frame-kit/src/schema/frameAssets.ts": "8a8d106034981cfefb3e2eb0f240b4dd11bcce8e87cca2bd15fd788111647ee6"
       },
-      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
       "outcome": "no-change",
-      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frameAssets.ts at b3df4243fe400011341ab192d547fdb884b256e1"
+        "Changed: packages/frame-kit/src/schema/frameAssets.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
       ]
     },
     "source:packages/frame-kit/src/schema/layout.ts": {
@@ -6200,15 +6200,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/coverage.ts": {
-      "fingerprint": "3f5520747c3b62e850f457380fe65397b5434c6352264dffd4cf93082d677109",
+      "fingerprint": "8b9f5964ea3619ccb6bd2371837a8b41ced1ca85643c13d7a3867c470b20d842",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "1cf7cc55fd42d3ea78ad5ed3640b36b0301414c96a5f189f19452f03153832fe"
+        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "0624a44ccef7c02e299d76b451a9370731716cfaf6cac4b1d71023f248e203ad"
       },
-      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
       "outcome": "no-change",
-      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at b3df4243fe400011341ab192d547fdb884b256e1"
+        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/encodePng.test.ts": {
@@ -6668,15 +6668,15 @@
       ]
     },
     "source:packages/frame-m15/src/index.test.ts": {
-      "fingerprint": "26b43e148099a920180e145bc7dfd2f1f393308e63d9a4aba898b72c0cbfda11",
+      "fingerprint": "46530b0d4e43655fe529d572a58f09fc483a8a67a3b335fb2ffd57e7d119c505",
       "snapshot": {
-        "packages/frame-m15/src/index.test.ts": "e7e316ec84729a5698d6e4ab7324b17e2940ece830d06f30302d4e67838d581c"
+        "packages/frame-m15/src/index.test.ts": "b19b16e5a01950c8d4f810384b5aa26ec1a21eb0d6ed76c5c066e8a48dfe8528"
       },
-      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
       "outcome": "no-change",
-      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.test.ts at b3df4243fe400011341ab192d547fdb884b256e1"
+        "Changed: packages/frame-m15/src/index.test.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
       ]
     },
     "source:packages/frame-m15/src/index.ts": {
@@ -6692,15 +6692,15 @@
       ]
     },
     "source:packages/frame-m15/src/mdfc/config.ts": {
-      "fingerprint": "410d21e35b325ef4bfa5caf13b20dcbc751cd6d4140982648e47eaacbf58397d",
+      "fingerprint": "19d78802a364abe3ed0210e80bb49d058e3ceeb40c63be7b6be7396a1e33d7c4",
       "snapshot": {
-        "packages/frame-m15/src/mdfc/config.ts": "6fe736b28c62a913dda809a9a2d1c200e3dd020bdd5dfc07b7ab2b6b947b3054"
+        "packages/frame-m15/src/mdfc/config.ts": "b5217851592522977803bc2369b78dc00baea8947b7b5c7a44983f79c036ecfe"
       },
-      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
       "outcome": "no-change",
-      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/mdfc/config.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+        "Changed: packages/frame-m15/src/mdfc/config.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
       ]
     },
     "source:packages/frame-m15/src/mdfc/flipside/back/a.png": {
@@ -7832,15 +7832,15 @@
       ]
     },
     "source:packages/frame-m15/src/transform/config.ts": {
-      "fingerprint": "3cd872d3fab3b21012e6553922d15e3322718ccc21c478c2249674add10f3b2e",
+      "fingerprint": "0c8e576174b11596a77d497cbc2a6e1012f9e73f6e618cd89cd9201f28555f01",
       "snapshot": {
-        "packages/frame-m15/src/transform/config.ts": "1dfc249e6e49ea1d5ac2e3172c9d320a1ec6e437f02ec555c46ae8e9c90d1ced"
+        "packages/frame-m15/src/transform/config.ts": "cb55be2964a66d138b3e590a08b30e39334c70210915f290ac67a71c49985504"
       },
-      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
       "outcome": "no-change",
-      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/transform/config.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+        "Changed: packages/frame-m15/src/transform/config.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
       ]
     },
     "source:packages/frame-m15/src/transform/icons/back/compasslanddfc.png": {
@@ -11432,15 +11432,15 @@
       ]
     },
     "source:packages/frame-extended/src/config.ts": {
-      "fingerprint": "779dd6c76b8941e7f238a9c8cc0990137b4e61ad2036be1c4257e7b64ee37b03",
+      "fingerprint": "87e2a01b470f5fe32595bf884826bf354ec0ee812ab65e531947f911c00a113d",
       "snapshot": {
-        "packages/frame-extended/src/config.ts": "373021f20a7d7f58577339118a1a445ec1080b536822cccf145a2e135f767b39"
+        "packages/frame-extended/src/config.ts": "31da0a79da2958ebe1e435d298de1f0714404936b0cbe9947f2a98e1ebe48e08"
       },
-      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
       "outcome": "no-change",
-      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-extended/src/config.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+        "Changed: packages/frame-extended/src/config.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
       ]
     },
     "source:packages/frame-kit/src/layout/resolveFrameAsset.ts": {
@@ -11756,15 +11756,15 @@
       ]
     },
     "source:packages/frame-extended/src/index.test.ts": {
-      "fingerprint": "7ff1a7b386c528b4efe00a3fa0ee378a475f858a2717253517c88d417000ce38",
+      "fingerprint": "562048407fbd3caaa334663ad7d225ec781c5d90aa56cdf8840eb66e1558d54f",
       "snapshot": {
-        "packages/frame-extended/src/index.test.ts": "1b7ef1a4a969b30fba6ba9e4ac0b893265452498cc0ff69721665515ddd674c4"
+        "packages/frame-extended/src/index.test.ts": "449ee2702cea7fda6f3446b60b6d9dcdcae48dbd64c20c0cb88f8a261eb2a86f"
       },
-      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
       "outcome": "no-change",
-      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-extended/src/index.test.ts at b3df4243fe400011341ab192d547fdb884b256e1"
+        "Changed: packages/frame-extended/src/index.test.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
       ]
     },
     "source:packages/frame-extended/src/index.ts": {
@@ -22868,27 +22868,27 @@
       ]
     },
     "source:packages/frame-kit/src/layout/snow.test.ts": {
-      "fingerprint": "6327ae3fa499b5cb995f0a50fc8280e2a680c2d48c30fbe99751c3e0fd263f28",
+      "fingerprint": "e31e257766351ab91ac637e497c107afa98cc7dc05fb30fcb78237598604aca7",
       "snapshot": {
-        "packages/frame-kit/src/layout/snow.test.ts": "9652c2e24781de03c4619740dba43ee8ed9b2ba50c5c92d6d3c8ac8a04ac1e2e"
+        "packages/frame-kit/src/layout/snow.test.ts": "74fa3b479de664699c19ff89827c7a6883d8c09e7aa5ee2bbae331bce3976538"
       },
-      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
       "outcome": "no-change",
-      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/snow.test.ts at b3df4243fe400011341ab192d547fdb884b256e1"
+        "Changed: packages/frame-kit/src/layout/snow.test.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
       ]
     },
     "source:packages/frame-kit/src/layout/snow.ts": {
-      "fingerprint": "321274e0bc3db40d0aca6b3920d5d938498dfa6a01cc05727ccf1930b0c9e49f",
+      "fingerprint": "f7665206092b134695e3e1fd9ffe6ac690cdfbe54db6a4f0de94267c35b7d5eb",
       "snapshot": {
-        "packages/frame-kit/src/layout/snow.ts": "4a84cbf1eb5e7212a7e5f68690847af5c3618182e76308777308cb51edc5ed2e"
+        "packages/frame-kit/src/layout/snow.ts": "f5d1d1104ad954f1e680874964ced527b5527a121b3f8ef19f41f917cf19cdb1"
       },
-      "head": "b3df4243fe400011341ab192d547fdb884b256e1",
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
       "outcome": "no-change",
-      "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/snow.ts at b3df4243fe400011341ab192d547fdb884b256e1"
+        "Changed: packages/frame-kit/src/layout/snow.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
       ]
     },
     "source:packages/frame-m15/src/regular/snow/L.png": {
@@ -23081,6 +23081,582 @@
       "reason": "Snow frames: frame-kit gains optional frameAssets.snow and snowLand color sets and a withSnowFrames helper (contract 1.32), and M15 ships snow frames exported from the PSB; the PSD import steps and recipe format are unchanged.",
       "evidence": [
         "Changed: packages/frame-m15/src/regular/snow/w.png at b3df4243fe400011341ab192d547fdb884b256e1"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/snow/L.png": {
+      "fingerprint": "739fe7c00888bd56bd959035806fdf1caeb17a11e619685cd9c447501602e3d1",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/snow/L.png": "7653d1ddb9e38702b5054cd1d12f0737b0fe3bbb1db87e236fe97645f3e26d4e"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/snow/L.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/snow/a.png": {
+      "fingerprint": "ce326fe7e2dc9b0843eb0e9163640e0f71b91556ff8a725bdc9d0ede2aa7f23a",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/snow/a.png": "12976999e2dee8d0efd6d599375d8b840086050cd573aaf4815f743a6f747c45"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/snow/a.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/snow/b.png": {
+      "fingerprint": "0365be953bb9c5cc33bb957083f67ff290516e7f6ca9a6402e3fbb0392291f48",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/snow/b.png": "313b0e9f96d0f3644e73f4bd46925182650e0e51d4f4f4341711a91a625728e8"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/snow/b.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/snow/g.png": {
+      "fingerprint": "ed413660181c181d6b3adee31443b1c3f58b2f85e9ba32d753b02a72c93254a3",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/snow/g.png": "0ea3e13910674744373d851ca2ba614d5067c96081c9b20f1f8ca1a432bcf0c2"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/snow/g.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/snow/index.ts": {
+      "fingerprint": "e7465634ed1162da5a4f2e5e83677432dd8ab4d09892054e8d55cb13b884a9a3",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/snow/index.ts": "df7f2b05aff25d9ad34fc196f4565894d1202418fe54315071b2107edb535167"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/snow/index.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/snow/land/b.png": {
+      "fingerprint": "569e661db7fad23a2d62536b7de042bc213ae254ce499aee821b98f29262e711",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/snow/land/b.png": "08c850748e812c5eae5ee8c5b3d60343c92289bda1e1ab4375692553f19a3d3b"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/snow/land/b.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/snow/land/g.png": {
+      "fingerprint": "f33d78169b331e3f2a25db73587fcb57cc381f37daaeebfa144d9f3cc0956646",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/snow/land/g.png": "123aad6331a282fc22726523f9866e717cb926a4f936f840a575324bb865e322"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/snow/land/g.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/snow/land/index.ts": {
+      "fingerprint": "9674f9b73992be59ac3de9cfdab9a841b0ee6f42353aa0833f01ea54802ddd51",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/snow/land/index.ts": "cc4da8d63bf17c6bfea9d018812ebd4fab022a477bded2079757dcc49d73506c"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/snow/land/index.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/snow/land/m.png": {
+      "fingerprint": "0b60476ea2a7eb01c2d6c69a75b83f85c529bed9c298ce67767818c5aa1c3429",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/snow/land/m.png": "21b0788750f17d2dadf3aae45bc501c04fd23eceb4e78496b667491ebb2b0087"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/snow/land/m.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/snow/land/r.png": {
+      "fingerprint": "f9d63fc68771108b1bd77bda76d4a569320e8d38b0de521a9ba45bbee8307f6d",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/snow/land/r.png": "eebce8690d54c2cf2226fbeea47c8c3c75f227c45491f578be9ec2e65ba6bbb6"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/snow/land/r.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/snow/land/u.png": {
+      "fingerprint": "1c78ef54f266570347dc57b94bf1f9cb3a198598e9af60a659f529bae688e973",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/snow/land/u.png": "5cc90d0221772aa5ee42806d61797c3bd5ca17b205dda1c6e26606dabc7909c4"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/snow/land/u.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/snow/land/w.png": {
+      "fingerprint": "b02b0ad4dd010deca2632b62d2ca7db8cdce67cdb6fae4714bf92f6198e47485",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/snow/land/w.png": "6951ccb6e74590e498e3d1b53d580c9a7012845641b5dcdf1147b938ebccc883"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/snow/land/w.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/snow/m.png": {
+      "fingerprint": "3916db719d9aa1fe4e235d7412f532c19050c174bc3414b83b2fba9164437a14",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/snow/m.png": "b0640012b0f54d53a3960374a2ae67e07e2162da319c4a5746daab404bb2370b"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/snow/m.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/snow/r.png": {
+      "fingerprint": "4edbc8579877b47c01997558d5f41e34d9233e64ca07843841809de2b7335517",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/snow/r.png": "77fe7d191313007a5513cffbd4296e5fd9bee64559eca93a832b8de47c5e7ae9"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/snow/r.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/snow/u.png": {
+      "fingerprint": "b6ae47dfa4c0126044eb943f7a0fa62889c2bcb5cc51db885fd56fb70de7193c",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/snow/u.png": "171191b563ed467e4e014c4b6809ad27d54979f0812a5a2b5c7464510dc710e1"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/snow/u.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/front/snow/w.png": {
+      "fingerprint": "370b08b6fe386ab25ebe22ee82a33ac158d7d25b977dbd7140ad63e51737d9fc",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/front/snow/w.png": "d7f03b3a56a8698cf0e60fa9c217e67f164efece04f2c1a56eb7045495123e18"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/front/snow/w.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/snow/L.png": {
+      "fingerprint": "8dc64e681235c634f93c1280e76c59a5cf688c576387d47643f0c3f34401569d",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/snow/L.png": "9105701e62437b87d7808798326d8dd6432c48626b5ca366605ece136a1a7444"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/snow/L.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/snow/a.png": {
+      "fingerprint": "a71d871143cf9610c38ea24b0b7558b058d2239d7d31c96a598c13d6c192a21e",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/snow/a.png": "ab410516e4cd4f190e9635c4f108ec5324437a94b3363d682ca83b37264274c0"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/snow/a.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/snow/b.png": {
+      "fingerprint": "7e639afbf776f0ce4c79160749e00676cdecfea20da647d34cab2aa5c9fe3987",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/snow/b.png": "94d54191f9db56f565ba07120cb4fdd17566c5cd23ea2a8236ec3404db66cf04"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/snow/b.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/snow/g.png": {
+      "fingerprint": "5649872ebb81f072bc6082e579e797f8a29792d7dde32d9b8f9c09399d3f5802",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/snow/g.png": "1ee809db24527b13859ce61ad1e98a380b24f2dbc4dac5e7ae8d340ca4162003"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/snow/g.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/snow/index.ts": {
+      "fingerprint": "200fd6dcb4b66a364e1d6fc3a874ea47ca8ae2904e8bb9d5ea5b35b8121cb875",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/snow/index.ts": "df7f2b05aff25d9ad34fc196f4565894d1202418fe54315071b2107edb535167"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/snow/index.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/snow/land/b.png": {
+      "fingerprint": "96a0cc8fc99bc7a8850a2ed523b663e5a0eea602b6acbfb81e2ec996b92d35cf",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/snow/land/b.png": "a317f81dc0b81688fff1c3990fa25868dd7897603763aab72c2ba5004f12b286"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/snow/land/b.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/snow/land/g.png": {
+      "fingerprint": "24159fa0b7f0f5a8c2937f3fe27ceafa6c1e26079a7684bd8c41e007573f8a49",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/snow/land/g.png": "fcdf1720b9c879d9f74825307f571c716b80bf11d9e2e1143dce112b1340ead9"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/snow/land/g.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/snow/land/index.ts": {
+      "fingerprint": "e0efabb6c26137868e292fb4eb4296c5073d4992f999f7db65d8b708a7554550",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/snow/land/index.ts": "cc4da8d63bf17c6bfea9d018812ebd4fab022a477bded2079757dcc49d73506c"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/snow/land/index.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/snow/land/m.png": {
+      "fingerprint": "824c00860084ab4efe092b61fa4b46d396f7faa12001b745c8de2a76cd2b0a2f",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/snow/land/m.png": "20d0b57b668da9e703b972e333b202e1f5e01145dcf55f126aa9b646783af2f6"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/snow/land/m.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/snow/land/r.png": {
+      "fingerprint": "44ab990d10a77d38a4733df98ce6286286a8c288821ecdfc42ef62efca2bbba0",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/snow/land/r.png": "825a879b2c9040501eaa22c527373b6e55bbb5bebe20bac24919dc5b7c4b1305"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/snow/land/r.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/snow/land/u.png": {
+      "fingerprint": "34e23900714d1c725a5fdc8c67b31305e210bcc4c7bcacc954b827363c94e6c6",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/snow/land/u.png": "76a9a65ad227732cfb703059ebf4955429179f0e9e138880bf2988c738ea849b"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/snow/land/u.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/snow/land/w.png": {
+      "fingerprint": "3f5d5248d146762c1aa3cd364c86d23d1c13c01b50f53a22d887ce19921d3a33",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/snow/land/w.png": "89dd66a3f44892573bac9e768567f083609ab6dab71aed5e609657e0a782b14e"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/snow/land/w.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/snow/m.png": {
+      "fingerprint": "b52e83b71626057e81d606ebaaece94b556ccd5e8393982d5e829f0fc7f3dc43",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/snow/m.png": "1148c842ff12fcee6c54e1a3d1cb1092f4038e9c7523fa822c4deb805491403c"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/snow/m.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/snow/r.png": {
+      "fingerprint": "64802f36d7627f238035327c94e1ac5b656e9f384b61150006e3bb5493d4a86d",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/snow/r.png": "02ac4d4de9cf126f45b3baf291e54f1bcb6158b9d42e7b48963f27b5eb9981ce"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/snow/r.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/snow/u.png": {
+      "fingerprint": "f166e2eb9ad67da9f2337f3241930313a69261053535c50e4e6a573f27c5adf9",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/snow/u.png": "d59a0c6b1377a7575cdf5ce0f66622d51f222493e934788e2b1a73673c1b7b6c"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/snow/u.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/snow/w.png": {
+      "fingerprint": "431df9b4045fee9411d598d2b61e4e9d406faba1fd4d343f5775ee535894e67f",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/snow/w.png": "d5e5be193fc8d98d5ad0cd4b8038e0290b7a5e76f253da76b773ae6bf960a7bb"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/snow/w.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/snow/L.png": {
+      "fingerprint": "66ec57b69fc42c4ef1f44d97da62e264d2bf46b49b1426b389a46bb28f68e5df",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/snow/L.png": "0bf930c6bdcc10e453f609e8f4619efb6372ffd5705e3a38b6070ce4f879c781"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/snow/L.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/snow/a.png": {
+      "fingerprint": "2a814cb7a3b25f5d5e14d60449707e96f48d504413acc094c99994bc43ad9b78",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/snow/a.png": "cf7d7e3ddd3d4e69432aff76c1c9f86db04934b26e655e761598168ddd0632d5"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/snow/a.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/snow/b.png": {
+      "fingerprint": "e14f50c881d90a8033345368e4343e719591cb2824bab100165eef57cc268c04",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/snow/b.png": "6d2fe03f774c3f71157e20b29a2d728e3c6b534413c0a9c1068d028d498b7ca6"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/snow/b.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/snow/g.png": {
+      "fingerprint": "5521e67054f1ae5e2e0f280356e89d5fbd78654597bec140a6f2d21ae8f54767",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/snow/g.png": "2593dc62e6ddbbee090328d799f767513b1b423d2c74722646814116640d3407"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/snow/g.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/snow/index.ts": {
+      "fingerprint": "4210d3a8ad2b06d0fdc963b42d820e99276a944a833844e688e422fa1d5b05d2",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/snow/index.ts": "df7f2b05aff25d9ad34fc196f4565894d1202418fe54315071b2107edb535167"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/snow/index.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/snow/land/b.png": {
+      "fingerprint": "76ba51e7a9eb534b9aa29e2c433c34351b55d4f13e53942540cc1b863b32fa8c",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/snow/land/b.png": "3a7f8be125ed25759b10e6ff68ee5b0bcf7f4d551d95dc466a9b7c85a40712cd"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/snow/land/b.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/snow/land/g.png": {
+      "fingerprint": "439ce511059595161ed880f900ea89bd72af24e9b403f3dd99d0d17e64f087b5",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/snow/land/g.png": "020a6bc24513db6b4b1dfa741facbf84ef80c5f4796b349fc8e88b85607a34ca"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/snow/land/g.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/snow/land/index.ts": {
+      "fingerprint": "3d949cc654e6e2b34b1ea6cb6382119b3966bceb80b55a7f7974042952b1194f",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/snow/land/index.ts": "cc4da8d63bf17c6bfea9d018812ebd4fab022a477bded2079757dcc49d73506c"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/snow/land/index.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/snow/land/m.png": {
+      "fingerprint": "9aeecbacc09db7ec073d1ae0d0e4c04c12b6c8632818a477dadef3a3620efce4",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/snow/land/m.png": "e418053529b7d908cff2319c406453d291b1aa873b67ac52f7443a1996658a45"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/snow/land/m.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/snow/land/r.png": {
+      "fingerprint": "0feaf83efcf09e02ca8a14e1d602bda0ccd2416b56befaa10cf232ec1a226810",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/snow/land/r.png": "1c8e1aab03bd8ab2e064e4fc69bc64742af5d407d29d237f9ad6fff35f1ebc51"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/snow/land/r.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/snow/land/u.png": {
+      "fingerprint": "6f239deb93eeec92a6ab4e510eeb99e5dae98279a7bc392dd4b0c21a6909ce01",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/snow/land/u.png": "08303f3ba0e240cf9a3226cf71838538037cd20e70e110ba935127edbbb22a23"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/snow/land/u.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/snow/land/w.png": {
+      "fingerprint": "57e693e9e84bddc49601700cf33740c1228c69085172648e7f58376f821879d3",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/snow/land/w.png": "5c9aabf756dda99ad671a7f184d1c21a2e0aa1bb833c23989bfafaf4c87bd06e"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/snow/land/w.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/snow/m.png": {
+      "fingerprint": "e4a6031bcf164c27fce64fc3e8c06b55b58e901c5de56aaf16359be967ddbd7d",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/snow/m.png": "98eb6477a02f8ac084d80dcb1ee0bbeaf42e3e66076a3677c512287b212a5ecb"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/snow/m.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/snow/r.png": {
+      "fingerprint": "f9a3cfd8825598c5a4d1524dbb15cd46ca987bf1b7f49537db75d68a782e3ef4",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/snow/r.png": "32f913bf73e199bb4e7203ac90ff3fc9eb7dde3abc05e83024ecda363955f166"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/snow/r.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/snow/u.png": {
+      "fingerprint": "e9c07c1e3f0ff2f91f707ac84608e9121b1d9e929cb71e0a0108f26837920867",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/snow/u.png": "156ab1a8733431b0a005952301c8420974739f672a1bc09c7b8f84ede989c49d"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/snow/u.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/snow/w.png": {
+      "fingerprint": "a904f45291ff89f1dbba6b984a602f73be2444ea449f96530e8bb515bfec4a63",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/snow/w.png": "420cd06b3c4907db0ee22037b455f2bfc1467834dfafc38ccea055ee1ffe3f85"
+      },
+      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "outcome": "no-change",
+      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/snow/w.png at 63e76962c4b0c55e3a035692a4a5eebceea33425"
       ]
     }
   }
