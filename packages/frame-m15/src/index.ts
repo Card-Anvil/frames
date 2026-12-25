@@ -22,7 +22,7 @@ import {
 import { flipLayoutConfig } from "./flip/config";
 import { levelerLayoutConfig } from "./leveler/config";
 import { mdfcLayoutConfig } from "./mdfc/config";
-import { meldLayoutConfig } from "./meld/config";
+import { meldBackSettings, meldLayoutConfig } from "./meld/config";
 import { mutateLayoutConfig } from "./mutate/config";
 import { omenLayoutConfig } from "./omen/config";
 import { planeswalkerLayoutConfig } from "./planewalker/config";
@@ -261,7 +261,8 @@ export const m15Frame = {
         mdfcLayoutConfig,
         defaultCollectorInfoBounds,
       ),
-      // Its front is a part of a meld card, and its back the card they make.
+      // Its front is a part of a meld card, and its back the card they make, or
+      // the half of it a part has on its back.
       meld: withCollectorInfoDefaults(
         meldLayoutConfig,
         defaultCollectorInfoBounds,
@@ -345,6 +346,7 @@ export const m15Frame = {
   },
   templateSettings: {
     ...defaultSettings,
+    ...meldBackSettings,
     useNoBorder: {
       type: "boolean",
       label: "No Border",
