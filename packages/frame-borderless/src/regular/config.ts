@@ -14,6 +14,7 @@ import * as borderlessTextlessCreatureMasks from "../textless/creature/masks";
 import * as borderlessTextlessMasks from "../textless/masks";
 import * as base from "./base";
 import * as crowns from "./crowns";
+import * as crownCompanionInsert from "./crowns/companionInsert";
 import * as crownsNickname from "./crowns/nickname";
 import * as crownsNicknameUb from "./crowns/nickname/ub";
 import * as crownNyxInsert from "./crowns/nyxInsert";
@@ -119,6 +120,9 @@ export const borderlessNormalLayoutConfig: LayoutConfig = {
       base: crowns,
       nyxInsert: crownNyxInsert,
       nyxInsertUb: crownNyxInsertUb,
+      // Only the picture inside, so it lies on the Universes Beyond and the
+      // nickname crowns as well.
+      companionInsert: crownCompanionInsert,
       ub: crownsUb,
       nickname: crownsNickname,
       nicknameUb: crownsNicknameUb,
