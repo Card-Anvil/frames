@@ -64,15 +64,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "5c02b5f3ea1cd32067ee0e0c6f1ce792ad6f9b7eba05063e05ecc00a2b520f81",
+      "fingerprint": "8e8e6b54126ce3802445d1677006a696f359819b376876e8455084959d43f68f",
       "snapshot": {
-        "README.md": "4fdb1e670eaa3dee3c327517ffdb16bbfb8ca98a82d31323dfac9dd50da8e689"
+        "README.md": "4376c789dfc7dcbcd5a3deb7ffc1515958bd78232e0bdb944c3c8edd8be22fef"
       },
-      "head": "ca90ea5a2c8eb8445d56f0b345332f78b5995453",
+      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
       "outcome": "no-change",
-      "reason": "The psd-import skill covers exporting art from Photoshop. Painting loyalty badges in the card's color, their size on a card with four abilities and the size of their costs change none of its steps.",
+      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: README.md at ca90ea5a2c8eb8445d56f0b345332f78b5995453"
+        "Changed: README.md at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -208,15 +208,15 @@
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "5114949d2adb676ca270013d7df3755c665b80e830f548be55983d65f26b16b1",
+      "fingerprint": "6b9a8afaa6d2f129f996cc2e5adc315ad1f63993c10184f1ee772f34db12264d",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "3047bba68a1de3820691c38f29f1575e8d31c26f8926d7641fc11cf3db3f0079"
+        "packages/frame-kit/src/manifest/contract.ts": "f4c4a62c4830e0ed256a91bc949314e7b037984796cbcad3bddf2ba88a3f1e5b"
       },
-      "head": "ca90ea5a2c8eb8445d56f0b345332f78b5995453",
+      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
       "outcome": "no-change",
-      "reason": "The psd-import skill covers exporting art from Photoshop. Painting loyalty badges in the card's color, their size on a card with four abilities and the size of their costs change none of its steps.",
+      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at ca90ea5a2c8eb8445d56f0b345332f78b5995453"
+        "Changed: packages/frame-kit/src/manifest/contract.ts at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
@@ -280,15 +280,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frame.ts": {
-      "fingerprint": "21232353ef931c4c934f1919ccbf32385f2815a1d718bdb84f409e930f4cf00e",
+      "fingerprint": "3089ff599b0bd2c1bce55459a9a31148d3c4ebd095ddf315d8de6fcc53db30d9",
       "snapshot": {
-        "packages/frame-kit/src/schema/frame.ts": "11f6abaa5d33880d36e7c1fd35b91b90d6ea3bd5111fa3a819d565f40771d998"
+        "packages/frame-kit/src/schema/frame.ts": "198a60d63fb521899890c9bbb588053c09e9d40502fdb4921aef2b513d31ee1b"
       },
-      "head": "ca90ea5a2c8eb8445d56f0b345332f78b5995453",
+      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
       "outcome": "no-change",
-      "reason": "The psd-import skill covers exporting art from Photoshop. Painting loyalty badges in the card's color, their size on a card with four abilities and the size of their costs change none of its steps.",
+      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts at ca90ea5a2c8eb8445d56f0b345332f78b5995453"
+        "Changed: packages/frame-kit/src/schema/frame.ts at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
       ]
     },
     "source:packages/frame-kit/src/schema/index.ts": {
@@ -6200,15 +6200,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/coverage.ts": {
-      "fingerprint": "5efe0642200046984113375b79a0d8a5a23945e27fdda04ee58fe2009d61b91b",
+      "fingerprint": "7a9449d6920754689757f5994f78e850f32a019312492c44de6916a40633936c",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "d71847a8a5224355de477968244b1398f69cc3a0b315421f10aeefb18f57e16c"
+        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "108dd1e019d8b383b3bedf90f723300a498231eaec24d3c98e023c542944f222"
       },
-      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
       "outcome": "no-change",
-      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
+        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/encodePng.test.ts": {
@@ -6680,15 +6680,15 @@
       ]
     },
     "source:packages/frame-m15/src/index.ts": {
-      "fingerprint": "03e843be9d6e238969755280fe0ecfbfb0a35b4547c7d6e2868c9155c67ba5b7",
+      "fingerprint": "6caae901dce2f3464eb8062aa1b45348b250e1069e46330c34738fa63456107e",
       "snapshot": {
-        "packages/frame-m15/src/index.ts": "fc917597e0e398da942f907a178ceaa0caa84ae5fd4f6cfad9541e9710662e15"
+        "packages/frame-m15/src/index.ts": "f8cd3bcd407ea5d3ae653cbde71b551e1c30c2c8f95b45cbd5f50a62743ec872"
       },
-      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
       "outcome": "no-change",
-      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
+        "Changed: packages/frame-m15/src/index.ts at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
       ]
     },
     "source:packages/frame-m15/src/mdfc/config.ts": {
@@ -23960,15 +23960,15 @@
       ]
     },
     "source:packages/frame-m15/src/meld/config.ts": {
-      "fingerprint": "2a44fa911773caa197f9780cfad744b8d1af357dba2254eb4e18add60c3914c2",
+      "fingerprint": "7f211f9e335b3b6c0a68742aba1ac5d7bcea4f50b0611366a7d8982ffeb1894f",
       "snapshot": {
-        "packages/frame-m15/src/meld/config.ts": "b7732b6527a1a37acd9c99f9601537113c4fa895d547d4feb798464ff42e08ef"
+        "packages/frame-m15/src/meld/config.ts": "32fac824dce3b5b9812b0f9b746dad4e55ae3955953281880ae33edb00338613"
       },
-      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
       "outcome": "no-change",
-      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/meld/config.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
+        "Changed: packages/frame-m15/src/meld/config.ts at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
       ]
     },
     "source:packages/frame-m15/src/meld/result/a.png": {
@@ -24104,15 +24104,15 @@
       ]
     },
     "source:packages/frame-m15/src/planewalker/meld/config.ts": {
-      "fingerprint": "fd91be5fa7d445b440dcf06bd46a558d2b7c055bb2853b983516f8c5559fb333",
+      "fingerprint": "70c1168b9d15fe928cdc612ab5416bd78d5ff43d8870d8b3a611b2926586cf98",
       "snapshot": {
-        "packages/frame-m15/src/planewalker/meld/config.ts": "586d15968c972e26027fd7c1bf815315c3e97d7cdc51e7d492cf0b33209b75eb"
+        "packages/frame-m15/src/planewalker/meld/config.ts": "f2599e46931db0735c0c602f4c53024b456ec6d58699d0a6b42c1beb0b8eceba"
       },
-      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
       "outcome": "no-change",
-      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/planewalker/meld/config.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
+        "Changed: packages/frame-m15/src/planewalker/meld/config.ts at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
       ]
     },
     "source:packages/frame-m15/src/planewalker/meld/regular/a.png": {
@@ -24224,51 +24224,51 @@
       ]
     },
     "source:packages/frame-m15/src/planewalker/meld/tall/a.png": {
-      "fingerprint": "5579e4e7fa232bce65cfb23696678a0de19c5f65fdd2aaffa534734604de4b64",
+      "fingerprint": "e7106cdc8779aec9bde87ea943661814caace354c3d1ddfef44d84f056f588d1",
       "snapshot": {
-        "packages/frame-m15/src/planewalker/meld/tall/a.png": "1e5a88d31c24647d933d2b32d3d32891d8a17cff01ec97d7371a4551cb5b8d44"
+        "packages/frame-m15/src/planewalker/meld/tall/a.png": "3104e4f4bb46b49114ecd477bf14c761b60bb916b9ac38e752143e54435d4228"
       },
-      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
       "outcome": "no-change",
-      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/planewalker/meld/tall/a.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+        "Changed: packages/frame-m15/src/planewalker/meld/tall/a.png at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
       ]
     },
     "source:packages/frame-m15/src/planewalker/meld/tall/b.png": {
-      "fingerprint": "8022b7bc6fb7732a23317f353523e3180b761bade2b9e2718eba807dae3c6fb8",
+      "fingerprint": "aff971d39c2508c5a77fe65af06eec11f72d34ade5e012f567a9719a96ddb069",
       "snapshot": {
-        "packages/frame-m15/src/planewalker/meld/tall/b.png": "dd85e080565f7734db0d23a3620e4f48a4bdc98dbc8329eb14ebe8f9b9b20d6b"
+        "packages/frame-m15/src/planewalker/meld/tall/b.png": "8afbfff64adf10e5c095afa092f933011702edda87f4dbc522e25b7d0220440e"
       },
-      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
       "outcome": "no-change",
-      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/planewalker/meld/tall/b.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+        "Changed: packages/frame-m15/src/planewalker/meld/tall/b.png at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
       ]
     },
     "source:packages/frame-m15/src/planewalker/meld/tall/c.png": {
-      "fingerprint": "6dddb465b5477ed3dfeb777b85834c771208b0be77bcac0a7c8392c7ec23d463",
+      "fingerprint": "e164cdcfaacf4b62fa2ffa1bb369d88370bc42ce5be231c0f8e5b538bdd325f8",
       "snapshot": {
-        "packages/frame-m15/src/planewalker/meld/tall/c.png": "9405c8f44122b066de477d73be1b752ff30f7386505294d7acecadb4775716e2"
+        "packages/frame-m15/src/planewalker/meld/tall/c.png": "cef5cd4707a90e27db86c6766941d6e9aafe4236681568cb19d515d2bd1b7ae6"
       },
-      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
       "outcome": "no-change",
-      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/planewalker/meld/tall/c.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+        "Changed: packages/frame-m15/src/planewalker/meld/tall/c.png at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
       ]
     },
     "source:packages/frame-m15/src/planewalker/meld/tall/g.png": {
-      "fingerprint": "653faac00c47633999df047b1602ca6e1fe980db9d41d7ceef2317f65bdfe546",
+      "fingerprint": "6646f052c25e187d1e48b7f6b5d63808a748757c1ce8928ed1ba73739e620c5e",
       "snapshot": {
-        "packages/frame-m15/src/planewalker/meld/tall/g.png": "c624b90e337f470c3137a83f2b2aed6aa5c7c78d248c88235618c1d40fbe06a9"
+        "packages/frame-m15/src/planewalker/meld/tall/g.png": "b26767c240e1fffa898a65ba257cc92f3a7eee8fa61f2de877fe39d64c1bce23"
       },
-      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
       "outcome": "no-change",
-      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/planewalker/meld/tall/g.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+        "Changed: packages/frame-m15/src/planewalker/meld/tall/g.png at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
       ]
     },
     "source:packages/frame-m15/src/planewalker/meld/tall/index.ts": {
@@ -24284,51 +24284,51 @@
       ]
     },
     "source:packages/frame-m15/src/planewalker/meld/tall/m.png": {
-      "fingerprint": "4d364f32ffdcdf9f1272cd640f175d8cedcaa6d8e2c3080150d54665396ab882",
+      "fingerprint": "3983bfc943413686872a45679d28a260d5f1a1c539ee30672bbe602b3ec02746",
       "snapshot": {
-        "packages/frame-m15/src/planewalker/meld/tall/m.png": "b5730d11281546db9fb2feb7fa1fe0c49177f2441d0a9b8fafb8b6f60310b02d"
+        "packages/frame-m15/src/planewalker/meld/tall/m.png": "e429e46e5a535d32b5c461e3c2a27ccc8f1a8e7cb20b8c17f3dc8a46f9415e8e"
       },
-      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
       "outcome": "no-change",
-      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/planewalker/meld/tall/m.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+        "Changed: packages/frame-m15/src/planewalker/meld/tall/m.png at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
       ]
     },
     "source:packages/frame-m15/src/planewalker/meld/tall/r.png": {
-      "fingerprint": "f794efd4777c567262b2f4c0061b23deb2336ff050843f0eb46062deaa3b8684",
+      "fingerprint": "2b4703817285ca6205f71d67e4349290b5dc3408b402b206c2301419890dab70",
       "snapshot": {
-        "packages/frame-m15/src/planewalker/meld/tall/r.png": "704b7aefe4288c32b28f1b8f19300d5f6c2a046304f7b20e3f2ac2a9d9ad8843"
+        "packages/frame-m15/src/planewalker/meld/tall/r.png": "5d9cb8d911e215e80336df6c46c8ae6a333b0ccecfaaae38583f7405324810a2"
       },
-      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
       "outcome": "no-change",
-      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/planewalker/meld/tall/r.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+        "Changed: packages/frame-m15/src/planewalker/meld/tall/r.png at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
       ]
     },
     "source:packages/frame-m15/src/planewalker/meld/tall/u.png": {
-      "fingerprint": "c7ce6d10460697f8707f6f65eeef4860b10ea38dd53c4d2024e22aeb723f40a1",
+      "fingerprint": "f542d726723fe9e56ebe651a95f834caf302d7778fe9e6aa420e19f811743ae7",
       "snapshot": {
-        "packages/frame-m15/src/planewalker/meld/tall/u.png": "6154c2a986855a32d272e6dc87c9234f66546bfdfe0624d66da5e4bf9094daa6"
+        "packages/frame-m15/src/planewalker/meld/tall/u.png": "a7f176a912f1c251171a166292cad227f2dd2089ba1ed8953cbb1805da8db117"
       },
-      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
       "outcome": "no-change",
-      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/planewalker/meld/tall/u.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+        "Changed: packages/frame-m15/src/planewalker/meld/tall/u.png at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
       ]
     },
     "source:packages/frame-m15/src/planewalker/meld/tall/w.png": {
-      "fingerprint": "aec6af0b28d622113559c08c6cbe313f364cb6730c999c883515c9756bf22b85",
+      "fingerprint": "2024fbee22697f0f76d22d14ff758cc0c229c39dd71ddd2ccc166c8f49c2a326",
       "snapshot": {
-        "packages/frame-m15/src/planewalker/meld/tall/w.png": "1118a5d577711f54ac5227e1e52be988b9122539ed0dd507d68f0dde2c2d4253"
+        "packages/frame-m15/src/planewalker/meld/tall/w.png": "e1b758c26f82648d6d42f65ac2c9df6e90161a5caa247aa0066535ee15b9bbd8"
       },
-      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
       "outcome": "no-change",
-      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/planewalker/meld/tall/w.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+        "Changed: packages/frame-m15/src/planewalker/meld/tall/w.png at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
       ]
     },
     "source:packages/frame-m15/src/regular/basicMark/b.png": {
@@ -24917,6 +24917,126 @@
       "reason": "The psd-import skill covers exporting art from Photoshop. Painting loyalty badges in the card's color, their size on a card with four abilities and the size of their costs change none of its steps.",
       "evidence": [
         "Changed: packages/frame-kit/src/layout/paint.ts at ca90ea5a2c8eb8445d56f0b345332f78b5995453"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/meld/tall/masks/abilities.png": {
+      "fingerprint": "084cd0d80d1e529962deb79abe1c1cd006437f114f840e307b84d473fe8631af",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/meld/tall/masks/abilities.png": "b8af818458445aa53571798d5a064c35e91b4c40cb8981157eb5366b202fcffb"
+      },
+      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/meld/tall/masks/abilities.png at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/meld/tall/masks/index.ts": {
+      "fingerprint": "85a128de844abbe76af6afcda437400a6dbfd244115b35f533cbcb0a3dffe03b",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/meld/tall/masks/index.ts": "0c7385dc57085472dbb52f02f693dee78c8d3547c808e3acc60ab16dd60e2efb"
+      },
+      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/meld/tall/masks/index.ts at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/meld/tall/masks/nickname.png": {
+      "fingerprint": "784b85086b324c62d61d563c34e0ab72ce0aa6e6d1a6acacd6739a4cc6d52571",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/meld/tall/masks/nickname.png": "3bd590b4863fb05659967cda938fe463fe9d3dc60f938ec6276adf354ae784db"
+      },
+      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/meld/tall/masks/nickname.png at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/meld/tall/masks/pinlines.png": {
+      "fingerprint": "4f62d2ce428e9bc8ed00ca1cdb7e5f3343c6a7de1c7b792dfb0076be510075fb",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/meld/tall/masks/pinlines.png": "4a6f5c9c838f884de2a7aa183265067b98c8f3d2cbf16f83587373ac50b3aec9"
+      },
+      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/meld/tall/masks/pinlines.png at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/meld/tall/masks/titleAndType.png": {
+      "fingerprint": "e88824a86f103fa476256193ed0f6a2f86bfd4183257e467c34be95adab5ee01",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/meld/tall/masks/titleAndType.png": "8f2587d0fa0abf1d55f2844f2bbf1da9b8393dd8a798afe8ed5aafa6d4666697"
+      },
+      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/meld/tall/masks/titleAndType.png at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/meld/tall/masks/type.png": {
+      "fingerprint": "df5176cdda5b253fb4fc287000e1e954c0e8879bec9b2a3010d2fbbd19b12f72",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/meld/tall/masks/type.png": "938d69e6c8c4d9f7e6e45b5cc355a6817016b0f374be4bb58b44a861242ed173"
+      },
+      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/meld/tall/masks/type.png at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
+      ]
+    },
+    "source:packages/frame-oversized/frame.meta.json": {
+      "fingerprint": "798a608dea37734e2ff01ab1981a305328cf1d4025cec695b7b2ac121933af76",
+      "snapshot": {
+        "packages/frame-oversized/frame.meta.json": "15da620a01c0771253e166f7c3b690dfc41abf80100d749c41a462a85123a6e1"
+      },
+      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-oversized/frame.meta.json at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
+      ]
+    },
+    "source:packages/frame-oversized/src/index.test.ts": {
+      "fingerprint": "42109a0adc69e9bfa8c4a285b6752bf440408d583f5efc97e472285fa41d93df",
+      "snapshot": {
+        "packages/frame-oversized/src/index.test.ts": "9c805ab382f169da068ad588b37139e6e15d7be9b0036b8947004bbc74c82e12"
+      },
+      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/index.test.ts at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
+      ]
+    },
+    "source:packages/frame-oversized/src/index.ts": {
+      "fingerprint": "cd473c813d01803d4fe8240021e2d990555d604e34675da3eaf1e8d5daa79635",
+      "snapshot": {
+        "packages/frame-oversized/src/index.ts": "5d74c32094f7e29510f00d5c9ef109a6a524de3b1f8e03d14d3618c43d0ba3c5"
+      },
+      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/index.ts at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
+      ]
+    },
+    "source:packages/frame-oversized/src/preview.jpg": {
+      "fingerprint": "faeaecabf155412361cc37949bc3b8577382a22fb0fff61d68a8d9224420c1e6",
+      "snapshot": {
+        "packages/frame-oversized/src/preview.jpg": "737b9459c77bbe13f50e9a74bb0c954e81a2bd2f8080b9e94a1cdd6e96bc1d58"
+      },
+      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/preview.jpg at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
       ]
     }
   }
