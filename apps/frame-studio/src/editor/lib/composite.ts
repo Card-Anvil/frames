@@ -243,10 +243,15 @@ export function composite(input: CompositeInput): CompositeResult {
     isLegendary: shape.isLegendary,
   });
   const hasNickname = wanted.nickname;
+  const crownAt = (key: string) =>
+    asRecord(atPath(payload.frame, [...layoutPath, key])) as
+      | PlacementConfig["crownConfig"]
+      | undefined;
+  const isBack = (boxSlot?.path.at(-1) ?? "").startsWith("back");
   const placement: PlacementConfig = {
-    crownConfig: asRecord(
-      atPath(payload.frame, [...layoutPath, "crownConfig"]),
-    ) as PlacementConfig["crownConfig"] | undefined,
+    crownConfig:
+      (isBack ? crownAt("backCrownConfig") : undefined) ??
+      crownAt("crownConfig"),
     nicknameConfig: numbersAt(...layoutPath, "nicknameConfig"),
     ...(boxSlot ? { ptImage: numbersAt(...boxSlot.path, "ptImage") } : {}),
     hasNickname,

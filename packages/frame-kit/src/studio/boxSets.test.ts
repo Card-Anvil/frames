@@ -50,6 +50,7 @@ describe("layoutSlots", () => {
     // Recognised by shape (an object of numbers), not by name — so a knob
     // group added to the contract becomes editable with no change here.
     expect(byKind("knobs")).toEqual([
+      "backCrownConfig",
       "crownConfig",
       "devoidArt",
       "nicknameConfig",
