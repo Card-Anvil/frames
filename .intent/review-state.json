@@ -64,15 +64,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "1a31cb5313d5c70973dafc7367a996cdbb56e7e900c3e1d186ef8e50b9240079",
+      "fingerprint": "f53781e6fee42d85ece114cc94e528855a61c5898d5845d69a8f0b136c1c20cc",
       "snapshot": {
-        "README.md": "c541a8c1f555470b6e43f22a23ba5d49adfccdf019abe77e226f129a73107bf6"
+        "README.md": "3adfebaa6724ac6ee93cc3cb8ed9851fc363ca744a14ba6537408d76a9fe681e"
       },
-      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
       "outcome": "no-change",
-      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: README.md at f9eccdfc71605254b991e57ee6dcd117adab2463"
+        "Changed: README.md at 99881b790b3d8409d39183656c2765ffbff1d975"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -196,27 +196,27 @@
       ]
     },
     "source:packages/frame-kit/src/layout/index.ts": {
-      "fingerprint": "29eaab346cc5b27223b015404f46edefd4de3784bbe14f8b8a06ffcc60689950",
+      "fingerprint": "21ba1368bb8778015a4186c689849f7cbdd81c3efe9e4b7f4f8d9fb13233ccf5",
       "snapshot": {
-        "packages/frame-kit/src/layout/index.ts": "7efd76170821ff71aff4bc9fe0a651a239891f404a41e68d7b8fcf3ae9425ba4"
+        "packages/frame-kit/src/layout/index.ts": "f89188bcf7571036bf8903d6bcc726125573e8421b4dbc946905760dca56d164"
       },
-      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
       "outcome": "no-change",
-      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/index.ts at f9eccdfc71605254b991e57ee6dcd117adab2463"
+        "Changed: packages/frame-kit/src/layout/index.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "8e125fd54eec34caa5e409ed79e96207aed372cf4f37e15a7d67e7d06e9abe38",
+      "fingerprint": "318371e64340c9c79aa30cfa2ce0515b7a7cdd50e8ada99aa973ba1bc9e954e2",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "be5a6c8255f2bb7efe584cf48f3a652805c4941f308eaaeffb42c0d447d460bc"
+        "packages/frame-kit/src/manifest/contract.ts": "cd53bd8a0c41ea0fd3ec8b0786a4a1d7dedc4da84273830af3b99323f2a13bcf"
       },
-      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
       "outcome": "no-change",
-      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at f9eccdfc71605254b991e57ee6dcd117adab2463"
+        "Changed: packages/frame-kit/src/manifest/contract.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
@@ -280,15 +280,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frame.ts": {
-      "fingerprint": "c4c5d77cbc435c8087b6062392e08d3fb287f7cc6e5c7020f264f1c8e9d6866f",
+      "fingerprint": "14398d6df9c48fcbd389a16d36d072d308c2a071a1c1cfd99cc0f80a4ed1d5e5",
       "snapshot": {
-        "packages/frame-kit/src/schema/frame.ts": "23cfc321d2a507fea4277bee6bdfaf191592152e7554ff62ea65db909f5c35b9"
+        "packages/frame-kit/src/schema/frame.ts": "eae97478c58505e7eaaf042ac9afca740f1643b5e4139ed7a131c0a17350a825"
       },
-      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
       "outcome": "no-change",
-      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+        "Changed: packages/frame-kit/src/schema/frame.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
       ]
     },
     "source:packages/frame-kit/src/schema/index.ts": {
@@ -710,15 +710,15 @@
       ]
     },
     "source:packages/frame-borderless/src/index.ts": {
-      "fingerprint": "2cc77744593a876a20e0965c28112770e96836ae376cdfec9d3991304c131cbd",
+      "fingerprint": "7f6a93937e7ce39ec3f94978204c9e972b8b63f1a70530c0a8a0c6f52770ce94",
       "snapshot": {
-        "packages/frame-borderless/src/index.ts": "83750e440061194ef839d15abc1c6af583dda09b73128644be1913b13cbee485"
+        "packages/frame-borderless/src/index.ts": "0a973578c2f817c751bbc8b8d1fd0b6507ebe9993741431becfc08cd1645b11a"
       },
-      "head": "072ea2ccf07acb55dd1375abb16488d3c4901dbf",
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
       "outcome": "no-change",
-      "reason": "New frames, redrawn art, a setting and optional schema fields for tokens, Classes, Cases, transforming Sagas and double-faced planeswalkers; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/index.ts at 072ea2ccf07acb55dd1375abb16488d3c4901dbf"
+        "Changed: packages/frame-borderless/src/index.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
       ]
     },
     "source:packages/frame-borderless/src/station/badges/index.ts": {
@@ -788,15 +788,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frameAssets.ts": {
-      "fingerprint": "0c782a6042c601a94ef79bab9f5719d66887658f3274c85b88336af14b31c672",
+      "fingerprint": "6aad93021ae7f2d8e82d46efcb8fb5f2b682ec334b8eceb4440f49dbde6a5ae5",
       "snapshot": {
-        "packages/frame-kit/src/schema/frameAssets.ts": "6cbece93b7ceb9e4dcdd67649f18aa4ccf5f2dd58fb7b27d4ade11b7a8f193a4"
+        "packages/frame-kit/src/schema/frameAssets.ts": "833fd4c34f2249beb5fcea754f7aeeb61a38e090a3eaae928608ddb52aa4ff5b"
       },
-      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
       "outcome": "no-change",
-      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frameAssets.ts at f9eccdfc71605254b991e57ee6dcd117adab2463"
+        "Changed: packages/frame-kit/src/schema/frameAssets.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
       ]
     },
     "source:packages/frame-kit/src/schema/layout.ts": {
@@ -836,15 +836,15 @@
       ]
     },
     "source:packages/frame-borderless/src/regular/config.ts": {
-      "fingerprint": "5d90d32535bcc778636a24b46f0e62362c6a2c7c56f8843a25e8ba2bb394313a",
+      "fingerprint": "95e1aefb6cba7d1be582970409691ff96a1c133d4f752a37b5cedad5b72f71d9",
       "snapshot": {
-        "packages/frame-borderless/src/regular/config.ts": "c8b97168d3ccd14e6d5f4f0951abf71e63cb389078cdd00cc36edcdc1cfffd21"
+        "packages/frame-borderless/src/regular/config.ts": "b3f83df49412989cd6a9f48da76503e972e0711845f89a8c83cf24e8e46f7519"
       },
-      "head": "072ea2ccf07acb55dd1375abb16488d3c4901dbf",
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
       "outcome": "no-change",
-      "reason": "New frames, redrawn art, a setting and optional schema fields for tokens, Classes, Cases, transforming Sagas and double-faced planeswalkers; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/regular/config.ts at 072ea2ccf07acb55dd1375abb16488d3c4901dbf"
+        "Changed: packages/frame-borderless/src/regular/config.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
       ]
     },
     "source:packages/frame-borderless/src/saga/config.ts": {
@@ -2744,15 +2744,15 @@
       ]
     },
     "source:apps/frame-studio/src/editor/lib/composite.ts": {
-      "fingerprint": "268b535c3115f59f3db2f34a0eadef3cdc6e87964879843035966b05b62d43b9",
+      "fingerprint": "2773113f59ed93e2a3fd999807bf4b8a691fc176cd6fb7d81d06c1af3d23b426",
       "snapshot": {
-        "apps/frame-studio/src/editor/lib/composite.ts": "42f0bdac2f834b694e719b062a6aa6a82e7ce274d52765b4fffeeb881db4a531"
+        "apps/frame-studio/src/editor/lib/composite.ts": "65821a14cf05049adcc1d820dafa8285915ab3bc48f29f3753c8d19ffcb55ee1"
       },
-      "head": "072ea2ccf07acb55dd1375abb16488d3c4901dbf",
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
       "outcome": "no-change",
-      "reason": "New frames, redrawn art, a setting and optional schema fields for tokens, Classes, Cases, transforming Sagas and double-faced planeswalkers; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/lib/composite.ts at 072ea2ccf07acb55dd1375abb16488d3c4901dbf"
+        "Changed: apps/frame-studio/src/editor/lib/composite.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
       ]
     },
     "source:apps/frame-studio/src/editor/lib/frameModel.test.ts": {
@@ -3308,15 +3308,15 @@
       ]
     },
     "source:packages/frame-kit/src/studio/boxSets.test.ts": {
-      "fingerprint": "084e9e7d3ee54a5064ea8cdaa6d1e36ff52dabbb61296d4677a9bdc0cbeb19f9",
+      "fingerprint": "4577026642adbf25c233e8e46b2f25e983cdf2e7981f3740034645217437b127",
       "snapshot": {
-        "packages/frame-kit/src/studio/boxSets.test.ts": "39502638c26f7c0b0252a20a521a9832b2043e726d532aa6660d3f774aaf14ec"
+        "packages/frame-kit/src/studio/boxSets.test.ts": "5875ae62774e6b9d5b8584191c1b5ce50225244ca91c8dba914692506fd2ba96"
       },
-      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
       "outcome": "no-change",
-      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/studio/boxSets.test.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+        "Changed: packages/frame-kit/src/studio/boxSets.test.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
       ]
     },
     "source:packages/frame-kit/src/studio/boxSets.ts": {
@@ -6200,15 +6200,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/coverage.ts": {
-      "fingerprint": "7510475e450347c9349e976bd93aaa149d4a38a1b0ff318c133a8c3e73fbd5a6",
+      "fingerprint": "5efe0642200046984113375b79a0d8a5a23945e27fdda04ee58fe2009d61b91b",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "9677e9b0822180c684e619653ac745869ad5f0b6c44d98ceaa826c4914bbd550"
+        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "d71847a8a5224355de477968244b1398f69cc3a0b315421f10aeefb18f57e16c"
       },
-      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
       "outcome": "no-change",
-      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at f9eccdfc71605254b991e57ee6dcd117adab2463"
+        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/encodePng.test.ts": {
@@ -6668,27 +6668,27 @@
       ]
     },
     "source:packages/frame-m15/src/index.test.ts": {
-      "fingerprint": "1ac0acc4896a85073162e3d27f49cd330bf1e36d303fdd482db50d3686669753",
+      "fingerprint": "cf63a658660208b42a6cf3644158386d682327055273770f7d4edefcae6eb8ab",
       "snapshot": {
-        "packages/frame-m15/src/index.test.ts": "08192e90e4dbf5eb94e3af8e207354ac4833f4d9010c1ef9e7eb97ca458af325"
+        "packages/frame-m15/src/index.test.ts": "9c8291bdf4444633fb7595377dec97fdbee4eb549f0483e92a8792cbfcc79e28"
       },
-      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
       "outcome": "no-change",
-      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.test.ts at f9eccdfc71605254b991e57ee6dcd117adab2463"
+        "Changed: packages/frame-m15/src/index.test.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
       ]
     },
     "source:packages/frame-m15/src/index.ts": {
-      "fingerprint": "c76b177878f21641462862443ec1046218b43f6a4659063b9200060f55dd9587",
+      "fingerprint": "03e843be9d6e238969755280fe0ecfbfb0a35b4547c7d6e2868c9155c67ba5b7",
       "snapshot": {
-        "packages/frame-m15/src/index.ts": "23952d3a90e00f90aedb9db4bbe3395a06a21607f364d6d720a3eec4fe6fa032"
+        "packages/frame-m15/src/index.ts": "fc917597e0e398da942f907a178ceaa0caa84ae5fd4f6cfad9541e9710662e15"
       },
-      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
       "outcome": "no-change",
-      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.ts at f9eccdfc71605254b991e57ee6dcd117adab2463"
+        "Changed: packages/frame-m15/src/index.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
       ]
     },
     "source:packages/frame-m15/src/mdfc/config.ts": {
@@ -8000,15 +8000,15 @@
       ]
     },
     "source:packages/frame-m15/src/transform/icons/front/mooneldrazidfc.png": {
-      "fingerprint": "ad62d2a0d95c24519c95b551f19b11c5ce5d417d67f1b74d130b5f78e49862bf",
+      "fingerprint": "d5c112a5e6726b3976a18c0eb60e459b37b48e7228351f5136558f682c2d5cad",
       "snapshot": {
-        "packages/frame-m15/src/transform/icons/front/mooneldrazidfc.png": "e5f5bd5800f7e438eba936efb0cc9a3426bef9174727029b23e9177086fd03d7"
+        "packages/frame-m15/src/transform/icons/front/mooneldrazidfc.png": "f3eb5c0ef85c252957f36d25c875c81dfd7939f382bb0be5a7dc026226f4d07b"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/transform/icons/front/mooneldrazidfc.png at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/transform/icons/front/mooneldrazidfc.png at 99881b790b3d8409d39183656c2765ffbff1d975"
       ]
     },
     "source:packages/frame-m15/src/transform/icons/front/originpwdfc.png": {
@@ -11540,15 +11540,15 @@
       ]
     },
     "source:packages/frame-m15/src/regular/config.ts": {
-      "fingerprint": "9db72f3e778d69cd69eb93e9c7ff0f4ab67bc011fc75fd2c511efa8b0a220a40",
+      "fingerprint": "59fd5ff58cfa49c5c59c3b3d53d3e114172940d99cc23d27fadc14fa9ae5b8e6",
       "snapshot": {
-        "packages/frame-m15/src/regular/config.ts": "15cb4639605e93970f10afa0d4417f7e40e7ecfc3dc678af0acf09240e5636bd"
+        "packages/frame-m15/src/regular/config.ts": "e47458c04cc020454a539eb0762f425e12901c871df0270a7db08078174e304c"
       },
-      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
       "outcome": "no-change",
-      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/regular/config.ts at f9eccdfc71605254b991e57ee6dcd117adab2463"
+        "Changed: packages/frame-m15/src/regular/config.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
       ]
     },
     "source:packages/frame-m15/src/regular/devoid/b.png": {
@@ -18020,15 +18020,15 @@
       ]
     },
     "source:packages/frame-m15/src/token/config.ts": {
-      "fingerprint": "b26e16437e62198b6681defa9824b26c90f2ba08a333e971b2501fddbe1769b0",
+      "fingerprint": "f036be6240b0d42ce658dfa6357e73918cb0ba0c9318bbc0bd4fa43031b4009b",
       "snapshot": {
-        "packages/frame-m15/src/token/config.ts": "7e4de3b5b2fea264b1987abbb8d8332ba52d0eddb91b91c9a5cadde50021eff0"
+        "packages/frame-m15/src/token/config.ts": "175b0c8a4e48793aa3c89fdb17e5abe42db63e1fd47e0d5931ac807f08223813"
       },
-      "head": "072ea2ccf07acb55dd1375abb16488d3c4901dbf",
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
       "outcome": "no-change",
-      "reason": "New frames, redrawn art, a setting and optional schema fields for tokens, Classes, Cases, transforming Sagas and double-faced planeswalkers; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-m15/src/token/config.ts at 072ea2ccf07acb55dd1375abb16488d3c4901dbf"
+        "Changed: packages/frame-m15/src/token/config.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
       ]
     },
     "source:packages/frame-m15/src/token/crowns/L.png": {
@@ -22868,27 +22868,27 @@
       ]
     },
     "source:packages/frame-kit/src/layout/snow.test.ts": {
-      "fingerprint": "e31e257766351ab91ac637e497c107afa98cc7dc05fb30fcb78237598604aca7",
+      "fingerprint": "5a4682fadda7c5a720c13b2e7a0d37b8728d420d3ce23243bdefdb189fe394e4",
       "snapshot": {
-        "packages/frame-kit/src/layout/snow.test.ts": "74fa3b479de664699c19ff89827c7a6883d8c09e7aa5ee2bbae331bce3976538"
+        "packages/frame-kit/src/layout/snow.test.ts": "f5d3beeab60eb93c66365e403b7a4c4c947a8875b54c4b9924355b4d2f2b3b90"
       },
-      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
       "outcome": "no-change",
-      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/snow.test.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+        "Changed: packages/frame-kit/src/layout/snow.test.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
       ]
     },
     "source:packages/frame-kit/src/layout/snow.ts": {
-      "fingerprint": "f7665206092b134695e3e1fd9ffe6ac690cdfbe54db6a4f0de94267c35b7d5eb",
+      "fingerprint": "fcd009603276c6e6bfa2cfeeefbafe9851c78f86ec44976d54dbee1d68d04b5e",
       "snapshot": {
-        "packages/frame-kit/src/layout/snow.ts": "f5d1d1104ad954f1e680874964ced527b5527a121b3f8ef19f41f917cf19cdb1"
+        "packages/frame-kit/src/layout/snow.ts": "a681693fb0cf67d6d810098ce89fe7a9251191511c6ebca009d1ec3693f87e65"
       },
-      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
       "outcome": "no-change",
-      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/snow.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+        "Changed: packages/frame-kit/src/layout/snow.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
       ]
     },
     "source:packages/frame-m15/src/regular/snow/L.png": {
@@ -23660,27 +23660,27 @@
       ]
     },
     "source:packages/frame-kit/src/layout/treatments.test.ts": {
-      "fingerprint": "0edad44f1d397a2032bed46fa0f68870b6e102fafaf4f3fbcdc34ec190cdfae3",
+      "fingerprint": "a06cbe6a6e57c618a0c209c61cb92301c0e34c9935126b258d9ab17c750d5e9e",
       "snapshot": {
-        "packages/frame-kit/src/layout/treatments.test.ts": "ec9e01072bc4e81f9063bd0b29f098ebb694b779c4f7e09f06a5a878cda5597e"
+        "packages/frame-kit/src/layout/treatments.test.ts": "9d0e09d204523a738e7ed6973def9ad31f9ff481576dba99c556fddfb48498c4"
       },
-      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
       "outcome": "no-change",
-      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/treatments.test.ts at f9eccdfc71605254b991e57ee6dcd117adab2463"
+        "Changed: packages/frame-kit/src/layout/treatments.test.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
       ]
     },
     "source:packages/frame-kit/src/layout/treatments.ts": {
-      "fingerprint": "816ec744d96994fd29e996ce38bb58dcd9c38b8eec6ff5d989b1b68ad9d94ae4",
+      "fingerprint": "1392db484afbfa25a90a0c3212d2ffce2bd1af66031f1bcbb32fd963e947cca4",
       "snapshot": {
-        "packages/frame-kit/src/layout/treatments.ts": "421a24de857342d673c6a51a631dd42ca076d1f65ef59205e58030ba2c44b10d"
+        "packages/frame-kit/src/layout/treatments.ts": "730b0328f6b60fa7c7d0b6b55903328cb13b67cbdcfa7ac1c5905ea3f0e2eabf"
       },
-      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
       "outcome": "no-change",
-      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/treatments.ts at f9eccdfc71605254b991e57ee6dcd117adab2463"
+        "Changed: packages/frame-kit/src/layout/treatments.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
       ]
     },
     "source:packages/frame-m15/src/regular/crowns/companionInsert/b.png": {
@@ -23849,6 +23849,1050 @@
       "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
       "evidence": [
         "Changed: packages/frame-m15/src/regular/miracle/w.png at f9eccdfc71605254b991e57ee6dcd117adab2463"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/companionInsert/b.png": {
+      "fingerprint": "7c9dd609c726bb2761c120d15a0cacdcd787e175900b3a492d039aad1444b67c",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/companionInsert/b.png": "18b232f81d410dd0771c861ab0005b362985d39295e9856632e068a5edb64b46"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/companionInsert/b.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/companionInsert/g.png": {
+      "fingerprint": "9cfebf8b686c28bdcaaba2aba9b14d7d880cb2d7a54ed2c97c3ece49473365ee",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/companionInsert/g.png": "13173620800ebec7bb2fd8077338fbf21584ede3c8f860f0db3466686c94de70"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/companionInsert/g.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/companionInsert/index.ts": {
+      "fingerprint": "d033529c2f9f04302f9dbe49be8c0b84261593187554544e56fed64646132cdb",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/companionInsert/index.ts": "789d383fae9f64910d1670743a103eb251a3a418d3dbe886b174caa301022e76"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/companionInsert/index.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/companionInsert/r.png": {
+      "fingerprint": "a6306a3786ba4b66a4102eddfb82f795f17e6777db9fe355f48c22dac60e09a7",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/companionInsert/r.png": "27b7b195ef5c529563f606f307b1bc8fae8b20e95988402c47bf03d15b154cb8"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/companionInsert/r.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/companionInsert/u.png": {
+      "fingerprint": "a63667ed4ebae8e5ec01c127cef9526a0ede0a3be747a49a85c7dd2aeb6ab489",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/companionInsert/u.png": "b39e3d879d8b52f4ec3b3e356231ac87d52e2b0cc7f480e042f1ecf62cfa71bd"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/companionInsert/u.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-borderless/src/regular/crowns/companionInsert/w.png": {
+      "fingerprint": "725e6e7f95e19185beb2c28608f0a3900c2469348d7023696a90f5d2bba909b4",
+      "snapshot": {
+        "packages/frame-borderless/src/regular/crowns/companionInsert/w.png": "27d17e4b8b7c816622d230d38dd751210aac630588744c21e4ad756d9aa46fb1"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/regular/crowns/companionInsert/w.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/emblem/config.ts": {
+      "fingerprint": "51d4f175559370f343873bbcf446c1428d9e2a43bc7b4891a99675a2bc172e5a",
+      "snapshot": {
+        "packages/frame-m15/src/emblem/config.ts": "274d4a45a2c2f6cd96fe560143ebfa89a6ded80e3d6798eedc41d9baa0e8d624"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/emblem/config.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/emblem/symbol.png": {
+      "fingerprint": "32986447299305ebba93a2e98645c52fb9fdb384a6aa5d25d564e0a01db98b8a",
+      "snapshot": {
+        "packages/frame-m15/src/emblem/symbol.png": "fb0e4dfe1afeb389541c5f694dd3473b2316e1e84574e5e66111c0661696c837"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/emblem/symbol.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/emblem/window.png": {
+      "fingerprint": "ceffd14bd0dac7b1ee3dd3633322ea27e7dd45983a288c48e5f363154abcd2cf",
+      "snapshot": {
+        "packages/frame-m15/src/emblem/window.png": "c7ec62ab4c7c4637929881392f52f3f19d79385c5474f7e34d27d4cf6bd38527"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/emblem/window.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/meld/config.ts": {
+      "fingerprint": "2a44fa911773caa197f9780cfad744b8d1af357dba2254eb4e18add60c3914c2",
+      "snapshot": {
+        "packages/frame-m15/src/meld/config.ts": "b7732b6527a1a37acd9c99f9601537113c4fa895d547d4feb798464ff42e08ef"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/meld/config.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/meld/result/a.png": {
+      "fingerprint": "d116b61bb3c885adee2e6e9a472d2fee8f5a5b2266948415a9cd1e1ff3bb853e",
+      "snapshot": {
+        "packages/frame-m15/src/meld/result/a.png": "47d219468f59e49025ef8e90665148cd7d3c9e6a500e5f501fb98df52761bc2e"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/meld/result/a.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/meld/result/b.png": {
+      "fingerprint": "8cf9dc2392956ab4308335e90a594e44fc605c57ab68a6e4149c95b1c0cdf9d1",
+      "snapshot": {
+        "packages/frame-m15/src/meld/result/b.png": "3fb788bbb599ffb0d8a607878f90da4fb7794d3fad25ef6247e24f193ceb39fa"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/meld/result/b.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/meld/result/c.png": {
+      "fingerprint": "8ab549f40fd4554904a67b600a9d937eebf0cb8f68d32f15b1bed8e70735b79e",
+      "snapshot": {
+        "packages/frame-m15/src/meld/result/c.png": "520f4cce99ccb18befc55b07e6b26de7065793febade9212c3c3c5d28ba17848"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/meld/result/c.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/meld/result/g.png": {
+      "fingerprint": "e0269aaa9866a1b7ba00ce902dd8c08ecad39d8f1167ec49f4af5c1727c232dd",
+      "snapshot": {
+        "packages/frame-m15/src/meld/result/g.png": "aeea7956177f2af0351245a40a7068379f19b214e781280494382e567d23cb54"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/meld/result/g.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/meld/result/index.ts": {
+      "fingerprint": "352a822f8303fbba1b67c566716dbb59ceb51cb3eeb1ebcfbd5e7e41dd5495ec",
+      "snapshot": {
+        "packages/frame-m15/src/meld/result/index.ts": "7d7343e523066a193f824dadb605f578688e2477e1f0ed512bd661c143dca730"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/meld/result/index.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/meld/result/m.png": {
+      "fingerprint": "45d69a1b670d7818bf29b16b1c9dc3740034d118f3ad8b59753ef0b5225a7a0c",
+      "snapshot": {
+        "packages/frame-m15/src/meld/result/m.png": "e31a4b633874136950a4f38885d24854e7f4c9b24ba8fc2550631e4577261b03"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/meld/result/m.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/meld/result/masks/index.ts": {
+      "fingerprint": "aad73a5af3630017fc5a670ee4f261b08bb2d3a69a0cd191e47dc6ed28dcbf0b",
+      "snapshot": {
+        "packages/frame-m15/src/meld/result/masks/index.ts": "89a07271ac597958ae3054c8dee77e30a6ce27610063e792a95472dbca2f93cc"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/meld/result/masks/index.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/meld/result/masks/titleAndType.png": {
+      "fingerprint": "990eff06a42641e12eafe4ecfd08fc38d07601183686760ac9c039f9fdf370c0",
+      "snapshot": {
+        "packages/frame-m15/src/meld/result/masks/titleAndType.png": "fd16a1c470b2c5f6fb7e96f16feaff2270ddbff04a1f5946c83c54567a7693b1"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/meld/result/masks/titleAndType.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/meld/result/r.png": {
+      "fingerprint": "2bd44400a9d4d65d45640a0a974813a5afce2e1328464890fe7fd56febb55874",
+      "snapshot": {
+        "packages/frame-m15/src/meld/result/r.png": "091cb71233f522f03a356abce11023b549ab2f81cdffa38721457b464f39f198"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/meld/result/r.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/meld/result/u.png": {
+      "fingerprint": "3068251020893c3441ff029b45377f76adfba812ede47188f8924142bd21917c",
+      "snapshot": {
+        "packages/frame-m15/src/meld/result/u.png": "11404c147549653705060c7c53bcc74de5ac67adaab8b2298994588f278cea09"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/meld/result/u.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/meld/result/w.png": {
+      "fingerprint": "8c4966279b0c434d09a1041254f7fb267c9e6e17626ef3d0470a2636911b4b7c",
+      "snapshot": {
+        "packages/frame-m15/src/meld/result/w.png": "61ad8fff02f4fe3253e65edcad4078de426836737c2f36d9d1fb910fda5edff1"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/meld/result/w.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/meld/config.ts": {
+      "fingerprint": "fd91be5fa7d445b440dcf06bd46a558d2b7c055bb2853b983516f8c5559fb333",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/meld/config.ts": "586d15968c972e26027fd7c1bf815315c3e97d7cdc51e7d492cf0b33209b75eb"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/meld/config.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/meld/regular/a.png": {
+      "fingerprint": "21fa8ca6b8a4cdc9c26e1a2a7ad050d338997bcad4bacb8311460016ebcef835",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/meld/regular/a.png": "a8defb5e19400f4576357017689c5aa3d4030669058666b7aca9948a275f04fd"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/meld/regular/a.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/meld/regular/b.png": {
+      "fingerprint": "a74a4c0b4b0c0dc4e25d3f5e4251d854c8f113c29e65a54e3c0a36f527089fae",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/meld/regular/b.png": "72f5703a013a5ce121c21709eeae2c9e8c4680fe6610fac036167b8b1a95511f"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/meld/regular/b.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/meld/regular/c.png": {
+      "fingerprint": "3d8ac9f8a5b1cd1713b9c24f1bb90f98807f45d991e85935169fdfb308cef05e",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/meld/regular/c.png": "21c5acf50bb99fb386d9ae8423376f8728cac025cac08e8c98e6068c97c3cb75"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/meld/regular/c.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/meld/regular/g.png": {
+      "fingerprint": "aa012f247cb8607cfc7fb0104d44f0c0dc9c3d9d39cee8b080251032d37f76a2",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/meld/regular/g.png": "c145253435c30beabfb40cd1bc178af03f0d510065f94e78eab0f33d09b212ec"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/meld/regular/g.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/meld/regular/index.ts": {
+      "fingerprint": "5f214b9d971792f6949d62338bdd4787699ca1c7eae85ec6c04235f470bb509d",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/meld/regular/index.ts": "b0036a12887c1608da961cc24d0d498eb2351d9d2cf6ec828a6732c1eed8b28a"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/meld/regular/index.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/meld/regular/m.png": {
+      "fingerprint": "b2aae7ca69fe98a2bb711199d71f29ecd0f96e1e07120414229767344efe4a5d",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/meld/regular/m.png": "8cf6603f01d9fde216346c8e92636fa386141e86e30f793d52279a13948f814d"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/meld/regular/m.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/meld/regular/r.png": {
+      "fingerprint": "441acaafeaf5102a70d2fc7a51c7ba02098084e62765e6be1f93d695c6ef02b0",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/meld/regular/r.png": "5ced8b55f60ac9bda5370bab877cd71b478e1475a851396ea729495ef777d75e"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/meld/regular/r.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/meld/regular/u.png": {
+      "fingerprint": "6dcfee1bb95791b96e98a06b66b580ff1364261c5534ebfddfffc9b2a028a0c4",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/meld/regular/u.png": "fa82a9a87daaec473fa5b6ae8e2697afdba688a5c5bb260dfa1b4b5386890ac3"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/meld/regular/u.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/meld/regular/w.png": {
+      "fingerprint": "ed930463fcc66ae99f2235ef65d3d2d2d72817b760082a7ffe119379fea1c18e",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/meld/regular/w.png": "856056d632e5e7e0d495f0fcf68cd04adac72b389745df1d869d17b1481c9865"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/meld/regular/w.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/meld/tall/a.png": {
+      "fingerprint": "5579e4e7fa232bce65cfb23696678a0de19c5f65fdd2aaffa534734604de4b64",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/meld/tall/a.png": "1e5a88d31c24647d933d2b32d3d32891d8a17cff01ec97d7371a4551cb5b8d44"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/meld/tall/a.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/meld/tall/b.png": {
+      "fingerprint": "8022b7bc6fb7732a23317f353523e3180b761bade2b9e2718eba807dae3c6fb8",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/meld/tall/b.png": "dd85e080565f7734db0d23a3620e4f48a4bdc98dbc8329eb14ebe8f9b9b20d6b"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/meld/tall/b.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/meld/tall/c.png": {
+      "fingerprint": "6dddb465b5477ed3dfeb777b85834c771208b0be77bcac0a7c8392c7ec23d463",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/meld/tall/c.png": "9405c8f44122b066de477d73be1b752ff30f7386505294d7acecadb4775716e2"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/meld/tall/c.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/meld/tall/g.png": {
+      "fingerprint": "653faac00c47633999df047b1602ca6e1fe980db9d41d7ceef2317f65bdfe546",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/meld/tall/g.png": "c624b90e337f470c3137a83f2b2aed6aa5c7c78d248c88235618c1d40fbe06a9"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/meld/tall/g.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/meld/tall/index.ts": {
+      "fingerprint": "9c664283a23017db1c151957f3ac0b1e20a68c0ddbf0beee43960111ef70bccd",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/meld/tall/index.ts": "b0036a12887c1608da961cc24d0d498eb2351d9d2cf6ec828a6732c1eed8b28a"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/meld/tall/index.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/meld/tall/m.png": {
+      "fingerprint": "4d364f32ffdcdf9f1272cd640f175d8cedcaa6d8e2c3080150d54665396ab882",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/meld/tall/m.png": "b5730d11281546db9fb2feb7fa1fe0c49177f2441d0a9b8fafb8b6f60310b02d"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/meld/tall/m.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/meld/tall/r.png": {
+      "fingerprint": "f794efd4777c567262b2f4c0061b23deb2336ff050843f0eb46062deaa3b8684",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/meld/tall/r.png": "704b7aefe4288c32b28f1b8f19300d5f6c2a046304f7b20e3f2ac2a9d9ad8843"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/meld/tall/r.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/meld/tall/u.png": {
+      "fingerprint": "c7ce6d10460697f8707f6f65eeef4860b10ea38dd53c4d2024e22aeb723f40a1",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/meld/tall/u.png": "6154c2a986855a32d272e6dc87c9234f66546bfdfe0624d66da5e4bf9094daa6"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/meld/tall/u.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/meld/tall/w.png": {
+      "fingerprint": "aec6af0b28d622113559c08c6cbe313f364cb6730c999c883515c9756bf22b85",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/meld/tall/w.png": "1118a5d577711f54ac5227e1e52be988b9122539ed0dd507d68f0dde2c2d4253"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/meld/tall/w.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/basicMark/b.png": {
+      "fingerprint": "9d68db56257b6935a405b5e4e06fac4bc4cfde3b6c45a323767a9cf80a950398",
+      "snapshot": {
+        "packages/frame-m15/src/regular/basicMark/b.png": "f5a13526ebf251949c7c01f16663a9d92b9476757d75e38dc45513eb2046c9f7"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/basicMark/b.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/basicMark/c.png": {
+      "fingerprint": "228ab158c6b757c0940f669135abae208c3c041ebc866a3f2fa46e9fa002785a",
+      "snapshot": {
+        "packages/frame-m15/src/regular/basicMark/c.png": "5afaf04077301c767d5f0fa4a65bf7d21c93a4b85aa516edf316442e00e6d55e"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/basicMark/c.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/basicMark/g.png": {
+      "fingerprint": "ee4909af3d5aafaf684988c18f2f5ef9a20ec205e9b2134472074ade56a2ce4a",
+      "snapshot": {
+        "packages/frame-m15/src/regular/basicMark/g.png": "4323e1d1a32708f3b7f3a973c8405cd63446079581b8afb8bdbea2e46a914b18"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/basicMark/g.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/basicMark/index.ts": {
+      "fingerprint": "490eaf21dbd5715ffd367119c36157b2b09d889074d2ee76a1a0a8652243bf24",
+      "snapshot": {
+        "packages/frame-m15/src/regular/basicMark/index.ts": "c60bf912f8e64cc65c13d141e73cdc59365b246e169f437c080d60b1be96d4bb"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/basicMark/index.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/basicMark/r.png": {
+      "fingerprint": "d99fdb0de23d800585c3f9a0776af72041e651917e251b28cdcfe91654cd966f",
+      "snapshot": {
+        "packages/frame-m15/src/regular/basicMark/r.png": "07ac5ed6d42da362f18f4c34ddc79d7683660a9d3c4d8bf8a87782961a7e4490"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/basicMark/r.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/basicMark/snow/b.png": {
+      "fingerprint": "a1c496d030dc868b91feb94843f78b605c6757478686b854f2370629f94e95ee",
+      "snapshot": {
+        "packages/frame-m15/src/regular/basicMark/snow/b.png": "febdf7ae8f215b5b8e7cac15acf0fd66625fc0f41af1b57cec0080eab4d62171"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/basicMark/snow/b.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/basicMark/snow/c.png": {
+      "fingerprint": "d7297c58c730b63d2fd79b483d172637ddf8cf745e3f08d32e8dfb15228892ea",
+      "snapshot": {
+        "packages/frame-m15/src/regular/basicMark/snow/c.png": "9777a0e332a177e9bfbe972b93f85e8883a2ce2470030d4628ee959e5dfe2e67"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/basicMark/snow/c.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/basicMark/snow/g.png": {
+      "fingerprint": "6ec791315edadfcf58bc47e53bce128cf94c2c307b94a44a8bad8ad7a5c27678",
+      "snapshot": {
+        "packages/frame-m15/src/regular/basicMark/snow/g.png": "39c5eefe4afa1b3e44ab8891fc8e70052777e59f5079b23a9a6514ca421bb351"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/basicMark/snow/g.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/basicMark/snow/index.ts": {
+      "fingerprint": "a7403e1a17a63c543e5c67c30085c72508289511c962d465b1127b4096b448df",
+      "snapshot": {
+        "packages/frame-m15/src/regular/basicMark/snow/index.ts": "c60bf912f8e64cc65c13d141e73cdc59365b246e169f437c080d60b1be96d4bb"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/basicMark/snow/index.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/basicMark/snow/r.png": {
+      "fingerprint": "6b30354748e336bae8c77cdcdf7eab21fc3b223af14f6044ebd07f2d6051ebc2",
+      "snapshot": {
+        "packages/frame-m15/src/regular/basicMark/snow/r.png": "4f0f185cd2b123153e6108dd225fd0dde610acaada0b8537b254c0dc70edce6f"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/basicMark/snow/r.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/basicMark/snow/u.png": {
+      "fingerprint": "7b212fafab4fba54abde4eb2317771dd7fea45b9ce6e0c38f1d7a2bc4b8f8053",
+      "snapshot": {
+        "packages/frame-m15/src/regular/basicMark/snow/u.png": "72b08faa303515bb573b1215952c3f2eccc9ea5af63ac786fabaa678d25d098f"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/basicMark/snow/u.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/basicMark/snow/w.png": {
+      "fingerprint": "f9b7647450d177f0400d5485df3911654a3b3735e709f74d9d0b018d1ade6e63",
+      "snapshot": {
+        "packages/frame-m15/src/regular/basicMark/snow/w.png": "a4d71aa2ab3a334e98da61e71a84533d68dc0f02539e0e223d06283cf2b0d93e"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/basicMark/snow/w.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/basicMark/u.png": {
+      "fingerprint": "e4b8cc20671ea1835eb395f2dc55043e84e52fe59bff8586484f96dbce279821",
+      "snapshot": {
+        "packages/frame-m15/src/regular/basicMark/u.png": "fab5e3d4ca7da8520ee345af5d6ef692f317fe2f40b1175be927ef6e60f74d12"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/basicMark/u.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/basicMark/w.png": {
+      "fingerprint": "3b4a7552ee8f1a8ee9e976d580c151b5ae498b58ac432adb302b7b8eacb0b3b6",
+      "snapshot": {
+        "packages/frame-m15/src/regular/basicMark/w.png": "1ef25b82441e25bb44783e5e6c1cced9803d8af55dbb45ec8958ba0f7e9525ed"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/basicMark/w.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/nameBar/snow/a.png": {
+      "fingerprint": "60a5362e6148e3eb185711129b4f492a03590ed76b8a377e234624d63b17da98",
+      "snapshot": {
+        "packages/frame-m15/src/token/nameBar/snow/a.png": "8798bbd63b8a99cc0aff0cddea7463f10de7fde31aa58b6e159d70369c54752b"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/nameBar/snow/a.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/nameBar/snow/b.png": {
+      "fingerprint": "07dd67aa9b5ffd6212da4fc17967715ee39533f4b874f5bb6ec3831cfcfeb869",
+      "snapshot": {
+        "packages/frame-m15/src/token/nameBar/snow/b.png": "1f53925fafea8b5a3a8d601920311e1108b60b5d0db6c810b9dd2e15370918c5"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/nameBar/snow/b.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/nameBar/snow/g.png": {
+      "fingerprint": "b0db74bc268ebb7ac90f875f961315521fe2a2e4f5e6dce3f83ee362e12e1968",
+      "snapshot": {
+        "packages/frame-m15/src/token/nameBar/snow/g.png": "03dba27f85e791f93f656cfb241d238eb12aa4f420d5a9cec7f9d5edb6482f76"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/nameBar/snow/g.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/nameBar/snow/index.ts": {
+      "fingerprint": "532db72b7a0a88f8a0b143a5584bee73f14e2fb58e853ba485b379fa99ca9f2e",
+      "snapshot": {
+        "packages/frame-m15/src/token/nameBar/snow/index.ts": "f34fad7ed188d26efa7ddc599b7d92a0a96c3625bd3f571bb03573bec5df115e"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/nameBar/snow/index.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/nameBar/snow/m.png": {
+      "fingerprint": "e6039246220321abeab7b0ba41c7912195e4d330698d0acb94219d0d76b0b92b",
+      "snapshot": {
+        "packages/frame-m15/src/token/nameBar/snow/m.png": "0d6d1aa99d4abbc710ba0a130364d54437f840ed5a53ae46fee5153a9ce77ef3"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/nameBar/snow/m.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/nameBar/snow/r.png": {
+      "fingerprint": "438c5e39d5c60102cd0b45e3c1fa776f74f33e0aa284332666a5a3e1405bfe49",
+      "snapshot": {
+        "packages/frame-m15/src/token/nameBar/snow/r.png": "4158c1661e2152b35a7fdf41390d478bb5a92b1cd3b65277baadf5cef02dc1b2"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/nameBar/snow/r.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/nameBar/snow/u.png": {
+      "fingerprint": "0264ff7db3b29773b18c41f5ce6b9f0a57c48d4c18797336e2696be6f5d03540",
+      "snapshot": {
+        "packages/frame-m15/src/token/nameBar/snow/u.png": "7814990ab05f3e2e035ce98e5120aa48c298f5bc2a14b40f769e1fef596d1b74"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/nameBar/snow/u.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/nameBar/snow/w.png": {
+      "fingerprint": "29e4489e14c5bbe49ffe9a849f94b242b88b60ec104080b57098b879fdbdfb7f",
+      "snapshot": {
+        "packages/frame-m15/src/token/nameBar/snow/w.png": "5ad0e9e07dfce5cefafd1e2f0da7c466bd83ace851843c632f68579be7392c5b"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/nameBar/snow/w.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/normal/snow/a.png": {
+      "fingerprint": "a3bdd64362d7666f15b323538577b234774aed6391e424ef08e3f0e5aa23221c",
+      "snapshot": {
+        "packages/frame-m15/src/token/normal/snow/a.png": "cef69f31f4a46f879e80046b1b0d5401892bf45591d89cfe1553f0870461d62a"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/normal/snow/a.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/normal/snow/b.png": {
+      "fingerprint": "6cc4bf3a43137f3f09f4e9aeee9dfa1a42177fd1b5ae6e60a0eb71bc1b61666e",
+      "snapshot": {
+        "packages/frame-m15/src/token/normal/snow/b.png": "4784dd8005280c43ecb01ff70ca8fc475db9a12cceb0f6edb9126c4df1b6d7e6"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/normal/snow/b.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/normal/snow/g.png": {
+      "fingerprint": "7d98d287e6650606e24665c2d576cfb485c12c3d2c16c70d9a09269c85b2c9fe",
+      "snapshot": {
+        "packages/frame-m15/src/token/normal/snow/g.png": "8ea6ecc57bc9aa8836ea361dad2a5e30bed58882a88ee8a162142bc3d380aac6"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/normal/snow/g.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/normal/snow/index.ts": {
+      "fingerprint": "a7534121c2c82e04e898b5beb5223748dbb05999088200d09f6d183f0fc3560f",
+      "snapshot": {
+        "packages/frame-m15/src/token/normal/snow/index.ts": "d5272f34737cf7adec0104c8a476a8f3a68774fdaa61e3efc3cb4bd54966fc69"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/normal/snow/index.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/normal/snow/m.png": {
+      "fingerprint": "ded6bf0773e6d8d022126c2c1a90d070837998d9785a2dbc8a73760145bb3dd3",
+      "snapshot": {
+        "packages/frame-m15/src/token/normal/snow/m.png": "ff134b1237f91d5779e40be3b3b9342d7772ae0a60af55770fd20a6d769ce5ac"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/normal/snow/m.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/normal/snow/r.png": {
+      "fingerprint": "b1a6a2972ed20d9ae97d7de079f764112725df844cccd1ea85b07db2625a5ab2",
+      "snapshot": {
+        "packages/frame-m15/src/token/normal/snow/r.png": "40cf130677e073d0ea7c7441a8a1d9d69e1d657b7fa6a2f2358a03a58e38b489"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/normal/snow/r.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/normal/snow/u.png": {
+      "fingerprint": "a6323685978887c66f560bca715f639c663cab24312c57826467ca0f5a295e8c",
+      "snapshot": {
+        "packages/frame-m15/src/token/normal/snow/u.png": "3fe4aea666660140579779e120dd7af7c8b00f782132c613c545161585feac86"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/normal/snow/u.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/normal/snow/w.png": {
+      "fingerprint": "9a99668506e3521473a40dfc144f1ff02db88649f59925dc5f36e41f471ec0cc",
+      "snapshot": {
+        "packages/frame-m15/src/token/normal/snow/w.png": "a0418622b09c9249996c9bdfd9ffe7ca7be7175bf57122396ed0e4251c69c926"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/normal/snow/w.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/short/snow/a.png": {
+      "fingerprint": "b2f8e9740c5b1899c0a45d85752612da827fa2401b43a2dff8c9db5ab0411fe3",
+      "snapshot": {
+        "packages/frame-m15/src/token/short/snow/a.png": "cc8d820b8de8e7eff48504e9327050917f39a1c718172fc282507678939dae5d"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/short/snow/a.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/short/snow/b.png": {
+      "fingerprint": "26bd82699716a7d3e7a51b3ec1c5240c12e0e145dba47e30bc433ee9b1e5d90a",
+      "snapshot": {
+        "packages/frame-m15/src/token/short/snow/b.png": "24afb950153bfd031f4bb2370b01890f6b8cfecc488516f7533b2fc573d8a020"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/short/snow/b.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/short/snow/g.png": {
+      "fingerprint": "5587f75351850b270db5b14b6ad6aebc6aa3014493c4eff034b55d44a5663235",
+      "snapshot": {
+        "packages/frame-m15/src/token/short/snow/g.png": "0dc5705b4081ec9bcfee87912885947d6f785266a6de4d63fe1b92ee1f311e43"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/short/snow/g.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/short/snow/index.ts": {
+      "fingerprint": "4244db2154bd34bd4dea46e7d1a6cb25abfebdcf1f95d821973f4672a9b6a1c9",
+      "snapshot": {
+        "packages/frame-m15/src/token/short/snow/index.ts": "d5272f34737cf7adec0104c8a476a8f3a68774fdaa61e3efc3cb4bd54966fc69"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/short/snow/index.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/short/snow/m.png": {
+      "fingerprint": "fb9b289f04d43d535becf2ae6e43efc17e47a18ae0b4d44ea8cf5201ed669d21",
+      "snapshot": {
+        "packages/frame-m15/src/token/short/snow/m.png": "c6883f541bee291b5425088b4bf4f269d3548b73b85a3d3725d206a8eecaa155"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/short/snow/m.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/short/snow/r.png": {
+      "fingerprint": "4654728d1b54f631d34149acbbed65ba92c6d9499212dda21cf8685e2909b22a",
+      "snapshot": {
+        "packages/frame-m15/src/token/short/snow/r.png": "f9eb23e03d6d509247555bf5fe19b1ca283c0a003e19f843480727542c0d3ac9"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/short/snow/r.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/short/snow/u.png": {
+      "fingerprint": "7121f631c740ebb80728ac45f2478f306f575272b189c0671eec519ae94dd9f7",
+      "snapshot": {
+        "packages/frame-m15/src/token/short/snow/u.png": "36f5e33e9275887d7067fc221b642d18192d7dfc2c38b82c66076693e420710a"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/short/snow/u.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/short/snow/w.png": {
+      "fingerprint": "5b95a1597eca4756bc24847ff69a90cfea3a9379346429293ed56ee22a441336",
+      "snapshot": {
+        "packages/frame-m15/src/token/short/snow/w.png": "d6540dcf0675fdea03184318322165821d47ee6dc968b309259d71a194ba6364"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/short/snow/w.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/textless/snow/a.png": {
+      "fingerprint": "0a46d77c0464b03ea77868146f9ba24e6d92418ff2348e24385b9904de71dc9e",
+      "snapshot": {
+        "packages/frame-m15/src/token/textless/snow/a.png": "3204e3746677aa12dcd6694d59532c8fe9880b6568b858c2957aae9719afd444"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/textless/snow/a.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/textless/snow/b.png": {
+      "fingerprint": "eb360aef1902777afaec9bc8aa86e6cb851d8c34b52b17546223a61287c170cb",
+      "snapshot": {
+        "packages/frame-m15/src/token/textless/snow/b.png": "8dd88b28ad0ab3d3ec398d2fad29d90f3822fc19ff6ad81424f3640b331e7a23"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/textless/snow/b.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/textless/snow/g.png": {
+      "fingerprint": "e45c2beb90ffb9c798e4c8b33e41eb9b3dd08da37ee114beffe7d42ec60c3e09",
+      "snapshot": {
+        "packages/frame-m15/src/token/textless/snow/g.png": "039b7963f1fdff2626f52589eb9091a83bb08e99f464de35ec9a813b882ac8e5"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/textless/snow/g.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/textless/snow/index.ts": {
+      "fingerprint": "c91a8d2cdb76be14c73b24f7d2c3791589ee11c1f18c0396de3535d7ff9e4455",
+      "snapshot": {
+        "packages/frame-m15/src/token/textless/snow/index.ts": "d5272f34737cf7adec0104c8a476a8f3a68774fdaa61e3efc3cb4bd54966fc69"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/textless/snow/index.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/textless/snow/m.png": {
+      "fingerprint": "a3fde29b0bb1e2f61752670e1f71695765a7640db7992ca2ea4750b575b114d9",
+      "snapshot": {
+        "packages/frame-m15/src/token/textless/snow/m.png": "5a66d6ec5054c8e392b448a8f39e94bed996e9b5fad7324cc883d68382c81b93"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/textless/snow/m.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/textless/snow/r.png": {
+      "fingerprint": "15c115af1eae68e12a941f324e4f6840fd2c024a2cc50133aa5038be471742bc",
+      "snapshot": {
+        "packages/frame-m15/src/token/textless/snow/r.png": "d4b54f11ff667737499642dd891e11293ce9b36fa2256b94ae8e218462d81ff8"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/textless/snow/r.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/textless/snow/u.png": {
+      "fingerprint": "a6dcef0df24c435b7e4f1e0aa449d2681d21066c3818e3123e1a74cca89f6d96",
+      "snapshot": {
+        "packages/frame-m15/src/token/textless/snow/u.png": "c9209f070229cab6ea774a754056cda02b1f2d116639e62b3ddb2153d3b4f0af"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/textless/snow/u.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/token/textless/snow/w.png": {
+      "fingerprint": "c28da0ce36578ac61d1b40e4fd3f2d7742307d94a58d5bca541a073933d233e8",
+      "snapshot": {
+        "packages/frame-m15/src/token/textless/snow/w.png": "a9f8c0030e0289b1369ba2162e360df80fd9d60e33352a1522d801420e081814"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/token/textless/snow/w.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/icons/front/meld.png": {
+      "fingerprint": "81651d7b8a76758de4b34a09064f1cd963cc33a8029f9c98ba1945f806bcf709",
+      "snapshot": {
+        "packages/frame-m15/src/transform/icons/front/meld.png": "a23740bc8252d8248a7b26cf25316efb8d80f7ff541159e8d90e6e9f342c1ac4"
+      },
+      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "outcome": "no-change",
+      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/icons/front/meld.png at 99881b790b3d8409d39183656c2765ffbff1d975"
       ]
     }
   }
