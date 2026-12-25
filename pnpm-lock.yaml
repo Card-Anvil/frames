@@ -456,6 +456,16 @@ importers:
         specifier: workspace:^
         version: link:../frame-kit
 
+  packages/frame-oversized:
+    dependencies:
+      '@cardanvil/frame-m15':
+        specifier: workspace:^
+        version: link:../frame-m15
+    devDependencies:
+      '@cardanvil/frame-kit':
+        specifier: workspace:^
+        version: link:../frame-kit
+
   packages/frame-retro:
     devDependencies:
       '@cardanvil/frame-kit':
