@@ -1,0 +1,28 @@
+{
+  "name": "@cardanvil/frame-oversized",
+  "version": "0.1.0",
+  "description": "Card Anvil's oversized frame: M15 at 88 x 126 mm.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Card-Anvil/frames.git",
+    "directory": "packages/frame-oversized"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    },
+    "./package.json": "./package.json"
+  },
+  "dependencies": {
+    "@cardanvil/frame-m15": "workspace:^"
+  },
+  "peerDependencies": {
+    "@cardanvil/frame-kit": "workspace:^"
+  },
+  "devDependencies": {
+    "@cardanvil/frame-kit": "workspace:^"
+  }
+}

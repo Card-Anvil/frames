@@ -1,0 +1,12 @@
+{
+  "id": "com.cardanvil.oversized",
+  "slug": "oversized",
+  "entry": "./src/index.ts",
+  "export": "oversizedFrame",
+  "author": {
+    "name": "Card Anvil",
+    "url": "https://github.com/Card-Anvil"
+  },
+  "license": "NOASSERTION",
+  "homepage": "https://github.com/Card-Anvil/frames"
+}
