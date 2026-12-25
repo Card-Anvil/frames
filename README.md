@@ -517,6 +517,22 @@ the layout paints whatever else it wants over it.
   own alpha: one shape shipped once instead of a copy per color. `part` picks
   which of a multicolor card's colors, and `showWith: "powerToughness"` draws it
   only on a card with power and toughness.
+- A planeswalker's loyalty badges take the card's color the same way with
+  **`planeswalkerConfig.badgeColor`**, so `plus`, `minus` and `zero` can each be
+  one shape. `costFontSize` sets the costs on them at one size, and
+  `tallBadgeScale` draws both smaller on a card with four or more abilities:
+
+  ```ts
+  planeswalkerConfig: {
+    // …
+    badgeColor: { palette: PALETTE },
+    costFontSize: 128,
+    tallBadgeScale: 0.82,
+  },
+  ```
+
+  The starting loyalty's badge is a tinted image of its own.
+
 - A gradient or tinted image with a **`when`** is drawn only where it holds —
   the same conditions as a text box's `overrides`. A template setting can pick
   between sets of them:

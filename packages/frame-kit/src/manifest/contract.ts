@@ -15,6 +15,10 @@ import { FrameSchema } from "../schema/frame.js";
  *   render with reduced fidelity.
  *
  * Version history:
+ * - 1.34: added, all optional on `planeswalkerConfig`: `badgeColor`, which
+ *   paints the loyalty badges in the card's color, `tallBadgeScale`, their size
+ *   on a card with four or more abilities, and `costFontSize`, the size of the
+ *   costs on them. An older app draws the badges as they are, at one size.
  * - 1.33: added the optional frame assets `basicLandMark` and
  *   `snowBasicLandMark`, the mana symbol a basic land has in its text box, with
  *   the `useBasicLandMark` setting that turns it off, and `snowTokenTitle`, a
@@ -176,7 +180,7 @@ import { FrameSchema } from "../schema/frame.js";
  * - 1.2: added the optional `mask` asset URL on text boxes (shaped text).
  * - 1.1: added the optional `license` field on the manifest.
  */
-export const CONTRACT_VERSION = "1.33";
+export const CONTRACT_VERSION = "1.34";
 
 /** The only manifest kind any loader understands today. */
 export const DECLARATIVE_KIND = "declarative";
