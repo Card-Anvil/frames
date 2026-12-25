@@ -2,6 +2,7 @@ import { CardBoxes, LayoutConfig } from "@cardanvil/frame-kit";
 
 import * as base from "./base";
 import * as crowns from "./crowns";
+import * as crownCompanionInsert from "./crowns/companionInsert";
 import * as crownNyxInsert from "./crowns/nyxInsert";
 import * as devoid from "./devoid";
 import * as land from "./land";
@@ -11,6 +12,7 @@ import titleNyx from "./misc/nyxTitle.png";
 import * as nickname from "./nickname";
 import * as nyx from "./nyx";
 import * as pt from "./pt";
+import * as miracle from "./miracle";
 import * as snow from "./snow";
 import * as snowLand from "./snow/land";
 
@@ -89,7 +91,11 @@ export const regularLayoutConfig: LayoutConfig = {
     land,
     nyx,
     pt,
-    crown: { base: crowns, nyxInsert: crownNyxInsert },
+    crown: {
+      base: crowns,
+      nyxInsert: crownNyxInsert,
+      companionInsert: crownCompanionInsert,
+    },
     nickname,
     black,
     titleNyx,
@@ -107,8 +113,8 @@ export const regularLayoutConfig: LayoutConfig = {
 };
 
 /**
- * The `normal` layout. Its devoid and snow frames are kept out of
- * `regularLayoutConfig`, which frames of other shapes are built from.
+ * The `normal` layout. Its devoid and snow frames and its miracle art are kept
+ * out of `regularLayoutConfig`, which frames of other shapes are built from.
  */
 export const normalLayoutConfig: LayoutConfig = {
   ...regularLayoutConfig,
@@ -117,6 +123,7 @@ export const normalLayoutConfig: LayoutConfig = {
     devoid,
     snow,
     snowLand,
+    miracle,
   },
   devoidArt: seeThroughArt,
 };
