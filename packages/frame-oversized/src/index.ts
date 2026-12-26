@@ -1,6 +1,10 @@
 import { Frame, omit } from "@cardanvil/frame-kit";
 import { m15Frame } from "@cardanvil/frame-m15";
 
+import {
+  planarLayoutConfig,
+  universesBeyondPlanarLayoutConfig,
+} from "./planar/config";
 import oversizedPreview from "./preview.jpg";
 
 /**
@@ -21,11 +25,13 @@ const M15_DPI = 1200;
 
 /**
  * M15 on an oversized card. In print that is the ordinary frame enlarged, and
- * set a little above the card's middle. So this frame has no art of its own: it
- * draws all of M15's layouts on M15's canvas, and says only how large that is
- * printed, and where the card is on it.
+ * set a little above the card's middle. So it draws all of M15's layouts, art
+ * and all, on M15's canvas, and says only how large that is printed, and where
+ * the card is on it.
  *
- * A layout of its own, such as a plane, goes beside the ones it takes from M15.
+ * All but planes, which reach nearer the card's edges than M15's frame does and
+ * are in its middle, so M15's would be off center here: they have art of their
+ * own, on the same layout.
  */
 export const oversizedFrame = {
   name: "Oversized",
@@ -33,6 +39,11 @@ export const oversizedFrame = {
   previewImage: oversizedPreview,
   config: {
     ...m15Frame.config,
+    layouts: { ...m15Frame.config.layouts, planar: planarLayoutConfig },
+    alternateLayouts: {
+      ...m15Frame.config.alternateLayouts,
+      useUniversesBeyondPlanes: { planar: universesBeyondPlanarLayoutConfig },
+    },
     printSize: {
       widthMm: FACE_MM.width,
       heightMm: FACE_MM.height,
