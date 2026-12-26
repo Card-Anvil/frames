@@ -26,14 +26,20 @@
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "67c84b5a9d690b50d30e22e96894a253a1ad74cc4886f3ef1be5acf0762b4105",
+      "fingerprint": "0abf297fab6c857723233492bb67edd66b07c79ea4593f0740d92138acbd48c8",
       "snapshot": {
-        "_artifacts/domain_map.yaml": "2075725799e1e1556f61a94d1a800f40ec771ac4221a25be65779663a96f536e",
-        "_artifacts/skill_spec.md": "80d628206ffc0c64ddba7f60867ebafd4c43d3232aaf4d5ea71891a1dc5588ea",
-        "_artifacts/skill_tree.yaml": "5bf490aa3455044522f06260e6d0c42f1a51ba6ce112f140f8223fb03471e3cf",
+        "_artifacts/domain_map.yaml": "3b8090731fd8276ebcd564719eb14b05311fe2da96193db43ed526eb825609d4",
+        "_artifacts/skill_spec.md": "43aeebf633ede058517f6e1b8ea6aa788522fc730cf775017eb8a9d04e5e061b",
+        "_artifacts/skill_tree.yaml": "a14437103c286ac5633200ff6119a1d22da5992efd9931240497ae2ec4f1236f",
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
         "packages/frame-kit/skills/psd-import/SKILL.md": "fbcbbcc809d73c9c91e6c7bf77070e83ef48bcf2485e876ba432cb4e69d998c9",
         "packages/frame-kit/skills/psd-import/references/recipe.md": "9bb07a07628a7064d06b0ccc4e87c05613dd17c375751955582f8878d6bed889",
+        "packages/frame-kit/skills/redraw-from-print/SKILL.md": "192c2a1310c32265e2dd0a2aec436647603fca9c056973ce054a824fdd1df095",
+        "packages/frame-kit/skills/redraw-from-print/references/textures.md": "9b78d171ac711d4125f3c63d9381463ee64691cc2b13e9a4a8c3aac4075b695f",
+        "packages/frame-kit/skills/redraw-from-print/scripts/compare.py": "4341caf162ce818c6f39a757d900c9912e780347a505e5b2a2d1840674f278b9",
+        "packages/frame-kit/skills/redraw-from-print/scripts/outline.py": "94bf72e1cd3bc5abc9b53b04bae5c818e57d7ad40c56b960a6edcf28cb868491",
+        "packages/frame-kit/skills/redraw-from-print/scripts/selftest.py": "28a678c0a58a809cbd10ca81066e2a172ba19e4ab497119e75ee85d89fe2e688",
+        "packages/frame-kit/skills/redraw-from-print/scripts/stack_scans.py": "a0635ba89c6c0eae66d87106092fd5b354f8022599060ef4aede758c99a2ea92",
         "packages/frame-kit/src/cli/psd/assets.test.ts": "8371ab920d4a9f279685a50f93a7a31ea26cbe36a4dc7ff3db1788f922f5f5eb",
         "packages/frame-kit/src/cli/psd/assets.ts": "c2dfea421eeb27d0c838e1c2499e02a612d1f4eb129d2e7117eb2f6bce08b510",
         "packages/frame-kit/src/cli/psd/command.ts": "14301f852f5d0e924d00b00c03dd2aa749e48c7b871025cbd0b91aa12ac07dda",
@@ -42,13 +48,19 @@
         "packages/frame-kit/src/cli/psd/png.ts": "dac3540669f68979a4a6e5f9022e8e6177f2498b8d9e9577a49be4a8b2668522",
         "packages/frame-kit/src/cli/psd/recipe.test.ts": "a00c0a2b9431f33a5d22baeb384aea83e09450662d13959d56e060530f708bc3",
         "packages/frame-kit/src/cli/psd/recipe.ts": "346f1f5336661f92d1c028e4717e029d85e39e9b2c02f08244a03b3b03dd597b",
-        "packages/frame-kit/src/layout/frameLayers.ts": "068f69a7f01061b8b931a810a22f427afbf4851e41509dfba419206736d01f3a"
+        "packages/frame-kit/src/layout/frameLayers.ts": "068f69a7f01061b8b931a810a22f427afbf4851e41509dfba419206736d01f3a",
+        "packages/frame-kit/src/schema/frame.ts": "1a7b58edf8348bea068c8d6765ee9479925d436c582caf72351eaed46b68159b",
+        "packages/frame-m15/src/planar/config.ts": "e57924b1e8598eeae1c422a2eea061ca8ac2c31da354a7e0aa64e4f0365e64ea",
+        "packages/frame-m15/src/planar/layouts.ts": "6fabfc0ba91c740ac08d4e59b384862b44d6f9dc561ac8adcebcd10f10913461",
+        "packages/frame-oversized/src/index.ts": "887bf5e1883823b1f2cf25bef5728b15b8288ada6d6c71117dc8021e1fa3d420"
       },
-      "head": "3ecd657590f1cfe8a5a1d550d2798e0b1b815450",
-      "outcome": "no-change",
-      "reason": "Release frame-kit 0.16.0: version and library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
+      "head": "ff24478b9ca52202a2da5092f5ab6bbde7de41a1",
+      "outcome": "updated",
+      "reason": "New skill for making a frame's art from scans of printed cards, with its planning records. Its self-test passes, and its scripts were run on the 86 plane scans behind the shipped art.",
       "evidence": [
-        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 3ecd657590f1cfe8a5a1d550d2798e0b1b815450"
+        "Added: packages/frame-kit/skills/redraw-from-print/SKILL.md at ff24478b9ca52202a2da5092f5ab6bbde7de41a1",
+        "Ran: packages/frame-kit/skills/redraw-from-print/scripts/selftest.py, all passed",
+        "Compared: the shipped title outline and stone against print, in _artifacts/skill_spec.md"
       ]
     },
     "source:.prettierignore": {
@@ -77,15 +89,16 @@
       ]
     },
     "source:packages/frame-kit/README.md": {
-      "fingerprint": "007dbfcb481133dd7af023ef1aa0122e6c6eb6f8f4b9b042503648fbb39cdfe6",
+      "fingerprint": "671b0e9c18425172e352be21069214e92347d8cf1952f32399a3ef6ea6226c80",
       "snapshot": {
-        "packages/frame-kit/README.md": "bc03aa21face5355fe283da3b9d15ad169319ad509aaa8e879f5df68cb319a13"
+        "packages/frame-kit/README.md": "49ee967cd20f6bb353fcad4ca44861d3cff10a8e497f2f516a25f701bcf64c9f"
       },
-      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
+      "head": "0a776789f431b5ea0bfb46e574b985638c7eb9af",
       "outcome": "no-change",
-      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
+      "reason": "Neither skill's guidance depends on what changed in this file: it lists or links the new skill.",
       "evidence": [
-        "Changed: packages/frame-kit/README.md at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
+        "Changed: packages/frame-kit/README.md at 0a776789f431b5ea0bfb46e574b985638c7eb9af",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-kit/src/cli/index.ts": {
@@ -25557,6 +25570,29 @@
       "evidence": [
         "Changed: packages/frame-oversized/src/planar/universesBeyond/masks/type.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
         "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "skill:packages/frame-kit/skills/redraw-from-print/SKILL.md": {
+      "fingerprint": "f08667fe84db7be642b9009cef8fc0a838a5f0e718d27fdedd40ed89ea4633eb",
+      "snapshot": {
+        "packages/frame-kit/skills/redraw-from-print/SKILL.md": "192c2a1310c32265e2dd0a2aec436647603fca9c056973ce054a824fdd1df095",
+        "packages/frame-kit/skills/redraw-from-print/references/textures.md": "9b78d171ac711d4125f3c63d9381463ee64691cc2b13e9a4a8c3aac4075b695f",
+        "packages/frame-kit/skills/redraw-from-print/scripts/compare.py": "4341caf162ce818c6f39a757d900c9912e780347a505e5b2a2d1840674f278b9",
+        "packages/frame-kit/skills/redraw-from-print/scripts/outline.py": "94bf72e1cd3bc5abc9b53b04bae5c818e57d7ad40c56b960a6edcf28cb868491",
+        "packages/frame-kit/skills/redraw-from-print/scripts/selftest.py": "28a678c0a58a809cbd10ca81066e2a172ba19e4ab497119e75ee85d89fe2e688",
+        "packages/frame-kit/skills/redraw-from-print/scripts/stack_scans.py": "a0635ba89c6c0eae66d87106092fd5b354f8022599060ef4aede758c99a2ea92",
+        "packages/frame-kit/src/schema/frame.ts": "1a7b58edf8348bea068c8d6765ee9479925d436c582caf72351eaed46b68159b",
+        "packages/frame-m15/src/planar/config.ts": "e57924b1e8598eeae1c422a2eea061ca8ac2c31da354a7e0aa64e4f0365e64ea",
+        "packages/frame-m15/src/planar/layouts.ts": "6fabfc0ba91c740ac08d4e59b384862b44d6f9dc561ac8adcebcd10f10913461",
+        "packages/frame-oversized/src/index.ts": "887bf5e1883823b1f2cf25bef5728b15b8288ada6d6c71117dc8021e1fa3d420"
+      },
+      "head": "0a776789f431b5ea0bfb46e574b985638c7eb9af",
+      "outcome": "updated",
+      "reason": "New skill for making a frame's art from scans of printed cards, with its planning records. Its self-test passes, and its scripts were run on the 86 plane scans behind the shipped art.",
+      "evidence": [
+        "Added: packages/frame-kit/skills/redraw-from-print/SKILL.md at 0a776789f431b5ea0bfb46e574b985638c7eb9af",
+        "Ran: packages/frame-kit/skills/redraw-from-print/scripts/selftest.py, all passed",
+        "Compared: the shipped title outline and stone against print, in _artifacts/skill_spec.md"
       ]
     }
   }

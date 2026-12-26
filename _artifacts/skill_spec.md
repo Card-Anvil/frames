@@ -107,3 +107,32 @@ The report (placements, mask coverage, rightHalf profile and RMS) matched exactl
   against frame-kit 0.14.1 plus the shared shape; for the next release.
 - Described when a frame ships its own `rightHalf` in `psd-import`, against frame-kit 0.15.0 plus
   contract 1.29; for the next release.
+
+## redraw-from-print
+
+**Task:** make a frame's art, or one texture of it, from scans of printed cards when no good
+template exists.
+
+**Evidence:**
+
+- The planes in `frame-m15` and `frame-oversized`: both looks drawn from 86 and 40 averaged scans.
+- The legendary crowns and Nyx inserts in `frame-m15` and `frame-borderless` (#105), whose texture
+  scores, bevel settings and star counts the skill quotes.
+- `PrintSizeSchema` and the masks' names in `src/schema/frame.ts`.
+
+**Decisions:**
+
+- A skill of its own rather than part of psd-import: the starting point (scans, no PSD), the tools
+  and the ways it goes wrong are all different. Each skill's description names the other's task.
+- It ships scripts, which psd-import doesn't need: averaging, tracing and scoring were written again
+  and again while making the planes and crowns, each time with the same mistakes to find. They are
+  Python, since frame-kit has no image library and these need OpenCV, and `frame-kit` doesn't run them.
+- Texture cleaning, bevels and drawing are described, not scripted. They differ for every frame.
+- `scripts/selftest.py` is the task check. It makes cards whose frame is known, then asserts the
+  shifts, the outline and the score of a right and a wrong texture. It has no place in CI, which has
+  no Python.
+
+**Verification:** the self-test passes. On the real planes, `stack_scans.py` lined up all 86 scans and
+agrees with the average they were drawn from to 0.06 px, `outline.py` traced the title bar within
+0.15 px of the shipped one, and `compare.py` scored the shipped stone 0.84 and 0.83 where print
+scores 0.92 and 0.97 against itself. Not yet tried by an agent that hasn't seen the work.
