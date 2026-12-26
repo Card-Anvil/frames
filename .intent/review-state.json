@@ -6449,15 +6449,16 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/source/planeswalker/config.ts.tmpl": {
-      "fingerprint": "b0d4dfd15178d6df404845304be7bd89110928b9bd442f3c7a7b407327c623b2",
+      "fingerprint": "973c7f15985b49ea723684bc2ed512f1cc7f6bfd546ac8ee179653a7a8ef87da",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/source/planeswalker/config.ts.tmpl": "bab945f48f607c85dc597cf9eacebe2e5c003836b950caf797dbe1c886fec0fe"
+        "apps/frame-studio/sidecar/scaffold/example/source/planeswalker/config.ts.tmpl": "d04fa3bedac946c5bb1cf41b0fbf2407c26b258e9c25ad20ce0e2b1b51c3796f"
       },
-      "head": "ca90ea5a2c8eb8445d56f0b345332f78b5995453",
+      "head": "ef4d3d5ede2b0c5bde22bfe281387d5d24e6d34c",
       "outcome": "no-change",
-      "reason": "The psd-import skill covers exporting art from Photoshop. Painting loyalty badges in the card's color, their size on a card with four abilities and the size of their costs change none of its steps.",
+      "reason": "Frame Studio's example leaves out fields its pinned kit doesn't have. The skills are about importing a PSD and redrawing a print, and don't mention the example.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/example/source/planeswalker/config.ts.tmpl at ca90ea5a2c8eb8445d56f0b345332f78b5995453"
+        "Changed: apps/frame-studio/sidecar/scaffold/example/source/planeswalker/config.ts.tmpl at ef4d3d5ede2b0c5bde22bfe281387d5d24e6d34c",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/source/regular/config.ts.tmpl": {
@@ -6509,15 +6510,16 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/source/showcase/config.ts.tmpl": {
-      "fingerprint": "229119fa16ac23d07b3eca110c8cbee903c80ceaf9e5e99db1d208b56b4e6b27",
+      "fingerprint": "b4ae17cd8e730b8cffa505822ea766519d3c87ee99e3dc86abcca6fb444d02b4",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/source/showcase/config.ts.tmpl": "aef30c259f11514258f14c4104f9f43f22d2e31350f71a2edd33a20243d444af"
+        "apps/frame-studio/sidecar/scaffold/example/source/showcase/config.ts.tmpl": "c6fca2e7db6f65de7fd150d6a3c40a3bf456478832c8e43de308d8b2e1237a1a"
       },
-      "head": "ca90ea5a2c8eb8445d56f0b345332f78b5995453",
+      "head": "ef4d3d5ede2b0c5bde22bfe281387d5d24e6d34c",
       "outcome": "no-change",
-      "reason": "The psd-import skill covers exporting art from Photoshop. Painting loyalty badges in the card's color, their size on a card with four abilities and the size of their costs change none of its steps.",
+      "reason": "Frame Studio's example leaves out fields its pinned kit doesn't have. The skills are about importing a PSD and redrawing a print, and don't mention the example.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/example/source/showcase/config.ts.tmpl at ca90ea5a2c8eb8445d56f0b345332f78b5995453"
+        "Changed: apps/frame-studio/sidecar/scaffold/example/source/showcase/config.ts.tmpl at ef4d3d5ede2b0c5bde22bfe281387d5d24e6d34c",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/source/station/config.ts.tmpl": {
@@ -18056,15 +18058,15 @@
       ]
     },
     "source:packages/frame-m15/src/token/config.ts": {
-      "fingerprint": "5dec72aa37a0e4a886d531d16076ef4dcd8f8dcd10d2a0961ca01e79e71811fc",
+      "fingerprint": "ff0a8d1413bddc22404e3a635b537f5ae13e42427da0da0ad833474bb2bc6445",
       "snapshot": {
-        "packages/frame-m15/src/token/config.ts": "2f7b757aaa5e356804eb5e2b8001df691a7b97390c336467fc93a1e2ccc987d7"
+        "packages/frame-m15/src/token/config.ts": "418106c0561bd3da13ec44dd3c05d12bbe39c294d9da8d8cd4ce986dc9c8721a"
       },
-      "head": "123568782cc037da93b800544fccb2a584c9953f",
+      "head": "ef4d3d5ede2b0c5bde22bfe281387d5d24e6d34c",
       "outcome": "no-change",
-      "reason": "A review fix that changes no field, option or step the skills describe: the skills point to the schema and README rather than restating what this file does.",
+      "reason": "A review fix to one frame's text colors, art box or art. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/token/config.ts at 123568782cc037da93b800544fccb2a584c9953f",
+        "Changed: packages/frame-m15/src/token/config.ts at ef4d3d5ede2b0c5bde22bfe281387d5d24e6d34c",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -23963,15 +23965,16 @@
       ]
     },
     "source:packages/frame-m15/src/emblem/config.ts": {
-      "fingerprint": "51d4f175559370f343873bbcf446c1428d9e2a43bc7b4891a99675a2bc172e5a",
+      "fingerprint": "c0a3866a09efb19f66b38919306e2b0aa55f1499d6b1d047af7ebbe44ce3f14c",
       "snapshot": {
-        "packages/frame-m15/src/emblem/config.ts": "274d4a45a2c2f6cd96fe560143ebfa89a6ded80e3d6798eedc41d9baa0e8d624"
+        "packages/frame-m15/src/emblem/config.ts": "a5ec57727101a300e2644ab11945a39b1bbf4500f7148f08c918cbf44b7027a7"
       },
-      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "head": "ef4d3d5ede2b0c5bde22bfe281387d5d24e6d34c",
       "outcome": "no-change",
-      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "reason": "A review fix to one frame's text colors, art box or art. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/emblem/config.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
+        "Changed: packages/frame-m15/src/emblem/config.ts at ef4d3d5ede2b0c5bde22bfe281387d5d24e6d34c",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-m15/src/emblem/symbol.png": {
@@ -23987,27 +23990,28 @@
       ]
     },
     "source:packages/frame-m15/src/emblem/window.png": {
-      "fingerprint": "ceffd14bd0dac7b1ee3dd3633322ea27e7dd45983a288c48e5f363154abcd2cf",
+      "fingerprint": "4b9c33c04d00e1fa7e826c71b8c8c7eab2bb33e2e6b3c5c8782c9f7c9c12912d",
       "snapshot": {
-        "packages/frame-m15/src/emblem/window.png": "c7ec62ab4c7c4637929881392f52f3f19d79385c5474f7e34d27d4cf6bd38527"
+        "packages/frame-m15/src/emblem/window.png": "00cab07eddf0b29bf73b7cdb1c9f523fe6e68c49717dd5295658165c726bbab0"
       },
-      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "head": "ef4d3d5ede2b0c5bde22bfe281387d5d24e6d34c",
       "outcome": "no-change",
-      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "reason": "A review fix to one frame's text colors, art box or art. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/emblem/window.png at 99881b790b3d8409d39183656c2765ffbff1d975"
+        "Changed: packages/frame-m15/src/emblem/window.png at ef4d3d5ede2b0c5bde22bfe281387d5d24e6d34c",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-m15/src/meld/config.ts": {
-      "fingerprint": "e4de779704a257fa0520891abec5f2732b925def3a5488842bdb66e764b7eef9",
+      "fingerprint": "892e8c11b1a7b2ec3cc6ed11362ce27637e9b67846b3e87b048823d4f507a03b",
       "snapshot": {
-        "packages/frame-m15/src/meld/config.ts": "a48497f1c9fb8b835dfdd2bcd53a059ffa671b535deed77b2b1a89acf9d7d5c6"
+        "packages/frame-m15/src/meld/config.ts": "3fde3dab5846f181e77a6b05ed4382504f5f7f2271b147ab1bb7efe1bfd8fb73"
       },
-      "head": "123568782cc037da93b800544fccb2a584c9953f",
+      "head": "ef4d3d5ede2b0c5bde22bfe281387d5d24e6d34c",
       "outcome": "no-change",
-      "reason": "A review fix that changes no field, option or step the skills describe: the skills point to the schema and README rather than restating what this file does.",
+      "reason": "A review fix to one frame's text colors, art box or art. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/meld/config.ts at 123568782cc037da93b800544fccb2a584c9953f",
+        "Changed: packages/frame-m15/src/meld/config.ts at ef4d3d5ede2b0c5bde22bfe281387d5d24e6d34c",
         "Compared: packages/frame-kit/skills"
       ]
     },
