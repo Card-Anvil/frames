@@ -13,6 +13,7 @@ import {
   ColorIndicatorSchema,
   GradientSchema,
   HexColorSchema,
+  PlacedImageSchema,
   SlidingBoxEnum,
   TintSchema,
   TintedImageSchema,
@@ -328,6 +329,12 @@ export const CardBoxesSchema = z.object({
   type: TextBoxSchema,
   setSymbol: SetSymbolBoxSchema,
   rules: TextBoxSchema.optional(),
+  /**
+   * What the frame has in the lower right of the `rules` box, such as a
+   * contraption's shield. Lines level with it stop short of it, as they do of
+   * the power and toughness. Apps older than contract 1.40 draw over it.
+   */
+  rulesCutout: BoundsSchema.optional(),
   /**
    * Where the flavor text goes, for a frame that prints it apart from the
    * rules, as a vanguard's is: `rules` then holds the rules alone, with no
@@ -1249,6 +1256,24 @@ export const ArtifactTagSchema = z.object({
 
 export type ArtifactTag = z.infer<typeof ArtifactTagSchema>;
 
+/** How a layout draws the card's watermark, where it isn't as usual. */
+export const WatermarkConfigSchema = z.object({
+  /** Where it goes: centered, in 70% of the box. Defaults to the text box. */
+  box: BoundsSchema.optional(),
+  /** The color it is on this layout, until the card is given another. */
+  color: HexColorSchema.optional(),
+  /** How solid it is, 0–1. */
+  opacity: z.number().min(0).max(1).optional(),
+  /**
+   * Pictures to draw in place of a watermark, by Scryfall's name for it: a
+   * conspiracy's crown is pressed in wax. A card given a color for its
+   * watermark, or one of its own, has that and not the picture.
+   */
+  images: z.record(z.string(), PlacedImageSchema).optional(),
+});
+
+export type WatermarkConfig = z.infer<typeof WatermarkConfigSchema>;
+
 export const LayoutConfigSchema = z.object({
   boxes: CardBoxesSchema,
   tallBoxes: CardBoxesSchema.optional(),
@@ -1300,6 +1325,12 @@ export const LayoutConfigSchema = z.object({
   tintedImages: z.array(TintedImageSchema).readonly().optional(),
   /** What a host that is an artifact has. See `ArtifactTagSchema`. */
   artifactTag: ArtifactTagSchema.optional(),
+  watermarkConfig: WatermarkConfigSchema.optional(),
+  /**
+   * An attraction's lights, 1 to 6, as they are when lit. The frame's own art
+   * has them unlit, and each the card has lit is drawn over it.
+   */
+  attractionLights: z.array(PlacedImageSchema).length(6).readonly().optional(),
   /** Drawn in place of the type line's em dash. See `TypeLineDashSchema`. */
   typeLineDash: TypeLineDashSchema.optional(),
   /** The dot at the start of the type line. See `ColorIndicatorSchema`. */

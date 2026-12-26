@@ -92,6 +92,10 @@ const customLayouts = SCRYFALL_LAYOUTS.flatMap((layout) =>
  *
  * `sticker_sheet` is a sheet of stickers (Unfinity's and later ones), which
  * Scryfall files under `normal`. A frame draws it through `stickerConfig`.
+ *
+ * `conspiracy`, `attraction` and `contraption` are named for the type each has
+ * on its type line, and `normal` to Scryfall. A frame without one of them draws
+ * the card with `normal`.
  */
 export const additionalLayouts = [
   "saga_creature",
@@ -104,6 +108,9 @@ export const additionalLayouts = [
   "room",
   "case",
   "sticker_sheet",
+  "conspiracy",
+  "attraction",
+  "contraption",
 ] as const;
 
 export const layouts = [

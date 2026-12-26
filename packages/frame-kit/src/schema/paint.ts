@@ -146,6 +146,17 @@ export const TintedImageSchema = z.object({
 
 export type TintedImage = z.infer<typeof TintedImageSchema>;
 
+/** A picture drawn as it is. At its own size unless given one. */
+export const PlacedImageSchema = TintedImageSchema.pick({
+  src: true,
+  x: true,
+  y: true,
+  width: true,
+  height: true,
+});
+
+export type PlacedImage = z.infer<typeof PlacedImageSchema>;
+
 /**
  * One image of a `TypeLineDash`, painted as a tinted image is. `x` is from
  * where the dash would start, a space past the types; `y` is from the top of

@@ -15,6 +15,10 @@ import { FrameSchema } from "../schema/frame.js";
  *   render with reduced fidelity.
  *
  * Version history:
+ * - 1.40: added the `conspiracy`, `attraction` and `contraption` layouts, and
+ *   three optional fields they use: `watermarkConfig` and `attractionLights` on
+ *   a layout, and the `rulesCutout` box. An older app draws these cards with
+ *   `normal`, in the frame's ordinary look.
  * - 1.39: added what a host and an augment need, all optional: the `titleEnd`
  *   box, for the word of a name past the break in its bar; `rulesParts` on the
  *   `host` and `augment` layouts, and `fromBottom` on one of them; `beforeType`
@@ -211,7 +215,7 @@ import { FrameSchema } from "../schema/frame.js";
  * - 1.2: added the optional `mask` asset URL on text boxes (shaped text).
  * - 1.1: added the optional `license` field on the manifest.
  */
-export const CONTRACT_VERSION = "1.39";
+export const CONTRACT_VERSION = "1.40";
 
 /** The only manifest kind any loader understands today. */
 export const DECLARATIVE_KIND = "declarative";
