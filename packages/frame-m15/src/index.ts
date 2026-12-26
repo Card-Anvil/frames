@@ -14,7 +14,10 @@ import { adventureLayoutConfig } from "./adventure/config";
 import { aftermathLayoutConfig } from "./aftermath/config";
 import { augmentLayoutConfig } from "./augment/config";
 import { battleLayoutConfig } from "./battle/config";
+import { attractionLayoutConfig } from "./attraction/config";
 import { caseLayoutConfig, classLayoutConfig } from "./caseClass/config";
+import { conspiracyLayoutConfig } from "./conspiracy/config";
+import { contraptionLayoutConfig } from "./contraption/config";
 import {
   emblemLayoutConfig,
   emblemStyleSettings,
@@ -292,6 +295,20 @@ export const m15Frame = {
       scheme: schemeLayoutConfig,
       vanguard: vanguardLayoutConfig,
       sticker_sheet: stickerSheetLayoutConfig,
+      conspiracy: withCollectorInfoDefaults(
+        conspiracyLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      attraction: withCollectorInfoDefaults(
+        attractionLayoutConfig,
+        omit(defaultCollectorInfoBounds, ["overrides"]),
+      ),
+      // With no border to be on, its collector line is outlined.
+      contraption: withCollectorInfoDefaults(contraptionLayoutConfig, {
+        ...omit(defaultCollectorInfoBounds, ["overrides"]),
+        outlineColor: "black",
+        outlineWidth: 19,
+      }),
       // Its front is a part of a meld card, and its back the card they make, or
       // the half of it a part has on its back.
       meld: withCollectorInfoDefaults(
