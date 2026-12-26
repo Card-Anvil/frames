@@ -134,5 +134,5 @@ template exists.
 
 **Verification:** the self-test passes. On the real planes, `stack_scans.py` lined up all 86 scans and
 agrees with the average they were drawn from to 0.06 px, `outline.py` traced the title bar within
-0.15 px of the shipped one, and `compare.py` scored the shipped stone 0.87 and 0.88 where print
+0.15 px of the shipped one, and `compare.py` scored the shipped stone 0.84 and 0.83 where print
 scores 0.92 and 0.97 against itself. Not yet tried by an agent that hasn't seen the work.
