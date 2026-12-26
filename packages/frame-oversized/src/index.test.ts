@@ -14,8 +14,52 @@ describe("Oversized frame", () => {
     expect(result.success).toBe(true);
   });
 
-  it("draws every layout M15 does", () => {
-    expect(oversizedFrame.config.layouts).toEqual(m15Frame.config.layouts);
+  it("draws every layout M15 does, with planes where its own card is", () => {
+    const { planar, ...rest } = oversizedFrame.config.layouts;
+    const { planar: ordinary, ...m15 } = m15Frame.config.layouts;
+    expect(rest).toEqual(m15);
+    expect(planar.boxes.rotation).toBe(90);
+    // Moved, but the same size: only where the card is on the sheet differs.
+    expect(planar.boxes.title).toEqual({
+      ...ordinary.boxes.title,
+      x: ordinary.boxes.title.x - 29,
+    });
+  });
+
+  // The setting's key is what the app looks the alternate up by.
+  it("has a setting that names the Universes Beyond planes", () => {
+    const { layouts, alternateLayouts } = oversizedFrame.config;
+    const [key, setting] = Object.entries(
+      layouts.planar.templateSettings ?? {},
+    )[0] ?? ["", undefined];
+    expect(setting?.defaultValue).toBe(false);
+    const universesBeyond = Object.entries(alternateLayouts).find(
+      ([name]) => name === key,
+    )?.[1];
+    expect(universesBeyond).toHaveProperty("planar");
+  });
+
+  // Every box is measured on the sheet lying on its side.
+  it("keeps a plane's boxes on the turned sheet", () => {
+    const { layouts, alternateLayouts } = oversizedFrame.config;
+    for (const { boxes } of [
+      layouts.planar,
+      alternateLayouts.useUniversesBeyondPlanes.planar,
+    ]) {
+      expect(boxes.collectorInfo?.turned).toBe(true);
+      for (const box of [
+        boxes.art,
+        boxes.title,
+        boxes.type,
+        boxes.setSymbol,
+        boxes.abilities,
+        boxes.collectorInfo,
+      ]) {
+        expect(box).toBeDefined();
+        expect((box?.x ?? 0) + (box?.width ?? 0)).toBeLessThan(4440);
+        expect((box?.y ?? 0) + (box?.height ?? 0)).toBeLessThan(3264);
+      }
+    }
   });
 
   it("is an 88 by 126 mm card, with the bleed a printer needs around it", () => {
