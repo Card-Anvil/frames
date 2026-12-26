@@ -518,8 +518,9 @@ export function CanvasPanel(props: CanvasPanelProps): React.JSX.Element {
           continue;
         }
         if (key === "collectorInfo") {
-          // Collector info prints upright on the unturned sheet, whatever turn its set reads at.
-          layer.add(
+          // Collector info prints upright on the unturned sheet, whatever turn
+          // its set reads at, unless it says it turns too.
+          (isTurnedWithSet(key, box) ? (turned ?? layer) : layer).add(
             buildCollectorPreview(
               box,
               box.lines ?? frameKit.defaultCollectorInfoLines,
@@ -643,8 +644,8 @@ export function CanvasPanel(props: CanvasPanelProps): React.JSX.Element {
         kitLayout.turnedSheetSize({ width, height }, rotation),
       );
     }
-    const spaceOf = (key: string): Space =>
-      turnedSpace && isTurnedWithSet(key) ? turnedSpace : sheetSpace;
+    const spaceOf = (key: string, box: TextBox): Space =>
+      turnedSpace && isTurnedWithSet(key, box) ? turnedSpace : sheetSpace;
 
     const drawGuides = (space: Space, guides: readonly Guide[]) => {
       space.guides.destroyChildren();
@@ -674,7 +675,7 @@ export function CanvasPanel(props: CanvasPanelProps): React.JSX.Element {
         return;
       }
       const isSelected = key === selected;
-      const space = spaceOf(key);
+      const space = spaceOf(key, box);
       const rect = new Konva.Rect({
         x: box.x,
         y: box.y,
@@ -703,7 +704,7 @@ export function CanvasPanel(props: CanvasPanelProps): React.JSX.Element {
             (entry) =>
               entry.key !== key &&
               !hidden.has(entry.key) &&
-              spaceOf(entry.key) === space,
+              spaceOf(entry.key, entry.box) === space,
           )
           .map((entry) => entry.box);
         const snapped = snapBounds(live, space.size, siblings);
@@ -801,7 +802,7 @@ export function CanvasPanel(props: CanvasPanelProps): React.JSX.Element {
       const box: TextBox = found.box;
       const nudge = kitLayout.sheetVectorInTurned(
         { x: delta[0] * step, y: delta[1] * step },
-        isTurnedWithSet(selected) ? rotation : undefined,
+        isTurnedWithSet(selected, box) ? rotation : undefined,
       );
       onCommit(selected, {
         x: box.x + nudge.x,
