@@ -32,6 +32,10 @@ import {
   originTransformPlaneswalkerLayoutConfig,
   transformPlaneswalkerLayoutConfig,
 } from "./planewalker/transform/config";
+import {
+  planarLayoutConfig,
+  universesBeyondPlanarLayoutConfig,
+} from "./planar/config";
 import { prepareLayoutConfig } from "./prepare/config";
 import normalPreview from "./preview.jpg";
 import { normalLayoutConfig } from "./regular/config";
@@ -261,6 +265,7 @@ export const m15Frame = {
         mdfcLayoutConfig,
         defaultCollectorInfoBounds,
       ),
+      planar: planarLayoutConfig,
       // Its front is a part of a meld card, and its back the card they make, or
       // the half of it a part has on its back.
       meld: withCollectorInfoDefaults(
@@ -335,6 +340,8 @@ export const m15Frame = {
           defaultCollectorInfoBounds,
         ),
       },
+      // Named by the planar layout's own setting.
+      useUniversesBeyondPlanes: { planar: universesBeyondPlanarLayoutConfig },
       // Named for a frame effect: cards that have it are drawn with these.
       originpwdfc: {
         transform_planeswalker: withCollectorInfoDefaults(
