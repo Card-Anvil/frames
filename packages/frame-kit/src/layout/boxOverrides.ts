@@ -69,6 +69,7 @@ function isPinlinesValueList(
 const TEXT_BOX_KEYS = [
   "mana",
   "title",
+  "titleEnd",
   "type",
   "rules",
   "abilities",

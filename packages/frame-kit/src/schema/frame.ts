@@ -267,6 +267,14 @@ export const SetSymbolBoxSchema = BoundsSchema.extend({
    * contract 1.29 always put it on the right.
    */
   align: z.enum(["left", "center", "right"]).optional(),
+  /**
+   * Whether the symbol comes before the type line, as an augment's does, and
+   * not after it: the box is where it goes on a card with no color dot, and
+   * past the dot on a card that has one, and the type line keeps clear of it.
+   * Apps older than contract 1.39 take the type line to end where the symbol
+   * starts, so they have no room for the line.
+   */
+  beforeType: z.boolean().optional(),
 });
 
 export type SetSymbolBox = z.infer<typeof SetSymbolBoxSchema>;
@@ -310,6 +318,13 @@ export const CardBoxesSchema = z.object({
   firstArt: BoundsSchema.optional(),
   mana: TextBoxSchema,
   title: TextBoxSchema,
+  /**
+   * Where the last word of the name goes, for a frame whose name bar is broken
+   * in two, as a host's is: `title` then holds the words before it, and both
+   * are drawn at one size. The mana cost is beside this box. A name of one word
+   * is all in `title`. Apps older than contract 1.39 draw the whole name there.
+   */
+  titleEnd: TextBoxSchema.optional(),
   type: TextBoxSchema,
   setSymbol: SetSymbolBoxSchema,
   rules: TextBoxSchema.optional(),
@@ -434,7 +449,8 @@ export type SecondFaceBoxes = z.infer<typeof SecondFaceBoxesSchema>;
 
 /**
  * Where one part of a card's rules goes when it is printed apart from the
- * rest: the mutate ability, a prototype's own box, or one level of a leveler.
+ * rest: the mutate ability, a prototype's own box, one level of a leveler, or
+ * the trigger of a host or an augment.
  * Its text comes out of the card's rules, which keep the `rules` box for what
  * is left, and all of a card's rules are drawn at one size: the largest every
  * box can hold. A part the card doesn't have is left out.
@@ -443,6 +459,12 @@ export type SecondFaceBoxes = z.infer<typeof SecondFaceBoxesSchema>;
  */
 export const RulesPartBoxesSchema = z.object({
   rules: TextBoxSchema,
+  /**
+   * Whether the text ends at the bottom of the box, and grows up from there. A
+   * host's trigger and an augment's end level with the line the effect starts
+   * on, however long they are. Apps older than contract 1.39 center it.
+   */
+  fromBottom: z.boolean().optional(),
   /**
    * A level's name, `LEVEL`, over the counters it takes, `2-3`: centered in
    * the box, the counters at its `fontSize` and the name smaller.
@@ -1213,6 +1235,20 @@ const DisabledFieldsSchema = z
   .array(z.enum(["setSymbol", "collectorInfo"]))
   .optional();
 
+/**
+ * The word "Artifact" torn off a card's type line and stuck elsewhere on it, as
+ * hosts that are artifacts are printed. Such a card draws `images`, over the
+ * layout's `tintedImages`, and leaves the word out of its type line. A card
+ * without the word in its type line has none of this.
+ */
+export const ArtifactTagSchema = z.object({
+  images: z.array(TintedImageSchema).min(1).readonly(),
+  /** The type line's box on such a card. Defaults to `boxes.type`. */
+  type: TextBoxSchema.optional(),
+});
+
+export type ArtifactTag = z.infer<typeof ArtifactTagSchema>;
+
 export const LayoutConfigSchema = z.object({
   boxes: CardBoxesSchema,
   tallBoxes: CardBoxesSchema.optional(),
@@ -1229,6 +1265,12 @@ export const LayoutConfigSchema = z.object({
    * apart from the rest, in the order the card has them: one for the mutate
    * ability or the prototype, and one for each level. Left out, the rules are
    * all drawn in `boxes.rules`. See `RulesPartBoxesSchema`.
+   *
+   * On a `host` or an `augment`, since contract 1.39, the first is the trigger,
+   * up to its comma or colon, and the second is what the card has before it,
+   * such as Flying. `boxes.rules` is left with a host's effect, or an augment's
+   * Augment ability. A third is for what comes before the trigger when it is a
+   * sentence and not a keyword; without one, both go in the second.
    */
   rulesParts: z.array(RulesPartBoxesSchema).readonly().optional(),
   frameAssets: FrameAssetsSchema,
@@ -1256,6 +1298,8 @@ export const LayoutConfigSchema = z.object({
   gradients: z.array(GradientSchema).readonly().optional(),
   /** Shapes painted in the card's colors. See `TintedImageSchema`. */
   tintedImages: z.array(TintedImageSchema).readonly().optional(),
+  /** What a host that is an artifact has. See `ArtifactTagSchema`. */
+  artifactTag: ArtifactTagSchema.optional(),
   /** Drawn in place of the type line's em dash. See `TypeLineDashSchema`. */
   typeLineDash: TypeLineDashSchema.optional(),
   /** The dot at the start of the type line. See `ColorIndicatorSchema`. */
