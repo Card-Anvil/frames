@@ -18,15 +18,16 @@ describe("Oversized frame", () => {
     expect(oversizedFrame.config.layouts).toEqual(m15Frame.config.layouts);
   });
 
-  it("is an 88 by 126 mm card, which its canvas has room for", () => {
-    const { widthMm, heightMm, dpi } = oversizedFrame.config.printSize;
+  it("is an 88 by 126 mm card, with the bleed a printer needs around it", () => {
+    const { widthMm, heightMm, dpi, bleedTopMm } =
+      oversizedFrame.config.printSize;
     expect([widthMm, heightMm]).toEqual([88, 126]);
-    // As wide on M15's 3264 x 4440 canvas as an ordinary card, and taller.
-    const width = (widthMm / 25.4) * dpi;
-    const height = (heightMm / 25.4) * dpi;
-    expect(width).toBeCloseTo((63 / 25.4) * 1200);
-    expect(height).toBeGreaterThan((88 / 25.4) * 1200);
-    expect(height).toBeLessThan(4440);
+    // M15's canvas, which this frame has no size of its own in place of.
+    const sheet = { width: (3264 / dpi) * 25.4, height: (4440 / dpi) * 25.4 };
+    const bleedMm = 0.12 * 25.4;
+    expect((sheet.width - widthMm) / 2).toBeGreaterThan(bleedMm);
+    expect(bleedTopMm).toBeGreaterThan(bleedMm);
+    expect(sheet.height - heightMm - bleedTopMm).toBeGreaterThan(bleedMm);
   });
 
   it("leaves out the setting for full melded cards, which it always draws", () => {
