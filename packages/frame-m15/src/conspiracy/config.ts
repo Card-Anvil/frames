@@ -1,4 +1,4 @@
-import { LayoutConfig } from "@cardanvil/frame-kit";
+import { LayoutConfig, omit } from "@cardanvil/frame-kit";
 
 import { regularLayoutConfig } from "../regular/config";
 import * as base from "./base";
@@ -13,7 +13,8 @@ const { boxes, masks } = regularLayoutConfig;
  */
 export const conspiracyLayoutConfig: LayoutConfig = {
   boxes: {
-    ...boxes,
+    // A conspiracy has no power, and the frame no banner for a nickname.
+    ...omit(boxes, ["pt", "ptImage", "nicknameTitle"]),
     // Both bars end in the rolled-up end of the scroll.
     mana: { ...boxes.mana, width: 2430 },
     title: { ...boxes.title, width: 2410 },

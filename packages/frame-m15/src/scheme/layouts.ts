@@ -43,15 +43,18 @@ const centered = (width: number) => ({ x: MIDDLE - width / 2, width });
  */
 const art = { x: 274, y: 235, width: 2717, height: 3897 };
 
-const artist = [
-  {
-    type: "artistSymbol",
-    useManaFont: true,
-    manaSymbol: "a",
-    fontSizeMultiplier: 1.24,
-  },
-  { type: "artist", fontSizeMultiplier: 1.1, letterSpacing: 0 },
-] as const;
+const artistSymbol = {
+  type: "artistSymbol",
+  useManaFont: true,
+  manaSymbol: "a",
+  fontSizeMultiplier: 1.24,
+} as const;
+const artistName = {
+  type: "artist",
+  fontSizeMultiplier: 1.1,
+  letterSpacing: 0,
+} as const;
+const artist = [artistSymbol, artistName] as const;
 
 /** The long paintbrush cards had before 2015. */
 const oldArtist = [
@@ -219,7 +222,8 @@ const duskmourn = (from: SchemeArt): LayoutConfig =>
           elements: [
             ...number,
             { type: "language", spacingAfter: 26 },
-            ...artist,
+            artistSymbol,
+            { ...artistName, spacingAfter: 60 },
             { type: "creatorName" },
           ],
           spacing: 8,

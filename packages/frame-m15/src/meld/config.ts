@@ -22,17 +22,22 @@ import * as resultMasks from "./result/masks";
 
 const regular = regularLayoutConfig;
 
-// A colorless result has light bars and a light plate, and black on them.
+// A colorless result has light bars and a light plate, and black on them. A land
+// with no color has the same bars, and the dark plate every other result has.
 const blackOnColorless = {
   when: { frameColor: "c" },
+  style: { color: "black" },
+} as const;
+const blackOnLightBars = {
+  when: { frameColor: ["c", "l"] },
   style: { color: "black" },
 } as const;
 
 const resultBoxes: CardBoxes = {
   ...regular.boxes,
   art: seeThroughArt,
-  title: { ...darkBoxes.title, overrides: [blackOnColorless] },
-  type: { ...darkBoxes.type, overrides: [blackOnColorless] },
+  title: { ...darkBoxes.title, overrides: [blackOnLightBars] },
+  type: { ...darkBoxes.type, overrides: [blackOnLightBars] },
   ...(darkBoxes.pt && {
     pt: { ...darkBoxes.pt, overrides: [blackOnColorless] },
   }),

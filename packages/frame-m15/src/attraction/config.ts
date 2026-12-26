@@ -1,4 +1,4 @@
-import { LayoutConfig } from "@cardanvil/frame-kit";
+import { LayoutConfig, omit } from "@cardanvil/frame-kit";
 
 import { regularLayoutConfig } from "../regular/config";
 import { inEveryColor } from "../sheet";
@@ -17,7 +17,8 @@ const lightsAt = [2774, 2974, 3175, 3375, 3576, 3776];
  */
 export const attractionLayoutConfig: LayoutConfig = {
   boxes: {
-    ...boxes,
+    // An attraction has no power, and the frame no banner for a nickname.
+    ...omit(boxes, ["pt", "ptImage", "nicknameTitle"]),
     art: { x: 0, y: 0, width: 3264, height: 3992 },
     // No attraction has a cost. One a card is given goes at the banner's end.
     mana: { ...boxes.mana, x: 640, y: 395, width: 1990 },

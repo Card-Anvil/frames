@@ -191,11 +191,12 @@ export const therosSheet = (white: string) =>
     {
       tile: { fill: "#f1f1f1", radius: 14 },
       abilities: {
-        box: { x: 434, y: 173, width: 2396, height: 4096, fontSize: 100 },
+        box: { x: 434, y: 173, width: 2396, height: 3900, fontSize: 100 },
         rows: { gap: 40, inset: 24 },
       },
     },
-    { x: 330, y: 4290, color: "black" },
+    // Clear of the card's bottom edge, at 4296.
+    { x: 330, y: 4098, color: "black" },
   );
 
 /** A sheet of nothing but a background, for stickers put anywhere. */
