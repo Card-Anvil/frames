@@ -261,6 +261,24 @@ The names in `alternateLayouts` may be a set's code, as well as a setting's valu
 a card from that set takes that layout when no setting picks another. The sheets of
 Secret Lair and Theros do that. See `packages/frame-m15/src/stickerSheet`.
 
+### Conspiracies, attractions and contraptions
+
+Each of these is a layout named for the word on its type line: `conspiracy`,
+`attraction` and `contraption`. A frame without one draws the card with `normal`.
+Three fields are for what they have and other cards don't:
+
+- **`watermarkConfig`** moves or recolors the watermark. A contraption's goes in the
+  shield at the corner, so it has a `box`, a `color` and an `opacity`. `images` has
+  pictures to draw in place of a watermark by its name, as a conspiracy's wax seal is.
+- **`rulesCutout`**, a box beside `rules`, is what the text keeps clear of at the lower
+  right, such as that shield.
+- **`attractionLights`** has an attraction's six lights as they are when lit. Draw them
+  unlit in the frame, and Card Anvil puts the lit ones over them.
+
+A conspiracy has no colors of its own, so Card Anvil draws it in the colors of its
+color identity. See `packages/frame-m15/src/conspiracy`, `attraction` and
+`contraption`.
+
 ### Rules printed in parts
 
 A mutate card, a prototype, a leveler, a host and an augment each print some of
