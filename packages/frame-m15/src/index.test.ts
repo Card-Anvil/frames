@@ -376,6 +376,29 @@ describe("M15 frame", () => {
     );
   });
 
+  // Card Anvil shrinks the abilities from their box's size to the minimum, 70
+  // unless the layout sets one: a box already under it could never shrink.
+  it("leaves planeswalker abilities room to shrink", () => {
+    const layouts: Record<string, LayoutConfig | undefined> =
+      m15Frame.config.layouts;
+    const sizes = Object.entries(layouts).flatMap(([name, layout]) =>
+      [layout?.boxes, layout?.twoAbilityBoxes, layout?.tallBoxes].flatMap(
+        (set) =>
+          layout?.planeswalkerConfig && set?.abilities?.fontSize
+            ? [
+                {
+                  name,
+                  size: set.abilities.fontSize,
+                  min: layout.planeswalkerConfig.minFontSize ?? 70,
+                },
+              ]
+            : [],
+      ),
+    );
+    expect(sizes.length).toBeGreaterThan(0);
+    expect(sizes.filter(({ size, min }) => size <= min)).toEqual([]);
+  });
+
   it("draws a meld part as a front and what it makes as a back", () => {
     const { meld, transform, meld_planeswalker } = m15Frame.config.layouts;
     expect(meld.boxes.flipsidePt).toBeDefined();
