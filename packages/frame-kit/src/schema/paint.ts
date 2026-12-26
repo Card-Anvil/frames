@@ -110,6 +110,12 @@ export const TintedImageSchema = z.object({
   width: z.number().optional(),
   height: z.number().optional(),
   color: TintSchema,
+  /**
+   * Draws the image in its own colors, whatever `color` says: art the frame
+   * swaps in by a setting, such as a jewel in each of its colors. `color` is
+   * then what an app older than contract 1.37 paints it.
+   */
+  keepColors: z.boolean().optional(),
   /** Drawn only on a card with power and toughness, as the P/T is. */
   showWith: z.literal("powerToughness").optional(),
   /**
