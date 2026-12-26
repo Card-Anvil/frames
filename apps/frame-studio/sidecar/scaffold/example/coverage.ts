@@ -62,6 +62,7 @@ const EXEMPT_FIELDS: Readonly<Record<string, string>> = {
   lineSpacing: "newer than the frame-kit the template pins",
   justify: "newer than the frame-kit the template pins",
   keepColors: "newer than the frame-kit the template pins",
+  stickerConfig: "newer than the frame-kit the template pins",
 };
 
 /** Layouts the example does not draw, and why. Every other layout must be in it. */
@@ -84,6 +85,7 @@ export function skippedLayouts(all: readonly string[]): ReadonlySet<string> {
     "planar",
     "scheme",
     "vanguard",
+    "sticker_sheet",
     "split_fuse",
     "room",
     // Card Anvil keys every Case under `case`.
