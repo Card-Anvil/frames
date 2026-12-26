@@ -11,6 +11,10 @@ import {
   nicolBolasSchemeLayoutConfig,
   schemeLayoutConfig,
 } from "./scheme/config";
+import {
+  magicOnlineVanguardLayoutConfig,
+  vanguardLayoutConfig,
+} from "./vanguard/config";
 
 /**
  * An oversized card's face. Two meld cards laid side by side make one, and so
@@ -34,7 +38,7 @@ const M15_DPI = 1200;
  * and all, on M15's canvas, and says only how large that is printed, and where
  * the card is on it.
  *
- * All but planes and schemes, which reach nearer the card's edges than M15's
+ * All but planes, schemes and vanguards, which reach nearer the card's edges than M15's
  * frame does and are in its middle, so M15's would be off center here: they have
  * art of their own, on the same layouts.
  */
@@ -48,12 +52,14 @@ export const oversizedFrame = {
       ...m15Frame.config.layouts,
       planar: planarLayoutConfig,
       scheme: schemeLayoutConfig,
+      vanguard: vanguardLayoutConfig,
     },
     alternateLayouts: {
       ...m15Frame.config.alternateLayouts,
       useUniversesBeyondPlanes: { planar: universesBeyondPlanarLayoutConfig },
       "Nicol Bolas": { scheme: nicolBolasSchemeLayoutConfig },
       Duskmourn: { scheme: duskmournSchemeLayoutConfig },
+      "Magic Online": { vanguard: magicOnlineVanguardLayoutConfig },
     },
     printSize: {
       widthMm: FACE_MM.width,
