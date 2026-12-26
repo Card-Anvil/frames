@@ -26,7 +26,7 @@
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "c54e212dcab97dc5d074fcd72088bf189ac0f6a0b495c952eccabb3608a87f77",
+      "fingerprint": "a2dce9afed742fbecad90c45dfe239a5b466f445e4fe1a1a0af556be22b7acdd",
       "snapshot": {
         "_artifacts/domain_map.yaml": "3b8090731fd8276ebcd564719eb14b05311fe2da96193db43ed526eb825609d4",
         "_artifacts/skill_spec.md": "43aeebf633ede058517f6e1b8ea6aa788522fc730cf775017eb8a9d04e5e061b",
@@ -49,16 +49,16 @@
         "packages/frame-kit/src/cli/psd/recipe.test.ts": "a00c0a2b9431f33a5d22baeb384aea83e09450662d13959d56e060530f708bc3",
         "packages/frame-kit/src/cli/psd/recipe.ts": "346f1f5336661f92d1c028e4717e029d85e39e9b2c02f08244a03b3b03dd597b",
         "packages/frame-kit/src/layout/frameLayers.ts": "068f69a7f01061b8b931a810a22f427afbf4851e41509dfba419206736d01f3a",
-        "packages/frame-kit/src/schema/frame.ts": "3a0ce014e599cfc781e650889f72e50b6821f2b9308f00021f7cb1d219fe0e18",
+        "packages/frame-kit/src/schema/frame.ts": "9cb848dd618baa6eed2ba259878ad1e28f97d8f96065e8f390ca2a86ec436f3f",
         "packages/frame-m15/src/planar/config.ts": "e57924b1e8598eeae1c422a2eea061ca8ac2c31da354a7e0aa64e4f0365e64ea",
         "packages/frame-m15/src/planar/layouts.ts": "6fabfc0ba91c740ac08d4e59b384862b44d6f9dc561ac8adcebcd10f10913461",
         "packages/frame-oversized/src/index.ts": "d1180cd57d17292e6e63aee35a519162204166cc48f57243f47882db0510b9b5"
       },
-      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
       "outcome": "no-change",
-      "reason": "The Oversized index now lists vanguards beside schemes and planes. The vanguard art was made by following this skill, and its steps, scripts and score table held as written.",
+      "reason": "The schema it cites gains sticker sheets, which it doesn't restate. Sticker art is cut out of single scans, not redrawn from an average of many, so none of the skill's steps, scripts or scores apply to it or change.",
       "evidence": [
-        "Compared: packages/frame-oversized/src/index.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/src/schema/frame.ts at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
         "Compared: packages/frame-kit/skills/redraw-from-print/SKILL.md"
       ]
     },
@@ -75,15 +75,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "dffa31886cd1dccc76fc7c9359d352a5a14ee3e504abacd0a19b6ca756b5847a",
+      "fingerprint": "443a1f8f148c018dddad3d3643dc9711e4029195dee1f8f7835b53c464c79cf1",
       "snapshot": {
-        "README.md": "1bb55f4c6f9881f6fe8140909a4b6a035b893b30d51d2ff6155dccb5af5b7b41"
+        "README.md": "d042400e8f344181a037ada09a48787536bb8910ecaba93afc8af9ef0e151cd0"
       },
-      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
       "outcome": "no-change",
-      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
       "evidence": [
-        "Changed: README.md at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Changed: README.md at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -222,15 +222,15 @@
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "3bea7d26de7ef9de78589fc5226a567b4ac12346297b26492fa4af4b26f6bb5d",
+      "fingerprint": "96b74a964baecf2bba9ba5ba2d5c246bd0587871a144327b656e1013b681937a",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "39e51eb5c02da1d20f4ebaa434c5b45cd10c6b08918f412aad65fb66e8e4c814"
+        "packages/frame-kit/src/manifest/contract.ts": "4936966014d3a96a18788abcec4c06ab6457e1189bcc51b24fcc99eb5bb602d1"
       },
-      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
       "outcome": "no-change",
-      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Changed: packages/frame-kit/src/manifest/contract.ts at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -817,15 +817,16 @@
       ]
     },
     "source:packages/frame-kit/src/schema/layout.ts": {
-      "fingerprint": "72c3cd21785e92bdf56c65a2eaf4983b2793727db0717f7aee2f89c6acd09cde",
+      "fingerprint": "0a76d437d74b20c94f60a2909ee243ab44164eb282118b7121a6b17f13cd9664",
       "snapshot": {
-        "packages/frame-kit/src/schema/layout.ts": "acfa67ce0b6471b7fbb1d6ae7b7ee55e32fc50fff7c5bfc851ad4db7ea13033f"
+        "packages/frame-kit/src/schema/layout.ts": "9a286ad46c5b14e3b6638056f0b1eab7a41aab468c80167838dd07a469facdc2"
       },
-      "head": "bef5733081566d939583184e886eb64fa06a3d16",
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
       "outcome": "no-change",
-      "reason": "Adds the optional masks secondFace and secondFaceRightHalf, the split_fuse and room layouts, and M15's split frames; the PSD import steps and recipe format are unchanged.",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/layout.ts at bef5733081566d939583184e886eb64fa06a3d16"
+        "Changed: packages/frame-kit/src/schema/layout.ts at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-borderless/src/mdfc/config.ts": {
@@ -6227,15 +6228,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/coverage.ts": {
-      "fingerprint": "be469138b9f93ee497a622473623a0446fe0533daa260a2dfa980ab0c3c24db0",
+      "fingerprint": "e3ba11505a2941754ca012665ad42027587e75c2768c60e5d19d44c7f20dc99f",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "1a1f922370694e5caba119a9c5ccb92d7af9b427c3b61ad0c034db5333694cac"
+        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "72ebf2d9a95073ea76ddb15eed7989156aaf4cbd3393c5af1535fdec5639fda6"
       },
-      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
       "outcome": "no-change",
-      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -6708,15 +6709,15 @@
       ]
     },
     "source:packages/frame-m15/src/index.ts": {
-      "fingerprint": "479907323898a12851ed43988c040775737287a03cb1ef9eea5310172519678a",
+      "fingerprint": "1b23d5751dc3fcf28969e4eae5491ddc7c3ffe1d10c582f76aedb72614fcd571",
       "snapshot": {
-        "packages/frame-m15/src/index.ts": "5250e5685e559fe42cf32e8a39f0ece24f286ada01b8792662bcf40e1bd127b4"
+        "packages/frame-m15/src/index.ts": "5e9be3fdc9d9657a372936077b4312716da409023cc958a34df95f0491969ab8"
       },
-      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
       "outcome": "no-change",
-      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Changed: packages/frame-m15/src/index.ts at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -25579,7 +25580,7 @@
       ]
     },
     "skill:packages/frame-kit/skills/redraw-from-print/SKILL.md": {
-      "fingerprint": "039bb8be2c0a6ea8d44fb47e3d64d9790154a130aadd314da9ac8d17b11e884d",
+      "fingerprint": "c5f796c7d39e7595fb39858d64532107ce6c7625d748577024b20dc4a758491f",
       "snapshot": {
         "packages/frame-kit/skills/redraw-from-print/SKILL.md": "192c2a1310c32265e2dd0a2aec436647603fca9c056973ce054a824fdd1df095",
         "packages/frame-kit/skills/redraw-from-print/references/textures.md": "9b78d171ac711d4125f3c63d9381463ee64691cc2b13e9a4a8c3aac4075b695f",
@@ -25587,16 +25588,16 @@
         "packages/frame-kit/skills/redraw-from-print/scripts/outline.py": "94bf72e1cd3bc5abc9b53b04bae5c818e57d7ad40c56b960a6edcf28cb868491",
         "packages/frame-kit/skills/redraw-from-print/scripts/selftest.py": "28a678c0a58a809cbd10ca81066e2a172ba19e4ab497119e75ee85d89fe2e688",
         "packages/frame-kit/skills/redraw-from-print/scripts/stack_scans.py": "a0635ba89c6c0eae66d87106092fd5b354f8022599060ef4aede758c99a2ea92",
-        "packages/frame-kit/src/schema/frame.ts": "3a0ce014e599cfc781e650889f72e50b6821f2b9308f00021f7cb1d219fe0e18",
+        "packages/frame-kit/src/schema/frame.ts": "9cb848dd618baa6eed2ba259878ad1e28f97d8f96065e8f390ca2a86ec436f3f",
         "packages/frame-m15/src/planar/config.ts": "e57924b1e8598eeae1c422a2eea061ca8ac2c31da354a7e0aa64e4f0365e64ea",
         "packages/frame-m15/src/planar/layouts.ts": "6fabfc0ba91c740ac08d4e59b384862b44d6f9dc561ac8adcebcd10f10913461",
         "packages/frame-oversized/src/index.ts": "d1180cd57d17292e6e63aee35a519162204166cc48f57243f47882db0510b9b5"
       },
-      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
       "outcome": "no-change",
-      "reason": "The Oversized index now lists vanguards beside schemes and planes. The vanguard art was made by following this skill, and its steps, scripts and score table held as written.",
+      "reason": "The schema it cites gains sticker sheets, which it doesn't restate. Sticker art is cut out of single scans, not redrawn from an average of many, so none of the skill's steps, scripts or scores apply to it or change.",
       "evidence": [
-        "Compared: packages/frame-oversized/src/index.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/src/schema/frame.ts at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
         "Compared: packages/frame-kit/skills/redraw-from-print/SKILL.md"
       ]
     },
@@ -26897,6 +26898,2294 @@
       "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
       "evidence": [
         "Changed: packages/frame-oversized/src/vanguard/masks/type.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sld-335-0.webp": {
+      "fingerprint": "4bf0057f528f0b0c5443b83af1ecf661e165f44dc36057c4d5a9a839f308409b",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sld-335-0.webp": "4f41adb2c561c4f3539598f8f2fb366a1d754113a02d9551e0577356d5f4be3c"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sld-335-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sld-335-1.webp": {
+      "fingerprint": "a0cdb7f365665a9664ff416447d3f84009577dfea5f6e5e976833820e36e3bf1",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sld-335-1.webp": "7ec3e8b6390f4efe77a3b8db4ce8c2097c6d55e6f7cea26c378f8538132a6aa6"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sld-335-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sld-335-2.webp": {
+      "fingerprint": "50071e72c7cf632629e5490349c6a646447ab76d848effd04ab0f99412cfc252",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sld-335-2.webp": "93797a16dd29514caaabafce537b38db7db7926d6e5c2eef12ea7f56b750a062"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sld-335-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sld-335-3.webp": {
+      "fingerprint": "3cd1ef361b6b301a894a87dc187d373bb2f2c5d918cec5fef39b052ebdf75c1e",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sld-335-3.webp": "a999b7b67140b8d1125bea84e727c7411f3567220ad40ba6148c7e97ac65b17f"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sld-335-3.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sld-335-4.webp": {
+      "fingerprint": "3698db0df4352a38bc161861f202cf39faf51f977c857a68f6ff2415d3eb6a67",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sld-335-4.webp": "7a59a3817caaca9347422459b288d11f693855956e90a5a824f8740e184c3cae"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sld-335-4.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sld-336-0.webp": {
+      "fingerprint": "2e707944585d1154879e286dda5243f5f98a5ad1e23af2061e8fd75ef42e888a",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sld-336-0.webp": "6c201b9d61998ea5bc120b8971ddc00e134912a8779a70fc5dc248513fc621a8"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sld-336-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sld-336-1.webp": {
+      "fingerprint": "56c8b1368cbe40579b3b767e4b294eb97c6a31cd5bf289767cc0370ad7a00cf0",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sld-336-1.webp": "b1e4550889eb3c1a5cee9ef6677196ce4cd362981ab86672130be284ea3ddff9"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sld-336-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sld-336-2.webp": {
+      "fingerprint": "560953030829f2c81d70c17ca2a1485e70eddd20ee7f5d80a4d8b8730cc9282e",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sld-336-2.webp": "b20e4082c562f9ae4bcce43b7c7693dcb4f166e0a639fcd6e013e4f21541ca9b"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sld-336-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sld-336-3.webp": {
+      "fingerprint": "6eb5302c15ea81d69f6462c7ee80daabf821d5726b0a61ea56918cfa47951253",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sld-336-3.webp": "6c6957c69573426e0ab4f4ae40a67c3e1719e0a55eb46550d89719977acaf93b"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sld-336-3.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sld-336-4.webp": {
+      "fingerprint": "d1feb30abe4a7b360c1b55833e6ee3b53a962299ac5734114c7013e611e7323d",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sld-336-4.webp": "1cb226d0a22d6b344940bbe7375a28ed3f0e42be3264260ae95cd7037e6a64a6"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sld-336-4.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sld-337-0.webp": {
+      "fingerprint": "e3e9cb0117b4aa4fcc696437734c043b21d1fec221bfd13fb578ab06263679d1",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sld-337-0.webp": "17d377376c563d319c0c3676bd7a278d8fef788a85ac70ad8f00e0491cfd5dd2"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sld-337-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sld-337-1.webp": {
+      "fingerprint": "a278ecf3a3859254889c13656590d6d1d83d18fb1de4ae510a4466b602099e55",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sld-337-1.webp": "d6c0c9866d230e46495dd62f8fc991c269d5a020ed649dbef6c58f308cc15432"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sld-337-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sld-337-2.webp": {
+      "fingerprint": "38034aa3ff92448a6ec3ccf1e03c1a65b30104bc5a3cf0c325431345206dda54",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sld-337-2.webp": "9f6b5eedcf6ab0efb86d1307b1c012bc1d464bf16078c505ad3f308f1a78a44c"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sld-337-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sld-337-3.webp": {
+      "fingerprint": "fdcbbeafd87f4dbe0b175c2fc2284e80c34b181ba28b2a8b999e062def312999",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sld-337-3.webp": "5cd8d687921935c37fc654d73a490612aa227a2f37270ffeba7ae70f89529574"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sld-337-3.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sld-337-4.webp": {
+      "fingerprint": "190c3a13f5d46663ca791244a3fb8b5978a2c9f65cf04d1047a73e9dd8898a01",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sld-337-4.webp": "6a435f409bd36d2615fd5d41916ce69858988149be4ce1cf62ec5fdea9c6c9f6"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sld-337-4.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sld-338-0.webp": {
+      "fingerprint": "04cf98cf5edb788b137c1d2566b10241b3c8895928979eabb09ff898a643834c",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sld-338-0.webp": "dd3dd0a752b3a053db7b2d428f236558128761ce04927a45f6fdb92b27fdd8c9"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sld-338-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sld-338-1.webp": {
+      "fingerprint": "eecaecc6deedc8266f59846033818aa5323186e45a1c9789f139b76948a50718",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sld-338-1.webp": "67dbe5c537ddc6aa125fa089787c50084936baac9fabf907304a40061a0cbba9"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sld-338-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sld-338-2.webp": {
+      "fingerprint": "cf87373e5bcb8bf360067234851befd7abb9783970a2f8222081b30c9ca84c77",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sld-338-2.webp": "1215c73c0e1d2ec5628352456ed453d920a591619834c7e06748659db2fe62d5"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sld-338-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sld-338-3.webp": {
+      "fingerprint": "93021b3a818c7d69afa36565c9fd2830a0d487b0b5376601a6ed928a82baf106",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sld-338-3.webp": "dc34879879a71ee6eaf90d0fa22ee492b3c6f3b0ac33cd8e9a27cd3c96ff740c"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sld-338-3.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sld-338-4.webp": {
+      "fingerprint": "494678cbab1748de9c5d33e54e548d877ad29a5f9a935a30a9f585a404386df5",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sld-338-4.webp": "6fdbcaedb7266eaba7196b58abe22a974b30733507c5ded99da199a337488370"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sld-338-4.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sld-339-0.webp": {
+      "fingerprint": "ab6ad6170320b3365e7a5d12c0b5f0c20028d3c3fd8392c5532b125f58feac32",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sld-339-0.webp": "e81f022bb0eb36a8f92baf039834790326c38c937cd47aa425cbf1fcefd62838"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sld-339-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sld-339-1.webp": {
+      "fingerprint": "43ed9fc1812b0508fd1c91a886b120933e08a80de636d454a590c8bbf483ab1d",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sld-339-1.webp": "b9404865c48a948c5b7d3b595e5414a213ead48cc8d70de4424b6192a558e5dd"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sld-339-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sld-339-2.webp": {
+      "fingerprint": "0489bfc2993212085298462ffce5a2ab9d4a6f31e740bfbe2f293b3cfeedbead",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sld-339-2.webp": "657b1bec1845770b3915189ec3d84b82d87a5e30f63ce007094f6d04ae941dd1"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sld-339-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sld-339-3.webp": {
+      "fingerprint": "a7461af87de202cbbad99cbbca7cd22450a2acfde08bd7e37620d3a29008afb1",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sld-339-3.webp": "43fa64e5d6945b5c91cd51cb81b80c56a1c5f2db7d35bccb2a14dd8dcd5be3e6"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sld-339-3.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-1-0.webp": {
+      "fingerprint": "0dd86cb91231ccd1e42133aafd2b25499a728dd18b3c0b4cde3ff93715bd5823",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-1-0.webp": "41159cdcd68f8f2baf872170691c3cd8f9c6e875cad782902448a468248f0b92"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-1-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-1-1.webp": {
+      "fingerprint": "fdc1dd45f225e59a0c6238d82c5574d62405a14bd9790d70aec703127ab3b8b4",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-1-1.webp": "aef175eabcec4155ec1cdfe00a183c26138cd0ef6dbcbfa8793d03e162df8500"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-1-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-1-2.webp": {
+      "fingerprint": "b78e19c870887d92c62919663869a3195c998f3f17365406b071b7a0228e5fd2",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-1-2.webp": "29234025afeaed6dec005cac2dd792bb30524dfab9c911fd4ac96893088381f2"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-1-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-10-0.webp": {
+      "fingerprint": "642106bf74fe8af1bcd9cf4464695ab3896a8407383b4d49da93e74a00f2ebda",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-10-0.webp": "35d5e20bf58fca0e86627d02dcbd8cca8ce4a483f30131174dc57490e3b8b05d"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-10-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-10-1.webp": {
+      "fingerprint": "0259f29a418fa03ff44fea40496836e07bb95468dcce6ba7c034b0e3bbb6e126",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-10-1.webp": "00062b6bb4a21dd49f782e49ddbfe88c05b78c1697526e822ce4acf499777f94"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-10-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-10-2.webp": {
+      "fingerprint": "2d4ef3fcf2168c9dc2261a18d793d1e024303dc8808b3fa0473b0db698daa418",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-10-2.webp": "6d71781f24ecee7d9257957113806c55eb1e0b0c3ed18bed7d101298430d3cab"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-10-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-11-0.webp": {
+      "fingerprint": "7dc812d221740a73a5bc644d3202f54d4bf9db5f06d01cf6753370803ca901b8",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-11-0.webp": "af00dd8116df8c579692cc3592a17f5d1f4c8308390a25005c2e5e6d8c31cb92"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-11-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-11-1.webp": {
+      "fingerprint": "870589fb01108e897de066a9ac556cace5ece467aedc66b4c41e2fec7ea378ab",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-11-1.webp": "c3e96f6ad8d8917b293ac5fe885760bc5d86eaff3d538d0ebdea8870a001891c"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-11-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-11-2.webp": {
+      "fingerprint": "6063482223ccdef83a8b9604f4cfe7cbbb75f4685b1bf57eb6634b1e5f798cd6",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-11-2.webp": "a7e5b0376de438e6b9e0ba53ab2b38855a0fdbc5e40d03283e31894eb038ca6e"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-11-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-12-0.webp": {
+      "fingerprint": "cb67fcd0891a6c40e7c659b48c16e8aef61a0303b2c29b7ce9c8465460d12b9d",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-12-0.webp": "d2786ca720b1d56ed541bc0253afcca4797fc045d20959bef45c34164be75d0e"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-12-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-12-1.webp": {
+      "fingerprint": "57c0322fef5ad617d24cb842a7e1acf307184318870c38f340d9abd305311cb0",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-12-1.webp": "704e21324e8bec4a413d9ac865cb0eac16717d1a284cf80bc00dd6a68a3967bb"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-12-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-12-2.webp": {
+      "fingerprint": "a731a9f16f06fc73ee5bdd533ff73a0b56f6926dfa8f662e1446ec74a24763a3",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-12-2.webp": "864988a938172575f8d70f21481206670f108573edb03aeecd4727269d284dd8"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-12-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-13-0.webp": {
+      "fingerprint": "06c03f6beebe5b0537f788681953e6e700962cee32586b4729476a6773cc28a3",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-13-0.webp": "e646a23bb53675443e9497479df8864d4448370727a444821bf9d43ae87d88e4"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-13-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-13-1.webp": {
+      "fingerprint": "a02222a6edea1e8c5414a2195d08998f88d328ef977661c1a81bea45391e5624",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-13-1.webp": "68b1d4e5588e25dceb8709ddabc044e6662b7dc588b47b2909a6ac0b6eb36fb9"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-13-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-13-2.webp": {
+      "fingerprint": "ab65a87f77f97a69901e369873db56f25f65370dce6521622698f9fa86fb75da",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-13-2.webp": "4f28696ca43933d1c87369cc6976384ced2ff76fc255a433c42ff78e1b2c28dc"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-13-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-14-0.webp": {
+      "fingerprint": "fac15a3dcb093b3ea2950bab353bfa130fd4c11e434e60ae382987fea8306e79",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-14-0.webp": "b4e0ec3120b77a60f481db59d67380e056a2d3028be961eb65af4eaae875bf1f"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-14-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-14-1.webp": {
+      "fingerprint": "6b920060085e93267ae8e62cf8b0caf23ce2b871519a1857c00dac0524dd823f",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-14-1.webp": "483711db0fbbef8cfda0ad8e45550042621220868a4815309da007c9868f488d"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-14-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-14-2.webp": {
+      "fingerprint": "de6e4f5318d5ad7e94b112fe0fff0f500cdc3147af0c9d0e731a7164e86b66c9",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-14-2.webp": "6a5a511f99732d8731188d4b638dcd45c4fa725785293d01bcee44ebedc5c0b1"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-14-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-15-0.webp": {
+      "fingerprint": "82c2ecac442c73f2cc45ac8ef43f52855849ee78c7021a2575a1596bb8558bc9",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-15-0.webp": "502b455aaa201f3f2d67b7e30d85919f6e8af16e497f46e00b911d0e43d6cf36"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-15-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-15-1.webp": {
+      "fingerprint": "88d6cd41883f739faa70f9f3d5f57bdf8256e1fa155579fd2f5ec6fcbd586177",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-15-1.webp": "6f34aaeda10aaa3bf1a7f947bc5b30fdb47839a3ed2ed614ed15b42ee6c2bf14"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-15-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-15-2.webp": {
+      "fingerprint": "ae0b3d6e5f77bf167f734507e47d700651e489501c2d5207f7243d0d92b221ff",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-15-2.webp": "104276c6e4c8bb7d439ef4b5d32f4f2838cf3c1081603207becc42959795efc7"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-15-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-16-0.webp": {
+      "fingerprint": "4c53b881e539972df35b95fee310e881538d3971bbd0125d45f05664f737ea04",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-16-0.webp": "2e061daa60eb05821bdfc9c128a0c511d5358dacc16396a36a158371a7dae139"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-16-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-16-1.webp": {
+      "fingerprint": "ce3f832aa917ebc240205ca2f2502066affb9585a4e512ab31249bc74a60283d",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-16-1.webp": "399172e18e8b221e659af860e24d4ecc7b3de91a9ba7d0a827609bb1bc985c3f"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-16-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-16-2.webp": {
+      "fingerprint": "de3e2a548c0bf0380a2e18da0f870f47bc7d0d00f7fb67530a5b8ba19cb1aa2d",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-16-2.webp": "e221bb01fecbe89a0ee5275d719fb38173805b3b512c76ca9fce35912e591fb6"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-16-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-17-0.webp": {
+      "fingerprint": "8fcdd4702bbf05acef1d1077130e6b4cadbee6cbd506a115adb5a81b24a26950",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-17-0.webp": "5c48872ce158460a95be970f4d975c10e948d273640fb4c515ea7c0f61296c68"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-17-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-17-1.webp": {
+      "fingerprint": "f256301e49396e95a4ceb81f648411759c9edc0e85a76f59b8b6ccc01360370d",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-17-1.webp": "152afac3f4353560faaed4fe36d3f4c15fa3b398113f452310a6e384fdb452ca"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-17-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-17-2.webp": {
+      "fingerprint": "fb422258bb3e398460a49cecacc93569707ed68b7a49c69ed649527c9de1ecdb",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-17-2.webp": "2408a561e546882831e71154c832f31f5cfa8558f249354f9339be619add6bd3"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-17-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-18-0.webp": {
+      "fingerprint": "d501a6bde5c24d07cde47eddf89cc3135adf349c9e07547d75cfbdf5a43d5a15",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-18-0.webp": "7afc0626efc0268d5cc650a1cff8d99f9d037c9fc69362571016507720e1ee2b"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-18-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-18-1.webp": {
+      "fingerprint": "2e02dab3080ecd1c59f753d8c0c5b85e9dafa2eaa285662523293257ee5e2f4e",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-18-1.webp": "98233294a352649a5ba6cf2e1624f4156c738cfdc64862170d515f31942668a7"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-18-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-18-2.webp": {
+      "fingerprint": "4da657d13579c600eba122f31578c48a4b8e498d38e3144a9e08a246413bc87d",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-18-2.webp": "0c9fbd5b4cd25b6d3075e9a697544e713c4f816843e1d853448f8f4c896ea962"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-18-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-19-0.webp": {
+      "fingerprint": "178d57136b4c610db49a4f16878b73dae1ad879d421b6d5275d2234dfe132fe0",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-19-0.webp": "064980c72b9579b0e7212736cd675e993bd51a6a502c8213349a99bfcac1be3e"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-19-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-19-1.webp": {
+      "fingerprint": "77dae899e3d05bd8c20a29d5bec39067442399945edccd4bad153ac50572bcf2",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-19-1.webp": "1accd5de9f8e256131a3c75abd1d51ec9f3c5aa298d2e40b39382918121b81c7"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-19-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-19-2.webp": {
+      "fingerprint": "23640c408d969e9c20f1c67fbcad06d8214a0328ee2335283fa2b833647c55e5",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-19-2.webp": "1d520fc2e1387922b1cffa5dfd232cd69de4b4db136913181c1311436f120dfa"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-19-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-2-0.webp": {
+      "fingerprint": "a705897dd33061754f38a4239c42783577cf376208d9b35d86f15194d173c578",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-2-0.webp": "0795e868149a162a9c6563fb59e5007ce4d298849a2505bfb41760739fa95ccf"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-2-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-2-1.webp": {
+      "fingerprint": "a7dc3ef0803b4059bd5a4b700b7270ecc7c22a942c7ccedd5da77c4ff197e7d1",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-2-1.webp": "6987fccddd45aadd5e3301702e0067ca21e34eafccac72238621a8a1804a6747"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-2-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-2-2.webp": {
+      "fingerprint": "8a61b0d13183f25d30496ae9d2e71051670ff3e5b332343319514416a64eaf3a",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-2-2.webp": "1849a1ec8c94249fedab33073ca013a8ac04f1d525e4acd648b05851e2069089"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-2-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-20-0.webp": {
+      "fingerprint": "6d7ed0d9c0674998fc10aba8fcbec14f7a3bac0c4d503f8b45ff1c8f052d1dd7",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-20-0.webp": "b8264938ca56f917d01cb73ca01e43be3eba7015a8f0584a4616c7c25d9cc1aa"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-20-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-20-1.webp": {
+      "fingerprint": "39888a29ee5edc752e28c5388819b2677c59a883538463f37b49d095bff82ec8",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-20-1.webp": "b4b1b9da8a9e7f8b93c087723a7efcc4ab270b1562c2a63185e868b6b2562414"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-20-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-20-2.webp": {
+      "fingerprint": "3c12af84bd2b2c34f9ee37b869e7f34306e445c5287c57cd1878d927c869992d",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-20-2.webp": "9d8ade1772a9a4f43d892c440c8301f5f6d53aab2ba6568311e4eb28da0070cc"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-20-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-21-0.webp": {
+      "fingerprint": "cb9b6c1e71b00f71732fb5dc44e53709ff0a13c40fe3dfc0ef3bf96566a34db8",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-21-0.webp": "5a0c05ba29f534329cd71e263e9543a69cfdcfdfd1671f7fe0f7a1899bd39f8e"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-21-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-21-1.webp": {
+      "fingerprint": "18798fd58193fb5af5b9d085c89ad8bc95be40de0863b0be56a4d678c5385e47",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-21-1.webp": "c74a4becac6a43677e152fb8a14f88ae3178eaf1bc6473715604edaec6c0cdcf"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-21-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-21-2.webp": {
+      "fingerprint": "4fdb43986ae52d2fa7e3fa474af2672edd43a2da78e32934d9e09d27b7462f91",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-21-2.webp": "01f2b3091cf75e551291d6b309f14102a0031b090f7d8f7c3b13da0b39fb2909"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-21-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-22-0.webp": {
+      "fingerprint": "29069f0e28c1e3e0452d90ad9cfad3e78751ded92199fd26dd8dce32d8026f2a",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-22-0.webp": "758eed7036d2f86a239b79544dbf1f23977d647be35a1afa3b13ccccd96fabce"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-22-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-22-1.webp": {
+      "fingerprint": "7398a90de0699be6ed00bbfc747cbdf41669e9f0fae38039dd6d00894202e994",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-22-1.webp": "e7395abadb01dc93446121d4eb18cba273b59748f78ac54d898721add76fe939"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-22-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-22-2.webp": {
+      "fingerprint": "49763010113a68fe0f7c4dce8614163e6b4a2fb21be36f148b2ae8917a31649d",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-22-2.webp": "1df1d47405cdfa2f9061fc78c2d0bdbad7432dbd89157578b9979d120dbcd305"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-22-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-23-0.webp": {
+      "fingerprint": "9a4151db44f3628485fee0cf21ccf5622a6f69ef00ba7943fb76c585037acc8a",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-23-0.webp": "3fd8153f25c983facf545be54ce06ce4295c934062177ddc7e0d165a469b639e"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-23-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-23-1.webp": {
+      "fingerprint": "a0ea2540975fab7ae1dd0b770b598ee40658fa173444e54985a443a070365ce8",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-23-1.webp": "b5fa8f497ac8b535ec5d402d77f0fa933ee4faffa28836bd56267abd0fd17e4e"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-23-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-23-2.webp": {
+      "fingerprint": "c2840a0edbb4ebfa8bd42b314bf98b656b09969224d4d136b80a53a0b498d019",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-23-2.webp": "7b1c1a5ce0aa3d5bfce1b1a28300abc0a2a7bf5e863850424f4f6f47fd694da4"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-23-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-24-0.webp": {
+      "fingerprint": "d880fd9cc3c3e32b6f6a784f5a50cc991d4197258d7673c34f23830ea9f0dd0f",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-24-0.webp": "332562650bc1c323fc9aee3300fe2d36b9ab301ea5d224eefd12d2b96be31f53"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-24-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-24-1.webp": {
+      "fingerprint": "346ffa742b3b0e9089d98c68decb3d6c88d1c8b699559d6676d4af519c0c2c12",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-24-1.webp": "165c046cc5932336c5e928a6bbe91a9fc5b943ebaff79163433b7cedb93cb353"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-24-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-24-2.webp": {
+      "fingerprint": "a7937b7944e5f2a8473ec5e5d003973ee1731348079e61ae89bb46af79663c1e",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-24-2.webp": "71f95749e3da843442b1830d00df42e7b5c2099cb78e5744367a03a7b2d3d55d"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-24-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-25-0.webp": {
+      "fingerprint": "b3265ac795a704a1745626c7bbd9d509eac9adf82127347f431042c3e1edd301",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-25-0.webp": "ea7591a033067afcbbc64ce2da54fabcc01f33f838ee0e1087f32c8f2e10f3a1"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-25-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-25-1.webp": {
+      "fingerprint": "43393e26d5dd8d39167828e893a1ef619241514b97b73bc26aa804c3b2ea1581",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-25-1.webp": "4c184e34c08caeb66233ea41f05963595474ff84ea584e1400b43710a8987c61"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-25-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-25-2.webp": {
+      "fingerprint": "03ef1e48187bb3140703ed1a8a5b564ee929d4a46ffe0c3538370158ae385435",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-25-2.webp": "a2411461e4258245118315320c434b11bdab9a17bfe65b2bf15315584ca539a9"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-25-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-26-0.webp": {
+      "fingerprint": "bb82efcd36277eed6e2c6b88706c0a288388f93d3a0d8a40838ca43d1cc6cad9",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-26-0.webp": "356910e3ebee64379e243a6f92bd7a9d0c20e95e584b028738cfabb097df7193"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-26-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-26-1.webp": {
+      "fingerprint": "f5a8bd6e7ce085c3c214bb01b5ad7404b17cf72ae32c51b9ab9831826ba8505f",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-26-1.webp": "e1a1e2408207d3db1702d52a7e26f63153587067adc2e56807b6e714a12d9695"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-26-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-26-2.webp": {
+      "fingerprint": "b702db674c4852e20fe351ff0ded325261c11ee9b3d494910d77c1b23664bf36",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-26-2.webp": "f04adb4dc98d989f20376c9bed9865ee72582abf8038c077fbcf9a585afbb453"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-26-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-27-0.webp": {
+      "fingerprint": "81ddc80b9d06543f64eb582874e1cf4c5284a5338be94fcd81dcd65083ae94ce",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-27-0.webp": "ab9671c23ca02a5a9378595c78e34907a828abaa47c5599f9f0f55f88e3348b8"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-27-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-27-1.webp": {
+      "fingerprint": "fd1d689b4e69853ab5962d226d5ee77430a31f659b3993b078e0d516fdad55ff",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-27-1.webp": "baad5f0b1767cf3b0cd22dbe58ac72ea8d8eb36754516cdfd0ca308a634addfd"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-27-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-27-2.webp": {
+      "fingerprint": "319f94db9e4f8e9641612802606f512267b0b48d0be887307be9bf863d0a6a66",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-27-2.webp": "3e1a02761d994fcbebab81159db3991c3b200fcd55b64c853831ace4b41e1661"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-27-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-28-0.webp": {
+      "fingerprint": "2d7845d58fd11561a3c8d5f6466b9236e71484fa11d380aa3eb5a59ac5610e9f",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-28-0.webp": "0f15483cf4144a981bf88ba4487cb09156ab893cc694419fea4dda4acd7c1cae"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-28-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-28-1.webp": {
+      "fingerprint": "19a3a7eb2a7c0ad751b7531a7abaeae81eaec91f5e8ffd53d123a9b8f8462663",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-28-1.webp": "1cad509345ede254d9596cce428b823682db0c3ef7336870fa8c509ac616bdca"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-28-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-28-2.webp": {
+      "fingerprint": "ed67c6c6337bf6dcabebf0779c11e6cc5939165e95ec648cb32353303e78663f",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-28-2.webp": "21e74bfdcb86ad638a4ed954ea0aaa5cc45bb14aaf38dd746fac92d1c4d018ea"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-28-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-29-0.webp": {
+      "fingerprint": "53180298d66124cbdd5468ae3865ee7d3af4d256c95c135503c5902e377aa801",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-29-0.webp": "21a9ab8c9edc961e962ee5cdec8c871e414dd1e05c20a492e353b6d0f9049fd5"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-29-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-29-1.webp": {
+      "fingerprint": "a09a5e4aa963e2cbd7f8ea752d771261135ea4fdf531c2e30d010b54d7da9b86",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-29-1.webp": "f998e40294044a8ca754c79f9758d8bd63c79a6645a074df16169fbfca37c420"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-29-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-29-2.webp": {
+      "fingerprint": "525aaffc889a70c574d8ae8d05e96a2ba76f4848c05818f01c48c6744bdb5dad",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-29-2.webp": "b8ee697b53696c890ebffaac495afb5ca701fb2611dfd543003e7f3979fea82e"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-29-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-3-0.webp": {
+      "fingerprint": "4603e5e15d50b8c7ec6a401ae49991887f34ea252fd70767df219a2b18ead0ec",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-3-0.webp": "b288879b6a407ba4908d9778bf3c856c854edea647255b3b5a202b913f74f24a"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-3-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-3-1.webp": {
+      "fingerprint": "cceae02607396c2561a5f699660ddedd693170782e75bcdfa7b111ebe6070926",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-3-1.webp": "2c893dafefc22f9847163335d2cf5273a1407bfe0620dfdbfe6726af06197b64"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-3-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-3-2.webp": {
+      "fingerprint": "eec3cd6cfd7dba140fdf890e854c398ba4509e6b68b0ebb113770015ebbe1a84",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-3-2.webp": "06dfabf267a7345a33a8c334c9a439964b971f36411df2e0f3d4d3f3b972491b"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-3-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-30-0.webp": {
+      "fingerprint": "f18c0d6bb6bb1e297c41c713d427228a59dc1ca5151db59210df1ad98ecfa383",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-30-0.webp": "d90ccfe1b197230fa118561d58e0c49f0739c63cdb5b054622aeb7c09b980f14"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-30-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-30-1.webp": {
+      "fingerprint": "647d1576cfaa3a202571eef60d8d468778871127721087e7ecc31ce9c169cc67",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-30-1.webp": "3e6ebd3925122493eb4f9e3acd9f89c5bc504521aef86bb47d372c1b1f5dc3c0"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-30-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-30-2.webp": {
+      "fingerprint": "eec7f960a5b34f19b147ab6955f3e8360736dc72e45d788c8bc8246d61ca6050",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-30-2.webp": "89de2154f323df9e8f207a8e1a80b58b411e27e9c566a15ea31f189373f098c8"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-30-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-31-0.webp": {
+      "fingerprint": "947ebeb245d1378c288e97f2a132b73f7cccf0616c5a645a2eba5776befde6b5",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-31-0.webp": "bea587488ffde7deb507f41927a2a2a203769dc19a7fdbbe143c59a414a3baf8"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-31-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-31-1.webp": {
+      "fingerprint": "811241afaca428df1d583d37dad144d066eb1106aa5d3454395e39b92d06ab80",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-31-1.webp": "1f467376f659c594607f4508d6bac4da3b53b764cabb19df83cfed6e190e1daa"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-31-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-31-2.webp": {
+      "fingerprint": "3aa3bed51f29c378e95bbff70b71734b42c11335e8cf1d742d187d54c271dbfd",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-31-2.webp": "fef2e4a6af31e1b211fb52cbdcce1712e647fc2d5e7eadd705a30ebdf09180f3"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-31-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-32-0.webp": {
+      "fingerprint": "589535d49d1138fe297ce5db3c3e4b390d1c0c5dce4df39c5711e172e6bbbbb0",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-32-0.webp": "9c4fe9d165046cc6c07380a34cc5b46fa2ea1074eca2a9e20ea8b79aeb8c87c7"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-32-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-32-1.webp": {
+      "fingerprint": "efe674f09e0050625b658caafeb4b7da1d9583c5d18b60fa91143152bf920664",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-32-1.webp": "78c23654f562b3e316fced4a83c504c7c58551542377ffb8a3a59b95f37f4412"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-32-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-32-2.webp": {
+      "fingerprint": "01769372d3dbb4c90b7ab3dc09f86884d18dbaad66f7d42acf1a999f7afdf843",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-32-2.webp": "8f8a9bbe19e0ea48b8a4db8651a43e7797f5f6ce045f73ea9b4555a5b66e9d82"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-32-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-33-0.webp": {
+      "fingerprint": "d1f8cf5e071183ad8ca23e127c12f0e17b791d4756e45e8e2aa57770f97fb4fc",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-33-0.webp": "ec2ad4b8aabb02411c05afe75c034da29f113037c5556a702b0e9e1acffc2cde"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-33-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-33-1.webp": {
+      "fingerprint": "0b8083e13cb9c06aba3cfcf6a5282761bfa40593d9acb98c01c33fb989cd8ce7",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-33-1.webp": "64885ea88abdd59f4b20e8f7fbd8d1d9bd3bff7f894bdf439cd503a069d41ab7"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-33-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-33-2.webp": {
+      "fingerprint": "f54f3a7a451233df6328aaeb92f831905446661a97a718282726bb8237531f3c",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-33-2.webp": "187f0126bfc0a024d51846fd599f939b72126d838cb883f9338ff0d7ed908b58"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-33-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-34-0.webp": {
+      "fingerprint": "bc59ad73e3a30ec93fc1b05dd37bd6ef00e4b9e6cff5c56440dc26a7f22281dd",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-34-0.webp": "4f893e45c423b3739ca1096ad54b382b1fc8931b47880031c959eba422aaf2e2"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-34-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-34-1.webp": {
+      "fingerprint": "0af53ffd2afe5bc9fc5640250b480d5cc64b818308eed3586e8191137c411777",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-34-1.webp": "2cec029a55249254e385698f8eb85f42c36b91975fc84338acc557ab534bc02e"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-34-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-34-2.webp": {
+      "fingerprint": "42c41faea141f0f7cc2e52f6dac0751ada3ca70a60872fc055ceba390ab33f7e",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-34-2.webp": "75dec2b1b6bd68c371fe4f2ef32808717571624edc31aab73c3abb7f13bbe6ab"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-34-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-35-0.webp": {
+      "fingerprint": "cab07b1991af7ebeb392c21034bea509b88db3e07e56762f03123c853dc4230b",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-35-0.webp": "781c1cf50debb74769a4e0eba1a4a5731ce126c3d5442ffcf5c12032c631c803"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-35-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-35-1.webp": {
+      "fingerprint": "5ba16d1cf0128b3895dd810f65b232b42215ccfe2e3320fd83fbe3c313428964",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-35-1.webp": "46c72957b4c3a8835be12a53bb7bb6f6be99a36b5530ec9c4cdee70b7e43626f"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-35-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-35-2.webp": {
+      "fingerprint": "e6c6ed26bb732f1d5da3796065a8e15266c47a78231c2bc00893ae39330ce17c",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-35-2.webp": "a4b39f783c86493c1c8233364a5ee2dbabbd95102af168eed83664dadded5de3"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-35-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-36-0.webp": {
+      "fingerprint": "9d66cc74f09b6ee8d824f4ca83b21a3a47af2dcff5d2da38067f08e5868d7976",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-36-0.webp": "13c870957f753e7a1761ec0c952b70b5624f9c8de86fc17b1feef3687a63873a"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-36-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-36-1.webp": {
+      "fingerprint": "1a3fbcc0ea90f1460cfd32cc68e5adef5c934290bd0b3fbfd2d21bcc108451eb",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-36-1.webp": "8df7f0e77d3341a8ec43ee3818a50fe33a76eda4d3f76878b12a7aaa632338c4"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-36-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-36-2.webp": {
+      "fingerprint": "fcb0c56520369f586f59fc45a0386fe38427a98f1859f6cb70f3e2774014e6a2",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-36-2.webp": "879f2805a718eaf451651e5870b607867afc7ebc0a493dad57bf7794c1fefe2b"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-36-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-37-0.webp": {
+      "fingerprint": "824cf913edaeef6e025b117c56b06bd4a3b4c6e2f704d5b95860a925eeb8a895",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-37-0.webp": "b3af50cf9fbc5645f4ca87d01296461f86c19003bcdc1918a89a99951c1f7843"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-37-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-37-1.webp": {
+      "fingerprint": "8a55c6be89403ca0acf264b5acef5152d9f302cf5e1eafa0b1d2bde3bcff0e24",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-37-1.webp": "613977946fa842aae434887a60f3b5e9aacc918a2e9b1302418717fe3e50b8ec"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-37-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-37-2.webp": {
+      "fingerprint": "d1d1e38363d2b162af43f7b68442a6a2373dc7650c0cb084aa433010a42ab6b0",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-37-2.webp": "2d7dba9fbaed3c66e6fdbb42971338906eb57c2ff53f19720d3c57dc7cf3eee1"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-37-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-38-0.webp": {
+      "fingerprint": "c8dfcb88b69199b8cec6eb7eebb2600ef9253ff95494a94deb95e6e119e9f9d0",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-38-0.webp": "dccefeb1c2fa5d82e8c01e1ca663f06b2dafae3341618a78195210b5fdaebf6a"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-38-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-38-1.webp": {
+      "fingerprint": "ff9e084f2b0a32b92d60c20258eea1ca10b5f6d14ed5991c54278bc88294c536",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-38-1.webp": "1fb7904ee61e8210e6b0b7360e150f40c3dce4979800c4afabc5d47edc8e6f28"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-38-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-38-2.webp": {
+      "fingerprint": "5543e273d2e66344f507877c1339413b3b778da3ed52b0e715782eb0fb9b8bc8",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-38-2.webp": "e3aff736fc122903b4d18e640295179b3357989572ec7d60982302b932e1b333"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-38-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-39-0.webp": {
+      "fingerprint": "95135caf120d8708f1d2caf1f78910bf19d772e0d9d839de39d4fa9725c0889d",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-39-0.webp": "bb8d849705d9c7f171026fb64f7cf9f1ac55c86b38b6e1359eb8108a26bc838d"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-39-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-39-1.webp": {
+      "fingerprint": "cc645e7b6fa99acef20ed9ab3d0b5f660dc24d5dd1949f394ef735317e1e22b7",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-39-1.webp": "0fd8bc084f474f64461b8a598cb416bff6afb8f168c359c645ee7b635a4a3448"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-39-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-39-2.webp": {
+      "fingerprint": "1172f7ff7cb1b4432f329f77424291618d76e185cc6ee7dc61416d015a5b1375",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-39-2.webp": "12122407e4270e5f4e613d14ab764b7c3da45df726bd90c426a4e823521767ee"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-39-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-4-0.webp": {
+      "fingerprint": "7dac6e80f6eb30f4cd97de822ec0b8f7ede11afa8021aee4b808aa00d7f86189",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-4-0.webp": "3a648d15753a6fc12ee7fd9e95a757f54daeb63254d4fbd4d372e599fb3957ce"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-4-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-4-1.webp": {
+      "fingerprint": "d93dab95b5e7ae9917a93684a684a0b904b59f2edab0959c13ab5fb4b0082a55",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-4-1.webp": "53824377d4ad0d0ea39373a97be238648fad724151e220f52966496104103bac"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-4-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-4-2.webp": {
+      "fingerprint": "0c09977003839acf37599c710b8bfe584447eefa539a7b36237787e3e87cff55",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-4-2.webp": "cc2d314d94f9b8c2b84b2fdc745f2141b942613e0d30ec34c310796c1522f876"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-4-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-40-0.webp": {
+      "fingerprint": "47f2319c3b986729ab584d9a57bd597f779dd7e137c766f0c4897574d9d0749c",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-40-0.webp": "5f1c82d92ae992d78ea73a88f38d8a110d6791e8ae9e9f7518f9a42edda9965a"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-40-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-40-1.webp": {
+      "fingerprint": "e539a2fb94e5ab702946f884180326b6d6919e09133dccf9f1b15e9c2008d8f9",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-40-1.webp": "b48667a51e98839f15b4faf4d0b958ef85797eebfd7d40eff7f160c3881aa73f"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-40-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-40-2.webp": {
+      "fingerprint": "2d10c5d3b5c9bfe826b43acb14daa39c4fb02bd2e81e584851e9b7f7731be53e",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-40-2.webp": "db4d5a6789b55e37d5f92e48649a6d64a798c25251e5fbde7613548cad01c975"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-40-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-41-0.webp": {
+      "fingerprint": "2d1cba4de40dd4629752d1e0f62fa181063288d14b8b14d4f62462c03f1fb4e4",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-41-0.webp": "812f58b07f3ac8928412553b7b0127b533622cb7a375bba0e4cb8ace7acaa12e"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-41-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-41-1.webp": {
+      "fingerprint": "8c173711fe3741ab7ab62eaa861a986831cf616d3e4350caa8a02ff112352555",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-41-1.webp": "9c112f1ece28efa3de55a32e6ef1c6cfeec76f727e3d06a6495508a56204b68b"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-41-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-41-2.webp": {
+      "fingerprint": "4f7ce4272f511eda6119e22076b2c2cea4430e727b876165db92e196bb21d3cb",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-41-2.webp": "0df984206e87d63531679053c1c4bfe9c422268be160dd7546ed0b7b6f72d6f4"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-41-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-42-0.webp": {
+      "fingerprint": "15f91114af1e553f7d06d39e03907654c261d526b9988eb460fd0efb101397ba",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-42-0.webp": "99027e04ea3f2bea3861cbad97567cf2ffee6b8913ed0be4988a52e5b1eb56a8"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-42-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-42-1.webp": {
+      "fingerprint": "677238f32db31de2f8e13c38e04ef02cc9f5ea244fc27fe8215b127e53c0eee9",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-42-1.webp": "5dd1b8f6ca596911aad86f8c9b1237b989c06718271477ec7646a7cfe874d84c"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-42-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-42-2.webp": {
+      "fingerprint": "52f42ae7d874274d63e36d9b3984589043f13f0f9d1af41946dda95dd7fc253d",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-42-2.webp": "93988b3763970829a7d3829cc1497453e17385e51c6bbd626cf0e5fcb475143f"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-42-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-43-0.webp": {
+      "fingerprint": "dd98b2db543397269cb0b90766e9c26dd6a148f46d3d47c8f0b6aa6e95bc4656",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-43-0.webp": "5e23f5a0f8c382a54398f12d2f4e70e113d64f1b504227c6d94cf79710bbc24a"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-43-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-43-1.webp": {
+      "fingerprint": "ac0b037f40396a6b3bc4e2fe3a9758c65229e8eb84affedb810c5521856e842f",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-43-1.webp": "fd602f00b54ca7418184d091f343019076ff72d6900dbc5366f37621f8daa78e"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-43-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-43-2.webp": {
+      "fingerprint": "d7e90b21f59c72c0af74af581de9e325af6ca5c2a5972cf637fcf2cec70a7e79",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-43-2.webp": "84f092263c00cfaf28b64be9307197b936fed81446561804667e8e9f7524b4c4"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-43-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-44-0.webp": {
+      "fingerprint": "12ea03f46c9995c336106101d346756925d0cc4676626eba79f3c9b4a4a25c64",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-44-0.webp": "99df884a940825488feb453c56cca1c8c36d9459f805b3678ec416ecf86c16de"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-44-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-44-1.webp": {
+      "fingerprint": "6b4730a1981d80b712a51f94f443b9302e664adefe9a146978395f6c717e7bea",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-44-1.webp": "22538c47e801dff64ae5d21863e5374d7dd7ce0e2d4e2396284783ad1d547578"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-44-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-44-2.webp": {
+      "fingerprint": "336facc211166c712aea59b7d5627586e212cefd5e81cf2a5f5a918146ef4f7d",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-44-2.webp": "87762ec7e57c9bf8aa9d203a604502c7a9e13e9ce4c4d4e0bf561748034ecc09"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-44-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-45-0.webp": {
+      "fingerprint": "9bc89d1346d93f87514b133c76895c9c7a45b563fc8c4aaf6432a0608f839afd",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-45-0.webp": "5076f97ccbca2ce236081b00c8a84f276f9f2c7a7017df984df7f79f268b2e2e"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-45-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-45-1.webp": {
+      "fingerprint": "3e5b5ea4bab8352220acdf9269df938eb423668e7340ac2f8e1b47d1d31954ba",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-45-1.webp": "e49027b3bb8c823907a3d89869384b3d4617e6fccfb29a303998e1da16b7b6e2"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-45-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-45-2.webp": {
+      "fingerprint": "e72a8662661ea3b7cf702435e9724abbdfb725c29e7100d0dd332c2968f3bc8e",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-45-2.webp": "c83b4c1d7de05991c041341e7f37aa65454e7ee90cb6720106d3ec80c22d8d8f"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-45-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-46-0.webp": {
+      "fingerprint": "84bcf91a0d774cc6fce3ffad1da0ab8d2c8a621024c0b186f754d75ff7268896",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-46-0.webp": "cc4fe8af00b72560c62f9b6f00190d7a103fbf78bc10c2e4366f1be0a95a361b"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-46-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-46-1.webp": {
+      "fingerprint": "fe28d5373c90ca6211d793edaaa17faea7fb25ee5d47147ba84e174640d310f6",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-46-1.webp": "9a2987aee5072690526b607237614ed39cc14baf20a79ff3865eda60359fbebd"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-46-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-46-2.webp": {
+      "fingerprint": "6f415333f1a6b858b01aa7560c6acdf7f6c58a9a65db51b0b4809792f6af269a",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-46-2.webp": "b30a773f0ee0e36c3a54eef16629f09fa7793da3b0827da3b9018fe786693187"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-46-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-47-0.webp": {
+      "fingerprint": "535941aeeda0eea787e76841f2839aaae516c62abaa284aabb5bced8e57d717a",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-47-0.webp": "1f68918be3c63078bfbf340cf897b02afdf5d334261a12093b783f8bc9321789"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-47-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-47-1.webp": {
+      "fingerprint": "5ed06e52edf7728d86845a7760cf126866b23d04d321c272c1f4aa369ebce7ba",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-47-1.webp": "72a37b24e291a694eaab89e0ccc1581a0df307cb2529607f2e973825ab1e4936"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-47-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-47-2.webp": {
+      "fingerprint": "647e7b4664508efad1b7e27987d5bc30e23b8cf1fdbc94be40930f500bdc5ee1",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-47-2.webp": "4a13d99907c437f3257a8bfc455fbc006abee4b236e5c40f44a6e9ca5c5ca391"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-47-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-48-0.webp": {
+      "fingerprint": "6babe9e082a76cebac1796edc84e0463baa0ae608443a6338ad793e8fd3889c9",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-48-0.webp": "0cda5869720d3ce8f4a5754c3f61c91ddbba71e2d7e7bf613a9dc6c0f4841589"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-48-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-48-1.webp": {
+      "fingerprint": "092b9d139becbcf83457ae549af8fbb1c81ba2ae3d4a6d8c4f21cf39d5242503",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-48-1.webp": "b37ff09767997a57cd2ba57902ba87a15805c725c206d2e794a992b65359e1ef"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-48-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-48-2.webp": {
+      "fingerprint": "55320e1103c6b5511d680a005728e0d698eb0bbaab4786761c964cf719ddea6c",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-48-2.webp": "e513974eab595f6d553817f39c4eb41cc1d8b65e9c4f2200f4afddd91fccc950"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-48-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-5-0.webp": {
+      "fingerprint": "e2e724129d3bf2d30ad5f2ff9a7522759b14de227ec5faf4143ccfd90b4e0fa8",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-5-0.webp": "a342f9bce4f9368ac2d6e953858b01fa1df14842b5a6f0673b29c1091aef6109"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-5-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-5-1.webp": {
+      "fingerprint": "c66313377185a92f091e569e505dfc21a0014e272eee7ef0fd6c9631d3950f01",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-5-1.webp": "8c89b3c4fad3b9aa56fd0a6b99738c0c767dece15f10fe76d6447969550707cd"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-5-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-5-2.webp": {
+      "fingerprint": "860ba8b380606822cebacf3a0596e41757412a1718f36ad7a055be3fbdb0f12e",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-5-2.webp": "1208a587037212df6b617ee73420aa1c528d4970c084023a481f2a7bbad54e30"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-5-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-6-0.webp": {
+      "fingerprint": "0bf192ecc9e8c113860ee8f5505fda4b267e132b3b42cb89bc59ccac0bf3f35a",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-6-0.webp": "82044c153d534270f9f4f8297d55fcd44f9c7ec7719dd4dbf3847e74a3ce56aa"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-6-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-6-1.webp": {
+      "fingerprint": "d7ab48d6109246df4be13ddbfe2ce7abf5858db6cf191aa324378fc4bf02f9e9",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-6-1.webp": "b07949a7c0b19c29974e3cc2914fe23cbc7df872d3446b469de0062761aafe86"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-6-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-6-2.webp": {
+      "fingerprint": "62bd9b6e0826e859b0fda6a1c41d3c0b12418dae67578325b3046d076ba6c470",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-6-2.webp": "96bd4600fbb211bda6a9ee5d7f7834f2b21d0728336e30e3155bdd8775a8ed9a"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-6-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-7-0.webp": {
+      "fingerprint": "a8a193de5a01a2572d98bdeef4af74f887870e87e7a2838ebfce85052c8418b3",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-7-0.webp": "123d938fa7d40b3e39ff1f5b7ea6cb4bf7b9dc56146f93a5c368b471fc884891"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-7-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-7-1.webp": {
+      "fingerprint": "1bff5a4cb51471acd83e3efbd59f1729f15fbebec218cf99ad8e758e4335f7ee",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-7-1.webp": "f671c1b66c9d23409d7fba751d43f21ea57a663af2ab0769933a45db421101e5"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-7-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-7-2.webp": {
+      "fingerprint": "5ecd4315ed470432419397274cfb3f4c7a351b6284b7d9f6b9fe8b3a351b1a84",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-7-2.webp": "bd901b8a21d1a28589e66c838056e6efeb668b43d123742db21469908bfc6279"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-7-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-8-0.webp": {
+      "fingerprint": "e36d3a5c32a7f97959978e9a067570f50831684365fd6ca68fd0986612704dae",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-8-0.webp": "1318570579676ab358e6175108283ab7f25b8d9fe7edea480fe1e6ce0c15ba7b"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-8-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-8-1.webp": {
+      "fingerprint": "be2a632e615ccde5908663263bc057cf0baf23c821e95ceb324bcc3b8d2c3fba",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-8-1.webp": "3297cef2fa563b150c0d248c732369426217f54b7afc1b03e8cc8ab3578de10e"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-8-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-8-2.webp": {
+      "fingerprint": "7ecfe30431d641f283485bbc3fe063a112c3ece7a303463ae0ca1301f8b2bb50",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-8-2.webp": "a381ac61fa6bffe22be52186976047781eb2d333d080c33dd10e2eb859760531"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-8-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-9-0.webp": {
+      "fingerprint": "7d08fc281407e1a5a46e5ea6946b53fa84df69e32922d1d0376fa54be9f915f9",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-9-0.webp": "cfe97b2d9fa5e769d1a567f0d70ace95b4cd8a9f43d6e652c2bfb54401542fec"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-9-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-9-1.webp": {
+      "fingerprint": "4bdec75fe51e6a7638b509f459ae427b7c824d49b4acb3fe31b888ceed7f3adc",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-9-1.webp": "033fe2bdd4964a966ce249ebedd4857a2597935e19367970fc327a08436b3872"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-9-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/art/sunf-9-2.webp": {
+      "fingerprint": "e62171d6a95a3fdede09f44d11cb2352577dba15556dedb6654ed4b933327844",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/art/sunf-9-2.webp": "054af8f6d9ffc6330934c875d38df700888596c232d45360b5baabddb53fda40"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-9-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/config.ts": {
+      "fingerprint": "5cf492b594f527693217dd5ab346ed23067abd176c3d0e174559ac0a096a9d3d",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/config.ts": "ec10edb63dee7aefc9be942e3f1176018cee9ddddebeb46d98f59b892f2d5c8a"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/config.ts at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/frame.webp": {
+      "fingerprint": "3007bd30c404045143c458445faa40a6a6daaaadeb86b990337a6600b7d5f343",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/frame.webp": "f1332a430186c3433912bb8e5c5801ba16f08a266cef3c7f10c9e6ab2331d04d"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/frame.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/layouts.ts": {
+      "fingerprint": "a39edc80206ac6be3ed7b05b16a4343af7ed6e30f97a227308c332b9e0909bc8",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/layouts.ts": "39cd1f3137e67718f5bdea944730eae32547dd442c8033183cb97b831ec26128"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/layouts.ts at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/library.ts": {
+      "fingerprint": "2b18a2e40fa9b86eb43c5ab2c8676e52c4b4152a887c13dc0682378e83c5221d",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/library.ts": "b302e8da7e629857a9ee23d5b528ae2efb1a32ba09abd1063d6a42080690527a"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/library.ts at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/openSky.webp": {
+      "fingerprint": "f3f5eb36b57333671d3a630fbc92300a76584e504f62ee9b5214fa7dc7ead4a7",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/openSky.webp": "cb017cb63beb9522a6fe117ed7d5c5310125c22743f561713445a5c3f89a30eb"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/openSky.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/secretLair.webp": {
+      "fingerprint": "cba75b447ac2002372b218a65c819e854677243687b7d985fc6f2233cb28b38c",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/secretLair.webp": "515ad30d0660a0873ae02656e2db2984be2dd202bffff31b136712156311f331"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/secretLair.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/white.png": {
+      "fingerprint": "a0016e876a3081836c46c55376028bc0f663d35a00c7ed371c4a3e36172c9f96",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/white.png": "e505191e4b3b18fa5c21e22331afb9f4c51900a1116d7e87d8fd2aa3dc0832a4"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/white.png at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/stickerSheet/words.ts": {
+      "fingerprint": "982c26763e5cf8397b9086c2e53fd8a76be7e08a45da1e7305a5c15962c95666",
+      "snapshot": {
+        "packages/frame-m15/src/stickerSheet/words.ts": "4e8fa2a2240a6d786abaa7ac8ad5f724fd0e2f9dd293e3279cfd3f251c7b1947"
+      },
+      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "outcome": "no-change",
+      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/stickerSheet/words.ts at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
         "Compared: packages/frame-kit/skills"
       ]
     }
