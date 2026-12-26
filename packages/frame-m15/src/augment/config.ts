@@ -12,6 +12,8 @@ const sheetWidth = 3264;
 const rules = { x: 404, width: 2598, fontSize: 92 };
 /** Where the trigger ends: level with the line a host's effect starts on. */
 const triggerBottom = 3342;
+/** The most the trigger grows up to: under the text that goes above it. */
+const triggerTop = 3090;
 
 /**
  * The half of a creature that goes over a host: the frame, the art and the strap
@@ -20,7 +22,7 @@ const triggerBottom = 3342;
 export const augmentLayoutConfig: LayoutConfig = {
   ...regularLayoutConfig,
   boxes: {
-    ...boxes,
+    ...omit(boxes, ["nicknameTitle"]),
     art: { ...boxes.art, width: sheetWidth - boxes.art.x },
     title: { ...boxes.title, width: 2690, textAlign: "right" },
     type: { ...boxes.type, width: 2670, textAlign: "right" },
@@ -38,8 +40,8 @@ export const augmentLayoutConfig: LayoutConfig = {
     {
       rules: {
         ...rules,
-        y: 2766,
-        height: triggerBottom - 2766,
+        y: triggerTop,
+        height: triggerBottom - triggerTop,
         textAlign: "right",
       },
       fromBottom: true,
@@ -56,7 +58,15 @@ export const augmentLayoutConfig: LayoutConfig = {
     { rules: { ...rules, y: 2797, height: 300, verticalAlign: "top" } },
   ],
   frameAssets: {
-    ...omit(frameAssets, ["nyx", "land", "crown", "nickname", "titleNyx"]),
+    ...omit(frameAssets, [
+      "nyx",
+      "land",
+      "crown",
+      // What goes behind a crown.
+      "black",
+      "nickname",
+      "titleNyx",
+    ]),
     base,
   },
   masks,

@@ -1,4 +1,4 @@
-import { LayoutConfig } from "@cardanvil/frame-kit";
+import { LayoutConfig, omit } from "@cardanvil/frame-kit";
 
 import { regularLayoutConfig } from "../regular/config";
 import { inEveryColor } from "../sheet";
@@ -15,7 +15,8 @@ const lower = 199;
  */
 export const contraptionLayoutConfig: LayoutConfig = {
   boxes: {
-    ...boxes,
+    // A contraption has no power, and the frame no banner for a nickname.
+    ...omit(boxes, ["pt", "ptImage", "nicknameTitle"]),
     art: { x: 0, y: 0, width: 3264, height: 4440 },
     type: { ...boxes.type, y: 2532 + lower },
     setSymbol: { ...boxes.setSymbol, y: 2505 + lower },

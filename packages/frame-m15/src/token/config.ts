@@ -66,8 +66,15 @@ const normalBoxes: CardBoxes = {
     color: "white",
     overrides: [
       { when: { frameColor: "w" }, style: { color: "black" } },
-      // A snow token's bar is as light as its type bar.
-      { when: { snow: true }, style: { color: "black" } },
+      // A snow token's bar is as light as its type bar. One with no color has
+      // the ordinary dark bar: there is no colorless snow token to draw it from.
+      {
+        when: {
+          snow: true,
+          frameColor: ["w", "u", "b", "r", "g", "m", "a", "v"],
+        },
+        style: { color: "black" },
+      },
     ],
   },
 };
