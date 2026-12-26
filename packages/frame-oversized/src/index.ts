@@ -9,14 +9,21 @@ import oversizedPreview from "./preview.jpg";
  */
 const FACE_MM = { width: 88, height: 126 };
 
-/** The face of an ordinary card, which M15's art is drawn for at 1200 DPI. */
-const ORDINARY_FACE_MM = { width: 63, height: 88 };
+/**
+ * How much larger than an ordinary card's the frame is printed, measured from
+ * the oversized commanders of 2014 to 2020. It is as tall as the card is, near
+ * enough, so a little of its border is cut away at the sides.
+ */
+const SCALE = 1.43;
+
+/** The DPI M15's art is drawn at for an ordinary card. */
+const M15_DPI = 1200;
 
 /**
- * M15 on an oversized card. In print that is the ordinary frame enlarged until
- * it is as wide as the card (1.4 times), and centered, with a little more
- * border over and under it. So this frame has no art of its own: it draws all
- * of M15's layouts on M15's canvas, and says only how large that is printed.
+ * M15 on an oversized card. In print that is the ordinary frame enlarged, and
+ * set a little above the card's middle. So this frame has no art of its own: it
+ * draws all of M15's layouts on M15's canvas, and says only how large that is
+ * printed, and where the card is on it.
  *
  * A layout of its own, such as a plane, goes beside the ones it takes from M15.
  */
@@ -29,7 +36,10 @@ export const oversizedFrame = {
     printSize: {
       widthMm: FACE_MM.width,
       heightMm: FACE_MM.height,
-      dpi: (1200 * ORDINARY_FACE_MM.width) / FACE_MM.width,
+      dpi: M15_DPI / SCALE,
+      // 0.88 mm more than centered, which is how far above the card's middle
+      // the frame is.
+      bleedTopMm: 5.08,
     },
   },
   // The back of a meld card's part is always the full card here: this is the

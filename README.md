@@ -79,7 +79,8 @@ different size.
 
 A frame printed as a card of another size says so in `config.printSize`, as
 `frame-oversized` does: the face in millimetres, and how many canvas pixels are
-an inch of it. The face is centered on the canvas. It decides how a card is
+an inch of it. The face is centered on the canvas unless `bleedTopMm` says how
+far down it starts. It decides how a card is
 trimmed and sized in print, and moves none of your boxes.
 
 `fontSize` is in **points**, not pixels; the renderer converts.
