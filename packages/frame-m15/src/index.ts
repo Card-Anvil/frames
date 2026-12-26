@@ -12,6 +12,7 @@ import {
 
 import { adventureLayoutConfig } from "./adventure/config";
 import { aftermathLayoutConfig } from "./aftermath/config";
+import { augmentLayoutConfig } from "./augment/config";
 import { battleLayoutConfig } from "./battle/config";
 import { caseLayoutConfig, classLayoutConfig } from "./caseClass/config";
 import {
@@ -20,6 +21,7 @@ import {
   emblemSymbolLayoutConfig,
 } from "./emblem/config";
 import { flipLayoutConfig } from "./flip/config";
+import { hostLayoutConfig } from "./host/config";
 import { levelerLayoutConfig } from "./leveler/config";
 import { mdfcLayoutConfig } from "./mdfc/config";
 import { meldBackSettings, meldLayoutConfig } from "./meld/config";
@@ -276,6 +278,14 @@ export const m15Frame = {
       ),
       modal_dfc: withCollectorInfoDefaults(
         mdfcLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      host: withCollectorInfoDefaults(
+        hostLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      augment: withCollectorInfoDefaults(
+        augmentLayoutConfig,
         defaultCollectorInfoBounds,
       ),
       planar: planarLayoutConfig,
