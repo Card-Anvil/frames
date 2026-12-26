@@ -46,12 +46,12 @@ export function rotationOf(
 }
 
 /**
- * The one member of a turned set that does not turn with it: a card prints
- * its collector line upright along the sheet's bottom edge whichever way the
- * text above it reads.
+ * Whether a member of a turned set turns with it. All do but the collector
+ * line, which a card prints upright along the sheet's bottom edge whichever way
+ * the text above it reads, unless its box says it is `turned`, as a plane's is.
  */
-export const isTurnedWithSet = (key: string): boolean =>
-  key !== "collectorInfo";
+export const isTurnedWithSet = (key: string, box: object): boolean =>
+  key !== "collectorInfo" || ("turned" in box && box.turned === true);
 
 /** The boxes in one box-set slot, in contract order. */
 export function boxesIn(

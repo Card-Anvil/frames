@@ -599,7 +599,7 @@ export function Editor(): React.JSX.Element {
           />
           {rotation !== undefined && (
             <Badge
-              title={`This box set is read with the card turned ${String(rotation)}° clockwise. Its boxes are measured on the sheet as it then lies; collectorInfo stays on the unturned sheet. Change \`rotation\` in the frame's source.`}
+              title={`This box set is read with the card turned ${String(rotation)}° clockwise. Its boxes are measured on the sheet as it then lies; collectorInfo stays on the unturned sheet unless it is \`turned\`. Change \`rotation\` in the frame's source.`}
             >
               turned {rotation}°
             </Badge>

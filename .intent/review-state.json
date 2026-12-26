@@ -64,15 +64,16 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "9518202ecf4a9d276d5c53e3a35b902d541a3b59f19fb68035741f4beaad19da",
+      "fingerprint": "6db8e218f228a6c7c1406864d7d921f11bc95442fe8bacc87a74cd564fe775c9",
       "snapshot": {
-        "README.md": "29b82d0a5f03951fa289d40294b43046221dca0691e85fc71fd344f7618d96b7"
+        "README.md": "9e54b94840058a89edc3bb633848cf04acdbff6e884c6d6a22a39423fe4d253c"
       },
-      "head": "477fccc24d188aa7529a4c53c7e58fc488ad2c7d",
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
       "outcome": "no-change",
-      "reason": "psd-import covers exporting frame art from a PSD. Where printSize puts the card on the canvas, and the Oversized frame's print size, change no part of that export or of its recipe.",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: README.md at 477fccc24d188aa7529a4c53c7e58fc488ad2c7d"
+        "Changed: README.md at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -208,15 +209,16 @@
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "6b9a8afaa6d2f129f996cc2e5adc315ad1f63993c10184f1ee772f34db12264d",
+      "fingerprint": "842ee689cd9e67b6c4493f23541e0e5446d03020a08b5cf6f66ac3f45f205a70",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "f4c4a62c4830e0ed256a91bc949314e7b037984796cbcad3bddf2ba88a3f1e5b"
+        "packages/frame-kit/src/manifest/contract.ts": "83cbb765113177610a625eb73fb2a337a2a2aa5c90fa6772e08eb77d317b6bfa"
       },
-      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
       "outcome": "no-change",
-      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
+        "Changed: packages/frame-kit/src/manifest/contract.ts at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
@@ -280,15 +282,16 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frame.ts": {
-      "fingerprint": "aca7da199027b15660d75d20a0f8f5c1af80e58a20d08dc7763cdcf79f79bce3",
+      "fingerprint": "17f1ed98f9066c12e4e7fcaf91c7d71eb1376ffdfdf8e06d78a224de4128205a",
       "snapshot": {
-        "packages/frame-kit/src/schema/frame.ts": "d66cae77ad74c556aaa8a4b567d0b1781b1380ef3d65fc3d289f92022d4c4a34"
+        "packages/frame-kit/src/schema/frame.ts": "1a7b58edf8348bea068c8d6765ee9479925d436c582caf72351eaed46b68159b"
       },
-      "head": "477fccc24d188aa7529a4c53c7e58fc488ad2c7d",
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
       "outcome": "no-change",
-      "reason": "psd-import covers exporting frame art from a PSD. Where printSize puts the card on the canvas, and the Oversized frame's print size, change no part of that export or of its recipe.",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts at 477fccc24d188aa7529a4c53c7e58fc488ad2c7d"
+        "Changed: packages/frame-kit/src/schema/frame.ts at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-kit/src/schema/index.ts": {
@@ -2576,15 +2579,16 @@
       ]
     },
     "source:apps/frame-studio/src/editor/Editor.tsx": {
-      "fingerprint": "3c88eca2583c204b7ce81f6e97b787e63b9b7bdf191f17bf80f1552ea0114dc6",
+      "fingerprint": "103929504a62f02be4aedaf965a8e79107648878878bd56d3d37ed8ac308e250",
       "snapshot": {
-        "apps/frame-studio/src/editor/Editor.tsx": "edaa137a6c9bcbd64c0cdd9fee3bd107c1fe04274c7ee220b1868fb1dbd914b6"
+        "apps/frame-studio/src/editor/Editor.tsx": "6b73781dad6e3e059978de5f3a0309d1d222f1fe9d5910e93159bd43714488f1"
       },
-      "head": "dc6205c0302ac3881808c2056659fb1de6d967ee",
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
       "outcome": "no-change",
-      "reason": "Re-recorded after merging trunk's crown cutting. This PR's hybrid condition on RenderCondition lets a sectionColors rule reach hybrids and halve a base, Retro gains a Multicolor Frame setting, and Frame Studio falls back on a shared right-half mask. psd-import already tells authors to ship no rightHalf and says nothing about sectionColors rules or render conditions, and trunk's crown guidance is untouched, so no skill guidance changes.",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/Editor.tsx at dc6205c0302ac3881808c2056659fb1de6d967ee"
+        "Changed: apps/frame-studio/src/editor/Editor.tsx at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:apps/frame-studio/src/editor/api/client.ts": {
@@ -2624,15 +2628,16 @@
       ]
     },
     "source:apps/frame-studio/src/editor/components/CanvasPanel.tsx": {
-      "fingerprint": "943c9258f2287639c03f77c2d5452a6343de8fe5ca4a66a59f5ef45b6de91bd7",
+      "fingerprint": "c0ab68c2d792b733e3835dd0a06ec93763381d4670b3984ecc8c12f6dc1e1a81",
       "snapshot": {
-        "apps/frame-studio/src/editor/components/CanvasPanel.tsx": "84f6d23da4a674ab68eb4413cd193173d435231a29e239a68185a671cb460351"
+        "apps/frame-studio/src/editor/components/CanvasPanel.tsx": "9abc63ca5c807f010ac03c48af05bc0bc8fc4129989ad999b459a041cec73717"
       },
-      "head": "7a9f1c4a2da657143e622475485d7791fc57e3c6",
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
       "outcome": "no-change",
-      "reason": "Frame Studio editor fixes: the window's content security policy now allows a frame's fonts, the collector preview is laid out line by line as Card Anvil lays it out, and frame-kit's studio can fork a shared value into one box set and ask before adding to a shared box. All are studio tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/components/CanvasPanel.tsx at 7a9f1c4a2da657143e622475485d7791fc57e3c6"
+        "Changed: apps/frame-studio/src/editor/components/CanvasPanel.tsx at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:apps/frame-studio/src/editor/components/CardShapePanel.tsx": {
@@ -2756,27 +2761,29 @@
       ]
     },
     "source:apps/frame-studio/src/editor/lib/frameModel.test.ts": {
-      "fingerprint": "ad0d0b80f56240b8df72f88a222a201d82422d31e64d3dda9c40394ef0d97232",
+      "fingerprint": "f8304e229c5f53d7845edd018cc6b4494e2e9b67cf750060aaac13ef3100a1dd",
       "snapshot": {
-        "apps/frame-studio/src/editor/lib/frameModel.test.ts": "233572319c2303e9e4eb152cde7058eec5c094cede43ff0409285e57bf02f0fe"
+        "apps/frame-studio/src/editor/lib/frameModel.test.ts": "bb6ce3c49f2adb4b3eaa6c0e5b8122d224348c71254b9c6cf624300101b785a1"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: apps/frame-studio/src/editor/lib/frameModel.test.ts at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:apps/frame-studio/src/editor/lib/frameModel.ts": {
-      "fingerprint": "0c5e1dc3d6f68e25451fefa57cd764cc99a054441aa1996f430cb6c3ab32d4c6",
+      "fingerprint": "6519114143ab5e5aab4623c11405e722ccd95ad66c79eb36b2244bcf62fbd6ba",
       "snapshot": {
-        "apps/frame-studio/src/editor/lib/frameModel.ts": "c0c93c4e46dc292d67d75e8063c56545b2504690d56e5f392de9242cb49270c6"
+        "apps/frame-studio/src/editor/lib/frameModel.ts": "dae6c5e7cd617e0e588a7e93ec0d9a6287e449f155027527f448880b2c130e29"
       },
-      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
       "outcome": "no-change",
-      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/lib/frameModel.ts at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
+        "Changed: apps/frame-studio/src/editor/lib/frameModel.ts at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:apps/frame-studio/src/editor/lib/frameSettings.test.ts": {
@@ -3308,15 +3315,16 @@
       ]
     },
     "source:packages/frame-kit/src/studio/boxSets.test.ts": {
-      "fingerprint": "4577026642adbf25c233e8e46b2f25e983cdf2e7981f3740034645217437b127",
+      "fingerprint": "7ced1362ff8849b39f6854a0fd83163b5785874bc6af819a5c0c9b9585f164c8",
       "snapshot": {
-        "packages/frame-kit/src/studio/boxSets.test.ts": "5875ae62774e6b9d5b8584191c1b5ce50225244ca91c8dba914692506fd2ba96"
+        "packages/frame-kit/src/studio/boxSets.test.ts": "56c2a57e3128718234f7c715c4eb247242ddebb0908473ad9aa91b822e841362"
       },
-      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
       "outcome": "no-change",
-      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: packages/frame-kit/src/studio/boxSets.test.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
+        "Changed: packages/frame-kit/src/studio/boxSets.test.ts at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-kit/src/studio/boxSets.ts": {
@@ -6200,15 +6208,16 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/coverage.ts": {
-      "fingerprint": "7a9449d6920754689757f5994f78e850f32a019312492c44de6916a40633936c",
+      "fingerprint": "13ebb36e7497dca2aabfa6b319acf60d6441e74c109068605038d1900d8e73bb",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "108dd1e019d8b383b3bedf90f723300a498231eaec24d3c98e023c542944f222"
+        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "4345d92cbe08e7893476410115cc3a270c33370337fd3f42514fa140f78fe6ce"
       },
-      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
       "outcome": "no-change",
-      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
+        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/encodePng.test.ts": {
@@ -6680,15 +6689,16 @@
       ]
     },
     "source:packages/frame-m15/src/index.ts": {
-      "fingerprint": "6caae901dce2f3464eb8062aa1b45348b250e1069e46330c34738fa63456107e",
+      "fingerprint": "7208be9335e10dd0da9e444275d1e57de83b67f45c7f9be6247f9441bb64d580",
       "snapshot": {
-        "packages/frame-m15/src/index.ts": "f8cd3bcd407ea5d3ae653cbde71b551e1c30c2c8f95b45cbd5f50a62743ec872"
+        "packages/frame-m15/src/index.ts": "f400eb26b1ef1dcf2da635f9627cb51df73f543265154b1d628842862c176bfb"
       },
-      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
       "outcome": "no-change",
-      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.ts at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
+        "Changed: packages/frame-m15/src/index.ts at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-m15/src/mdfc/config.ts": {
@@ -11780,15 +11790,16 @@
       ]
     },
     "source:packages/frame-m15/src/extend.ts": {
-      "fingerprint": "8a3e7a720590f58d13915e34db5a65806a75b6a37594c6744f470305ada335a3",
+      "fingerprint": "c656a8942be5cfc964ca89a41bc4d16a407397c7105f579f825855503d88cb16",
       "snapshot": {
-        "packages/frame-m15/src/extend.ts": "35ad916217c89ac7fd97e29758d23dd8b9a622f392e154a22e435c830e319fe1"
+        "packages/frame-m15/src/extend.ts": "507bcc26251269a89a2c9f9159316f96c960167750b1746a065a84c7810a2e85"
       },
-      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
       "outcome": "no-change",
-      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/extend.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+        "Changed: packages/frame-m15/src/extend.ts at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-borderless/src/planewalker/regular/b.png": {
@@ -25004,27 +25015,29 @@
       ]
     },
     "source:packages/frame-oversized/src/index.test.ts": {
-      "fingerprint": "f5b348db161ebeada6a1195f14298ac35568e6f6ad7a15e67477fa4ac2e7f36b",
+      "fingerprint": "23330f6aea06b3e8260b18690481f26ffe46c9522b44d0fc6c039af69f5d863a",
       "snapshot": {
-        "packages/frame-oversized/src/index.test.ts": "945c24b1def9ae0eab318888a2ad4c2c756d0c46ab05654345f010ab3025ccb8"
+        "packages/frame-oversized/src/index.test.ts": "e8cc58bcd07c488c135702b4118bc9272eda0180737bf7cb2d179ef117c91539"
       },
-      "head": "477fccc24d188aa7529a4c53c7e58fc488ad2c7d",
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
       "outcome": "no-change",
-      "reason": "psd-import covers exporting frame art from a PSD. Where printSize puts the card on the canvas, and the Oversized frame's print size, change no part of that export or of its recipe.",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: packages/frame-oversized/src/index.test.ts at 477fccc24d188aa7529a4c53c7e58fc488ad2c7d"
+        "Changed: packages/frame-oversized/src/index.test.ts at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-oversized/src/index.ts": {
-      "fingerprint": "0e584a0eb2bd8b5fc78f018271aec66eacdf4e8f48eefcbb4b5aae58dca061f9",
+      "fingerprint": "b7041d2137ec906551cee094ec8e18005c00b2b1004599d11986a423c35dbfbb",
       "snapshot": {
-        "packages/frame-oversized/src/index.ts": "b740dc9689563119f382c8bb678b981fbd7ed1fc5b555a7fa0995a4d162ca081"
+        "packages/frame-oversized/src/index.ts": "887bf5e1883823b1f2cf25bef5728b15b8288ada6d6c71117dc8021e1fa3d420"
       },
-      "head": "477fccc24d188aa7529a4c53c7e58fc488ad2c7d",
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
       "outcome": "no-change",
-      "reason": "psd-import covers exporting frame art from a PSD. Where printSize puts the card on the canvas, and the Oversized frame's print size, change no part of that export or of its recipe.",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: packages/frame-oversized/src/index.ts at 477fccc24d188aa7529a4c53c7e58fc488ad2c7d"
+        "Changed: packages/frame-oversized/src/index.ts at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-oversized/src/preview.jpg": {
@@ -25037,6 +25050,513 @@
       "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
       "evidence": [
         "Changed: packages/frame-oversized/src/preview.jpg at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
+      ]
+    },
+    "source:packages/frame-m15/src/planar/config.ts": {
+      "fingerprint": "d5970191d93b68d8c792c7ffbe1763926426403fcfe195d0ecc0756cef64d2c5",
+      "snapshot": {
+        "packages/frame-m15/src/planar/config.ts": "e57924b1e8598eeae1c422a2eea061ca8ac2c31da354a7e0aa64e4f0365e64ea"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planar/config.ts at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planar/frame.png": {
+      "fingerprint": "c78d690e39ec5812e7d7165ca36737bd733df6ced762c00428df5f6391c4fd45",
+      "snapshot": {
+        "packages/frame-m15/src/planar/frame.png": "4fce2cf6ffa1ebbc26d71f13c32515072591ab05e68ccea2261d8e8d0ad51e15"
+      },
+      "head": "4be70bc51a2f912f584a9cf59682f24acd6e371b",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planar/frame.png at 4be70bc51a2f912f584a9cf59682f24acd6e371b",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planar/layouts.ts": {
+      "fingerprint": "9472e7ae3d997c7b63cc068431931e07967404c5f7da1e893ac900f898aa7a32",
+      "snapshot": {
+        "packages/frame-m15/src/planar/layouts.ts": "6fabfc0ba91c740ac08d4e59b384862b44d6f9dc561ac8adcebcd10f10913461"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planar/layouts.ts at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planar/masks/border.png": {
+      "fingerprint": "e5062af2c1a5f52c0638b0efe59e487aee7d387b06b556e535b706743edf4af1",
+      "snapshot": {
+        "packages/frame-m15/src/planar/masks/border.png": "8c709fc589afe93c3e8c7813def568ac44f4b084a00909ccabcfa5a97bbe67e1"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planar/masks/border.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planar/masks/index.ts": {
+      "fingerprint": "0c6f1ef82fa07e1eeeb8009430ccfc67fa1435f037fc8a3bb597bc10d0653f6f",
+      "snapshot": {
+        "packages/frame-m15/src/planar/masks/index.ts": "0eff19ef13feaf3a1acbaadca1e3d3ba7fbbc4b5877349d4737e7532612e58c0"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planar/masks/index.ts at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planar/masks/noBorder.png": {
+      "fingerprint": "cb9950bed37e033139822ef9d1a40e5f525f95accf669319e6053c432e171000",
+      "snapshot": {
+        "packages/frame-m15/src/planar/masks/noBorder.png": "9f22101df56247b845ac6e6bbfb58cf676286953abd71eb59a72ac6854e7fabb"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planar/masks/noBorder.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planar/masks/pinlines.png": {
+      "fingerprint": "671aa802b1eaf8195a5149f57bfef2007e378b65f634daeeca6825f376af98fa",
+      "snapshot": {
+        "packages/frame-m15/src/planar/masks/pinlines.png": "463947beca492d45dcb278b586b7c0697112ed55cb61cbe0523ffcb183b4e7d6"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planar/masks/pinlines.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planar/masks/rules.png": {
+      "fingerprint": "f42c0d97e01daacb7f56827bb731263916f4cc23d7ead7175e6d1b5f2df4f641",
+      "snapshot": {
+        "packages/frame-m15/src/planar/masks/rules.png": "528dcaeefe245b05fdb2ba25d90797f0388598308dad73caedd9d27bc5219c4c"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planar/masks/rules.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planar/masks/title.png": {
+      "fingerprint": "d779b94cf19208ba1662e87bb74f8b9494cd6425c81b3ced69b2bf183f0bffb4",
+      "snapshot": {
+        "packages/frame-m15/src/planar/masks/title.png": "f929d001a53e24260638aca0864dd454e2654c74aebe0f0202dda582236ccdfb"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planar/masks/title.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planar/masks/titleAndType.png": {
+      "fingerprint": "f7cb3d0625b2008874dd56955533bc66644988c6c5ce9d8e369f25bec5fb2386",
+      "snapshot": {
+        "packages/frame-m15/src/planar/masks/titleAndType.png": "56151360a7eb4b118c6821eecf017996df4fef7c3c1c24977059823471db7a4b"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planar/masks/titleAndType.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planar/masks/type.png": {
+      "fingerprint": "0f190b7c05e1da7df984cd16173f644452e06e175684213ec16d64dc2501a195",
+      "snapshot": {
+        "packages/frame-m15/src/planar/masks/type.png": "c34b6c8a75e6da13b0bcff4aafe738a0c8054fc0da84285c561960f001587f44"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planar/masks/type.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planar/universesBeyond/frame.png": {
+      "fingerprint": "071fdc01476a7ea37d7977d21e24625121ae3cb55268201a380a8925e89f2c4c",
+      "snapshot": {
+        "packages/frame-m15/src/planar/universesBeyond/frame.png": "cc0c034d1bb292684b25b3df96559962b8f9ab571ea7a7bce2375e8c3ad00705"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planar/universesBeyond/frame.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planar/universesBeyond/masks/border.png": {
+      "fingerprint": "e8574c0e2287c194c5a4ffa8279d85b2b324d17b3c82051232177b59ebd3df10",
+      "snapshot": {
+        "packages/frame-m15/src/planar/universesBeyond/masks/border.png": "59c4304538585b45fa21414aabf05e3239228e9f79d34239384ecbfe97b8dc7b"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planar/universesBeyond/masks/border.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planar/universesBeyond/masks/index.ts": {
+      "fingerprint": "4d1b331f431a94d682e3a9f81dde3a543b71220d2f365682f9654bac197d5069",
+      "snapshot": {
+        "packages/frame-m15/src/planar/universesBeyond/masks/index.ts": "0eff19ef13feaf3a1acbaadca1e3d3ba7fbbc4b5877349d4737e7532612e58c0"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planar/universesBeyond/masks/index.ts at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planar/universesBeyond/masks/noBorder.png": {
+      "fingerprint": "25d55f3deab5943fdecf9208aa4b9b32e347b3d7b9e1f66a27cb1a1810f16f62",
+      "snapshot": {
+        "packages/frame-m15/src/planar/universesBeyond/masks/noBorder.png": "91ff4941a55265c5a9e568b5e28ae707b9f99c5626b2d815c64511f1d185b510"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planar/universesBeyond/masks/noBorder.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planar/universesBeyond/masks/pinlines.png": {
+      "fingerprint": "22f7367c250a0491ecb11c07b7036c808e60a92435b369c0bf93d1562ed048e7",
+      "snapshot": {
+        "packages/frame-m15/src/planar/universesBeyond/masks/pinlines.png": "537b7bba585ccca0bed1cdb129f28ac68439e0d25e96bd9828557817dda818a8"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planar/universesBeyond/masks/pinlines.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planar/universesBeyond/masks/rules.png": {
+      "fingerprint": "42560fa79cddc90ad83d654040e0472565f22e670534493d4d5373ecfc8f8b7d",
+      "snapshot": {
+        "packages/frame-m15/src/planar/universesBeyond/masks/rules.png": "77ab9cf8e97b9f49b1e8ac1a630ac9193eb14036329fe861e4a435888d3601ee"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planar/universesBeyond/masks/rules.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planar/universesBeyond/masks/title.png": {
+      "fingerprint": "1d8aa207a52f12614aafc8cfebe5abe0f6d4f36c42912a5200c8e081c2a03bc6",
+      "snapshot": {
+        "packages/frame-m15/src/planar/universesBeyond/masks/title.png": "5f091731aa2e7f6661bf589d960312bd8a33a34d8d8167838c4f93d4196c7d01"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planar/universesBeyond/masks/title.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planar/universesBeyond/masks/titleAndType.png": {
+      "fingerprint": "854c50c0895dbd61cd63a0424cbdb4f12a00d3c8d090d904eab128ada7dc06ed",
+      "snapshot": {
+        "packages/frame-m15/src/planar/universesBeyond/masks/titleAndType.png": "837f651b2280fbc5fb647ec49f3dcaca598dd545e92d9df5dcb3e51ac86dc935"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planar/universesBeyond/masks/titleAndType.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planar/universesBeyond/masks/type.png": {
+      "fingerprint": "286faeaf6d44539f3d4e318508f85719a643db9adbe9e244423b832b44d1180b",
+      "snapshot": {
+        "packages/frame-m15/src/planar/universesBeyond/masks/type.png": "4d7b208cafe84bd96fb7ae83e87a94a449a6f4634823d5d88fbe054c8f56d231"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planar/universesBeyond/masks/type.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/planar/config.ts": {
+      "fingerprint": "62cd62ce2a24cf5c758b5f357ededc4b718663841a031bcb8e2bd19773a0a9c8",
+      "snapshot": {
+        "packages/frame-oversized/src/planar/config.ts": "3f768b8b89f0111e76710c3e1b3adcd59ecc1b0fcbdf85a8150a1edf0845c5ad"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/planar/config.ts at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/planar/frame.png": {
+      "fingerprint": "81b2edc10b1a37319a2d73fb8f9b24acbf366c11178212c4a7a9fbc95d4a4001",
+      "snapshot": {
+        "packages/frame-oversized/src/planar/frame.png": "22508ee7c21baa4c7b67b5bec9a76b9051db39cf46cff010c133d9278b51b3bc"
+      },
+      "head": "4be70bc51a2f912f584a9cf59682f24acd6e371b",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/planar/frame.png at 4be70bc51a2f912f584a9cf59682f24acd6e371b",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/planar/masks/border.png": {
+      "fingerprint": "c72c41230d41691da3c0082053884776353160ceb44adae5b07acf406cb4d67d",
+      "snapshot": {
+        "packages/frame-oversized/src/planar/masks/border.png": "3882a118694e0954df0543a581845b4344e28d9fdcd812ec6984c41c39e5b78f"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/planar/masks/border.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/planar/masks/index.ts": {
+      "fingerprint": "da4ecfc223059bc67d2e4cb29357662762fab62d72d60098f8b35a9177fe6a1b",
+      "snapshot": {
+        "packages/frame-oversized/src/planar/masks/index.ts": "0eff19ef13feaf3a1acbaadca1e3d3ba7fbbc4b5877349d4737e7532612e58c0"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/planar/masks/index.ts at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/planar/masks/noBorder.png": {
+      "fingerprint": "424cf771143f57fcd935b7c83698ae0cdae27f4fce71b3de55c8003d3847c96e",
+      "snapshot": {
+        "packages/frame-oversized/src/planar/masks/noBorder.png": "3caa9f71b52c5849ea7718bba5a158ccc18c373b3a2e6586de01dbab697b1bb2"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/planar/masks/noBorder.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/planar/masks/pinlines.png": {
+      "fingerprint": "6c85819a91b922701935048159f72886bfe6bc9e53ea470463760017cd69391d",
+      "snapshot": {
+        "packages/frame-oversized/src/planar/masks/pinlines.png": "5fb63a247220ffb1893a017e51f408dc9d1a782e1c42847d0636ef3488baf17d"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/planar/masks/pinlines.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/planar/masks/rules.png": {
+      "fingerprint": "4cfc05807724e9ddd0fc5d85cc0ff4ee54c6202a78b03499207de715ac09ee1c",
+      "snapshot": {
+        "packages/frame-oversized/src/planar/masks/rules.png": "51c513d8ccb49465caede0611f5da7f10fa263c1e9dc2137f4d40ac8c69cd93c"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/planar/masks/rules.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/planar/masks/title.png": {
+      "fingerprint": "a7984940e53d6bb29d145cb1f07cb8a4765f851227593c62074aef329f88c8ff",
+      "snapshot": {
+        "packages/frame-oversized/src/planar/masks/title.png": "47eca64e1e593e459edec1abdd996c5502f02bf0d385613fd25a6ef04d31bf2a"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/planar/masks/title.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/planar/masks/titleAndType.png": {
+      "fingerprint": "4efd3bae146e62ead5ed623471dee1fbaaa476fcda52c844d27d739048ab7c65",
+      "snapshot": {
+        "packages/frame-oversized/src/planar/masks/titleAndType.png": "a33bbe2853441ebf4b6bbd6d3fcbfb772a32df13f67452a8233b09b6bc0a39eb"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/planar/masks/titleAndType.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/planar/masks/type.png": {
+      "fingerprint": "3f264fd747e3fc42dd49c3a26d1421bf39acd440a3704db16359ee353d552cfb",
+      "snapshot": {
+        "packages/frame-oversized/src/planar/masks/type.png": "ee68764e659034ad35d8a4da6c30e9161c025fe4f146e654f6b1dc11246b5467"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/planar/masks/type.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/planar/universesBeyond/frame.png": {
+      "fingerprint": "3bd6a4f57108e6c14c19aece932bdad5ae865fdf83ceff6addbaa860ceb2faba",
+      "snapshot": {
+        "packages/frame-oversized/src/planar/universesBeyond/frame.png": "e613a0dde94f307e084951640dbba00c7ec9a970f9d41e97c2f8f061c1713578"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/planar/universesBeyond/frame.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/planar/universesBeyond/masks/border.png": {
+      "fingerprint": "8c89fe51ab06fb1dd72052fe12923a035631b88c68a50c61c73f439de59b34a1",
+      "snapshot": {
+        "packages/frame-oversized/src/planar/universesBeyond/masks/border.png": "1073032494664e766e48061dcd21928baa4a2f260452c0a0fe6fb3f120ecf3d4"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/planar/universesBeyond/masks/border.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/planar/universesBeyond/masks/index.ts": {
+      "fingerprint": "b039d945522abd8165c9ea9ff206ba73d399957d917f304e2c7841073ac79b1c",
+      "snapshot": {
+        "packages/frame-oversized/src/planar/universesBeyond/masks/index.ts": "0eff19ef13feaf3a1acbaadca1e3d3ba7fbbc4b5877349d4737e7532612e58c0"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/planar/universesBeyond/masks/index.ts at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/planar/universesBeyond/masks/noBorder.png": {
+      "fingerprint": "2f5babae4f6aa20ff142dfe33de53861a01078dec0286ec507f6de5fbecfe18c",
+      "snapshot": {
+        "packages/frame-oversized/src/planar/universesBeyond/masks/noBorder.png": "61d27b7645feee10bbb126eb5496d421f2f37e924bc0a33865174e21761f2fb0"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/planar/universesBeyond/masks/noBorder.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/planar/universesBeyond/masks/pinlines.png": {
+      "fingerprint": "d66948112b6a72fc4aa61f23dee2492a857ecab66ade6d7d156c00826f027ab2",
+      "snapshot": {
+        "packages/frame-oversized/src/planar/universesBeyond/masks/pinlines.png": "27773e59ced14c72528ec09789d7133e52e3baa9b97d068166952640cb4ba5a1"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/planar/universesBeyond/masks/pinlines.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/planar/universesBeyond/masks/rules.png": {
+      "fingerprint": "b841d14d1434e91b4fa7ba47c5885d18f0924f08eeb4d68a459571d06bed48b8",
+      "snapshot": {
+        "packages/frame-oversized/src/planar/universesBeyond/masks/rules.png": "cb6f3737650d2299a1e8739b1afa1b60d350cd50646160f3ad3da98a7141cc6d"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/planar/universesBeyond/masks/rules.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/planar/universesBeyond/masks/title.png": {
+      "fingerprint": "d8e911c3f4f20308364ab0aa5d1daed8f5bd662292a98c0445d2e1437bf896d7",
+      "snapshot": {
+        "packages/frame-oversized/src/planar/universesBeyond/masks/title.png": "1761094f9c34e7018b3f0d7a6a2b23c7f2d6eab3f96fc93bf7e538cf4b3c6137"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/planar/universesBeyond/masks/title.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/planar/universesBeyond/masks/titleAndType.png": {
+      "fingerprint": "4494620da115a08a133303c65a353142b13b0144fe06c33554d553b7c47298e8",
+      "snapshot": {
+        "packages/frame-oversized/src/planar/universesBeyond/masks/titleAndType.png": "87b645ca66245269f1f010f17fe194f9dddba8ade24a6107b69138253da090fc"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/planar/universesBeyond/masks/titleAndType.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/planar/universesBeyond/masks/type.png": {
+      "fingerprint": "b2295f753a71920388a278c1c3969ba7970cd361bfa4fe43d9c3fc443a8a445d",
+      "snapshot": {
+        "packages/frame-oversized/src/planar/universesBeyond/masks/type.png": "1ff92b500dedf4f431f16a5b73b9c16f19f69df2553a3d520034d52f4b5bb9ce"
+      },
+      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "outcome": "no-change",
+      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/planar/universesBeyond/masks/type.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Compared: packages/frame-kit/skills"
       ]
     }
   }

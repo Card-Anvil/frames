@@ -53,6 +53,8 @@ const EXEMPT_FIELDS: Readonly<Record<string, string>> = {
   snowBasicLandMark: "newer than the frame-kit the template pins",
   snowTokenTitle: "newer than the frame-kit the template pins",
   backCrownConfig: "newer than the frame-kit the template pins",
+  planarConfig: "newer than the frame-kit the template pins",
+  turned: "newer than the frame-kit the template pins",
 };
 
 /** Layouts the example does not draw, and why. Every other layout must be in it. */
@@ -64,7 +66,6 @@ export function skippedLayouts(all: readonly string[]): ReadonlySet<string> {
     "leveler",
     "mutate",
     "prototype",
-    "planar",
     "scheme",
     "vanguard",
     "emblem",
@@ -75,6 +76,7 @@ export function skippedLayouts(all: readonly string[]): ReadonlySet<string> {
     // Card Anvil draws a double-faced token's faces with `token`.
     "double_faced_token",
     // Newer than the frame-kit the template pins.
+    "planar",
     "split_fuse",
     "room",
     // Card Anvil keys every Case under `case`.
