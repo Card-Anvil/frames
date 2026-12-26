@@ -26,7 +26,7 @@
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "af1b10b4ea2650181c7acbb33cccd46b3dafda3e3d2ecc1ddb91b97e422df05d",
+      "fingerprint": "d719116f925b05456110888606e4741b1779a1139bf46cd76b3ef50aea90400f",
       "snapshot": {
         "_artifacts/domain_map.yaml": "3b8090731fd8276ebcd564719eb14b05311fe2da96193db43ed526eb825609d4",
         "_artifacts/skill_spec.md": "43aeebf633ede058517f6e1b8ea6aa788522fc730cf775017eb8a9d04e5e061b",
@@ -49,16 +49,16 @@
         "packages/frame-kit/src/cli/psd/recipe.test.ts": "a00c0a2b9431f33a5d22baeb384aea83e09450662d13959d56e060530f708bc3",
         "packages/frame-kit/src/cli/psd/recipe.ts": "346f1f5336661f92d1c028e4717e029d85e39e9b2c02f08244a03b3b03dd597b",
         "packages/frame-kit/src/layout/frameLayers.ts": "068f69a7f01061b8b931a810a22f427afbf4851e41509dfba419206736d01f3a",
-        "packages/frame-kit/src/schema/frame.ts": "4d97e8019a47e572232a9ff6c7fbc83a8a866927f743c5b27730c1be9ed022c3",
+        "packages/frame-kit/src/schema/frame.ts": "2a20dd75005d51ffd2294c7c6d9257bd02b48c6649bd0e8b39123a3a87a10ba9",
         "packages/frame-m15/src/planar/config.ts": "e57924b1e8598eeae1c422a2eea061ca8ac2c31da354a7e0aa64e4f0365e64ea",
         "packages/frame-m15/src/planar/layouts.ts": "6fabfc0ba91c740ac08d4e59b384862b44d6f9dc561ac8adcebcd10f10913461",
         "packages/frame-oversized/src/index.ts": "d1180cd57d17292e6e63aee35a519162204166cc48f57243f47882db0510b9b5"
       },
-      "head": "e3cf61d0e767060baa8af58fdc9ce2d778131ee3",
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
       "outcome": "no-change",
-      "reason": "The schema it cites gains fields for hosts and augments, which it doesn't restate. The tears, note and tag were traced from averaged scans and drawn at the sheet's size as its steps say, so its method, scripts and scores still hold.",
+      "reason": "The schema it cites gains layouts and fields for conspiracies, attractions and contraptions, which it doesn't restate. The attraction and the contraption's shield were fitted to averaged scans and drawn at the sheet's size as its steps say, so its method, scripts and scores still hold.",
       "evidence": [
-        "Compared: packages/frame-kit/src/schema/frame.ts at e3cf61d0e767060baa8af58fdc9ce2d778131ee3",
+        "Compared: packages/frame-kit/src/schema/frame.ts at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
         "Compared: packages/frame-kit/skills/redraw-from-print/SKILL.md"
       ]
     },
@@ -75,15 +75,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "e55d11a628e5fef8c45c18b1c7be0720e80058b24fcee369d65e0f5b6e27f901",
+      "fingerprint": "8a7b802b038a3673979332f4a1725a237cb3aed6ed4b79065fe69a7731fd5986",
       "snapshot": {
-        "README.md": "4daadc8f317621b19f5a732d05cd9700a50113d96e5895f2405fda32c6c9b7e0"
+        "README.md": "e359c0157563f4d5e3b7669568547062f6ff0850f579ba84bc52a162cf6c537f"
       },
-      "head": "e3cf61d0e767060baa8af58fdc9ce2d778131ee3",
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
       "outcome": "no-change",
-      "reason": "The new fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the strap, which is an enlarged average because nothing covers it on the 28 scans it comes from.",
+      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
       "evidence": [
-        "Changed: README.md at e3cf61d0e767060baa8af58fdc9ce2d778131ee3",
+        "Changed: README.md at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -222,15 +222,15 @@
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "bbf168e51c412785784c312ecf246c0ae15bf8d332836b33034651ca6ce6af5b",
+      "fingerprint": "ae4a5d094099dfbaddd7638e01930943dab3ee8a77c9877747821249fc00719b",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "adaabba9d8f5811eb86f1252a64854c9dfe967e47631d221beadf6628b26d94f"
+        "packages/frame-kit/src/manifest/contract.ts": "2e35d8bfbc314027cf170f7fed822d5b65c2960a863a9fbfa62c37873b45ba3c"
       },
-      "head": "e3cf61d0e767060baa8af58fdc9ce2d778131ee3",
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
       "outcome": "no-change",
-      "reason": "The new fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the strap, which is an enlarged average because nothing covers it on the 28 scans it comes from.",
+      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at e3cf61d0e767060baa8af58fdc9ce2d778131ee3",
+        "Changed: packages/frame-kit/src/manifest/contract.ts at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -440,15 +440,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/paint.ts": {
-      "fingerprint": "937bff33967737306a379b82f6c28cda25f515831e99d9d54e2aa687c3984b41",
+      "fingerprint": "ef10871e9767bcad2362eac8e3dcf8442a2378055f224f9ad13cd02da2d7bd4c",
       "snapshot": {
-        "packages/frame-kit/src/schema/paint.ts": "631f3fca8ccf0556abbfee21d002b97cb707724cfbdf89dc3b5d36c224f0e3d9"
+        "packages/frame-kit/src/schema/paint.ts": "c9ea9121bb24a7f77f3faef44e639ab2a74278c2ffe78c628a9eee7927077de3"
       },
-      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
       "outcome": "no-change",
-      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/paint.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Changed: packages/frame-kit/src/schema/paint.ts at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -817,15 +817,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/layout.ts": {
-      "fingerprint": "0a76d437d74b20c94f60a2909ee243ab44164eb282118b7121a6b17f13cd9664",
+      "fingerprint": "fe01a2beef883c7a3bff7726ddde251247e982700100e05c6bd46383adda01f9",
       "snapshot": {
-        "packages/frame-kit/src/schema/layout.ts": "9a286ad46c5b14e3b6638056f0b1eab7a41aab468c80167838dd07a469facdc2"
+        "packages/frame-kit/src/schema/layout.ts": "11d9bd755812782ff0f513c9d4f5c6702871684cd54036cd5e8e25da78b8c787"
       },
-      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
       "outcome": "no-change",
-      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/layout.ts at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Changed: packages/frame-kit/src/schema/layout.ts at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -6228,15 +6228,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/coverage.ts": {
-      "fingerprint": "c8b920867297c472d6509cc1987a9f76cb786e097e61762c25194dd8d52e1adc",
+      "fingerprint": "008aaa0adb94be1cbf2ce38d44aa102ceb41b33a559f5e66ef1d3207a30201ab",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "68907a86d4098d3654cea56adad53b33e473ba07d5f884cbf051a983472bc84d"
+        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "79fbbfd7ff15feee6bd8e4bd58730471c12c66b842423b27caf22f365e1147ab"
       },
-      "head": "e3cf61d0e767060baa8af58fdc9ce2d778131ee3",
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
       "outcome": "no-change",
-      "reason": "The new fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the strap, which is an enlarged average because nothing covers it on the 28 scans it comes from.",
+      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at e3cf61d0e767060baa8af58fdc9ce2d778131ee3",
+        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -6709,15 +6709,15 @@
       ]
     },
     "source:packages/frame-m15/src/index.ts": {
-      "fingerprint": "e6d578830057742516497340f554c69f136a78bbe70030233afc3fe583b997e7",
+      "fingerprint": "24a9f955539b04e760e630c73d90f96bd2dfdb2ffbf7f153b264e78024c7e827",
       "snapshot": {
-        "packages/frame-m15/src/index.ts": "c016b55565bcffa1306d273195b01f8b13c8462aae66b75cc59c302f5985912e"
+        "packages/frame-m15/src/index.ts": "f3624d4bdfc482c501a41ee29939eda0c21ffe4ed5c58b6d4f765308526d4807"
       },
-      "head": "e3cf61d0e767060baa8af58fdc9ce2d778131ee3",
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
       "outcome": "no-change",
-      "reason": "The new fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the strap, which is an enlarged average because nothing covers it on the 28 scans it comes from.",
+      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.ts at e3cf61d0e767060baa8af58fdc9ce2d778131ee3",
+        "Changed: packages/frame-m15/src/index.ts at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -25580,7 +25580,7 @@
       ]
     },
     "skill:packages/frame-kit/skills/redraw-from-print/SKILL.md": {
-      "fingerprint": "c8bca45451b5dead5181528fda209067e0f66755fcc556736d4d4b49259e00ae",
+      "fingerprint": "3a40cd3ad5a22ed29fc924af782c3fc29978e765f87de99049a9b63df7f2f447",
       "snapshot": {
         "packages/frame-kit/skills/redraw-from-print/SKILL.md": "192c2a1310c32265e2dd0a2aec436647603fca9c056973ce054a824fdd1df095",
         "packages/frame-kit/skills/redraw-from-print/references/textures.md": "9b78d171ac711d4125f3c63d9381463ee64691cc2b13e9a4a8c3aac4075b695f",
@@ -25588,16 +25588,16 @@
         "packages/frame-kit/skills/redraw-from-print/scripts/outline.py": "94bf72e1cd3bc5abc9b53b04bae5c818e57d7ad40c56b960a6edcf28cb868491",
         "packages/frame-kit/skills/redraw-from-print/scripts/selftest.py": "28a678c0a58a809cbd10ca81066e2a172ba19e4ab497119e75ee85d89fe2e688",
         "packages/frame-kit/skills/redraw-from-print/scripts/stack_scans.py": "a0635ba89c6c0eae66d87106092fd5b354f8022599060ef4aede758c99a2ea92",
-        "packages/frame-kit/src/schema/frame.ts": "4d97e8019a47e572232a9ff6c7fbc83a8a866927f743c5b27730c1be9ed022c3",
+        "packages/frame-kit/src/schema/frame.ts": "2a20dd75005d51ffd2294c7c6d9257bd02b48c6649bd0e8b39123a3a87a10ba9",
         "packages/frame-m15/src/planar/config.ts": "e57924b1e8598eeae1c422a2eea061ca8ac2c31da354a7e0aa64e4f0365e64ea",
         "packages/frame-m15/src/planar/layouts.ts": "6fabfc0ba91c740ac08d4e59b384862b44d6f9dc561ac8adcebcd10f10913461",
         "packages/frame-oversized/src/index.ts": "d1180cd57d17292e6e63aee35a519162204166cc48f57243f47882db0510b9b5"
       },
-      "head": "e3cf61d0e767060baa8af58fdc9ce2d778131ee3",
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
       "outcome": "no-change",
-      "reason": "The schema it cites gains fields for hosts and augments, which it doesn't restate. The tears, note and tag were traced from averaged scans and drawn at the sheet's size as its steps say, so its method, scripts and scores still hold.",
+      "reason": "The schema it cites gains layouts and fields for conspiracies, attractions and contraptions, which it doesn't restate. The attraction and the contraption's shield were fitted to averaged scans and drawn at the sheet's size as its steps say, so its method, scripts and scores still hold.",
       "evidence": [
-        "Compared: packages/frame-kit/src/schema/frame.ts at e3cf61d0e767060baa8af58fdc9ce2d778131ee3",
+        "Compared: packages/frame-kit/src/schema/frame.ts at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
         "Compared: packages/frame-kit/skills/redraw-from-print/SKILL.md"
       ]
     },
@@ -29589,6 +29589,318 @@
       "reason": "The new fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the strap, which is an enlarged average because nothing covers it on the 28 scans it comes from.",
       "evidence": [
         "Changed: packages/frame-m15/src/host/typeTear.webp at e3cf61d0e767060baa8af58fdc9ce2d778131ee3",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/attraction/config.ts": {
+      "fingerprint": "40b0690e325093b932404b2d6cff1eb2a2922f91542fc0b3208f405840c78c7e",
+      "snapshot": {
+        "packages/frame-m15/src/attraction/config.ts": "90dad9e14a9a1b571fc30239e3265d861c1a6a90794fd27b006befe46becf612"
+      },
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+      "outcome": "no-change",
+      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/attraction/config.ts at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/attraction/frame.webp": {
+      "fingerprint": "8f57926652073ebfae264a39187575fa18f33894a4d95a076984fd89511c227d",
+      "snapshot": {
+        "packages/frame-m15/src/attraction/frame.webp": "dc131b2affe35aa6f3a4bd8a6cf21374097f2238f330d8352fe13bef1fb641e4"
+      },
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+      "outcome": "no-change",
+      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/attraction/frame.webp at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/attraction/lights/1.webp": {
+      "fingerprint": "a1397859ab35ea9f592cf7a789e6393f8e529ec4bfc059c94aa3aa19afab1a35",
+      "snapshot": {
+        "packages/frame-m15/src/attraction/lights/1.webp": "1f09a6afb144f85de507604d2be1c97422932d85ce47f6f25cc1aeefefeb28f0"
+      },
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+      "outcome": "no-change",
+      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/attraction/lights/1.webp at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/attraction/lights/2.webp": {
+      "fingerprint": "eb3accc199388c0f9c0c0cf90223acd5110d9e7130936d1279e3a3374dd3f65d",
+      "snapshot": {
+        "packages/frame-m15/src/attraction/lights/2.webp": "13bfa08d9fe678d1e81732f7e100ee0f0c052547e47bae6e632c0af35f684b95"
+      },
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+      "outcome": "no-change",
+      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/attraction/lights/2.webp at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/attraction/lights/3.webp": {
+      "fingerprint": "53845660ec640358596df8599f8f2421b35428bc2fb4006064e0a45e910ccc80",
+      "snapshot": {
+        "packages/frame-m15/src/attraction/lights/3.webp": "f5204f7d0e8bda3382c14b952c0a6d72cc3f2d99223419a550fd5a0945cf4dd2"
+      },
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+      "outcome": "no-change",
+      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/attraction/lights/3.webp at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/attraction/lights/4.webp": {
+      "fingerprint": "c9ed867117fbe3a00477dfe8f5754f1b0ec35ddddfaf63106290a65d74178aad",
+      "snapshot": {
+        "packages/frame-m15/src/attraction/lights/4.webp": "2700de6b34e7a79e4e0ab5db88fe4cdf9780816e9c06992af230105cc845854e"
+      },
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+      "outcome": "no-change",
+      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/attraction/lights/4.webp at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/attraction/lights/5.webp": {
+      "fingerprint": "e3a345fa34ee6fd0faac61bc622d77157cde295e57d3e3da22b1ad46d016314c",
+      "snapshot": {
+        "packages/frame-m15/src/attraction/lights/5.webp": "4fc8ddf48cf42a0cff5e7926fbbbbd08bc2fb410bb43417021028bdd3f6edb90"
+      },
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+      "outcome": "no-change",
+      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/attraction/lights/5.webp at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/attraction/lights/6.webp": {
+      "fingerprint": "d0ff9b9aed1e3df2f6a0b0811f4ceda2d5e267d074b08187c3b0ce9b6b4cbbd4",
+      "snapshot": {
+        "packages/frame-m15/src/attraction/lights/6.webp": "18afa34010ca4dc5b0536880ea1e66eb06e7572240473655bd2d04adaeb6cdd4"
+      },
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+      "outcome": "no-change",
+      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/attraction/lights/6.webp at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/attraction/lights/index.ts": {
+      "fingerprint": "818b4296da6a18ef048aa7634440c4f3e1ee1acd8af59e6d107a9fa360f8d6e0",
+      "snapshot": {
+        "packages/frame-m15/src/attraction/lights/index.ts": "cc85d086cbe57b0088e3d40f4652c54b857868458d97949fc95b3d6358e3bf18"
+      },
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+      "outcome": "no-change",
+      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/attraction/lights/index.ts at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/attraction/masks/border.png": {
+      "fingerprint": "e6c499ada741bfa741b793e273b158f6851e11d54b30ce15d2badde14f845118",
+      "snapshot": {
+        "packages/frame-m15/src/attraction/masks/border.png": "345f68f923ad95d504dcd5ce6c644563eb13a5d9e71b138a6f71118dc2f3d568"
+      },
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+      "outcome": "no-change",
+      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/attraction/masks/border.png at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/attraction/masks/index.ts": {
+      "fingerprint": "9c469307766fd38e7675c6232b4229e608442756fbdee40e7348389d8fa6d398",
+      "snapshot": {
+        "packages/frame-m15/src/attraction/masks/index.ts": "15485db13464629a14942bcef3ecc17bbf029de728abd5d25612f9eb24ad911c"
+      },
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+      "outcome": "no-change",
+      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/attraction/masks/index.ts at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/attraction/masks/noBorder.png": {
+      "fingerprint": "0fb4d0021160d026cec0fd804e5f4a8f64f96e00318a1125c235929ee52211bd",
+      "snapshot": {
+        "packages/frame-m15/src/attraction/masks/noBorder.png": "f3364e0a2d6e4784b1acdf7f20c2cf71372bcbc0d3e7892d5dc62898ed36beb3"
+      },
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+      "outcome": "no-change",
+      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/attraction/masks/noBorder.png at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/conspiracy/a.webp": {
+      "fingerprint": "89ae77f57ad448648bf13adf5e8dfabe966d4f887e72853a884d1ed11439b7d5",
+      "snapshot": {
+        "packages/frame-m15/src/conspiracy/a.webp": "024e041ed60225670ceb1f291682220a01022e473815ae5000af0455e35369e9"
+      },
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+      "outcome": "no-change",
+      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/conspiracy/a.webp at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/conspiracy/b.webp": {
+      "fingerprint": "2ba31f2e178b88da09061ac349182de7190fc060a007a5861dd0e33382c953ca",
+      "snapshot": {
+        "packages/frame-m15/src/conspiracy/b.webp": "6b074ad64f3de4a3c361d5495f4d229579df77077394923b547e2e78a54e4b70"
+      },
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+      "outcome": "no-change",
+      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/conspiracy/b.webp at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/conspiracy/base.ts": {
+      "fingerprint": "e83401a258a5ab9ddf9ef0d85aabaa3522fe3151aaf2f02f32a818856b757c25",
+      "snapshot": {
+        "packages/frame-m15/src/conspiracy/base.ts": "5fce9c4c790aef19f929f63d1456b8c3776403dd92015b62f6189b7678cea0df"
+      },
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+      "outcome": "no-change",
+      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/conspiracy/base.ts at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/conspiracy/config.ts": {
+      "fingerprint": "f2007d381923b773823500db62a2bbce81b12d8b2ec6c1f40e127edc748a0562",
+      "snapshot": {
+        "packages/frame-m15/src/conspiracy/config.ts": "3cb192a5bce51cd98def5908bc59c4a84ae2c1f2d639e8712fdf6f185015ac23"
+      },
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+      "outcome": "no-change",
+      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/conspiracy/config.ts at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/conspiracy/g.webp": {
+      "fingerprint": "57a081d532175ab1f749d824b2a8cb1210948c15f689f27f94021ad45033276b",
+      "snapshot": {
+        "packages/frame-m15/src/conspiracy/g.webp": "4e76e6f8fd7b7480901ac1c028b3365e2ebf1de46a4c77cb2731188e19b7dba7"
+      },
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+      "outcome": "no-change",
+      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/conspiracy/g.webp at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/conspiracy/m.webp": {
+      "fingerprint": "1e2654e5f2585617800b833f8b78ad96dbe6e12085cf1ed40719f820582f0c84",
+      "snapshot": {
+        "packages/frame-m15/src/conspiracy/m.webp": "bc09b65a70fa2fdc29e20345f79e8ec1a72d1d348ffb0baff46ac4157e2fdb95"
+      },
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+      "outcome": "no-change",
+      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/conspiracy/m.webp at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/conspiracy/r.webp": {
+      "fingerprint": "753d719d89d0541df50d66a20fb994fc80d7cdcb7d0db5a74927a68bcd2b7c69",
+      "snapshot": {
+        "packages/frame-m15/src/conspiracy/r.webp": "24fc29f4b009ae25ab4f4300225096002f822a4ea2588129ef34853049182f96"
+      },
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+      "outcome": "no-change",
+      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/conspiracy/r.webp at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/conspiracy/seal.webp": {
+      "fingerprint": "9773808f0a271106af0fc9530effb8d60aef62d6cca0cda67c31ed8feee75665",
+      "snapshot": {
+        "packages/frame-m15/src/conspiracy/seal.webp": "254409406d6569025ee006d1e089dec87bb730664467bc0961bf50b11cdf10ea"
+      },
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+      "outcome": "no-change",
+      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/conspiracy/seal.webp at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/conspiracy/u.webp": {
+      "fingerprint": "0460c01c37e88b25239a127d8d58cbce079ef08646ef9b58502c156461d0f76b",
+      "snapshot": {
+        "packages/frame-m15/src/conspiracy/u.webp": "fb03318f230d77e4cca596c487ae08ffd16b422d0cfb39c3428776a2a28a0b9a"
+      },
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+      "outcome": "no-change",
+      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/conspiracy/u.webp at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/conspiracy/w.webp": {
+      "fingerprint": "d2a7ca6aa800826271083e2ccac7a124afe58f45dda7b91bc6739678e88f1c71",
+      "snapshot": {
+        "packages/frame-m15/src/conspiracy/w.webp": "a1e3ac3b6cdc912fca367e34dd95059e0c556f05456549c35bfc699cc4d30d4c"
+      },
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+      "outcome": "no-change",
+      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/conspiracy/w.webp at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/contraption/config.ts": {
+      "fingerprint": "a9ededf432734d167bb914780c0d22bd386ed1497d26121a29534fdbb0dcdf6e",
+      "snapshot": {
+        "packages/frame-m15/src/contraption/config.ts": "b12a6ec1bae07b9d9127b7c32de3a16d3cb5cb44fc5e34aea8430fdda0329210"
+      },
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+      "outcome": "no-change",
+      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/contraption/config.ts at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/contraption/frame.webp": {
+      "fingerprint": "38fca37f98e828de4590911adc5c5d4a22a07a7c6259e91fba82bce8fafc6da6",
+      "snapshot": {
+        "packages/frame-m15/src/contraption/frame.webp": "14a6177cfd9eb969b8357642bad1555610007241778778767c41fa02096f38b7"
+      },
+      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+      "outcome": "no-change",
+      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/contraption/frame.webp at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
         "Compared: packages/frame-kit/skills"
       ]
     }
