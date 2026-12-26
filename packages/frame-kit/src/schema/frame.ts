@@ -216,6 +216,14 @@ export const CollectorInfoBoxSchema = TextBoxSchema.extend({
    * `retroCollectorInfoLines`.
    */
   lines: z.array(CollectorInfoLineSchema).readonly().optional(),
+  /**
+   * Whether the box turns with its set (see `rotation` on `CardBoxesSchema`),
+   * so it is measured on the turned sheet as the set's other boxes are. Left
+   * out, it is upright on the unturned sheet: a battle and a split card print
+   * their collector line along the sheet's bottom edge, but a plane prints
+   * its along the bottom edge the card has once it is turned.
+   */
+  turned: z.boolean().optional(),
 });
 
 export type CollectorInfoBox = z.infer<typeof CollectorInfoBoxSchema>;
@@ -264,10 +272,10 @@ export const CardBoxesSchema = z.object({
    * everywhere else. At 90 or 270 the default sheet is therefore 4440 wide and
    * 3264 tall. The art is drawn turned with the set.
    *
-   * `collectorInfo` is the exception: a card prints it upright along the
-   * sheet's bottom edge whichever way the text above it reads, so it is always
-   * measured on the unturned sheet. Frame art and masks never turn either —
-   * they are the sheet as printed.
+   * `collectorInfo` is the exception: most cards print it upright along the
+   * sheet's bottom edge whichever way the text above it reads, so it is
+   * measured on the unturned sheet unless it says it is `turned`. Frame art
+   * and masks never turn either — they are the sheet as printed.
    */
   rotation: RotationSchema.optional(),
   art: BoundsSchema,
@@ -761,6 +769,53 @@ export const defaultStationConfig: StationRenderConfig = {
 };
 
 /**
+ * Configuration for a plane's text box: its rules, then its chaos ability
+ * ("Whenever chaos ensues, …") in a band across the foot of the box, beside
+ * the chaos symbol. Frame templates provide this via
+ * `LayoutConfig.planarConfig`, on a `planar` layout with an `abilities` box.
+ * A phenomenon has no chaos ability, so its rules have the box to themselves.
+ *
+ * The column is spaced by `sectionConfig.spacing`, the chaos ability by its
+ * `marked` and `lastBelow`.
+ */
+export const PlanarRenderConfigSchema = z.object({
+  /**
+   * How far the chaos ability's text starts in from the abilities box's left
+   * edge, in px.
+   */
+  textPaddingX: z.number(),
+  /** The same for the rules above it. */
+  staticTextPaddingX: z.number(),
+  /**
+   * The chaos symbol, drawn from the app's mana font in the text's color and
+   * centered down the band: how far right of the abilities box's left edge its
+   * middle is, and how wide it is, in px.
+   */
+  symbol: z.object({ x: z.number(), width: z.number().positive() }),
+  /**
+   * The tint painted behind the chaos ability, over the frame and under the
+   * text, from where the space below the rules ends down to the foot of the
+   * box. It is cut to the layout's `rules` mask or, without one, to the
+   * abilities box. Left out, there is no band.
+   */
+  bandBacking: z
+    .object({ color: z.string(), opacity: z.number().min(0).max(1) })
+    .optional(),
+});
+
+export type PlanarRenderConfig = z.infer<typeof PlanarRenderConfigSchema>;
+
+/**
+ * Default planar render config values, used when a frame template does not
+ * provide its own.
+ */
+export const defaultPlanarConfig: PlanarRenderConfig = {
+  textPaddingX: 300,
+  staticTextPaddingX: 0,
+  symbol: { x: 130, width: 190 },
+};
+
+/**
  * Where one of a layout's fixed dividers goes: the frame's `sectionDivider`,
  * drawn `length` long from (`x`, `y`) — rightwards for a horizontal one,
  * downwards for a vertical one, turned a quarter. `x`, `y` is on the line's
@@ -1023,6 +1078,7 @@ export const LayoutConfigSchema = z.object({
   sagaConfig: SagaRenderConfigSchema.optional(),
   sectionConfig: SectionRenderConfigSchema.optional(),
   stationConfig: StationRenderConfigSchema.optional(),
+  planarConfig: PlanarRenderConfigSchema.optional(),
   /**
    * Dividers that stay put whatever the card says — an inset spell's rules
    * set off from its name and type line, and the inset from the card's own
@@ -1207,6 +1263,9 @@ export const TemplateConfigSchema = z.object({
   // template setting; see `getLayoutConfig`. A layout's own select setting
   // can name one too, for that layout alone: Borderless's "Adventure" setting
   // set to "inset" draws an Adventure from `alternateLayouts.inset.adventure`.
+  // A layout's own boolean setting names one by its key: Oversized's
+  // `useUniversesBeyondPlanes`, turned on, draws a plane from
+  // `alternateLayouts.useUniversesBeyondPlanes.planar`.
   // The frame variant wins where both name a config for the card's layout.
   // Failing both, a variant named for the card's double-faced frame effect
   // (`DFC_ICON_EFFECTS`) draws it: `alternateLayouts.originpwdfc.transform_planeswalker` is M15's
