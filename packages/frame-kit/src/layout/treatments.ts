@@ -58,32 +58,50 @@ const BASIC_LAND_COLORS = {
 
 /**
  * The rules of a land that taps for one mana, "({T}: Add {G}.)", in any
- * language, or the one symbol some old printings have on Scryfall for it.
+ * language, or the one symbol some old printings have on Scryfall for it. The
+ * color is captured. Nothing but one sentence's words may be around the symbol:
+ * another cost, or a second effect, is text of the land's own.
  */
 const ONE_MANA =
-  /^(?:\(?\{T\}[^(){}\n]*\{[WUBRGC]\}[^(){}\n]*\)?|\{?[WUBRGC]\}?)$/i;
+  /^(?:\(?\{T\}\s*[:：][^(){}\d\n.,;。，；]*\{([WUBRGC])\}[^(){}\d\n.,;。，；]*[.。]?\)?|\{?([WUBRGC])\}?)$/i;
+
+/** What parts a type line's subtypes from its types, however it was typed. */
+const TYPE_DASH = /—|\s[–-]\s/;
+
+const isManaColor = (
+  color: string | undefined,
+): color is "w" | "u" | "b" | "r" | "g" | "c" =>
+  color !== undefined && "wubrgc".includes(color);
 
 /**
- * Which of `frameAssets.basicLandMark` a card has in its text box: the color a
- * basic land makes, `c` for one with no basic land type (Wastes), or
- * `undefined` for any other card. A basic land with rules or flavor text of its
- * own has none, as the text goes where the symbol would.
+ * Which of `frameAssets.basicLandMark` a card has in its text box: the color its
+ * rules say it makes, or else its basic land type's, `c` for one with no
+ * subtype (Wastes), or `undefined` for any other card. A basic land with rules
+ * or flavor text of its own has none, as the text goes where the symbol would.
  */
 export function basicLandMarkColor({
   typeLine,
   oracleText = "",
   flavorText = "",
 }: BasicLandSource): FrameColor | undefined {
-  const [supertypes = "", subtypes = ""] = typeLine.split("—");
+  const [supertypes = "", subtypes = ""] = typeLine.split(TYPE_DASH);
   if (!/\bbasic\b/i.test(supertypes) || !/\bland\b/i.test(supertypes)) {
     return undefined;
   }
   const rules = oracleText.trim();
-  if ((rules !== "" && !ONE_MANA.test(rules)) || flavorText.trim() !== "") {
+  const oneMana = ONE_MANA.exec(rules);
+  if ((rules !== "" && !oneMana) || flavorText.trim() !== "") {
     return undefined;
+  }
+  const made = (oneMana?.[1] ?? oneMana?.[2])?.toLowerCase();
+  if (isManaColor(made)) {
+    return made;
   }
   const colors = Object.entries(BASIC_LAND_COLORS).flatMap(([type, color]) =>
     new RegExp(`\\b${type}\\b`, "i").test(subtypes) ? [color] : [],
   );
-  return colors.length > 1 ? undefined : (colors[0] ?? "c");
+  if (colors.length === 0) {
+    return subtypes.trim() === "" ? "c" : undefined;
+  }
+  return colors.length > 1 ? undefined : colors[0];
 }

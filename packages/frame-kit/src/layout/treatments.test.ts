@@ -54,6 +54,10 @@ describe("basicLandMarkColor", () => {
     ["Basic Land — Mountain", "({T}: Добавьте {R}.)", "r"],
     ["Basic Snow Land — Forest", "G", "g"],
     ["Basic Land", "{T}: Add {C}.", "c"],
+    ["Basic Land — Forest", "({T}：{G}を加える。)", "g"],
+    ["Basic Land - Forest", "", "g"],
+    ["Basic Land – Forest", "", "g"],
+    ["Basic Land — Cave", "({T}: Add {G}.)", "g"],
   ])("gives %s with %j its symbol", (typeLine, oracleText, color) => {
     expect(basicLandMarkColor({ typeLine, oracleText })).toBe(color);
   });
@@ -75,6 +79,22 @@ describe("basicLandMarkColor", () => {
     ).toBeUndefined();
     expect(
       basicLandMarkColor({ typeLine, flavorText: "Quiet, but for the owls." }),
+    ).toBeUndefined();
+  });
+
+  it.each([
+    "{T}: Add {G}. You gain 1 life.",
+    "{T}, Pay 1 life: Add {G}.",
+    "{T}: Add {G}, then scry 1.",
+  ])("gives none to a basic land that also says %j", (oracleText) => {
+    expect(
+      basicLandMarkColor({ typeLine: "Basic Land — Forest", oracleText }),
+    ).toBeUndefined();
+  });
+
+  it("gives none to a basic land whose color it can't tell", () => {
+    expect(
+      basicLandMarkColor({ typeLine: "Basic Land — Cave" }),
     ).toBeUndefined();
   });
 

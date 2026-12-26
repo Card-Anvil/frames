@@ -179,6 +179,48 @@ describe("tintColor", () => {
   });
 });
 
+describe("paintedFor an artifact tag", () => {
+  const image = (src: string, frameColor: "a" | "l"): TintedImage => ({
+    src,
+    x: 0,
+    y: 0,
+    color: "#ffffff",
+    when: { frameColor },
+  });
+  const type = {
+    x: 0,
+    y: 0,
+    width: 10,
+    height: 10,
+    fontSize: 10,
+    color: "black",
+    overrides: [
+      { when: { frameColor: "l" as const }, style: { color: "white" } },
+    ],
+  };
+
+  it("keeps its images that hold, and styles its type line", () => {
+    const painted = paintedFor(
+      {
+        artifactTag: {
+          images: [image("a.png", "a"), image("l.png", "l")],
+          type,
+        },
+      },
+      { border: "default", settings: {}, frameColor: "l" },
+    );
+    expect(painted.artifactTag.images.map(({ src }) => src)).toEqual(["l.png"]);
+    expect(painted.artifactTag.type).toEqual({
+      x: 0,
+      y: 0,
+      width: 10,
+      height: 10,
+      fontSize: 10,
+      color: "white",
+    });
+  });
+});
+
 describe("paintedFor", () => {
   const symbol = (set: string): TintedImage => ({
     src: `${set}.svg`,

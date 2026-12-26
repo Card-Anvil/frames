@@ -7,7 +7,11 @@ import type {
   OpacityStop,
   Tint,
 } from "../schema/paint.js";
-import { type OverrideState, overrideMatches } from "./boxOverrides.js";
+import {
+  type OverrideState,
+  overrideMatches,
+  resolveTextBox,
+} from "./boxOverrides.js";
 import { type RgbColor, parseNormalizedCssColor } from "./color.js";
 import {
   COLOR_LETTERS,
@@ -189,10 +193,15 @@ export function gradientOffsetY(
 
 /**
  * A layout as one render paints it: only the gradients and tinted images
- * whose `when` holds for `state`. Everything else passes through untouched.
+ * whose `when` holds for `state`, its artifact tag's among them, and that tag's
+ * type line with its `overrides` merged in. Everything else passes through
+ * untouched.
  */
 export function paintedFor<
-  Config extends Pick<LayoutConfig, "gradients" | "tintedImages">,
+  Config extends Pick<
+    LayoutConfig,
+    "gradients" | "tintedImages" | "artifactTag"
+  >,
 >(config: Config, state: OverrideState): Config {
   const holds = ({ when }: { when?: RenderCondition | undefined }) =>
     when === undefined || overrideMatches(when, state);
@@ -201,6 +210,15 @@ export function paintedFor<
     ...(config.gradients && { gradients: config.gradients.filter(holds) }),
     ...(config.tintedImages && {
       tintedImages: config.tintedImages.filter(holds),
+    }),
+    ...(config.artifactTag && {
+      artifactTag: {
+        ...config.artifactTag,
+        images: config.artifactTag.images.filter(holds),
+        ...(config.artifactTag.type && {
+          type: resolveTextBox(config.artifactTag.type, state),
+        }),
+      },
     }),
   };
 }
