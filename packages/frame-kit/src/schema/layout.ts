@@ -89,6 +89,9 @@ const customLayouts = SCRYFALL_LAYOUTS.flatMap((layout) =>
  * `case` is a layout Scryfall returns for Case cards (e.g. Case of the Burning
  * Masks), listed here rather than in `SCRYFALL_LAYOUTS` for the reason
  * `prepare` is: `@scryfall/api-types` predates it.
+ *
+ * `sticker_sheet` is a sheet of stickers (Unfinity's and later ones), which
+ * Scryfall files under `normal`. A frame draws it through `stickerConfig`.
  */
 export const additionalLayouts = [
   "saga_creature",
@@ -100,6 +103,7 @@ export const additionalLayouts = [
   "split_fuse",
   "room",
   "case",
+  "sticker_sheet",
 ] as const;
 
 export const layouts = [

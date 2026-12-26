@@ -237,6 +237,30 @@ fitted to its own box. A layout that never has a set symbol says so with
 See `packages/frame-m15/src/vanguard`, which draws the printed frame and Magic
 Online's.
 
+### Sticker sheets
+
+A `sticker_sheet` layout has no name, type line or rules of its own. What it draws
+is the stickers a card carries, and **`stickerConfig`** says how:
+
+| Member           | What it is                                                               |
+| ---------------- | ------------------------------------------------------------------------ |
+| `library`        | Every piece of art a sheet can use, with an id, a name and its printings |
+| `words`          | The names, abilities and power and toughness to offer beside it          |
+| `art`            | Its white border, how far inside that is cut, and where art starts       |
+| `names`          | The row the names are centered in                                        |
+| `abilities`      | The box the abilities share, and the ticket prices beside it             |
+| `powerToughness` | A box, a cut and a price for each                                        |
+| `tile`           | What is drawn under words moved out of their place                       |
+
+A library's art is a transparent image with no border. Card Anvil draws the white
+border and the cut line from its outline, and saves the same lines for a cutting
+machine when the layout's `cutFile` setting asks for them. A card keeps the ids of
+the art on it, so never change one, or take one out.
+
+The names in `alternateLayouts` may be a set's code, as well as a setting's value:
+a card from that set takes that layout when no setting picks another. The sheets of
+Secret Lair and Theros do that. See `packages/frame-m15/src/stickerSheet`.
+
 ### Rules printed in parts
 
 A mutate card, a prototype and a leveler each print some of their rules apart
