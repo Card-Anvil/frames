@@ -16,6 +16,7 @@ export { levelerLayoutConfig } from "./leveler/config";
 export { mdfcLayoutConfig } from "./mdfc/config";
 export { mutateLayoutConfig } from "./mutate/config";
 export { omenLayoutConfig } from "./omen/config";
+export { type PlanarArt, planarLayouts } from "./planar/layouts";
 export {
   planeswalkerAbilityIcons,
   planeswalkerLayoutConfig,
