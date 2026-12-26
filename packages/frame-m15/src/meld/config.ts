@@ -28,16 +28,17 @@ const blackOnColorless = {
   when: { frameColor: "c" },
   style: { color: "black" },
 } as const;
-const blackOnLightBars = {
-  when: { frameColor: ["c", "l"] },
+const blackOnColorlessLand = {
+  when: { frameColor: "l", pinlines: "l" },
   style: { color: "black" },
 } as const;
+const blackOnLightBars = [blackOnColorless, blackOnColorlessLand];
 
 const resultBoxes: CardBoxes = {
   ...regular.boxes,
   art: seeThroughArt,
-  title: { ...darkBoxes.title, overrides: [blackOnLightBars] },
-  type: { ...darkBoxes.type, overrides: [blackOnLightBars] },
+  title: { ...darkBoxes.title, overrides: blackOnLightBars },
+  type: { ...darkBoxes.type, overrides: blackOnLightBars },
   ...(darkBoxes.pt && {
     pt: { ...darkBoxes.pt, overrides: [blackOnColorless] },
   }),
@@ -76,8 +77,9 @@ export const meldLayoutConfig: LayoutConfig = {
   },
   backBoxes: resultBoxes,
   backFrameAssets: {
-    ...omit(regular.frameAssets, ["land", "nyx", "titleNyx"]),
+    ...omit(regular.frameAssets, ["nyx", "titleNyx"]),
     base: resultBase,
+    land: resultBase,
     pt: { ...darkPt, c: pt.c },
     crown: { base: resultCrowns },
   },
