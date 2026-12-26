@@ -66,6 +66,11 @@ export const meldPlaneswalkerLayoutConfig: LayoutConfig = {
   tallMasks,
   // Urza's five abilities have badges about two thirds the size of others'.
   ...(planeswalkerConfig && {
-    planeswalkerConfig: { ...planeswalkerConfig, tallBadgeScale: 0.65 },
+    planeswalkerConfig: {
+      ...planeswalkerConfig,
+      tallBadgeScale: 0.65,
+      // Under the tall box's 68.75, or its text could never shrink to fit.
+      minFontSize: 50,
+    },
   }),
 };
