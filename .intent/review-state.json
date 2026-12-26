@@ -26,7 +26,7 @@
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "0abf297fab6c857723233492bb67edd66b07c79ea4593f0740d92138acbd48c8",
+      "fingerprint": "6dec323f7e0ea664fb1103db0ad9cb4fdef3d1cc413a2605318e4a20fca835c1",
       "snapshot": {
         "_artifacts/domain_map.yaml": "3b8090731fd8276ebcd564719eb14b05311fe2da96193db43ed526eb825609d4",
         "_artifacts/skill_spec.md": "43aeebf633ede058517f6e1b8ea6aa788522fc730cf775017eb8a9d04e5e061b",
@@ -52,15 +52,14 @@
         "packages/frame-kit/src/schema/frame.ts": "1a7b58edf8348bea068c8d6765ee9479925d436c582caf72351eaed46b68159b",
         "packages/frame-m15/src/planar/config.ts": "e57924b1e8598eeae1c422a2eea061ca8ac2c31da354a7e0aa64e4f0365e64ea",
         "packages/frame-m15/src/planar/layouts.ts": "6fabfc0ba91c740ac08d4e59b384862b44d6f9dc561ac8adcebcd10f10913461",
-        "packages/frame-oversized/src/index.ts": "887bf5e1883823b1f2cf25bef5728b15b8288ada6d6c71117dc8021e1fa3d420"
+        "packages/frame-oversized/src/index.ts": "6afb3a42d6eb28466a0aaa7e98dd96ebeb07f69c69141d1f01f9d1135a123bcf"
       },
-      "head": "ff24478b9ca52202a2da5092f5ab6bbde7de41a1",
-      "outcome": "updated",
-      "reason": "New skill for making a frame's art from scans of printed cards, with its planning records. Its self-test passes, and its scripts were run on the 86 plane scans behind the shipped art.",
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The Oversized index now lists schemes beside planes. The scheme art was made by following this skill, and its steps, scripts and score table held as written.",
       "evidence": [
-        "Added: packages/frame-kit/skills/redraw-from-print/SKILL.md at ff24478b9ca52202a2da5092f5ab6bbde7de41a1",
-        "Ran: packages/frame-kit/skills/redraw-from-print/scripts/selftest.py, all passed",
-        "Compared: the shipped title outline and stone against print, in _artifacts/skill_spec.md"
+        "Compared: packages/frame-oversized/src/index.ts at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills/redraw-from-print/SKILL.md"
       ]
     },
     "source:.prettierignore": {
@@ -76,15 +75,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "6db8e218f228a6c7c1406864d7d921f11bc95442fe8bacc87a74cd564fe775c9",
+      "fingerprint": "f8499462a32ce9803ccd2c35562bb5649c86c59ac4bbb769f2d17cd43c610a8e",
       "snapshot": {
-        "README.md": "9e54b94840058a89edc3bb633848cf04acdbff6e884c6d6a22a39423fe4d253c"
+        "README.md": "271e88a2d687845423272b50ee40b5c62030ad3defdb98c136e09e287f93b167"
       },
-      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
       "outcome": "no-change",
-      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
       "evidence": [
-        "Changed: README.md at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Changed: README.md at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -6221,15 +6220,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/coverage.ts": {
-      "fingerprint": "13ebb36e7497dca2aabfa6b319acf60d6441e74c109068605038d1900d8e73bb",
+      "fingerprint": "23092e4bd0abd7b76ad48ded9d4375459ba679346200c4a38c6d3c6d2d60d1bd",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "4345d92cbe08e7893476410115cc3a270c33370337fd3f42514fa140f78fe6ce"
+        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "0cef950096517fef79ce864214ac57c3926fb7d6cacd1af89311d01add90f38e"
       },
-      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
       "outcome": "no-change",
-      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -6702,15 +6701,15 @@
       ]
     },
     "source:packages/frame-m15/src/index.ts": {
-      "fingerprint": "7208be9335e10dd0da9e444275d1e57de83b67f45c7f9be6247f9441bb64d580",
+      "fingerprint": "c76bb827b3ac6948a9b86f70756fd27c2f3c232cfde15c8e208a388967427b68",
       "snapshot": {
-        "packages/frame-m15/src/index.ts": "f400eb26b1ef1dcf2da635f9627cb51df73f543265154b1d628842862c176bfb"
+        "packages/frame-m15/src/index.ts": "3278cec0bcf2dd53e8199a8687987ede34a38666d32f2940fb975352f6195db5"
       },
-      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
       "outcome": "no-change",
-      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.ts at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Changed: packages/frame-m15/src/index.ts at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -11803,15 +11802,15 @@
       ]
     },
     "source:packages/frame-m15/src/extend.ts": {
-      "fingerprint": "c656a8942be5cfc964ca89a41bc4d16a407397c7105f579f825855503d88cb16",
+      "fingerprint": "ede1a45514a38f7ed667eaac2fc49fa64e0e803536499012ce3924ce45d4a665",
       "snapshot": {
-        "packages/frame-m15/src/extend.ts": "507bcc26251269a89a2c9f9159316f96c960167750b1746a065a84c7810a2e85"
+        "packages/frame-m15/src/extend.ts": "faac59196aff6704c5a227c98513555af4a7fa8a701322502b6987721e0cf41e"
       },
-      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
       "outcome": "no-change",
-      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
       "evidence": [
-        "Changed: packages/frame-m15/src/extend.ts at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Changed: packages/frame-m15/src/extend.ts at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -25028,15 +25027,15 @@
       ]
     },
     "source:packages/frame-oversized/src/index.test.ts": {
-      "fingerprint": "23330f6aea06b3e8260b18690481f26ffe46c9522b44d0fc6c039af69f5d863a",
+      "fingerprint": "53c36a9c22cc64faa2572a9c0347005499afe29f4d72b4bf9368273147220b21",
       "snapshot": {
-        "packages/frame-oversized/src/index.test.ts": "e8cc58bcd07c488c135702b4118bc9272eda0180737bf7cb2d179ef117c91539"
+        "packages/frame-oversized/src/index.test.ts": "bdf466464d7c5decf26b5bd6c78172128b8a9af9dfcad3fe5bd8523b29277e87"
       },
-      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
       "outcome": "no-change",
-      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
       "evidence": [
-        "Changed: packages/frame-oversized/src/index.test.ts at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Changed: packages/frame-oversized/src/index.test.ts at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -25573,7 +25572,7 @@
       ]
     },
     "skill:packages/frame-kit/skills/redraw-from-print/SKILL.md": {
-      "fingerprint": "f08667fe84db7be642b9009cef8fc0a838a5f0e718d27fdedd40ed89ea4633eb",
+      "fingerprint": "6fbda8555ebbfce0b8f692f35e0af49f2e781262eca33498cc2832488917af84",
       "snapshot": {
         "packages/frame-kit/skills/redraw-from-print/SKILL.md": "192c2a1310c32265e2dd0a2aec436647603fca9c056973ce054a824fdd1df095",
         "packages/frame-kit/skills/redraw-from-print/references/textures.md": "9b78d171ac711d4125f3c63d9381463ee64691cc2b13e9a4a8c3aac4075b695f",
@@ -25584,15 +25583,755 @@
         "packages/frame-kit/src/schema/frame.ts": "1a7b58edf8348bea068c8d6765ee9479925d436c582caf72351eaed46b68159b",
         "packages/frame-m15/src/planar/config.ts": "e57924b1e8598eeae1c422a2eea061ca8ac2c31da354a7e0aa64e4f0365e64ea",
         "packages/frame-m15/src/planar/layouts.ts": "6fabfc0ba91c740ac08d4e59b384862b44d6f9dc561ac8adcebcd10f10913461",
-        "packages/frame-oversized/src/index.ts": "887bf5e1883823b1f2cf25bef5728b15b8288ada6d6c71117dc8021e1fa3d420"
+        "packages/frame-oversized/src/index.ts": "6afb3a42d6eb28466a0aaa7e98dd96ebeb07f69c69141d1f01f9d1135a123bcf"
       },
-      "head": "0a776789f431b5ea0bfb46e574b985638c7eb9af",
-      "outcome": "updated",
-      "reason": "New skill for making a frame's art from scans of printed cards, with its planning records. Its self-test passes, and its scripts were run on the 86 plane scans behind the shipped art.",
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The Oversized index now lists schemes beside planes. The scheme art was made by following this skill, and its steps, scripts and score table held as written.",
       "evidence": [
-        "Added: packages/frame-kit/skills/redraw-from-print/SKILL.md at 0a776789f431b5ea0bfb46e574b985638c7eb9af",
-        "Ran: packages/frame-kit/skills/redraw-from-print/scripts/selftest.py, all passed",
-        "Compared: the shipped title outline and stone against print, in _artifacts/skill_spec.md"
+        "Compared: packages/frame-oversized/src/index.ts at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills/redraw-from-print/SKILL.md"
+      ]
+    },
+    "source:packages/frame-m15/src/scheme/config.ts": {
+      "fingerprint": "36c1949cacf95a11b7fba8734dd61b1a68421cd8cd4da8312281e267cad1cb2e",
+      "snapshot": {
+        "packages/frame-m15/src/scheme/config.ts": "884968ca5dd4318d0f06d8e62f4d316fef809adc6c10cd4f06b006fce37f4818"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/scheme/config.ts at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/scheme/duskmourn/frame.png": {
+      "fingerprint": "fba639a355294248f7ecaac64ec6ca583b795d8129bb12b7c3f737d4cb63491c",
+      "snapshot": {
+        "packages/frame-m15/src/scheme/duskmourn/frame.png": "355bd6503bd989f87e858447dfe951b1bf52b7c21859ad2d9ca356559dc24fd2"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/scheme/duskmourn/frame.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/scheme/duskmourn/masks/border.png": {
+      "fingerprint": "c2a57cac1c65c91711f13a35f9e5dc4e995bb8dd3108dd7cffcc7cd3a0b5b0b9",
+      "snapshot": {
+        "packages/frame-m15/src/scheme/duskmourn/masks/border.png": "6030a31fcf50a7da64832be29170affe7468c39e16e347b7c3f5d1afe74e6314"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/scheme/duskmourn/masks/border.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/scheme/duskmourn/masks/index.ts": {
+      "fingerprint": "bde6058058e6072797623281bd6446763f9327f7096b11a001671350fca48b25",
+      "snapshot": {
+        "packages/frame-m15/src/scheme/duskmourn/masks/index.ts": "0eff19ef13feaf3a1acbaadca1e3d3ba7fbbc4b5877349d4737e7532612e58c0"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/scheme/duskmourn/masks/index.ts at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/scheme/duskmourn/masks/noBorder.png": {
+      "fingerprint": "6fe31b308e5a0b2b1f939c137f1b09ddf26d6e45f4eea827726baca4bbe77f75",
+      "snapshot": {
+        "packages/frame-m15/src/scheme/duskmourn/masks/noBorder.png": "69de4309d5598d86b198787b6ea7d138ab49cd36f506cf7e79b05041b78d3258"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/scheme/duskmourn/masks/noBorder.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/scheme/duskmourn/masks/pinlines.png": {
+      "fingerprint": "9fc0b6449dc1c71bf84be4fd7addfd312ad713e238bf91e0e422c5e6a8a6287f",
+      "snapshot": {
+        "packages/frame-m15/src/scheme/duskmourn/masks/pinlines.png": "427f331bffd0355fff0632ef31f9f75ce739beb374f85454f55071368156428f"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/scheme/duskmourn/masks/pinlines.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/scheme/duskmourn/masks/rules.png": {
+      "fingerprint": "404b9750971b95c4a81a92ca9c8f0329fd19a31af773e32c2c6cc374c5fe340b",
+      "snapshot": {
+        "packages/frame-m15/src/scheme/duskmourn/masks/rules.png": "ad344005eb681d111e6eb48f7d8f01445c9d602d60ed453a41be5b601c0fd0c1"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/scheme/duskmourn/masks/rules.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/scheme/duskmourn/masks/title.png": {
+      "fingerprint": "ab10fb4d4bfbe37448c5b916294bc6ef2dab5e0bbc511f9390cb4caab7ef3670",
+      "snapshot": {
+        "packages/frame-m15/src/scheme/duskmourn/masks/title.png": "725146900310323bd5639fee663c3cc17a8971efada85706f63009a7384a5681"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/scheme/duskmourn/masks/title.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/scheme/duskmourn/masks/titleAndType.png": {
+      "fingerprint": "70f42f8e10970c8dc5ce7c8e8b0a0ea60f0036e2fd67bcbd5ac4862a34c82c5e",
+      "snapshot": {
+        "packages/frame-m15/src/scheme/duskmourn/masks/titleAndType.png": "e32822a0225d02f8cbf9df52c1c82ba94f41649ad39d9c64a1189ea11d0e8f61"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/scheme/duskmourn/masks/titleAndType.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/scheme/duskmourn/masks/type.png": {
+      "fingerprint": "3e7a0720549ae294ba682f903fe67697f7bdc2ef4113abb4b138fdacca883bf1",
+      "snapshot": {
+        "packages/frame-m15/src/scheme/duskmourn/masks/type.png": "596de441140b2f74c73f2753c324ecf0c20aadef39be3a721a47fc0ec073fc80"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/scheme/duskmourn/masks/type.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/scheme/frame.png": {
+      "fingerprint": "ee4db36fc5f42a648f394c2fcf9d00a396953d4083b40780f8edfa07192b675b",
+      "snapshot": {
+        "packages/frame-m15/src/scheme/frame.png": "3678ea7a7dbdd93900a56b62c8b5c7563610fa24f49d18fd5d12891d1a2d07d1"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/scheme/frame.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/scheme/layouts.ts": {
+      "fingerprint": "aca2836499f6caa6e5e41686c377261fdf0f8fa9454f930037fa9f129dc022b8",
+      "snapshot": {
+        "packages/frame-m15/src/scheme/layouts.ts": "a0ca5655b3c26b733100151e9bc6925fe7cba127576a88d0522b73e69ad6fc78"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/scheme/layouts.ts at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/scheme/masks/border.png": {
+      "fingerprint": "66b89889f5012672fc71a90cb10ad044a1ccfbbdc85ab77c5d5755bba7f493f2",
+      "snapshot": {
+        "packages/frame-m15/src/scheme/masks/border.png": "45d6f127a0dae4ce3939a26b35b96e156c8c1b421093ac389a4a4493c8416d35"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/scheme/masks/border.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/scheme/masks/index.ts": {
+      "fingerprint": "38f57a7911cb605fb03bdf8b33c791d6e21deb116a8f072c59f008359afacecb",
+      "snapshot": {
+        "packages/frame-m15/src/scheme/masks/index.ts": "0eff19ef13feaf3a1acbaadca1e3d3ba7fbbc4b5877349d4737e7532612e58c0"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/scheme/masks/index.ts at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/scheme/masks/noBorder.png": {
+      "fingerprint": "2ffbee4a5607254758551605037b8b69290f1f67dc2174ad4713eeb4c0439a77",
+      "snapshot": {
+        "packages/frame-m15/src/scheme/masks/noBorder.png": "9eed50b858b5f1f7ce3b5df71e409afee85ceb52bb7b55fb85f98bb71ae66d16"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/scheme/masks/noBorder.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/scheme/masks/pinlines.png": {
+      "fingerprint": "5ab2b9943408a0013d9fe8511577f5682ae53e984da03f910a6d2c52e361419e",
+      "snapshot": {
+        "packages/frame-m15/src/scheme/masks/pinlines.png": "8d7f321439d2cfc9d2da96de25131b70475ddf0271c6f6337252f63224a14efb"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/scheme/masks/pinlines.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/scheme/masks/rules.png": {
+      "fingerprint": "4c19af32ebde0bf671597f6400a8dc26dee296037330ca44900bffff1c9a47bd",
+      "snapshot": {
+        "packages/frame-m15/src/scheme/masks/rules.png": "d2b994a3cd13d94d09d28ca218ad8c31ff2828add0eabcf250c139469c1bdfc9"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/scheme/masks/rules.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/scheme/masks/title.png": {
+      "fingerprint": "ac3f6f1cd2afd0a17bcc90c37cc16b1bfec14c52f8028d40cb884f1b0ac37abf",
+      "snapshot": {
+        "packages/frame-m15/src/scheme/masks/title.png": "2e5053115b97f5522ce7640a130cd5b01f004a32667f0a35bc183b7967f87d88"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/scheme/masks/title.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/scheme/masks/titleAndType.png": {
+      "fingerprint": "81df17e95222fc8a4b654781a223e2b3ca1693649063baa28c4ee3b9e93c26c1",
+      "snapshot": {
+        "packages/frame-m15/src/scheme/masks/titleAndType.png": "d47164a3f09e2ec9df9162182cf7f2eaaf43df6cd24a23acf0cd33fa1094ede2"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/scheme/masks/titleAndType.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/scheme/masks/type.png": {
+      "fingerprint": "0a2d55a2eb9c441866b04f036f27437d4ea91db54f4466ef34ab7ffdfe9a7e98",
+      "snapshot": {
+        "packages/frame-m15/src/scheme/masks/type.png": "392777f0042574a0f225ccc2d9f86d570b20698d7b3feaa05e4c134ad0fa3c6f"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/scheme/masks/type.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/scheme/nicolBolas/frame.png": {
+      "fingerprint": "d477c983e7a9f59f11dde9e847956643c937cc3236ee22ef6a879fef08d4b161",
+      "snapshot": {
+        "packages/frame-m15/src/scheme/nicolBolas/frame.png": "e228b2ba34ddb810fed0e56adc8c62e3b088cfdbcdacd1a7581e0e03bbc484ff"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/scheme/nicolBolas/frame.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/scheme/nicolBolas/masks/border.png": {
+      "fingerprint": "0c3046f6d7dd2174e6b82c23c5528d30a6e4776ee40d79cfd1f3c535258ef330",
+      "snapshot": {
+        "packages/frame-m15/src/scheme/nicolBolas/masks/border.png": "4082f0a978b6b7acccdea64331780b15297acacc3ba37430fcfcb5d8b538f70b"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/scheme/nicolBolas/masks/border.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/scheme/nicolBolas/masks/index.ts": {
+      "fingerprint": "0160e3208bc8eb3fc4f19ad36c81260f91ec5c048395c9a33c7727a471df4564",
+      "snapshot": {
+        "packages/frame-m15/src/scheme/nicolBolas/masks/index.ts": "0eff19ef13feaf3a1acbaadca1e3d3ba7fbbc4b5877349d4737e7532612e58c0"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/scheme/nicolBolas/masks/index.ts at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/scheme/nicolBolas/masks/noBorder.png": {
+      "fingerprint": "c5f2b735de60ac5d5cb54a8f22cdf52b002afd541eeb958ed27b24ca1e7938f0",
+      "snapshot": {
+        "packages/frame-m15/src/scheme/nicolBolas/masks/noBorder.png": "6cffe8ad91f323a5d4999d89375df01ec359454716071fb207788263148ac051"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/scheme/nicolBolas/masks/noBorder.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/scheme/nicolBolas/masks/pinlines.png": {
+      "fingerprint": "1abde3ffd310981bc06e0851d3b401f0073965640ad1c7f57c6aee5e06851da2",
+      "snapshot": {
+        "packages/frame-m15/src/scheme/nicolBolas/masks/pinlines.png": "2dff75296a571751ec1dbd80b7dd7ff6294658a66454b96a4d9ae6d13900d0d7"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/scheme/nicolBolas/masks/pinlines.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/scheme/nicolBolas/masks/rules.png": {
+      "fingerprint": "d726c09564788e317cc5c78599ba0e3a6c02f7781b7db4fdcb07aecd18c336bf",
+      "snapshot": {
+        "packages/frame-m15/src/scheme/nicolBolas/masks/rules.png": "57324a77b4a70448c2485c6efc539293a450c42de506fc18fc6af4bfa03823b2"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/scheme/nicolBolas/masks/rules.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/scheme/nicolBolas/masks/title.png": {
+      "fingerprint": "819f8e99229eb7eaeb59e1a5fb294ffeebac231e2dda92ad0c775e0ec699be91",
+      "snapshot": {
+        "packages/frame-m15/src/scheme/nicolBolas/masks/title.png": "58dddbf5720c523ca688607196fe2f15758531a0032c3c78eabe55d58cde9997"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/scheme/nicolBolas/masks/title.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/scheme/nicolBolas/masks/titleAndType.png": {
+      "fingerprint": "f32656875c6354d9435c6b75c61bf25179b21252e41b7392566be06b2903bc26",
+      "snapshot": {
+        "packages/frame-m15/src/scheme/nicolBolas/masks/titleAndType.png": "4ff1fbfa96558a1e47e37114b9807081952f7614ef2c868b37c3434f576460f9"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/scheme/nicolBolas/masks/titleAndType.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/scheme/nicolBolas/masks/type.png": {
+      "fingerprint": "19a41f5b0414ad486606fca0921e0fe3dfb0c16c5b0aeceba8c3642df466d61e",
+      "snapshot": {
+        "packages/frame-m15/src/scheme/nicolBolas/masks/type.png": "10d89b5b98131a6b57bf0b5ac2836465f9510c46483642738166332ea71d9751"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/scheme/nicolBolas/masks/type.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/scheme/config.ts": {
+      "fingerprint": "7145ffe4b6150887aef81f9dd6b4049028c3de6794a055397cc83205d621b121",
+      "snapshot": {
+        "packages/frame-oversized/src/scheme/config.ts": "db016f5dbf98f5c354a5f5229e6166aaa8092723ab46bc8f147c7f5c55479f28"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/scheme/config.ts at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/scheme/duskmourn/frame.png": {
+      "fingerprint": "aed0623eb00d0b7f48e8ec7c3bf4d681293c335eaa0dd1ab5eb865e61d19eed0",
+      "snapshot": {
+        "packages/frame-oversized/src/scheme/duskmourn/frame.png": "b3f086cf55671ecfe2af470b842e28deff07b4a3938020f3bf88df7fcee9303f"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/scheme/duskmourn/frame.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/scheme/duskmourn/masks/border.png": {
+      "fingerprint": "373827c326a312765cc4b5bf557ed040a1b7830bef5d9d32d0c0e7cddbd97c81",
+      "snapshot": {
+        "packages/frame-oversized/src/scheme/duskmourn/masks/border.png": "cd8306fa65870ea91459ea5f1bdfd73d20ab2e099002c4db0556b5ea339b6312"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/scheme/duskmourn/masks/border.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/scheme/duskmourn/masks/index.ts": {
+      "fingerprint": "243c058e2a32f31411ba15d6463de192b106ec3bee0a766906d625a8935a4748",
+      "snapshot": {
+        "packages/frame-oversized/src/scheme/duskmourn/masks/index.ts": "0eff19ef13feaf3a1acbaadca1e3d3ba7fbbc4b5877349d4737e7532612e58c0"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/scheme/duskmourn/masks/index.ts at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/scheme/duskmourn/masks/noBorder.png": {
+      "fingerprint": "7fa5f5f738fd18efb3e093d1395cba121120da10fc66c53193d0927b71f5d5a8",
+      "snapshot": {
+        "packages/frame-oversized/src/scheme/duskmourn/masks/noBorder.png": "239c91370b1e407817b4701250ad68062c0ce9dba42cad8c0e83980426cbbf80"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/scheme/duskmourn/masks/noBorder.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/scheme/duskmourn/masks/pinlines.png": {
+      "fingerprint": "956c8b969d67b2a376d4c629a41df3a001cc26314f41b3b2aa89d669327ce928",
+      "snapshot": {
+        "packages/frame-oversized/src/scheme/duskmourn/masks/pinlines.png": "9f74b8306564413edb957bd0cf064e78eda03819ac2012342a5a3df9e7609d15"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/scheme/duskmourn/masks/pinlines.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/scheme/duskmourn/masks/rules.png": {
+      "fingerprint": "62d144517785a99c0160d39cfa7665e22ed903ffa11a210a877401341904c56d",
+      "snapshot": {
+        "packages/frame-oversized/src/scheme/duskmourn/masks/rules.png": "7451a3370abb0f41d6195070069d7022f8b4c3a6662075e0abe8343f36af60d0"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/scheme/duskmourn/masks/rules.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/scheme/duskmourn/masks/title.png": {
+      "fingerprint": "e4fa0242c41047ba3008a7be9845255617529f45ecc70e35753131f34a3d3501",
+      "snapshot": {
+        "packages/frame-oversized/src/scheme/duskmourn/masks/title.png": "2ddf65300fa3e24684d6e2307e0e3497812cce2a06ef9ef22b4803f0cddf66db"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/scheme/duskmourn/masks/title.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/scheme/duskmourn/masks/titleAndType.png": {
+      "fingerprint": "ef2d3c599fea9510e7d40937fb9186c05a90b48781f16ebcea558c104dae51f9",
+      "snapshot": {
+        "packages/frame-oversized/src/scheme/duskmourn/masks/titleAndType.png": "00a47e0ee9be183c39515344d0cc261284dd45a2c2cfda35631c5998b65d458f"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/scheme/duskmourn/masks/titleAndType.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/scheme/duskmourn/masks/type.png": {
+      "fingerprint": "d3d85170fefd51a6c78f0314fde8094d80cf1d79c614e43af6f9dca143724213",
+      "snapshot": {
+        "packages/frame-oversized/src/scheme/duskmourn/masks/type.png": "fa2e443e11f04bcd838a013807dd4c28e5e5ed97965b90a707259860bca5f2f6"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/scheme/duskmourn/masks/type.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/scheme/frame.png": {
+      "fingerprint": "523c910fbf58a36535d241531a070aa275144b210abac2dff1aaff3f1b21cd9f",
+      "snapshot": {
+        "packages/frame-oversized/src/scheme/frame.png": "261bc061918dc94bd30978a4079ee9ef4d1be87fe7160dd38ff7303147cf5a95"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/scheme/frame.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/scheme/masks/border.png": {
+      "fingerprint": "d3dca0ff0cd5f96e77d33836ab84aa1dcaf818383089634f9f2f6e759a66d3f5",
+      "snapshot": {
+        "packages/frame-oversized/src/scheme/masks/border.png": "5c4918c00a09c2a4d5ba8aeba11f0d5efb94d093bda222274381bad4c08cbd70"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/scheme/masks/border.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/scheme/masks/index.ts": {
+      "fingerprint": "ec310f9f3b46c89d85bb8f2594081d7bdf3b1038d1fef19753efe6169c4c41a9",
+      "snapshot": {
+        "packages/frame-oversized/src/scheme/masks/index.ts": "0eff19ef13feaf3a1acbaadca1e3d3ba7fbbc4b5877349d4737e7532612e58c0"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/scheme/masks/index.ts at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/scheme/masks/noBorder.png": {
+      "fingerprint": "c8b87e53869f522bae132f0dee82cc673b45af95e36440008c79a5c43f0aad4a",
+      "snapshot": {
+        "packages/frame-oversized/src/scheme/masks/noBorder.png": "48cd5fbce113702b3960851cfca7bed0d8dd81e2915a8ea5427ef2cde3c426f0"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/scheme/masks/noBorder.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/scheme/masks/pinlines.png": {
+      "fingerprint": "3b6f04f1821ae6eafda6378073f1db026064024938a045c752131566d431e42a",
+      "snapshot": {
+        "packages/frame-oversized/src/scheme/masks/pinlines.png": "a026c0b1df9800ff9cee01e9cfb053b3984bf696e3924081c67d8c0228214949"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/scheme/masks/pinlines.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/scheme/masks/rules.png": {
+      "fingerprint": "c108855d30b46111523c632bd47a02f8f39fd643d9237082b54ac1fc5aaccc3c",
+      "snapshot": {
+        "packages/frame-oversized/src/scheme/masks/rules.png": "073f99a8245cf86571d80332161442105445950c657ce09bae54c600d45fdbb8"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/scheme/masks/rules.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/scheme/masks/title.png": {
+      "fingerprint": "97bc560199d2005cc6e65384568055b54ee19a7711222ed501eeaaa15c0ff0b9",
+      "snapshot": {
+        "packages/frame-oversized/src/scheme/masks/title.png": "34af133400833fccbb77e51a4ad329be489fbcf507461f386435e9bce9fd8d0a"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/scheme/masks/title.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/scheme/masks/titleAndType.png": {
+      "fingerprint": "79116dc4381a401c41b7e20f2213e70a4a26b18164858a5e92dbfb1e24e871d6",
+      "snapshot": {
+        "packages/frame-oversized/src/scheme/masks/titleAndType.png": "3b9ca26fc15221823e8a428c3e00258b0e8c3c00b73f8d5a78a722b9619b60be"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/scheme/masks/titleAndType.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/scheme/masks/type.png": {
+      "fingerprint": "ada82b3bcc57daf2ce407b30132e12628a5fc180f9cc780b9530f13e1d2c1257",
+      "snapshot": {
+        "packages/frame-oversized/src/scheme/masks/type.png": "87ff0db92a713cbf07a93aaadb039fb28b9a2e272459801483b5ce66d54862bd"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/scheme/masks/type.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/scheme/nicolBolas/frame.png": {
+      "fingerprint": "39f615c82d5868d205468ee474535eca0875d3fe6cd8475bf6ec28d700ca20ca",
+      "snapshot": {
+        "packages/frame-oversized/src/scheme/nicolBolas/frame.png": "872317bd5918084813c6b2762160a147d39c31050bf0ab13f22cf88663b051a9"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/scheme/nicolBolas/frame.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/scheme/nicolBolas/masks/border.png": {
+      "fingerprint": "2fe9ca49e6de102f3c0a3d9079ef1d96c31ea02ab6691eef6eff277f6b375740",
+      "snapshot": {
+        "packages/frame-oversized/src/scheme/nicolBolas/masks/border.png": "900b5b2c24393b3a1e0614af30339ed4777c1f3ae60621233eae3953f65fe2be"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/scheme/nicolBolas/masks/border.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/scheme/nicolBolas/masks/index.ts": {
+      "fingerprint": "8dd1f0dcab8c6bb0f1efa5e6a5038d08c0794e20bf6855f642c42a3b0b0c631a",
+      "snapshot": {
+        "packages/frame-oversized/src/scheme/nicolBolas/masks/index.ts": "0eff19ef13feaf3a1acbaadca1e3d3ba7fbbc4b5877349d4737e7532612e58c0"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/scheme/nicolBolas/masks/index.ts at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/scheme/nicolBolas/masks/noBorder.png": {
+      "fingerprint": "3d75eb1f10b47a433dc117c5caad4517355028090bcfda95f94d375d368f1bb7",
+      "snapshot": {
+        "packages/frame-oversized/src/scheme/nicolBolas/masks/noBorder.png": "4c1aa1d469d5e308a9dc0335a298e445518e7b4da740507141a7d328d76650c8"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/scheme/nicolBolas/masks/noBorder.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/scheme/nicolBolas/masks/pinlines.png": {
+      "fingerprint": "7b377206929af0c2f37f0d27df9d7c6e59bcf428f7802c714fcf3da28e472f1e",
+      "snapshot": {
+        "packages/frame-oversized/src/scheme/nicolBolas/masks/pinlines.png": "8637a334a6ce1548fe9c8f6af3efdafb98aba66d94e7dd23cddc5bbe9964c4c7"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/scheme/nicolBolas/masks/pinlines.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/scheme/nicolBolas/masks/rules.png": {
+      "fingerprint": "a912a4b60edd915c35c35ae79aa16e45d79f00a059ae43df9fa82ada6546563b",
+      "snapshot": {
+        "packages/frame-oversized/src/scheme/nicolBolas/masks/rules.png": "11c1f6536d08c07145365ddc5f7e89d0667249a4d283ffd877a799140f2c2dbb"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/scheme/nicolBolas/masks/rules.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/scheme/nicolBolas/masks/title.png": {
+      "fingerprint": "8f565fbcef474743cb1e755d9d53000614479973c48737273a4cfadeb0815e8a",
+      "snapshot": {
+        "packages/frame-oversized/src/scheme/nicolBolas/masks/title.png": "449f2aa3781deb25133e09b53446975d6e6c6a2515d2a8963847f5cc84819c47"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/scheme/nicolBolas/masks/title.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/scheme/nicolBolas/masks/titleAndType.png": {
+      "fingerprint": "18989b0d5261d45708e315d2f8ce9dbe85b4787b200cfed0c7e9a6effba72e90",
+      "snapshot": {
+        "packages/frame-oversized/src/scheme/nicolBolas/masks/titleAndType.png": "833f611a6fd5d78e4229e39c39ebcb41fc1e473dfe5bafe1d2d1707d0d453767"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/scheme/nicolBolas/masks/titleAndType.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/scheme/nicolBolas/masks/type.png": {
+      "fingerprint": "e64708a23bd8f3e520a8175d1177ee3a91d6963b54864661d341ee89a5c78592",
+      "snapshot": {
+        "packages/frame-oversized/src/scheme/nicolBolas/masks/type.png": "5b7f6f7a08f854e4c355fcfb21a0690f196fdc5256d87664fb061628f74fc734"
+      },
+      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "outcome": "no-change",
+      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/scheme/nicolBolas/masks/type.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
       ]
     }
   }

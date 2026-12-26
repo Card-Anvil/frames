@@ -14,15 +14,23 @@ describe("Oversized frame", () => {
     expect(result.success).toBe(true);
   });
 
-  it("draws every layout M15 does, with planes where its own card is", () => {
-    const { planar, ...rest } = oversizedFrame.config.layouts;
-    const { planar: ordinary, ...m15 } = m15Frame.config.layouts;
+  it("draws every layout M15 does, with planes and schemes where its own card is", () => {
+    const { planar, scheme, ...rest } = oversizedFrame.config.layouts;
+    const {
+      planar: ordinary,
+      scheme: ordinaryScheme,
+      ...m15
+    } = m15Frame.config.layouts;
     expect(rest).toEqual(m15);
     expect(planar.boxes.rotation).toBe(90);
     // Moved, but the same size: only where the card is on the sheet differs.
     expect(planar.boxes.title).toEqual({
       ...ordinary.boxes.title,
       x: ordinary.boxes.title.x - 29,
+    });
+    expect(scheme.boxes.title).toEqual({
+      ...ordinaryScheme.boxes.title,
+      y: ordinaryScheme.boxes.title.y + 29,
     });
   });
 
@@ -37,6 +45,27 @@ describe("Oversized frame", () => {
       ([name]) => name === key,
     )?.[1];
     expect(universesBeyond).toHaveProperty("planar");
+  });
+
+  // Each option but the first is the name the app looks its layout up by.
+  it("has a scheme for each style the setting offers", () => {
+    const { layouts, alternateLayouts } = oversizedFrame.config;
+    const style = layouts.scheme.templateSettings?.schemeStyle;
+    if (style?.type !== "select") {
+      throw new Error("a scheme has no style to pick");
+    }
+    expect(style.defaultValue).toBe(style.options[0]);
+    const named = new Map<string, object>(Object.entries(alternateLayouts));
+    for (const option of style.options.slice(1)) {
+      expect(named.get(option)).toHaveProperty("scheme");
+    }
+    // Changing the style leaves the art where it is.
+    for (const alternate of [
+      alternateLayouts["Nicol Bolas"],
+      alternateLayouts.Duskmourn,
+    ]) {
+      expect(alternate.scheme.boxes.art).toEqual(layouts.scheme.boxes.art);
+    }
   });
 
   // Every box is measured on the sheet lying on its side.
