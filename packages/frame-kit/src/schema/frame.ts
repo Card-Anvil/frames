@@ -1175,6 +1175,26 @@ export const TemplateConfigSchema = z.object({
       height: z.number().int().positive(),
     })
     .optional(),
+  /**
+   * The card this frame is printed as, when that isn't 63 x 88 mm: the size of
+   * its face, bleed excluded, and how many canvas px there are to an inch of
+   * it. The face is in the middle of the canvas, or `bleedTopMm` from its top,
+   * and what is left around it is bleed: leave at least the 0.12 in (3.05 mm)
+   * a printer is sent on every edge. An oversized card is 88 x 126 mm.
+   *
+   * It says how the app trims a card, sizes it in a PDF and counts its DPI,
+   * and moves no box: those are measured in canvas px either way. Added in
+   * contract 1.35; an older app trims and prints the card as 63 x 88 mm.
+   */
+  printSize: z
+    .object({
+      widthMm: z.number().positive(),
+      heightMm: z.number().positive(),
+      dpi: z.number().positive(),
+      /** From the canvas's top edge to the face's. Centered when omitted. */
+      bleedTopMm: z.number().nonnegative().optional(),
+    })
+    .optional(),
   layouts: z.partialRecord(LayoutEnum, LayoutConfigSchema),
   // Alternate per-layout configs used instead of `layouts` when a non-default
   // frame variant is selected. Each key is a variant name (e.g. "textless",

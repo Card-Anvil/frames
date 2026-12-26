@@ -14,6 +14,7 @@ built exactly the way a frame anywhere else should be.
 | [`@cardanvil/frame-borderless`](packages/frame-borderless)                                 | The Borderless frame.                                                                                      |
 | [`@cardanvil/frame-borderless-source-material`](packages/frame-borderless-source-material) | The Borderless Source Material frame.                                                                      |
 | [`@cardanvil/frame-extended`](packages/frame-extended)                                     | Extended Art, derived from M15 and Borderless.                                                             |
+| [`@cardanvil/frame-oversized`](packages/frame-oversized)                                   | M15 on an oversized card, 88 x 126 mm.                                                                     |
 | [`@cardanvil/frame-japan-showcase`](packages/frame-japan-showcase)                         | The Japan Showcase frame.                                                                                  |
 
 ```bash
@@ -75,6 +76,12 @@ of the card.
 
 Override the canvas per frame with `config.canvas` if your art is authored at a
 different size.
+
+A frame printed as a card of another size says so in `config.printSize`, as
+`frame-oversized` does: the face in millimetres, and how many canvas pixels are
+an inch of it. The face is centered on the canvas unless `bleedTopMm` says how
+far down it starts. It decides how a card is
+trimmed and sized in print, and moves none of your boxes.
 
 `fontSize` is in **points**, not pixels; the renderer converts.
 
