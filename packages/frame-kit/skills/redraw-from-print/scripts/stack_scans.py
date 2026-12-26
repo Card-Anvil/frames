@@ -1,6 +1,7 @@
 """Line up scans of cards that share a frame, and average the cards away.
 
 usage: python stack_scans.py SCANS_DIR OUT_DIR [--turn] [--max-shift 12] [--clean 68]
+                             [--aside CARDS_DIR]
 
 Every image in SCANS_DIR must be the same size and show the same frame. Writes:
   median.png   the frame, with art and text averaged out where they differ
@@ -10,6 +11,8 @@ Every image in SCANS_DIR must be the same size and show the same frame. Writes:
                bright is art. fields.npz holds it unscaled as `spread`
   stack.npy    the lined-up scans, card x height x width x BGR
   report.json  each scan's shift, and the scans left out
+  aside/       with --aside: the cards in CARDS_DIR, lined up with median.png but
+               not averaged into it, for scoring print against itself
 """
 
 import argparse
@@ -22,6 +25,21 @@ import cv2
 import numpy as np
 
 SUFFIXES = {".png", ".jpg", ".jpeg", ".webp"}
+
+
+def read(path: Path, flag: int = cv2.IMREAD_COLOR) -> np.ndarray | None:
+    """An image, or None. OpenCV itself can't open a path with accents on Windows."""
+    try:
+        data = np.frombuffer(path.read_bytes(), np.uint8)
+    except OSError:
+        return None
+    return cv2.imdecode(data, flag) if data.size else None
+
+
+def write(path: Path, image: np.ndarray) -> None:
+    """Make the folder too: OpenCV would only return False without it."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(cv2.imencode(path.suffix, image)[1].tobytes())
 
 
 def edges(image: np.ndarray) -> np.ndarray:
@@ -91,17 +109,23 @@ def main() -> int:
     parser.add_argument("--turn", action="store_true", help="turn each scan 90 degrees clockwise first")
     parser.add_argument("--max-shift", type=int, default=12, help="how far off a scan may be, in px")
     parser.add_argument("--clean", type=float, default=68, help="percentile for clean.png")
+    parser.add_argument("--aside", type=Path, metavar="CARDS_DIR", help="cards to line up but not average in")
     args = parser.parse_args()
 
-    if not args.scans.is_dir():
-        sys.exit(f"not a folder: {args.scans}")
-    files = sorted(p for p in args.scans.iterdir() if p.suffix.lower() in SUFFIXES)
-    with ThreadPoolExecutor(6) as pool:
-        loaded = list(pool.map(lambda p: cv2.imread(str(p), cv2.IMREAD_COLOR), files))
-    unread = [p.name for p, image in zip(files, loaded) if image is None]
-    images = [(p.name, image) for p, image in zip(files, loaded) if image is not None]
-    if args.turn:
-        images = [(n, cv2.rotate(i, cv2.ROTATE_90_CLOCKWISE)) for n, i in images]
+    def load(folder: Path) -> tuple[list[tuple[str, np.ndarray]], list[str]]:
+        """The images in a folder, turned if asked, and the names of any that can't be read."""
+        if not folder.is_dir():
+            sys.exit(f"not a folder: {folder}")
+        files = sorted(p for p in folder.iterdir() if p.suffix.lower() in SUFFIXES)
+        with ThreadPoolExecutor(6) as pool:
+            loaded = list(pool.map(read, files))
+        images = [(p.name, image) for p, image in zip(files, loaded) if image is not None]
+        if args.turn:
+            images = [(n, cv2.rotate(i, cv2.ROTATE_90_CLOCKWISE)) for n, i in images]
+        return images, [p.name for p, image in zip(files, loaded) if image is None]
+
+    images, unread = load(args.scans)
+    kept, kept_unread = load(args.aside) if args.aside else ([], [])
     if len(images) < 3:
         sys.exit(f"need at least 3 readable scans, found {len(images)}")
     # The commonest size wins; one odd scan shouldn't decide it.
@@ -118,26 +142,30 @@ def main() -> int:
     lines = [edges(grey) for grey in greys]
     shifts = {name: (0.0, 0.0) for name in names}
     doubted: dict[str, str] = {}
+
+    def line_up(target: np.ndarray, own: np.ndarray) -> tuple[tuple[float, float], float]:
+        shift = find_shift(target, own, args.max_shift)
+        # A blank scan agrees with nothing, which comes out as NaN and would spoil the median.
+        with np.errstate(invalid="ignore"):
+            agrees = np.corrcoef(shifted(own, *shift).ravel(), target.ravel())[0, 1]
+        return shift, float(np.nan_to_num(agrees))
+
+    def doubt(shift: tuple[float, float], agrees: float, usual: float) -> str | None:
+        if agrees >= usual / 2 and max(map(abs, shift)) <= args.max_shift - 0.5:
+            return None
+        return f"edges agree {agrees:.2f}, usually {usual:.2f}; shift {shift[0]:.1f}, {shift[1]:.1f}"
+
     # More than once: the first average is soft, and later rounds line up on a sharper one.
     for _ in range(3):
         ready = [shifted(g, *shifts[n]) for n, g in zip(names, greys) if n not in doubted]
         target = edges(percentiles(np.stack(ready), [50])[0])
-
-        def line_up(own: np.ndarray) -> tuple[tuple[float, float], float]:
-            shift = find_shift(target, own, args.max_shift)
-            return shift, float(np.corrcoef(shifted(own, *shift).ravel(), target.ravel())[0, 1])
-
         with ThreadPoolExecutor(6) as pool:
-            found = dict(zip(names, pool.map(line_up, lines)))
+            found = dict(zip(names, pool.map(lambda own: line_up(target, own), lines)))
         shifts = {name: shift for name, (shift, _) in found.items()}
         usual = float(np.median([agrees for _, agrees in found.values()]))
         if usual < 0.1:
             sys.exit("the scans don't line up: do they all show the same frame, the same way up?")
-        doubted = {
-            name: f"edges agree {agrees:.2f}, usually {usual:.2f}; shift {shift[0]:.1f}, {shift[1]:.1f}"
-            for name, (shift, agrees) in found.items()
-            if agrees < usual / 2 or max(map(abs, shift)) > args.max_shift - 0.5
-        }
+        doubted = {n: why for n, (shift, agrees) in found.items() if (why := doubt(shift, agrees, usual))}
         if len(names) - len(doubted) < 3:
             sys.exit("fewer than 3 scans line up")
     left_out.update(doubted)
@@ -145,15 +173,30 @@ def main() -> int:
     stack = np.stack([shifted(i, *shifts[n]) for n, i in images if n not in doubted])
     low, median, clean, high = percentiles(stack, [25, 50, args.clean, 75])
     spread = (high - low).mean(-1)
-    args.out.mkdir(parents=True, exist_ok=True)
-    cv2.imwrite(str(args.out / "median.png"), np.round(median).astype(np.uint8))
-    cv2.imwrite(str(args.out / "clean.png"), np.clip(np.round(clean), 0, 255).astype(np.uint8))
-    cv2.imwrite(str(args.out / "spread.png"), np.clip(spread * 4, 0, 255).astype(np.uint8))
+    write(args.out / "median.png", np.round(median).astype(np.uint8))
+    write(args.out / "clean.png", np.clip(np.round(clean), 0, 255).astype(np.uint8))
+    write(args.out / "spread.png", np.clip(spread * 4, 0, 255).astype(np.uint8))
     np.savez_compressed(args.out / "fields.npz", median=median, clean=clean, spread=spread)
     np.save(args.out / "stack.npy", stack)
-    report = {"used": len(stack), "left_out": left_out, "shifts": {n: np.round(v, 2).tolist() for n, v in shifts.items()}}
+
+    # The cards kept aside, lined up with the finished average.
+    aside: dict[str, list[float]] = {}
+    left_out.update({f"aside/{n}": "unreadable" for n in kept_unread})
+    target = edges(median)
+    for name, image in kept:
+        if image.shape != size:
+            left_out[f"aside/{name}"] = f"size {image.shape[1]}x{image.shape[0]}"
+            continue
+        shift, agrees = line_up(target, edges(image))
+        if why := doubt(shift, agrees, usual):
+            left_out[f"aside/{name}"] = why
+            continue
+        write(args.out / "aside" / f"{Path(name).stem}.png", shifted(image, *shift))
+        aside[name] = np.round(shift, 2).tolist()
+
+    report = {"used": len(stack), "left_out": left_out, "shifts": {n: np.round(v, 2).tolist() for n, v in shifts.items()}, "aside": aside}
     (args.out / "report.json").write_text(json.dumps(report, indent=2), encoding="utf8")
-    print(json.dumps({"used": len(stack), "left_out": left_out}))
+    print(json.dumps({"used": len(stack), "aside": len(aside), "left_out": left_out}))
     return 0
 
 
