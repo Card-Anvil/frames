@@ -188,6 +188,23 @@ def main() -> int:
             off = stray(sure, np.array(json.loads((work / "shape.json").read_text(encoding="utf8")))) if corners is not None else 99
             check(f"outline of {name}", corners is not None and len(corners) == wanted and off < 1.5, [corners, round(off, 2)])
 
+        # A solid block, and a thin comb with more outline but less area: the block is the shape.
+        pair = np.zeros((HEIGHT, WIDTH), np.uint8)
+        pair[60:200, 60:200] = 255
+        pair[300:304, 20:350] = 255
+        for x in range(20, 350, 12):
+            pair[304:400, x : x + 3] = 255
+        cv2.imwrite(str(work / "pair.png"), pair)
+        done = run("outline.py", work / "pair.png", work / "pair.json")
+        traced = np.array(json.loads((work / "pair.json").read_text(encoding="utf8"))) if done.returncode == 0 else np.zeros((1, 2))
+        check("outline takes the largest area, not the longest edge", 190 < traced[:, 1].max() < 210, traced.max(0).tolist())
+        check("and warns about the other shape", "left out another shape" in done.stderr, done.stderr.strip())
+        pair[220:] = 0
+        pair[300:303, 100:103] = 255
+        cv2.imwrite(str(work / "pair.png"), pair)
+        done = run("outline.py", work / "pair.png", work / "pair.json")
+        check("but not about a speck", done.returncode == 0 and not done.stderr, done.stderr.strip() or "quiet")
+
         # Art with the print's texture, and art as mottled with another one.
         cv2.imwrite(str(work / "mask.png"), inner.astype(np.uint8) * 255)
         cv2.imwrite(str(work / "right.png"), np.clip(truth, 0, 255).astype(np.uint8))
@@ -202,6 +219,24 @@ def main() -> int:
         check("the wrong one doesn't", scores["wrong"]["match"] < 0.3, scores["wrong"])
         red = scores["wrong"]["color"][0] - scores["right"]["color"][0]
         check("compare sees 10 levels too much red", 8 < red < 12, round(red, 1))
+
+        # The right art made see-through, with its colors raised so that over grey it looks the same.
+        look = cv2.imread(str(work / "right.png")).astype(np.float32)
+        alpha = np.where(inner, 0.8, 1.0)[..., None]
+        clear = np.dstack([np.clip((look - 200 * (1 - alpha)) / alpha, 0, 255), alpha * 255])
+        cv2.imwrite(str(work / "clear.png"), np.round(clear).astype(np.uint8))
+        cv2.imwrite(str(work / "grey.png"), np.full((HEIGHT, WIDTH, 3), 200, np.uint8))
+        rest = (work / "clear.png", out / "clean.png", work / "mask.png")
+        done = run("compare.py", *rest)
+        check("compare refuses see-through art", done.returncode != 0 and "see-through" in done.stderr, done.stderr.strip())
+        for over in ("200,200,200", work / "grey.png"):
+            done = run("compare.py", *rest, "--over", over)
+            laid = json.loads(done.stdout) if done.returncode == 0 else {"match": 0, "color": [99]}
+            near = np.abs(np.subtract(laid["color"], scores["right"]["color"])).max() if done.returncode == 0 else 99
+            check(f"and scores it over {Path(str(over)).name}", near < 1 and abs(laid["match"] - scores["right"]["match"]) < 0.02, laid)
+        cv2.imwrite(str(work / "holed.png"), np.dstack([look, np.where(inner, 255, 0)]).astype(np.uint8))
+        done = run("compare.py", work / "holed.png", *rest[1:])
+        check("art see-through only outside the mask is fine", done.returncode == 0, done.stderr.strip() or "yes")
 
         # A card kept aside shows how well print matches itself, once it is lined up.
         # Below the text, which differs from card to card.
