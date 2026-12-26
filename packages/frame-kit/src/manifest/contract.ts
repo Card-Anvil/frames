@@ -15,6 +15,15 @@ import { FrameSchema } from "../schema/frame.js";
  *   render with reduced fidelity.
  *
  * Version history:
+ * - 1.37: added what a vanguard needs, all optional: the `handModifier` and
+ *   `lifeModifier` boxes for its two numbers, a `flavor` box for flavor text
+ *   printed apart from the rules; on a text box, `stretch`, for a name or type
+ *   line set wider than its font, and `lineSpacing` and `justify`, for rules
+ *   and flavor text; `keepColors` on a tinted image, which is then drawn as it
+ *   is; and `disabledFields` on a layout. An older app leaves the numbers out,
+ *   ends the rules with the flavor text, sets every text its own way, paints
+ *   the image in its `color`, and draws the set symbol where the layout's box
+ *   is.
  * - 1.36: added what a plane needs, all optional: `planarConfig` on a layout,
  *   which sets a plane's chaos ability in a band of its own beside the chaos
  *   symbol, and `turned` on `collectorInfo`, for a card whose collector line
@@ -190,7 +199,7 @@ import { FrameSchema } from "../schema/frame.js";
  * - 1.2: added the optional `mask` asset URL on text boxes (shaped text).
  * - 1.1: added the optional `license` field on the manifest.
  */
-export const CONTRACT_VERSION = "1.36";
+export const CONTRACT_VERSION = "1.37";
 
 /** The only manifest kind any loader understands today. */
 export const DECLARATIVE_KIND = "declarative";

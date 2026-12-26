@@ -14,11 +14,12 @@ describe("Oversized frame", () => {
     expect(result.success).toBe(true);
   });
 
-  it("draws every layout M15 does, with planes and schemes where its own card is", () => {
-    const { planar, scheme, ...rest } = oversizedFrame.config.layouts;
+  it("draws every layout M15 does, with planes, schemes and vanguards where its own card is", () => {
+    const { planar, scheme, vanguard, ...rest } = oversizedFrame.config.layouts;
     const {
       planar: ordinary,
       scheme: ordinaryScheme,
+      vanguard: ordinaryVanguard,
       ...m15
     } = m15Frame.config.layouts;
     expect(rest).toEqual(m15);
@@ -32,6 +33,13 @@ describe("Oversized frame", () => {
       ...ordinaryScheme.boxes.title,
       y: ordinaryScheme.boxes.title.y + 29,
     });
+    expect(vanguard.boxes.flavor).toEqual({
+      ...ordinaryVanguard.boxes.flavor,
+      y: (ordinaryVanguard.boxes.flavor?.y ?? 0) + 29,
+    });
+    expect(vanguard.tintedImages?.[0]?.y).toBe(
+      (ordinaryVanguard.tintedImages?.[0]?.y ?? 0) + 29,
+    );
   });
 
   // The setting's key is what the app looks the alternate up by.
@@ -66,6 +74,24 @@ describe("Oversized frame", () => {
     ]) {
       expect(alternate.scheme.boxes.art).toEqual(layouts.scheme.boxes.art);
     }
+  });
+
+  it("has a vanguard for each style and a jewel for each color offered", () => {
+    const { layouts, alternateLayouts } = oversizedFrame.config;
+    const { vanguardStyle, gemColor } = layouts.vanguard.templateSettings ?? {};
+    if (vanguardStyle?.type !== "select" || gemColor?.type !== "select") {
+      throw new Error("a vanguard has no style or jewel to pick");
+    }
+    const named = new Map<string, object>(Object.entries(alternateLayouts));
+    for (const option of vanguardStyle.options.slice(1)) {
+      expect(named.get(option)).toHaveProperty("vanguard");
+    }
+    // The first is in the frame's own art.
+    expect(
+      layouts.vanguard.tintedImages?.map(
+        ({ when }) => when?.settings?.gemColor,
+      ),
+    ).toEqual(gemColor.options.slice(1));
   });
 
   // Every box is measured on the sheet lying on its side.

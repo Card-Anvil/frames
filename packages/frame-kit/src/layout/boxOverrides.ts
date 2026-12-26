@@ -89,6 +89,9 @@ const TEXT_BOX_KEYS = [
   "insetType",
   "insetRules",
   "defense",
+  "handModifier",
+  "lifeModifier",
+  "flavor",
   "fuse",
 ] as const satisfies readonly (keyof CardBoxes)[];
 
