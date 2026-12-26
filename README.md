@@ -199,6 +199,24 @@ always white, so draw the badge dark.
 The last band's text wraps around the `pt` box, so a Spacecraft's power and
 toughness stay clear; a Planet has none, and its text runs the full width.
 
+### Planes
+
+Planes and phenomena are `planar` cards, read with the card turned, so the
+layout's `boxes` have `rotation: 90`. A plane's collector line is turned with the
+rest, which `collectorInfo.turned` says: its box is then measured on the turned
+sheet too.
+
+A `planar` layout gives an `abilities` box, which holds the rules and then the
+chaos ability, in a band across its foot beside the chaos symbol.
+`planarConfig` places them: `textPaddingX` and `staticTextPaddingX` inset the
+chaos ability and the rules, `symbol` is the middle and the width of the symbol,
+which Card Anvil draws from its mana font in the text's color, and `bandBacking`
+tints the band, cut to the `rules` mask. `sectionConfig.spacing` spaces the
+column in line heights, as it does a station card's: `marked` is around the
+chaos ability. A phenomenon has no chaos ability, so its rules have the whole
+box. See `packages/frame-m15/src/planar`, whose silver frame is an alternate
+layout a toggle names by its key.
+
 ### Rules printed in parts
 
 A mutate card, a prototype and a leveler each print some of their rules apart
