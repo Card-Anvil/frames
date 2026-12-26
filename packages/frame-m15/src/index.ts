@@ -46,6 +46,11 @@ import { sagaCreatureLayoutConfig } from "./saga/creature/config";
 import { sagaTransformCreatureLayoutConfig } from "./saga/creature/transform/config";
 import { sagaTransformLayoutConfig } from "./saga/transform";
 import {
+  duskmournSchemeLayoutConfig,
+  nicolBolasSchemeLayoutConfig,
+  schemeLayoutConfig,
+} from "./scheme/config";
+import {
   adventureStyleSettings,
   omenStyleSettings,
   prepareStyleSettings,
@@ -266,6 +271,7 @@ export const m15Frame = {
         defaultCollectorInfoBounds,
       ),
       planar: planarLayoutConfig,
+      scheme: schemeLayoutConfig,
       // Its front is a part of a meld card, and its back the card they make, or
       // the half of it a part has on its back.
       meld: withCollectorInfoDefaults(
@@ -342,6 +348,9 @@ export const m15Frame = {
       },
       // Named by the planar layout's own setting.
       useUniversesBeyondPlanes: { planar: universesBeyondPlanarLayoutConfig },
+      // Named by the scheme layout's own setting.
+      "Nicol Bolas": { scheme: nicolBolasSchemeLayoutConfig },
+      Duskmourn: { scheme: duskmournSchemeLayoutConfig },
       // Named for a frame effect: cards that have it are drawn with these.
       originpwdfc: {
         transform_planeswalker: withCollectorInfoDefaults(
