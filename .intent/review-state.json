@@ -26,7 +26,7 @@
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "6dec323f7e0ea664fb1103db0ad9cb4fdef3d1cc413a2605318e4a20fca835c1",
+      "fingerprint": "c42ed345f5cf4ece93d6c3615031f21af119ad5e35143e9439729bb6b7099273",
       "snapshot": {
         "_artifacts/domain_map.yaml": "3b8090731fd8276ebcd564719eb14b05311fe2da96193db43ed526eb825609d4",
         "_artifacts/skill_spec.md": "43aeebf633ede058517f6e1b8ea6aa788522fc730cf775017eb8a9d04e5e061b",
@@ -49,16 +49,16 @@
         "packages/frame-kit/src/cli/psd/recipe.test.ts": "a00c0a2b9431f33a5d22baeb384aea83e09450662d13959d56e060530f708bc3",
         "packages/frame-kit/src/cli/psd/recipe.ts": "346f1f5336661f92d1c028e4717e029d85e39e9b2c02f08244a03b3b03dd597b",
         "packages/frame-kit/src/layout/frameLayers.ts": "068f69a7f01061b8b931a810a22f427afbf4851e41509dfba419206736d01f3a",
-        "packages/frame-kit/src/schema/frame.ts": "1a7b58edf8348bea068c8d6765ee9479925d436c582caf72351eaed46b68159b",
+        "packages/frame-kit/src/schema/frame.ts": "3a0ce014e599cfc781e650889f72e50b6821f2b9308f00021f7cb1d219fe0e18",
         "packages/frame-m15/src/planar/config.ts": "e57924b1e8598eeae1c422a2eea061ca8ac2c31da354a7e0aa64e4f0365e64ea",
         "packages/frame-m15/src/planar/layouts.ts": "6fabfc0ba91c740ac08d4e59b384862b44d6f9dc561ac8adcebcd10f10913461",
-        "packages/frame-oversized/src/index.ts": "6afb3a42d6eb28466a0aaa7e98dd96ebeb07f69c69141d1f01f9d1135a123bcf"
+        "packages/frame-oversized/src/index.ts": "d1180cd57d17292e6e63aee35a519162204166cc48f57243f47882db0510b9b5"
       },
-      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
       "outcome": "no-change",
-      "reason": "The Oversized index now lists schemes beside planes. The scheme art was made by following this skill, and its steps, scripts and score table held as written.",
+      "reason": "The Oversized index now lists vanguards beside schemes and planes. The vanguard art was made by following this skill, and its steps, scripts and score table held as written.",
       "evidence": [
-        "Compared: packages/frame-oversized/src/index.ts at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-oversized/src/index.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
         "Compared: packages/frame-kit/skills/redraw-from-print/SKILL.md"
       ]
     },
@@ -75,15 +75,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "f8499462a32ce9803ccd2c35562bb5649c86c59ac4bbb769f2d17cd43c610a8e",
+      "fingerprint": "dffa31886cd1dccc76fc7c9359d352a5a14ee3e504abacd0a19b6ca756b5847a",
       "snapshot": {
-        "README.md": "271e88a2d687845423272b50ee40b5c62030ad3defdb98c136e09e287f93b167"
+        "README.md": "1bb55f4c6f9881f6fe8140909a4b6a035b893b30d51d2ff6155dccb5af5b7b41"
       },
-      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
       "outcome": "no-change",
-      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
       "evidence": [
-        "Changed: README.md at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Changed: README.md at b920d4e0f999158eaaeccde8b49456f6c006fadb",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -185,15 +185,16 @@
       ]
     },
     "source:packages/frame-kit/src/layout/boxOverrides.ts": {
-      "fingerprint": "e4e979356fbc5d7520b0d64765a06e21dc4311a3c7ea69b92a86f43b6c2c4123",
+      "fingerprint": "bdddac49e5a89005c9cd56c0423917a2482785ccfedc5144b7a63679bc525047",
       "snapshot": {
-        "packages/frame-kit/src/layout/boxOverrides.ts": "9fb6e8887207b0f1adec4732a4540757e0b712d39f6989624e2cf44ec4747727"
+        "packages/frame-kit/src/layout/boxOverrides.ts": "3fb76f5a7cac81212a166ad7c1886b20cb2645d7b87c7ef5ade26db1e09c7ed3"
       },
-      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
       "outcome": "no-change",
-      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/boxOverrides.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+        "Changed: packages/frame-kit/src/layout/boxOverrides.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-kit/src/layout/frameLayers.test.ts": {
@@ -221,15 +222,15 @@
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "842ee689cd9e67b6c4493f23541e0e5446d03020a08b5cf6f66ac3f45f205a70",
+      "fingerprint": "3bea7d26de7ef9de78589fc5226a567b4ac12346297b26492fa4af4b26f6bb5d",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "83cbb765113177610a625eb73fb2a337a2a2aa5c90fa6772e08eb77d317b6bfa"
+        "packages/frame-kit/src/manifest/contract.ts": "39e51eb5c02da1d20f4ebaa434c5b45cd10c6b08918f412aad65fb66e8e4c814"
       },
-      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
       "outcome": "no-change",
-      "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Changed: packages/frame-kit/src/manifest/contract.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -439,15 +440,16 @@
       ]
     },
     "source:packages/frame-kit/src/schema/paint.ts": {
-      "fingerprint": "c1ab3e81c5130bcb4df373ba8f7fcfbc09574cc027ea0e39348eaafb04a6450b",
+      "fingerprint": "937bff33967737306a379b82f6c28cda25f515831e99d9d54e2aa687c3984b41",
       "snapshot": {
-        "packages/frame-kit/src/schema/paint.ts": "1fd52515217b7dd61798544e7561f86468035dc4f187fda65356119e9f9a0dd1"
+        "packages/frame-kit/src/schema/paint.ts": "631f3fca8ccf0556abbfee21d002b97cb707724cfbdf89dc3b5d36c224f0e3d9"
       },
-      "head": "ca90ea5a2c8eb8445d56f0b345332f78b5995453",
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
       "outcome": "no-change",
-      "reason": "The psd-import skill covers exporting art from Photoshop. Painting loyalty badges in the card's color, their size on a card with four abilities and the size of their costs change none of its steps.",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/paint.ts at ca90ea5a2c8eb8445d56f0b345332f78b5995453"
+        "Changed: packages/frame-kit/src/schema/paint.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-kit/src/schema/manaSymbolFont.test.ts": {
@@ -2616,15 +2618,16 @@
       ]
     },
     "source:apps/frame-studio/src/editor/api/types.ts": {
-      "fingerprint": "c85483e8717131e68b65f49b0c47dd4a11cc58a8b447dc07c3559804896381c2",
+      "fingerprint": "f4d9a24b7b60d785570a2924570e1db95f7402dc4f99797486222c7bc1c497c8",
       "snapshot": {
-        "apps/frame-studio/src/editor/api/types.ts": "0e3c0a8c4718c122d9dbc2123764d4fcd9ea67ac32a085fae76f3b1996de8714"
+        "apps/frame-studio/src/editor/api/types.ts": "b5333edeffe45c1fbab1ba16f415f238fae7c71fa1ba749131692a15e9dcd397"
       },
-      "head": "6a92a5b787ecff66aa6dde49c74a2d51361faa5d",
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
       "outcome": "no-change",
-      "reason": "uppercase and fontWeight are box fields for fonts; psd-import does not describe text box styling",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/api/types.ts at 6a92a5b787ecff66aa6dde49c74a2d51361faa5d"
+        "Changed: apps/frame-studio/src/editor/api/types.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:apps/frame-studio/src/editor/components/BoxListbox.tsx": {
@@ -2895,15 +2898,16 @@
       ]
     },
     "source:apps/frame-studio/src/editor/state/useSampleText.ts": {
-      "fingerprint": "23cf9162ae7c69d0f795df48baf1a9e431b5dc9ff255d688b086bb9c211a7f0e",
+      "fingerprint": "5046e0809fe3ba126b63eba5294679b8c04a7d467f6e9697d5e093017feab0a2",
       "snapshot": {
-        "apps/frame-studio/src/editor/state/useSampleText.ts": "c64bce2f51d12efde0d2ce70039a9bc7e139f4f1b2b09b9ecfc0815dc0013d1f"
+        "apps/frame-studio/src/editor/state/useSampleText.ts": "4e3b7f1dabed5072ae04f34dbeef47ea8df6a47070e97cad66345874315f687e"
       },
-      "head": "7a9f1c4a2da657143e622475485d7791fc57e3c6",
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
       "outcome": "no-change",
-      "reason": "Frame Studio editor fixes: the window's content security policy now allows a frame's fonts, the collector preview is laid out line by line as Card Anvil lays it out, and frame-kit's studio can fork a shared value into one box set and ask before adding to a shared box. All are studio tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/state/useSampleText.ts at 7a9f1c4a2da657143e622475485d7791fc57e3c6"
+        "Changed: apps/frame-studio/src/editor/state/useSampleText.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:apps/frame-studio/src/editor/text/collector.ts": {
@@ -2967,39 +2971,42 @@
       ]
     },
     "source:apps/frame-studio/src/editor/text/metrics.test.ts": {
-      "fingerprint": "4b4bcbb842afe71ecacfc947c3931bcde706dfb8054ef6e258b26029c680ae4a",
+      "fingerprint": "85efeec8cc8bd60a269b52897c6290590ab4763b6ce4eeab42cff37514abfc80",
       "snapshot": {
-        "apps/frame-studio/src/editor/text/metrics.test.ts": "71fa184481956b93c59a0881a1d09d7a3560dbb170398c17a5dd9afb4526167b"
+        "apps/frame-studio/src/editor/text/metrics.test.ts": "df1b430df4b6b3ef94bdcc38628629cdd9825c40fa0fa15f2e1f0296fdab8dc0"
       },
-      "head": "6a92a5b787ecff66aa6dde49c74a2d51361faa5d",
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
       "outcome": "no-change",
-      "reason": "uppercase and fontWeight are box fields for fonts; psd-import does not describe text box styling",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/text/metrics.test.ts at 6a92a5b787ecff66aa6dde49c74a2d51361faa5d"
+        "Changed: apps/frame-studio/src/editor/text/metrics.test.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:apps/frame-studio/src/editor/text/metrics.ts": {
-      "fingerprint": "d995a4a77ce1993f9c1b4dcd6a903798451bc23edc94ced7f9b6994b2202b516",
+      "fingerprint": "dc2bf64e8cb4f7b0582183a01fe2ff4af436507ba56b8c226252bd8f8dab5da0",
       "snapshot": {
-        "apps/frame-studio/src/editor/text/metrics.ts": "28de26fb4aa0a11e12ed50c15be99dcfa35dc884e0d49e3edcd9f66e73f3ef1f"
+        "apps/frame-studio/src/editor/text/metrics.ts": "071e04e194f8a878183c98fa3bbd8c13a8d262642f1f99568dbc995d20b86e2d"
       },
-      "head": "6a92a5b787ecff66aa6dde49c74a2d51361faa5d",
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
       "outcome": "no-change",
-      "reason": "uppercase and fontWeight are box fields for fonts; psd-import does not describe text box styling",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/text/metrics.ts at 6a92a5b787ecff66aa6dde49c74a2d51361faa5d"
+        "Changed: apps/frame-studio/src/editor/text/metrics.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:apps/frame-studio/src/editor/text/singleLine.ts": {
-      "fingerprint": "29127930faff8ac2ade603924c9cd8b72f46c7cc16a3c4bb41dc54b6dc5391e0",
+      "fingerprint": "d859aa8e31ae108468fa29368d80815e3412aeae6026bcbc17fbcccff73307a5",
       "snapshot": {
-        "apps/frame-studio/src/editor/text/singleLine.ts": "d84e90a42adff05e697714c2887b865805c8b1203586362f77ecda57e5ea8d4b"
+        "apps/frame-studio/src/editor/text/singleLine.ts": "acbb7ac1256af39a55ab1263607cb1ca758cbd4a66bc7f191f786e443b7f582e"
       },
-      "head": "6a92a5b787ecff66aa6dde49c74a2d51361faa5d",
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
       "outcome": "no-change",
-      "reason": "uppercase and fontWeight are box fields for fonts; psd-import does not describe text box styling",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/text/singleLine.ts at 6a92a5b787ecff66aa6dde49c74a2d51361faa5d"
+        "Changed: apps/frame-studio/src/editor/text/singleLine.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:apps/frame-studio/src/hooks/useRepo.ts": {
@@ -6220,15 +6227,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/coverage.ts": {
-      "fingerprint": "23092e4bd0abd7b76ad48ded9d4375459ba679346200c4a38c6d3c6d2d60d1bd",
+      "fingerprint": "be469138b9f93ee497a622473623a0446fe0533daa260a2dfa980ab0c3c24db0",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "0cef950096517fef79ce864214ac57c3926fb7d6cacd1af89311d01add90f38e"
+        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "1a1f922370694e5caba119a9c5ccb92d7af9b427c3b61ad0c034db5333694cac"
       },
-      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
       "outcome": "no-change",
-      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -6701,15 +6708,15 @@
       ]
     },
     "source:packages/frame-m15/src/index.ts": {
-      "fingerprint": "c76bb827b3ac6948a9b86f70756fd27c2f3c232cfde15c8e208a388967427b68",
+      "fingerprint": "479907323898a12851ed43988c040775737287a03cb1ef9eea5310172519678a",
       "snapshot": {
-        "packages/frame-m15/src/index.ts": "3278cec0bcf2dd53e8199a8687987ede34a38666d32f2940fb975352f6195db5"
+        "packages/frame-m15/src/index.ts": "5250e5685e559fe42cf32e8a39f0ece24f286ada01b8792662bcf40e1bd127b4"
       },
-      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
       "outcome": "no-change",
-      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.ts at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Changed: packages/frame-m15/src/index.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -11802,15 +11809,15 @@
       ]
     },
     "source:packages/frame-m15/src/extend.ts": {
-      "fingerprint": "ede1a45514a38f7ed667eaac2fc49fa64e0e803536499012ce3924ce45d4a665",
+      "fingerprint": "7ed8c2b985bc6bda39be2eb106e12e4694fcc0b24e04af9af5bf4bd528110ec2",
       "snapshot": {
-        "packages/frame-m15/src/extend.ts": "faac59196aff6704c5a227c98513555af4a7fa8a701322502b6987721e0cf41e"
+        "packages/frame-m15/src/extend.ts": "9f80a4da80fa70e3e3d9504ae1065d839105a94ca20f8ca6e5242b5b432347e9"
       },
-      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
       "outcome": "no-change",
-      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
       "evidence": [
-        "Changed: packages/frame-m15/src/extend.ts at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Changed: packages/frame-m15/src/extend.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -25027,15 +25034,15 @@
       ]
     },
     "source:packages/frame-oversized/src/index.test.ts": {
-      "fingerprint": "53c36a9c22cc64faa2572a9c0347005499afe29f4d72b4bf9368273147220b21",
+      "fingerprint": "8adf9748af4d3d701f64d1ec6c0cde2f9d87c8034bfefd21d92bc190bd3d0a78",
       "snapshot": {
-        "packages/frame-oversized/src/index.test.ts": "bdf466464d7c5decf26b5bd6c78172128b8a9af9dfcad3fe5bd8523b29277e87"
+        "packages/frame-oversized/src/index.test.ts": "cd12d3a56841a66d9c7c0d2c3abb79319cd8e8e3679f8d8357f2713c6b821fd7"
       },
-      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
       "outcome": "no-change",
-      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
       "evidence": [
-        "Changed: packages/frame-oversized/src/index.test.ts at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Changed: packages/frame-oversized/src/index.test.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -25572,7 +25579,7 @@
       ]
     },
     "skill:packages/frame-kit/skills/redraw-from-print/SKILL.md": {
-      "fingerprint": "6fbda8555ebbfce0b8f692f35e0af49f2e781262eca33498cc2832488917af84",
+      "fingerprint": "039bb8be2c0a6ea8d44fb47e3d64d9790154a130aadd314da9ac8d17b11e884d",
       "snapshot": {
         "packages/frame-kit/skills/redraw-from-print/SKILL.md": "192c2a1310c32265e2dd0a2aec436647603fca9c056973ce054a824fdd1df095",
         "packages/frame-kit/skills/redraw-from-print/references/textures.md": "9b78d171ac711d4125f3c63d9381463ee64691cc2b13e9a4a8c3aac4075b695f",
@@ -25580,16 +25587,16 @@
         "packages/frame-kit/skills/redraw-from-print/scripts/outline.py": "94bf72e1cd3bc5abc9b53b04bae5c818e57d7ad40c56b960a6edcf28cb868491",
         "packages/frame-kit/skills/redraw-from-print/scripts/selftest.py": "28a678c0a58a809cbd10ca81066e2a172ba19e4ab497119e75ee85d89fe2e688",
         "packages/frame-kit/skills/redraw-from-print/scripts/stack_scans.py": "a0635ba89c6c0eae66d87106092fd5b354f8022599060ef4aede758c99a2ea92",
-        "packages/frame-kit/src/schema/frame.ts": "1a7b58edf8348bea068c8d6765ee9479925d436c582caf72351eaed46b68159b",
+        "packages/frame-kit/src/schema/frame.ts": "3a0ce014e599cfc781e650889f72e50b6821f2b9308f00021f7cb1d219fe0e18",
         "packages/frame-m15/src/planar/config.ts": "e57924b1e8598eeae1c422a2eea061ca8ac2c31da354a7e0aa64e4f0365e64ea",
         "packages/frame-m15/src/planar/layouts.ts": "6fabfc0ba91c740ac08d4e59b384862b44d6f9dc561ac8adcebcd10f10913461",
-        "packages/frame-oversized/src/index.ts": "6afb3a42d6eb28466a0aaa7e98dd96ebeb07f69c69141d1f01f9d1135a123bcf"
+        "packages/frame-oversized/src/index.ts": "d1180cd57d17292e6e63aee35a519162204166cc48f57243f47882db0510b9b5"
       },
-      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
       "outcome": "no-change",
-      "reason": "The Oversized index now lists schemes beside planes. The scheme art was made by following this skill, and its steps, scripts and score table held as written.",
+      "reason": "The Oversized index now lists vanguards beside schemes and planes. The vanguard art was made by following this skill, and its steps, scripts and score table held as written.",
       "evidence": [
-        "Compared: packages/frame-oversized/src/index.ts at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-oversized/src/index.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
         "Compared: packages/frame-kit/skills/redraw-from-print/SKILL.md"
       ]
     },
@@ -25737,15 +25744,15 @@
       ]
     },
     "source:packages/frame-m15/src/scheme/layouts.ts": {
-      "fingerprint": "aca2836499f6caa6e5e41686c377261fdf0f8fa9454f930037fa9f129dc022b8",
+      "fingerprint": "090ddfeb04263cd616b37a9743aa94b1ec3c6acc83c1473889072b3e405f2375",
       "snapshot": {
-        "packages/frame-m15/src/scheme/layouts.ts": "a0ca5655b3c26b733100151e9bc6925fe7cba127576a88d0522b73e69ad6fc78"
+        "packages/frame-m15/src/scheme/layouts.ts": "8290c379fb860e6fd067b9e43ead615cc9041197a44a221660f9748a63ba10e6"
       },
-      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
       "outcome": "no-change",
-      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
       "evidence": [
-        "Changed: packages/frame-m15/src/scheme/layouts.ts at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Changed: packages/frame-m15/src/scheme/layouts.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -26331,6 +26338,565 @@
       "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
       "evidence": [
         "Changed: packages/frame-oversized/src/scheme/nicolBolas/masks/type.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/sheet.ts": {
+      "fingerprint": "70143542b9916db98c8395bc11513713251d4f20384a20b3283d5e5cf8288bd6",
+      "snapshot": {
+        "packages/frame-m15/src/sheet.ts": "e49ea4010feacbd3eac30e2583257ebaef23c45720c4cbf3394cf6aa31c9587f"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/sheet.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/vanguard/config.ts": {
+      "fingerprint": "fe739272746b1dfd1983ddebb174ac25be0f3f297100d88f51b47d5fa3b6a0fb",
+      "snapshot": {
+        "packages/frame-m15/src/vanguard/config.ts": "08a50a19c39c8187275c2c8f6fe031289027906a37651a5c9f8bc21697a3f3c8"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/vanguard/config.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/vanguard/frame.png": {
+      "fingerprint": "bda66b6fbd28dedc37bdf732ce4987fd84ff20c680c8d1eb2e05d595437fe458",
+      "snapshot": {
+        "packages/frame-m15/src/vanguard/frame.png": "9c3c9a843ce37a1767036839f94745f3af14f832a76b1c324fbf0894185124ab"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/vanguard/frame.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/vanguard/gems/green.png": {
+      "fingerprint": "4269aba383da98cfa14486c52b27f11d57e52dbc7e8925cf6aa706fbc4e3fd7d",
+      "snapshot": {
+        "packages/frame-m15/src/vanguard/gems/green.png": "1dcf386f2d635da731ad58e638adca15a57e7504c696e8aafd628f8f2396710d"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/vanguard/gems/green.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/vanguard/gems/red.png": {
+      "fingerprint": "f1692a15a79dee0a96e551922f60aa77337b82e7db6b71506e82634ad6e8f2d2",
+      "snapshot": {
+        "packages/frame-m15/src/vanguard/gems/red.png": "bcddbab893cf3dd263a18e71f923787f2e646dd1061d33b4ef0d4f00e3d1c062"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/vanguard/gems/red.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/vanguard/gems/silver.png": {
+      "fingerprint": "9fc8adb05401571ca499c7a3e88fb82b60bba609893b942e5a767d88be1394d0",
+      "snapshot": {
+        "packages/frame-m15/src/vanguard/gems/silver.png": "aba8ad706a33beb0e82bdb84a7ab619d9c3f2a87670eb477f281628706d9169c"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/vanguard/gems/silver.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/vanguard/layouts.ts": {
+      "fingerprint": "156e723ea4117a520e42c81ef83f5c8f9cb649927204566097808759beee631b",
+      "snapshot": {
+        "packages/frame-m15/src/vanguard/layouts.ts": "313951920d3ac077ea77398f6988d23dcaee201b07a3e483720cedaad2681100"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/vanguard/layouts.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/vanguard/magicOnline/frame.png": {
+      "fingerprint": "4530d2d715742778028ba61224933246a57cf1f8a0e30f0e1df9428032a22797",
+      "snapshot": {
+        "packages/frame-m15/src/vanguard/magicOnline/frame.png": "30050a028eca2c4aaf92bc4e3efc9aa53d67d2a56287c3f9b00df29cca0a05cc"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/vanguard/magicOnline/frame.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/vanguard/magicOnline/masks/border.png": {
+      "fingerprint": "13ee56859f2842cc4f249dfc510cf614a97a452caa28229795b649d7e392814d",
+      "snapshot": {
+        "packages/frame-m15/src/vanguard/magicOnline/masks/border.png": "2455c995ab60b0f3e56c19d80746205f58d5e3ed80465a17df897ba9a90b5990"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/vanguard/magicOnline/masks/border.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/vanguard/magicOnline/masks/index.ts": {
+      "fingerprint": "e23e6e6982b8c40c8af7325ddf2cc928806d758bdb00e848a20870567773fe2f",
+      "snapshot": {
+        "packages/frame-m15/src/vanguard/magicOnline/masks/index.ts": "0eff19ef13feaf3a1acbaadca1e3d3ba7fbbc4b5877349d4737e7532612e58c0"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/vanguard/magicOnline/masks/index.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/vanguard/magicOnline/masks/noBorder.png": {
+      "fingerprint": "195625828ffc08b5f2861b58ea6f52658fbb5a462c19b820fc7108c3ea9b4ed0",
+      "snapshot": {
+        "packages/frame-m15/src/vanguard/magicOnline/masks/noBorder.png": "b283d0f4e8a5a61f28a1caf585396f2f4072e79b6261165e511d9b9d84607b58"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/vanguard/magicOnline/masks/noBorder.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/vanguard/magicOnline/masks/pinlines.png": {
+      "fingerprint": "6145089b7b2d4cdbd06b9d8ee403ffa406589bbcdde9fab4caab8d61fc04e671",
+      "snapshot": {
+        "packages/frame-m15/src/vanguard/magicOnline/masks/pinlines.png": "1fe20a24ba78ce4192070f7b8ced3499890422ca1762b6dd0d85821b3a615c34"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/vanguard/magicOnline/masks/pinlines.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/vanguard/magicOnline/masks/rules.png": {
+      "fingerprint": "79a6d0f22c9daf8fd70953c3e401fc3a18ee57d4af33b2cc9d39bd605e7cc7cf",
+      "snapshot": {
+        "packages/frame-m15/src/vanguard/magicOnline/masks/rules.png": "28883975b5d3af5627fab101ad9ad53854c37db961ea09eee6f9936c33ffe44c"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/vanguard/magicOnline/masks/rules.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/vanguard/magicOnline/masks/title.png": {
+      "fingerprint": "4df2aa911165c8f7a0d8e9cd818f2e9e940aea15407c4d6f65ae159723422a3b",
+      "snapshot": {
+        "packages/frame-m15/src/vanguard/magicOnline/masks/title.png": "fb17917e344ea11ee98fe5f8534d418f0b81bf8abd2541293afc91c79b4f1382"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/vanguard/magicOnline/masks/title.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/vanguard/magicOnline/masks/titleAndType.png": {
+      "fingerprint": "c4b242e196a6f9e189ab0e6e561fc0c9411c53659d5fffd19776a5096ec299c1",
+      "snapshot": {
+        "packages/frame-m15/src/vanguard/magicOnline/masks/titleAndType.png": "02b465c6bea91aeb69fd961f44a4859c882ccc36457f4bbb17f74f23739f7680"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/vanguard/magicOnline/masks/titleAndType.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/vanguard/magicOnline/masks/type.png": {
+      "fingerprint": "981e9f13d5c243676afbd941d1c5a47f14270632e089e607aecb2697656c5ef6",
+      "snapshot": {
+        "packages/frame-m15/src/vanguard/magicOnline/masks/type.png": "d371335c0c950e6d90211a4d6607dd57805cef34cf7fe324acf7b8f031b53d87"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/vanguard/magicOnline/masks/type.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/vanguard/masks/border.png": {
+      "fingerprint": "4edf4da39a80d28d4ab91b67c19b02a42481825bb83c4e511fcafdd0e14f314f",
+      "snapshot": {
+        "packages/frame-m15/src/vanguard/masks/border.png": "4d376a804f40d750833c65aedf52ba5a63d9309822d8eac9992637274888fbbc"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/vanguard/masks/border.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/vanguard/masks/index.ts": {
+      "fingerprint": "c69f54bf36859d838b3914efb7ef9e76fc9904ba9974a1c3f09c8fc6ea25ab4a",
+      "snapshot": {
+        "packages/frame-m15/src/vanguard/masks/index.ts": "0eff19ef13feaf3a1acbaadca1e3d3ba7fbbc4b5877349d4737e7532612e58c0"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/vanguard/masks/index.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/vanguard/masks/noBorder.png": {
+      "fingerprint": "94331996c94f24d9352a1e933b17c48a138025540b35bbbdb0cb49cc5f98a617",
+      "snapshot": {
+        "packages/frame-m15/src/vanguard/masks/noBorder.png": "deaca9e5dd2145d31625e3f737b0760793c15ff021350b844171e7ca8b3c3154"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/vanguard/masks/noBorder.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/vanguard/masks/pinlines.png": {
+      "fingerprint": "d3051c24ecce74ad37ec7a1f6167bc79c0d4fa1cb1ec3cb66f4d8a4ed58e2066",
+      "snapshot": {
+        "packages/frame-m15/src/vanguard/masks/pinlines.png": "b1c1cb18761ecc36c0df558c75fe14c8cdd08283ff3486e4719f9ee0ec8ef8d3"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/vanguard/masks/pinlines.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/vanguard/masks/rules.png": {
+      "fingerprint": "d18516baf4a79c8ae7dace85ca66df08f49a469ddd4593f84144c25d5630411d",
+      "snapshot": {
+        "packages/frame-m15/src/vanguard/masks/rules.png": "85c267e0d66eecf638fef438b85afa56dedae8a4680f79998d86903763046977"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/vanguard/masks/rules.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/vanguard/masks/title.png": {
+      "fingerprint": "8d9b30ab91f37d01c77db3d9feaca733e3f7b165286ac909e2db1ed666aa5407",
+      "snapshot": {
+        "packages/frame-m15/src/vanguard/masks/title.png": "2caf5d40cfd2f52f693f19ba26517810c041efac36a8879583deb36d49a3cbfd"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/vanguard/masks/title.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/vanguard/masks/titleAndType.png": {
+      "fingerprint": "07168cf137a7644933ce5aee7bec90cd1f8ae75cecc6ccc12e243bd2b6fbee04",
+      "snapshot": {
+        "packages/frame-m15/src/vanguard/masks/titleAndType.png": "1109984f32723548dd0bab5cdfa41b9ac056a517bd71b51848788c63ada4468c"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/vanguard/masks/titleAndType.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/vanguard/masks/type.png": {
+      "fingerprint": "108e0a68a7402cfb5fff0b83c898de5fafe51a9bb4236174a226b57dde383df0",
+      "snapshot": {
+        "packages/frame-m15/src/vanguard/masks/type.png": "7a335b2eb53f5a196a43493c6af9f00aef71b51fd7bdfb08434c7b0fce9aa6c3"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/vanguard/masks/type.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/vanguard/config.ts": {
+      "fingerprint": "6fbaad5c08a6fdc9b19370bb2d344fdd0398a82d762ac6f50f452bc64cd94b4a",
+      "snapshot": {
+        "packages/frame-oversized/src/vanguard/config.ts": "8d3b66ba0569a8bbb785834289223b39d89e0ef49f82df966d1126219d552dc2"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/vanguard/config.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/vanguard/frame.png": {
+      "fingerprint": "2f4d1dc8e9f31992e62fc4543588649a1c5e520c4534d0bba0bcd9dc78b88a44",
+      "snapshot": {
+        "packages/frame-oversized/src/vanguard/frame.png": "269197382ec23857d72ae50e006b01b0f966cc7e65db6ae9d1a1f90b6eb929e7"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/vanguard/frame.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/vanguard/magicOnline/frame.png": {
+      "fingerprint": "c1f8c8d2363b732884ca21a9ec6ac14f4e91334646c5bed3c18d8c163115b797",
+      "snapshot": {
+        "packages/frame-oversized/src/vanguard/magicOnline/frame.png": "42f89ec51a4e39e927457d73186f58c629741ee0ce614e06072d12ebff05d27f"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/vanguard/magicOnline/frame.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/vanguard/magicOnline/masks/border.png": {
+      "fingerprint": "3d0f85e25c3d95ea0c3591da9dc666ea858039cd91d14c6045b4f61ec35b748e",
+      "snapshot": {
+        "packages/frame-oversized/src/vanguard/magicOnline/masks/border.png": "2239a3f60ece53b5b91d87f0d45b77abf4cbf7a664ffd8da90b610bcc1cf4230"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/vanguard/magicOnline/masks/border.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/vanguard/magicOnline/masks/index.ts": {
+      "fingerprint": "7c585763f19e0ede552fcf40bc4a27ac851ae154f3702a8f056a7519add675b8",
+      "snapshot": {
+        "packages/frame-oversized/src/vanguard/magicOnline/masks/index.ts": "0eff19ef13feaf3a1acbaadca1e3d3ba7fbbc4b5877349d4737e7532612e58c0"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/vanguard/magicOnline/masks/index.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/vanguard/magicOnline/masks/noBorder.png": {
+      "fingerprint": "ce68db512654dd315ff24e320b3c165a7d16c84dc06592d1580f34753c13054d",
+      "snapshot": {
+        "packages/frame-oversized/src/vanguard/magicOnline/masks/noBorder.png": "d4d340dbf919173f6d726143b38c2be171b6d31251fc698821aa74da9ef4704d"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/vanguard/magicOnline/masks/noBorder.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/vanguard/magicOnline/masks/pinlines.png": {
+      "fingerprint": "dc83d99de81db5e6a1477e7f982d46ca90669ab0b5cfefe1cbba0920328b02a5",
+      "snapshot": {
+        "packages/frame-oversized/src/vanguard/magicOnline/masks/pinlines.png": "b2da75ef51ca7d7e5f9203ab6f339737109354a53d51c3ccb5f8707407954fb8"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/vanguard/magicOnline/masks/pinlines.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/vanguard/magicOnline/masks/rules.png": {
+      "fingerprint": "8e9149fa58c973e01cd4e235b8a2dd2829ebf3b23ff4936f6f9f13a5f065c13e",
+      "snapshot": {
+        "packages/frame-oversized/src/vanguard/magicOnline/masks/rules.png": "ffce04e5ef739dd0ecbc625c8f4877d08a65205c1851166f26851ad16f26ac72"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/vanguard/magicOnline/masks/rules.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/vanguard/magicOnline/masks/title.png": {
+      "fingerprint": "d19823946dc0482601d8204945ff9baef52af43680cb16a778eb55b610a3c28f",
+      "snapshot": {
+        "packages/frame-oversized/src/vanguard/magicOnline/masks/title.png": "5a4ab7f498e84c78ca5a97f6c0c645ee5551be5e5345f78a8277e03f9f774648"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/vanguard/magicOnline/masks/title.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/vanguard/magicOnline/masks/titleAndType.png": {
+      "fingerprint": "ea1e2b8dc0438a0b2a5e156690824887de0a0f72699c910a11844eaffceec0c3",
+      "snapshot": {
+        "packages/frame-oversized/src/vanguard/magicOnline/masks/titleAndType.png": "406589814a91320b0127ca60a2f87b6d7bb8177f463b425e063fba8dbf36e4ff"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/vanguard/magicOnline/masks/titleAndType.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/vanguard/magicOnline/masks/type.png": {
+      "fingerprint": "5e08284647340064f67e235b6a004088715397eda7e8d86a6063d9ab28773a3a",
+      "snapshot": {
+        "packages/frame-oversized/src/vanguard/magicOnline/masks/type.png": "82bacd3a1a255ec68c21193aa28b21142c7bd6d4e7726a02955152b6e0483a52"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/vanguard/magicOnline/masks/type.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/vanguard/masks/border.png": {
+      "fingerprint": "a2b27b9e51c6db7cb9d59c54b73ea0387732ebc9732fa091c2822c756916d287",
+      "snapshot": {
+        "packages/frame-oversized/src/vanguard/masks/border.png": "0e49287876868b8ca67af9965fe6561723f3ccc8a3f07bcde15e4d54b516e28c"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/vanguard/masks/border.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/vanguard/masks/index.ts": {
+      "fingerprint": "8394f039f738c660a8dca02d98dec5b0d3d99df882504d0847c8f002d8ea59fb",
+      "snapshot": {
+        "packages/frame-oversized/src/vanguard/masks/index.ts": "0eff19ef13feaf3a1acbaadca1e3d3ba7fbbc4b5877349d4737e7532612e58c0"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/vanguard/masks/index.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/vanguard/masks/noBorder.png": {
+      "fingerprint": "b9fbe83df666c85992b036e571d313a340ce065c64c0bc6c2c87b1aa4938f7a4",
+      "snapshot": {
+        "packages/frame-oversized/src/vanguard/masks/noBorder.png": "c2a5bf2c1612a93c7fdc40a52c5f886886f1eca0e8ac690669cb899659ea26c5"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/vanguard/masks/noBorder.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/vanguard/masks/pinlines.png": {
+      "fingerprint": "3d6098e7debb5e879523bdce1c81dad8586e7f452e05a24a52a4f0bd8a3e3c73",
+      "snapshot": {
+        "packages/frame-oversized/src/vanguard/masks/pinlines.png": "4e67a5a0ee3980f1b2ceb0c45497f63f329f72a4b90b6d2a4a7ce8725fd76e5d"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/vanguard/masks/pinlines.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/vanguard/masks/rules.png": {
+      "fingerprint": "9bac5811c89c52194badb5195ebed39b80028a7d09883d7b08807bbf54c6d012",
+      "snapshot": {
+        "packages/frame-oversized/src/vanguard/masks/rules.png": "cbce7456de8495367887d005aa58cae9f80c9aed4b58d54d9dc78661814950b2"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/vanguard/masks/rules.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/vanguard/masks/title.png": {
+      "fingerprint": "77fb3a77442d93d84f1c36e0103f0236ca0145357b7d3cc5392c7e979df2661d",
+      "snapshot": {
+        "packages/frame-oversized/src/vanguard/masks/title.png": "7b600834e38e59f54c859ad038c3c03d5e23874b219ed488ad94c29c77e90208"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/vanguard/masks/title.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/vanguard/masks/titleAndType.png": {
+      "fingerprint": "a42442666a65ca676019657244bda6ee64fe5f201b4c2b13a5958b2cbc313ed0",
+      "snapshot": {
+        "packages/frame-oversized/src/vanguard/masks/titleAndType.png": "3a79f166d31bb2493b9ee3d4c611362c87f5775fcb6f9d0a7a80ba21ee64fbfd"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/vanguard/masks/titleAndType.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/vanguard/masks/type.png": {
+      "fingerprint": "afd92c7fae9b7ce319df3376ef7b0494eea32b48cdb8825dab6544b046f57610",
+      "snapshot": {
+        "packages/frame-oversized/src/vanguard/masks/type.png": "af42469aedc1d298436ef7d358bfaf28fd379eeae8828f908d306f0b50d47b40"
+      },
+      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "outcome": "no-change",
+      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/vanguard/masks/type.png at b920d4e0f999158eaaeccde8b49456f6c006fadb",
         "Compared: packages/frame-kit/skills"
       ]
     }
