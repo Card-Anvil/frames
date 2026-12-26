@@ -15,6 +15,12 @@ import { FrameSchema } from "../schema/frame.js";
  *   render with reduced fidelity.
  *
  * Version history:
+ * - 1.38: added sticker sheets: the `sticker_sheet` layout, and the optional
+ *   `stickerConfig` on a layout, which holds the art they can have and where
+ *   each kind of sticker goes. Also a variant in `alternateLayouts` may now be
+ *   named for a set code, and draws that set's cards when no setting names
+ *   another. An older app leaves the layout out, so it can't draw a sticker
+ *   sheet with the frame.
  * - 1.37: added what a vanguard needs, all optional: the `handModifier` and
  *   `lifeModifier` boxes for its two numbers, a `flavor` box for flavor text
  *   printed apart from the rules; on a text box, `stretch`, for a name or type
@@ -199,7 +205,7 @@ import { FrameSchema } from "../schema/frame.js";
  * - 1.2: added the optional `mask` asset URL on text boxes (shaped text).
  * - 1.1: added the optional `license` field on the manifest.
  */
-export const CONTRACT_VERSION = "1.37";
+export const CONTRACT_VERSION = "1.38";
 
 /** The only manifest kind any loader understands today. */
 export const DECLARATIVE_KIND = "declarative";

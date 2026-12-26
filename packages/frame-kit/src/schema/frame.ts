@@ -850,6 +850,132 @@ export const defaultPlanarConfig: PlanarRenderConfig = {
 };
 
 /**
+ * One piece of official sticker art, which a card's stickers name by `id`. The
+ * id is stored with the card, so it never changes.
+ */
+export const StickerArtSchema = z.object({
+  id: z.string(),
+  /** What it shows, for a picker to list and search. */
+  name: z.string(),
+  /**
+   * The art alone, cut out: transparent round it, with none of its white
+   * border, which the app draws.
+   */
+  src: AssetUrlSchema,
+  /** Its size as printed, in px on the sheet. */
+  width: z.number().positive(),
+  height: z.number().positive(),
+  /**
+   * The printed sheet it is on: that card's set and collector number, and
+   * where on it the middle of the art is.
+   */
+  printed: z.object({
+    set: z.string(),
+    number: z.string(),
+    x: z.number(),
+    y: z.number(),
+  }),
+});
+
+export type StickerArt = z.infer<typeof StickerArtSchema>;
+
+const PointSchema = z.object({ x: z.number(), y: z.number() });
+
+/** A sticker of words, and its price in tickets where it has one. */
+const StickerWordsSchema = z.object({
+  text: z.string(),
+  cost: z.number().int().positive().optional(),
+});
+
+/**
+ * A sheet of stickers, on a `sticker_sheet` layout: words for a name, art,
+ * abilities and power and toughness, each a sticker cut out of the sheet. The
+ * app draws them over the frame art, with the line each is cut along, and can
+ * save those lines for a cutting machine. The layout's `boxes` are there for
+ * the schema; only its collector info is drawn beside the stickers.
+ *
+ * A kind with no place of its own here is still drawn on a sheet that has a
+ * sticker of it, wherever its card says, on a `tile`.
+ */
+export const StickerConfigSchema = z.object({
+  /** The art a sheet can be given, in the order a picker shows it. */
+  library: z.array(StickerArtSchema).readonly(),
+  /** The words it can be given, beside any a user types. */
+  words: z
+    .object({
+      names: z.array(z.string()).readonly(),
+      abilities: z.array(StickerWordsSchema).readonly(),
+      powerToughness: z.array(StickerWordsSchema).readonly(),
+    })
+    .optional(),
+  /**
+   * Art: the white border round it and how far out from it the cut runs, in
+   * px, and the places a sheet of this kind has art in.
+   */
+  art: z.object({
+    border: z.number().nonnegative(),
+    cut: z.number().nonnegative(),
+    spots: z.array(BoundsSchema).readonly(),
+  }),
+  /**
+   * The words of a name, spread along one row, and the least room between
+   * two. Each is cut out as a box as tall as `cutHeight`.
+   */
+  names: z
+    .object({ row: TextBoxSchema, gap: z.number(), cutHeight: z.number() })
+    .optional(),
+  /**
+   * Abilities, stacked in one box that they share out by how long each is.
+   * With `costs`, each has its price in a column centered on that `x`, and a
+   * line in `divider` across the column from `left` to `right` between two.
+   */
+  abilities: z
+    .object({
+      box: TextBoxSchema,
+      /**
+       * For a sheet whose abilities are each a whole row of the box, cut out
+       * with the row: how far apart the rows are, and how far in their words
+       * start. Without it, each is cut out as a box round its own words, its
+       * reminder text left behind.
+       */
+      rows: z.object({ gap: z.number(), inset: z.number() }).optional(),
+      costs: z
+        .object({
+          x: z.number(),
+          left: z.number(),
+          right: z.number(),
+          divider: z.string(),
+        })
+        .optional(),
+    })
+    .optional(),
+  /**
+   * Power and toughness, one box each, with what is cut out round it (the box
+   * itself, unless it says), where the middle of its price goes, and that of
+   * the small copy of it printed under the price.
+   */
+  powerToughness: z
+    .array(
+      z.object({
+        box: TextBoxSchema,
+        cut: BoundsSchema.extend({
+          radius: z.number().nonnegative(),
+        }).optional(),
+        cost: PointSchema.optional(),
+        label: PointSchema.optional(),
+      }),
+    )
+    .readonly()
+    .optional(),
+  /**
+   * What a sticker of words stands on where the frame art has no plate for it.
+   */
+  tile: z.object({ fill: z.string(), radius: z.number().nonnegative() }),
+});
+
+export type StickerConfig = z.infer<typeof StickerConfigSchema>;
+
+/**
  * Where one of a layout's fixed dividers goes: the frame's `sectionDivider`,
  * drawn `length` long from (`x`, `y`) — rightwards for a horizontal one,
  * downwards for a vertical one, turned a quarter. `x`, `y` is on the line's
@@ -1118,6 +1244,7 @@ export const LayoutConfigSchema = z.object({
   sectionConfig: SectionRenderConfigSchema.optional(),
   stationConfig: StationRenderConfigSchema.optional(),
   planarConfig: PlanarRenderConfigSchema.optional(),
+  stickerConfig: StickerConfigSchema.optional(),
   /**
    * Dividers that stay put whatever the card says — an inset spell's rules
    * set off from its name and type line, and the inset from the card's own
@@ -1315,6 +1442,8 @@ export const TemplateConfigSchema = z.object({
   // Failing both, a variant named for the card's double-faced frame effect
   // (`DFC_ICON_EFFECTS`) draws it: `alternateLayouts.originpwdfc.transform_planeswalker` is M15's
   // Magic Origins planeswalkers, whose backs are printed unlike the rest.
+  // So does one named for its set code: `alternateLayouts.sld.sticker_sheet`
+  // draws a Secret Lair's sticker sheets as they are printed.
   alternateLayouts: z
     .record(z.string(), z.partialRecord(LayoutEnum, LayoutConfigSchema))
     .optional(),
