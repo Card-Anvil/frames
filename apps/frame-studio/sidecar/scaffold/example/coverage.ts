@@ -66,7 +66,6 @@ export function skippedLayouts(all: readonly string[]): ReadonlySet<string> {
     "leveler",
     "mutate",
     "prototype",
-    "scheme",
     "vanguard",
     "emblem",
     "augment",
@@ -77,6 +76,7 @@ export function skippedLayouts(all: readonly string[]): ReadonlySet<string> {
     "double_faced_token",
     // Newer than the frame-kit the template pins.
     "planar",
+    "scheme",
     "split_fuse",
     "room",
     // Card Anvil keys every Case under `case`.
