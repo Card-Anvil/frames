@@ -28,6 +28,8 @@ export const PREVIEWABLE = [
   "nicknameTitle",
   "pt",
   "defense",
+  "handModifier",
+  "lifeModifier",
 ] as const;
 
 export type PreviewableBox = (typeof PREVIEWABLE)[number];
@@ -55,8 +57,19 @@ const SPECS: Record<PreviewableBox, BoxTextSpec> = {
     align: "center",
   },
   pt: { family: "Beleren Small Caps", fontStyle: "bold", align: "center" },
-  // A battle's defense is drawn the way power and toughness are.
+  // A battle's defense and a vanguard's two numbers are drawn the way power and
+  // toughness are.
   defense: {
+    family: "Beleren Small Caps",
+    fontStyle: "bold",
+    align: "center",
+  },
+  handModifier: {
+    family: "Beleren Small Caps",
+    fontStyle: "bold",
+    align: "center",
+  },
+  lifeModifier: {
     family: "Beleren Small Caps",
     fontStyle: "bold",
     align: "center",
@@ -90,6 +103,21 @@ export const asDrawnIn = (
   box: { readonly uppercase?: boolean },
   text: string,
 ): string => (box.uppercase === true ? text.toUpperCase() : text);
+
+/**
+ * How much wider than its font a line `naturalWidth` wide is drawn: a name or
+ * type line gets its box's `stretch`, or what of it there is room for.
+ */
+export function stretchOf(
+  key: PreviewableBox,
+  box: { readonly stretch?: number; readonly width: number },
+  naturalWidth: number,
+): number {
+  const { stretch = 1, width } = box;
+  return (key === "title" || key === "type") && naturalWidth > 0
+    ? Math.max(1, Math.min(stretch, width / naturalWidth))
+    : 1;
+}
 
 /**
  * How the renderer sets a box's line: the box's own `fontFamily`, else the

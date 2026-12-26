@@ -8,6 +8,7 @@ import {
   isPreviewable,
   ptToPx,
   pxToPt,
+  stretchOf,
 } from "./metrics.js";
 
 describe("pt to px", () => {
@@ -28,7 +29,8 @@ describe("pt to px", () => {
 describe("previewable boxes", () => {
   // Everything here must be a single line in the real renderer: no wrapping,
   // no symbols, no auto-shrink. `pt` qualifies because it renders as one
-  // "power/toughness" string, and a battle's `defense` is one number.
+  // "power/toughness" string, and a battle's `defense` and a
+  // vanguard's modifiers are each one number.
   it("covers exactly the boxes buildOutlinedText draws", () => {
     expect([...PREVIEWABLE]).toEqual([
       "title",
@@ -36,6 +38,8 @@ describe("previewable boxes", () => {
       "nicknameTitle",
       "pt",
       "defense",
+      "handModifier",
+      "lifeModifier",
     ]);
   });
 
@@ -57,6 +61,21 @@ describe("previewable boxes", () => {
   it("narrows a matching key", () => {
     expect(isPreviewable("title")).toBe(true);
     expect(isPreviewable("nope")).toBe(false);
+  });
+});
+
+describe("stretchOf", () => {
+  const box = { width: 1000, stretch: 1.4 };
+
+  it("gives up a line's stretch where there is no room for it", () => {
+    expect(stretchOf("title", box, 500)).toBe(1.4);
+    expect(stretchOf("title", box, 800)).toBe(1.25);
+    expect(stretchOf("type", box, 1200)).toBe(1);
+  });
+
+  it("stretches only names and type lines", () => {
+    expect(stretchOf("pt", box, 500)).toBe(1);
+    expect(stretchOf("title", { width: 1000 }, 500)).toBe(1);
   });
 });
 
