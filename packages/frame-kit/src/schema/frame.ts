@@ -75,6 +75,28 @@ const TextBoxFieldsSchema = BoundsSchema.extend({
    * 1.29 use the field's own weight.
    */
   fontWeight: z.enum(["normal", "bold"]).optional(),
+  /**
+   * How much wider than its font a name or type line is set, for a frame that
+   * prints them stretched: 1.4 is two fifths wider, at the same height. A line
+   * too long for its box loses its stretch first, down to the font's own
+   * width, and only then shrinks. Read by the `title` and `type` boxes, a
+   * second face's included. Apps older than contract 1.37 set the line in the
+   * font's own width.
+   */
+  stretch: z.number().min(1).optional(),
+  /**
+   * How far apart the box's lines are, as a multiple of how the app spaces
+   * them: 1.2 is a fifth further. Read by the `rules` and `flavor` boxes. Apps
+   * older than contract 1.37 space them their own way.
+   */
+  lineSpacing: z.number().positive().optional(),
+  /**
+   * Whether the words of each line are spread to the box's full width, all but
+   * the last of a paragraph's. Only for lines set from the left. Read by the
+   * same boxes as `lineSpacing`; apps older than contract 1.37 leave the right
+   * edge ragged.
+   */
+  justify: z.boolean().optional(),
   opacity: z.number().min(0).max(1).optional(),
   /**
    * Whether this box's content gets a drop-shadow.
@@ -291,6 +313,14 @@ export const CardBoxesSchema = z.object({
   type: TextBoxSchema,
   setSymbol: SetSymbolBoxSchema,
   rules: TextBoxSchema.optional(),
+  /**
+   * Where the flavor text goes, for a frame that prints it apart from the
+   * rules, as a vanguard's is: `rules` then holds the rules alone, with no
+   * divider, and each is fitted to its own box. In `flavorFontFamily`, or the
+   * app's flavor font. Without it, the flavor text follows the rules in their
+   * box, as it always does on a layout with `rulesParts`.
+   */
+  flavor: TextBoxSchema.optional(),
   abilities: TextBoxSchema.optional(),
   /**
    * Where a Saga's reminder text is set, for a frame that prints it apart from
@@ -342,6 +372,10 @@ export const CardBoxesSchema = z.object({
   // A battle's defense, printed where a creature's power and toughness would
   // be. Rules text wraps around it the way it does around `pt`.
   defense: TextBoxSchema.optional(),
+  // A vanguard's two numbers, each with its sign: how it changes its player's
+  // hand size, and their starting life.
+  handModifier: TextBoxSchema.optional(),
+  lifeModifier: TextBoxSchema.optional(),
   // A Fuse card prints its Fuse line once, in a bar under both halves, though
   // Scryfall repeats it at the end of each half's rules. With this box the
   // line is drawn here and dropped from both; without it, it stays in each
@@ -1048,6 +1082,11 @@ export const TemplateSettingsConfigSchema = z.record(
 
 export type TemplateSettingsConfig = Record<string, TemplateSettingConfig>;
 
+/** The parts of a card a frame or a layout can leave out for good. */
+const DisabledFieldsSchema = z
+  .array(z.enum(["setSymbol", "collectorInfo"]))
+  .optional();
+
 export const LayoutConfigSchema = z.object({
   boxes: CardBoxesSchema,
   tallBoxes: CardBoxesSchema.optional(),
@@ -1105,6 +1144,12 @@ export const LayoutConfigSchema = z.object({
   backCrownConfig: CrownRenderConfigSchema.optional(),
   nicknameConfig: NicknameRenderConfigSchema.optional(),
   templateSettings: TemplateSettingsConfigSchema.optional(),
+  /**
+   * What this layout never draws, whatever the user's settings say: a
+   * vanguard has no set symbol. On top of the frame's own (see
+   * `TemplateConfigSchema`).
+   */
+  disabledFields: DisabledFieldsSchema,
   /** Per-color art box overrides (e.g. colorless planeswalkers need different art bounds). */
   colorArtOverrides: z.partialRecord(FrameColorEnum, BoundsSchema).optional(),
   /**
@@ -1273,7 +1318,7 @@ export const TemplateConfigSchema = z.object({
   alternateLayouts: z
     .record(z.string(), z.partialRecord(LayoutEnum, LayoutConfigSchema))
     .optional(),
-  disabledFields: z.array(z.enum(["setSymbol", "collectorInfo"])).optional(),
+  disabledFields: DisabledFieldsSchema,
 });
 
 export type TemplateConfig = z.infer<typeof TemplateConfigSchema>;

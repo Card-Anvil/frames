@@ -224,6 +224,19 @@ symbol and a `rules` box, with no box of its own. Print has them in three frames
 and `packages/frame-m15/src/scheme` draws all three, picked by a select setting
 that names the other two in `alternateLayouts`.
 
+### Vanguards
+
+A `vanguard` layout has a name, a type line and a `rules` box, and a box for each
+of its two numbers: `handModifier`, how it changes its player's hand size, and
+`lifeModifier`, their starting life. Print sets the flavor text apart from the
+rules, which a **`flavor`** box does on any layout whose rules are all in its
+`rules` box: the rules are then drawn alone, with no divider, and each text is
+fitted to its own box. A layout that never has a set symbol says so with
+`disabledFields: ["setSymbol"]`.
+
+See `packages/frame-m15/src/vanguard`, which draws the printed frame and Magic
+Online's.
+
 ### Rules printed in parts
 
 A mutate card, a prototype and a leveler each print some of their rules apart
@@ -548,7 +561,14 @@ the layout paints whatever else it wants over it.
 - **`tintedImages`** draw an image recolored in the card's colors, keeping its
   own alpha: one shape shipped once instead of a copy per color. `part` picks
   which of a multicolor card's colors, and `showWith: "powerToughness"` draws it
-  only on a card with power and toughness.
+  only on a card with power and toughness. One with **`keepColors`** is drawn in
+  its own colors instead, for a piece of the art a setting swaps, such as a
+  jewel; an older app paints it in its `color`.
+- A name or type line printed wider than its font has **`stretch`** on its box:
+  `1.4` is two fifths wider at the same height. A line too long for its box loses
+  the stretch first, and only then shrinks. On a `rules` or `flavor` box,
+  **`lineSpacing`** sets the lines further apart, and **`justify`** spreads their
+  words to the box's width.
 - A planeswalker's loyalty badges take the card's color the same way with
   **`planeswalkerConfig.badgeColor`**, so `plus`, `minus` and `zero` can each be
   one shape. `costFontSize` sets the costs on them at one size, and
