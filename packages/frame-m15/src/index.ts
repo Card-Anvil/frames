@@ -63,6 +63,10 @@ import {
   tokenTextlessLayoutConfig,
 } from "./token/config";
 import { stationLayoutConfig } from "./station/config";
+import {
+  alternateStickerSheets,
+  stickerSheetLayoutConfig,
+} from "./stickerSheet/config";
 import { transformLayoutConfig } from "./transform/config";
 import {
   magicOnlineVanguardLayoutConfig,
@@ -277,6 +281,7 @@ export const m15Frame = {
       planar: planarLayoutConfig,
       scheme: schemeLayoutConfig,
       vanguard: vanguardLayoutConfig,
+      sticker_sheet: stickerSheetLayoutConfig,
       // Its front is a part of a meld card, and its back the card they make, or
       // the half of it a part has on its back.
       meld: withCollectorInfoDefaults(
@@ -358,6 +363,8 @@ export const m15Frame = {
       Duskmourn: { scheme: duskmournSchemeLayoutConfig },
       // Named by the vanguard layout's own setting.
       "Magic Online": { vanguard: magicOnlineVanguardLayoutConfig },
+      // Named by the sticker sheet layout's own setting, or for a set.
+      ...alternateStickerSheets,
       // Named for a frame effect: cards that have it are drawn with these.
       originpwdfc: {
         transform_planeswalker: withCollectorInfoDefaults(
