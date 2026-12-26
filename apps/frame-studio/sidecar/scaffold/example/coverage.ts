@@ -70,6 +70,9 @@ const EXEMPT_FIELDS: Readonly<Record<string, string>> = {
   rulesCutout: "newer than the frame-kit the template pins",
   watermarkConfig: "newer than the frame-kit the template pins",
   attractionLights: "newer than the frame-kit the template pins",
+  tallBadgeScale: "newer than the frame-kit the template pins",
+  badgeColor: "newer than the frame-kit the template pins",
+  costFontSize: "newer than the frame-kit the template pins",
 };
 
 /** Layouts the example does not draw, and why. Every other layout must be in it. */

@@ -4,9 +4,19 @@ import { CanvasHost } from "./CanvasHost.js";
 
 import type { Bounds, FramePayload, FrameSlot, TextBox } from "../api/types.js";
 import type { ArtLayer, CompositeResult } from "../lib/composite.js";
-import { boxesIn, isTurnedWithSet, rotationOf } from "../lib/frameModel.js";
+import {
+  boxesIn,
+  isTurnedWithSet,
+  printSizeOf,
+  rotationOf,
+} from "../lib/frameModel.js";
 import { boxColor } from "../lib/hues.js";
-import { CARD_INSET, type Guide, snapBounds } from "../lib/snapping.js";
+import {
+  type Guide,
+  cardFace,
+  snapBounds,
+  turnedFace,
+} from "../lib/snapping.js";
 import { buildCollectorPreview, collectorValues } from "../text/collector.js";
 import { type FrameFace, loadFonts, loadFrameFonts } from "../text/fonts.js";
 import { buildPreviewText, isPreviewable } from "../text/singleLine.js";
@@ -599,13 +609,11 @@ export function CanvasPanel(props: CanvasPanelProps): React.JSX.Element {
       }
     }
 
+    const face = cardFace({ width, height }, printSizeOf(payload));
     if (showCardFace) {
       overlay.add(
         new Konva.Rect({
-          x: CARD_INSET,
-          y: CARD_INSET,
-          width: width - CARD_INSET * 2,
-          height: height - CARD_INSET * 2,
+          ...face,
           stroke: "rgba(255,255,255,0.75)",
           strokeWidth: 4,
           dash: [26, 18],
@@ -622,17 +630,19 @@ export function CanvasPanel(props: CanvasPanelProps): React.JSX.Element {
     interface Space {
       readonly parent: Konva.Layer | Konva.Group;
       readonly size: { width: number; height: number };
+      readonly face: Bounds;
       readonly guides: Konva.Group;
     }
     const spaceIn = (
       parent: Konva.Layer | Konva.Group,
       size: Space["size"],
+      face: Bounds,
     ): Space => {
       const guides = new Konva.Group({ listening: false });
       parent.add(guides);
-      return { parent, size, guides };
+      return { parent, size, face, guides };
     };
-    const sheetSpace = spaceIn(overlay, { width, height });
+    const sheetSpace = spaceIn(overlay, { width, height }, face);
     let turnedSpace: Space | undefined;
     if (rotation) {
       const turnedGroup = new Konva.Group(
@@ -642,6 +652,7 @@ export function CanvasPanel(props: CanvasPanelProps): React.JSX.Element {
       turnedSpace = spaceIn(
         turnedGroup,
         kitLayout.turnedSheetSize({ width, height }, rotation),
+        turnedFace(face, { width, height }, rotation),
       );
     }
     const spaceOf = (key: string, box: TextBox): Space =>
@@ -707,7 +718,7 @@ export function CanvasPanel(props: CanvasPanelProps): React.JSX.Element {
               spaceOf(entry.key, entry.box) === space,
           )
           .map((entry) => entry.box);
-        const snapped = snapBounds(live, space.size, siblings);
+        const snapped = snapBounds(live, space.size, siblings, space.face);
         drawGuides(space, snapped.guides);
         return snapped.bounds;
       };

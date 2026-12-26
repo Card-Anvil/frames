@@ -116,7 +116,9 @@ export function buildPreviewText(
     text: asDrawnIn(box, text),
     x: box.x,
     y: box.y,
-    width: box.width / stretch,
+    // Konva cuts a line wider than its node, and one that gave up some of its
+    // stretch is exactly as wide, but for rounding.
+    width: Math.max(box.width / stretch, stretch === 1 ? 0 : naturalWidth + 1),
     ...(stretch === 1 ? {} : { scaleX: stretch }),
     height: box.height,
     align,

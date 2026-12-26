@@ -21,6 +21,7 @@ export interface JsonSchema {
   readonly description?: string;
   readonly default?: unknown;
   readonly minimum?: number;
+  readonly exclusiveMinimum?: number;
   readonly minLength?: number;
   readonly maximum?: number;
   /** frame-kit's mark on a field that holds an image or font file. */
@@ -315,7 +316,13 @@ export function starterValue(
     case "string":
       return "";
     case "number":
-      return here.minimum !== undefined && here.minimum > 0 ? here.minimum : 0;
+      if (here.minimum !== undefined && here.minimum > 0) {
+        return here.minimum;
+      }
+      // Zero itself is refused: the next whole number above the limit is not.
+      return here.exclusiveMinimum !== undefined && here.exclusiveMinimum >= 0
+        ? Math.floor(here.exclusiveMinimum) + 1
+        : 0;
     case "boolean":
       return false;
     case "array":
