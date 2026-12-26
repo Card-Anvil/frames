@@ -56,6 +56,12 @@ export const emblemLayoutConfig: LayoutConfig = {
 
 export const emblemSymbolLayoutConfig: LayoutConfig = {
   ...emblemLayoutConfig,
+  // Art of your own has nothing to line up with, so it starts where the symbol
+  // first shows it, right under the name bar.
+  boxes: {
+    ...emblemLayoutConfig.boxes,
+    art: { x: 436, y: 601, width: 2412, height: 2338 },
+  },
   frameAssets: {
     base: Object.fromEntries(FRAME_COLORS.map((color) => [color, symbol])),
   },

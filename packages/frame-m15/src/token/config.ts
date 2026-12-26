@@ -75,6 +75,15 @@ const normalBoxes: CardBoxes = {
         },
         style: { color: "black" },
       },
+      // A land with a color has that color's snow bar.
+      {
+        when: {
+          snow: true,
+          frameColor: "l",
+          pinlines: { 0: ["w", "u", "b", "r", "g", "m"] },
+        },
+        style: { color: "black" },
+      },
     ],
   },
 };
