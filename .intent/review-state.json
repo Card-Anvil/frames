@@ -64,15 +64,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "8e8e6b54126ce3802445d1677006a696f359819b376876e8455084959d43f68f",
+      "fingerprint": "9518202ecf4a9d276d5c53e3a35b902d541a3b59f19fb68035741f4beaad19da",
       "snapshot": {
-        "README.md": "4376c789dfc7dcbcd5a3deb7ffc1515958bd78232e0bdb944c3c8edd8be22fef"
+        "README.md": "29b82d0a5f03951fa289d40294b43046221dca0691e85fc71fd344f7618d96b7"
       },
-      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
+      "head": "477fccc24d188aa7529a4c53c7e58fc488ad2c7d",
       "outcome": "no-change",
-      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
+      "reason": "psd-import covers exporting frame art from a PSD. Where printSize puts the card on the canvas, and the Oversized frame's print size, change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: README.md at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
+        "Changed: README.md at 477fccc24d188aa7529a4c53c7e58fc488ad2c7d"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -280,15 +280,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frame.ts": {
-      "fingerprint": "3089ff599b0bd2c1bce55459a9a31148d3c4ebd095ddf315d8de6fcc53db30d9",
+      "fingerprint": "aca7da199027b15660d75d20a0f8f5c1af80e58a20d08dc7763cdcf79f79bce3",
       "snapshot": {
-        "packages/frame-kit/src/schema/frame.ts": "198a60d63fb521899890c9bbb588053c09e9d40502fdb4921aef2b513d31ee1b"
+        "packages/frame-kit/src/schema/frame.ts": "d66cae77ad74c556aaa8a4b567d0b1781b1380ef3d65fc3d289f92022d4c4a34"
       },
-      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
+      "head": "477fccc24d188aa7529a4c53c7e58fc488ad2c7d",
       "outcome": "no-change",
-      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
+      "reason": "psd-import covers exporting frame art from a PSD. Where printSize puts the card on the canvas, and the Oversized frame's print size, change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
+        "Changed: packages/frame-kit/src/schema/frame.ts at 477fccc24d188aa7529a4c53c7e58fc488ad2c7d"
       ]
     },
     "source:packages/frame-kit/src/schema/index.ts": {
@@ -25004,27 +25004,27 @@
       ]
     },
     "source:packages/frame-oversized/src/index.test.ts": {
-      "fingerprint": "42109a0adc69e9bfa8c4a285b6752bf440408d583f5efc97e472285fa41d93df",
+      "fingerprint": "f5b348db161ebeada6a1195f14298ac35568e6f6ad7a15e67477fa4ac2e7f36b",
       "snapshot": {
-        "packages/frame-oversized/src/index.test.ts": "9c805ab382f169da068ad588b37139e6e15d7be9b0036b8947004bbc74c82e12"
+        "packages/frame-oversized/src/index.test.ts": "945c24b1def9ae0eab318888a2ad4c2c756d0c46ab05654345f010ab3025ccb8"
       },
-      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
+      "head": "477fccc24d188aa7529a4c53c7e58fc488ad2c7d",
       "outcome": "no-change",
-      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
+      "reason": "psd-import covers exporting frame art from a PSD. Where printSize puts the card on the canvas, and the Oversized frame's print size, change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: packages/frame-oversized/src/index.test.ts at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
+        "Changed: packages/frame-oversized/src/index.test.ts at 477fccc24d188aa7529a4c53c7e58fc488ad2c7d"
       ]
     },
     "source:packages/frame-oversized/src/index.ts": {
-      "fingerprint": "cd473c813d01803d4fe8240021e2d990555d604e34675da3eaf1e8d5daa79635",
+      "fingerprint": "0e584a0eb2bd8b5fc78f018271aec66eacdf4e8f48eefcbb4b5aae58dca061f9",
       "snapshot": {
-        "packages/frame-oversized/src/index.ts": "5d74c32094f7e29510f00d5c9ef109a6a524de3b1f8e03d14d3618c43d0ba3c5"
+        "packages/frame-oversized/src/index.ts": "b740dc9689563119f382c8bb678b981fbd7ed1fc5b555a7fa0995a4d162ca081"
       },
-      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
+      "head": "477fccc24d188aa7529a4c53c7e58fc488ad2c7d",
       "outcome": "no-change",
-      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
+      "reason": "psd-import covers exporting frame art from a PSD. Where printSize puts the card on the canvas, and the Oversized frame's print size, change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: packages/frame-oversized/src/index.ts at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
+        "Changed: packages/frame-oversized/src/index.ts at 477fccc24d188aa7529a4c53c7e58fc488ad2c7d"
       ]
     },
     "source:packages/frame-oversized/src/preview.jpg": {
