@@ -30,6 +30,8 @@ export const DEFAULT_SAMPLE: SampleText = {
   power: "4",
   toughness: "4",
   defense: "4",
+  handModifier: "+1",
+  lifeModifier: "+3",
   ...COLLECTOR_SAMPLE,
 };
 
@@ -44,6 +46,8 @@ export const PRESETS: Readonly<Record<string, SampleText>> = {
     power: "10",
     toughness: "10",
     defense: "7",
+    handModifier: "-1",
+    lifeModifier: "+10",
     ...COLLECTOR_SAMPLE,
   },
   worst: {
@@ -54,6 +58,8 @@ export const PRESETS: Readonly<Record<string, SampleText>> = {
     power: "13",
     toughness: "13",
     defense: "12",
+    handModifier: "+10",
+    lifeModifier: "+18",
     ...COLLECTOR_SAMPLE,
   },
 };

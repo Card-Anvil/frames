@@ -23,6 +23,7 @@ export interface TextBox extends Bounds {
   fontFamily?: string;
   uppercase?: boolean;
   fontWeight?: "normal" | "bold";
+  stretch?: number;
   opacity?: number;
   shadow?: boolean;
   shadowOffsetX?: number;
