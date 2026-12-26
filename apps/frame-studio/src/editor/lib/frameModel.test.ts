@@ -69,8 +69,13 @@ describe("boxesIn", () => {
 
 describe("isTurnedWithSet", () => {
   it("leaves the collector line on the unturned sheet", () => {
-    expect(isTurnedWithSet("collectorInfo")).toBe(false);
-    expect(isTurnedWithSet("title")).toBe(true);
-    expect(isTurnedWithSet("art")).toBe(true);
+    expect(isTurnedWithSet("collectorInfo", {})).toBe(false);
+    expect(isTurnedWithSet("title", {})).toBe(true);
+    expect(isTurnedWithSet("art", {})).toBe(true);
+  });
+
+  it("turns a collector line that says it is turned", () => {
+    expect(isTurnedWithSet("collectorInfo", { turned: true })).toBe(true);
+    expect(isTurnedWithSet("collectorInfo", { turned: false })).toBe(false);
   });
 });
