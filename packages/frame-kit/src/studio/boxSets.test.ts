@@ -54,6 +54,7 @@ describe("layoutSlots", () => {
       "crownConfig",
       "devoidArt",
       "nicknameConfig",
+      "planarConfig",
       "planeswalkerConfig",
       "powerToughnessRow",
       "sagaConfig",
