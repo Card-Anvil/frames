@@ -26,6 +26,21 @@ from scipy.interpolate import splev, splprep
 UP = 4
 
 
+def read(path: Path, flag: int = cv2.IMREAD_COLOR) -> np.ndarray | None:
+    """An image, or None. OpenCV itself can't open a path with accents on Windows."""
+    try:
+        data = np.frombuffer(path.read_bytes(), np.uint8)
+    except OSError:
+        return None
+    return cv2.imdecode(data, flag) if data.size else None
+
+
+def write(path: Path, image: np.ndarray) -> None:
+    """Make the folder too: OpenCV would only return False without it."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(cv2.imencode(path.suffix, image)[1].tobytes())
+
+
 def trace(mask: np.ndarray) -> np.ndarray:
     """The largest outline in a soft mask, to a fraction of a pixel."""
     big = cv2.resize(mask, None, fx=UP, fy=UP, interpolation=cv2.INTER_LINEAR)
@@ -44,18 +59,28 @@ def trace(mask: np.ndarray) -> np.ndarray:
 
 
 def corners(outline: np.ndarray, span: float, angle: float) -> tuple[np.ndarray, np.ndarray]:
-    """The outline resampled twice a pixel, and where it turns more than `angle` over `span` px."""
+    """The outline resampled twice a pixel, and where it turns more than `angle` over `span` px.
+
+    A true corner makes most of its turn within 4 px of itself, even blurred by the
+    scan. A curve of 5 px radius or more spreads it out, and is left as a curve.
+    """
     closed = np.r_[outline, outline[:1]]
     along = np.r_[0, np.cumsum(np.hypot(*np.diff(closed, axis=0).T))]
     steps = np.linspace(0, along[-1], int(along[-1] * 2), endpoint=False)
     points = np.c_[np.interp(steps, along, closed[:, 0]), np.interp(steps, along, closed[:, 1])]
+
+    def turns(reach: int) -> np.ndarray:
+        before = points - np.roll(points, reach, 0)
+        after = np.roll(points, -reach, 0) - points
+        cross = before[:, 0] * after[:, 1] - before[:, 1] * after[:, 0]
+        return np.degrees(np.abs(np.arctan2(cross, (before * after).sum(1))))
+
     reach = int(span * 2)
-    before = points - np.roll(points, reach, 0)
-    after = np.roll(points, -reach, 0) - points
-    cross = before[:, 0] * after[:, 1] - before[:, 1] * after[:, 0]
-    turn = np.degrees(np.abs(np.arctan2(cross, (before * after).sum(1))))
+    turn = turns(reach)
     peak = nd.maximum_filter1d(turn, 2 * reach + 1, mode="wrap")
-    return points, np.where((turn == peak) & (turn > angle))[0]
+    # The two peaks can sit a few pixels apart, so look for the close one nearby.
+    close = nd.maximum_filter1d(turns(min(reach, 8)), 21, mode="wrap")
+    return points, np.where((turn == peak) & (turn > angle) & (close > 0.66 * turn))[0]
 
 
 def smooth(points: np.ndarray, at: np.ndarray, slack: float) -> list[np.ndarray]:
@@ -79,9 +104,10 @@ def smooth(points: np.ndarray, at: np.ndarray, slack: float) -> list[np.ndarray]
 
 
 def join(runs: list[np.ndarray]) -> np.ndarray:
-    """Run neighbours on to where they meet, which puts the sharp corner back."""
-    if len(runs) == 1:
-        return runs[0]
+    """Run neighbours on to where they meet, which puts the sharp corner back.
+
+    With one corner, the only run meets itself there.
+    """
     out = []
     for run, following in zip(runs, runs[1:] + runs[:1]):
         end, heading = run[-1], run[-1] - run[max(-9, -len(run))]
@@ -113,14 +139,14 @@ def main() -> int:
     parser.add_argument("mask", type=Path)
     parser.add_argument("out", type=Path)
     parser.add_argument("--mirror", type=float, metavar="X")
-    parser.add_argument("--angle", type=float, default=38, help="a turn sharper than this is a corner, in degrees")
+    parser.add_argument("--angle", type=float, default=38, help="a turn sharper than this is a corner, in degrees; 180 for none")
     parser.add_argument("--span", type=float, default=9, help="how far each side of a point the turn is measured, in px")
     parser.add_argument("--slack", type=float, default=0.1, help="how far the curve may stray, in px squared")
     parser.add_argument("--over", nargs=2, metavar=("PICTURE", "CHECK"))
     parser.add_argument("--draw", nargs=7, metavar=("OUT", "WIDTH", "HEIGHT", "SCALE_X", "SCALE_Y", "LEFT", "TOP"))
     args = parser.parse_args()
 
-    mask = cv2.imread(str(args.mask), cv2.IMREAD_GRAYSCALE)
+    mask = read(args.mask, cv2.IMREAD_GRAYSCALE)
     if mask is None:
         sys.exit(f"can't read {args.mask}")
     soft = mask.astype(np.float32) / 255
@@ -128,21 +154,22 @@ def main() -> int:
         flip = np.float32([[-1, 0, 2 * args.mirror], [0, 1, 0]])
         soft = (soft + cv2.warpAffine(soft, flip, soft.shape[::-1])) / 2
     points, at = corners(trace(soft), args.span, args.angle)
-    outline = join(smooth(points, at, args.slack))
+    runs = smooth(points, at, args.slack)
+    outline = join(runs) if len(at) else runs[0]
     args.out.write_text(json.dumps(outline.round(3).tolist()), encoding="utf8")
 
     if args.over:
-        picture = cv2.imread(args.over[0], cv2.IMREAD_COLOR)
+        picture = read(Path(args.over[0]))
         if picture is None or picture.shape[:2] != mask.shape:
             sys.exit(f"{args.over[0]} must be a picture the mask's size")
         picture = cv2.resize(picture, None, fx=3, fy=3, interpolation=cv2.INTER_CUBIC)
         line = np.round(((outline + 0.5) * 3 - 0.5) * 8).astype(np.int32)
         cv2.polylines(picture, [line], True, (255, 0, 255), 1, cv2.LINE_AA, 3)
-        cv2.imwrite(args.over[1], picture)
+        write(Path(args.over[1]), picture)
     if args.draw:
         width, height = int(args.draw[1]), int(args.draw[2])
         sx, sy, left, top = map(float, args.draw[3:])
-        cv2.imwrite(args.draw[0], fill(outline, width, height, (sx, sy), (left, top)))
+        write(Path(args.draw[0]), fill(outline, width, height, (sx, sy), (left, top)))
     print(json.dumps({"points": len(outline), "corners": points[at].round(1).tolist()}))
     return 0
 

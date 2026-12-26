@@ -65,13 +65,18 @@ user in it.
 - **Leave out** foils, blurry or low-resolution scans (`image_status` other than
   `highres_scan`), other languages where text matters, and any look you aren't
   matching.
-- Keep one or two cards aside. They show how well print matches itself.
+- Keep two or three cards aside, in a folder of their own. They show how well
+  print matches itself.
 
 ### 2. Average them
 
 ```bash
-python scripts/stack_scans.py scans/ out/          # --turn for a card read sideways
+python scripts/stack_scans.py scans/ out/ --aside kept/     # --turn for a card read sideways
 ```
+
+`--aside` lines up the cards you kept aside and writes them to `out/aside/`,
+without averaging them in. Compare with those copies, never the raw scans: a
+scan a few pixels off matches nothing.
 
 Read `out/report.json`, then look at `median.png` at full size. Lines should be
 crisp; doubled or soft ones mean two looks, or scans that didn't line up.
@@ -93,6 +98,12 @@ python scripts/outline.py title.png title.json --mirror 743 --over out/median.pn
 - Look at `check.png`. The line should sit on the edge all the way round, with
   corners sharp where print's are. Raise `--slack` for a wobbly curve, and
   lower `--angle` for a missed corner.
+- Check small corners closely. A curve of about 5 scan pixels' radius or more
+  stays a curve; add `--slack 0.01` to follow it closely. A tighter one can't be
+  told from a corner the scan blurred, and comes out sharp: for a shape with
+  only round corners, use `--angle 180 --slack 0.01`. A corner cut off by 6 to 8
+  pixels needs `--span 5 --angle 28`. A smaller cut can come out square or round
+  whatever you set, so correct those points in the outline by hand.
 - Something printed over an edge, such as a security stamp, needs taking out of
   the mask first.
 
@@ -130,7 +141,7 @@ lines. `outline.py --draw` fills an outline on the sheet with a smooth edge.
 Scale the art down to the scans the way a scan would see it, then:
 
 ```bash
-python scripts/compare.py art.png out/median.png mask.png --second kept-aside.png --picture look.jpg
+python scripts/compare.py art.png out/median.png mask.png --second out/aside/card.png --picture look.jpg
 ```
 
 Run it for each part and color, and fix the worst first:
@@ -142,10 +153,11 @@ Run it for each part and color, and fix the worst first:
 | `mottle` well under print's      | Too soft: the averaging or cleaning took the texture |
 | `color` off by more than about 5 | Fix the color before judging anything else           |
 
-Two numbers need reading with care. Averaging softens texture, so score a few
-single cards as the art too: their middle `mottle` is what to aim for, not the
-average's. And shading along a bar's edge repeats wherever you move it, which
-raises `by_chance` to about 0.5, so read `match` against `ceiling` there.
+Two numbers need reading with care. Averaging softens texture, so score the
+single cards in `out/aside/` as the art too: their middle `mottle` is what to
+aim for, not the average's. And shading along a bar's edge repeats wherever you
+move it, which raises `by_chance` to about 0.5, so read `match` against
+`ceiling` there.
 
 Then look: ours beside print at one scale, whole card and close up. Numbers
 miss seams, repeated marks, halos and a wrong bevel. Last, render real cards in Card

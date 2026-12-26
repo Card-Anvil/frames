@@ -1,12 +1,13 @@
 """Check the scripts beside this one on made-up cards whose true frame is known.
 
-usage: python selftest.py [--keep DIR]
+usage: python selftest.py [--keep DIR]      DIR must be new or empty
 
-Needs no scans and no network, and takes a few seconds. Exits 1 on a failure.
+Needs no scans and no network, and takes under a minute. Exits 1 on a failure.
 """
 
 import argparse
 import json
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -32,6 +33,7 @@ def run(script: str, *args: object) -> subprocess.CompletedProcess[str]:
         [sys.executable, str(HERE / script), *map(str, args)],
         capture_output=True,
         text=True,
+        errors="replace",
         stdin=subprocess.DEVNULL,
     )
 
@@ -50,16 +52,36 @@ def filled(shape: np.ndarray, scale: int = 1) -> np.ndarray:
     return small.astype(np.float32) / 255
 
 
+def workplace(keep: Path | None, temporary: str) -> Path:
+    """Never a folder in use: `scans` and `out` are the names a real job gives its own."""
+    if keep and keep.exists() and any(keep.iterdir()):
+        sys.exit(f"--keep needs a new or empty folder, and {keep} has files in it")
+    return keep or Path(temporary)
+
+
+def stray(shape: np.ndarray, outline: np.ndarray) -> float:
+    """The furthest any point of `shape` is from the outline, in px."""
+    edge = np.round(np.r_[outline, outline[:1]] * 256).astype(np.float32)
+    return max(abs(cv2.pointPolygonTest(edge, (float(x), float(y)), True)) for x, y in shape * 256) / 256
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(
         description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
     )
-    parser.add_argument("--keep", type=Path, help="work here and leave the files")
+    parser.add_argument("--keep", type=Path, help="work in this new or empty folder, and leave the files")
     args = parser.parse_args()
     with tempfile.TemporaryDirectory() as temporary:
-        work = args.keep or Path(temporary)
+        work = workplace(args.keep, temporary)
         scans, out = work / "scans", work / "out"
-        scans.mkdir(parents=True, exist_ok=True)
+        scans.mkdir(parents=True)
+        aside = work / "aside"
+        aside.mkdir()
+        try:
+            workplace(work, temporary)
+            check("--keep refuses a folder in use", False, "it didn't")
+        except SystemExit as refused:
+            check("--keep refuses a folder in use", True, refused)
         rng = np.random.default_rng(4)
 
         # The frame: a dark border, an art window and a mottled text box.
@@ -69,9 +91,10 @@ def main() -> int:
         window[40:310, 26:346] = 1
         frame = np.full((HEIGHT, WIDTH, 3), 18, np.float32) * (1 - box) + (np.float32([180, 205, 214]) + mottle) * box
 
-        # The cards: art and text of their own, a small shift, print noise.
-        moved = {}
-        for card in range(30):
+        # The cards: art and text of their own, a small shift, print noise. The last
+        # two are kept aside.
+        moved, kept = {}, {}
+        for card in range(32):
             art = np.stack([110 + 45 * noise(rng, 12) for _ in range(3)], -1)
             image = frame * (1 - window) + art * window
             lines = int(rng.integers(3, 7))
@@ -83,25 +106,38 @@ def main() -> int:
                     y = top + line * 18
                     cv2.rectangle(image, (x, y), (x + letter, y + 8), (22, 22, 22), -1)
                     x += letter + int(rng.integers(3, 6))
-            dx, dy = rng.uniform(-3, 3, 2)
+            dx, dy = rng.uniform(-3, 3, 2) if card < 30 else (3.0, -2.5)
             image = cv2.warpAffine(
                 image, np.float32([[1, 0, dx], [0, 1, dy]]), (WIDTH, HEIGHT), borderMode=cv2.BORDER_REPLICATE
             )
             image += rng.normal(0, 4, image.shape)
-            moved[f"{card:02}.png"] = (dx, dy)
-            cv2.imwrite(str(scans / f"{card:02}.png"), np.clip(image, 0, 255).astype(np.uint8))
+            folder, places = (scans, moved) if card < 30 else (aside, kept)
+            places[f"{card:02}.png"] = (dx, dy)
+            cv2.imwrite(str(folder / f"{card:02}.png"), np.clip(image, 0, 255).astype(np.uint8))
+        # Card names have accents, and OpenCV can't open those on Windows.
+        moved["D\u00fbl.png"] = moved.pop("29.png")
+        (scans / "29.png").rename(scans / "D\u00fbl.png")
+        # Scans that must be left out. The blank one's agreement isn't a number.
         cv2.imwrite(str(scans / "small.png"), np.zeros((100, 80, 3), np.uint8))
+        cv2.imwrite(str(scans / "blank.png"), np.zeros((HEIGHT, WIDTH, 3), np.uint8))
+        for name in ("other1.png", "other2.png"):
+            other = np.stack([110 + 45 * noise(rng, 5) for _ in range(3)], -1)
+            cv2.imwrite(str(scans / name), np.clip(other, 0, 255).astype(np.uint8))
 
-        done = run("stack_scans.py", scans, out)
+        done = run("stack_scans.py", scans, out, "--aside", aside)
         check("stack_scans runs", done.returncode == 0, done.stderr.strip()[-200:] or "yes")
         if done.returncode:
             return 1
         report = json.loads((out / "report.json").read_text(encoding="utf8"))
-        check("odd-sized scan left out", list(report["left_out"]) == ["small.png"], report["left_out"])
-        found = np.array([report["shifts"][n] for n in moved]) - np.array(list(moved.values()))
+        strangers = ["blank.png", "other1.png", "other2.png", "small.png"]
+        check("only the odd scans left out", sorted(report["left_out"]) == strangers, json.dumps(report["left_out"]))
+        check("cards kept aside aren't averaged in", report["used"] == 30, report["used"])
+        found = np.array([report["shifts"].get(n, (99, 99)) for n in moved]) - np.array(list(moved.values()))
         error = np.abs(found - np.median(found, 0)).max()
         check("shifts found to a quarter pixel", error < 0.25, round(float(error), 3))
         offset = np.median(found, 0)
+        found = np.array([report["aside"].get(n, (99, 99)) for n in kept]) - np.array(list(kept.values())) - offset
+        check("cards kept aside lined up too", np.abs(found).max() < 0.25, round(float(np.abs(found).max()), 3))
 
         # Closed again, or Windows won't let the temporary folder go.
         with np.load(out / "fields.npz") as saved:
@@ -134,6 +170,24 @@ def main() -> int:
             off = (sheet ^ (filled(BOX - offset, 4) > 0.5)).sum() / around / 4
             check("outline within a quarter of a scan pixel", off < 0.25, round(float(off), 3))
 
+        # A shape with one corner keeps its tip, and small round corners stay round.
+        turn = np.linspace(0, 2 * np.pi, 360, endpoint=False)
+        round_end = np.c_[180 + 60 * np.cos(turn), 300 + 60 * np.sin(turn)]
+        tip = np.array([[180.3, 180.4]])
+        ring = np.c_[8 * np.cos(turn), 8 * np.sin(turn)]
+        bar = np.concatenate([ring + at for at in ([60, 200], [300, 200], [60, 260], [300, 260])])
+        for name, points, wanted, sure in (
+            ("one sharp tip", np.concatenate([tip, round_end]), 1, tip),
+            ("corners of 8 px radius", bar, 0, ring[180:270] + [60, 200]),
+        ):
+            shape = cv2.convexHull(points.astype(np.float32))[:, 0].astype(float)
+            soft = cv2.GaussianBlur(filled(shape), (0, 0), 0.8)
+            cv2.imwrite(str(work / "shape.png"), np.round(soft * 255).astype(np.uint8))
+            done = run("outline.py", work / "shape.png", work / "shape.json")
+            corners = json.loads(done.stdout)["corners"] if done.returncode == 0 else None
+            off = stray(sure, np.array(json.loads((work / "shape.json").read_text(encoding="utf8")))) if corners is not None else 99
+            check(f"outline of {name}", corners is not None and len(corners) == wanted and off < 1.5, [corners, round(off, 2)])
+
         # Art with the print's texture, and art as mottled with another one.
         cv2.imwrite(str(work / "mask.png"), inner.astype(np.uint8) * 255)
         cv2.imwrite(str(work / "right.png"), np.clip(truth, 0, 255).astype(np.uint8))
@@ -149,8 +203,32 @@ def main() -> int:
         red = scores["wrong"]["color"][0] - scores["right"]["color"][0]
         check("compare sees 10 levels too much red", 8 < red < 12, round(red, 1))
 
+        # A card kept aside shows how well print matches itself, once it is lined up.
+        # Below the text, which differs from card to card.
+        below = np.zeros((HEIGHT, WIDTH), np.uint8)
+        below[452:474, 36:336] = 255
+        cv2.imwrite(str(work / "below.png"), below)
+        ceilings = {}
+        for name, folder in (("lined up", out / "aside"), ("as scanned", aside)):
+            done = run("compare.py", work / "right.png", out / "median.png", work / "below.png", "--second", folder / "30.png")
+            ceilings[name] = json.loads(done.stdout)["ceiling"] if done.returncode == 0 else 0
+        check("a card kept aside gives the ceiling", ceilings["lined up"] > max(0.6, ceilings["as scanned"] + 0.1), ceilings)
+
+        # Accents in every path, and folders that aren't there yet.
+        named = work / "nov\u00e1"
+        named.mkdir()
+        for name in ("box.png", "right.png", "mask.png"):
+            shutil.copy(work / name, named / name)
+        shutil.copy(out / "median.png", named / "median.png")
+        wanted = [named / "a" / "check.png", named / "b" / "sheet.png", named / "c" / "look.jpg"]
+        run("outline.py", named / "box.png", named / "box.json", "--over", named / "median.png", wanted[0],
+            "--draw", wanted[1], WIDTH, HEIGHT, 1, 1, 0, 0)
+        run("compare.py", named / "right.png", named / "median.png", named / "mask.png", "--picture", wanted[2])
+        missing = [p.name for p in wanted if not p.is_file()]
+        check("pictures written to new folders with accents", not missing, missing or "yes")
+
         empty = work / "empty"
-        empty.mkdir(exist_ok=True)
+        empty.mkdir()
         done = run("stack_scans.py", empty, out)
         check("no scans is an error", done.returncode != 0 and "at least 3" in done.stderr, done.stderr.strip())
     print(f"{failures} failed" if failures else "all passed")

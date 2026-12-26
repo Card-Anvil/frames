@@ -4,8 +4,8 @@ usage: python compare.py ART.png PRINT.png MASK.png [--second PRINT2.png] [--pic
 
 All are the scans' size and lined up: scale the art down to the scans first, and
 use a mask that leaves out text, symbols and anything outside the frame. PRINT is
-the median; PRINT2, one printed card or a median of cards not in PRINT, shows how
-well print matches itself, which is the most any art can score. Prints JSON:
+the median; PRINT2, one printed card that is not in PRINT, lined up with it by
+`stack_scans.py --aside`, shows how well print matches itself, which is the most any art can score. Prints JSON:
   color     mean difference per channel, art minus print, R G B, 0-255
   mottle    texture strength in the art and in print: well below print is flat
   match     how the texture's pattern correlates with print, 1 at best
@@ -23,10 +23,18 @@ import numpy as np
 
 
 def read(path: Path, flag: int = cv2.IMREAD_COLOR) -> np.ndarray:
-    image = cv2.imread(str(path), flag)
+    # OpenCV itself can't open a path with accents on Windows.
+    data = np.frombuffer(path.read_bytes(), np.uint8) if path.is_file() else np.empty(0, np.uint8)
+    image = cv2.imdecode(data, flag) if data.size else None
     if image is None:
         sys.exit(f"can't read {path}")
     return image.astype(np.float32)
+
+
+def write(path: Path, image: np.ndarray) -> None:
+    """Make the folder too: OpenCV would only return False without it."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(cv2.imencode(path.suffix, image)[1].tobytes())
 
 
 def texture(image: np.ndarray, inside: np.ndarray, sigma: float) -> np.ndarray:
@@ -87,7 +95,7 @@ def main() -> int:
         crop = np.s_[ys.min() : ys.max() + 1, xs.min() : xs.max() + 1]
         gap = np.full((6, xs.max() + 1 - xs.min(), 3), 255, np.float32)
         both = np.vstack([art[crop], gap, printed[crop]]).astype(np.uint8)
-        cv2.imwrite(str(args.picture), cv2.resize(both, None, fx=2, fy=2, interpolation=cv2.INTER_CUBIC))
+        write(args.picture, cv2.resize(both, None, fx=2, fy=2, interpolation=cv2.INTER_CUBIC))
     print(json.dumps(result))
     return 0
 
