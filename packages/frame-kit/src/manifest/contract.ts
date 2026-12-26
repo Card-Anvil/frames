@@ -15,6 +15,12 @@ import { FrameSchema } from "../schema/frame.js";
  *   render with reduced fidelity.
  *
  * Version history:
+ * - 1.39: added what a host and an augment need, all optional: the `titleEnd`
+ *   box, for the word of a name past the break in its bar; `rulesParts` on the
+ *   `host` and `augment` layouts, and `fromBottom` on one of them; `beforeType`
+ *   on the set symbol's box; and `artifactTag` on a layout. An older app keeps
+ *   the name in one piece and the rules in the `rules` box, has no room for an
+ *   augment's type line, and draws no tag.
  * - 1.38: added sticker sheets: the `sticker_sheet` layout, and the optional
  *   `stickerConfig` on a layout, which holds the art they can have and where
  *   each kind of sticker goes. Also a variant in `alternateLayouts` may now be
@@ -205,7 +211,7 @@ import { FrameSchema } from "../schema/frame.js";
  * - 1.2: added the optional `mask` asset URL on text boxes (shaped text).
  * - 1.1: added the optional `license` field on the manifest.
  */
-export const CONTRACT_VERSION = "1.38";
+export const CONTRACT_VERSION = "1.39";
 
 /** The only manifest kind any loader understands today. */
 export const DECLARATIVE_KIND = "declarative";

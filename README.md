@@ -263,9 +263,9 @@ Secret Lair and Theros do that. See `packages/frame-m15/src/stickerSheet`.
 
 ### Rules printed in parts
 
-A mutate card, a prototype and a leveler each print some of their rules apart
-from the rest. `rulesParts` on a `mutate`, `prototype` or `leveler` layout says
-where, one entry for each part in the order the card has them. Card Anvil takes
+A mutate card, a prototype, a leveler, a host and an augment each print some of
+their rules apart from the rest. `rulesParts` on one of those layouts says where,
+one entry for each part in the order the card has them. Card Anvil takes
 the part's text out of the card's rules, and what is left goes in `boxes.rules`.
 Without `rulesParts` the rules are all set there as one text.
 
@@ -274,6 +274,8 @@ Without `rulesParts` the rules are all set there as one text.
 | `mutate`    | The mutate ability           | `rules`                                     |
 | `prototype` | The prototype's box          | `rules`, `mana`, `manaPlate`, `pt`          |
 | `leveler`   | One for each level, in order | `rules`, `label` (`LEVEL` over `2-3`), `pt` |
+| `host`      | The trigger; keywords        | `rules`, `fromBottom`                       |
+| `augment`   | The trigger; keywords; text  | `rules`, `fromBottom`                       |
 
 A prototype's box takes the colors of its own cost: give the layout a
 `secondFace` mask that covers it, and draw the box in every frame image. The
@@ -284,6 +286,18 @@ left of the cost to `manaPlate.right`.
 A leveler's bands, arrows and power and toughness plates are at the same
 heights on every printed card, so draw them in the frame image. See
 `packages/frame-m15/src/mutate`, `prototype` and `leveler`.
+
+A host's trigger runs up to its comma, and an augment's is the line before its
+Augment ability. Laid over a host, an augment's trigger takes the place of the
+host's and reads on into its effect. So give both boxes the same bottom, with
+`fromBottom`, and start a host's `boxes.rules` on that last line. A keyword before the trigger goes in the second part. An augment can
+have a sentence there, which takes the third part, or the second without one.
+
+A host's name breaks round a crack in its bar: `boxes.titleEnd` holds the last
+word. A host that is an artifact has the word torn off its type line:
+`artifactTag` holds the images to draw, and the type line without it. An augment
+has its set symbol before its type line, with `beforeType`. See
+`packages/frame-m15/src/host` and `augment`.
 
 ### Cards read turned
 
