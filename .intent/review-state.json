@@ -25066,15 +25066,15 @@
       ]
     },
     "source:packages/frame-m15/src/planar/frame.png": {
-      "fingerprint": "c7f1d0fde009fa40c189c0398aa39d32b3a79a4861a25bc84b4b7243d6795ced",
+      "fingerprint": "c78d690e39ec5812e7d7165ca36737bd733df6ced762c00428df5f6391c4fd45",
       "snapshot": {
-        "packages/frame-m15/src/planar/frame.png": "855e7f19428ff48b9d9807bca596183e101ae2921faca2836162f8e74ff475da"
+        "packages/frame-m15/src/planar/frame.png": "4fce2cf6ffa1ebbc26d71f13c32515072591ab05e68ccea2261d8e8d0ad51e15"
       },
-      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "head": "4be70bc51a2f912f584a9cf59682f24acd6e371b",
       "outcome": "no-change",
       "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/planar/frame.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Changed: packages/frame-m15/src/planar/frame.png at 4be70bc51a2f912f584a9cf59682f24acd6e371b",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -25326,15 +25326,15 @@
       ]
     },
     "source:packages/frame-oversized/src/planar/frame.png": {
-      "fingerprint": "8e277349ac5129c7a42a4ab294aa5faf30427db48febe01b103fadbcd73b963a",
+      "fingerprint": "81b2edc10b1a37319a2d73fb8f9b24acbf366c11178212c4a7a9fbc95d4a4001",
       "snapshot": {
-        "packages/frame-oversized/src/planar/frame.png": "576540fe96369dd04dff6b488b19b80bb5ccd2e9174d8508cfbf284c8005ba26"
+        "packages/frame-oversized/src/planar/frame.png": "22508ee7c21baa4c7b67b5bec9a76b9051db39cf46cff010c133d9278b51b3bc"
       },
-      "head": "9e69697f0938d9ff552f24b6005b2e48273e803a",
+      "head": "4be70bc51a2f912f584a9cf59682f24acd6e371b",
       "outcome": "no-change",
       "reason": "psd-import covers exporting frame art from a PSD. The planar layout, its art and the settings a plane's text box takes change no part of that export or of its recipe.",
       "evidence": [
-        "Changed: packages/frame-oversized/src/planar/frame.png at 9e69697f0938d9ff552f24b6005b2e48273e803a",
+        "Changed: packages/frame-oversized/src/planar/frame.png at 4be70bc51a2f912f584a9cf59682f24acd6e371b",
         "Compared: packages/frame-kit/skills"
       ]
     },
