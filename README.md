@@ -217,6 +217,13 @@ chaos ability. A phenomenon has no chaos ability, so its rules have the whole
 box. See `packages/frame-m15/src/planar`, whose silver frame is an alternate
 layout a toggle names by its key.
 
+### Schemes
+
+A `scheme` layout is drawn as an ordinary card's is: a name, a type line, a set
+symbol and a `rules` box, with no box of its own. Print has them in three frames,
+and `packages/frame-m15/src/scheme` draws all three, picked by a select setting
+that names the other two in `alternateLayouts`.
+
 ### Rules printed in parts
 
 A mutate card, a prototype and a leveler each print some of their rules apart

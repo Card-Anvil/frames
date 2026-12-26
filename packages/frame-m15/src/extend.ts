@@ -30,6 +30,7 @@ export { prepareLayoutConfig } from "./prepare/config";
 export { prototypeLayoutConfig } from "./prototype/config";
 export { normalLayoutConfig, regularLayoutConfig } from "./regular/config";
 export { sagaLayoutConfig } from "./saga/config";
+export { type SchemeArt, schemeLayouts } from "./scheme/layouts";
 export {
   adventureStyleSettings,
   omenStyleSettings,
