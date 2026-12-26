@@ -32,4 +32,20 @@ skills:
       - frame-kit psd assets
       - frame-kit schema psd-recipe
       - PsdRecipeSchema
+  - name: redraw-from-print
+    slug: redraw-from-print
+    domain: frame-authoring
+    description: >
+      Make a frame's art from scans of printed cards: average the scans, trace the shapes, clean the textures, redraw at the frame's own resolution, and measure the result against print.
+    packages:
+      - "@cardanvil/frame-kit"
+    tasks:
+      - Average scans of cards that share a frame, to take the art and text out
+      - Trace a frame's shapes as outlines and draw them at the sheet's size
+      - Clean a texture of text, print dots and seams, and tell whether colors share one
+      - Measure print's colors, bevels and shadows, and draw them as layers
+      - Rebuild a starfield from scans too soft to use
+      - Score frame art against print, and hand it over with a layered PSD
+    covers:
+      - skills/redraw-from-print/scripts
 gaps: []

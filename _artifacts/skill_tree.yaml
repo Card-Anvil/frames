@@ -31,5 +31,21 @@ skills:
       Convert a layered Photoshop or Proxyshop template into a Card Anvil
       frame's assets and starting boxes with `frame-kit psd export` and
       `frame-kit psd assets`, driven by a JSON recipe.
+  - name: redraw-from-print
+    slug: redraw-from-print
+    domain: frame-authoring
+    package: packages/frame-kit
+    path: skills/redraw-from-print/SKILL.md
+    description: >
+      Use when a Card Anvil frame's art has to be made or corrected from printed Magic cards because no good template exists: redrawing a whole frame, such as a plane or scheme, at full resolution; rebuilding a texture, legendary crown, starfield, name bar or bevel that doesn't look like print; averaging Scryfall scans to take the art and text out; measuring a frame's outlines, colors or lighting from scans; or checking how closely frame art matches real cards. Not for exporting art a layered PSD already has (psd-import), placing text boxes (Frame Studio), or packaging frames (frame-kit validate/build).
+    sources:
+      - Card-Anvil/frames:packages/frame-m15/src/planar/*.ts
+      - Card-Anvil/frames:packages/frame-oversized/src/index.ts
+      - Card-Anvil/frames:packages/frame-kit/src/schema/frame.ts
+    requires: []
+    references:
+      - references/textures.md
+    purpose: >
+      Make a frame's art from scans of printed cards: average the scans, trace the shapes, clean the textures, redraw at the frame's own resolution, and measure the result against print.
 distribution:
   mode: none

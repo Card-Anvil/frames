@@ -1,0 +1,96 @@
+"""Compare drawn art with the print it is meant to match, inside a mask.
+
+usage: python compare.py ART.png PRINT.png MASK.png [--second PRINT2.png] [--picture OUT.jpg]
+
+All are the scans' size and lined up: scale the art down to the scans first, and
+use a mask that leaves out text, symbols and anything outside the frame. PRINT is
+the median; PRINT2, one printed card or a median of cards not in PRINT, shows how
+well print matches itself, which is the most any art can score. Prints JSON:
+  color     mean difference per channel, art minus print, R G B, 0-255
+  mottle    texture strength in the art and in print: well below print is flat
+  match     how the texture's pattern correlates with print, 1 at best
+  by_chance the same for the art moved off its place: a match near this is none
+  ceiling   PRINT2 against PRINT
+"""
+
+import argparse
+import json
+import sys
+from pathlib import Path
+
+import cv2
+import numpy as np
+
+
+def read(path: Path, flag: int = cv2.IMREAD_COLOR) -> np.ndarray:
+    image = cv2.imread(str(path), flag)
+    if image is None:
+        sys.exit(f"can't read {path}")
+    return image.astype(np.float32)
+
+
+def texture(image: np.ndarray, inside: np.ndarray, sigma: float) -> np.ndarray:
+    """Light and dark left once the tone around each pixel is taken out, in levels."""
+    grey = image.mean(-1)
+    known = inside.astype(np.float32)
+    around = cv2.GaussianBlur(grey * known, (0, 0), sigma)
+    weight = np.maximum(cv2.GaussianBlur(known, (0, 0), sigma), 1e-4)
+    # The finest detail is print dots and scan noise, not the frame's texture.
+    return cv2.GaussianBlur(grey, (0, 0), 0.8) - around / weight
+
+
+def match(a: np.ndarray, b: np.ndarray, inside: np.ndarray) -> float:
+    return float(np.corrcoef(a[inside], b[inside])[0, 1])
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(
+        description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
+    )
+    parser.add_argument("art", type=Path)
+    parser.add_argument("print", type=Path)
+    parser.add_argument("mask", type=Path)
+    parser.add_argument("--second", type=Path)
+    parser.add_argument("--sigma", type=float, default=8, help="texture coarser than this many px counts as tone")
+    parser.add_argument("--picture", type=Path, help="art above print, 2x, for looking at")
+    args = parser.parse_args()
+
+    art, printed = read(args.art), read(args.print)
+    inside = read(args.mask, cv2.IMREAD_GRAYSCALE) > 127
+    if art.shape != printed.shape or inside.shape != printed.shape[:2]:
+        sys.exit("the art, print and mask must be one size")
+    # Clear of the mask's edge, where a hair's misplacement would swamp the texture.
+    inside = cv2.erode(inside.astype(np.uint8), np.ones((5, 5))) > 0
+    if inside.sum() < 500:
+        sys.exit("the mask leaves too little to compare")
+
+    ours, theirs = texture(art, inside, args.sigma), texture(printed, inside, args.sigma)
+    chance = []
+    for step in (7, 13, 21):
+        for dy, dx in ((0, step), (step, 0), (0, -step), (-step, 0)):
+            both = inside & np.roll(inside, (dy, dx), (0, 1))
+            if both.sum() > 500:
+                chance.append(match(np.roll(ours, (dy, dx), (0, 1)), theirs, both))
+    result = {
+        "color": (art[inside].mean(0) - printed[inside].mean(0))[::-1].round(1).tolist(),
+        "mottle": {"art": round(float(ours[inside].std()), 2), "print": round(float(theirs[inside].std()), 2)},
+        "match": round(match(ours, theirs, inside), 3),
+        "by_chance": round(max(chance), 3) if chance else None,
+    }
+    if args.second:
+        second = read(args.second)
+        if second.shape != printed.shape:
+            sys.exit("the second print must be the first one's size")
+        result["ceiling"] = round(match(texture(second, inside, args.sigma), theirs, inside), 3)
+    if args.picture:
+        ys, xs = np.where(inside)
+        crop = np.s_[ys.min() : ys.max() + 1, xs.min() : xs.max() + 1]
+        gap = np.full((6, xs.max() + 1 - xs.min(), 3), 255, np.float32)
+        both = np.vstack([art[crop], gap, printed[crop]]).astype(np.uint8)
+        cv2.imwrite(str(args.picture), cv2.resize(both, None, fx=2, fy=2, interpolation=cv2.INTER_CUBIC))
+    print(json.dumps(result))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

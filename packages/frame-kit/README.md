@@ -253,7 +253,9 @@ Recipes have a JSON Schema: `frame-kit schema psd-recipe`, also shipped as
 `schema/psd-recipe.schema.json`, so `"$schema"` gives an editor completion. The
 recipe format and workflow are documented in the
 [`psd-import` agent skill](skills/psd-import/SKILL.md), which ships with this
-package.
+package. For a frame no template exists for, the
+[`redraw-from-print` skill](skills/redraw-from-print/SKILL.md) covers making its
+art from scans of printed cards.
 
 ### `@cardanvil/frame-kit/layout`
 

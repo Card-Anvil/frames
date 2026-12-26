@@ -38,6 +38,7 @@ Node 24+, pnpm (both pinned).
 | How does a frame reach a user? What can a browser fetch? | [`docs/distribution.md`](docs/distribution.md)                                |
 | What happens once a bundle reaches the app?              | Card Anvil's `docs/third-party-frames.md`                                     |
 | How is a frame built from a Photoshop / Proxyshop PSD?   | `packages/frame-kit/skills/psd-import/SKILL.md`; code in `src/cli/psd/`       |
+| How is a frame, or a texture, redrawn from print?        | `packages/frame-kit/skills/redraw-from-print/SKILL.md`                        |
 
 ## Card dimensions — be exact
 

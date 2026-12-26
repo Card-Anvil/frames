@@ -15,7 +15,8 @@
     "extendscript",
     "schema",
     "README.md",
-    "skills/psd-import"
+    "skills/psd-import",
+    "skills/redraw-from-print"
   ],
   "exports": {
     ".": {
