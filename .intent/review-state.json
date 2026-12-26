@@ -26,10 +26,10 @@
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "186a9a8c37588750a32529b6ba6de201f676828629b1170fa0a7ff4a8f7135f0",
+      "fingerprint": "0abf297fab6c857723233492bb67edd66b07c79ea4593f0740d92138acbd48c8",
       "snapshot": {
         "_artifacts/domain_map.yaml": "3b8090731fd8276ebcd564719eb14b05311fe2da96193db43ed526eb825609d4",
-        "_artifacts/skill_spec.md": "1ba596dc5d200fda04f955a4ca98fdbf6dac19ea5be668f00bf2e679f8d0fc60",
+        "_artifacts/skill_spec.md": "43aeebf633ede058517f6e1b8ea6aa788522fc730cf775017eb8a9d04e5e061b",
         "_artifacts/skill_tree.yaml": "a14437103c286ac5633200ff6119a1d22da5992efd9931240497ae2ec4f1236f",
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
         "packages/frame-kit/skills/psd-import/SKILL.md": "fbcbbcc809d73c9c91e6c7bf77070e83ef48bcf2485e876ba432cb4e69d998c9",
@@ -54,11 +54,11 @@
         "packages/frame-m15/src/planar/layouts.ts": "6fabfc0ba91c740ac08d4e59b384862b44d6f9dc561ac8adcebcd10f10913461",
         "packages/frame-oversized/src/index.ts": "887bf5e1883823b1f2cf25bef5728b15b8288ada6d6c71117dc8021e1fa3d420"
       },
-      "head": "0a776789f431b5ea0bfb46e574b985638c7eb9af",
+      "head": "ff24478b9ca52202a2da5092f5ab6bbde7de41a1",
       "outcome": "updated",
       "reason": "New skill for making a frame's art from scans of printed cards, with its planning records. Its self-test passes, and its scripts were run on the 86 plane scans behind the shipped art.",
       "evidence": [
-        "Added: packages/frame-kit/skills/redraw-from-print/SKILL.md at 0a776789f431b5ea0bfb46e574b985638c7eb9af",
+        "Added: packages/frame-kit/skills/redraw-from-print/SKILL.md at ff24478b9ca52202a2da5092f5ab6bbde7de41a1",
         "Ran: packages/frame-kit/skills/redraw-from-print/scripts/selftest.py, all passed",
         "Compared: the shipped title outline and stone against print, in _artifacts/skill_spec.md"
       ]
