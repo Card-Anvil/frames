@@ -52,6 +52,13 @@ describe("slideBoxes", () => {
     expect(slid.rules).toMatchObject({ y: 550, height: 450 });
   });
 
+  it("moves the last word of the name with the rest of it", () => {
+    const broken = { ...boxes, titleEnd: box(200) };
+    expect(slideBoxes(broken, slide, 150).titleEnd?.y).toBe(350);
+    const still = slideBoxes(broken, { ...slide, boxes: ["type"] }, 150);
+    expect(still.titleEnd?.y).toBe(200);
+  });
+
   it("leaves everything else where it was", () => {
     const slid = slideBoxes(boxes, slide, 150);
     expect(slid.setSymbol).toBe(boxes.setSymbol);

@@ -18,7 +18,7 @@ export function rulesSlideOffset(
 /**
  * The boxes once a `rulesSlide` has moved them down by `offset`: the listed
  * boxes moved whole, and the `rules` box's top moved with them while its
- * bottom stays put.
+ * bottom stays put. The last word of a name goes with the rest of it.
  */
 export function slideBoxes(
   boxes: CardBoxes,
@@ -32,6 +32,9 @@ export function slideBoxes(
   for (const key of slide.boxes) {
     const box = boxes[key];
     Object.assign(slid, { [key]: { ...box, y: box.y + offset } });
+  }
+  if (boxes.titleEnd && slide.boxes.includes("title")) {
+    slid.titleEnd = { ...boxes.titleEnd, y: boxes.titleEnd.y + offset };
   }
   if (boxes.rules) {
     slid.rules = {

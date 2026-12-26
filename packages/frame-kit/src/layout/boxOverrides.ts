@@ -150,7 +150,8 @@ export function overrideMatches(
   );
 }
 
-function resolveTextBox(box: TextBox, state: OverrideState): TextBox {
+/** A text box as one render has it, with its matching `overrides` merged in. */
+export function resolveTextBox(box: TextBox, state: OverrideState): TextBox {
   const { overrides = [], ...resolved } = box;
   for (const override of overrides) {
     if (overrideMatches(override.when, state)) {
