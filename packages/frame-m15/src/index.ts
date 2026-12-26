@@ -64,6 +64,10 @@ import {
 } from "./token/config";
 import { stationLayoutConfig } from "./station/config";
 import { transformLayoutConfig } from "./transform/config";
+import {
+  magicOnlineVanguardLayoutConfig,
+  vanguardLayoutConfig,
+} from "./vanguard/config";
 
 export const defaultCollectorInfoBounds = {
   x: 333,
@@ -272,6 +276,7 @@ export const m15Frame = {
       ),
       planar: planarLayoutConfig,
       scheme: schemeLayoutConfig,
+      vanguard: vanguardLayoutConfig,
       // Its front is a part of a meld card, and its back the card they make, or
       // the half of it a part has on its back.
       meld: withCollectorInfoDefaults(
@@ -351,6 +356,8 @@ export const m15Frame = {
       // Named by the scheme layout's own setting.
       "Nicol Bolas": { scheme: nicolBolasSchemeLayoutConfig },
       Duskmourn: { scheme: duskmournSchemeLayoutConfig },
+      // Named by the vanguard layout's own setting.
+      "Magic Online": { vanguard: magicOnlineVanguardLayoutConfig },
       // Named for a frame effect: cards that have it are drawn with these.
       originpwdfc: {
         transform_planeswalker: withCollectorInfoDefaults(
