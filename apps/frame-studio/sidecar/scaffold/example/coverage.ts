@@ -55,6 +55,13 @@ const EXEMPT_FIELDS: Readonly<Record<string, string>> = {
   backCrownConfig: "newer than the frame-kit the template pins",
   planarConfig: "newer than the frame-kit the template pins",
   turned: "newer than the frame-kit the template pins",
+  handModifier: "newer than the frame-kit the template pins",
+  lifeModifier: "newer than the frame-kit the template pins",
+  flavor: "newer than the frame-kit the template pins",
+  stretch: "newer than the frame-kit the template pins",
+  lineSpacing: "newer than the frame-kit the template pins",
+  justify: "newer than the frame-kit the template pins",
+  keepColors: "newer than the frame-kit the template pins",
 };
 
 /** Layouts the example does not draw, and why. Every other layout must be in it. */
@@ -66,7 +73,6 @@ export function skippedLayouts(all: readonly string[]): ReadonlySet<string> {
     "leveler",
     "mutate",
     "prototype",
-    "vanguard",
     "emblem",
     "augment",
     "host",
@@ -77,6 +83,7 @@ export function skippedLayouts(all: readonly string[]): ReadonlySet<string> {
     // Newer than the frame-kit the template pins.
     "planar",
     "scheme",
+    "vanguard",
     "split_fuse",
     "room",
     // Card Anvil keys every Case under `case`.

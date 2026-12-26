@@ -2,7 +2,13 @@ import Konva from "konva";
 
 import type { TextBox } from "../api/types.js";
 import { resolveFamily } from "./fonts.js";
-import { type PreviewableBox, asDrawnIn, boxFont, ptToPx } from "./metrics.js";
+import {
+  type PreviewableBox,
+  asDrawnIn,
+  boxFont,
+  ptToPx,
+  stretchOf,
+} from "./metrics.js";
 import { kitLayout } from "#/editor/kit";
 
 /**
@@ -59,7 +65,10 @@ function measureContext(): CanvasRenderingContext2D {
   return measureCtx;
 }
 
-/** Rendered width of one line, in canvas pixels. Fonts must be loaded first. */
+/**
+ * Width of one line in its font, in canvas pixels, before any `stretch`. Fonts
+ * must be loaded first.
+ */
 export function measureLine(
   key: PreviewableBox,
   text: string,
@@ -101,11 +110,14 @@ export function buildPreviewText(
     box,
   );
 
+  const naturalWidth = measureLine(key, text, box);
+  const stretch = stretchOf(key, box, naturalWidth);
   const node = new Konva.Text({
     text: asDrawnIn(box, text),
     x: box.x,
     y: box.y,
-    width: box.width,
+    width: box.width / stretch,
+    ...(stretch === 1 ? {} : { scaleX: stretch }),
     height: box.height,
     align,
     // Every single-line box is vertically centred in the renderer; none of
@@ -124,7 +136,7 @@ export function buildPreviewText(
 
   return {
     node,
-    overflow: Math.max(0, Math.round(measureLine(key, text, box) - box.width)),
+    overflow: Math.max(0, Math.round(naturalWidth * stretch - box.width)),
     substituted,
   };
 }
