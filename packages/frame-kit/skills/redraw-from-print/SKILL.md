@@ -144,6 +144,10 @@ Scale the art down to the scans the way a scan would see it, then:
 python scripts/compare.py art.png out/median.png mask.png --second out/aside/card.png --picture look.jpg
 ```
 
+See-through art, such as a text box, is refused inside the mask: its own colors
+never show. Pass `--over BACKGROUND`, a picture its size or `R,G,B`, to score it
+as it looks over that.
+
 Run it for each part and color, and fix the worst first:
 
 | Result                           | Meaning                                              |

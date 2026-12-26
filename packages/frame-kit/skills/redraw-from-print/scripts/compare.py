@@ -1,11 +1,15 @@
 """Compare drawn art with the print it is meant to match, inside a mask.
 
 usage: python compare.py ART.png PRINT.png MASK.png [--second PRINT2.png] [--picture OUT.jpg]
+                         [--over BACKGROUND]
 
 All are the scans' size and lined up: scale the art down to the scans first, and
 use a mask that leaves out text, symbols and anything outside the frame. PRINT is
 the median; PRINT2, one printed card that is not in PRINT, lined up with it by
-`stack_scans.py --aside`, shows how well print matches itself, which is the most any art can score. Prints JSON:
+`stack_scans.py --aside`, shows how well print matches itself, which is the most any art can score.
+Art that is see-through inside the mask is refused, since its colors there never
+show as they are: --over puts it on a background first, a picture its size or a
+color as R,G,B. Prints JSON:
   color     mean difference per channel, art minus print, R G B, 0-255
   mottle    texture strength in the art and in print: well below print is flat
   match     how the texture's pattern correlates with print, 1 at best
@@ -29,6 +33,30 @@ def read(path: Path, flag: int = cv2.IMREAD_COLOR) -> np.ndarray:
     if image is None:
         sys.exit(f"can't read {path}")
     return image.astype(np.float32)
+
+
+def background(over: str, shape: tuple[int, ...]) -> np.ndarray:
+    """A plain color from R,G,B, or a picture the art's size."""
+    parts = over.split(",")
+    if len(parts) == 3 and all(p.strip().isdecimal() and int(p) < 256 for p in parts):
+        return np.full(shape, [int(p) for p in parts[::-1]], np.float32)
+    image = read(Path(over))
+    if image.shape != shape:
+        sys.exit("the background must be the art's size")
+    return image
+
+
+def read_art(path: Path, over: str | None) -> tuple[np.ndarray, np.ndarray]:
+    """The art's colors, over the background if there is one, and where it is still see-through."""
+    image = read(path, cv2.IMREAD_UNCHANGED)
+    if image.ndim < 3 or image.shape[2] < 4:
+        return read(path), np.zeros(image.shape[:2], bool)
+    # 16-bit art is read as 8-bit everywhere else, so its alpha is scaled to match.
+    full = 65535 if image.max() > 255 else 255
+    color, alpha = image[..., :3] * (255 / full), image[..., 3:] / full
+    if over is None:
+        return color, alpha[..., 0] < 1
+    return color * alpha + background(over, color.shape) * (1 - alpha), np.zeros(image.shape[:2], bool)
 
 
 def write(path: Path, image: np.ndarray) -> None:
@@ -61,12 +89,18 @@ def main() -> int:
     parser.add_argument("--second", type=Path)
     parser.add_argument("--sigma", type=float, default=8, help="texture coarser than this many px counts as tone")
     parser.add_argument("--picture", type=Path, help="art above print, 2x, for looking at")
+    parser.add_argument("--over", metavar="BACKGROUND", help="what see-through art lies on: a picture its size, or R,G,B")
     args = parser.parse_args()
 
-    art, printed = read(args.art), read(args.print)
+    (art, see_through), printed = read_art(args.art, args.over), read(args.print)
     inside = read(args.mask, cv2.IMREAD_GRAYSCALE) > 127
     if art.shape != printed.shape or inside.shape != printed.shape[:2]:
         sys.exit("the art, print and mask must be one size")
+    if (see_through & inside).any():
+        sys.exit(
+            f"the art is see-through at {(see_through & inside).sum()} px inside the mask, where its colors don't show as "
+            "they are: give --over a background, or mask those out"
+        )
     # Clear of the mask's edge, where a hair's misplacement would swamp the texture.
     inside = cv2.erode(inside.astype(np.uint8), np.ones((5, 5))) > 0
     if inside.sum() < 500:

@@ -6,7 +6,8 @@ usage: python outline.py MASK.png OUT.json [--mirror X] [--over MEDIAN.png CHECK
 MASK.png is white inside the shape, at the scans' size. Leave it grey where the
 edge crosses a pixel, for example by scaling the average from the tone outside
 to the tone inside: a hard mask can be half a pixel off. OUT.json is the outline
-as [x, y] points in scan pixels, corners kept as corners.
+as [x, y] points in scan pixels, corners kept as corners. Only the shape with
+the largest area is traced: a warning names any other sizable one.
   --mirror X  average the shape with its own mirror image about x = X
   --over      draw the outline on a picture at the scans' size, 3x, to check it
   --draw      fill it on a WIDTH x HEIGHT sheet, where the scan's top left corner
@@ -24,6 +25,8 @@ from scipy import ndimage as nd
 from scipy.interpolate import splev, splprep
 
 UP = 4
+# A shape left out is worth a warning from this share of the largest one's area.
+SIZABLE = 0.05
 
 
 def read(path: Path, flag: int = cv2.IMREAD_COLOR) -> np.ndarray | None:
@@ -48,7 +51,18 @@ def trace(mask: np.ndarray) -> np.ndarray:
     found = cv2.findContours((big > 0.5).astype(np.uint8), cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)[0]
     if not found:
         sys.exit("the mask is empty")
-    points = max(found, key=len)[:, 0].astype(float)
+    # By area: a thin or ragged scrap can have more points than the shape itself.
+    sizes = [cv2.contourArea(one) / UP**2 for one in found]
+    largest = int(np.argmax(sizes))
+    for i, size in enumerate(sizes):
+        if i != largest and size > max(sizes[largest] * SIZABLE, 20):
+            x, y, width, height = (round(v / UP) for v in cv2.boundingRect(found[i]))
+            print(
+                f"warning: left out another shape of {size:.0f} px, {width} x {height} at ({x}, {y}); "
+                f"the one traced is {sizes[largest]:.0f} px. Mask one shape at a time",
+                file=sys.stderr,
+            )
+    points = found[largest][:, 0].astype(float)
     # That runs through the outermost pixels' middles; the edge is where the mask crosses half.
     down, across = np.gradient(big)
     x, y = points.astype(int).T
