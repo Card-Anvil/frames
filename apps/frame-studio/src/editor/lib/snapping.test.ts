@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { CARD_INSET, snapBounds } from "./snapping.js";
+import { CARD_INSET, cardFace, snapBounds, turnedFace } from "./snapping.js";
 
 const CANVAS = { width: 3264, height: 4440 };
 const box = (x: number, y: number, width = 100, height = 50) => ({
@@ -10,7 +10,46 @@ const box = (x: number, y: number, width = 100, height = 50) => ({
   height,
 });
 
+describe("cardFace", () => {
+  it("is inside the bleed on every edge", () => {
+    expect(cardFace(CANVAS)).toEqual({
+      x: 144,
+      y: 144,
+      width: 2976,
+      height: 4152,
+    });
+  });
+
+  it("is the size a frame says it is printed at", () => {
+    const face = cardFace(CANVAS, {
+      widthMm: 88,
+      heightMm: 126,
+      dpi: 839,
+      bleedTopMm: 5.08,
+    });
+    expect(face).toEqual({ x: 179, y: 168, width: 2907, height: 4162 });
+  });
+
+  it("goes round with a turned sheet", () => {
+    const face = { x: 10, y: 20, width: 3000, height: 4000 };
+    expect(turnedFace(face, CANVAS, undefined)).toBe(face);
+    expect(turnedFace(face, CANVAS, 90)).toEqual({
+      x: 420,
+      y: 10,
+      width: 4000,
+      height: 3000,
+    });
+    expect(turnedFace(face, CANVAS, 180)).toMatchObject({ x: 254, y: 420 });
+    expect(turnedFace(face, CANVAS, 270)).toMatchObject({ x: 20, y: 254 });
+  });
+});
+
 describe("snapBounds", () => {
+  it("catches the edge of the face it is given", () => {
+    const face = { x: 179, y: 168, width: 2907, height: 4162 };
+    expect(snapBounds(box(184, 1000), CANVAS, [], face).bounds.x).toBe(179);
+  });
+
   it("catches the card-face edge", () => {
     const { bounds, guides } = snapBounds(
       box(CARD_INSET + 5, 1000),

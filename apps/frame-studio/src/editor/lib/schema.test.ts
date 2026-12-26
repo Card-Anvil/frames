@@ -171,4 +171,13 @@ describe("starterValue", () => {
     const font = schemaAt(root, frame, ["fonts", "0"]);
     expect(font && starterValue(root, font)).toBeUndefined();
   });
+
+  it("starts a number past a limit it can't be", () => {
+    const above = (exclusiveMinimum: number): JsonSchema => ({
+      type: "number",
+      exclusiveMinimum,
+    });
+    expect(starterValue(root, above(0))).toBe(1);
+    expect(starterValue(root, above(-5))).toBe(0);
+  });
 });

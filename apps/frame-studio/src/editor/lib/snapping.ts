@@ -3,6 +3,72 @@ import type { Bounds } from "../api/types.js";
 /** The 63 × 88 mm card inside the 3 mm bleed, centred on the sheet. */
 export const CARD_INSET = 144;
 
+/** The card a frame is printed as, when it isn't 63 × 88 mm (`printSize`). */
+export interface PrintSize {
+  readonly widthMm: number;
+  readonly heightMm: number;
+  readonly dpi: number;
+  readonly bleedTopMm?: number | undefined;
+}
+
+/** Where the card's face is on the sheet: what is left once it is trimmed. */
+export function cardFace(
+  canvas: { width: number; height: number },
+  printSize?: PrintSize,
+): Bounds {
+  if (!printSize) {
+    return {
+      x: CARD_INSET,
+      y: CARD_INSET,
+      width: canvas.width - CARD_INSET * 2,
+      height: canvas.height - CARD_INSET * 2,
+    };
+  }
+  const px = (mm: number) => (mm / 25.4) * printSize.dpi;
+  const width = px(printSize.widthMm);
+  const height = px(printSize.heightMm);
+  return {
+    x: Math.round((canvas.width - width) / 2),
+    y: Math.round(
+      printSize.bleedTopMm === undefined
+        ? (canvas.height - height) / 2
+        : px(printSize.bleedTopMm),
+    ),
+    width: Math.round(width),
+    height: Math.round(height),
+  };
+}
+
+/** `face`, on the sheet, as it is measured once the sheet is turned. */
+export function turnedFace(
+  face: Bounds,
+  sheet: { width: number; height: number },
+  rotation: number | undefined,
+): Bounds {
+  const right = sheet.width - face.x - face.width;
+  const bottom = sheet.height - face.y - face.height;
+  switch (rotation) {
+    case 90:
+      return {
+        x: bottom,
+        y: face.x,
+        width: face.height,
+        height: face.width,
+      };
+    case 180:
+      return { ...face, x: right, y: bottom };
+    case 270:
+      return {
+        x: face.y,
+        y: right,
+        width: face.height,
+        height: face.width,
+      };
+    default:
+      return face;
+  }
+}
+
 /** How close, in canvas pixels, an edge must be before it snaps. */
 const THRESHOLD = 12;
 
@@ -21,9 +87,12 @@ function linesFor(
   axis: "x" | "y",
   canvas: { width: number; height: number },
   siblings: readonly Bounds[],
+  face: Bounds,
 ): number[] {
   const extent = axis === "x" ? canvas.width : canvas.height;
-  const lines = [CARD_INSET, extent - CARD_INSET, extent / 2];
+  const edge = axis === "x" ? face.x : face.y;
+  const across = axis === "x" ? face.width : face.height;
+  const lines = [edge, edge + across, extent / 2];
   for (const box of siblings) {
     const start = axis === "x" ? box.x : box.y;
     const size = axis === "x" ? box.width : box.height;
@@ -44,12 +113,13 @@ export function snapBounds(
   bounds: Bounds,
   canvas: { width: number; height: number },
   siblings: readonly Bounds[],
+  face: Bounds = cardFace(canvas),
 ): SnapResult {
   const guides: Guide[] = [];
   const snapped = { ...bounds };
 
   for (const axis of ["x", "y"] as const) {
-    const lines = linesFor(axis, canvas, siblings);
+    const lines = linesFor(axis, canvas, siblings, face);
     const start = axis === "x" ? bounds.x : bounds.y;
     const size = axis === "x" ? bounds.width : bounds.height;
 

@@ -2,6 +2,7 @@ import type { CardBoxes, LayoutMasks, Rotation } from "@cardanvil/frame-kit";
 import type { OverrideState } from "@cardanvil/frame-kit/layout";
 
 import type { Bounds, FramePayload, FrameSlot, TextBox } from "../api/types.js";
+import type { PrintSize } from "./snapping.js";
 import { kitLayout } from "#/editor/kit";
 
 /** Reads the value at a dotted path, like the server's `getAtPath`. */
@@ -42,6 +43,28 @@ export function rotationOf(
   const { rotation } = set as { rotation?: unknown };
   return rotation === 90 || rotation === 180 || rotation === 270
     ? rotation
+    : undefined;
+}
+
+/** The card the frame says it is printed as, if that isn't 63 × 88 mm. */
+export function printSizeOf(payload: FramePayload): PrintSize | undefined {
+  const size = atPath(payload.frame, ["config", "printSize"]);
+  if (size === null || typeof size !== "object") {
+    return undefined;
+  }
+  const { widthMm, heightMm, dpi, bleedTopMm } = size as Record<
+    keyof PrintSize,
+    unknown
+  >;
+  return typeof widthMm === "number" &&
+    typeof heightMm === "number" &&
+    typeof dpi === "number"
+    ? {
+        widthMm,
+        heightMm,
+        dpi,
+        ...(typeof bleedTopMm === "number" && { bleedTopMm }),
+      }
     : undefined;
 }
 
