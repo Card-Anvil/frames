@@ -1,12 +1,13 @@
 import {
   CardBoxes,
   CollectorInfoBox,
-  FRAME_COLORS,
   LayoutConfig,
   LayoutMasks,
   TemplateSettingsConfig,
   withCollectorInfoDefaults,
 } from "@cardanvil/frame-kit";
+
+import { inEveryColor, movedBy } from "../sheet";
 
 // Schemes, Archenemy's cards. Everything here is measured from averages of the
 // printed ones: 50 in the original frame, 20 in the Nicol Bolas one and 38 in
@@ -31,10 +32,6 @@ export const schemeStyleSettings = {
     options: ["Archenemy", "Nicol Bolas", "Duskmourn"],
   },
 } as const satisfies TemplateSettingsConfig;
-
-/** One frame for every color: a scheme has none. */
-const inEveryColor = (image: string) =>
-  Object.fromEntries(FRAME_COLORS.map((color) => [color, image]));
 
 /** The middle of the card, which its name is centered on. */
 const MIDDLE = 1632;
@@ -230,15 +227,6 @@ const duskmourn = (from: SchemeArt): LayoutConfig =>
       ],
     },
   );
-
-/** A set of boxes moved `y` px down the sheet. */
-const movedBy = (y: number, set: CardBoxes): CardBoxes =>
-  Object.fromEntries(
-    Object.entries(set).map(([name, box]) => [
-      name,
-      typeof box === "object" ? { ...box, y: box.y + y } : box,
-    ]),
-  ) as CardBoxes;
 
 /**
  * The scheme layouts of a frame with scheme art of its own, drawn `y` px below
