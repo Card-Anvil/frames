@@ -26,7 +26,7 @@
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "c4655848f4d4a0b94cee5781c54f27bcc9f1bdcc904c8608373c2a18278d37d4",
+      "fingerprint": "a64be98e3d666a5947ae2ea7feb12ca4dc027af264c53ff73d70cbd49e2e199f",
       "snapshot": {
         "_artifacts/domain_map.yaml": "3b8090731fd8276ebcd564719eb14b05311fe2da96193db43ed526eb825609d4",
         "_artifacts/skill_spec.md": "43aeebf633ede058517f6e1b8ea6aa788522fc730cf775017eb8a9d04e5e061b",
@@ -34,11 +34,11 @@
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
         "packages/frame-kit/skills/psd-import/SKILL.md": "a9e227f26e30d58406feccfa26601b7b7dbf1f52a5cfba95455325c996abeb66",
         "packages/frame-kit/skills/psd-import/references/recipe.md": "9bb07a07628a7064d06b0ccc4e87c05613dd17c375751955582f8878d6bed889",
-        "packages/frame-kit/skills/redraw-from-print/SKILL.md": "857e23326110180ae9c77914e16f9a0a587cc6659f37df98dab40fc3622eb873",
+        "packages/frame-kit/skills/redraw-from-print/SKILL.md": "152434816fe637fd8f362ec99ff6cc08ad0887e793be301baae63a0697c167a9",
         "packages/frame-kit/skills/redraw-from-print/references/textures.md": "9b78d171ac711d4125f3c63d9381463ee64691cc2b13e9a4a8c3aac4075b695f",
-        "packages/frame-kit/skills/redraw-from-print/scripts/compare.py": "aab8afca3ef317c74646ccc366dc0b861dd22e484744f4448266f4403afbc267",
-        "packages/frame-kit/skills/redraw-from-print/scripts/outline.py": "04ee236801633180dfc1cc169f962514c540a6d295fe3f92685122abb9040dcc",
-        "packages/frame-kit/skills/redraw-from-print/scripts/selftest.py": "3f7ee7a80a94893cc59613fe21833587909ce94b7c7cb2c12aaa68e1252012cc",
+        "packages/frame-kit/skills/redraw-from-print/scripts/compare.py": "753df968d26e5fd3df6f904ce8ff2f54a90dcd749f919870126040dfe9b2b51d",
+        "packages/frame-kit/skills/redraw-from-print/scripts/outline.py": "77282621ff99c5673ed2330b80c79250030b5a228b17f9173fe597b666cc89ea",
+        "packages/frame-kit/skills/redraw-from-print/scripts/selftest.py": "33c0d20f6af463eb5479c03432c421243a64f485a90bd60372fe0e2892bab5b3",
         "packages/frame-kit/skills/redraw-from-print/scripts/stack_scans.py": "db9bf67baa1654a55bb07a1c804e7281bcc3dbb40c94da69307a76a086b7eb1a",
         "packages/frame-kit/src/cli/psd/assets.test.ts": "8371ab920d4a9f279685a50f93a7a31ea26cbe36a4dc7ff3db1788f922f5f5eb",
         "packages/frame-kit/src/cli/psd/assets.ts": "c2dfea421eeb27d0c838e1c2499e02a612d1f4eb129d2e7117eb2f6bce08b510",
@@ -54,12 +54,13 @@
         "packages/frame-m15/src/planar/layouts.ts": "6fabfc0ba91c740ac08d4e59b384862b44d6f9dc561ac8adcebcd10f10913461",
         "packages/frame-oversized/src/index.ts": "d1180cd57d17292e6e63aee35a519162204166cc48f57243f47882db0510b9b5"
       },
-      "head": "123568782cc037da93b800544fccb2a584c9953f",
+      "head": "01a12b7642897fba00137a34906bbc6acf8afa39",
       "outcome": "no-change",
-      "reason": "The fixes change no field and no workflow the plans describe.",
+      "reason": "The scripts gain an option and a warning. The skill's scope and workflow stay as planned.",
       "evidence": [
-        "Compared: packages/frame-kit/skills/redraw-from-print/SKILL.md",
-        "Compared: packages/frame-kit/src/schema/frame.ts at 123568782cc037da93b800544fccb2a584c9953f"
+        "Compared: packages/frame-kit/skills/redraw-from-print/SKILL.md at 01a12b7642897fba00137a34906bbc6acf8afa39",
+        "Compared: packages/frame-kit/skills/redraw-from-print/scripts/compare.py",
+        "Compared: packages/frame-kit/skills/redraw-from-print/scripts/outline.py"
       ]
     },
     "source:.prettierignore": {
@@ -6703,15 +6704,16 @@
       ]
     },
     "source:packages/frame-m15/src/index.test.ts": {
-      "fingerprint": "cf63a658660208b42a6cf3644158386d682327055273770f7d4edefcae6eb8ab",
+      "fingerprint": "ea98f9c81f701c8237029c7c87b002a6e2f4922a6852bbbd76409972500ce85f",
       "snapshot": {
-        "packages/frame-m15/src/index.test.ts": "9c8291bdf4444633fb7595377dec97fdbee4eb549f0483e92a8792cbfcc79e28"
+        "packages/frame-m15/src/index.test.ts": "0fa2a06db241457fcbc446c600f5f73051a29b48dda8b9c1e5834b96e5b5a13b"
       },
-      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "head": "01a12b7642897fba00137a34906bbc6acf8afa39",
       "outcome": "no-change",
-      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "reason": "A review fix to one frame's art, a text size or its test. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.test.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
+        "Changed: packages/frame-m15/src/index.test.ts at 01a12b7642897fba00137a34906bbc6acf8afa39",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-m15/src/index.ts": {
@@ -24148,15 +24150,16 @@
       ]
     },
     "source:packages/frame-m15/src/planewalker/meld/config.ts": {
-      "fingerprint": "70c1168b9d15fe928cdc612ab5416bd78d5ff43d8870d8b3a611b2926586cf98",
+      "fingerprint": "70affcbee7fa360d428ecded97e627824e14ad2b5cb2ce157a038d49ab57e78b",
       "snapshot": {
-        "packages/frame-m15/src/planewalker/meld/config.ts": "f2599e46931db0735c0c602f4c53024b456ec6d58699d0a6b42c1beb0b8eceba"
+        "packages/frame-m15/src/planewalker/meld/config.ts": "044fa690957b9ee0373f6f597fc019805cf676ea2832e4feb95271b099d60cd8"
       },
-      "head": "7a3e2c4617182d0c3d33a8cad941b9829d541297",
+      "head": "01a12b7642897fba00137a34906bbc6acf8afa39",
       "outcome": "no-change",
-      "reason": "psd-import covers exporting frame art from a PSD. The new printSize field, the melded planeswalker's lowered art and the Oversized frame change no part of that export or of its recipe.",
+      "reason": "A review fix to one frame's art, a text size or its test. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/planewalker/meld/config.ts at 7a3e2c4617182d0c3d33a8cad941b9829d541297"
+        "Changed: packages/frame-m15/src/planewalker/meld/config.ts at 01a12b7642897fba00137a34906bbc6acf8afa39",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-m15/src/planewalker/meld/regular/a.png": {
@@ -25596,25 +25599,26 @@
       ]
     },
     "skill:packages/frame-kit/skills/redraw-from-print/SKILL.md": {
-      "fingerprint": "72ca43d2b3ee85ea9a640e1b1c589aa7da327a2f8a4dfbab4862ae233de16fc5",
+      "fingerprint": "f8e5a44d65cf0789378c153628339d9fdc850ef7ae276a0b0f5d972ff9b758e0",
       "snapshot": {
-        "packages/frame-kit/skills/redraw-from-print/SKILL.md": "857e23326110180ae9c77914e16f9a0a587cc6659f37df98dab40fc3622eb873",
+        "packages/frame-kit/skills/redraw-from-print/SKILL.md": "152434816fe637fd8f362ec99ff6cc08ad0887e793be301baae63a0697c167a9",
         "packages/frame-kit/skills/redraw-from-print/references/textures.md": "9b78d171ac711d4125f3c63d9381463ee64691cc2b13e9a4a8c3aac4075b695f",
-        "packages/frame-kit/skills/redraw-from-print/scripts/compare.py": "aab8afca3ef317c74646ccc366dc0b861dd22e484744f4448266f4403afbc267",
-        "packages/frame-kit/skills/redraw-from-print/scripts/outline.py": "04ee236801633180dfc1cc169f962514c540a6d295fe3f92685122abb9040dcc",
-        "packages/frame-kit/skills/redraw-from-print/scripts/selftest.py": "3f7ee7a80a94893cc59613fe21833587909ce94b7c7cb2c12aaa68e1252012cc",
+        "packages/frame-kit/skills/redraw-from-print/scripts/compare.py": "753df968d26e5fd3df6f904ce8ff2f54a90dcd749f919870126040dfe9b2b51d",
+        "packages/frame-kit/skills/redraw-from-print/scripts/outline.py": "77282621ff99c5673ed2330b80c79250030b5a228b17f9173fe597b666cc89ea",
+        "packages/frame-kit/skills/redraw-from-print/scripts/selftest.py": "33c0d20f6af463eb5479c03432c421243a64f485a90bd60372fe0e2892bab5b3",
         "packages/frame-kit/skills/redraw-from-print/scripts/stack_scans.py": "db9bf67baa1654a55bb07a1c804e7281bcc3dbb40c94da69307a76a086b7eb1a",
         "packages/frame-kit/src/schema/frame.ts": "1fefd284fde3594935e0c43f93749799e0582e028ea94bc5ca72f065beb4cb2b",
         "packages/frame-m15/src/planar/config.ts": "e57924b1e8598eeae1c422a2eea061ca8ac2c31da354a7e0aa64e4f0365e64ea",
         "packages/frame-m15/src/planar/layouts.ts": "6fabfc0ba91c740ac08d4e59b384862b44d6f9dc561ac8adcebcd10f10913461",
         "packages/frame-oversized/src/index.ts": "d1180cd57d17292e6e63aee35a519162204166cc48f57243f47882db0510b9b5"
       },
-      "head": "123568782cc037da93b800544fccb2a584c9953f",
-      "outcome": "no-change",
-      "reason": "Its text and scripts were updated in 09e34bd to say how to keep scans aside, how small corners are traced and what can't be told apart. Read against the scripts as they now are, and its self-test passes, so nothing more needs changing.",
+      "head": "01a12b7642897fba00137a34906bbc6acf8afa39",
+      "outcome": "updated",
+      "reason": "Step 7 now says that see-through art is refused and that --over scores it on a background. Read against compare.py and outline.py as they are now, and the self-test passes with seven new checks.",
       "evidence": [
-        "Compared: packages/frame-kit/skills/redraw-from-print/SKILL.md",
-        "Compared: packages/frame-kit/src/schema/frame.ts at 123568782cc037da93b800544fccb2a584c9953f"
+        "Compared: packages/frame-kit/skills/redraw-from-print/SKILL.md at 01a12b7642897fba00137a34906bbc6acf8afa39",
+        "Compared: packages/frame-kit/skills/redraw-from-print/scripts/compare.py",
+        "Compared: packages/frame-kit/skills/redraw-from-print/scripts/outline.py"
       ]
     },
     "source:packages/frame-m15/src/scheme/config.ts": {
@@ -25748,15 +25752,15 @@
       ]
     },
     "source:packages/frame-m15/src/scheme/frame.png": {
-      "fingerprint": "eb816083dc847050be2ea60c26ed08f28a3f1e36fb4dc1b7c48ed07b5d0b2764",
+      "fingerprint": "a1f1b0609c65cf96229b6327be576d407d91b78bf9f2454c5c0147bf09121b51",
       "snapshot": {
-        "packages/frame-m15/src/scheme/frame.png": "560304799e48906ca7cd4022427831d6edd57552f910549879c606cb2860f082"
+        "packages/frame-m15/src/scheme/frame.png": "76729c0cabd1bef05349ba48cb9874dda266414212292ffad41adc7ededb464b"
       },
-      "head": "123568782cc037da93b800544fccb2a584c9953f",
+      "head": "01a12b7642897fba00137a34906bbc6acf8afa39",
       "outcome": "no-change",
-      "reason": "A review fix that changes no field, option or step the skills describe: the skills point to the schema and README rather than restating what this file does.",
+      "reason": "A review fix to one frame's art, a text size or its test. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/scheme/frame.png at 123568782cc037da93b800544fccb2a584c9953f",
+        "Changed: packages/frame-m15/src/scheme/frame.png at 01a12b7642897fba00137a34906bbc6acf8afa39",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -25878,15 +25882,15 @@
       ]
     },
     "source:packages/frame-m15/src/scheme/nicolBolas/frame.png": {
-      "fingerprint": "d477c983e7a9f59f11dde9e847956643c937cc3236ee22ef6a879fef08d4b161",
+      "fingerprint": "f5b39f7e2e736b0f9f5a3accb5bbf7308ebef7cd28e210345f6c626427c3ee95",
       "snapshot": {
-        "packages/frame-m15/src/scheme/nicolBolas/frame.png": "e228b2ba34ddb810fed0e56adc8c62e3b088cfdbcdacd1a7581e0e03bbc484ff"
+        "packages/frame-m15/src/scheme/nicolBolas/frame.png": "0a7860d5c95eaf46cf40f266695612eb0744cbef8bd222da5e205f3721ba9149"
       },
-      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "head": "01a12b7642897fba00137a34906bbc6acf8afa39",
       "outcome": "no-change",
-      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "reason": "A review fix to one frame's art, a text size or its test. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/scheme/nicolBolas/frame.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Changed: packages/frame-m15/src/scheme/nicolBolas/frame.png at 01a12b7642897fba00137a34906bbc6acf8afa39",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -26125,15 +26129,15 @@
       ]
     },
     "source:packages/frame-oversized/src/scheme/frame.png": {
-      "fingerprint": "04a28f6e7df712151dce8437cafb0cbacdb858b533400f0b8e2e425643c72683",
+      "fingerprint": "ac309c8c7773a033c29f1887015c37cdb502a461efcc81a3715201413e4ff265",
       "snapshot": {
-        "packages/frame-oversized/src/scheme/frame.png": "cefe95cf50bb3b9d82aeecf009f6dfacdab9f0ff27013903b0aa0a92248482ce"
+        "packages/frame-oversized/src/scheme/frame.png": "9cd60dd0751832e8f770e561dd187bad345d096056ea4415ae4a0b3d134043f6"
       },
-      "head": "123568782cc037da93b800544fccb2a584c9953f",
+      "head": "01a12b7642897fba00137a34906bbc6acf8afa39",
       "outcome": "no-change",
-      "reason": "A review fix that changes no field, option or step the skills describe: the skills point to the schema and README rather than restating what this file does.",
+      "reason": "A review fix to one frame's art, a text size or its test. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-oversized/src/scheme/frame.png at 123568782cc037da93b800544fccb2a584c9953f",
+        "Changed: packages/frame-oversized/src/scheme/frame.png at 01a12b7642897fba00137a34906bbc6acf8afa39",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -26242,15 +26246,15 @@
       ]
     },
     "source:packages/frame-oversized/src/scheme/nicolBolas/frame.png": {
-      "fingerprint": "39f615c82d5868d205468ee474535eca0875d3fe6cd8475bf6ec28d700ca20ca",
+      "fingerprint": "14a8a5d4dce5eece43ce2e102bfa67348546acac52be6447ad476f8c07228813",
       "snapshot": {
-        "packages/frame-oversized/src/scheme/nicolBolas/frame.png": "872317bd5918084813c6b2762160a147d39c31050bf0ab13f22cf88663b051a9"
+        "packages/frame-oversized/src/scheme/nicolBolas/frame.png": "044b05ff2c9e431335258ed2c2c26c877a4f432c81b54479c4ad939e5c6a0c12"
       },
-      "head": "4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+      "head": "01a12b7642897fba00137a34906bbc6acf8afa39",
       "outcome": "no-change",
-      "reason": "The schemes' layouts and art are an example of what redraw-from-print describes, and change none of its steps. psd-import covers exporting art from a PSD, which this doesn't touch.",
+      "reason": "A review fix to one frame's art, a text size or its test. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-oversized/src/scheme/nicolBolas/frame.png at 4b35d720ffab9b0f3c3d6d55a2ccf0d8e5ec678e",
+        "Changed: packages/frame-oversized/src/scheme/nicolBolas/frame.png at 01a12b7642897fba00137a34906bbc6acf8afa39",
         "Compared: packages/frame-kit/skills"
       ]
     },
