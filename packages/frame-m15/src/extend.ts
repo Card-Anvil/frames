@@ -38,3 +38,4 @@ export {
 } from "./spellStyles";
 export { stationLayoutConfig } from "./station/config";
 export { transformLayoutConfig } from "./transform/config";
+export { type VanguardArt, vanguardLayouts } from "./vanguard/layouts";
