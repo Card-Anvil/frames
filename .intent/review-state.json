@@ -26,7 +26,7 @@
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "76f8da8915dc11fe6d68562bc5b520bb57f9e5ddc4e8f731b94fbeefe5d67f79",
+      "fingerprint": "ae2b57a63d23a67630e77fbf908c86b258f3f4d4e7c84869de00ecbab4c0261f",
       "snapshot": {
         "_artifacts/domain_map.yaml": "3b8090731fd8276ebcd564719eb14b05311fe2da96193db43ed526eb825609d4",
         "_artifacts/skill_spec.md": "43aeebf633ede058517f6e1b8ea6aa788522fc730cf775017eb8a9d04e5e061b",
@@ -49,18 +49,18 @@
         "packages/frame-kit/src/cli/psd/recipe.test.ts": "a00c0a2b9431f33a5d22baeb384aea83e09450662d13959d56e060530f708bc3",
         "packages/frame-kit/src/cli/psd/recipe.ts": "346f1f5336661f92d1c028e4717e029d85e39e9b2c02f08244a03b3b03dd597b",
         "packages/frame-kit/src/layout/frameLayers.ts": "068f69a7f01061b8b931a810a22f427afbf4851e41509dfba419206736d01f3a",
-        "packages/frame-kit/src/schema/frame.ts": "bb2d8fafad43ce127fc8f950dc64ad8eb8a155d58cf71cea38aaa7d546fe897d",
+        "packages/frame-kit/src/schema/frame.ts": "ae9d32f25251d8b88adae274c50aceed00538e553dbf60a299aed3b9a7f97dd8",
         "packages/frame-m15/src/planar/config.ts": "e57924b1e8598eeae1c422a2eea061ca8ac2c31da354a7e0aa64e4f0365e64ea",
         "packages/frame-m15/src/planar/layouts.ts": "6fabfc0ba91c740ac08d4e59b384862b44d6f9dc561ac8adcebcd10f10913461",
-        "packages/frame-oversized/src/index.ts": "d1180cd57d17292e6e63aee35a519162204166cc48f57243f47882db0510b9b5"
+        "packages/frame-oversized/src/index.ts": "f81fa0c16ee780509aae1be6120f9e04ba600a79f7198fc05871510b3d01aadd"
       },
-      "head": "d2674652e11e7b125ae1454974618f235673d52a",
+      "head": "d6813974fbee0b99d8c8a043feb9e091da4ee652",
       "outcome": "no-change",
-      "reason": "Only the comment on badgeColor changed in the schema: it now says the costs turn black on a light badge. The skill never mentions badgeColor or the color of loyalty costs.",
+      "reason": "The schema gained dungeonConfig, and the dungeon and helper layouts. The skill is about redrawing any frame from scans and names no layout or field of these, so none of its steps change.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts at d2674652e11e7b125ae1454974618f235673d52a",
+        "Changed: packages/frame-kit/src/schema/frame.ts at d6813974fbee0b99d8c8a043feb9e091da4ee652",
         "Compared: packages/frame-kit/skills/redraw-from-print/SKILL.md",
-        "Searched: badgeColor in packages/frame-kit/skills, no match"
+        "Searched: dungeon, helper, additionalLayouts and CONTRACT_VERSION in packages/frame-kit/skills and _artifacts, no match"
       ]
     },
     "source:.prettierignore": {
@@ -76,15 +76,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "8a7b802b038a3673979332f4a1725a237cb3aed6ed4b79065fe69a7731fd5986",
+      "fingerprint": "17221e244f1d47f6cbdda72ceeabc715476c26f4a77f9319fbb6087e537b461b",
       "snapshot": {
-        "README.md": "e359c0157563f4d5e3b7669568547062f6ff0850f579ba84bc52a162cf6c537f"
+        "README.md": "1ef61260de24fe0aa65f073ec1b79d012424e5a99f6437ee5d40e94562f6e134"
       },
-      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+      "head": "d6813974fbee0b99d8c8a043feb9e091da4ee652",
       "outcome": "no-change",
-      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
+      "reason": "Part of the new dungeon and helper layouts: their art, config, docs or tests. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: README.md at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+        "Changed: README.md at d6813974fbee0b99d8c8a043feb9e091da4ee652",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -223,15 +223,15 @@
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "ae4a5d094099dfbaddd7638e01930943dab3ee8a77c9877747821249fc00719b",
+      "fingerprint": "a2045d89441964f03c88b8636599a314ebba6edef6d713f3705e8b7d5b537620",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "2e35d8bfbc314027cf170f7fed822d5b65c2960a863a9fbfa62c37873b45ba3c"
+        "packages/frame-kit/src/manifest/contract.ts": "8a70cc48feced8a912a45417a88a0d834cb811c088e612a78b7e15c93c5ad261"
       },
-      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+      "head": "d6813974fbee0b99d8c8a043feb9e091da4ee652",
       "outcome": "no-change",
-      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
+      "reason": "Part of the new dungeon and helper layouts: their art, config, docs or tests. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+        "Changed: packages/frame-kit/src/manifest/contract.ts at d6813974fbee0b99d8c8a043feb9e091da4ee652",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -818,15 +818,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/layout.ts": {
-      "fingerprint": "fe01a2beef883c7a3bff7726ddde251247e982700100e05c6bd46383adda01f9",
+      "fingerprint": "73ffbf07ff74dddccdba1a1de8e3a191e083e98e4f6144d6e947c9e1506d208d",
       "snapshot": {
-        "packages/frame-kit/src/schema/layout.ts": "11d9bd755812782ff0f513c9d4f5c6702871684cd54036cd5e8e25da78b8c787"
+        "packages/frame-kit/src/schema/layout.ts": "e502dad607ded4080b4e907efc079fbafea84950ff4d142b78bbc8d6ece64517"
       },
-      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+      "head": "d6813974fbee0b99d8c8a043feb9e091da4ee652",
       "outcome": "no-change",
-      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
+      "reason": "Part of the new dungeon and helper layouts: their art, config, docs or tests. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/layout.ts at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+        "Changed: packages/frame-kit/src/schema/layout.ts at d6813974fbee0b99d8c8a043feb9e091da4ee652",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -6233,15 +6233,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/coverage.ts": {
-      "fingerprint": "5d5703ea682ba3e25481d482aa8f68c7b07ea5f8edda451d54ae1cfc36d1603f",
+      "fingerprint": "0b4daa881b1ba04822fbde0a4d7a2a6269fb7a2c1124bb6a1f14ce92ceb6d4b0",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "b2a1e8863b21e41eaa49f60c62a8db01d09971dd71bf52857b7069c6870a68aa"
+        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "48e2712fb0a05ded43d1addda000c8b4f7cd3273df17f1484870b4a085ed5864"
       },
-      "head": "123568782cc037da93b800544fccb2a584c9953f",
+      "head": "d6813974fbee0b99d8c8a043feb9e091da4ee652",
       "outcome": "no-change",
-      "reason": "A review fix that changes no field, option or step the skills describe: the skills point to the schema and README rather than restating what this file does.",
+      "reason": "Part of the new dungeon and helper layouts: their art, config, docs or tests. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 123568782cc037da93b800544fccb2a584c9953f",
+        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at d6813974fbee0b99d8c8a043feb9e091da4ee652",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -6717,15 +6717,15 @@
       ]
     },
     "source:packages/frame-m15/src/index.ts": {
-      "fingerprint": "24a9f955539b04e760e630c73d90f96bd2dfdb2ffbf7f153b264e78024c7e827",
+      "fingerprint": "818f3cf5f56e8e490180f4a6e38a93e044ff719bc107137f6633049d2a43ecf3",
       "snapshot": {
-        "packages/frame-m15/src/index.ts": "f3624d4bdfc482c501a41ee29939eda0c21ffe4ed5c58b6d4f765308526d4807"
+        "packages/frame-m15/src/index.ts": "e84f7a68832531389b781a04526985c0fb94c4bc3048999525269da3baa5f946"
       },
-      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+      "head": "d6813974fbee0b99d8c8a043feb9e091da4ee652",
       "outcome": "no-change",
-      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
+      "reason": "Part of the new dungeon and helper layouts: their art, config, docs or tests. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.ts at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+        "Changed: packages/frame-m15/src/index.ts at d6813974fbee0b99d8c8a043feb9e091da4ee652",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -11819,15 +11819,15 @@
       ]
     },
     "source:packages/frame-m15/src/extend.ts": {
-      "fingerprint": "7ed8c2b985bc6bda39be2eb106e12e4694fcc0b24e04af9af5bf4bd528110ec2",
+      "fingerprint": "353a7dabe75ed2a22f18db63b4ca83870af691d28718531d1aa60f6dffd830f7",
       "snapshot": {
-        "packages/frame-m15/src/extend.ts": "9f80a4da80fa70e3e3d9504ae1065d839105a94ca20f8ca6e5242b5b432347e9"
+        "packages/frame-m15/src/extend.ts": "60c2b4593505d41b2720eb8ce4cdc60fda4b8d2d721a3f2dfb8c86fc9d626f51"
       },
-      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "head": "d6813974fbee0b99d8c8a043feb9e091da4ee652",
       "outcome": "no-change",
-      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "reason": "Part of the new dungeon and helper layouts: their art, config, docs or tests. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/extend.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Changed: packages/frame-m15/src/extend.ts at d6813974fbee0b99d8c8a043feb9e091da4ee652",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -25054,15 +25054,15 @@
       ]
     },
     "source:packages/frame-oversized/src/index.test.ts": {
-      "fingerprint": "8adf9748af4d3d701f64d1ec6c0cde2f9d87c8034bfefd21d92bc190bd3d0a78",
+      "fingerprint": "ff3ac627c370e46335f2605080be0589036f6a66b078d37c0f659fde21c648dd",
       "snapshot": {
-        "packages/frame-oversized/src/index.test.ts": "cd12d3a56841a66d9c7c0d2c3abb79319cd8e8e3679f8d8357f2713c6b821fd7"
+        "packages/frame-oversized/src/index.test.ts": "62ab7458209ee45d1a9ee5bcff9b1645efcbb86afcea2e50cf9b224a4904a453"
       },
-      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "head": "d6813974fbee0b99d8c8a043feb9e091da4ee652",
       "outcome": "no-change",
-      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "reason": "Part of the new dungeon and helper layouts: their art, config, docs or tests. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-oversized/src/index.test.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Changed: packages/frame-oversized/src/index.test.ts at d6813974fbee0b99d8c8a043feb9e091da4ee652",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -25599,7 +25599,7 @@
       ]
     },
     "skill:packages/frame-kit/skills/redraw-from-print/SKILL.md": {
-      "fingerprint": "4f936f1c0b1ac86ec4af470d5c3d4e363f685af21906172dcce120f0a7f3bb7c",
+      "fingerprint": "91bc3cf67c6c3f5b2fab018f8594834622102c612f560370412c81b684410b7c",
       "snapshot": {
         "packages/frame-kit/skills/redraw-from-print/SKILL.md": "152434816fe637fd8f362ec99ff6cc08ad0887e793be301baae63a0697c167a9",
         "packages/frame-kit/skills/redraw-from-print/references/textures.md": "9b78d171ac711d4125f3c63d9381463ee64691cc2b13e9a4a8c3aac4075b695f",
@@ -25607,18 +25607,18 @@
         "packages/frame-kit/skills/redraw-from-print/scripts/outline.py": "77282621ff99c5673ed2330b80c79250030b5a228b17f9173fe597b666cc89ea",
         "packages/frame-kit/skills/redraw-from-print/scripts/selftest.py": "33c0d20f6af463eb5479c03432c421243a64f485a90bd60372fe0e2892bab5b3",
         "packages/frame-kit/skills/redraw-from-print/scripts/stack_scans.py": "db9bf67baa1654a55bb07a1c804e7281bcc3dbb40c94da69307a76a086b7eb1a",
-        "packages/frame-kit/src/schema/frame.ts": "bb2d8fafad43ce127fc8f950dc64ad8eb8a155d58cf71cea38aaa7d546fe897d",
+        "packages/frame-kit/src/schema/frame.ts": "ae9d32f25251d8b88adae274c50aceed00538e553dbf60a299aed3b9a7f97dd8",
         "packages/frame-m15/src/planar/config.ts": "e57924b1e8598eeae1c422a2eea061ca8ac2c31da354a7e0aa64e4f0365e64ea",
         "packages/frame-m15/src/planar/layouts.ts": "6fabfc0ba91c740ac08d4e59b384862b44d6f9dc561ac8adcebcd10f10913461",
-        "packages/frame-oversized/src/index.ts": "d1180cd57d17292e6e63aee35a519162204166cc48f57243f47882db0510b9b5"
+        "packages/frame-oversized/src/index.ts": "f81fa0c16ee780509aae1be6120f9e04ba600a79f7198fc05871510b3d01aadd"
       },
-      "head": "d2674652e11e7b125ae1454974618f235673d52a",
+      "head": "d6813974fbee0b99d8c8a043feb9e091da4ee652",
       "outcome": "no-change",
-      "reason": "Only the comment on badgeColor changed in the schema: it now says the costs turn black on a light badge. The skill never mentions badgeColor or the color of loyalty costs.",
+      "reason": "The schema gained dungeonConfig, and the dungeon and helper layouts. The skill is about redrawing any frame from scans and names no layout or field of these, so none of its steps change.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts at d2674652e11e7b125ae1454974618f235673d52a",
+        "Changed: packages/frame-kit/src/schema/frame.ts at d6813974fbee0b99d8c8a043feb9e091da4ee652",
         "Compared: packages/frame-kit/skills/redraw-from-print/SKILL.md",
-        "Searched: badgeColor in packages/frame-kit/skills, no match"
+        "Searched: dungeon, helper, additionalLayouts and CONTRACT_VERSION in packages/frame-kit/skills and _artifacts, no match"
       ]
     },
     "source:packages/frame-m15/src/scheme/config.ts": {
@@ -29947,6 +29947,149 @@
       "reason": "A review fix that changes no field, option or step the skills describe: the skills point to the schema and README rather than restating what this file does.",
       "evidence": [
         "Changed: packages/frame-kit/src/layout/rulesSlide.ts at 123568782cc037da93b800544fccb2a584c9953f",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/dungeon/config.ts": {
+      "fingerprint": "3ce7e9a9a76ccad50646277f1a30156159af0dcff2897e17457f08ebfa7d124d",
+      "snapshot": {
+        "packages/frame-m15/src/dungeon/config.ts": "9852a40777415fe022c48a3d52ad591a771112531f842d05e040aab5d5656fcb"
+      },
+      "head": "d6813974fbee0b99d8c8a043feb9e091da4ee652",
+      "outcome": "no-change",
+      "reason": "Part of the new dungeon and helper layouts: their art, config, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/dungeon/config.ts at d6813974fbee0b99d8c8a043feb9e091da4ee652",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/dungeon/floor.webp": {
+      "fingerprint": "289a44cbefe4b14e9eacec7ef078edda17b864413f7779840c5905144f4fdf8e",
+      "snapshot": {
+        "packages/frame-m15/src/dungeon/floor.webp": "ef3abdbd24bfa57785fc76d0bafea08812ecb14fa02dbda8cbbcb573b08bbdba"
+      },
+      "head": "d6813974fbee0b99d8c8a043feb9e091da4ee652",
+      "outcome": "no-change",
+      "reason": "Part of the new dungeon and helper layouts: their art, config, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/dungeon/floor.webp at d6813974fbee0b99d8c8a043feb9e091da4ee652",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/dungeon/frame.webp": {
+      "fingerprint": "005be5995473c0dc0bf4fffa22a52351ca91c0b200b2a3ce9de872df3036ed02",
+      "snapshot": {
+        "packages/frame-m15/src/dungeon/frame.webp": "e2098062bf7846edcfb5d6188f4dc8cfd9b94040ee2500372783fc2c2a25a471"
+      },
+      "head": "d6813974fbee0b99d8c8a043feb9e091da4ee652",
+      "outcome": "no-change",
+      "reason": "Part of the new dungeon and helper layouts: their art, config, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/dungeon/frame.webp at d6813974fbee0b99d8c8a043feb9e091da4ee652",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/dungeon/mist.webp": {
+      "fingerprint": "5a30551da6d946396c475c9c7b24646129e9be37fffe173e5b28c52ac1d9c882",
+      "snapshot": {
+        "packages/frame-m15/src/dungeon/mist.webp": "43d6125a865a06e1cf8ce01c4370b8a620222b319f6e2c9af23ed50582acdec1"
+      },
+      "head": "d6813974fbee0b99d8c8a043feb9e091da4ee652",
+      "outcome": "no-change",
+      "reason": "Part of the new dungeon and helper layouts: their art, config, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/dungeon/mist.webp at d6813974fbee0b99d8c8a043feb9e091da4ee652",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/dungeon/plate.webp": {
+      "fingerprint": "d7670166114201c8e38fd8428d7d9472b6182d1c5fee2342dae1f8b1adc53d79",
+      "snapshot": {
+        "packages/frame-m15/src/dungeon/plate.webp": "6a4407d1132149d4d65ef75b3221b9dfaa6329f8ced26925fb319d8eaa2137dd"
+      },
+      "head": "d6813974fbee0b99d8c8a043feb9e091da4ee652",
+      "outcome": "no-change",
+      "reason": "Part of the new dungeon and helper layouts: their art, config, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/dungeon/plate.webp at d6813974fbee0b99d8c8a043feb9e091da4ee652",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/dungeon/stone.webp": {
+      "fingerprint": "a164de3076c293de575e4b496710f54bbdb3a7b28f286a41f4eb83811b89b3f0",
+      "snapshot": {
+        "packages/frame-m15/src/dungeon/stone.webp": "669ea47cb4c795689d6029276a37b222add2006dbc5e7b7f2c3169d9c7b26f3a"
+      },
+      "head": "d6813974fbee0b99d8c8a043feb9e091da4ee652",
+      "outcome": "no-change",
+      "reason": "Part of the new dungeon and helper layouts: their art, config, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/dungeon/stone.webp at d6813974fbee0b99d8c8a043feb9e091da4ee652",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/helper/config.ts": {
+      "fingerprint": "a85d88d1f4cc942d920ecbbc992eca9c682eab8970c639b4f602587673394128",
+      "snapshot": {
+        "packages/frame-m15/src/helper/config.ts": "4e0c663501cd63634d1af4d71bd2b62ab8986768d7a5ffa894b3bc0b9999a4fe"
+      },
+      "head": "d6813974fbee0b99d8c8a043feb9e091da4ee652",
+      "outcome": "no-change",
+      "reason": "Part of the new dungeon and helper layouts: their art, config, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/helper/config.ts at d6813974fbee0b99d8c8a043feb9e091da4ee652",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/helper/frame.webp": {
+      "fingerprint": "a5089620d1f99cf22ad01a1012b779a04e689f7a3cc4490a9c06402e9c3316cc",
+      "snapshot": {
+        "packages/frame-m15/src/helper/frame.webp": "6918247d571890a981af12400364ad95cf4a16908d30713c0825e72450427e36"
+      },
+      "head": "d6813974fbee0b99d8c8a043feb9e091da4ee652",
+      "outcome": "no-change",
+      "reason": "Part of the new dungeon and helper layouts: their art, config, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/helper/frame.webp at d6813974fbee0b99d8c8a043feb9e091da4ee652",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/dungeon/config.ts": {
+      "fingerprint": "bfd287e0aeb79e79295682ae347d506c4f891625cb05649a3b6ebfb4556dedd0",
+      "snapshot": {
+        "packages/frame-oversized/src/dungeon/config.ts": "0fd8f7b89042240c6c873095baea3b83ceb0d2b295ead3d98f79491ccfa78897"
+      },
+      "head": "d6813974fbee0b99d8c8a043feb9e091da4ee652",
+      "outcome": "no-change",
+      "reason": "Part of the new dungeon and helper layouts: their art, config, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/dungeon/config.ts at d6813974fbee0b99d8c8a043feb9e091da4ee652",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/dungeon/frame.webp": {
+      "fingerprint": "922c0d64e8877b353762812c87b8aaf66c1c31579ceb43eb7d9ed107006802b8",
+      "snapshot": {
+        "packages/frame-oversized/src/dungeon/frame.webp": "60f45d4c451b02ad898f7bcdf4f179353befb75b5bb91402476d80f2419c71a4"
+      },
+      "head": "d6813974fbee0b99d8c8a043feb9e091da4ee652",
+      "outcome": "no-change",
+      "reason": "Part of the new dungeon and helper layouts: their art, config, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/dungeon/frame.webp at d6813974fbee0b99d8c8a043feb9e091da4ee652",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-oversized/src/helper/frame.webp": {
+      "fingerprint": "c6a44e5c172ae67cb087ede50988f121c2ea5b5d7bd7775bc360596ef1f5b931",
+      "snapshot": {
+        "packages/frame-oversized/src/helper/frame.webp": "c666795c26b1012dbb80d4446c8e57a0f3d99ab96aeb4030448cb24352915ae3"
+      },
+      "head": "d6813974fbee0b99d8c8a043feb9e091da4ee652",
+      "outcome": "no-change",
+      "reason": "Part of the new dungeon and helper layouts: their art, config, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-oversized/src/helper/frame.webp at d6813974fbee0b99d8c8a043feb9e091da4ee652",
         "Compared: packages/frame-kit/skills"
       ]
     }
