@@ -86,7 +86,7 @@ const themeCard = (
 ): LayoutConfig => ({
   boxes: {
     // Two px under the border all round.
-    art: { x: 282, y: 275, width: 2702, height: 3801 },
+    art: { x: 282, y: 275, width: 2702, height: 3881 },
     type: unused,
     setSymbol: { x: 400, y: 4100, width: 40, height: 40 },
     ...boxes,
@@ -114,7 +114,7 @@ const taglineLayoutConfig = themeCard(
   {
     title: nameAt(2894),
     mana: colorsAt(MIDDLE, 2510, 204),
-    rules: wordsAt(3300, 460),
+    rules: { ...wordsAt(3300, 460), uppercase: true },
   },
 );
 
