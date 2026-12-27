@@ -19,6 +19,10 @@ import { FrameSchema } from "../schema/frame.js";
  *   `theme_card` layout, and the optional `condense` on a text box, for a name or
  *   type line set narrower than its font. An older app leaves the layout out, so
  *   it can't draw one with the frame, and sets a name as wide as its font is.
+ *   Also the optional `borderColor` on a layout, the border it has until the user
+ *   picks one, and `matchBorder` on a tinted image, which is painted the
+ *   border's color. An older app keeps the frame art's own border, and paints the
+ *   image in its `color`.
  * - 1.41: added dungeons: the `dungeon` layout, and the optional `dungeonConfig`
  *   on a layout, which holds the textures its map is made of, the colors they
  *   can have, and where the map goes. An older app leaves the layout out, so it

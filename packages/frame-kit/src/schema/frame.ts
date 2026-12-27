@@ -1446,6 +1446,12 @@ export const LayoutConfigSchema = z.object({
    * `TemplateConfigSchema`).
    */
   disabledFields: DisabledFieldsSchema,
+  /**
+   * The border this layout has until the user picks a border color: silver, say,
+   * for cards printed with one. It needs a `border` mask, as a picked color does.
+   * An older app leaves the border as the frame art has it.
+   */
+  borderColor: HexColorSchema.optional(),
   /** Per-color art box overrides (e.g. colorless planeswalkers need different art bounds). */
   colorArtOverrides: z.partialRecord(FrameColorEnum, BoundsSchema).optional(),
   /**
