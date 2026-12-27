@@ -1,6 +1,7 @@
 import {
   Frame,
   LayoutConfig,
+  TemplateConfig,
   TemplateSettingConfig,
   TemplateSettingsConfig,
   TextBox,
@@ -207,6 +208,21 @@ export const sagaSettings = {
     defaultValue: true,
   },
 } as const satisfies TemplateSettingsConfig;
+
+/**
+ * The alternates of several settings as one map. Two settings can call a style
+ * the same, as sticker sheets and minigames both do "White", so a name has the
+ * layouts of each rather than those of the last.
+ */
+const mergeAlternates = (
+  ...maps: NonNullable<TemplateConfig["alternateLayouts"]>[]
+): NonNullable<TemplateConfig["alternateLayouts"]> => {
+  const merged: NonNullable<TemplateConfig["alternateLayouts"]> = {};
+  for (const [name, layouts] of maps.flatMap((map) => Object.entries(map))) {
+    merged[name] = { ...merged[name], ...layouts };
+  }
+  return merged;
+};
 
 export const m15Frame = {
   name: "M15",
@@ -445,44 +461,43 @@ export const m15Frame = {
       Duskmourn: { scheme: duskmournSchemeLayoutConfig },
       // Named by the vanguard layout's own setting.
       "Magic Online": { vanguard: magicOnlineVanguardLayoutConfig },
-      // Named by the sticker sheet layout's own setting, or for a set.
-      ...alternateStickerSheets,
-      // Named by the theme card layout's own setting, or for a set.
-      ...Object.fromEntries(
-        Object.entries(alternateThemeCards).map(([name, { theme_card }]) => [
-          name,
-          { theme_card: withThemeCardCollector(theme_card) },
-        ]),
+      // Named by the setting of the layout each is for, or for a set.
+      ...mergeAlternates(
+        alternateStickerSheets,
+        Object.fromEntries(
+          Object.entries(alternateThemeCards).map(([name, { theme_card }]) => [
+            name,
+            { theme_card: withThemeCardCollector(theme_card) },
+          ]),
+        ),
+        Object.fromEntries(
+          Object.entries(alternateMinigames).map(([name, minigame]) => [
+            name,
+            { minigame: withHelperCollector(minigame) },
+          ]),
+        ),
+        Object.fromEntries(
+          Object.entries(alternateRings).map(([name, ring]) => [
+            name,
+            { ring: withHelperCollector(ring) },
+          ]),
+        ),
+        Object.fromEntries(
+          Object.entries(alternateHelperLayouts).map(([name, helper]) => [
+            name,
+            { helper: withHelperCollector(helper) },
+          ]),
+        ),
+        {
+          "Tall Box": {
+            helper: withHelperCollector({
+              ...helperLayout(helperFrame),
+              templateSettings: helperCardSettings,
+            }),
+          },
+        },
+        alternateArtCards,
       ),
-      // Named by the minigames' own setting, or for a set.
-      ...Object.fromEntries(
-        Object.entries(alternateMinigames).map(([name, minigame]) => [
-          name,
-          { minigame: withHelperCollector(minigame) },
-        ]),
-      ),
-      // Named by The Ring's own setting.
-      ...Object.fromEntries(
-        Object.entries(alternateRings).map(([name, ring]) => [
-          name,
-          { ring: withHelperCollector(ring) },
-        ]),
-      ),
-      // Named by the helper card layout's own setting, or for a set.
-      "Tall Box": {
-        helper: withHelperCollector({
-          ...helperLayout(helperFrame),
-          templateSettings: helperCardSettings,
-        }),
-      },
-      ...Object.fromEntries(
-        Object.entries(alternateHelperLayouts).map(([name, helper]) => [
-          name,
-          { helper: withHelperCollector(helper) },
-        ]),
-      ),
-      // Named by the art card layout's own setting.
-      ...alternateArtCards,
       // Named for a frame effect: cards that have it are drawn with these.
       originpwdfc: {
         transform_planeswalker: withCollectorInfoDefaults(
