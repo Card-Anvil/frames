@@ -15,6 +15,10 @@ import { FrameSchema } from "../schema/frame.js";
  *   render with reduced fidelity.
  *
  * Version history:
+ * - 1.42: added theme cards, the ones in front of a Jumpstart pack: the
+ *   `theme_card` layout, and the optional `condense` on a text box, for a name or
+ *   type line set narrower than its font. An older app leaves the layout out, so
+ *   it can't draw one with the frame, and sets a name as wide as its font is.
  * - 1.41: added dungeons: the `dungeon` layout, and the optional `dungeonConfig`
  *   on a layout, which holds the textures its map is made of, the colors they
  *   can have, and where the map goes. An older app leaves the layout out, so it
@@ -220,7 +224,7 @@ import { FrameSchema } from "../schema/frame.js";
  * - 1.2: added the optional `mask` asset URL on text boxes (shaped text).
  * - 1.1: added the optional `license` field on the manifest.
  */
-export const CONTRACT_VERSION = "1.41";
+export const CONTRACT_VERSION = "1.42";
 
 /** The only manifest kind any loader understands today. */
 export const DECLARATIVE_KIND = "declarative";

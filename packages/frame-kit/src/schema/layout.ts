@@ -103,6 +103,10 @@ const customLayouts = SCRYFALL_LAYOUTS.flatMap((layout) =>
  * `helper` is a card that explains a rule, like The Monarch or The Initiative,
  * whose type line is only "Card". It is a token to Scryfall, and a frame without
  * the layout draws it with `token`.
+ *
+ * `theme_card` is the card in front of a Jumpstart pack or a themed deck, with its
+ * theme's name and color, which Scryfall files under `front_card`. A frame
+ * without the layout draws none.
  */
 export const additionalLayouts = [
   "saga_creature",
@@ -120,6 +124,7 @@ export const additionalLayouts = [
   "contraption",
   "dungeon",
   "helper",
+  "theme_card",
 ] as const;
 
 export const layouts = [
