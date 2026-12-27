@@ -53,6 +53,7 @@ import { prepareLayoutConfig } from "./prepare/config";
 import normalPreview from "./preview.jpg";
 import { normalLayoutConfig } from "./regular/config";
 import { prototypeLayoutConfig } from "./prototype/config";
+import { alternateRings, ringLayoutConfig } from "./ring/config";
 import { roomLayoutConfig } from "./room/config";
 import { sagaLayoutConfig } from "./saga/config";
 import { sagaCreatureLayoutConfig } from "./saga/creature/config";
@@ -341,6 +342,7 @@ export const m15Frame = {
       }),
       theme_card: withThemeCardCollector(themeCardLayoutConfig),
       art_series: artCardLayoutConfig,
+      ring: withHelperCollector(ringLayoutConfig),
       conspiracy: withCollectorInfoDefaults(
         conspiracyLayoutConfig,
         defaultCollectorInfoBounds,
@@ -443,6 +445,13 @@ export const m15Frame = {
         Object.entries(alternateThemeCards).map(([name, { theme_card }]) => [
           name,
           { theme_card: withThemeCardCollector(theme_card) },
+        ]),
+      ),
+      // Named by The Ring's own setting.
+      ...Object.fromEntries(
+        Object.entries(alternateRings).map(([name, ring]) => [
+          name,
+          { ring: withHelperCollector(ring) },
         ]),
       ),
       // Named by the helper card layout's own setting, or for a set.
