@@ -107,6 +107,11 @@ export const RenderConditionSchema = z.object({
    * uses it to put its text back in black.
    */
   snow: z.boolean().optional(),
+  /**
+   * Whether the face is drawn as the back of a double-faced card, with the
+   * layout's `backFrameAssets`.
+   */
+  back: z.boolean().optional(),
 });
 
 export type RenderCondition = z.infer<typeof RenderConditionSchema>;
