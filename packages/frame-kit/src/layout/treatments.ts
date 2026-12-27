@@ -24,6 +24,21 @@ export function isMiracleCard({
 }
 
 /**
+ * Whether a card is drawn with the spree treatment (`frameAssets.spree`):
+ * Scryfall gives it the `spree` frame effect, or its rules begin a line with
+ * "Spree".
+ */
+export function isSpreeCard({
+  frameEffects,
+  oracleText,
+}: TreatmentSource): boolean {
+  return (
+    frameEffects?.includes("spree") === true ||
+    /^spree\b/im.test(oracleText ?? "")
+  );
+}
+
+/**
  * Whether a card is drawn with the companion crown
  * (`crown.companionInsert`): Scryfall gives it the `companion` frame effect,
  * or its rules begin a line with "Companion —".

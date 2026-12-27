@@ -4,7 +4,23 @@ import {
   basicLandMarkColor,
   isCompanionCard,
   isMiracleCard,
+  isSpreeCard,
 } from "./treatments.js";
+
+describe("isSpreeCard", () => {
+  it("takes Scryfall's word for it", () => {
+    expect(isSpreeCard({ frameEffects: ["spree"] })).toBe(true);
+    expect(isSpreeCard({ frameEffects: ["miracle"] })).toBe(false);
+  });
+
+  it("takes the ability in the rules", () => {
+    const oracleText =
+      "Spree (Choose one or more additional costs.)\n+ {1} — Draw a card.";
+    expect(isSpreeCard({ oracleText })).toBe(true);
+    expect(isSpreeCard({ oracleText: "Go on a spree." })).toBe(false);
+    expect(isSpreeCard({})).toBe(false);
+  });
+});
 
 describe("isMiracleCard", () => {
   it("takes Scryfall's frame effect", () => {

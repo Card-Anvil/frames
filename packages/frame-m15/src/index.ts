@@ -137,6 +137,12 @@ export const defaultSettings = {
     label: "Use Miracle Frame For Miracle Cards",
     defaultValue: true,
   },
+  /** The slanted end and the plus on the name bar of a card with Spree. */
+  useSpreeFrame: {
+    type: "boolean",
+    label: "Use Spree Frame For Spree Cards",
+    defaultValue: true,
+  },
   /** What a companion has inside its crown. */
   useCompanionCrown: {
     type: "boolean",
