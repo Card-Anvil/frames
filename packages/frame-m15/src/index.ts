@@ -1,5 +1,6 @@
 import {
   Frame,
+  LayoutConfig,
   TemplateSettingConfig,
   TemplateSettingsConfig,
   TextBox,
@@ -76,6 +77,7 @@ import {
 } from "./stickerSheet/config";
 import { dungeonLayout } from "./dungeon/config";
 import dungeonFrame from "./dungeon/frame.webp";
+import { alternateThemeCards, themeCardLayoutConfig } from "./theme/config";
 import { transformLayoutConfig } from "./transform/config";
 import {
   magicOnlineVanguardLayoutConfig,
@@ -164,6 +166,13 @@ export const defaultSettings = {
     defaultValue: false,
   },
 } as const satisfies TemplateSettingsConfig;
+
+/** A theme card, whose border runs under its collector line. */
+const withThemeCardCollector = (layout: LayoutConfig) =>
+  withCollectorInfoDefaults(
+    layout,
+    omit(defaultCollectorInfoBounds, ["overrides"]),
+  );
 
 export const sagaSettings = {
   useNyxBorder: {
@@ -307,6 +316,7 @@ export const m15Frame = {
         helperLayout(helperFrame),
         omit(defaultCollectorInfoBounds, ["overrides"]),
       ),
+      theme_card: withThemeCardCollector(themeCardLayoutConfig),
       conspiracy: withCollectorInfoDefaults(
         conspiracyLayoutConfig,
         defaultCollectorInfoBounds,
@@ -404,6 +414,13 @@ export const m15Frame = {
       "Magic Online": { vanguard: magicOnlineVanguardLayoutConfig },
       // Named by the sticker sheet layout's own setting, or for a set.
       ...alternateStickerSheets,
+      // Named by the theme card layout's own setting, or for a set.
+      ...Object.fromEntries(
+        Object.entries(alternateThemeCards).map(([name, { theme_card }]) => [
+          name,
+          { theme_card: withThemeCardCollector(theme_card) },
+        ]),
+      ),
       // Named for a frame effect: cards that have it are drawn with these.
       originpwdfc: {
         transform_planeswalker: withCollectorInfoDefaults(

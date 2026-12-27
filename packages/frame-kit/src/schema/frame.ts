@@ -86,6 +86,15 @@ const TextBoxFieldsSchema = BoundsSchema.extend({
    */
   stretch: z.number().min(1).optional(),
   /**
+   * How much narrower than its font a name or type line is set, for a frame
+   * printed in a narrow cut of a font the app has only the usual one of: 0.85 is
+   * that much of the font's width, at the same height. It stays as narrow
+   * however short the line is. Read by the same boxes as `stretch`, which a box
+   * has instead. Apps older than contract 1.42 set the line in the font's own
+   * width.
+   */
+  condense: z.number().min(0.5).max(1).optional(),
+  /**
    * How far apart the box's lines are, as a multiple of how the app spaces
    * them: 1.2 is a fifth further. Read by the `rules` and `flavor` boxes. Apps
    * older than contract 1.37 space them their own way.

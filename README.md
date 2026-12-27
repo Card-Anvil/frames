@@ -284,6 +284,16 @@ The images are gray, and Card Anvil colors them: `gray` is an image's average, f
 "Card". A frame without the layout draws it with `token`. See
 `packages/frame-m15/src/helper`.
 
+### Theme cards
+
+`theme_card` is the card in front of a Jumpstart pack, with the name of its theme.
+Card Anvil gives it the theme's color as its mana cost, so the `mana` box is where the
+color goes, and anything else the card says as its rules. A frame without the layout
+draws none. See `packages/frame-m15/src/theme`.
+
+Their names are set in a narrow font. `condense` on a `title` or `type` box sets a line
+narrower than its font.
+
 ### Conspiracies, attractions and contraptions
 
 Each of these is a layout named for the word on its type line: `conspiracy`,
