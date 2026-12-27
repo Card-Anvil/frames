@@ -32,6 +32,7 @@ describe("isDraftCard", () => {
   it.each([
     "Draft this card face up.\nFlying",
     "Reveal Cogwork Spy as you draft it. You may look at the next card drafted.",
+    "Before you shuffle your deck to start the game, you may reveal this card.",
   ])("takes what is done in the draft: %s", (oracleText) => {
     expect(isDraftCard({ oracleText })).toBe(true);
   });

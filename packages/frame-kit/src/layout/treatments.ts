@@ -41,7 +41,7 @@ export function isSpreeCard({
 /**
  * Whether a card is drawn with the draft treatment (`frameAssets.draft`):
  * Scryfall gives it the `draft` frame effect, or its rules begin with something
- * to do as it is drafted, or before the game with what was.
+ * to do as it is drafted, or with what was before the game starts.
  */
 export function isDraftCard({
   frameEffects,
@@ -49,7 +49,7 @@ export function isDraftCard({
 }: TreatmentSource): boolean {
   return (
     frameEffects?.includes("draft") === true ||
-    /^(?:draft|reveal) [^.\n]* (?:face up|as you draft it)\b/i.test(
+    /^(?:(?:draft|reveal) [^.\n]* (?:face up|as you draft it)|before you shuffle your deck to start the game)\b/i.test(
       oracleText ?? "",
     )
   );
