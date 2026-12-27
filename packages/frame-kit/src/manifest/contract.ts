@@ -25,6 +25,9 @@ import { FrameSchema } from "../schema/frame.js";
  *   card. An older app keeps the frame art's own border, paints the image in its
  *   `color`, and draws what is meant for one face on both. And `uppercase` is
  *   read by the `rules` box too, which an older app draws as it is written.
+ *   Also the optional `fontStyle` on a text box and `afterTitle` on the
+ *   collector box, for the back of an art card, whose artist follows its name.
+ *   An older app sets the name upright, and the artist where the box is.
  * - 1.41: added dungeons: the `dungeon` layout, and the optional `dungeonConfig`
  *   on a layout, which holds the textures its map is made of, the colors they
  *   can have, and where the map goes. An older app leaves the layout out, so it
