@@ -109,8 +109,8 @@ const customLayouts = SCRYFALL_LAYOUTS.flatMap((layout) =>
  * without the layout draws none.
  *
  * `ring` is The Ring, an emblem whose abilities are each in a box of their own,
- * and what is on its back. A frame without the layout draws it with `emblem` or
- * `helper`.
+ * and what is on its back. A frame without the layout draws both sides with
+ * `emblem`, or with `token` where it has no emblem either.
  *
  * `minigame` is a card with the rules of a game to play with boosters, a token to
  * Scryfall in a set of its own. A frame without the layout draws it with `helper`.

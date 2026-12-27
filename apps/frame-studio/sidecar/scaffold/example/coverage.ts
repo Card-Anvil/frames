@@ -97,7 +97,6 @@ export function skippedLayouts(all: readonly string[]): ReadonlySet<string> {
     "emblem",
     "augment",
     "host",
-    "art_series",
     "reversible_card",
     // Card Anvil draws a double-faced token's faces with `token`.
     "double_faced_token",
@@ -114,6 +113,7 @@ export function skippedLayouts(all: readonly string[]): ReadonlySet<string> {
     "theme_card",
     "ring",
     "minigame",
+    "art_series",
     "split_fuse",
     "room",
     // Card Anvil keys every Case under `case`.
