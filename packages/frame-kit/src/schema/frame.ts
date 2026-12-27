@@ -78,8 +78,8 @@ const TextBoxFieldsSchema = BoundsSchema.extend({
    */
   fontWeight: z.enum(["normal", "bold"]).optional(),
   /**
-   * Whether a one-line box is slanted, read by the same boxes as `fontWeight`.
-   * Left out, it is as the field usually is. Apps older than contract 1.42 set
+   * Whether a one-line box is slanted, read by the same boxes as `fontWeight`
+   * and by `rules`. Left out, it is as the field usually is. Apps older than contract 1.42 set
    * it upright.
    */
   fontStyle: z.enum(["normal", "italic"]).optional(),
@@ -754,6 +754,11 @@ export type SectionSpacingConfig = z.infer<typeof SectionSpacingSchema>;
  * LayoutConfig.sectionConfig.
  */
 export const SectionRenderConfigSchema = z.object({
+  /**
+   * Where `frameAssets.sectionDivider` runs between two sections, in px on the
+   * sheet. Without it, it spans nine tenths of the abilities box, centered.
+   */
+  dividerSpan: z.object({ x: z.number(), width: z.number() }).optional(),
   /**
    * Leave out a Class's opening reminder ("Gain the next level as a sorcery
    * to add its ability.") and start the column at level 1, as

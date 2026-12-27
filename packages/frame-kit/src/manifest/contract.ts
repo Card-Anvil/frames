@@ -31,6 +31,9 @@ import { FrameSchema } from "../schema/frame.js";
  *   `frameAssets.spree` and `frameAssets.draft`, art laid over the frame of a
  *   spree card and of a card that does something in a draft, with the
  *   `useSpreeFrame` and `useDraftFrame` settings. An older app leaves both off.
+ *   And the `ring` layout, for The Ring, with the optional `dividerSpan` on
+ *   `sectionConfig` and a `rulesParts` box for the paragraph its back has apart.
+ *   An older app draws The Ring as an emblem.
  * - 1.41: added dungeons: the `dungeon` layout, and the optional `dungeonConfig`
  *   on a layout, which holds the textures its map is made of, the colors they
  *   can have, and where the map goes. An older app leaves the layout out, so it

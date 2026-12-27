@@ -294,6 +294,14 @@ draws none. See `packages/frame-m15/src/theme`.
 Their names are set in a narrow font. `condense` on a `title` or `type` box sets a line
 narrower than its font.
 
+### The Ring
+
+`ring` is The Ring, from The Lord of the Rings. Each of its abilities is a section of
+the `abilities` box, with `frameAssets.sectionDivider` between two, as wide as
+`sectionConfig.dividerSpan` says. On its back, the first paragraph goes in the
+`rulesParts` box and the rest in `rules`. A frame without the layout draws it with
+`emblem`, and its back with `helper`. See `packages/frame-m15/src/ring`.
+
 ### Conspiracies, attractions and contraptions
 
 Each of these is a layout named for the word on its type line: `conspiracy`,

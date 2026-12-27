@@ -111,6 +111,7 @@ export function skippedLayouts(all: readonly string[]): ReadonlySet<string> {
     "dungeon",
     "helper",
     "theme_card",
+    "ring",
     "split_fuse",
     "room",
     // Card Anvil keys every Case under `case`.

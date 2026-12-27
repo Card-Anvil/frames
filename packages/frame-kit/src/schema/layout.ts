@@ -107,6 +107,10 @@ const customLayouts = SCRYFALL_LAYOUTS.flatMap((layout) =>
  * `theme_card` is the card in front of a Jumpstart pack or a themed deck, with its
  * theme's name and color, which Scryfall files under `front_card`. A frame
  * without the layout draws none.
+ *
+ * `ring` is The Ring, an emblem whose abilities are each in a box of their own,
+ * and what is on its back. A frame without the layout draws it with `emblem` or
+ * `helper`.
  */
 export const additionalLayouts = [
   "saga_creature",
@@ -125,6 +129,7 @@ export const additionalLayouts = [
   "dungeon",
   "helper",
   "theme_card",
+  "ring",
 ] as const;
 
 export const layouts = [
