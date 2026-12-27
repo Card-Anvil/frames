@@ -112,14 +112,19 @@ const topHelperLayout: LayoutConfig = {
   frameAssets: { base: inEveryColor(top) },
 };
 
-/** By the names the setting has for them, and the sets they were printed in. */
+/**
+ * By the names the setting has for them, and the sets all of whose helper cards
+ * were printed so. Final Fantasy's Commander decks have one with a short box and
+ * one with a tall one, so theirs are left as most cards are.
+ */
 export const alternateHelperLayouts = {
   "Short Box": shortHelperLayout,
   "Name On Top": topHelperLayout,
+  tkhm: topHelperLayout,
   tmid: topHelperLayout,
+  tvow: topHelperLayout,
+  twoe: shortHelperLayout,
   totj: shortHelperLayout,
   tdft: shortHelperLayout,
-  tfic: shortHelperLayout,
-  tsoc: shortHelperLayout,
   thob: shortHelperLayout,
 };
