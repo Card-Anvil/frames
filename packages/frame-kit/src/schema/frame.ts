@@ -616,8 +616,8 @@ export const PlaneswalkerRenderConfigSchema = z.object({
    * own color is replaced and their alpha kept, so badge art that is one shape
    * takes the card's color. Without it, and on a card its palette leaves out,
    * they are drawn as they are. The starting loyalty is not one of them: tint
-   * its badge with `tintedImages`. The costs stay white, so its colors have to
-   * be dark enough to read them on.
+   * its badge with `tintedImages`. The costs are white, or black on a badge
+   * whose color is too light to read white on.
    */
   badgeColor: TintSchema.optional(),
   /**

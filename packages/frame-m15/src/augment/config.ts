@@ -14,6 +14,8 @@ const rules = { x: 404, width: 2598, fontSize: 92 };
 const triggerBottom = 3342;
 /** The most the trigger grows up to: under the text that goes above it. */
 const triggerTop = 3090;
+/** Where the text above the trigger starts: a keyword, or a longer sentence. */
+const aboveTop = { keyword: 2872, sentence: 2797 };
 
 /**
  * The half of a creature that goes over a host: the frame, the art and the strap
@@ -49,13 +51,20 @@ export const augmentLayoutConfig: LayoutConfig = {
     {
       rules: {
         ...rules,
-        y: 2872,
-        height: 330,
+        y: aboveTop.keyword,
+        height: triggerTop - aboveTop.keyword,
         textAlign: "right",
         verticalAlign: "top",
       },
     },
-    { rules: { ...rules, y: 2797, height: 300, verticalAlign: "top" } },
+    {
+      rules: {
+        ...rules,
+        y: aboveTop.sentence,
+        height: triggerTop - aboveTop.sentence,
+        verticalAlign: "top",
+      },
+    },
   ],
   frameAssets: {
     ...omit(frameAssets, [

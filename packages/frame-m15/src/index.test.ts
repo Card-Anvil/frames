@@ -399,6 +399,19 @@ describe("M15 frame", () => {
     expect(sizes.filter(({ size, min }) => size <= min)).toEqual([]);
   });
 
+  it("keeps a host and an augment clear of what the strap crosses", () => {
+    const { host, augment } = m15Frame.config.layouts;
+    for (const layout of [host, augment]) {
+      expect(layout.boxes.nicknameTitle).toBeUndefined();
+      expect(layout.frameAssets.nickname).toBeUndefined();
+    }
+    const [trigger, ...above] = augment.rulesParts ?? [];
+    expect(above).toHaveLength(2);
+    for (const { rules } of above) {
+      expect(rules.y + rules.height).toBeLessThanOrEqual(trigger?.rules.y ?? 0);
+    }
+  });
+
   it("draws a meld part as a front and what it makes as a back", () => {
     const { meld, transform, meld_planeswalker } = m15Frame.config.layouts;
     expect(meld.boxes.flipsidePt).toBeDefined();

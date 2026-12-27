@@ -189,7 +189,8 @@ const magicOnline = (from: VanguardArt): LayoutConfig =>
   vanguard(
     from,
     {
-      art: { x: 484, y: 638, width: 2296, height: 1890 },
+      // A few px under the frame all round: its window ends softly at y 2531.
+      art: { x: 484, y: 638, width: 2296, height: 1896 },
       mana: { x: 1560, y: 395, width: 1100, height: 172, fontSize: 55 },
       title: {
         x: 622,
