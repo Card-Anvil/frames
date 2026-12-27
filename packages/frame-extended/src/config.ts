@@ -24,6 +24,7 @@ import transformFrontMask from "./doubleFaced/transformFront.png";
 import transformFrontOverlay from "./doubleFaced/transformFrontOverlay.png";
 import extendedMask from "./extended.png";
 import extendedOverlay from "./extendedOverlay.png";
+import legendaryMask from "./legendary.png";
 
 type Crown = LayoutConfig["frameAssets"]["crown"];
 
@@ -49,6 +50,16 @@ const extendedAssets = (
   extendedOverlay: overlay,
 });
 
+/**
+ * The cuts of a layout's frame: beside the art as `extended` has it, and, under a
+ * crown's ends, what is left there of the frame's sides. Print shows the art there
+ * on a legendary card, and the sides on any other.
+ */
+const extendedMasks = (
+  masks: LayoutConfig["masks"],
+  extended: string,
+): LayoutConfig["masks"] => ({ ...masks, extended, legendary: legendaryMask });
+
 // The colorless and devoid frames are see-through, and the art runs behind all
 // of them.
 const seeThroughArt = { x: 0, y: 240, width: 3264, height: 3800 };
@@ -71,7 +82,7 @@ const extendedLayout = (m15: LayoutConfig): LayoutConfig => ({
     borderlessNormalLayoutConfig.frameAssets.crown,
     extendedOverlay,
   ),
-  masks: { ...m15.masks, extended: extendedMask },
+  masks: extendedMasks(m15.masks, extendedMask),
 });
 
 export const extendedLayoutConfig = extendedLayout(normalLayoutConfig);
@@ -117,7 +128,7 @@ export const extendedTransformLayoutConfig: LayoutConfig = {
   ),
   // Cut round the circle at the left end of the name bar, and on the back at
   // the right.
-  masks: { ...transform.masks, extended: transformFrontMask },
+  masks: extendedMasks(transform.masks, transformFrontMask),
   ...(transform.backBoxes && { backBoxes: extendedBoxes(transform.backBoxes) }),
   ...(transform.backFrameAssets && {
     backFrameAssets: extendedAssets(
@@ -126,7 +137,7 @@ export const extendedTransformLayoutConfig: LayoutConfig = {
       transformBackOverlay,
     ),
   }),
-  backMasks: { ...transform.backMasks, extended: transformBackMask },
+  backMasks: extendedMasks(transform.backMasks, transformBackMask),
   compositeMasks: { ...transform.compositeMasks, extended: extendedMask },
 };
 
@@ -139,7 +150,7 @@ export const extendedMdfcLayoutConfig: LayoutConfig = {
   boxes: extendedBoxes(modal.boxes),
   frameAssets: extendedAssets(modal.frameAssets, transformCrown, modalOverlay),
   // Cut round the pointed circle, which both faces have at the left.
-  masks: { ...modal.masks, extended: modalMask },
+  masks: extendedMasks(modal.masks, modalMask),
   ...(modal.backBoxes && { backBoxes: extendedBoxes(modal.backBoxes) }),
   ...(modal.backFrameAssets && {
     backFrameAssets: extendedAssets(
@@ -148,6 +159,6 @@ export const extendedMdfcLayoutConfig: LayoutConfig = {
       modalOverlay,
     ),
   }),
-  backMasks: { ...modal.backMasks, extended: modalMask },
+  backMasks: extendedMasks(modal.backMasks, modalMask),
   compositeMasks: { ...modal.compositeMasks, extended: extendedMask },
 };

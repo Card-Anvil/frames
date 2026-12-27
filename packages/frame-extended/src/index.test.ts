@@ -272,6 +272,19 @@ describe("Extended Art frame", () => {
     );
   });
 
+  // Print shows clean art under a crown's ends, and the frame's sides there on
+  // any other card.
+  it("cuts what a crown leaves of the frame's sides", () => {
+    const { layouts } = FrameSchema.parse(extendedFrame).config;
+    for (const [name, layout] of Object.entries(layouts)) {
+      if (!name.endsWith("planeswalker")) {
+        expect(layout.masks?.legendary, name).toBeDefined();
+      }
+    }
+    expect(layouts.transform?.backMasks?.legendary).toBeDefined();
+    expect(layouts.modal_dfc?.backMasks?.legendary).toBeDefined();
+  });
+
   // The type bar is dark in every color and the name bar light, so neither
   // follows Borderless's rule for black.
   it("sets a planeswalker's type in white and its name in black", () => {
