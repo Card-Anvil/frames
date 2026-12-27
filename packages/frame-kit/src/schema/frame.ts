@@ -1005,6 +1005,89 @@ export const StickerConfigSchema = z.object({
 
 export type StickerConfig = z.infer<typeof StickerConfigSchema>;
 
+/** What a dungeon can be made of. Each is a color of stone, not of mana. */
+export const dungeonStones = [
+  "brown",
+  "blue",
+  "green",
+  "purple",
+  "gray",
+  "red",
+  "white",
+] as const;
+
+export type DungeonStone = (typeof dungeonStones)[number];
+
+const DungeonTextSchema = z.object({
+  /** The largest it is set, in pt. */
+  fontSize: z.number().positive(),
+  /** From one line's baseline to the next, in font sizes. */
+  lineHeight: z.number().positive(),
+});
+
+/**
+ * A dungeon, on a `dungeon` layout: a map of rooms to go down through, whose
+ * names and effects are the card's rules text. The app draws the map — ground,
+ * walls and doors — from where its rooms are, over the frame art, and sets each
+ * room's words in it. The layout's `boxes` are there for the schema; the name and
+ * the collector info are drawn in theirs.
+ *
+ * The images are gray, and the app colors them: each is multiplied by a color
+ * lightened by the image's own mean, `gray`, so what comes out is the color.
+ */
+export const DungeonConfigSchema = z.object({
+  /**
+   * Where the middle of the map's top left corner is, in px on the sheet, and
+   * how big a cell of its grid is. A map is 16 cells wide, and 19 or so tall.
+   */
+  map: z.object({ x: z.number(), y: z.number(), cell: z.number().positive() }),
+  /** The stone the map lies on, under the frame art, which leaves a hole for it. */
+  plate: z.object({
+    src: AssetUrlSchema,
+    gray: z.number().positive().max(1),
+    x: z.number(),
+    y: z.number(),
+  }),
+  /** The wall and the mist are repeated over the whole map. */
+  textures: z.object({
+    wall: z.object({ src: AssetUrlSchema, gray: z.number().positive().max(1) }),
+    /**
+     * A sheet of floor tiles, `across` by `down` of them, each with its half of
+     * the seams round it. The app lays one in every cell.
+     */
+    floor: z.object({
+      src: AssetUrlSchema,
+      gray: z.number().positive().max(1),
+      across: z.number().int().positive(),
+      down: z.number().int().positive(),
+    }),
+    mist: z.object({ src: AssetUrlSchema, gray: z.number().positive().max(1) }),
+  }),
+  /**
+   * The colors of each stone. A plate's run down it: each is that color `at` a
+   * share of the way down, and shades into the next.
+   */
+  stones: z.record(
+    z.enum(dungeonStones),
+    z.object({
+      plate: z
+        .array(z.object({ at: z.number().min(0).max(1), color: z.string() }))
+        .min(1)
+        .readonly(),
+      wall: z.string(),
+      floor: z.string(),
+      mist: z.string(),
+    }),
+  ),
+  /** The words in a room. All rooms are set at one size, as large as fits. */
+  name: DungeonTextSchema,
+  effect: DungeonTextSchema,
+  /** Rules that are no room's go here, above a map that starts lower for them. */
+  intro: TextBoxSchema,
+});
+
+export type DungeonConfig = z.infer<typeof DungeonConfigSchema>;
+
 /**
  * Where one of a layout's fixed dividers goes: the frame's `sectionDivider`,
  * drawn `length` long from (`x`, `y`) — rightwards for a horizontal one,
@@ -1313,6 +1396,7 @@ export const LayoutConfigSchema = z.object({
   stationConfig: StationRenderConfigSchema.optional(),
   planarConfig: PlanarRenderConfigSchema.optional(),
   stickerConfig: StickerConfigSchema.optional(),
+  dungeonConfig: DungeonConfigSchema.optional(),
   /**
    * Dividers that stay put whatever the card says — an inset spell's rules
    * set off from its name and type line, and the inset from the card's own

@@ -261,6 +261,29 @@ The names in `alternateLayouts` may be a set's code, as well as a setting's valu
 a card from that set takes that layout when no setting picks another. The sheets of
 Secret Lair and Theros do that. See `packages/frame-m15/src/stickerSheet`.
 
+### Dungeons
+
+A `dungeon` layout has a map of rooms where another card has art. Card Anvil draws the
+map from where the card's rooms and doors are, and sets each room's words in it, so a
+frame has no picture of any one dungeon. **`dungeonConfig`** gives it what to draw with:
+
+| Member           | What it is                                                              |
+| ---------------- | ----------------------------------------------------------------------- |
+| `map`            | Where the map's top left corner is, and how big a square of its grid is |
+| `plate`          | The stone the map lies on, seen through a hole in the frame             |
+| `textures`       | The walls' stone, a sheet of floor tiles, and the misty floor           |
+| `stones`         | The colors of each stone a dungeon can be made of                       |
+| `name`, `effect` | How large a room's words are, at most                                   |
+| `intro`          | The box for rules above the map, as Undercity has                       |
+
+The images are gray, and Card Anvil colors them: `gray` is an image's average, from 0 to 1. See `packages/frame-m15/src/dungeon`.
+
+### Helper cards
+
+`helper` is a card that explains a rule, like The Monarch, whose type line is only
+"Card". A frame without the layout draws it with `token`. See
+`packages/frame-m15/src/helper`.
+
 ### Conspiracies, attractions and contraptions
 
 Each of these is a layout named for the word on its type line: `conspiracy`,

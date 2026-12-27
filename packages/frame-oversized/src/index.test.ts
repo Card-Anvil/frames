@@ -14,12 +14,15 @@ describe("Oversized frame", () => {
     expect(result.success).toBe(true);
   });
 
-  it("draws every layout M15 does, with planes, schemes and vanguards where its own card is", () => {
-    const { planar, scheme, vanguard, ...rest } = oversizedFrame.config.layouts;
+  it("draws every layout M15 does, with those in frames of their own where its own card is", () => {
+    const { planar, scheme, vanguard, dungeon, helper, ...rest } =
+      oversizedFrame.config.layouts;
     const {
       planar: ordinary,
       scheme: ordinaryScheme,
       vanguard: ordinaryVanguard,
+      dungeon: ordinaryDungeon,
+      helper: ordinaryHelper,
       ...m15
     } = m15Frame.config.layouts;
     expect(rest).toEqual(m15);
@@ -40,6 +43,15 @@ describe("Oversized frame", () => {
     expect(vanguard.tintedImages?.[0]?.y).toBe(
       (ordinaryVanguard.tintedImages?.[0]?.y ?? 0) + 29,
     );
+    for (const [moved, from] of [
+      [dungeon.dungeonConfig?.map, ordinaryDungeon.dungeonConfig?.map],
+      [dungeon.dungeonConfig?.plate, ordinaryDungeon.dungeonConfig?.plate],
+      [dungeon.boxes.title, ordinaryDungeon.boxes.title],
+      [helper.boxes.rules, ordinaryHelper.boxes.rules],
+      [helper.boxes.collectorInfo, ordinaryHelper.boxes.collectorInfo],
+    ]) {
+      expect(moved).toEqual({ ...from, y: (from?.y ?? 0) + 29 });
+    }
   });
 
   // The setting's key is what the app looks the alternate up by.

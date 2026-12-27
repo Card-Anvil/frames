@@ -24,6 +24,8 @@ import {
   emblemSymbolLayoutConfig,
 } from "./emblem/config";
 import { flipLayoutConfig } from "./flip/config";
+import { helperLayout } from "./helper/config";
+import helperFrame from "./helper/frame.webp";
 import { hostLayoutConfig } from "./host/config";
 import { levelerLayoutConfig } from "./leveler/config";
 import { mdfcLayoutConfig } from "./mdfc/config";
@@ -72,6 +74,8 @@ import {
   alternateStickerSheets,
   stickerSheetLayoutConfig,
 } from "./stickerSheet/config";
+import { dungeonLayout } from "./dungeon/config";
+import dungeonFrame from "./dungeon/frame.webp";
 import { transformLayoutConfig } from "./transform/config";
 import {
   magicOnlineVanguardLayoutConfig,
@@ -295,6 +299,14 @@ export const m15Frame = {
       scheme: schemeLayoutConfig,
       vanguard: vanguardLayoutConfig,
       sticker_sheet: stickerSheetLayoutConfig,
+      dungeon: withCollectorInfoDefaults(
+        dungeonLayout(dungeonFrame),
+        omit(defaultCollectorInfoBounds, ["overrides"]),
+      ),
+      helper: withCollectorInfoDefaults(
+        helperLayout(helperFrame),
+        omit(defaultCollectorInfoBounds, ["overrides"]),
+      ),
       conspiracy: withCollectorInfoDefaults(
         conspiracyLayoutConfig,
         defaultCollectorInfoBounds,
