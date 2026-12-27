@@ -461,6 +461,58 @@ this is how Borderless offers its textless variants. One named for a card's
 double-faced frame effect draws the cards that have it, with no setting: M15's
 `originpwdfc` holds the Magic Origins planeswalkers, whose backs are light.
 
+A style of the frame, one the `frameVariant` setting names, can be listed as a
+frame of its own. Give it a name and a picture in `variants`, under its name in
+`alternateLayouts`:
+
+```ts
+config: {
+  layouts: { normal, token, transform },
+  alternateLayouts: { extended: { normal: extended } },
+},
+templateSettings: {
+  frameVariant: {
+    type: "select",
+    label: "Style",
+    defaultValue: "normal",
+    options: ["normal", "extended"],
+  },
+},
+variants: {
+  extended: { name: "Crimson Fang Extended", previewImage: extendedPreview },
+},
+```
+
+It stays one bundle and one download. A variant takes only cards of the layouts
+under its style, `normal` here, so the frame's own never stand in for one it wasn't
+drawn for. `description` and `tags` are the frame's unless it has its own. Keep the
+style in the setting: apps older than contract 1.43 offer it there. The key is what
+a card keeps, so don't rename one you have shipped. And don't use a set code: the
+style of that name is what the frame draws that set's cards with, and a variant takes
+it away. A key is letters and digits, with single spaces, hyphens or underscores
+between them.
+
+A variant that is more than a style has a `config` of its own, with its own
+`layouts`, `alternateLayouts` and `printSize`, and `templateSettings` if the
+frame's don't suit it. Nothing of the frame's `config` is read then, so spread what
+they share. It needs a key that isn't one of the frame's styles:
+
+```ts
+variants: {
+  oversized: {
+    name: "Crimson Fang Oversized",
+    previewImage: oversizedPreview,
+    config: {
+      ...config,
+      printSize: { widthMm: 88, heightMm: 126, dpi: 839 },
+    },
+  },
+},
+```
+
+Apps older than contract 1.43 have only the frame itself. `splitVariants` in
+`@cardanvil/frame-kit/layout` is how an app gets the frames out.
+
 A `LayoutConfig` carries `boxes` and `frameAssets` (both required) plus optional
 parallel sets the renderer picks between: `backBoxes` for the far face,
 `creatureBoxes` when the card has power/toughness, `tallBoxes` for four-ability
@@ -934,7 +986,9 @@ it cannot account for is refused rather than guessed at.
 
 Nearly every value authored by hand is editable; the `alternateLayouts` variants
 that `frame-borderless` derives from its base layouts largely are not, by
-design — edit the layout they are derived from and the variants follow.
+design — edit the layout they are derived from and the variants follow. The same goes
+for a frame's `variants`: one that spreads the frame's `config` moves with it, and a
+layout only a variant's own `config` has isn't shown.
 
 The card name and type line are drawn in Beleren at the authored size, and
 flagged when they overflow their box. That is a single line each: no rules text,
@@ -1080,8 +1134,8 @@ does not — keys outside the schema do not survive the round trip.
 ### The release index
 
 `frame-index.json` lists every frame in a release with its name, description,
-tags, layouts, licence, preview and checksums — enough to browse without
-downloading anything. Published to a GitHub release it is reachable at a fixed
+tags, layouts, licence, preview and checksums, and the same of its `variants` —
+enough to browse without downloading anything. Published to a GitHub release it is reachable at a fixed
 URL:
 
 ```

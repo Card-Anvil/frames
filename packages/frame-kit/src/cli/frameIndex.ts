@@ -21,6 +21,20 @@ const PreviewSchema = ArtifactSchema.extend({
   height: z.int().positive().optional(),
 });
 
+/** A style of a frame that an app lists as a frame of its own. */
+export const IndexedVariantSchema = z.object({
+  /** Its key in the frame's `variants`. */
+  key: z.string(),
+  name: z.string(),
+  description: z.string(),
+  tags: z.array(z.string()),
+  /** The layouts it supports, which may be fewer than the frame's. */
+  layouts: z.array(z.string()),
+  preview: PreviewSchema,
+});
+
+export type IndexedVariant = z.infer<typeof IndexedVariantSchema>;
+
 export const IndexedFrameSchema = z.object({
   id: z.string(),
   slug: z.string(),
@@ -39,6 +53,8 @@ export const IndexedFrameSchema = z.object({
   assetCount: z.int().nonnegative(),
   bundle: ArtifactSchema,
   preview: PreviewSchema,
+  /** The other frames in the bundle. Left out when it is only the one. */
+  variants: z.array(IndexedVariantSchema).optional(),
 });
 
 export type IndexedFrame = z.infer<typeof IndexedFrameSchema>;

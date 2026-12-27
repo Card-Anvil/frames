@@ -32,6 +32,7 @@ export {
   resolveBoxOverrides,
   resolveSecondFaceBoxOverrides,
 } from "./boxOverrides.js";
+export { splitVariants, variantFrameId } from "./frameVariants.js";
 export {
   type RgbColor,
   getReadableTextColor,

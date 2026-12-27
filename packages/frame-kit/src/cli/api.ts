@@ -22,6 +22,7 @@ import {
 } from "./loadFrame.js";
 import { Reporter } from "./report.js";
 import { unshippedSymbolFonts } from "./symbolFonts.js";
+import { variantProblems } from "./variants.js";
 
 /** Namespace reserved for Card Anvil's own frames. */
 const RESERVED_ID_PREFIX = "com.cardanvil.";
@@ -169,7 +170,16 @@ async function loadOne(
         `would be set in another font. Add it to \`fonts\`, or fix the name.`,
     });
   }
-  if (unshipped.length > 0) {
+  const badVariants = variantProblems(parsed.data);
+  for (const { path: at, message } of badVariants) {
+    reporter.error({
+      frame: slug,
+      file: relativePosix(root, discovered.entryFile),
+      path: at,
+      message,
+    });
+  }
+  if (unshipped.length > 0 || badVariants.length > 0) {
     return undefined;
   }
 

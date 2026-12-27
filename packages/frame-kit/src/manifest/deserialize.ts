@@ -59,6 +59,38 @@ function pruneAlternateLayouts(value: unknown, dropped: string[]): unknown {
   return changed ? next : value;
 }
 
+/** Filters every layout map in one `config`. The same object, if none had to go. */
+function pruneConfig(config: unknown, dropped: string[]): unknown {
+  if (!isRecord(config)) {
+    return config;
+  }
+  const layoutMap = pruneLayoutMap(config.layouts, dropped);
+  const alternates = pruneAlternateLayouts(config.alternateLayouts, dropped);
+  if (layoutMap === config.layouts && alternates === config.alternateLayouts) {
+    return config;
+  }
+  return {
+    ...config,
+    layouts: layoutMap,
+    ...(alternates !== undefined && { alternateLayouts: alternates }),
+  };
+}
+
+/** Filters the `config` of every one of a frame's `variants` that has one. */
+function pruneVariants(value: unknown, dropped: string[]): unknown {
+  if (!isRecord(value)) {
+    return value;
+  }
+  return Object.fromEntries(
+    Object.entries(value).map(([key, variant]) => [
+      key,
+      isRecord(variant) && variant.config !== undefined
+        ? { ...variant, config: pruneConfig(variant.config, dropped) }
+        : variant,
+    ]),
+  );
+}
+
 /**
  * Strips layout keys this build does not recognise, before the manifest is
  * parsed.
@@ -86,11 +118,8 @@ function dropUnknownLayouts(
   }
 
   const dropped: string[] = [];
-  const prunedLayouts = pruneLayoutMap(config.layouts, dropped);
-  const prunedAlternates = pruneAlternateLayouts(
-    config.alternateLayouts,
-    dropped,
-  );
+  const prunedConfig = pruneConfig(config, dropped);
+  const prunedVariants = pruneVariants(frame.variants, dropped);
   if (dropped.length === 0) {
     return manifest;
   }
@@ -100,14 +129,14 @@ function dropUnknownLayouts(
     `ignoring ${String(names.length)} unknown layout(s) this build does not support: ${names.join(", ")}`,
   );
 
-  const nextConfig: Record<string, unknown> = {
-    ...config,
-    layouts: prunedLayouts,
+  return {
+    ...manifest,
+    frame: {
+      ...frame,
+      config: prunedConfig,
+      ...(prunedVariants !== undefined && { variants: prunedVariants }),
+    },
   };
-  if (prunedAlternates !== undefined) {
-    nextConfig.alternateLayouts = prunedAlternates;
-  }
-  return { ...manifest, frame: { ...frame, config: nextConfig } };
 }
 
 /**

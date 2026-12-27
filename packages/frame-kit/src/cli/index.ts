@@ -33,6 +33,8 @@ export {
   FrameIndexSchema,
   type IndexedFrame,
   IndexedFrameSchema,
+  type IndexedVariant,
+  IndexedVariantSchema,
   type ReleaseSource,
   buildIndex,
   downloadBase,

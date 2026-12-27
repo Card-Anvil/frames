@@ -191,6 +191,94 @@ describe("the release index", () => {
     ).resolves.toBeInstanceOf(Buffer);
   }, 60_000);
 
+  it("lists the frame's variants, each with a preview of its own", async () => {
+    const file = path.join(root, "one/index.ts");
+    const source = await readFile(file, "utf8");
+    await writeFile(
+      file,
+      source
+        .replace("config: { layouts: { normal: {", "config: LAYOUTS({")
+        .replace(
+          "  } } },\n};",
+          `  }),
+  templateSettings: { frameVariant: {
+    type: "select", label: "Style", defaultValue: "normal",
+    options: ["normal", "Full Art"],
+  } },
+  variants: { "Full Art": { name: "One Full Art", previewImage: a } },
+};`,
+        )
+        .replace(
+          "export const",
+          `const LAYOUTS = (normal) => ({
+  layouts: { normal, token: normal },
+  alternateLayouts: { "Full Art": { normal } },
+});
+export const`,
+        ),
+    );
+    const { reporter, index } = await build();
+    expect(reporter.toText()).toBe("");
+    expect(index?.frames).toHaveLength(1);
+    expect(index?.frames[0]?.layouts).toEqual(["normal", "token"]);
+    const [variant, ...rest] = index?.frames[0]?.variants ?? [];
+    expect(rest).toEqual([]);
+    expect(variant).toMatchObject({
+      key: "Full Art",
+      name: "One Full Art",
+      description: "d",
+      tags: ["T"],
+      layouts: ["normal"],
+      preview: { file: "one-1.2.3.full-art.preview.png" },
+    });
+    await expect(
+      readFile(path.join(out, variant?.preview.file ?? "")),
+    ).resolves.toEqual(PNG_A);
+  }, 60_000);
+
+  it("packs the art only a variant's own config has", async () => {
+    const file = path.join(root, "one/index.ts");
+    const source = await readFile(file, "utf8");
+    // Art told from the others by a byte after the image's end.
+    const large = Buffer.concat([PNG_A, Buffer.from([0])]);
+    await writeFile(path.join(root, "one/large.png"), large);
+    await writeFile(
+      file,
+      `import large from "./large.png";\n${source.replace(
+        "  } } },\n};",
+        `  } } },
+  variants: { large: {
+    name: "One Large", previewImage: a,
+    config: {
+      layouts: { saga: LAYOUT },
+      printSize: { widthMm: 88, heightMm: 126, dpi: 839 },
+    },
+  } },
+};`,
+      )}`.replace(
+        "export const",
+        `const box = { x: 0, y: 0, width: 1, height: 1 };
+const LAYOUT = {
+  boxes: {
+    art: box, setSymbol: box, mana: { ...box, fontSize: 1 },
+    title: { ...box, fontSize: 1 }, type: { ...box, fontSize: 1 },
+  },
+  frameAssets: { base: { w: large } },
+};
+export const`,
+      ),
+    );
+    const { reporter, built, index } = await build();
+    expect(reporter.toText()).toBe("");
+    expect(index?.frames[0]?.layouts).toEqual(["normal"]);
+    expect(index?.frames[0]?.variants?.[0]?.layouts).toEqual(["saga"]);
+    const manifest = built[0]?.manifest;
+    const art =
+      manifest?.frame.variants?.large?.config?.layouts.saga?.frameAssets.base.w;
+    expect(art).toMatch(/^assets\//);
+    expect(manifest?.assets.map((asset) => asset.path)).toContain(art);
+  }, 60_000);
+
   // A local build has no release to point at, so it names files and stops
   // there. The index is still valid — that is what makes local builds useful.
   it("omits urls and the source block when there is no release", async () => {

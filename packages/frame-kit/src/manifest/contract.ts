@@ -15,6 +15,10 @@ import { FrameSchema } from "../schema/frame.js";
  *   render with reduced fidelity.
  *
  * Version history:
+ * - 1.43: added the optional `variants` on a frame, the other frames in its bundle:
+ *   styles listed as frames of their own, and frames with a `config` of their own.
+ *   An older app lists the one frame. It offers the styles where the frame's
+ *   `frameVariant` setting does, and doesn't have the others.
  * - 1.42: added theme cards, the ones in front of a Jumpstart pack: the
  *   `theme_card` layout, and the optional `condense` on a text box, for a name or
  *   type line set narrower than its font. An older app leaves the layout out, so
@@ -241,7 +245,7 @@ import { FrameSchema } from "../schema/frame.js";
  * - 1.2: added the optional `mask` asset URL on text boxes (shaped text).
  * - 1.1: added the optional `license` field on the manifest.
  */
-export const CONTRACT_VERSION = "1.42";
+export const CONTRACT_VERSION = "1.43";
 
 /** The only manifest kind any loader understands today. */
 export const DECLARATIVE_KIND = "declarative";
