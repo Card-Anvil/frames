@@ -70,6 +70,7 @@ const EXEMPT_FIELDS: Readonly<Record<string, string>> = {
   rulesCutout: "newer than the frame-kit the template pins",
   watermarkConfig: "newer than the frame-kit the template pins",
   attractionLights: "newer than the frame-kit the template pins",
+  dungeonConfig: "newer than the frame-kit the template pins",
   tallBadgeScale: "newer than the frame-kit the template pins",
   badgeColor: "newer than the frame-kit the template pins",
   costFontSize: "newer than the frame-kit the template pins",
@@ -99,6 +100,8 @@ export function skippedLayouts(all: readonly string[]): ReadonlySet<string> {
     "conspiracy",
     "attraction",
     "contraption",
+    "dungeon",
+    "helper",
     "split_fuse",
     "room",
     // Card Anvil keys every Case under `case`.
