@@ -11,6 +11,7 @@ import {
   DEFAULT_CANVAS_WIDTH,
 } from "../schema/frame.js";
 import { FrameSchema } from "../schema/frame.js";
+import { splitVariants } from "../layout/frameVariants.js";
 import { loadFrames } from "../cli/api.js";
 import {
   type DiscoveredFrame,
@@ -67,6 +68,12 @@ export interface FrameSummary {
   readonly stale: boolean;
   /** Its layouts' keys, sorted, as a release's `frame-index.json` lists them. */
   readonly layouts: readonly string[];
+  /** The other frames in its bundle, as that index lists them. Left out when there are none. */
+  readonly variants?: readonly {
+    readonly key: string;
+    readonly name: string;
+    readonly layouts: readonly string[];
+  }[];
   /** Checked, but never released. */
   readonly private: boolean;
   /** The newest load's problems, counted: when it failed, those of the load that failed. */
@@ -284,6 +291,7 @@ export async function startSession(
                 .map((slot) => slot.layout),
             ),
           ].sort(),
+          ...variantsOf(entry.raw),
           private: entry.discovered.meta.private,
           ...countProblems(
             entry.payload.stale
@@ -303,6 +311,20 @@ export async function startSession(
     reload,
     close: () => frameServer.close(),
   };
+}
+
+/** A frame's variants, as its summary has them. */
+function variantsOf(frame: Frame): Pick<FrameSummary, "variants"> {
+  const variants = Object.entries(splitVariants(frame).variants);
+  return variants.length === 0
+    ? {}
+    : {
+        variants: variants.map(([key, { name, config }]) => ({
+          key,
+          name,
+          layouts: Object.keys(config.layouts).sort(),
+        })),
+      };
 }
 
 /** Frames discoverable under `root`, for a startup message. */

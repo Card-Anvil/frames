@@ -212,6 +212,39 @@ describe("forking a shared value", { timeout: 60_000 }, () => {
     expect(await readFile(path.join(dir, "boxes.ts"), "utf8")).toBe(BOXES);
   });
 
+  it("lets a variant that spreads the frame's config follow", async () => {
+    const file = path.join(dir, "index.ts");
+    const [before = "", rest = ""] = INDEX.split("  config: {\n");
+    const layoutsText = rest.slice(0, rest.indexOf("\n  },\n};"));
+    await writeFile(
+      file,
+      `${before.replace(
+        "export const",
+        `const config = {\n${layoutsText}\n};\n\nexport const`,
+      )}  config,
+  variants: {
+    oversized: {
+      name: "Fixture Oversized",
+      previewImage: preview,
+      config: { ...config, printSize: { widthMm: 88, heightMm: 126, dpi: 839 } },
+    },
+  },
+};
+`,
+    );
+    await close();
+    await open();
+
+    const result = await post("/api/fork", {
+      frame: "fixture",
+      edits: [{ path: [...boxes("token"), "title", "x"], value: 500 }],
+    });
+    expect(result).toMatchObject({ status: 200 });
+    const after = await layouts();
+    expect(after.token?.boxes.title?.x).toBe(500);
+    expect(after.normal?.boxes.title?.x).toBe(389);
+  });
+
   it("reads with ?. where the types say a value may be missing", async () => {
     await writeFile(
       path.join(dir, "index.ts"),

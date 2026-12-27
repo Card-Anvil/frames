@@ -14,6 +14,44 @@ const frame = (
 });
 
 describe("suggestBump", () => {
+  describe("with variants", () => {
+    const layouts = ["normal"];
+    const before = [
+      { id: "ada.m15", layouts, variants: [{ key: "extended", layouts }] },
+    ];
+    const withVariant = (key: string, own = layouts): CurrentFrame => ({
+      ...frame("ada.m15", layouts),
+      variants: [{ key, name: `M15 ${key}`, layouts: own }],
+    });
+
+    it("is a patch when they are the same", () => {
+      expect(suggestBump(before, [withVariant("extended")]).bump).toBe("patch");
+    });
+
+    it("is major when one is gone or renamed", () => {
+      const { bump, reasons } = suggestBump(before, [withVariant("wide")]);
+      expect(bump).toBe("major");
+      expect(reasons[0]).toContain("ada.m15/extended is gone or renamed");
+      expect(suggestBump(before, [frame("ada.m15", layouts)]).bump).toBe(
+        "major",
+      );
+    });
+
+    it("is minor for a new one, or a new layout in one", () => {
+      const plain = [{ id: "ada.m15", layouts }];
+      expect(suggestBump(plain, [withVariant("extended")])).toEqual({
+        bump: "minor",
+        reasons: ["M15 extended is new."],
+      });
+      expect(
+        suggestBump(before, [withVariant("extended", ["normal", "saga"])]),
+      ).toEqual({
+        bump: "minor",
+        reasons: ["M15 extended has a new saga layout."],
+      });
+    });
+  });
+
   const released = [{ id: "ada/m15", layouts: ["normal", "saga"] }];
 
   it("is minor for the first release", () => {

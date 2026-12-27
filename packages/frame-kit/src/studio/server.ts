@@ -29,8 +29,8 @@ import {
   withBarrelLine,
 } from "./assets.js";
 import { trimImages } from "../cli/trim.js";
-import { type FramePath, setAtPath } from "../manifest/walk.js";
-import { FrameSchema } from "../schema/frame.js";
+import { type FramePath, getAtPath, setAtPath } from "../manifest/walk.js";
+import { type Frame, FrameSchema } from "../schema/frame.js";
 import { FrameMetaSchema } from "../schema/frameMeta.js";
 import { startSession } from "./session.js";
 
@@ -409,6 +409,24 @@ export async function openStudio(options: StudioOptions): Promise<Studio> {
     for (const edit of edits) {
       setAtPath(expected, edit.path, edit.value);
     }
+    /**
+     * A variant that spreads the frame's `config` reads the layout given its own
+     * value from it, so the value is the variant's too.
+     */
+    const followInVariants = (raw: Frame) => {
+      for (const [key, variant] of Object.entries(raw.variants ?? {})) {
+        for (const edit of edits) {
+          const path = ["variants", key, ...edit.path];
+          if (
+            variant.config &&
+            sameValue(getAtPath(raw, path), edit.value) &&
+            getAtPath(expected, path.slice(0, -1)) !== undefined
+          ) {
+            setAtPath(expected, path, edit.value);
+          }
+        }
+      }
+    };
     const files = [...result.before.keys()];
     const now = Date.now();
     for (const file of files) {
@@ -416,6 +434,9 @@ export async function openStudio(options: StudioOptions): Promise<Studio> {
     }
     await session.reload([slug]);
     const updated = session.get(slug);
+    if (updated) {
+      followInVariants(updated.raw);
+    }
     if (
       !updated ||
       updated.payload.stale ||
