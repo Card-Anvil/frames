@@ -72,11 +72,16 @@ const shortHelperLayout: LayoutConfig = {
   boxes: {
     ...tall.boxes,
     art: { ...tall.boxes.art, height: tall.boxes.art.height + LOWER },
-    title: { ...tall.boxes.title, y: tall.boxes.title.y + LOWER },
+    title: {
+      ...tall.boxes.title,
+      y: tall.boxes.title.y + LOWER,
+      fontSize: 126,
+    },
     rules: {
       ...RULES,
       y: RULES.y + LOWER,
       height: RULES.height - LOWER,
+      fontSize: 111.8,
     },
   },
   frameAssets: { base: inEveryColor(short) },
@@ -88,7 +93,11 @@ const topHelperLayout: LayoutConfig = {
   boxes: {
     ...tall.boxes,
     art: { ...tall.boxes.art, height: 3700 },
-    title: { ...tall.boxes.title, y: tall.boxes.title.y - HIGHER },
+    title: {
+      ...tall.boxes.title,
+      y: tall.boxes.title.y - HIGHER,
+      fontSize: 126,
+    },
     // Centered on the dark at the foot of the art.
     rules: {
       ...RULES,
@@ -96,6 +105,7 @@ const topHelperLayout: LayoutConfig = {
       y: 2750,
       width: 2320,
       height: 1170,
+      fontSize: 103,
       textAlign: "center",
     },
   },
