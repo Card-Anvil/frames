@@ -191,6 +191,12 @@ export const FrameAssetsSchema = z.object({
    */
   miracle: ColorSetSchema.optional(),
   /**
+   * As `miracle`, for a card with the `spree` frame effect, or with Spree in its
+   * rules: the slanted end of its name bar and the plus past it. A template
+   * setting named `useSpreeFrame` turns it off.
+   */
+  spree: ColorSetSchema.optional(),
+  /**
    * The mana symbol a basic land has in its text box in place of rules, by the
    * mana it makes: `w`/`u`/`b`/`r`/`g`, or `c` for Wastes. Each is the size of
    * the frame and see-through but for the symbol, laid over the frame as

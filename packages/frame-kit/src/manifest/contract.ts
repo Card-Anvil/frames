@@ -27,7 +27,9 @@ import { FrameSchema } from "../schema/frame.js";
  *   read by the `rules` box too, which an older app draws as it is written.
  *   Also the optional `fontStyle` on a text box and `afterTitle` on the
  *   collector box, for the back of an art card, whose artist follows its name.
- *   An older app sets the name upright, and the artist where the box is.
+ *   An older app sets the name upright, and the artist where the box is. And
+ *   `frameAssets.spree`, art laid over a spree card's frame, with the
+ *   `useSpreeFrame` setting, which an older app leaves off.
  * - 1.41: added dungeons: the `dungeon` layout, and the optional `dungeonConfig`
  *   on a layout, which holds the textures its map is made of, the colors they
  *   can have, and where the map goes. An older app leaves the layout out, so it

@@ -15,6 +15,7 @@ import * as nickname from "./nickname";
 import * as nyx from "./nyx";
 import * as pt from "./pt";
 import * as miracle from "./miracle";
+import * as spree from "./spree";
 import * as snow from "./snow";
 import * as snowLand from "./snow/land";
 
@@ -115,7 +116,7 @@ export const regularLayoutConfig: LayoutConfig = {
 };
 
 /**
- * The `normal` layout. Its devoid and snow frames, its miracle art and its basic
+ * The `normal` layout. Its devoid and snow frames, its miracle and spree art and its basic
  * lands' mana symbols are kept out of `regularLayoutConfig`, which frames of
  * other shapes are built from.
  */
@@ -127,6 +128,7 @@ export const normalLayoutConfig: LayoutConfig = {
     snow,
     snowLand,
     miracle,
+    spree,
     basicLandMark: basicMark,
     snowBasicLandMark: basicMarkSnow,
   },

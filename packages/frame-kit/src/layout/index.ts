@@ -127,6 +127,7 @@ export {
   basicLandMarkColor,
   isCompanionCard,
   isMiracleCard,
+  isSpreeCard,
 } from "./treatments.js";
 export type { BasicLandSource, TreatmentSource } from "./treatments.js";
 export {
