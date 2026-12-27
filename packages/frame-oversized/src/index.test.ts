@@ -54,6 +54,11 @@ describe("Oversized frame", () => {
     }
   });
 
+  it("draws every helper card in its own frame", () => {
+    const styles = Object.values(oversizedFrame.config.alternateLayouts);
+    expect(styles.filter((layouts) => "helper" in layouts)).toEqual([]);
+  });
+
   // The setting's key is what the app looks the alternate up by.
   it("has a setting that names the Universes Beyond planes", () => {
     const { layouts, alternateLayouts } = oversizedFrame.config;
