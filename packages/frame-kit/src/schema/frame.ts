@@ -61,9 +61,10 @@ const TextBoxFieldsSchema = BoundsSchema.extend({
   /**
    * Whether the box draws its text in capitals, as some printed frames set
    * their names and type lines. The card's own text is not changed. Read by
-   * the boxes that hold one line: names, type lines, P/T and the like, not
-   * `rules`, `abilities` or collector info. Apps older than contract 1.29
-   * draw the text as it is written.
+   * the boxes that hold one line: names, type lines, P/T and the like, and by
+   * `rules`, but for its flavor text; not `abilities` or collector info. Apps
+   * older than contract 1.29 draw the text as it is written, and those older
+   * than 1.42 draw the rules so.
    */
   uppercase: z.boolean().optional(),
   /**
