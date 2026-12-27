@@ -5,6 +5,7 @@ import {
   TemplateSettingsConfig,
   TextBox,
 } from "@cardanvil/frame-kit";
+import { alternateArtCards, artCardLayoutConfig } from "./artCard/config";
 import {
   omit,
   withCollectorInfoDefaults,
@@ -317,6 +318,7 @@ export const m15Frame = {
         omit(defaultCollectorInfoBounds, ["overrides"]),
       ),
       theme_card: withThemeCardCollector(themeCardLayoutConfig),
+      art_series: artCardLayoutConfig,
       conspiracy: withCollectorInfoDefaults(
         conspiracyLayoutConfig,
         defaultCollectorInfoBounds,
@@ -421,6 +423,8 @@ export const m15Frame = {
           { theme_card: withThemeCardCollector(theme_card) },
         ]),
       ),
+      // Named by the art card layout's own setting.
+      ...alternateArtCards,
       // Named for a frame effect: cards that have it are drawn with these.
       originpwdfc: {
         transform_planeswalker: withCollectorInfoDefaults(

@@ -78,6 +78,12 @@ const TextBoxFieldsSchema = BoundsSchema.extend({
    */
   fontWeight: z.enum(["normal", "bold"]).optional(),
   /**
+   * Whether a one-line box is slanted, read by the same boxes as `fontWeight`.
+   * Left out, it is as the field usually is. Apps older than contract 1.42 set
+   * it upright.
+   */
+  fontStyle: z.enum(["normal", "italic"]).optional(),
+  /**
    * How much wider than its font a name or type line is set, for a frame that
    * prints them stretched: 1.4 is two fifths wider, at the same height. A line
    * too long for its box loses its stretch first, down to the font's own
@@ -257,6 +263,13 @@ export const CollectorInfoBoxSchema = TextBoxSchema.extend({
    * its along the bottom edge the card has once it is turned.
    */
   turned: z.boolean().optional(),
+  /**
+   * How far past the end of the card's name the lines start, in px, in place of
+   * at the box's `x`: the back of an art card has its artist straight after its
+   * name. The two must be in the same space, so in a turned set this box is
+   * `turned`. An app older than contract 1.42 starts them at `x`.
+   */
+  afterTitle: z.number().optional(),
 });
 
 export type CollectorInfoBox = z.infer<typeof CollectorInfoBoxSchema>;
