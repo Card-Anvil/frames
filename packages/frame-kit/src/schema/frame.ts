@@ -1117,6 +1117,46 @@ export const DungeonConfigSchema = z.object({
 export type DungeonConfig = z.infer<typeof DungeonConfigSchema>;
 
 /**
+ * A minigame, on a `minigame` layout. Its rules are the `abilities` box's, a
+ * section under each heading in capitals. What it needs to be played, the first
+ * line of its rules (`2 players | 2 packs | 5 min`), is a row of its own.
+ */
+export const MinigameConfigSchema = z.object({
+  /** What the headings are painted. */
+  headingColor: HexColorSchema,
+  /**
+   * Behind the row, and behind the sections on getting ready and on winning:
+   * from the end of the section above to the start of the one below.
+   */
+  panel: z.object({ x: z.number(), width: z.number(), color: z.string() }),
+  /** The row, centered in its box. Its panel is as tall as the box. */
+  row: TextBoxSchema,
+  /**
+   * The picture before each part of the row, drawn at its own size. `players`
+   * and `packs` have one for each number, the last for that many or more.
+   */
+  icons: z.object({
+    players: z.array(AssetUrlSchema).min(1).readonly(),
+    packs: z.array(AssetUrlSchema).min(1).readonly(),
+    time: AssetUrlSchema,
+    die: AssetUrlSchema,
+    other: AssetUrlSchema,
+  }),
+  /**
+   * At the foot of the card, centered on (`x`, `y`): `more` on a front that goes
+   * on on its back, and `end` on any other side.
+   */
+  foot: z.object({
+    more: AssetUrlSchema,
+    end: AssetUrlSchema,
+    x: z.number(),
+    y: z.number(),
+  }),
+});
+
+export type MinigameConfig = z.infer<typeof MinigameConfigSchema>;
+
+/**
  * Where one of a layout's fixed dividers goes: the frame's `sectionDivider`,
  * drawn `length` long from (`x`, `y`) — rightwards for a horizontal one,
  * downwards for a vertical one, turned a quarter. `x`, `y` is on the line's
@@ -1425,6 +1465,7 @@ export const LayoutConfigSchema = z.object({
   planarConfig: PlanarRenderConfigSchema.optional(),
   stickerConfig: StickerConfigSchema.optional(),
   dungeonConfig: DungeonConfigSchema.optional(),
+  minigameConfig: MinigameConfigSchema.optional(),
   /**
    * Dividers that stay put whatever the card says — an inset spell's rules
    * set off from its name and type line, and the inset from the card's own

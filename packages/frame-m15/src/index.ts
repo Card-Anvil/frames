@@ -36,6 +36,7 @@ import { hostLayoutConfig } from "./host/config";
 import { levelerLayoutConfig } from "./leveler/config";
 import { mdfcLayoutConfig } from "./mdfc/config";
 import { meldBackSettings, meldLayoutConfig } from "./meld/config";
+import { alternateMinigames, minigameLayoutConfig } from "./minigame/config";
 import { mutateLayoutConfig } from "./mutate/config";
 import { omenLayoutConfig } from "./omen/config";
 import { planeswalkerLayoutConfig } from "./planewalker/config";
@@ -343,6 +344,7 @@ export const m15Frame = {
       theme_card: withThemeCardCollector(themeCardLayoutConfig),
       art_series: artCardLayoutConfig,
       ring: withHelperCollector(ringLayoutConfig),
+      minigame: withHelperCollector(minigameLayoutConfig),
       conspiracy: withCollectorInfoDefaults(
         conspiracyLayoutConfig,
         defaultCollectorInfoBounds,
@@ -445,6 +447,13 @@ export const m15Frame = {
         Object.entries(alternateThemeCards).map(([name, { theme_card }]) => [
           name,
           { theme_card: withThemeCardCollector(theme_card) },
+        ]),
+      ),
+      // Named by the minigames' own setting, or for a set.
+      ...Object.fromEntries(
+        Object.entries(alternateMinigames).map(([name, minigame]) => [
+          name,
+          { minigame: withHelperCollector(minigame) },
         ]),
       ),
       // Named by The Ring's own setting.
