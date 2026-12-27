@@ -15,6 +15,11 @@ import { FrameSchema } from "../schema/frame.js";
  *   render with reduced fidelity.
  *
  * Version history:
+ * - 1.41: added dungeons: the `dungeon` layout, and the optional `dungeonConfig`
+ *   on a layout, which holds the textures its map is made of, the colors they
+ *   can have, and where the map goes. An older app leaves the layout out, so it
+ *   can't draw a dungeon with the frame. Also the `helper` layout, for cards like
+ *   The Monarch, which an older app draws with `token`.
  * - 1.40: added the `conspiracy`, `attraction` and `contraption` layouts, and
  *   three optional fields they use: `watermarkConfig` and `attractionLights` on
  *   a layout, and the `rulesCutout` box. An older app draws these cards with
@@ -215,7 +220,7 @@ import { FrameSchema } from "../schema/frame.js";
  * - 1.2: added the optional `mask` asset URL on text boxes (shaped text).
  * - 1.1: added the optional `license` field on the manifest.
  */
-export const CONTRACT_VERSION = "1.40";
+export const CONTRACT_VERSION = "1.41";
 
 /** The only manifest kind any loader understands today. */
 export const DECLARATIVE_KIND = "declarative";

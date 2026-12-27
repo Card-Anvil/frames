@@ -96,6 +96,13 @@ const customLayouts = SCRYFALL_LAYOUTS.flatMap((layout) =>
  * `conspiracy`, `attraction` and `contraption` are named for the type each has
  * on its type line, and `normal` to Scryfall. A frame without one of them draws
  * the card with `normal`.
+ *
+ * `dungeon` is a dungeon to venture into, `normal` to Scryfall too. A frame draws
+ * its map through `dungeonConfig`; one without the layout draws no dungeons.
+ *
+ * `helper` is a card that explains a rule, like The Monarch or The Initiative,
+ * whose type line is only "Card". It is a token to Scryfall, and a frame without
+ * the layout draws it with `token`.
  */
 export const additionalLayouts = [
   "saga_creature",
@@ -111,6 +118,8 @@ export const additionalLayouts = [
   "conspiracy",
   "attraction",
   "contraption",
+  "dungeon",
+  "helper",
 ] as const;
 
 export const layouts = [

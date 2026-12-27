@@ -12,6 +12,8 @@ export {
 } from "./index";
 
 export { adventureLayoutConfig } from "./adventure/config";
+export { dungeonLayout } from "./dungeon/config";
+export { helperLayout } from "./helper/config";
 export { levelerLayoutConfig } from "./leveler/config";
 export { mdfcLayoutConfig } from "./mdfc/config";
 export { mutateLayoutConfig } from "./mutate/config";

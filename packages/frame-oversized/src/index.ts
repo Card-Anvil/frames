@@ -1,6 +1,7 @@
 import { Frame, omit } from "@cardanvil/frame-kit";
 import { m15Frame } from "@cardanvil/frame-m15";
 
+import { dungeonLayoutConfig, helperLayoutConfig } from "./dungeon/config";
 import {
   planarLayoutConfig,
   universesBeyondPlanarLayoutConfig,
@@ -38,9 +39,9 @@ const M15_DPI = 1200;
  * and all, on M15's canvas, and says only how large that is printed, and where
  * the card is on it.
  *
- * All but planes, schemes and vanguards, which reach nearer the card's edges than M15's
- * frame does and are in its middle, so M15's would be off center here: they have
- * art of their own, on the same layouts.
+ * All but planes, schemes, vanguards and dungeons, which reach nearer the card's
+ * edges than M15's frame does and are in its middle, so M15's would be off center
+ * here: they have art of their own, on the same layouts.
  */
 export const oversizedFrame = {
   name: "Oversized",
@@ -53,6 +54,8 @@ export const oversizedFrame = {
       planar: planarLayoutConfig,
       scheme: schemeLayoutConfig,
       vanguard: vanguardLayoutConfig,
+      dungeon: dungeonLayoutConfig,
+      helper: helperLayoutConfig,
     },
     alternateLayouts: {
       ...m15Frame.config.alternateLayouts,
