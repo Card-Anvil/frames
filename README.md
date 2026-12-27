@@ -302,8 +302,15 @@ narrower than its font.
 `ring` is The Ring, from The Lord of the Rings. Each of its abilities is a section of
 the `abilities` box, with `frameAssets.sectionDivider` between two, as wide as
 `sectionConfig.dividerSpan` says. On its back, the first paragraph goes in the
-`rulesParts` box and the rest in `rules`. A frame without the layout draws it with
-`emblem`, and its back with `helper`. See `packages/frame-m15/src/ring`.
+`rulesParts` box and the rest in `rules`. A frame without the layout draws both
+sides with `emblem`. See `packages/frame-m15/src/ring`.
+
+### Art cards
+
+`art_series` is an art card. Its front has no words. For its back, Card Anvil puts the
+card's name in `title`, its set's in `type`, and its number in `power` and how many
+there are in `toughness`. A back's boxes can lie on their side: give the box set a
+`rotation`. See `packages/frame-m15/src/artCard`.
 
 ### Minigames
 
@@ -601,6 +608,12 @@ adds, laid over the frame and cut as the frame is. A companion's crown is
 with Scryfall's `miracle` and `companion` frame effects, or with rules that say
 so (`isMiracleCard`, `isCompanionCard`). Settings named `useMiracleFrame` and
 `useCompanionCrown` let people turn them off.
+
+`frameAssets.spree` and `frameAssets.draft` are laid over the frame in the same way:
+the end of a spree card's name bar, and the rim of a card that does something as it
+is drafted. The app draws them on cards with Scryfall's `spree` and `draft` frame
+effects, or with rules that say so (`isSpreeCard`, `isDraftCard`). Settings named
+`useSpreeFrame` and `useDraftFrame` let people turn them off.
 
 A basic land has its mana symbol in the text box in place of rules:
 `frameAssets.basicLandMark`, by the mana it makes, drawn as `miracle` is, with
