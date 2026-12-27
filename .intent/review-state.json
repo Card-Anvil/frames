@@ -26,7 +26,7 @@
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "ab05f1e93ae63d3c3bcfed49f88fa9fe53f1a1a0d6e538c34cd7f72a1acccdbe",
+      "fingerprint": "37b37e33dea763b526ea344a3de818089e34ec463b1c2917e7996d624593a301",
       "snapshot": {
         "_artifacts/domain_map.yaml": "3b8090731fd8276ebcd564719eb14b05311fe2da96193db43ed526eb825609d4",
         "_artifacts/skill_spec.md": "43aeebf633ede058517f6e1b8ea6aa788522fc730cf775017eb8a9d04e5e061b",
@@ -49,18 +49,18 @@
         "packages/frame-kit/src/cli/psd/recipe.test.ts": "a00c0a2b9431f33a5d22baeb384aea83e09450662d13959d56e060530f708bc3",
         "packages/frame-kit/src/cli/psd/recipe.ts": "346f1f5336661f92d1c028e4717e029d85e39e9b2c02f08244a03b3b03dd597b",
         "packages/frame-kit/src/layout/frameLayers.ts": "068f69a7f01061b8b931a810a22f427afbf4851e41509dfba419206736d01f3a",
-        "packages/frame-kit/src/schema/frame.ts": "36d6a3236c137f52ebdb87f803b155e86fcef2ff14880bbe9d35c3ab6092f8f0",
+        "packages/frame-kit/src/schema/frame.ts": "b3c9c9add88617c7b9d467c60efa0abc9b37c588f530817763e60867b454dddd",
         "packages/frame-m15/src/planar/config.ts": "e57924b1e8598eeae1c422a2eea061ca8ac2c31da354a7e0aa64e4f0365e64ea",
         "packages/frame-m15/src/planar/layouts.ts": "6fabfc0ba91c740ac08d4e59b384862b44d6f9dc561ac8adcebcd10f10913461",
         "packages/frame-oversized/src/index.ts": "98a40466c0f2906ed563624732c0fd4f3f16ca3a873d90eb55d20c3bfb6b5d54"
       },
-      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
       "outcome": "no-change",
-      "reason": "The schema gained minigameConfig, borderColor, condense, fontStyle, afterTitle, dividerSpan and a back condition, and the Oversized frame drops M15's helper styles. The skill is about redrawing any frame from scans and names none of these, so none of its steps change.",
+      "reason": "A bundle gained variants, frames of its own listed beside it, and Extended Art a mask for legendary cards. The skill is about redrawing a frame's art from scans and says nothing of how a frame is listed or of these masks, so none of its steps change.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts, packages/frame-oversized/src/index.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Changed: packages/frame-kit/src/schema/frame.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
         "Compared: packages/frame-kit/skills/redraw-from-print/SKILL.md",
-        "Searched: minigame, helper, borderColor, condense, afterTitle and dividerSpan in packages/frame-kit/skills and _artifacts, no match that describes them"
+        "Searched: variants, splitVariants, alternateLayouts, frameVariant, extended, legendary in packages/frame-kit/skills and _artifacts, no match that describes them"
       ]
     },
     "source:.prettierignore": {
@@ -76,15 +76,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "c0d08e252873ecedeacf6c464890bafc6481d832046b3afc5e511bf690df6cb0",
+      "fingerprint": "ab42900916884372f11fa397895728dd1b19e61d134b855789b71cb789e6fcba",
       "snapshot": {
-        "README.md": "62423c38b9edee40661e7f0b52b6a5db57a5a666b901955b243ec98992a93997"
+        "README.md": "27cac298d329829ea43e1c7aa9a45fa8230cd0af8971be8a9150a41c949d6546"
       },
-      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
       "outcome": "no-change",
-      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
       "evidence": [
-        "Changed: README.md at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Changed: README.md at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -102,15 +102,16 @@
       ]
     },
     "source:packages/frame-kit/src/cli/index.ts": {
-      "fingerprint": "b90d78e66f988d571cd2c1f5906690bcc340e876f9ab86096844618cd3f2f316",
+      "fingerprint": "181e92d86a6eb77ad2526dbbfe9294871d15eb356df0a24ec2672988cb3134fb",
       "snapshot": {
-        "packages/frame-kit/src/cli/index.ts": "36ecc06742a3ca9e53994002cbda12efeac38b40bc32050960c9f983b2b5135b"
+        "packages/frame-kit/src/cli/index.ts": "8801db9d8747b6209f7a0245b71d54110f4d83d507f421e71c21cbb4543f151b"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: packages/frame-kit/src/cli/index.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-kit/src/cli/main.ts": {
@@ -211,28 +212,28 @@
       ]
     },
     "source:packages/frame-kit/src/layout/index.ts": {
-      "fingerprint": "91dc732ca506317e847ce723a05c1fe2bd95fe7970411a539ee1a9c6e6da0c0a",
+      "fingerprint": "70689e6be68b53a0b010f21df362f170dccace08f1cbd68391da6b4e955f6f4d",
       "snapshot": {
-        "packages/frame-kit/src/layout/index.ts": "c73220d45f65c52f6b5b341c8c870ca35fe5df66ffcaf2d907d5217fc881849c"
+        "packages/frame-kit/src/layout/index.ts": "39b3513a991dfc02af8ac2cfc9ab2564d7b4c902e0c758c0a57da5275c3d549d"
       },
-      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
       "outcome": "no-change",
-      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/index.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Changed: packages/frame-kit/src/layout/index.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
         "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "f03e2d803f86a8f6f5019aa78bc91fb4d61902a9c7a41d8c1bba72df8c99f0bc",
+      "fingerprint": "aab6fe8301a4dfd5d95f7691571ba9a37ee0baee1ecdf018743e47711de0f16b",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "9d73561dcc6627cfd7ac9144395ccb30dd60c6468a8802b5009bdaab1c58d4e4"
+        "packages/frame-kit/src/manifest/contract.ts": "1130841bc49baf6caa719d9d63cf2c8c99eded964a268009a3990a02761f50d3"
       },
-      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
       "outcome": "no-change",
-      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Changed: packages/frame-kit/src/manifest/contract.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -492,39 +493,42 @@
       ]
     },
     "source:packages/frame-kit/src/cli/api.ts": {
-      "fingerprint": "d4409170fdb912a40c5264929e1d852001b6f263a5008c6bd0a3022985237590",
+      "fingerprint": "ce510363af82a384da898e95cdd68ec037ed13fe2bdfdb3a8326c2090b2582bd",
       "snapshot": {
-        "packages/frame-kit/src/cli/api.ts": "2ffbf268690594da6c6b825a373339235a4dec5da893df0824f403e2bb89980a"
+        "packages/frame-kit/src/cli/api.ts": "1d93d18491fe9600c8a8798f29f4bfa8bc50046591e8676d9b0e9e263ab2c4d8"
       },
-      "head": "6b3cb458f99459b22df641b89c0e941bd580e020",
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
       "outcome": "no-change",
-      "reason": "validate now refuses a symbol font the frame does not ship, and the fontStyle, mana cost shadow offset and nicknameConfig.x docs are reworded in the schema and README; the skills do not cover text box fields, manaSymbols, nicknameConfig or the validate checks",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-kit/src/cli/api.ts at 6b3cb458f99459b22df641b89c0e941bd580e020"
+        "Changed: packages/frame-kit/src/cli/api.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-kit/src/cli/symbolFonts.test.ts": {
-      "fingerprint": "c7f5cd62229cc848f30fc1dcd421529a3175a8108a6aa02450ac744f44acce2a",
+      "fingerprint": "94d92bee79b4d695bcd4be5d080f0702fff4fd2b4198bfe8729394ee6bb5d500",
       "snapshot": {
-        "packages/frame-kit/src/cli/symbolFonts.test.ts": "7f9a1571cf7128ed0afbecc41745df376b097a2be8987a28fba4fefde4ba7fe3"
+        "packages/frame-kit/src/cli/symbolFonts.test.ts": "559509f4519c520ec89b4dacde60cef73bb41801c1dc146ed7a5c433ed21b31d"
       },
-      "head": "6b3cb458f99459b22df641b89c0e941bd580e020",
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
       "outcome": "no-change",
-      "reason": "validate now refuses a symbol font the frame does not ship, and the fontStyle, mana cost shadow offset and nicknameConfig.x docs are reworded in the schema and README; the skills do not cover text box fields, manaSymbols, nicknameConfig or the validate checks",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-kit/src/cli/symbolFonts.test.ts at 6b3cb458f99459b22df641b89c0e941bd580e020"
+        "Changed: packages/frame-kit/src/cli/symbolFonts.test.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-kit/src/cli/symbolFonts.ts": {
-      "fingerprint": "0d37d97a7d90b524d90d39df03e6ecb72989513fc9f25697b34d9016786f1704",
+      "fingerprint": "76db41dfb1654b7d4eb0cf518010d2635a4b73126ece6a457419576e182d4a03",
       "snapshot": {
-        "packages/frame-kit/src/cli/symbolFonts.ts": "7037232bec7f7d517fd16ccc690e4b6a1d4e0a386fe3de6071f7b59cfc6bb7ad"
+        "packages/frame-kit/src/cli/symbolFonts.ts": "59ac5204e1f46fec0c50edd9cfca4f83ad43de4e470fdb09b63ed7ef7cf55c62"
       },
-      "head": "6b3cb458f99459b22df641b89c0e941bd580e020",
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
       "outcome": "no-change",
-      "reason": "validate now refuses a symbol font the frame does not ship, and the fontStyle, mana cost shadow offset and nicknameConfig.x docs are reworded in the schema and README; the skills do not cover text box fields, manaSymbols, nicknameConfig or the validate checks",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-kit/src/cli/symbolFonts.ts at 6b3cb458f99459b22df641b89c0e941bd580e020"
+        "Changed: packages/frame-kit/src/cli/symbolFonts.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-borderless/src/adventureStorybooks/masks/legendary.png": {
@@ -2623,15 +2627,15 @@
       ]
     },
     "source:apps/frame-studio/src/editor/api/types.ts": {
-      "fingerprint": "f4d9a24b7b60d785570a2924570e1db95f7402dc4f99797486222c7bc1c497c8",
+      "fingerprint": "6d86cf902e1b6f943ed08aed16a322a7259b5913276546802833cd17115c4fbe",
       "snapshot": {
-        "apps/frame-studio/src/editor/api/types.ts": "b5333edeffe45c1fbab1ba16f415f238fae7c71fa1ba749131692a15e9dcd397"
+        "apps/frame-studio/src/editor/api/types.ts": "b3907041649c805d62d5299fbb90d28632d77168cc59e099b3a68f476b6e1062"
       },
-      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
       "outcome": "no-change",
-      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/api/types.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Changed: apps/frame-studio/src/editor/api/types.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -3534,39 +3538,42 @@
       ]
     },
     "source:packages/frame-kit/src/studio/server.ts": {
-      "fingerprint": "4585dc5e67f168c2dcda28616908d239c58099f9e0d73fd27e97c6eceabfd7c8",
+      "fingerprint": "eec5670e78a5a367a684efa129bbd07e1b1242656e14cf87754b30de59869be3",
       "snapshot": {
-        "packages/frame-kit/src/studio/server.ts": "a63903a5e7ed3b681b933efeacd3f21891230223d32662ae24fd007537f4fd4b"
+        "packages/frame-kit/src/studio/server.ts": "c41b97fbcae378a1583cdf1e90d42eda26915a5e0620199d5b8bea4e34ebe98e"
       },
-      "head": "7a9f1c4a2da657143e622475485d7791fc57e3c6",
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
       "outcome": "no-change",
-      "reason": "Frame Studio editor fixes: the window's content security policy now allows a frame's fonts, the collector preview is laid out line by line as Card Anvil lays it out, and frame-kit's studio can fork a shared value into one box set and ask before adding to a shared box. All are studio tooling; the only shipped skill, psd-import, builds frames from PSD layers and covers none of them, so its guidance does not change.",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-kit/src/studio/server.ts at 7a9f1c4a2da657143e622475485d7791fc57e3c6"
+        "Changed: packages/frame-kit/src/studio/server.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-kit/src/studio/session.test.ts": {
-      "fingerprint": "c6fb5c073a4a79638f1a842aa726203dd92a59e9104733b7d06b1b55b92b11fa",
+      "fingerprint": "e1a17436cc9f7e9487e1c19b321908cf2d958a17046b30a05c0c3850403d7d19",
       "snapshot": {
-        "packages/frame-kit/src/studio/session.test.ts": "2c38eeae111835c09c5a24056f652db1e58cdf4ca7d390f1b0841968f53998cb"
+        "packages/frame-kit/src/studio/session.test.ts": "79d9d3d80e7b766abb3cdde4cd70e3e62dbcf6215408b777cfa8e86eb6650df8"
       },
-      "head": "0d0d8a34c8a7f263678e2b808e6aeb2a163339b4",
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
       "outcome": "no-change",
-      "reason": "Frame Studio's Frames dashboard, and the studio's frame list gaining problem counts; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-kit/src/studio/session.test.ts at 0d0d8a34c8a7f263678e2b808e6aeb2a163339b4"
+        "Changed: packages/frame-kit/src/studio/session.test.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-kit/src/studio/session.ts": {
-      "fingerprint": "9d50756c136f2d485bbee6ca70736f1a2430e568395f582920d68dfe56eb383c",
+      "fingerprint": "a1f21d75b1397b570b1fef16160188d713bc1d44cd3503e94899bf6cf8ea5b66",
       "snapshot": {
-        "packages/frame-kit/src/studio/session.ts": "438f62f649aea323375a7308d6d4d1e6724e76fb7bff955bf788f5f064eb3a14"
+        "packages/frame-kit/src/studio/session.ts": "e9a1c11076ae448ab82afbaeaad2b822de7da8671a5b8da519c8d8f80b6a0e13"
       },
-      "head": "0d0d8a34c8a7f263678e2b808e6aeb2a163339b4",
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
       "outcome": "no-change",
-      "reason": "Frame Studio's Frames dashboard, and the studio's frame list gaining problem counts; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-kit/src/studio/session.ts at 0d0d8a34c8a7f263678e2b808e6aeb2a163339b4"
+        "Changed: packages/frame-kit/src/studio/session.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-studio/index.html": {
@@ -5336,15 +5343,16 @@
       ]
     },
     "source:apps/frame-studio/src/bindings/ReleasedFrame.ts": {
-      "fingerprint": "569799ad57a1b8f9872410481e04a0db066c616a177cc277b2aea4d0fc90f3ee",
+      "fingerprint": "d00159d698c1679942d4761773c7ea0934b2109c1cb607d19fc5abc31ce66803",
       "snapshot": {
-        "apps/frame-studio/src/bindings/ReleasedFrame.ts": "0fca8c9672aaf12f64a88ae8dfb2b53f268e6c4acf48f309f4c499638ced0e08"
+        "apps/frame-studio/src/bindings/ReleasedFrame.ts": "87dc887119c55779ab349b79477453a670532fed93afb5d01810db2f5bf43f4c"
       },
-      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
       "outcome": "no-change",
-      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
       "evidence": [
-        "Changed: apps/frame-studio/src/bindings/ReleasedFrame.ts at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+        "Changed: apps/frame-studio/src/bindings/ReleasedFrame.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:apps/frame-studio/src/bindings/RepoChanges.ts": {
@@ -5432,27 +5440,29 @@
       ]
     },
     "source:apps/frame-studio/src/lib/bump.test.ts": {
-      "fingerprint": "21e36860119add83f9768a86dfaf4c3d180cb44ed600b26decb96b7cc001c7be",
+      "fingerprint": "5106d44d559fae03c90c904cfc846eee3f4f8e0546d05d3b1fcb3cfa04640088",
       "snapshot": {
-        "apps/frame-studio/src/lib/bump.test.ts": "dac51f9e773cf7a4f65372da2772c7a3b34d4c303fe152a39f00556e2d4ae3ee"
+        "apps/frame-studio/src/lib/bump.test.ts": "b3ca0fbc736e5b33817145c8d1ba7f2c5ff8fef79023de293db080e122002334"
       },
-      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
       "outcome": "no-change",
-      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
       "evidence": [
-        "Changed: apps/frame-studio/src/lib/bump.test.ts at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+        "Changed: apps/frame-studio/src/lib/bump.test.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:apps/frame-studio/src/lib/bump.ts": {
-      "fingerprint": "cdcfabc9e924700d243e2785b38103f04508f0859dbee2ed87afd3dd044bf2d4",
+      "fingerprint": "3373aa4fc419f4f4b19ce9543c268b0258e399b0b77d153afe0f8cdb748ce675",
       "snapshot": {
-        "apps/frame-studio/src/lib/bump.ts": "b133a95432a09e4ad5e03dff4cc0ad5bda080a05f258440d43d33bf6dd8395b3"
+        "apps/frame-studio/src/lib/bump.ts": "f66a29afba78c89beb4cd1630ef1b26af0afa0a0f7f7991b605a2ebc1d10ef94"
       },
-      "head": "0dd51f334c90b67e1642b57042334e7648d9b81e",
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
       "outcome": "no-change",
-      "reason": "Frame Studio's Git and release UI, and the studio's frame list gaining layouts and private; no frame-kit command, schema or authoring rule the psd-import skill describes changed.",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
       "evidence": [
-        "Changed: apps/frame-studio/src/lib/bump.ts at 0dd51f334c90b67e1642b57042334e7648d9b81e"
+        "Changed: apps/frame-studio/src/lib/bump.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:crates/studio-core/src/changes.rs": {
@@ -5468,15 +5478,16 @@
       ]
     },
     "source:crates/studio-core/src/release.rs": {
-      "fingerprint": "2e78b9abb7490ecf33edc0a875c4e975cc218f34bba1e1135872020015f622a6",
+      "fingerprint": "1945cb1f408b13639732ad8de7e0ccaca263ed4cdeda086c3064ad1aadf2d2d5",
       "snapshot": {
-        "crates/studio-core/src/release.rs": "d6aa2d7270bc9fe5f47eaeca53f7f47f921fa55e97e2fe50f6202dd5bdd4e3e6"
+        "crates/studio-core/src/release.rs": "d31f8338332ff0263cb0e53f7ad2d6035e334ce05d337676c52e9621939cd2d2"
       },
-      "head": "8a6cbd5a32877df3edb193955fdde63456d16ae7",
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
       "outcome": "no-change",
-      "reason": "Frame Studio's Updates panel, and a new frame-kit migrate command for codemods (none yet); the psd-import skill's commands and the frames' authoring rules are unchanged.",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
       "evidence": [
-        "Changed: crates/studio-core/src/release.rs at 8a6cbd5a32877df3edb193955fdde63456d16ae7"
+        "Changed: crates/studio-core/src/release.rs at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:apps/frame-studio/sidecar/frameKitCli.ts": {
@@ -6056,15 +6067,16 @@
       ]
     },
     "source:packages/frame-kit/src/studio/fork.test.ts": {
-      "fingerprint": "eca2910c2e60056df3a47ce612b3d57636d6a1bf4f9fe35aef34304c971acdc0",
+      "fingerprint": "73a4a189510db15ab8e666d660c792b2b09e0451097523bb87e7e01153e49119",
       "snapshot": {
-        "packages/frame-kit/src/studio/fork.test.ts": "53ca0816ac50ad339f5dca2e313ab2811af8e4584a9191bab058f40a63f0abdd"
+        "packages/frame-kit/src/studio/fork.test.ts": "66f6c4e5e8f25eef8e1c322ce634b87e48f1a6360e817af22b57475389a06e65"
       },
-      "head": "d525883f257ad6c344999924b1b9c2e82a270492",
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
       "outcome": "no-change",
-      "reason": "The fork now writes . or ?. from the repository's types; the only shipped skill, psd-import, does not describe fork edits or how reads are written.",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
       "evidence": [
-        "grep for fork, optional chain and ?. in packages/frame-kit/skills finds nothing; fork.test.ts and reads.test.ts pass"
+        "Changed: packages/frame-kit/src/studio/fork.test.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:apps/frame-studio/src/editor/text/faces.test.ts": {
@@ -6236,15 +6248,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/coverage.ts": {
-      "fingerprint": "99d1961a1e8504cf7ed9349c2d8372e238552f7efd46f719fba6efdba8826262",
+      "fingerprint": "8791093c27fa63173624159ef758e2743829d93f0795c4697f9f687b1dc08e81",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "36cb403490f9a321056a8c671658f54c8244d6d09a2a17e7a94bf020b97e132d"
+        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "66747be7527db1e361453c0df4f7d647742be99e3286c934bdda123ae7512152"
       },
-      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
       "outcome": "no-change",
-      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -11476,15 +11488,16 @@
       ]
     },
     "source:packages/frame-extended/src/config.ts": {
-      "fingerprint": "87e2a01b470f5fe32595bf884826bf354ec0ee812ab65e531947f911c00a113d",
+      "fingerprint": "d011f7be8d5f95fc1f99e04812f8680fc1eaa3442996899c460c9e6763404e71",
       "snapshot": {
-        "packages/frame-extended/src/config.ts": "31da0a79da2958ebe1e435d298de1f0714404936b0cbe9947f2a98e1ebe48e08"
+        "packages/frame-extended/src/config.ts": "05fe658081caa9f71f034e842611ded5f5faa1b66b803a5e43aa8a4ed25d2ae5"
       },
-      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
       "outcome": "no-change",
-      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-extended/src/config.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+        "Changed: packages/frame-extended/src/config.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-kit/src/layout/resolveFrameAsset.ts": {
@@ -11693,15 +11706,16 @@
       ]
     },
     "source:packages/frame-extended/src/doubleFaced/modal.png": {
-      "fingerprint": "6af06fa61000f58f450a085dbd289de62ccc66523f6a9f5eb4d335d0e7c5c688",
+      "fingerprint": "c2739af618918a676e816aac9c24a3685756a554e0f976a1498d218325626b9f",
       "snapshot": {
-        "packages/frame-extended/src/doubleFaced/modal.png": "8d67e486717d9ebef737a224158f4ca6ce2b90164b051ca74d3d79bb79a4dcc7"
+        "packages/frame-extended/src/doubleFaced/modal.png": "0f44ddd0c21a78f137f67ccddd03d6bb6bd4e7bf64cc429b31ccdeef81da6e61"
       },
-      "head": "f973441258c031eceb6403758402bc0e420b029c",
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
       "outcome": "no-change",
-      "reason": "New Extended Art layouts and redrawn Extended Art images. They use frame options the skills already cover, and nothing about authoring a frame changed.",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-extended/src/doubleFaced/modal.png at f973441258c031eceb6403758402bc0e420b029c"
+        "Changed: packages/frame-extended/src/doubleFaced/modal.png at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-extended/src/doubleFaced/modalOverlay.png": {
@@ -11717,15 +11731,16 @@
       ]
     },
     "source:packages/frame-extended/src/doubleFaced/transformBack.png": {
-      "fingerprint": "ea6196f50215852629e0936e78d99c5923440daedb03501c15081eab87a2e8df",
+      "fingerprint": "b937d7b8aae253c78d36c03ac8c39e9394fcb45fd19fe35ba391e00f0d4403f0",
       "snapshot": {
-        "packages/frame-extended/src/doubleFaced/transformBack.png": "bb846fae0d453b91883054f796ad817f0d9cb8965f1e0c2414f498833d202804"
+        "packages/frame-extended/src/doubleFaced/transformBack.png": "d9a947a298af7f7c1e1b021b205eefc2953ba2ca2a2ed99b1a46c0791dac2c5a"
       },
-      "head": "f973441258c031eceb6403758402bc0e420b029c",
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
       "outcome": "no-change",
-      "reason": "New Extended Art layouts and redrawn Extended Art images. They use frame options the skills already cover, and nothing about authoring a frame changed.",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-extended/src/doubleFaced/transformBack.png at f973441258c031eceb6403758402bc0e420b029c"
+        "Changed: packages/frame-extended/src/doubleFaced/transformBack.png at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-extended/src/doubleFaced/transformBackOverlay.png": {
@@ -11741,15 +11756,16 @@
       ]
     },
     "source:packages/frame-extended/src/doubleFaced/transformFront.png": {
-      "fingerprint": "6b72431716b14d7adde93746e5734dbe48c4d103b16db6e5d3ce488b87164f2b",
+      "fingerprint": "53877cd693e506e5b69f363d3bec4ecfc59dfdfd01acead76853059f6b5066f1",
       "snapshot": {
-        "packages/frame-extended/src/doubleFaced/transformFront.png": "8abbc950044a0d720fbf45a186a5db1cb32fda07566b094da10c97af59721308"
+        "packages/frame-extended/src/doubleFaced/transformFront.png": "82ec0acdfa6abcf41a3b67f3f344fad14b00a7a7ead248f923ae0e5b09feb562"
       },
-      "head": "f973441258c031eceb6403758402bc0e420b029c",
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
       "outcome": "no-change",
-      "reason": "New Extended Art layouts and redrawn Extended Art images. They use frame options the skills already cover, and nothing about authoring a frame changed.",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-extended/src/doubleFaced/transformFront.png at f973441258c031eceb6403758402bc0e420b029c"
+        "Changed: packages/frame-extended/src/doubleFaced/transformFront.png at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-extended/src/doubleFaced/transformFrontOverlay.png": {
@@ -11777,15 +11793,16 @@
       ]
     },
     "source:packages/frame-extended/src/extended.png": {
-      "fingerprint": "2203b82fc3f1dcd5f45a54dda0e914636b9e25265224078b8a31e75138281cd2",
+      "fingerprint": "d22e5bd95a27b37d8a8bc666f8fcbf5d0b3271c07b1558a8f5493e9c8a1e977c",
       "snapshot": {
-        "packages/frame-extended/src/extended.png": "5c3bd9cb0c6f880fb0d446ba1288676eee0ce5f200af2e8c16898a221d31249e"
+        "packages/frame-extended/src/extended.png": "a549b2e6f9e6dbcb89aff8d964c0aa5414d517ede1681d25c149d9c7757490e1"
       },
-      "head": "f973441258c031eceb6403758402bc0e420b029c",
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
       "outcome": "no-change",
-      "reason": "New Extended Art layouts and redrawn Extended Art images. They use frame options the skills already cover, and nothing about authoring a frame changed.",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-extended/src/extended.png at f973441258c031eceb6403758402bc0e420b029c"
+        "Changed: packages/frame-extended/src/extended.png at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-extended/src/extendedOverlay.png": {
@@ -11801,15 +11818,16 @@
       ]
     },
     "source:packages/frame-extended/src/index.test.ts": {
-      "fingerprint": "87971830ac27f56fb94a8e15d6da0a7c9895ef0d3e2235255e3f3d90de210c36",
+      "fingerprint": "54fe1e84e5402eb8ae6acaaa4269e3995d531771caaebb86437801cd88ab4459",
       "snapshot": {
-        "packages/frame-extended/src/index.test.ts": "89cce40ab292a12c9e85aae08c2fc1e25da4ebf6e52ac5e6026fbd9506f40a4f"
+        "packages/frame-extended/src/index.test.ts": "102fda1589c8e17bb233f8e23912f3d80bc163078da87cbcb16fd25c0051c2e2"
       },
-      "head": "f9eccdfc71605254b991e57ee6dcd117adab2463",
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
       "outcome": "no-change",
-      "reason": "Adds miracle overlay art and a companion crown insert to the M15 frame with two optional frame-kit asset fields and two settings; the PSD import steps and recipe format are unchanged.",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-extended/src/index.test.ts at f9eccdfc71605254b991e57ee6dcd117adab2463"
+        "Changed: packages/frame-extended/src/index.test.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-extended/src/index.ts": {
@@ -25605,7 +25623,7 @@
       ]
     },
     "skill:packages/frame-kit/skills/redraw-from-print/SKILL.md": {
-      "fingerprint": "069bb68225764b5b0eb8c720e70cf46b2287554e73ddae09b0ea6cbffb811482",
+      "fingerprint": "01125e090ee5dc24b090353f470d9bdfd1357faa74f350580db0b2498dbb481c",
       "snapshot": {
         "packages/frame-kit/skills/redraw-from-print/SKILL.md": "152434816fe637fd8f362ec99ff6cc08ad0887e793be301baae63a0697c167a9",
         "packages/frame-kit/skills/redraw-from-print/references/textures.md": "9b78d171ac711d4125f3c63d9381463ee64691cc2b13e9a4a8c3aac4075b695f",
@@ -25613,18 +25631,18 @@
         "packages/frame-kit/skills/redraw-from-print/scripts/outline.py": "77282621ff99c5673ed2330b80c79250030b5a228b17f9173fe597b666cc89ea",
         "packages/frame-kit/skills/redraw-from-print/scripts/selftest.py": "33c0d20f6af463eb5479c03432c421243a64f485a90bd60372fe0e2892bab5b3",
         "packages/frame-kit/skills/redraw-from-print/scripts/stack_scans.py": "db9bf67baa1654a55bb07a1c804e7281bcc3dbb40c94da69307a76a086b7eb1a",
-        "packages/frame-kit/src/schema/frame.ts": "36d6a3236c137f52ebdb87f803b155e86fcef2ff14880bbe9d35c3ab6092f8f0",
+        "packages/frame-kit/src/schema/frame.ts": "b3c9c9add88617c7b9d467c60efa0abc9b37c588f530817763e60867b454dddd",
         "packages/frame-m15/src/planar/config.ts": "e57924b1e8598eeae1c422a2eea061ca8ac2c31da354a7e0aa64e4f0365e64ea",
         "packages/frame-m15/src/planar/layouts.ts": "6fabfc0ba91c740ac08d4e59b384862b44d6f9dc561ac8adcebcd10f10913461",
         "packages/frame-oversized/src/index.ts": "98a40466c0f2906ed563624732c0fd4f3f16ca3a873d90eb55d20c3bfb6b5d54"
       },
-      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
       "outcome": "no-change",
-      "reason": "The schema gained minigameConfig, borderColor, condense, fontStyle, afterTitle, dividerSpan and a back condition, and the Oversized frame drops M15's helper styles. The skill is about redrawing any frame from scans and names none of these, so none of its steps change.",
+      "reason": "A bundle gained variants, frames of its own listed beside it, and Extended Art a mask for legendary cards. The skill is about redrawing a frame's art from scans and says nothing of how a frame is listed or of these masks, so none of its steps change.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts, packages/frame-oversized/src/index.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Changed: packages/frame-kit/src/schema/frame.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
         "Compared: packages/frame-kit/skills/redraw-from-print/SKILL.md",
-        "Searched: minigame, helper, borderColor, condense, afterTitle and dividerSpan in packages/frame-kit/skills and _artifacts, no match that describes them"
+        "Searched: variants, splitVariants, alternateLayouts, frameVariant, extended, legendary in packages/frame-kit/skills and _artifacts, no match that describes them"
       ]
     },
     "source:packages/frame-m15/src/scheme/config.ts": {
@@ -31162,6 +31180,149 @@
       "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
       "evidence": [
         "Changed: packages/frame-m15/src/transform/icons/front/waxingandwaningmoondfc.png at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:apps/frame-studio/src/bindings/ReleasedVariant.ts": {
+      "fingerprint": "25101160e0bdf31e6fee98acd0bf21a0a463fc8f4d9075255ddb859ea188a941",
+      "snapshot": {
+        "apps/frame-studio/src/bindings/ReleasedVariant.ts": "e8d8189c4b2aa64e1a88ba07eb2fb11fda4fd634672efde303a9622054f8ce1b"
+      },
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+      "outcome": "no-change",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
+      "evidence": [
+        "Changed: apps/frame-studio/src/bindings/ReleasedVariant.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-extended/src/legendary.png": {
+      "fingerprint": "3c699bc4ff716f54f4794998f05c0e008dc5c6b01893b818af8967b0df04bcd5",
+      "snapshot": {
+        "packages/frame-extended/src/legendary.png": "fad09a0fbc8ddad63f2dfe9d701b86131a6f741dbdcb0f5d3f07395025f188e4"
+      },
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+      "outcome": "no-change",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-extended/src/legendary.png at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-kit/src/cli/build.test.ts": {
+      "fingerprint": "64cc443d9d918507ed0d8ff0c7afb45f7f1e7da9e7f169d914fe09dcefd0f464",
+      "snapshot": {
+        "packages/frame-kit/src/cli/build.test.ts": "2d49bd16dcd23a5ad30ac9451a15e1f49b74f5174a34375cee74a81bdbf91d74"
+      },
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+      "outcome": "no-change",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/cli/build.test.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-kit/src/cli/build.ts": {
+      "fingerprint": "d34cb294cacd9ba594626f4e3f122ae22418f1643088630095b81a3d15e3092d",
+      "snapshot": {
+        "packages/frame-kit/src/cli/build.ts": "5d371ec3f1b619508291e745a8e892d3d1f2b2162601d45f2da71acf6047e84f"
+      },
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+      "outcome": "no-change",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/cli/build.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-kit/src/cli/frameIndex.ts": {
+      "fingerprint": "26c72acfef9dbf10a75faa8b4ce804180d490259b7fda6edeae77989bf23bf1a",
+      "snapshot": {
+        "packages/frame-kit/src/cli/frameIndex.ts": "474a8768cf5eb99e5c92783f165da5d8631deb387d0f58d6416fac245c4c969b"
+      },
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+      "outcome": "no-change",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/cli/frameIndex.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-kit/src/cli/variants.test.ts": {
+      "fingerprint": "96539531cfcf3b973552581000d5d3c19b531720687284d780142ec2cba93df2",
+      "snapshot": {
+        "packages/frame-kit/src/cli/variants.test.ts": "a980d2862b63ba6060b01c57ac6c6161090cbb2c9951fa3e0d1218183752d95d"
+      },
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+      "outcome": "no-change",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/cli/variants.test.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-kit/src/cli/variants.ts": {
+      "fingerprint": "d0882f36ea2ef9426051cbad60026216c27f391323ed113a4cfc0004e275036a",
+      "snapshot": {
+        "packages/frame-kit/src/cli/variants.ts": "c252cec7c347268a01521186c09c33373e9c9e3e5866c54f61733103886fe8a6"
+      },
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+      "outcome": "no-change",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/cli/variants.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/frameVariants.test.ts": {
+      "fingerprint": "0849639fc510a99a1215c154652c600029a14c5e380132d42ae74b359795c260",
+      "snapshot": {
+        "packages/frame-kit/src/layout/frameVariants.test.ts": "a04d6f15bbf451da0c6ed89cf162c25c1efbe3d976ddee282910fc2f76eff36f"
+      },
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+      "outcome": "no-change",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/frameVariants.test.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/frameVariants.ts": {
+      "fingerprint": "2982226daf61f1d5f2b5f2dde82927799d80ddc0f1a909799b112d5c902372e4",
+      "snapshot": {
+        "packages/frame-kit/src/layout/frameVariants.ts": "ed78e4942bcd5b5b8ef1b3e94b6fe54d56170454ff6739aa04f8fd85217519fb"
+      },
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+      "outcome": "no-change",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/frameVariants.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-kit/src/manifest/deserialize.ts": {
+      "fingerprint": "1c4394f29efd04238f65f6b839f78ba8e1ed4ab6b9cee988c560746b2cc6229f",
+      "snapshot": {
+        "packages/frame-kit/src/manifest/deserialize.ts": "48bb7c8f9d92a48db917da9e6d3b061385ff7c513d9ff455e8a327311be9c1cf"
+      },
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+      "outcome": "no-change",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/manifest/deserialize.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-kit/src/manifest/serialize.test.ts": {
+      "fingerprint": "c302f3bbbc6b8090a502353bccb95bb9966621d19134b28ff020f5ce74d44a0e",
+      "snapshot": {
+        "packages/frame-kit/src/manifest/serialize.test.ts": "0ec38c9987ee0cf9ba6b5730d90b158aacaa49f61c0f877bafc0254be0a0ccc4"
+      },
+      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+      "outcome": "no-change",
+      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/manifest/serialize.test.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
         "Compared: packages/frame-kit/skills"
       ]
     }
