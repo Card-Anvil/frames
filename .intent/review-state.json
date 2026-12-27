@@ -26,7 +26,7 @@
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "ae2b57a63d23a67630e77fbf908c86b258f3f4d4e7c84869de00ecbab4c0261f",
+      "fingerprint": "ab05f1e93ae63d3c3bcfed49f88fa9fe53f1a1a0d6e538c34cd7f72a1acccdbe",
       "snapshot": {
         "_artifacts/domain_map.yaml": "3b8090731fd8276ebcd564719eb14b05311fe2da96193db43ed526eb825609d4",
         "_artifacts/skill_spec.md": "43aeebf633ede058517f6e1b8ea6aa788522fc730cf775017eb8a9d04e5e061b",
@@ -49,18 +49,18 @@
         "packages/frame-kit/src/cli/psd/recipe.test.ts": "a00c0a2b9431f33a5d22baeb384aea83e09450662d13959d56e060530f708bc3",
         "packages/frame-kit/src/cli/psd/recipe.ts": "346f1f5336661f92d1c028e4717e029d85e39e9b2c02f08244a03b3b03dd597b",
         "packages/frame-kit/src/layout/frameLayers.ts": "068f69a7f01061b8b931a810a22f427afbf4851e41509dfba419206736d01f3a",
-        "packages/frame-kit/src/schema/frame.ts": "ae9d32f25251d8b88adae274c50aceed00538e553dbf60a299aed3b9a7f97dd8",
+        "packages/frame-kit/src/schema/frame.ts": "36d6a3236c137f52ebdb87f803b155e86fcef2ff14880bbe9d35c3ab6092f8f0",
         "packages/frame-m15/src/planar/config.ts": "e57924b1e8598eeae1c422a2eea061ca8ac2c31da354a7e0aa64e4f0365e64ea",
         "packages/frame-m15/src/planar/layouts.ts": "6fabfc0ba91c740ac08d4e59b384862b44d6f9dc561ac8adcebcd10f10913461",
-        "packages/frame-oversized/src/index.ts": "f81fa0c16ee780509aae1be6120f9e04ba600a79f7198fc05871510b3d01aadd"
+        "packages/frame-oversized/src/index.ts": "98a40466c0f2906ed563624732c0fd4f3f16ca3a873d90eb55d20c3bfb6b5d54"
       },
-      "head": "d6813974fbee0b99d8c8a043feb9e091da4ee652",
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
       "outcome": "no-change",
-      "reason": "The schema gained dungeonConfig, and the dungeon and helper layouts. The skill is about redrawing any frame from scans and names no layout or field of these, so none of its steps change.",
+      "reason": "The schema gained minigameConfig, borderColor, condense, fontStyle, afterTitle, dividerSpan and a back condition, and the Oversized frame drops M15's helper styles. The skill is about redrawing any frame from scans and names none of these, so none of its steps change.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts at d6813974fbee0b99d8c8a043feb9e091da4ee652",
+        "Changed: packages/frame-kit/src/schema/frame.ts, packages/frame-oversized/src/index.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
         "Compared: packages/frame-kit/skills/redraw-from-print/SKILL.md",
-        "Searched: dungeon, helper, additionalLayouts and CONTRACT_VERSION in packages/frame-kit/skills and _artifacts, no match"
+        "Searched: minigame, helper, borderColor, condense, afterTitle and dividerSpan in packages/frame-kit/skills and _artifacts, no match that describes them"
       ]
     },
     "source:.prettierignore": {
@@ -76,15 +76,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "17221e244f1d47f6cbdda72ceeabc715476c26f4a77f9319fbb6087e537b461b",
+      "fingerprint": "c0d08e252873ecedeacf6c464890bafc6481d832046b3afc5e511bf690df6cb0",
       "snapshot": {
-        "README.md": "1ef61260de24fe0aa65f073ec1b79d012424e5a99f6437ee5d40e94562f6e134"
+        "README.md": "62423c38b9edee40661e7f0b52b6a5db57a5a666b901955b243ec98992a93997"
       },
-      "head": "d6813974fbee0b99d8c8a043feb9e091da4ee652",
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
       "outcome": "no-change",
-      "reason": "Part of the new dungeon and helper layouts: their art, config, docs or tests. It changes no field, option or step the skills describe.",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: README.md at d6813974fbee0b99d8c8a043feb9e091da4ee652",
+        "Changed: README.md at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -186,15 +186,15 @@
       ]
     },
     "source:packages/frame-kit/src/layout/boxOverrides.ts": {
-      "fingerprint": "e0fb8f3402c6c051c20a0569ce269b875558fd737021fcec3444d2c70cf8201c",
+      "fingerprint": "8de12d8a82660eea191ca1bed5276b626f2f0cc7b1c5c0d6e4526b5fe698dc21",
       "snapshot": {
-        "packages/frame-kit/src/layout/boxOverrides.ts": "b1ac8c840305c36621f19167a748b366da88a06e301e681a18efe495421c0539"
+        "packages/frame-kit/src/layout/boxOverrides.ts": "7093e0f06dce0dc29ac8923648618d81a090dc9d93f2cda632872afe419d392d"
       },
-      "head": "123568782cc037da93b800544fccb2a584c9953f",
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
       "outcome": "no-change",
-      "reason": "A review fix that changes no field, option or step the skills describe: the skills point to the schema and README rather than restating what this file does.",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/boxOverrides.ts at 123568782cc037da93b800544fccb2a584c9953f",
+        "Changed: packages/frame-kit/src/layout/boxOverrides.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -211,40 +211,42 @@
       ]
     },
     "source:packages/frame-kit/src/layout/index.ts": {
-      "fingerprint": "21ba1368bb8778015a4186c689849f7cbdd81c3efe9e4b7f4f8d9fb13233ccf5",
+      "fingerprint": "91dc732ca506317e847ce723a05c1fe2bd95fe7970411a539ee1a9c6e6da0c0a",
       "snapshot": {
-        "packages/frame-kit/src/layout/index.ts": "f89188bcf7571036bf8903d6bcc726125573e8421b4dbc946905760dca56d164"
+        "packages/frame-kit/src/layout/index.ts": "c73220d45f65c52f6b5b341c8c870ca35fe5df66ffcaf2d907d5217fc881849c"
       },
-      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
       "outcome": "no-change",
-      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/index.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
+        "Changed: packages/frame-kit/src/layout/index.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "a2045d89441964f03c88b8636599a314ebba6edef6d713f3705e8b7d5b537620",
+      "fingerprint": "f03e2d803f86a8f6f5019aa78bc91fb4d61902a9c7a41d8c1bba72df8c99f0bc",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "8a70cc48feced8a912a45417a88a0d834cb811c088e612a78b7e15c93c5ad261"
+        "packages/frame-kit/src/manifest/contract.ts": "9d73561dcc6627cfd7ac9144395ccb30dd60c6468a8802b5009bdaab1c58d4e4"
       },
-      "head": "d6813974fbee0b99d8c8a043feb9e091da4ee652",
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
       "outcome": "no-change",
-      "reason": "Part of the new dungeon and helper layouts: their art, config, docs or tests. It changes no field, option or step the skills describe.",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at d6813974fbee0b99d8c8a043feb9e091da4ee652",
+        "Changed: packages/frame-kit/src/manifest/contract.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
         "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
-      "fingerprint": "a678ce78e43efe3adb3cdc4978a6fb3eb6336d455a1c5610046b275cf7ce54cb",
+      "fingerprint": "94fddeef5ed831c3803f49a4c65bae89034071a197811fa4620528c4990e4835",
       "snapshot": {
-        "packages/frame-kit/src/schema/condition.ts": "3ffb8b36b12829fcd87bf84e1efd429ee1d66fc2476270901f90f6f750250bb4"
+        "packages/frame-kit/src/schema/condition.ts": "7f2a83af71a69561b81ace4b50bbb12ded894064b98ba561797516e0fd1437fb"
       },
-      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
       "outcome": "no-change",
-      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/condition.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+        "Changed: packages/frame-kit/src/schema/condition.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-studio/src/App.tsx": {
@@ -441,15 +443,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/paint.ts": {
-      "fingerprint": "ef10871e9767bcad2362eac8e3dcf8442a2378055f224f9ad13cd02da2d7bd4c",
+      "fingerprint": "4d290fab57c724349dc51c53b89de896bb13c675a38d8af7069057b216e60fde",
       "snapshot": {
-        "packages/frame-kit/src/schema/paint.ts": "c9ea9121bb24a7f77f3faef44e639ab2a74278c2ffe78c628a9eee7927077de3"
+        "packages/frame-kit/src/schema/paint.ts": "4d4f6451c57403535ba7a77978d325ab113f395689803ca71122e91c147f48d2"
       },
-      "head": "b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
       "outcome": "no-change",
-      "reason": "The new layouts and fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the conspiracy's parchment, rim and wax seal, which are cleaned and enlarged averages because they are painted and have no outline to trace.",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/paint.ts at b8139917b2d939ef1d803a93e6f557d3c3df0a7b",
+        "Changed: packages/frame-kit/src/schema/paint.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -806,27 +808,28 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frameAssets.ts": {
-      "fingerprint": "6aad93021ae7f2d8e82d46efcb8fb5f2b682ec334b8eceb4440f49dbde6a5ae5",
+      "fingerprint": "e4e3080ba9f04f4530165fd2efb2d7197446e0e717efee9201312fa525b88145",
       "snapshot": {
-        "packages/frame-kit/src/schema/frameAssets.ts": "833fd4c34f2249beb5fcea754f7aeeb61a38e090a3eaae928608ddb52aa4ff5b"
+        "packages/frame-kit/src/schema/frameAssets.ts": "b391a691c00d88f25f7b8409444908faf94a3ae075810493668e50e5c983f07f"
       },
-      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
       "outcome": "no-change",
-      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frameAssets.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
+        "Changed: packages/frame-kit/src/schema/frameAssets.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-kit/src/schema/layout.ts": {
-      "fingerprint": "73ffbf07ff74dddccdba1a1de8e3a191e083e98e4f6144d6e947c9e1506d208d",
+      "fingerprint": "eff6b2796ae5b68625c627941b02473e67aaa59f46b0637b4bd338fbbbadebb8",
       "snapshot": {
-        "packages/frame-kit/src/schema/layout.ts": "e502dad607ded4080b4e907efc079fbafea84950ff4d142b78bbc8d6ece64517"
+        "packages/frame-kit/src/schema/layout.ts": "6e956fa2af7549386f2e70c8128479bab530c4d46a854bab1278a54167e9a681"
       },
-      "head": "d6813974fbee0b99d8c8a043feb9e091da4ee652",
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
       "outcome": "no-change",
-      "reason": "Part of the new dungeon and helper layouts: their art, config, docs or tests. It changes no field, option or step the skills describe.",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/layout.ts at d6813974fbee0b99d8c8a043feb9e091da4ee652",
+        "Changed: packages/frame-kit/src/schema/layout.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -6233,15 +6236,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/coverage.ts": {
-      "fingerprint": "0b4daa881b1ba04822fbde0a4d7a2a6269fb7a2c1124bb6a1f14ce92ceb6d4b0",
+      "fingerprint": "99d1961a1e8504cf7ed9349c2d8372e238552f7efd46f719fba6efdba8826262",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "48e2712fb0a05ded43d1addda000c8b4f7cd3273df17f1484870b4a085ed5864"
+        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "36cb403490f9a321056a8c671658f54c8244d6d09a2a17e7a94bf020b97e132d"
       },
-      "head": "d6813974fbee0b99d8c8a043feb9e091da4ee652",
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
       "outcome": "no-change",
-      "reason": "Part of the new dungeon and helper layouts: their art, config, docs or tests. It changes no field, option or step the skills describe.",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at d6813974fbee0b99d8c8a043feb9e091da4ee652",
+        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -6704,28 +6707,28 @@
       ]
     },
     "source:packages/frame-m15/src/index.test.ts": {
-      "fingerprint": "c91f5a33f971a400a9b059ceeb6ffb987bd89551a6a124bff18ccd762781d1b0",
+      "fingerprint": "81bb8268911153c47aaa821ab6a8b60523e2fa51054fbe9435de59057776791d",
       "snapshot": {
-        "packages/frame-m15/src/index.test.ts": "df320686d6d031c1e72e83dbdd487fc5b93d2e6ee9aeb9faf4ae11d3fa1b9f7d"
+        "packages/frame-m15/src/index.test.ts": "68de4f78669cbed1ff2efe1e5bc7a6148fa86d017d1327e6a6f38b4a7046245c"
       },
-      "head": "d2674652e11e7b125ae1454974618f235673d52a",
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
       "outcome": "no-change",
-      "reason": "A review fix to one layout's boxes or a sticker's cut-out, or the test of it. It changes no field, option or step the skills describe.",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.test.ts at d2674652e11e7b125ae1454974618f235673d52a",
+        "Changed: packages/frame-m15/src/index.test.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
         "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-m15/src/index.ts": {
-      "fingerprint": "818f3cf5f56e8e490180f4a6e38a93e044ff719bc107137f6633049d2a43ecf3",
+      "fingerprint": "2890aa0bb2815e79eafcb9ab723d2b1b020b2ece6405acac85ae831a7e6cf8e8",
       "snapshot": {
-        "packages/frame-m15/src/index.ts": "e84f7a68832531389b781a04526985c0fb94c4bc3048999525269da3baa5f946"
+        "packages/frame-m15/src/index.ts": "a8d22b22ddd3105d0c906932bbc7bc28004bef7af295926d3339bc6edab272a4"
       },
-      "head": "d6813974fbee0b99d8c8a043feb9e091da4ee652",
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
       "outcome": "no-change",
-      "reason": "Part of the new dungeon and helper layouts: their art, config, docs or tests. It changes no field, option or step the skills describe.",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.ts at d6813974fbee0b99d8c8a043feb9e091da4ee652",
+        "Changed: packages/frame-m15/src/index.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -7918,15 +7921,16 @@
       ]
     },
     "source:packages/frame-m15/src/transform/icons/back/index.ts": {
-      "fingerprint": "c7909eb36cc16b9fc23620d5526e1144eb92fbec6167be6c62ec639663212215",
+      "fingerprint": "6e3f7d005c26a541356d6d764cdaa735be316f4969c7cfe1d26eeb73c4afc700",
       "snapshot": {
-        "packages/frame-m15/src/transform/icons/back/index.ts": "a9ae1df1e08535602a31975908c9240f15ba573c39bff0ce7a7d2eb7cc0b817b"
+        "packages/frame-m15/src/transform/icons/back/index.ts": "7dd7a8eeefdd42323ee42009da1704e71fef66fd8ba15bd1337ea424b0bc0ade"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/transform/icons/back/index.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/transform/icons/back/index.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-m15/src/transform/icons/back/mooneldrazidfc.png": {
@@ -8014,15 +8018,16 @@
       ]
     },
     "source:packages/frame-m15/src/transform/icons/front/index.ts": {
-      "fingerprint": "ba8c1c04c1f4485e3d5a2ff36072dce470a88c6edf6c0f69de7d7ed62bb3d479",
+      "fingerprint": "defee50352578cd4b620b2caaaad2a3d17a19c2c0861dd7d7435d14c4fd43e86",
       "snapshot": {
-        "packages/frame-m15/src/transform/icons/front/index.ts": "ce18d37dd91090add96131c54b421b476b781d46dc8b655ca37043e0417f0807"
+        "packages/frame-m15/src/transform/icons/front/index.ts": "713f6bb73d7ecc51d64e831c34935e3354ce1de7e169b15c3ad35c91f3b304e6"
       },
-      "head": "d07530f41fe8ec8d1592ffcd5a683415baafdc8e",
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
       "outcome": "no-change",
-      "reason": "M15 gains transform and modal_dfc layouts built from fields the skills already cover. The only frame-kit change is a comment on compositeFrameAssets saying a Lesson uses it too; no field, type or behavior changed, and no skill describes compositeFrameAssets or Lessons.",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/transform/icons/front/index.ts at d07530f41fe8ec8d1592ffcd5a683415baafdc8e"
+        "Changed: packages/frame-m15/src/transform/icons/front/index.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-m15/src/transform/icons/front/lesson.png": {
@@ -11579,15 +11584,16 @@
       ]
     },
     "source:packages/frame-m15/src/regular/config.ts": {
-      "fingerprint": "59fd5ff58cfa49c5c59c3b3d53d3e114172940d99cc23d27fadc14fa9ae5b8e6",
+      "fingerprint": "1a146601309a331cecc7c3e77f8336dd4e219f6e69c097c35e95d3d8c55e50d5",
       "snapshot": {
-        "packages/frame-m15/src/regular/config.ts": "e47458c04cc020454a539eb0762f425e12901c871df0270a7db08078174e304c"
+        "packages/frame-m15/src/regular/config.ts": "01bfcb4fdded29a34c4a56fb8740bbb82c2d8f7c302096f5a82bb5cbb7ec1daf"
       },
-      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
       "outcome": "no-change",
-      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/regular/config.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
+        "Changed: packages/frame-m15/src/regular/config.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-m15/src/regular/devoid/b.png": {
@@ -23701,28 +23707,28 @@
       ]
     },
     "source:packages/frame-kit/src/layout/treatments.test.ts": {
-      "fingerprint": "cd0b37a526b8ef1dc139c9c970886538f6ecb96e894afa79968fcad7d566767f",
+      "fingerprint": "7ee808c816fdd75742f27b0188ce0e36c209c7950768323f46aae4454b4e2159",
       "snapshot": {
-        "packages/frame-kit/src/layout/treatments.test.ts": "4c6a4e819ba8d0ab1293116e641e62e86c85b736ac0719887360254296bf40d2"
+        "packages/frame-kit/src/layout/treatments.test.ts": "cd0209f7fbe5bbe8283b2571a5c7d5eb05612a8d46c344ae2813d2881999bd5b"
       },
-      "head": "123568782cc037da93b800544fccb2a584c9953f",
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
       "outcome": "no-change",
-      "reason": "A review fix that changes no field, option or step the skills describe: the skills point to the schema and README rather than restating what this file does.",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/treatments.test.ts at 123568782cc037da93b800544fccb2a584c9953f",
+        "Changed: packages/frame-kit/src/layout/treatments.test.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
         "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-kit/src/layout/treatments.ts": {
-      "fingerprint": "68dadaf43d4a64c7539565a042c67fbbd4503eaf12bae39807acea3488341999",
+      "fingerprint": "92e07e1bde19f53b8ed1fd2c7976e1d89184d7356b84e1a78dea59ebeaed03a9",
       "snapshot": {
-        "packages/frame-kit/src/layout/treatments.ts": "79948df7036b9c2d0466b52061bd11ca3e80102c50f506fa079bb3dc75a31c78"
+        "packages/frame-kit/src/layout/treatments.ts": "54c91984c13efebc9fd9aecb718a8141d7ca711b14523240130c66a514b99196"
       },
-      "head": "123568782cc037da93b800544fccb2a584c9953f",
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
       "outcome": "no-change",
-      "reason": "A review fix that changes no field, option or step the skills describe: the skills point to the schema and README rather than restating what this file does.",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/treatments.ts at 123568782cc037da93b800544fccb2a584c9953f",
+        "Changed: packages/frame-kit/src/layout/treatments.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -25054,15 +25060,15 @@
       ]
     },
     "source:packages/frame-oversized/src/index.test.ts": {
-      "fingerprint": "ff3ac627c370e46335f2605080be0589036f6a66b078d37c0f659fde21c648dd",
+      "fingerprint": "509d614c145e48f185163293058e7119b86a21f2657a5c205117537d74f83160",
       "snapshot": {
-        "packages/frame-oversized/src/index.test.ts": "62ab7458209ee45d1a9ee5bcff9b1645efcbb86afcea2e50cf9b224a4904a453"
+        "packages/frame-oversized/src/index.test.ts": "fa74c281801a292f78bf2402f173f4363425996a52789acd4415e00954a9eaa9"
       },
-      "head": "d6813974fbee0b99d8c8a043feb9e091da4ee652",
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
       "outcome": "no-change",
-      "reason": "Part of the new dungeon and helper layouts: their art, config, docs or tests. It changes no field, option or step the skills describe.",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-oversized/src/index.test.ts at d6813974fbee0b99d8c8a043feb9e091da4ee652",
+        "Changed: packages/frame-oversized/src/index.test.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -25599,7 +25605,7 @@
       ]
     },
     "skill:packages/frame-kit/skills/redraw-from-print/SKILL.md": {
-      "fingerprint": "91bc3cf67c6c3f5b2fab018f8594834622102c612f560370412c81b684410b7c",
+      "fingerprint": "069bb68225764b5b0eb8c720e70cf46b2287554e73ddae09b0ea6cbffb811482",
       "snapshot": {
         "packages/frame-kit/skills/redraw-from-print/SKILL.md": "152434816fe637fd8f362ec99ff6cc08ad0887e793be301baae63a0697c167a9",
         "packages/frame-kit/skills/redraw-from-print/references/textures.md": "9b78d171ac711d4125f3c63d9381463ee64691cc2b13e9a4a8c3aac4075b695f",
@@ -25607,18 +25613,18 @@
         "packages/frame-kit/skills/redraw-from-print/scripts/outline.py": "77282621ff99c5673ed2330b80c79250030b5a228b17f9173fe597b666cc89ea",
         "packages/frame-kit/skills/redraw-from-print/scripts/selftest.py": "33c0d20f6af463eb5479c03432c421243a64f485a90bd60372fe0e2892bab5b3",
         "packages/frame-kit/skills/redraw-from-print/scripts/stack_scans.py": "db9bf67baa1654a55bb07a1c804e7281bcc3dbb40c94da69307a76a086b7eb1a",
-        "packages/frame-kit/src/schema/frame.ts": "ae9d32f25251d8b88adae274c50aceed00538e553dbf60a299aed3b9a7f97dd8",
+        "packages/frame-kit/src/schema/frame.ts": "36d6a3236c137f52ebdb87f803b155e86fcef2ff14880bbe9d35c3ab6092f8f0",
         "packages/frame-m15/src/planar/config.ts": "e57924b1e8598eeae1c422a2eea061ca8ac2c31da354a7e0aa64e4f0365e64ea",
         "packages/frame-m15/src/planar/layouts.ts": "6fabfc0ba91c740ac08d4e59b384862b44d6f9dc561ac8adcebcd10f10913461",
-        "packages/frame-oversized/src/index.ts": "f81fa0c16ee780509aae1be6120f9e04ba600a79f7198fc05871510b3d01aadd"
+        "packages/frame-oversized/src/index.ts": "98a40466c0f2906ed563624732c0fd4f3f16ca3a873d90eb55d20c3bfb6b5d54"
       },
-      "head": "d6813974fbee0b99d8c8a043feb9e091da4ee652",
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
       "outcome": "no-change",
-      "reason": "The schema gained dungeonConfig, and the dungeon and helper layouts. The skill is about redrawing any frame from scans and names no layout or field of these, so none of its steps change.",
+      "reason": "The schema gained minigameConfig, borderColor, condense, fontStyle, afterTitle, dividerSpan and a back condition, and the Oversized frame drops M15's helper styles. The skill is about redrawing any frame from scans and names none of these, so none of its steps change.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts at d6813974fbee0b99d8c8a043feb9e091da4ee652",
+        "Changed: packages/frame-kit/src/schema/frame.ts, packages/frame-oversized/src/index.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
         "Compared: packages/frame-kit/skills/redraw-from-print/SKILL.md",
-        "Searched: dungeon, helper, additionalLayouts and CONTRACT_VERSION in packages/frame-kit/skills and _artifacts, no match"
+        "Searched: minigame, helper, borderColor, condense, afterTitle and dividerSpan in packages/frame-kit/skills and _artifacts, no match that describes them"
       ]
     },
     "source:packages/frame-m15/src/scheme/config.ts": {
@@ -30029,15 +30035,15 @@
       ]
     },
     "source:packages/frame-m15/src/helper/config.ts": {
-      "fingerprint": "a85d88d1f4cc942d920ecbbc992eca9c682eab8970c639b4f602587673394128",
+      "fingerprint": "36db1c3b1c5d7da955036059e411c39d18eabab88e2e9b0cba2e7446efdabcb1",
       "snapshot": {
-        "packages/frame-m15/src/helper/config.ts": "4e0c663501cd63634d1af4d71bd2b62ab8986768d7a5ffa894b3bc0b9999a4fe"
+        "packages/frame-m15/src/helper/config.ts": "06e40704f267acc2f2e7068796e93066515ddae2d0e9e73c8558fc028a0c729c"
       },
-      "head": "d6813974fbee0b99d8c8a043feb9e091da4ee652",
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
       "outcome": "no-change",
-      "reason": "Part of the new dungeon and helper layouts: their art, config, docs or tests. It changes no field, option or step the skills describe.",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/helper/config.ts at d6813974fbee0b99d8c8a043feb9e091da4ee652",
+        "Changed: packages/frame-m15/src/helper/config.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -30090,6 +30096,1072 @@
       "reason": "Part of the new dungeon and helper layouts: their art, config, docs or tests. It changes no field, option or step the skills describe.",
       "evidence": [
         "Changed: packages/frame-oversized/src/helper/frame.webp at d6813974fbee0b99d8c8a043feb9e091da4ee652",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/artCard/back.webp": {
+      "fingerprint": "d855ee144c01651c60e880aff4d1b46827ee82875fbb7fdf9128ae70515cf169",
+      "snapshot": {
+        "packages/frame-m15/src/artCard/back.webp": "8229f2e4d0f2333d722785d08b9cda7012a1ca07a918b79abb28325a784f9973"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/artCard/back.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/artCard/config.ts": {
+      "fingerprint": "18e5db42462f6dd107e14431cebd3470ac4db7d8c9fb5dd7dbb357717cf8cdfd",
+      "snapshot": {
+        "packages/frame-m15/src/artCard/config.ts": "dfe6c2d16e52ad92af969ab0b2797f18c9d0d2c343716f484d2177ed3511b630"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/artCard/config.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/helper/short.webp": {
+      "fingerprint": "77eafa32ee496ccc7d6f2c979544a9d1af9ee77206068d6893c5794a4c561461",
+      "snapshot": {
+        "packages/frame-m15/src/helper/short.webp": "ee4ac1aaf2a3142f535bd1b7775117b2a35ba9ebc7a992c33b11e50071827ad8"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/helper/short.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/helper/top.webp": {
+      "fingerprint": "14a06e8238a465b380294cf0ea888004a381e3e2bd3054ae575398414c8dc259",
+      "snapshot": {
+        "packages/frame-m15/src/helper/top.webp": "fb185833cd5c68f1f98f094f15689bf8914e47a5948de568d6b6616f0c5720f9"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/helper/top.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/minigame/band.webp": {
+      "fingerprint": "6bcfc0184133f2c3ebf7358ab485521930b976c4088f3250ee851d975f9f27e4",
+      "snapshot": {
+        "packages/frame-m15/src/minigame/band.webp": "8f30b19b57d84da7a24a47cb8bcc026737d1ffb23ca50134b65aeb369c8f5785"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/minigame/band.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/minigame/card.webp": {
+      "fingerprint": "933b9d4d1fb75598e2792152fd3413ee2d814e4c72d4c6b6c46624e7ea1fde8d",
+      "snapshot": {
+        "packages/frame-m15/src/minigame/card.webp": "b613e56b64203128356b83a8ede103fdac3bf73cc79177ed38515b530e95f0aa"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/minigame/card.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/minigame/config.ts": {
+      "fingerprint": "7971b88ec7f8868f7c453779cc6be2f7845ef940232b858fb5e5e767d4cc7d7c",
+      "snapshot": {
+        "packages/frame-m15/src/minigame/config.ts": "ca0c0db5cf2221fb268a88c6c98b84dc345d2689d4683c077cf5408ae65cd09f"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/minigame/config.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/minigame/die.webp": {
+      "fingerprint": "4fa075027faf1dc369e0136d0f857e29fb6b034b104b513921183a91add19cbc",
+      "snapshot": {
+        "packages/frame-m15/src/minigame/die.webp": "99a5db138ec8cffc88d381226e329ef43e9c82f872a0e6d7ed854b89a3463978"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/minigame/die.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/minigame/end.webp": {
+      "fingerprint": "9021017744ca8926149262cda8e0530e7fd5e6bfbf5757d7ca6e22ad29e52065",
+      "snapshot": {
+        "packages/frame-m15/src/minigame/end.webp": "53b8f90d78733f334272528e372a76c9714e2d76166e50b21e146e96f627a25d"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/minigame/end.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/minigame/more.webp": {
+      "fingerprint": "34faa8b6ecafe86abb1f570c47f4c86810f07fdac7eeff4a35f05ee2668c34e5",
+      "snapshot": {
+        "packages/frame-m15/src/minigame/more.webp": "d3d7fcabbda314baf3a90048c2d237bcf198207c4e5c3ac1c86f405f87188013"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/minigame/more.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/minigame/other.webp": {
+      "fingerprint": "cf36e8186b88eeb609eb9e01704a013fbe4f7d68676bcc846721e4b3355b7cea",
+      "snapshot": {
+        "packages/frame-m15/src/minigame/other.webp": "f948b3ea5a63764ab9a56ac0e94d102e041bfce38f108a1c33504883b330946a"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/minigame/other.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/minigame/pack1.webp": {
+      "fingerprint": "d20b9a38c9ef1a079349376f338f75ef986e0d32c367effe43754cf663374423",
+      "snapshot": {
+        "packages/frame-m15/src/minigame/pack1.webp": "2dc2a867b49292b5f670fdcff3ad31895fde63b5ee0f9b3c0903ed4f22e684be"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/minigame/pack1.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/minigame/pack2.webp": {
+      "fingerprint": "f174830e594e577a5971bc12049b02544a4f805cd231f6aa36e18de3ece1ee95",
+      "snapshot": {
+        "packages/frame-m15/src/minigame/pack2.webp": "0cfe4c582b8f8962a0493310471394109be387abbdc3281a93c55702c6cbaf18"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/minigame/pack2.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/minigame/pack3.webp": {
+      "fingerprint": "b2a4903ddf2905a7714677cd46935273ed2f23b8b3537bd3dc90cdd48c9865bc",
+      "snapshot": {
+        "packages/frame-m15/src/minigame/pack3.webp": "45962819306378016d486402270a12a708404fb0a70e1f5e6b69c30a3b25a3e8"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/minigame/pack3.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/minigame/player1.webp": {
+      "fingerprint": "fa52d5e179f803f35e8531205f664a54216c79a98b243f422feac3d1e9dfb004",
+      "snapshot": {
+        "packages/frame-m15/src/minigame/player1.webp": "59923e9adcf5c4d4829ffe6b921d24f70c7795c4ea6d3a7a0c33a347cb79a687"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/minigame/player1.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/minigame/player2.webp": {
+      "fingerprint": "da015912c8ead20644ccd0c4c4ed5819a3ee5e30d3fc21addf499099b2b0b24e",
+      "snapshot": {
+        "packages/frame-m15/src/minigame/player2.webp": "5387547d79070315f8def4f2e468dd502949d854f8a7748e76a485184fbc2f7b"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/minigame/player2.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/minigame/player3.webp": {
+      "fingerprint": "7e2e860371f901efa4afe1958d912bee9de7c944756c512b36da580677eee879",
+      "snapshot": {
+        "packages/frame-m15/src/minigame/player3.webp": "7b45e98b8adaba586ac7b131aded46337b7a4aa86a31280f7e8dfe5cc7e56e51"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/minigame/player3.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/minigame/time.webp": {
+      "fingerprint": "1ed01f20118804fba8bbcdd564b664782646740d7783200f917bfaf16aa60d4a",
+      "snapshot": {
+        "packages/frame-m15/src/minigame/time.webp": "916aa74eab9f868d8ddb3125716578917d063808ac71de33ef978ba5358953c1"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/minigame/time.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/config.ts": {
+      "fingerprint": "964ba628beac843321fa1572607c2e5d20b1b17b4c24d16a89e829489c289aa9",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/config.ts": "046ea1af9493630722df3c13fffd2cfaf073dd832c8492c024b99a3ea8b1392e"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/config.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/regular/a.webp": {
+      "fingerprint": "95559e9bdf3f21f1f563e380a996cea197edb1e5194bd25e2b5e4c58a97a1dbc",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/regular/a.webp": "0a5f139e073173aec16281a81c1371db84fed437885afe6bf5dcf4a54803c43e"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/regular/a.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/regular/b.webp": {
+      "fingerprint": "ade8883113d2b533db1b52a7a6c7cfbeae5a497c4c06da5b5e460637d91e5866",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/regular/b.webp": "09b07e25cb1d372a3ab65f7c827dfcd8b60e68fe1619c15479779e453e757c35"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/regular/b.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/regular/c.webp": {
+      "fingerprint": "dfd397af77113387a723f2f317ff287fc07dc807e67bf12e261779f34efb2be2",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/regular/c.webp": "25eddeb257dcb507026ab50c98f0075e14b54d422c06528845077b5f910ab6c0"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/regular/c.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/regular/g.webp": {
+      "fingerprint": "19981c7c99a735a6aabdcd756cdb3d7281b75bc8f3c500991acfc7f753ad0a78",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/regular/g.webp": "bfe473215f2fc05838827d5515922d5af9c98383e85b90ad226bd1710d54da4c"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/regular/g.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/regular/index.ts": {
+      "fingerprint": "f912d7b3612e8c2727666c4205135402b3361a070fdb729a3b27cb2dae6d2a6a",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/regular/index.ts": "34bf437019abc25ba26f1b40a8f2e36a76a8684851b1348630cb066c688a6406"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/regular/index.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/regular/m.webp": {
+      "fingerprint": "5ca8b620a2de39aafd732c28745cc383aa5d306f37b64d085afd84d4197a62ef",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/regular/m.webp": "e10c831912ff4bdbc2e226527b19b3662dab0afabd7b0152308349c96bb6988b"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/regular/m.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/regular/masks/index.ts": {
+      "fingerprint": "0a87175cbcfeaf2178b2746dc9293e1086d19081364d2c3e7c3bbcfe9fa47dee",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/regular/masks/index.ts": "171314455d19d3abd42090075aa56dc0a2f5cc63392b8a9cc1b8c4dd992909c1"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/regular/masks/index.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/regular/masks/nickname.webp": {
+      "fingerprint": "6097b6dad55f430e46aca07d3d3d9083a5f007127ccad990d60fd565424754d4",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/regular/masks/nickname.webp": "605ba93bf6787c520e4884ef2cfc72b0f4197ec763ca824b8b1b546e4ae14ccd"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/regular/masks/nickname.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/regular/masks/pinlines.webp": {
+      "fingerprint": "472953c1abf63bdfe93a07526a93ea23830efe5795223d48ca60c106459c125b",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/regular/masks/pinlines.webp": "40dbea273e2cff960689da9f6ebd756e8ce319a364f16a13eee04676df69e747"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/regular/masks/pinlines.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/regular/masks/title.webp": {
+      "fingerprint": "ed87eadee0efdfa0cc4b88dd08aedb104c917c42058b6920207349e9224e9b0d",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/regular/masks/title.webp": "b89ae7a8d58ed775b927aabca9840ce370a9489f6486c250798cf466d440e561"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/regular/masks/title.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/regular/masks/titleAndType.webp": {
+      "fingerprint": "22cb9e04e12aeeec85a60f5118f488fa76c097efa0770db9dd54f192586b6bf5",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/regular/masks/titleAndType.webp": "113a50085ced4cb534842f9af5c16abf85ad3de0e2b1a52dbebca0b1086e2b92"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/regular/masks/titleAndType.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/regular/masks/type.webp": {
+      "fingerprint": "d53ed52b9ee85d0a6fb99286bd8ee364deed7bd3158f653d69c69ae9c03dbe4f",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/regular/masks/type.webp": "6c4ef4f8287ba0ca6907b1ceb932212a16c28a30812d96d769ee6342cb5bb657"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/regular/masks/type.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/regular/r.webp": {
+      "fingerprint": "d193353f27ca3cdb8a2a58779f1501d075d62b79c97f0eac0b18d12bb221f414",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/regular/r.webp": "dca7b3152ca4bada151440a5d3187741778df4460050c5acbad6d2769d2fce96"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/regular/r.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/regular/u.webp": {
+      "fingerprint": "b253830e9420123875e74830c1f50de225c5b3b31b2f795ff865c798ad33e48c",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/regular/u.webp": "24012f93782cf9995a76c632ac76324cd9e5eaec0395bbdc9818a9a4934519e5"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/regular/u.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/regular/w.webp": {
+      "fingerprint": "b844ef97e423dadb50dbc16b5926a035dfe45a55dbbac38a8223d8f36f442423",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/regular/w.webp": "76f6ceae6b2a355c3f6e7016cc617b45aba296ff69a0203c8fc55e600cb657f6"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/regular/w.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/tall/a.webp": {
+      "fingerprint": "ad4ff050d684ba7c3e1af8022182a3978ec29bc24be2c99a0241d0474303159b",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/tall/a.webp": "f1cf4638b1a8eb00ac37fb45c42a239a9de87932352bd7bdb63e31ca0a9089ef"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/tall/a.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/tall/b.webp": {
+      "fingerprint": "afa04f8b591d8babbf4b83b70a19ddcfbaa5e43ec4df737d6fd8978475f2403e",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/tall/b.webp": "1514413631cfe3f697ee6c15769f42198a68ada2734cc328033208b5e1be79b8"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/tall/b.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/tall/c.webp": {
+      "fingerprint": "a7cfdd351cb08f5260220873081c9f5c1a7cca770141c0d20dcda34de516d4c7",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/tall/c.webp": "8d919ffd8b869492723a4242748e59b818cc7f48c7cc995695e03c2e0b47ecd0"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/tall/c.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/tall/g.webp": {
+      "fingerprint": "ed0920ede705b301e240c3e6cbb57aa1429ac4b9eec3e58e4dda7563fc68c54e",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/tall/g.webp": "d8e6f86353fa797c6635c055093d64b70adbede5d5d0b959206386c886481dff"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/tall/g.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/tall/index.ts": {
+      "fingerprint": "89c1b65f370edb8aa0b6f60e0286c93b89238abf0eb6f247d307da9fb28cfbb3",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/tall/index.ts": "34bf437019abc25ba26f1b40a8f2e36a76a8684851b1348630cb066c688a6406"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/tall/index.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/tall/m.webp": {
+      "fingerprint": "b129f425f39e880539999bccda1bedf25c72ce5a2dca5f88917f91b905d188e5",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/tall/m.webp": "3cc7ac8f5474eeaf100d9433d099af9a0184c18f88f9270c6baffc9d7b7d9be3"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/tall/m.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/tall/masks/index.ts": {
+      "fingerprint": "ca86a6e903783aca59e0d0f878bab0dbe15339f5f5cf62583f3e5ca5484da4d1",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/tall/masks/index.ts": "171314455d19d3abd42090075aa56dc0a2f5cc63392b8a9cc1b8c4dd992909c1"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/tall/masks/index.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/tall/masks/nickname.webp": {
+      "fingerprint": "b39e3e4d0f351c99bced2bc386ac1a2fa1766dcc832e89d67fd0ca2381ae34d3",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/tall/masks/nickname.webp": "082bb6cfba4775b27807e9a1357d6b7e36d7a1585c1bd6d4dc1fa8e1349b96c4"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/tall/masks/nickname.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/tall/masks/pinlines.webp": {
+      "fingerprint": "7ce2f2a4ccd52ff20a9707b09b126e2b2978fe6f12eee993b00e06a195d19d34",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/tall/masks/pinlines.webp": "9050ca96c0b1c00f7f0f37fecc0791c46d0e48a24d70a922aa197b16dc3913f5"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/tall/masks/pinlines.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/tall/masks/title.webp": {
+      "fingerprint": "0f646f221aa29199cc56c86d2972a84bd899b2339113a494d56317e6294e85a5",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/tall/masks/title.webp": "7ef0c620e9d513b40410a163fa506843592ea1cf8ae2e01284f649dd1db50c32"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/tall/masks/title.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/tall/masks/titleAndType.webp": {
+      "fingerprint": "914d07050aa4b6b048bd5629a845b548eeb57f1fd9af6d9b4c58d574a9ae7159",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/tall/masks/titleAndType.webp": "9d146bf51b19aaa6da7efbb60ac5a3ba1fe237e3743f334f42e7c21363224a4e"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/tall/masks/titleAndType.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/tall/masks/type.webp": {
+      "fingerprint": "6904ad61574aa70fcd8a4ed1ac6d0d705f0f830eef1d59ffc8fac638dc62d0ad",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/tall/masks/type.webp": "1ca3d21dae8fde06d8af81e4411dd804b99c4bf9dc3173b846bbca0b0342c3e6"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/tall/masks/type.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/tall/r.webp": {
+      "fingerprint": "6b59efb8280d41c361d8f01cd44fb140f0bc3ff737d4031bc06125edf27f8cff",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/tall/r.webp": "b52119e471f7666ed44b21561fb1b665c5beb5fd4d828297f6438e8f886a335f"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/tall/r.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/tall/u.webp": {
+      "fingerprint": "30bf3e38893a0a4c102ed2c741e5f4552b6681edc411a44928fc323f2005b506",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/tall/u.webp": "ba01d8d5ceaf9bd138ec3dfeddca774dc356c5a37491203402b77793f8a45197"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/tall/u.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/token/tall/w.webp": {
+      "fingerprint": "0b5e96f30a0e352b2859d6fb4d4511bda57f0a24432b6123b3b9a79cd62415e7",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/token/tall/w.webp": "dff75a9b4d8a1eaa39dec779b6655a2be3891828d80f1eef5896a4aa39f27d37"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/token/tall/w.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/draft/a.webp": {
+      "fingerprint": "73d4ac0d36d06828bdfe395832d6241ceee5606e3344b59f756d0cd78dbafabb",
+      "snapshot": {
+        "packages/frame-m15/src/regular/draft/a.webp": "a4f4c83f280e2df522d9be983e134f5b38056d6b39cc98d5a624447ddc1f364b"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/draft/a.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/draft/b.webp": {
+      "fingerprint": "965027b7258c677df8f23f1753bdd2e9ef320deb639f1356114c98279b38b84f",
+      "snapshot": {
+        "packages/frame-m15/src/regular/draft/b.webp": "e90056a07159d4a0a56a2ce128d334f3efa38b87bd163790aa349971b8ad4666"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/draft/b.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/draft/g.webp": {
+      "fingerprint": "742121a51f34307fdf02289a1411329d329251b6ca07f2fabdd651431b0d7e5d",
+      "snapshot": {
+        "packages/frame-m15/src/regular/draft/g.webp": "5ac8412104c69beff8d1fbebd06609c2bc9a7393a61b1e5bdcd3c854caea2359"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/draft/g.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/draft/index.ts": {
+      "fingerprint": "071907041505c34a4be44f4e7c8c079607dcb14dd898aefaf1f595997195660d",
+      "snapshot": {
+        "packages/frame-m15/src/regular/draft/index.ts": "a501c1764d352e6a7528fbc780736219cd06c5c399d22f73ba2ccd690f35cfcb"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/draft/index.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/draft/m.webp": {
+      "fingerprint": "a0eb8928506add2dacb2dab8c7f8173f7eb299a5d801aed406764afd7b60ec3e",
+      "snapshot": {
+        "packages/frame-m15/src/regular/draft/m.webp": "daf5f185ee9deaab1349d63c0df6c0604d0015e14d33b64b5717ab4f25d1d432"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/draft/m.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/draft/r.webp": {
+      "fingerprint": "fd370a75659c2473e88b4a565536c823b5b13666a2f96b57fa24f5ce6dc8a516",
+      "snapshot": {
+        "packages/frame-m15/src/regular/draft/r.webp": "bcd4f80f9944a8bf022d89a1f9b293a64e4f1667d4d3d0ea159e5a4dd8198be3"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/draft/r.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/draft/u.webp": {
+      "fingerprint": "42104e67bfc988fd91de3ffdea4288f56f8e075580f2be98e85930b4d113aef5",
+      "snapshot": {
+        "packages/frame-m15/src/regular/draft/u.webp": "af6813ab3212af35b8738cac8ad2e5fb7d5f9f02ca9c0a8d4f58b6f9074acc9b"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/draft/u.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/draft/w.webp": {
+      "fingerprint": "75d83e90e0eec760ccc5d8fc87159d30bf8453d34d9c1dad6a2cf1a59f6ce08c",
+      "snapshot": {
+        "packages/frame-m15/src/regular/draft/w.webp": "1dba5d390c00f6100022b801187cf72f0c8fcef297fe58b71c0a0a95c1fa11ef"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/draft/w.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/spree/a.webp": {
+      "fingerprint": "0e56041b0c85efade6c5b5455d25bfe905ec9486f6a74d2a25f5d7f3918f5bc6",
+      "snapshot": {
+        "packages/frame-m15/src/regular/spree/a.webp": "2da84b2288dd49daa0d4104b9f38e4e0c88209082f5d134db93b3000bc946eb5"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/spree/a.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/spree/b.webp": {
+      "fingerprint": "a78284a6bd0dbb760e9452cefd7191d7877ee68592e88970930ddeac5997e535",
+      "snapshot": {
+        "packages/frame-m15/src/regular/spree/b.webp": "ed3b3beb03243437254210f695ed86f6757d460c4764b598d196ad7d340c68d3"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/spree/b.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/spree/g.webp": {
+      "fingerprint": "fa5a2714e5b2664fe5e448373e2b357af1c54ea5e4555bf0cfb9d0ec44f2f808",
+      "snapshot": {
+        "packages/frame-m15/src/regular/spree/g.webp": "99db5c911927db73f000a72cea6a9ca5f7aed7af2cfe9f233f5b4f5f7a8a1c2d"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/spree/g.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/spree/index.ts": {
+      "fingerprint": "4b8f800a4d4fde33255c0d6b17f9697bffb1514d6e767589bc5b1fcdf8c6e855",
+      "snapshot": {
+        "packages/frame-m15/src/regular/spree/index.ts": "a501c1764d352e6a7528fbc780736219cd06c5c399d22f73ba2ccd690f35cfcb"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/spree/index.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/spree/m.webp": {
+      "fingerprint": "01c62b92fcf191eae07de4701887e0be3700df08b6f4cbcb0383be5ed30a342e",
+      "snapshot": {
+        "packages/frame-m15/src/regular/spree/m.webp": "832fb390755a42125954f548eb3b401c2d9d4607c349d1e29529d685ebd30c82"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/spree/m.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/spree/r.webp": {
+      "fingerprint": "911e4d856eea93cf2f9c7fa9eb375e74a83fad762b7d7515809ee7da184255b3",
+      "snapshot": {
+        "packages/frame-m15/src/regular/spree/r.webp": "77025ac2820b108e6fae8208e4d9629783c52ea3d38fe7d9779e0ad2d9812ef3"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/spree/r.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/spree/u.webp": {
+      "fingerprint": "b66d231fa82d14e3ff2cd3add82fac8106cfb17ffaaf0c12df0deb0abfccc674",
+      "snapshot": {
+        "packages/frame-m15/src/regular/spree/u.webp": "73e9226b51aa08dca945f7e065935ce9d2bc2356ea2737fe99c878618962533d"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/spree/u.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/spree/w.webp": {
+      "fingerprint": "51191c2cf56170bbc27024f740ef65df56f4d3c93984b0872335431a7d43798b",
+      "snapshot": {
+        "packages/frame-m15/src/regular/spree/w.webp": "d4ba064e2d47870ff2957c3a054d0d0a469db8a58a6460e3f73ac187b12e512b"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/spree/w.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/ring/back.webp": {
+      "fingerprint": "073b4e284e2c59ab1a4aa5bf85d10048e973b440e02f157d415ae1363018b00f",
+      "snapshot": {
+        "packages/frame-m15/src/ring/back.webp": "0bca49af8bf383e7793ba74a5d364fe457da9ab9d9c3150a527573ac56181c7e"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/ring/back.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/ring/config.ts": {
+      "fingerprint": "768d2363fc5d51680c1313aa1a9ac0df0f25f0dbb4e34e4b439290fb39769b83",
+      "snapshot": {
+        "packages/frame-m15/src/ring/config.ts": "4ca6bf2175936e17b5ff50c9e268b90095b3ab38378e486263db7b86e3c12ca1"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/ring/config.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/ring/divider.webp": {
+      "fingerprint": "015ad1aec847d2e25fe93fe8fd7b7afc8d3e2d3452b1d2af4b4805201b2d1942",
+      "snapshot": {
+        "packages/frame-m15/src/ring/divider.webp": "b5864b4d99e932cc27aa2a732c006bb004abcad7b44a706d63b7d25f33d64f1f"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/ring/divider.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/ring/front.webp": {
+      "fingerprint": "085f53a7bdd2b257d547acfc064a0d1c173365d42bfc8693d219c7d657a8e260",
+      "snapshot": {
+        "packages/frame-m15/src/ring/front.webp": "274f88d3f47d5ca69784d8cb92a35018ea71adf3d72f3b04d83e5e2551bbf21d"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/ring/front.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/ring/open.webp": {
+      "fingerprint": "46072a97b4e7181df55dacee2bf7b6a2ad86d60b642d6dee64a891680a7ca249",
+      "snapshot": {
+        "packages/frame-m15/src/ring/open.webp": "9fb825b4f9c51a066c3f16ab56b087e7023fac872ae30b68f46c66a8b7dbf28d"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/ring/open.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/theme/2020-border.png": {
+      "fingerprint": "4d98d8c9e818fb327da95aa9093be03f3627cdf1e3b4f731eaf7b222f79288ea",
+      "snapshot": {
+        "packages/frame-m15/src/theme/2020-border.png": "455724ba06c5d83b90187161d690560f8c296eacbfab79e56b6096b79d91d809"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/theme/2020-border.png at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/theme/2020-no-border.png": {
+      "fingerprint": "4266a02d14be53ed23e6173de052fefe9ad0403d7b66beedf757bc669073fed7",
+      "snapshot": {
+        "packages/frame-m15/src/theme/2020-no-border.png": "8722762ae7624866d23bf1da331318d8c30bddcb8eab09b074d45ea8f4b85c99"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/theme/2020-no-border.png at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/theme/2020.webp": {
+      "fingerprint": "ed7aaa0e91c58266be78a35e3295b3ca57ce076b624a6a6cd2681d0ed42ba5ee",
+      "snapshot": {
+        "packages/frame-m15/src/theme/2020.webp": "51833ca29004425c999e829d6d009dc4012348a6d15203290bcd0584930e86a0"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/theme/2020.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/theme/config.ts": {
+      "fingerprint": "3c6ddc2fe8fdeeb7fc28ebfe9aa73c14af9489946e919af21735ffde63806b89",
+      "snapshot": {
+        "packages/frame-m15/src/theme/config.ts": "b48dfa233fe60580b2ec5d332adacbc29693446f42a9f6f84e621ec1efaeab64"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/theme/config.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/theme/plain-border.png": {
+      "fingerprint": "770323829432156cdc0d9af7460609b11624981cd9b477dcf5a2b6b35f0876fe",
+      "snapshot": {
+        "packages/frame-m15/src/theme/plain-border.png": "fe527f65365134959f6e5736cf79dd10deb1a175e88eaacf4bd79a4f1c50c22f"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/theme/plain-border.png at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/theme/plain-no-border.png": {
+      "fingerprint": "00a637db1a1b9c8b9efd6c5cce64cf6e0e5af7080915208f5b4e46d865b5852a",
+      "snapshot": {
+        "packages/frame-m15/src/theme/plain-no-border.png": "6597f63db44ffa5015fc4fcb8b60a53ba8d5422dd6b589e03248acd60b6aa78a"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/theme/plain-no-border.png at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/theme/plain.webp": {
+      "fingerprint": "6d9ec6f53a568077835e133f6f1ab1a122a4becdb11316ada18c4a2cf39f3769",
+      "snapshot": {
+        "packages/frame-m15/src/theme/plain.webp": "1b0a8825b7e40ef288806bcd0db63f1a4bd19a127ed09cb920aceab47c22da1a"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/theme/plain.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/theme/tagline-border.png": {
+      "fingerprint": "8bcfef61debf3935a7c2d23c656289cdd4f919149cacc5b8601cc831b72bea3f",
+      "snapshot": {
+        "packages/frame-m15/src/theme/tagline-border.png": "fe527f65365134959f6e5736cf79dd10deb1a175e88eaacf4bd79a4f1c50c22f"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/theme/tagline-border.png at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/theme/tagline-no-border.png": {
+      "fingerprint": "3e3f87751e8afac244f9db71d669ee6a7caff59367590dc17000958f72ca1171",
+      "snapshot": {
+        "packages/frame-m15/src/theme/tagline-no-border.png": "6597f63db44ffa5015fc4fcb8b60a53ba8d5422dd6b589e03248acd60b6aa78a"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/theme/tagline-no-border.png at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/theme/tagline.webp": {
+      "fingerprint": "6e0e489c4f44127ff82ad945b9ce90a631146c7dec78f007ade7cf9b6237b00d",
+      "snapshot": {
+        "packages/frame-m15/src/theme/tagline.webp": "98a91c6c70c708cb46359f21b3ce8f0bd85586656673e036c579e3265507b8b2"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/theme/tagline.webp at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/icons/back/waxingandwaningmoondfc.png": {
+      "fingerprint": "f2f5fbedd8656d51c9e36b540b921b2a838cba7e80d3de099a679e47590c4dda",
+      "snapshot": {
+        "packages/frame-m15/src/transform/icons/back/waxingandwaningmoondfc.png": "94288ca44da1678cb9542d4c4c6e4e04f4463dbd6f77a308fd440bf72694559c"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/icons/back/waxingandwaningmoondfc.png at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+        "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/icons/front/waxingandwaningmoondfc.png": {
+      "fingerprint": "5e75c7870810dd5c21f5b13067714cfc6d9d8eb90cc2f4527fc1459e7c74036b",
+      "snapshot": {
+        "packages/frame-m15/src/transform/icons/front/waxingandwaningmoondfc.png": "e94ecd06a7e7d746933f2196b120bbf49912fb4120d8d0d0509072e0b72eddf7"
+      },
+      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "outcome": "no-change",
+      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/icons/front/waxingandwaningmoondfc.png at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
         "Compared: packages/frame-kit/skills"
       ]
     }
