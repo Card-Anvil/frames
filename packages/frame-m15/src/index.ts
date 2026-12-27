@@ -26,7 +26,11 @@ import {
   emblemSymbolLayoutConfig,
 } from "./emblem/config";
 import { flipLayoutConfig } from "./flip/config";
-import { helperLayout } from "./helper/config";
+import {
+  alternateHelperLayouts,
+  helperCardSettings,
+  helperLayout,
+} from "./helper/config";
 import helperFrame from "./helper/frame.webp";
 import { hostLayoutConfig } from "./host/config";
 import { levelerLayoutConfig } from "./leveler/config";
@@ -181,6 +185,12 @@ const withThemeCardCollector = (layout: LayoutConfig) =>
     omit(defaultCollectorInfoBounds, ["overrides"]),
   );
 
+const withHelperCollector = (layout: LayoutConfig) =>
+  withCollectorInfoDefaults(
+    layout,
+    omit(defaultCollectorInfoBounds, ["overrides"]),
+  );
+
 export const sagaSettings = {
   useNyxBorder: {
     type: "boolean",
@@ -319,10 +329,10 @@ export const m15Frame = {
         dungeonLayout(dungeonFrame),
         omit(defaultCollectorInfoBounds, ["overrides"]),
       ),
-      helper: withCollectorInfoDefaults(
-        helperLayout(helperFrame),
-        omit(defaultCollectorInfoBounds, ["overrides"]),
-      ),
+      helper: withHelperCollector({
+        ...helperLayout(helperFrame),
+        templateSettings: helperCardSettings,
+      }),
       theme_card: withThemeCardCollector(themeCardLayoutConfig),
       art_series: artCardLayoutConfig,
       conspiracy: withCollectorInfoDefaults(
@@ -427,6 +437,19 @@ export const m15Frame = {
         Object.entries(alternateThemeCards).map(([name, { theme_card }]) => [
           name,
           { theme_card: withThemeCardCollector(theme_card) },
+        ]),
+      ),
+      // Named by the helper card layout's own setting, or for a set.
+      "Tall Box": {
+        helper: withHelperCollector({
+          ...helperLayout(helperFrame),
+          templateSettings: helperCardSettings,
+        }),
+      },
+      ...Object.fromEntries(
+        Object.entries(alternateHelperLayouts).map(([name, helper]) => [
+          name,
+          { helper: withHelperCollector(helper) },
         ]),
       ),
       // Named by the art card layout's own setting.
