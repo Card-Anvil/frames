@@ -62,6 +62,8 @@ const EXEMPT_FIELDS: Readonly<Record<string, string>> = {
   lineSpacing: "newer than the frame-kit the template pins",
   justify: "newer than the frame-kit the template pins",
   keepColors: "newer than the frame-kit the template pins",
+  borderColor: "newer than the frame-kit the template pins",
+  matchBorder: "newer than the frame-kit the template pins",
   stickerConfig: "newer than the frame-kit the template pins",
   titleEnd: "newer than the frame-kit the template pins",
   fromBottom: "newer than the frame-kit the template pins",

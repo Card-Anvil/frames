@@ -652,7 +652,10 @@ the layout paints whatever else it wants over it.
   which of a multicolor card's colors, and `showWith: "powerToughness"` draws it
   only on a card with power and toughness. One with **`keepColors`** is drawn in
   its own colors instead, for a piece of the art a setting swaps, such as a
-  jewel; an older app paints it in its `color`.
+  jewel; an older app paints it in its `color`. One with **`matchBorder`** takes
+  the border's color, for a shape that carries the border on over the frame art.
+- A layout printed with a border of another color says so with
+  **`borderColor`**. It is the border until the user picks a color of their own.
 - A name or type line printed wider than its font has **`stretch`** on its box:
   `1.4` is two fifths wider at the same height. A line too long for its box loses
   the stretch first, and only then shrinks. On a `rules` or `flavor` box,

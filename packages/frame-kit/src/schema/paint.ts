@@ -116,6 +116,12 @@ export const TintedImageSchema = z.object({
    * then what an app older than contract 1.37 paints it.
    */
   keepColors: z.boolean().optional(),
+  /**
+   * Painted the color of the card's border where it has one of its own, picked
+   * or the layout's `borderColor`: a shape that carries the border on over the
+   * frame art. `color` is what it is painted otherwise.
+   */
+  matchBorder: z.boolean().optional(),
   /** Drawn only on a card with power and toughness, as the P/T is. */
   showWith: z.literal("powerToughness").optional(),
   /**
