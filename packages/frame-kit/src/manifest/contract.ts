@@ -21,8 +21,9 @@ import { FrameSchema } from "../schema/frame.js";
  *   it can't draw one with the frame, and sets a name as wide as its font is.
  *   Also the optional `borderColor` on a layout, the border it has until the user
  *   picks one, and `matchBorder` on a tinted image, which is painted the
- *   border's color. An older app keeps the frame art's own border, and paints the
- *   image in its `color`.
+ *   border's color, and `back` in a condition, for something on one face of a
+ *   card. An older app keeps the frame art's own border, paints the image in its
+ *   `color`, and draws what is meant for one face on both.
  * - 1.41: added dungeons: the `dungeon` layout, and the optional `dungeonConfig`
  *   on a layout, which holds the textures its map is made of, the colors they
  *   can have, and where the map goes. An older app leaves the layout out, so it
