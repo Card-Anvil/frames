@@ -26,7 +26,7 @@
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "a64be98e3d666a5947ae2ea7feb12ca4dc027af264c53ff73d70cbd49e2e199f",
+      "fingerprint": "76f8da8915dc11fe6d68562bc5b520bb57f9e5ddc4e8f731b94fbeefe5d67f79",
       "snapshot": {
         "_artifacts/domain_map.yaml": "3b8090731fd8276ebcd564719eb14b05311fe2da96193db43ed526eb825609d4",
         "_artifacts/skill_spec.md": "43aeebf633ede058517f6e1b8ea6aa788522fc730cf775017eb8a9d04e5e061b",
@@ -49,18 +49,18 @@
         "packages/frame-kit/src/cli/psd/recipe.test.ts": "a00c0a2b9431f33a5d22baeb384aea83e09450662d13959d56e060530f708bc3",
         "packages/frame-kit/src/cli/psd/recipe.ts": "346f1f5336661f92d1c028e4717e029d85e39e9b2c02f08244a03b3b03dd597b",
         "packages/frame-kit/src/layout/frameLayers.ts": "068f69a7f01061b8b931a810a22f427afbf4851e41509dfba419206736d01f3a",
-        "packages/frame-kit/src/schema/frame.ts": "1fefd284fde3594935e0c43f93749799e0582e028ea94bc5ca72f065beb4cb2b",
+        "packages/frame-kit/src/schema/frame.ts": "bb2d8fafad43ce127fc8f950dc64ad8eb8a155d58cf71cea38aaa7d546fe897d",
         "packages/frame-m15/src/planar/config.ts": "e57924b1e8598eeae1c422a2eea061ca8ac2c31da354a7e0aa64e4f0365e64ea",
         "packages/frame-m15/src/planar/layouts.ts": "6fabfc0ba91c740ac08d4e59b384862b44d6f9dc561ac8adcebcd10f10913461",
         "packages/frame-oversized/src/index.ts": "d1180cd57d17292e6e63aee35a519162204166cc48f57243f47882db0510b9b5"
       },
-      "head": "01a12b7642897fba00137a34906bbc6acf8afa39",
+      "head": "d2674652e11e7b125ae1454974618f235673d52a",
       "outcome": "no-change",
-      "reason": "The scripts gain an option and a warning. The skill's scope and workflow stay as planned.",
+      "reason": "Only the comment on badgeColor changed in the schema: it now says the costs turn black on a light badge. The skill never mentions badgeColor or the color of loyalty costs.",
       "evidence": [
-        "Compared: packages/frame-kit/skills/redraw-from-print/SKILL.md at 01a12b7642897fba00137a34906bbc6acf8afa39",
-        "Compared: packages/frame-kit/skills/redraw-from-print/scripts/compare.py",
-        "Compared: packages/frame-kit/skills/redraw-from-print/scripts/outline.py"
+        "Changed: packages/frame-kit/src/schema/frame.ts at d2674652e11e7b125ae1454974618f235673d52a",
+        "Compared: packages/frame-kit/skills/redraw-from-print/SKILL.md",
+        "Searched: badgeColor in packages/frame-kit/skills, no match"
       ]
     },
     "source:.prettierignore": {
@@ -6704,15 +6704,15 @@
       ]
     },
     "source:packages/frame-m15/src/index.test.ts": {
-      "fingerprint": "ea98f9c81f701c8237029c7c87b002a6e2f4922a6852bbbd76409972500ce85f",
+      "fingerprint": "c91f5a33f971a400a9b059ceeb6ffb987bd89551a6a124bff18ccd762781d1b0",
       "snapshot": {
-        "packages/frame-m15/src/index.test.ts": "0fa2a06db241457fcbc446c600f5f73051a29b48dda8b9c1e5834b96e5b5a13b"
+        "packages/frame-m15/src/index.test.ts": "df320686d6d031c1e72e83dbdd487fc5b93d2e6ee9aeb9faf4ae11d3fa1b9f7d"
       },
-      "head": "01a12b7642897fba00137a34906bbc6acf8afa39",
+      "head": "d2674652e11e7b125ae1454974618f235673d52a",
       "outcome": "no-change",
-      "reason": "A review fix to one frame's art, a text size or its test. It changes no field, option or step the skills describe.",
+      "reason": "A review fix to one layout's boxes or a sticker's cut-out, or the test of it. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.test.ts at 01a12b7642897fba00137a34906bbc6acf8afa39",
+        "Changed: packages/frame-m15/src/index.test.ts at d2674652e11e7b125ae1454974618f235673d52a",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -25599,7 +25599,7 @@
       ]
     },
     "skill:packages/frame-kit/skills/redraw-from-print/SKILL.md": {
-      "fingerprint": "f8e5a44d65cf0789378c153628339d9fdc850ef7ae276a0b0f5d972ff9b758e0",
+      "fingerprint": "4f936f1c0b1ac86ec4af470d5c3d4e363f685af21906172dcce120f0a7f3bb7c",
       "snapshot": {
         "packages/frame-kit/skills/redraw-from-print/SKILL.md": "152434816fe637fd8f362ec99ff6cc08ad0887e793be301baae63a0697c167a9",
         "packages/frame-kit/skills/redraw-from-print/references/textures.md": "9b78d171ac711d4125f3c63d9381463ee64691cc2b13e9a4a8c3aac4075b695f",
@@ -25607,18 +25607,18 @@
         "packages/frame-kit/skills/redraw-from-print/scripts/outline.py": "77282621ff99c5673ed2330b80c79250030b5a228b17f9173fe597b666cc89ea",
         "packages/frame-kit/skills/redraw-from-print/scripts/selftest.py": "33c0d20f6af463eb5479c03432c421243a64f485a90bd60372fe0e2892bab5b3",
         "packages/frame-kit/skills/redraw-from-print/scripts/stack_scans.py": "db9bf67baa1654a55bb07a1c804e7281bcc3dbb40c94da69307a76a086b7eb1a",
-        "packages/frame-kit/src/schema/frame.ts": "1fefd284fde3594935e0c43f93749799e0582e028ea94bc5ca72f065beb4cb2b",
+        "packages/frame-kit/src/schema/frame.ts": "bb2d8fafad43ce127fc8f950dc64ad8eb8a155d58cf71cea38aaa7d546fe897d",
         "packages/frame-m15/src/planar/config.ts": "e57924b1e8598eeae1c422a2eea061ca8ac2c31da354a7e0aa64e4f0365e64ea",
         "packages/frame-m15/src/planar/layouts.ts": "6fabfc0ba91c740ac08d4e59b384862b44d6f9dc561ac8adcebcd10f10913461",
         "packages/frame-oversized/src/index.ts": "d1180cd57d17292e6e63aee35a519162204166cc48f57243f47882db0510b9b5"
       },
-      "head": "01a12b7642897fba00137a34906bbc6acf8afa39",
-      "outcome": "updated",
-      "reason": "Step 7 now says that see-through art is refused and that --over scores it on a background. Read against compare.py and outline.py as they are now, and the self-test passes with seven new checks.",
+      "head": "d2674652e11e7b125ae1454974618f235673d52a",
+      "outcome": "no-change",
+      "reason": "Only the comment on badgeColor changed in the schema: it now says the costs turn black on a light badge. The skill never mentions badgeColor or the color of loyalty costs.",
       "evidence": [
-        "Compared: packages/frame-kit/skills/redraw-from-print/SKILL.md at 01a12b7642897fba00137a34906bbc6acf8afa39",
-        "Compared: packages/frame-kit/skills/redraw-from-print/scripts/compare.py",
-        "Compared: packages/frame-kit/skills/redraw-from-print/scripts/outline.py"
+        "Changed: packages/frame-kit/src/schema/frame.ts at d2674652e11e7b125ae1454974618f235673d52a",
+        "Compared: packages/frame-kit/skills/redraw-from-print/SKILL.md",
+        "Searched: badgeColor in packages/frame-kit/skills, no match"
       ]
     },
     "source:packages/frame-m15/src/scheme/config.ts": {
@@ -26441,15 +26441,15 @@
       ]
     },
     "source:packages/frame-m15/src/vanguard/layouts.ts": {
-      "fingerprint": "156e723ea4117a520e42c81ef83f5c8f9cb649927204566097808759beee631b",
+      "fingerprint": "92c10e91cbdc5b70f9e2a775f4e149c6620e07ae89fb7ff4c13c69eee5f5b566",
       "snapshot": {
-        "packages/frame-m15/src/vanguard/layouts.ts": "313951920d3ac077ea77398f6988d23dcaee201b07a3e483720cedaad2681100"
+        "packages/frame-m15/src/vanguard/layouts.ts": "78ca848d56443baced0a3e9f36aebf655a4a0087bb388e13c79b6fa26c7fadc1"
       },
-      "head": "b920d4e0f999158eaaeccde8b49456f6c006fadb",
+      "head": "d2674652e11e7b125ae1454974618f235673d52a",
       "outcome": "no-change",
-      "reason": "The contract's new fields are documented in the README and schema, which the skills point to and don't restate. The vanguard layouts and art are an example of what redraw-from-print describes, and change none of its steps.",
+      "reason": "A review fix to one layout's boxes or a sticker's cut-out, or the test of it. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/vanguard/layouts.ts at b920d4e0f999158eaaeccde8b49456f6c006fadb",
+        "Changed: packages/frame-m15/src/vanguard/layouts.ts at d2674652e11e7b125ae1454974618f235673d52a",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -27065,15 +27065,15 @@
       ]
     },
     "source:packages/frame-m15/src/stickerSheet/art/sld-337-1.webp": {
-      "fingerprint": "a278ecf3a3859254889c13656590d6d1d83d18fb1de4ae510a4466b602099e55",
+      "fingerprint": "362ff23b1272f4a22b411e61c753db6e5420e3a0856147e6d4d8cd8491665c56",
       "snapshot": {
-        "packages/frame-m15/src/stickerSheet/art/sld-337-1.webp": "d6c0c9866d230e46495dd62f8fc991c269d5a020ed649dbef6c58f308cc15432"
+        "packages/frame-m15/src/stickerSheet/art/sld-337-1.webp": "ca0faa71b41e558b89b6a981bfedaad88f49e9289234a60b43062059aed0c844"
       },
-      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "head": "d2674652e11e7b125ae1454974618f235673d52a",
       "outcome": "no-change",
-      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "reason": "A review fix to one layout's boxes or a sticker's cut-out, or the test of it. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/stickerSheet/art/sld-337-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Changed: packages/frame-m15/src/stickerSheet/art/sld-337-1.webp at d2674652e11e7b125ae1454974618f235673d52a",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -27247,15 +27247,15 @@
       ]
     },
     "source:packages/frame-m15/src/stickerSheet/art/sunf-1-1.webp": {
-      "fingerprint": "fdc1dd45f225e59a0c6238d82c5574d62405a14bd9790d70aec703127ab3b8b4",
+      "fingerprint": "c91c2eb7340f7b5d10101e9f027ac909a1438faefb7dcd26e863c8f445c2367f",
       "snapshot": {
-        "packages/frame-m15/src/stickerSheet/art/sunf-1-1.webp": "aef175eabcec4155ec1cdfe00a183c26138cd0ef6dbcbfa8793d03e162df8500"
+        "packages/frame-m15/src/stickerSheet/art/sunf-1-1.webp": "95174e8beae616083a8619510309cf36a75c083ccab8b122489602426a83c028"
       },
-      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "head": "d2674652e11e7b125ae1454974618f235673d52a",
       "outcome": "no-change",
-      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "reason": "A review fix to one layout's boxes or a sticker's cut-out, or the test of it. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-1-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-1-1.webp at d2674652e11e7b125ae1454974618f235673d52a",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -27286,15 +27286,15 @@
       ]
     },
     "source:packages/frame-m15/src/stickerSheet/art/sunf-10-1.webp": {
-      "fingerprint": "0259f29a418fa03ff44fea40496836e07bb95468dcce6ba7c034b0e3bbb6e126",
+      "fingerprint": "decbe6eeebc1267ce0f1659d29acef31ca7f7041701fe1cfeaae17bc342976c5",
       "snapshot": {
-        "packages/frame-m15/src/stickerSheet/art/sunf-10-1.webp": "00062b6bb4a21dd49f782e49ddbfe88c05b78c1697526e822ce4acf499777f94"
+        "packages/frame-m15/src/stickerSheet/art/sunf-10-1.webp": "9eba379b58595fe21e390128cdb0b1fcd6728165bd80f61be93a8dca63b92965"
       },
-      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "head": "d2674652e11e7b125ae1454974618f235673d52a",
       "outcome": "no-change",
-      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "reason": "A review fix to one layout's boxes or a sticker's cut-out, or the test of it. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-10-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-10-1.webp at d2674652e11e7b125ae1454974618f235673d52a",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -27520,15 +27520,15 @@
       ]
     },
     "source:packages/frame-m15/src/stickerSheet/art/sunf-16-1.webp": {
-      "fingerprint": "ce3f832aa917ebc240205ca2f2502066affb9585a4e512ab31249bc74a60283d",
+      "fingerprint": "67f3207f8d3cd3929a9e7f13bb36862f467a165a3944990910a34895adbe517a",
       "snapshot": {
-        "packages/frame-m15/src/stickerSheet/art/sunf-16-1.webp": "399172e18e8b221e659af860e24d4ecc7b3de91a9ba7d0a827609bb1bc985c3f"
+        "packages/frame-m15/src/stickerSheet/art/sunf-16-1.webp": "c8f1a707d29a420577d5dbe3f3445ac29fd861b134f2229c3280c67dd919fb02"
       },
-      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "head": "d2674652e11e7b125ae1454974618f235673d52a",
       "outcome": "no-change",
-      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "reason": "A review fix to one layout's boxes or a sticker's cut-out, or the test of it. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-16-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-16-1.webp at d2674652e11e7b125ae1454974618f235673d52a",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -27871,15 +27871,15 @@
       ]
     },
     "source:packages/frame-m15/src/stickerSheet/art/sunf-24-1.webp": {
-      "fingerprint": "346ffa742b3b0e9089d98c68decb3d6c88d1c8b699559d6676d4af519c0c2c12",
+      "fingerprint": "5ae6b58612a53d42dd0f7aa23eb3c5f65d33586f4a90065bc840c4cee309d332",
       "snapshot": {
-        "packages/frame-m15/src/stickerSheet/art/sunf-24-1.webp": "165c046cc5932336c5e928a6bbe91a9fc5b943ebaff79163433b7cedb93cb353"
+        "packages/frame-m15/src/stickerSheet/art/sunf-24-1.webp": "03e9961bc91d28f589cbb8eea685991645b5e2fdb641c43b7cae6174adc29d71"
       },
-      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "head": "d2674652e11e7b125ae1454974618f235673d52a",
       "outcome": "no-change",
-      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "reason": "A review fix to one layout's boxes or a sticker's cut-out, or the test of it. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-24-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-24-1.webp at d2674652e11e7b125ae1454974618f235673d52a",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -28235,15 +28235,15 @@
       ]
     },
     "source:packages/frame-m15/src/stickerSheet/art/sunf-32-2.webp": {
-      "fingerprint": "01769372d3dbb4c90b7ab3dc09f86884d18dbaad66f7d42acf1a999f7afdf843",
+      "fingerprint": "c58e133d54042a532243450c44bd6aeba5af575891b52658f83fa45aa1cefa56",
       "snapshot": {
-        "packages/frame-m15/src/stickerSheet/art/sunf-32-2.webp": "8f8a9bbe19e0ea48b8a4db8651a43e7797f5f6ce045f73ea9b4555a5b66e9d82"
+        "packages/frame-m15/src/stickerSheet/art/sunf-32-2.webp": "a616695cdb05ac4df7eb1a56090063cb95a86a2448b91d70821ee57259babc85"
       },
-      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "head": "d2674652e11e7b125ae1454974618f235673d52a",
       "outcome": "no-change",
-      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "reason": "A review fix to one layout's boxes or a sticker's cut-out, or the test of it. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-32-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-32-2.webp at d2674652e11e7b125ae1454974618f235673d52a",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -28404,28 +28404,28 @@
       ]
     },
     "source:packages/frame-m15/src/stickerSheet/art/sunf-37-0.webp": {
-      "fingerprint": "824cf913edaeef6e025b117c56b06bd4a3b4c6e2f704d5b95860a925eeb8a895",
+      "fingerprint": "42837264218b44192092ec18d146a2e80bf38d3d6c7b45a017992aeb0beb22fe",
       "snapshot": {
-        "packages/frame-m15/src/stickerSheet/art/sunf-37-0.webp": "b3af50cf9fbc5645f4ca87d01296461f86c19003bcdc1918a89a99951c1f7843"
+        "packages/frame-m15/src/stickerSheet/art/sunf-37-0.webp": "b804ee02171fe4a1b1c8884e37a35b02c562c86cfbd0171ebd76c01cc109fbe1"
       },
-      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "head": "d2674652e11e7b125ae1454974618f235673d52a",
       "outcome": "no-change",
-      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "reason": "A review fix to one layout's boxes or a sticker's cut-out, or the test of it. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-37-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-37-0.webp at d2674652e11e7b125ae1454974618f235673d52a",
         "Compared: packages/frame-kit/skills"
       ]
     },
     "source:packages/frame-m15/src/stickerSheet/art/sunf-37-1.webp": {
-      "fingerprint": "8a55c6be89403ca0acf264b5acef5152d9f302cf5e1eafa0b1d2bde3bcff0e24",
+      "fingerprint": "13b3940857b1be41e7ae8ee4f991215a47e4b83604b4991dc358fb2dc4750709",
       "snapshot": {
-        "packages/frame-m15/src/stickerSheet/art/sunf-37-1.webp": "613977946fa842aae434887a60f3b5e9aacc918a2e9b1302418717fe3e50b8ec"
+        "packages/frame-m15/src/stickerSheet/art/sunf-37-1.webp": "4ef07300df6f2e5ee67eee040e272718948949b43f3cafcb6a8993d1a8351920"
       },
-      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "head": "d2674652e11e7b125ae1454974618f235673d52a",
       "outcome": "no-change",
-      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "reason": "A review fix to one layout's boxes or a sticker's cut-out, or the test of it. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-37-1.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-37-1.webp at d2674652e11e7b125ae1454974618f235673d52a",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -28469,15 +28469,15 @@
       ]
     },
     "source:packages/frame-m15/src/stickerSheet/art/sunf-38-2.webp": {
-      "fingerprint": "5543e273d2e66344f507877c1339413b3b778da3ed52b0e715782eb0fb9b8bc8",
+      "fingerprint": "abba8c03e330b6e326ec4c802a18bd65df13d37851e6b58fdefb11243c873400",
       "snapshot": {
-        "packages/frame-m15/src/stickerSheet/art/sunf-38-2.webp": "e3aff736fc122903b4d18e640295179b3357989572ec7d60982302b932e1b333"
+        "packages/frame-m15/src/stickerSheet/art/sunf-38-2.webp": "8c138095adf9e226d7870d16287447d1749cd90370bdcde2c0acaaedb1f6bfc2"
       },
-      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "head": "d2674652e11e7b125ae1454974618f235673d52a",
       "outcome": "no-change",
-      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "reason": "A review fix to one layout's boxes or a sticker's cut-out, or the test of it. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-38-2.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-38-2.webp at d2674652e11e7b125ae1454974618f235673d52a",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -29067,15 +29067,15 @@
       ]
     },
     "source:packages/frame-m15/src/stickerSheet/art/sunf-9-0.webp": {
-      "fingerprint": "7d08fc281407e1a5a46e5ea6946b53fa84df69e32922d1d0376fa54be9f915f9",
+      "fingerprint": "8d597d0418269a12cbc8a7ce9a6b65f991972181aa04d1d7329f6eb9025fbb61",
       "snapshot": {
-        "packages/frame-m15/src/stickerSheet/art/sunf-9-0.webp": "cfe97b2d9fa5e769d1a567f0d70ace95b4cd8a9f43d6e652c2bfb54401542fec"
+        "packages/frame-m15/src/stickerSheet/art/sunf-9-0.webp": "aca277b9fa5b1004231fa79bf3e223fa219eb8fd646f71485b6a1a0829b9b503"
       },
-      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "head": "d2674652e11e7b125ae1454974618f235673d52a",
       "outcome": "no-change",
-      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "reason": "A review fix to one layout's boxes or a sticker's cut-out, or the test of it. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-9-0.webp at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Changed: packages/frame-m15/src/stickerSheet/art/sunf-9-0.webp at d2674652e11e7b125ae1454974618f235673d52a",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -29145,15 +29145,15 @@
       ]
     },
     "source:packages/frame-m15/src/stickerSheet/library.ts": {
-      "fingerprint": "2b18a2e40fa9b86eb43c5ab2c8676e52c4b4152a887c13dc0682378e83c5221d",
+      "fingerprint": "2d4cc9660b3da946ff38e0513694ab0510443c5c8029c5467d73e42592580d6d",
       "snapshot": {
-        "packages/frame-m15/src/stickerSheet/library.ts": "b302e8da7e629857a9ee23d5b528ae2efb1a32ba09abd1063d6a42080690527a"
+        "packages/frame-m15/src/stickerSheet/library.ts": "ac3e8812b8bb6e912767c42e4d11760af6434afdfb0a65e037a1bb3cb630b6a1"
       },
-      "head": "bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+      "head": "d2674652e11e7b125ae1454974618f235673d52a",
       "outcome": "no-change",
-      "reason": "Sticker sheets' new fields are documented in the README and schema, which the skills point to and don't restate. Their art is a library of pictures, not a frame made the way redraw-from-print describes.",
+      "reason": "A review fix to one layout's boxes or a sticker's cut-out, or the test of it. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/stickerSheet/library.ts at bd9102f8349d719ccb1a2cf3ad597974f52dc1af",
+        "Changed: packages/frame-m15/src/stickerSheet/library.ts at d2674652e11e7b125ae1454974618f235673d52a",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -29275,15 +29275,15 @@
       ]
     },
     "source:packages/frame-m15/src/augment/config.ts": {
-      "fingerprint": "328174d4c8155f0dc7878f6ee958ea6cab37c21138272943b33630a700720ec0",
+      "fingerprint": "01de9090a256398b74d0aa861e4b69033026d3ac196dec83dd6a9cdacc42290f",
       "snapshot": {
-        "packages/frame-m15/src/augment/config.ts": "c70f584f9d2a1100d8883cd3b9033e39fa0e6e950123bebe391e90dad4a34f42"
+        "packages/frame-m15/src/augment/config.ts": "59c3cd4420e4f036de5f41287d85ee6ee9bcf29c4d36f60a37ddc785de5507a8"
       },
-      "head": "123568782cc037da93b800544fccb2a584c9953f",
+      "head": "d2674652e11e7b125ae1454974618f235673d52a",
       "outcome": "no-change",
-      "reason": "A review fix that changes no field, option or step the skills describe: the skills point to the schema and README rather than restating what this file does.",
+      "reason": "A review fix to one layout's boxes or a sticker's cut-out, or the test of it. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/augment/config.ts at 123568782cc037da93b800544fccb2a584c9953f",
+        "Changed: packages/frame-m15/src/augment/config.ts at d2674652e11e7b125ae1454974618f235673d52a",
         "Compared: packages/frame-kit/skills"
       ]
     },
@@ -29522,15 +29522,15 @@
       ]
     },
     "source:packages/frame-m15/src/host/config.ts": {
-      "fingerprint": "ee048a0cfef174158542c3789f58dcef41d99fc6ef6be811bd45404eb9227634",
+      "fingerprint": "18f74442d5cb8e4b0a1a570ad5140ccccd5e24110ae0295217154bc77adf3863",
       "snapshot": {
-        "packages/frame-m15/src/host/config.ts": "50e7539321db724f28104e5f0e06cc9e3d4addfa67c2d5d7a615d46802dcf1d4"
+        "packages/frame-m15/src/host/config.ts": "7d85464a79fa3b008c159f4131d4ff311bb9a75670288828e0f16d34e1403966"
       },
-      "head": "e3cf61d0e767060baa8af58fdc9ce2d778131ee3",
+      "head": "d2674652e11e7b125ae1454974618f235673d52a",
       "outcome": "no-change",
-      "reason": "The new fields are documented in the README and schema, which the skills point to and don't restate. The art follows redraw-from-print as it stands, except the strap, which is an enlarged average because nothing covers it on the 28 scans it comes from.",
+      "reason": "A review fix to one layout's boxes or a sticker's cut-out, or the test of it. It changes no field, option or step the skills describe.",
       "evidence": [
-        "Changed: packages/frame-m15/src/host/config.ts at e3cf61d0e767060baa8af58fdc9ce2d778131ee3",
+        "Changed: packages/frame-m15/src/host/config.ts at d2674652e11e7b125ae1454974618f235673d52a",
         "Compared: packages/frame-kit/skills"
       ]
     },
