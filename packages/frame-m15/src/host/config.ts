@@ -1,4 +1,4 @@
-import { LayoutConfig, TintedImage } from "@cardanvil/frame-kit";
+import { LayoutConfig, omit, TintedImage } from "@cardanvil/frame-kit";
 
 import { regularLayoutConfig } from "../regular/config";
 import artifactTag from "./artifactTag.webp";
@@ -9,7 +9,7 @@ import strap from "./strap.webp";
 import typeGap from "./typeGap.webp";
 import typeTear from "./typeTear.webp";
 
-const { boxes } = regularLayoutConfig;
+const { boxes, frameAssets } = regularLayoutConfig;
 
 /** The pinline shows through where a bar is torn. */
 const pinline = {
@@ -40,9 +40,11 @@ const lineHeight = 122;
  * that an augment covers both.
  */
 export const hostLayoutConfig: LayoutConfig = {
-  ...regularLayoutConfig,
+  // No nickname: the strap would cut through its banner.
+  ...omit(regularLayoutConfig, ["nicknameConfig"]),
+  frameAssets: omit(frameAssets, ["nickname"]),
   boxes: {
-    ...boxes,
+    ...omit(boxes, ["nicknameTitle"]),
     title: { ...boxes.title, x: 384, width: 834, textAlign: "right" },
     titleEnd: { ...boxes.title, x: 1398, width: 1532 },
     rules: {
