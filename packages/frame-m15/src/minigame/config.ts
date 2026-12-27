@@ -20,7 +20,7 @@ import player3 from "./player3.webp";
 import time from "./time.webp";
 
 // The games to play with boosters that came with most sets from 2020 to 2024,
-// measured on all 28 of them: a black card with a band and headings in its set's
+// measured on their scans: a black card with a band and headings in its set's
 // color. Their words are set in a narrow Gotham, for which DIN Next stands in.
 
 /** Each set's color and its panels', by the name the setting has for it. */
@@ -28,6 +28,7 @@ const COLORS = {
   White: { color: "#dedcde", panel: "rgb(76, 74, 76)", sets: ["macr", "mone"] },
   "Pale Blue": { color: "#dafafa", panel: "rgb(54, 46, 50)", sets: ["mkhm"] },
   Blue: { color: "#1d9cf9", panel: "rgb(48, 50, 47)", sets: ["mneo"] },
+  Indigo: { color: "#2540a6", panel: "rgb(24, 24, 22)", sets: ["mclb"] },
   Teal: { color: "#3c98a0", panel: "rgb(42, 43, 46)", sets: ["msnc"] },
   Olive: { color: "#778535", panel: "rgb(94, 94, 101)", sets: ["mbro"] },
   Gold: { color: "#e2a640", panel: "rgb(98, 95, 104)", sets: ["mdmu", "mltr"] },
@@ -55,6 +56,7 @@ export const minigameSettings = {
       "White",
       "Pale Blue",
       "Blue",
+      "Indigo",
       "Teal",
       "Olive",
       "Gold",
