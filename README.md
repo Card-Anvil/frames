@@ -150,6 +150,9 @@ shapes Scryfall does not distinguish but frames must, plus `saga_creature`, `sag
 `saga_transform_creature`, `omen`, `prepare` and `aftermath`. A frame only
 declares the layouts it supports; unsupported ones show as disabled in the app.
 
+A planeswalker token is a `token_planeswalker`. A frame without that layout draws one with
+`normal_planeswalker`.
+
 `adventure`, `omen` and `prepare` cards print a second spell inset in the text
 box. A layout for one places it with the `insetTitle`, `insetMana`, `insetType`
 and `insetRules` boxes and narrows `rules` to the column left over — the inset

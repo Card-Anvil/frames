@@ -42,6 +42,7 @@ import { omenLayoutConfig } from "./omen/config";
 import { planeswalkerLayoutConfig } from "./planewalker/config";
 import { mdfcPlaneswalkerLayoutConfig } from "./planewalker/mdfc/config";
 import { meldPlaneswalkerLayoutConfig } from "./planewalker/meld/config";
+import { tokenPlaneswalkerLayoutConfig } from "./planewalker/token/config";
 import {
   originTransformPlaneswalkerLayoutConfig,
   transformPlaneswalkerLayoutConfig,
@@ -255,6 +256,10 @@ export const m15Frame = {
       ),
       normal_planeswalker: withCollectorInfoDefaults(
         planeswalkerLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      token_planeswalker: withCollectorInfoDefaults(
+        tokenPlaneswalkerLayoutConfig,
         defaultCollectorInfoBounds,
       ),
       saga: withSettingsDefaults(
