@@ -302,6 +302,15 @@ the `abilities` box, with `frameAssets.sectionDivider` between two, as wide as
 `rulesParts` box and the rest in `rules`. A frame without the layout draws it with
 `emblem`, and its back with `helper`. See `packages/frame-m15/src/ring`.
 
+### Minigames
+
+`minigame` is a card with the rules of a game to play with boosters. Card Anvil splits
+its rules at each heading in capitals (`GET READY:`) into sections of the `abilities`
+box, and puts its first line, how many players and packs it takes, in a row of its own
+with a picture before each. `minigameConfig` says what color the headings are, and
+where the row, the panels and the pictures go. A frame without the layout draws it
+with `helper`. See `packages/frame-m15/src/minigame`.
+
 ### Conspiracies, attractions and contraptions
 
 Each of these is a layout named for the word on its type line: `conspiracy`,

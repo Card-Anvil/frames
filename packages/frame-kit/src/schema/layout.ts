@@ -111,6 +111,9 @@ const customLayouts = SCRYFALL_LAYOUTS.flatMap((layout) =>
  * `ring` is The Ring, an emblem whose abilities are each in a box of their own,
  * and what is on its back. A frame without the layout draws it with `emblem` or
  * `helper`.
+ *
+ * `minigame` is a card with the rules of a game to play with boosters, a token to
+ * Scryfall in a set of its own. A frame without the layout draws it with `helper`.
  */
 export const additionalLayouts = [
   "saga_creature",
@@ -130,6 +133,7 @@ export const additionalLayouts = [
   "helper",
   "theme_card",
   "ring",
+  "minigame",
 ] as const;
 
 export const layouts = [

@@ -33,7 +33,9 @@ import { FrameSchema } from "../schema/frame.js";
  *   `useSpreeFrame` and `useDraftFrame` settings. An older app leaves both off.
  *   And the `ring` layout, for The Ring, with the optional `dividerSpan` on
  *   `sectionConfig` and a `rulesParts` box for the paragraph its back has apart.
- *   An older app draws The Ring as an emblem.
+ *   An older app draws The Ring as an emblem. And the `minigame` layout, with
+ *   `minigameConfig`, for the rules of a game to play with boosters, which an
+ *   older app draws with `helper`.
  * - 1.41: added dungeons: the `dungeon` layout, and the optional `dungeonConfig`
  *   on a layout, which holds the textures its map is made of, the colors they
  *   can have, and where the map goes. An older app leaves the layout out, so it
