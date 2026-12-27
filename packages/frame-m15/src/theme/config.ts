@@ -8,10 +8,13 @@ import {
 import { inEveryColor } from "../sheet";
 import jumpstart2020 from "./2020.webp";
 import jumpstart2020Border from "./2020-border.png";
+import jumpstart2020NoBorder from "./2020-no-border.png";
 import plain from "./plain.webp";
 import plainBorder from "./plain-border.png";
+import plainNoBorder from "./plain-no-border.png";
 import tagline from "./tagline.webp";
 import taglineBorder from "./tagline-border.png";
+import taglineNoBorder from "./tagline-no-border.png";
 
 // The card in front of a Jumpstart pack or a themed deck: art down to the
 // collector line, with the theme's name across it and the symbol of its color.
@@ -78,7 +81,7 @@ const wordsAt = (y: number, height: number): TextBox => ({
 
 const themeCard = (
   frame: string,
-  border: string,
+  masks: LayoutConfig["masks"],
   boxes: Pick<CardBoxes, "title" | "mana" | "rules"> & Partial<CardBoxes>,
 ): LayoutConfig => ({
   boxes: {
@@ -89,27 +92,35 @@ const themeCard = (
     ...boxes,
   },
   frameAssets: { base: inEveryColor(frame) },
-  masks: { border },
+  masks,
   disabledFields: ["setSymbol"],
   templateSettings: themeCardStyleSettings,
 });
 
-export const themeCardLayoutConfig = themeCard(plain, plainBorder, {
-  title: nameAt(3241),
-  mana: colorsAt(MIDDLE, 3677, 250),
-  // Printed with nothing here, so what a card does say goes under the symbol.
-  rules: wordsAt(3880, 180),
-});
+export const themeCardLayoutConfig = themeCard(
+  plain,
+  { border: plainBorder, noBorder: plainNoBorder },
+  {
+    title: nameAt(3241),
+    mana: colorsAt(MIDDLE, 3677, 250),
+    // Printed with nothing here, so what a card does say goes under the symbol.
+    rules: wordsAt(3880, 180),
+  },
+);
 
-const taglineLayoutConfig = themeCard(tagline, taglineBorder, {
-  title: nameAt(2894),
-  mana: colorsAt(MIDDLE, 2510, 204),
-  rules: wordsAt(3300, 460),
-});
+const taglineLayoutConfig = themeCard(
+  tagline,
+  { border: taglineBorder, noBorder: taglineNoBorder },
+  {
+    title: nameAt(2894),
+    mana: colorsAt(MIDDLE, 2510, 204),
+    rules: wordsAt(3300, 460),
+  },
+);
 
 const jumpstart2020LayoutConfig = themeCard(
   jumpstart2020,
-  jumpstart2020Border,
+  { border: jumpstart2020Border, noBorder: jumpstart2020NoBorder },
   {
     art: { x: 286, y: 283, width: 2690, height: 3873 },
     title: nameAt(3165),

@@ -59,6 +59,7 @@ const EXEMPT_FIELDS: Readonly<Record<string, string>> = {
   lifeModifier: "newer than the frame-kit the template pins",
   flavor: "newer than the frame-kit the template pins",
   stretch: "newer than the frame-kit the template pins",
+  condense: "newer than the frame-kit the template pins",
   lineSpacing: "newer than the frame-kit the template pins",
   justify: "newer than the frame-kit the template pins",
   keepColors: "newer than the frame-kit the template pins",
