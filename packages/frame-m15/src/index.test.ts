@@ -40,6 +40,30 @@ describe("M15 frame", () => {
   });
 
   // The toggle is what selects `borderFull`; without it the mask is unreachable.
+  // Two layouts' settings can call a style the same, and one must not take the
+  // other's place.
+  it("has the layout every style of a layout's own setting names", () => {
+    const { layouts, alternateLayouts } = FrameSchema.parse(m15Frame).config;
+    const missing = Object.entries(layouts).flatMap(([layout, config]) =>
+      Object.values(config.templateSettings ?? {}).flatMap((setting) => {
+        const styles =
+          setting.type === "select"
+            ? setting.options.filter(
+                (option) => option !== setting.defaultValue,
+              )
+            : [];
+        const drawn = styles.filter((style) =>
+          Object.keys(alternateLayouts?.[style] ?? {}).includes(layout),
+        );
+        // One that names no layout at all sets something else, such as a color.
+        return drawn.length > 0
+          ? styles.filter((style) => !drawn.includes(style))
+          : [];
+      }),
+    );
+    expect(missing).toEqual([]);
+  });
+
   it("offers the full-border toggle, defaulting to the partial mask", () => {
     // toMatchObject, not toEqual: the assertion is about the toggle's type,
     // label and default — not a ban on further optional fields like helperText.
