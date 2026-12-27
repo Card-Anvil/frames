@@ -73,6 +73,8 @@ export interface FrameSummary {
   stale: boolean;
   /** Its layouts' keys, sorted. */
   layouts: string[];
+  /** The other frames in its bundle, if it has any. */
+  variants?: { key: string; name: string; layouts: string[] }[];
   /** Checked, never released. */
   private: boolean;
   /** The newest load's problems, counted. */

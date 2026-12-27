@@ -1,4 +1,4 @@
-import { mkdir, mkdtemp, rm, writeFile } from "node:fs/promises";
+import { mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
@@ -85,6 +85,30 @@ describe("startSession", () => {
       entry?.payload.slots.map((slot) => `${slot.layout}.${slot.key}`).sort(),
     ).toEqual(["normal.boxes", "normal.frameAssets"]);
     expect(entry?.payload.stale).toBe(false);
+  });
+
+  it("lists a frame's variants, for the version suggestion to compare", async () => {
+    const file = path.join(root, "frames", "fixture", "index.ts");
+    const source = await readFile(file, "utf8");
+    await writeFile(
+      file,
+      source.replace(
+        /\n\};\n$/,
+        `
+  variants: { large: {
+    name: "Fixture Large", previewImage: preview,
+    config: { layouts: { saga: { boxes, frameAssets: { base } } } },
+  } },
+};
+`,
+      ),
+    );
+    session = await startSession(root);
+    expect(session.list()[0]).toMatchObject({
+      layouts: ["normal"],
+      variants: [{ key: "large", name: "Fixture Large", layouts: ["saga"] }],
+      errors: 0,
+    });
   });
 
   it("rewrites asset URLs to the studio's own endpoint", async () => {

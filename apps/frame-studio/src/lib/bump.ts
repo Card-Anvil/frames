@@ -6,7 +6,15 @@ export interface CurrentFrame {
   readonly id: string;
   readonly name: string;
   readonly layouts: readonly string[];
+  /** The other frames in its bundle, if it has any. */
+  readonly variants?: readonly CurrentVariant[] | undefined;
   readonly private: boolean;
+}
+
+export interface CurrentVariant {
+  readonly key: string;
+  readonly name: string;
+  readonly layouts: readonly string[];
 }
 
 export interface SuggestedBump {
@@ -15,13 +23,16 @@ export interface SuggestedBump {
   readonly reasons: readonly string[];
 }
 
+/** What a card stores to be on one of a frame's variants. */
+const variantId = (frameId: string, key: string) => `${frameId}/${key}`;
+
 const RANK: Record<Bump, number> = { patch: 0, minor: 1, major: 2 };
 
 /**
  * How much the next release should raise the version, from what changed since `previous` (the
  * latest release's `frame-index.json`, or null before the first): a frame or layout gone is
  * major, since cards made with it stop finding it; a new frame or layout is minor; anything
- * else is a patch.
+ * else is a patch. A frame's variants count as the frames they are listed as.
  */
 export function suggestBump(
   previous: readonly ReleasedFrame[] | null,
@@ -39,9 +50,23 @@ export function suggestBump(
     };
   }
   const found: { bump: Bump; reason: string }[] = [];
-  const now = new Map(released.map((frame) => [frame.id, frame]));
-  const before = new Map(previous.map((frame) => [frame.id, frame]));
-  for (const old of previous) {
+  const listed = released.flatMap((frame) => [
+    frame,
+    ...(frame.variants ?? []).map(({ key, ...variant }) => ({
+      ...variant,
+      id: variantId(frame.id, key),
+    })),
+  ]);
+  const listedBefore = previous.flatMap(({ id, layouts, variants = [] }) => [
+    { id, layouts },
+    ...variants.map((variant) => ({
+      id: variantId(id, variant.key),
+      layouts: variant.layouts,
+    })),
+  ]);
+  const now = new Map(listed.map((frame) => [frame.id, frame]));
+  const before = new Map(listedBefore.map((frame) => [frame.id, frame]));
+  for (const old of listedBefore) {
     const frame = now.get(old.id);
     if (!frame) {
       found.push({
@@ -59,7 +84,7 @@ export function suggestBump(
       }
     }
   }
-  for (const frame of released) {
+  for (const frame of listed) {
     const old = before.get(frame.id);
     if (!old) {
       found.push({ bump: "minor", reason: `${frame.name} is new.` });

@@ -31,6 +31,19 @@ impl Bump {
 pub struct ReleasedFrame {
     pub id: String,
     pub layouts: Vec<String>,
+    /// The other frames in its bundle. Left out by an index from before there were any.
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    #[ts(as = "Option<Vec<ReleasedVariant>>", optional)]
+    pub variants: Vec<ReleasedVariant>,
+}
+
+/// A frame listed as one of its own that comes in another's bundle.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
+#[serde(rename_all = "camelCase")]
+#[ts(export)]
+pub struct ReleasedVariant {
+    pub key: String,
+    pub layouts: Vec<String>,
 }
 
 /// A release on GitHub.
@@ -218,6 +231,15 @@ mod tests {
             vec![ReleasedFrame {
                 id: "ada/m15".into(),
                 layouts: vec!["normal".into(), "saga".into()],
+                variants: vec![],
+            }]
+        );
+        let index = r#"{"frames":[{"id":"ada/m15","layouts":["normal"],"variants":[{"key":"extended","name":"M15 Extended","layouts":["normal"]}]}]}"#;
+        assert_eq!(
+            index_frames(index)[0].variants,
+            vec![ReleasedVariant {
+                key: "extended".into(),
+                layouts: vec!["normal".into()],
             }]
         );
         assert!(index_frames("not json").is_empty());
