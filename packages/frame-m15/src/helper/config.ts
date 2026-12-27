@@ -123,8 +123,12 @@ export const alternateHelperLayouts = {
   tkhm: topHelperLayout,
   tmid: topHelperLayout,
   tvow: topHelperLayout,
+  tmh3: topHelperLayout,
+  tdrc: topHelperLayout,
   twoe: shortHelperLayout,
   totj: shortHelperLayout,
+  tblc: shortHelperLayout,
   tdft: shortHelperLayout,
+  tsoc: shortHelperLayout,
   thob: shortHelperLayout,
 };
