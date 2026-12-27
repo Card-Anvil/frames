@@ -197,6 +197,12 @@ export const FrameAssetsSchema = z.object({
    */
   spree: ColorSetSchema.optional(),
   /**
+   * As `miracle`, for a card with the `draft` frame effect, or one whose rules
+   * begin with what is done as it is drafted: the scalloped rim of Conspiracy.
+   * A template setting named `useDraftFrame` turns it off.
+   */
+  draft: ColorSetSchema.optional(),
+  /**
    * The mana symbol a basic land has in its text box in place of rules, by the
    * mana it makes: `w`/`u`/`b`/`r`/`g`, or `c` for Wastes. Each is the size of
    * the frame and see-through but for the symbol, laid over the frame as
