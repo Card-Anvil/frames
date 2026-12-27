@@ -1,12 +1,38 @@
-import { type LayoutConfig } from "@cardanvil/frame-kit";
+import {
+  type LayoutConfig,
+  type TemplateSettingsConfig,
+} from "@cardanvil/frame-kit";
 
 import { inEveryColor, movedBy } from "../sheet";
+import short from "./short.webp";
+import top from "./top.webp";
 
-// A card that explains a rule, as printed since 2022: The Initiative, The
-// Monarch, City's Blessing. Measured on scans of the first two.
+// A card that explains a rule, as printed since 2022: The Initiative and The
+// Monarch, on whose scans it is measured, and Radiation. Those with less to say
+// have a shorter box (Plot, Foretell, City's Blessing), and Day and Night have
+// their name at the top and no box.
+
+export const helperCardSettings = {
+  style: {
+    type: "select",
+    label: "Helper Card Style",
+    helperText: "Where the name is, and how tall the box under it.",
+    defaultValue: "As Printed",
+    options: ["As Printed", "Tall Box", "Short Box", "Name On Top"],
+  },
+} as const satisfies TemplateSettingsConfig;
 
 /** Every layout has these; a helper card prints neither. */
 const unused = { x: 400, y: 4100, width: 400, height: 40, fontSize: 20 };
+
+const RULES = {
+  x: 410,
+  y: 2775,
+  width: 2444,
+  height: 1190,
+  fontSize: 94.6,
+  color: "white",
+};
 
 /** A helper card in `frame`, drawn `y` px below where M15's is on the sheet. */
 export const helperLayout = (frame: string, y = 0): LayoutConfig => ({
@@ -26,15 +52,64 @@ export const helperLayout = (frame: string, y = 0): LayoutConfig => ({
     mana: unused,
     type: unused,
     setSymbol: { x: 400, y: 4100, width: 40, height: 40 },
-    rules: {
-      x: 410,
-      y: 2775,
-      width: 2444,
-      height: 1190,
-      fontSize: 94.6,
-      color: "white",
-    },
+    rules: RULES,
   }),
   frameAssets: { base: inEveryColor(frame) },
   disabledFields: ["setSymbol"],
 });
+
+/** How much lower the bar is over a short box. */
+const LOWER = 463;
+
+/** How much higher it is at the top of the card. */
+const HIGHER = 2137;
+
+const tall = helperLayout("");
+
+const shortHelperLayout: LayoutConfig = {
+  ...tall,
+  templateSettings: helperCardSettings,
+  boxes: {
+    ...tall.boxes,
+    art: { ...tall.boxes.art, height: tall.boxes.art.height + LOWER },
+    title: { ...tall.boxes.title, y: tall.boxes.title.y + LOWER },
+    rules: {
+      ...RULES,
+      y: RULES.y + LOWER,
+      height: RULES.height - LOWER,
+    },
+  },
+  frameAssets: { base: inEveryColor(short) },
+};
+
+const topHelperLayout: LayoutConfig = {
+  ...tall,
+  templateSettings: helperCardSettings,
+  boxes: {
+    ...tall.boxes,
+    art: { ...tall.boxes.art, height: 3700 },
+    title: { ...tall.boxes.title, y: tall.boxes.title.y - HIGHER },
+    // Centered on the dark at the foot of the art.
+    rules: {
+      ...RULES,
+      x: 472,
+      y: 2750,
+      width: 2320,
+      height: 1170,
+      textAlign: "center",
+    },
+  },
+  frameAssets: { base: inEveryColor(top) },
+};
+
+/** By the names the setting has for them, and the sets they were printed in. */
+export const alternateHelperLayouts = {
+  "Short Box": shortHelperLayout,
+  "Name On Top": topHelperLayout,
+  tmid: topHelperLayout,
+  totj: shortHelperLayout,
+  tdft: shortHelperLayout,
+  tfic: shortHelperLayout,
+  tsoc: shortHelperLayout,
+  thob: shortHelperLayout,
+};
