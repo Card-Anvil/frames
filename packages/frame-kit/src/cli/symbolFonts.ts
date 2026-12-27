@@ -5,13 +5,19 @@ interface WithSymbols {
   manaSymbols?: ManaSymbolStyle | undefined;
 }
 
+/** What of a `config` the check reads. */
+interface WithLayouts {
+  layouts: Partial<Record<string, WithSymbols>>;
+  alternateLayouts?:
+    | Record<string, Partial<Record<string, WithSymbols>>>
+    | undefined;
+}
+
 /** What of a frame the check reads: its fonts, and its layouts' symbols. */
 export interface SymbolFontFrame {
   fonts?: Frame["fonts"];
-  config: {
-    layouts: Partial<Record<string, WithSymbols>>;
-    alternateLayouts?: Record<string, Partial<Record<string, WithSymbols>>>;
-  };
+  config: WithLayouts;
+  variants?: Record<string, { config?: WithLayouts | undefined }> | undefined;
 }
 
 /** A layout whose symbol font names a family the frame does not ship. */
@@ -19,6 +25,28 @@ export interface UnshippedSymbolFont {
   /** Property path to the font, e.g. `config.layouts.normal.manaSymbols.font.family`. */
   path: string;
   family: string;
+}
+
+/** Every layout in a `config`, by its property path. */
+function layoutsIn(
+  config: WithLayouts,
+  at: string,
+): [string, WithSymbols | undefined][] {
+  const named = (
+    layouts: Partial<Record<string, WithSymbols>>,
+    path: string,
+  ): [string, WithSymbols | undefined][] =>
+    Object.entries(layouts).map(([name, layout]) => [
+      `${path}.${name}`,
+      layout,
+    ]);
+  return [
+    ...named(config.layouts, `${at}.layouts`),
+    ...Object.entries(config.alternateLayouts ?? {}).flatMap(
+      ([variant, layouts]) =>
+        named(layouts, `${at}.alternateLayouts.${variant}`),
+    ),
+  ];
 }
 
 /**
@@ -35,21 +63,10 @@ export function unshippedSymbolFonts(
   frame: SymbolFontFrame,
 ): UnshippedSymbolFont[] {
   const shipped = new Set((frame.fonts ?? []).map((font) => font.family));
-  const layouts: [string, WithSymbols | undefined][] = [
-    ...Object.entries(frame.config.layouts).map(
-      ([name, layout]): [string, WithSymbols | undefined] => [
-        `config.layouts.${name}`,
-        layout,
-      ],
-    ),
-    ...Object.entries(frame.config.alternateLayouts ?? {}).flatMap(
-      ([variant, byLayout]) =>
-        Object.entries(byLayout).map(
-          ([name, layout]): [string, WithSymbols | undefined] => [
-            `config.alternateLayouts.${variant}.${name}`,
-            layout,
-          ],
-        ),
+  const layouts = [
+    ...layoutsIn(frame.config, "config"),
+    ...Object.entries(frame.variants ?? {}).flatMap(([key, { config }]) =>
+      config ? layoutsIn(config, `variants.${key}.config`) : [],
     ),
   ];
   return layouts.flatMap(([at, layout]) => {

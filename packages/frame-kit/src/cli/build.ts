@@ -1,6 +1,7 @@
 import { mkdir, stat } from "node:fs/promises";
 import path from "node:path";
 
+import { splitVariants } from "../layout/frameVariants.js";
 import {
   type FrameManifest,
   FrameManifestSchema,
@@ -31,6 +32,7 @@ import { readImageSize } from "./imageSize.js";
 import type { FrameServer } from "./loadFrame.js";
 import type { Reporter } from "./report.js";
 import { stableStringify } from "./stableJson.js";
+import { variantSlug } from "./variants.js";
 
 /** How many characters of the sha256 name a packaged asset. 64 bits. */
 const HASH_PREFIX_LENGTH = 16;
@@ -307,28 +309,50 @@ async function indexEntry(
   options: BuildOptions,
 ): Promise<IndexedFrame> {
   const { meta, slug } = loaded.discovered;
-  const previewSource = fileByPath.get(manifest.frame.previewImage);
-  if (previewSource === undefined) {
-    throw new PackagingError(
-      `the preview image is not among the packaged assets — this is a bug in frame-kit`,
-    );
-  }
-
-  const previewName = `${slug}-${options.version}.preview${path.extname(previewSource).toLowerCase()}`;
-  await copyFileAtomic(previewSource, path.join(outDir, previewName));
-  const [previewHash, previewStats, size, bundleHash] = await Promise.all([
-    hashFile(previewSource),
-    stat(previewSource),
-    readImageSize(previewSource),
-    hashFile(bundle.bundleFile),
-  ]);
-
   const base =
     options.source === undefined ? undefined : downloadBase(options.source);
   const withUrl = <T extends { file: string }>(artifact: T) =>
     base === undefined
       ? artifact
       : { ...artifact, url: `${base}${artifact.file}` };
+
+  /** Copies a preview out of the bundle as `name`, with its own extension. */
+  const preview = async (asset: string, name: string) => {
+    const source = fileByPath.get(asset);
+    if (source === undefined) {
+      throw new PackagingError(
+        `the preview image is not among the packaged assets — this is a bug in frame-kit`,
+      );
+    }
+    const file = `${name}${path.extname(source).toLowerCase()}`;
+    await copyFileAtomic(source, path.join(outDir, file));
+    const [sha256, stats, size] = await Promise.all([
+      hashFile(source),
+      stat(source),
+      readImageSize(source),
+    ]);
+    return withUrl({ file, bytes: stats.size, sha256, ...(size ?? {}) });
+  };
+
+  const stem = `${slug}-${options.version}`;
+  const split = splitVariants(manifest.frame);
+  const [bundleHash, ownPreview, variants] = await Promise.all([
+    hashFile(bundle.bundleFile),
+    preview(manifest.frame.previewImage, `${stem}.preview`),
+    Promise.all(
+      Object.entries(split.variants).map(async ([key, variant]) => ({
+        key,
+        name: variant.name,
+        description: variant.description,
+        tags: [...variant.tags],
+        layouts: Object.keys(variant.config.layouts).sort(),
+        preview: await preview(
+          variant.previewImage,
+          `${stem}.${variantSlug(key)}.preview`,
+        ),
+      })),
+    ),
+  ]);
 
   return {
     id: meta.id,
@@ -352,11 +376,7 @@ async function indexEntry(
       bytes: bundle.bytes,
       sha256: bundleHash,
     }),
-    preview: withUrl({
-      file: previewName,
-      bytes: previewStats.size,
-      sha256: previewHash,
-      ...(size ?? {}),
-    }),
+    preview: ownPreview,
+    ...(variants.length > 0 && { variants }),
   };
 }

@@ -46,4 +46,14 @@ describe("unshippedSymbolFonts", () => {
       "config.alternateLayouts.short.normal.manaSymbols.font.family",
     ]);
   });
+
+  it("looks in the config of a variant that has one", () => {
+    const { config } = frame([]);
+    const variants = { oversized: { config }, short: {} };
+    const plain = { config: { layouts: { normal: {} } }, variants };
+    expect(unshippedSymbolFonts(plain).map(({ path }) => path)).toEqual([
+      "variants.oversized.config.layouts.normal.manaSymbols.font.family",
+      "variants.oversized.config.alternateLayouts.short.normal.manaSymbols.font.family",
+    ]);
+  });
 });

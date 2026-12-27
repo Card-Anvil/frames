@@ -205,6 +205,35 @@ describe("manifestToFrame", () => {
     expect(reasons[0]).toMatch(/hologram/);
   });
 
+  it("drops an unknown layout from a variant's own config", () => {
+    const reasons: string[] = [];
+    const base = build();
+    const layouts = { normal: known(), hologram: known() };
+    const frame = manifestToFrame(
+      {
+        ...base,
+        frame: {
+          ...base.frame,
+          variants: {
+            oversized: {
+              name: "Oversized",
+              previewImage: "assets/oversized.jpg",
+              config: { layouts, alternateLayouts: { inset: layouts } },
+            },
+          },
+        },
+      },
+      { resolveUrl: (p) => `/${p}`, onDegraded: (r) => reasons.push(r) },
+    );
+    const oversized = frame.variants?.oversized;
+    expect(Object.keys(oversized?.config?.layouts ?? {})).toEqual(["normal"]);
+    expect(
+      Object.keys(oversized?.config?.alternateLayouts?.inset ?? {}),
+    ).toEqual(["normal"]);
+    expect(oversized?.previewImage).toBe("/assets/oversized.jpg");
+    expect(reasons[0]).toMatch(/hologram/);
+  });
+
   it("leaves the caller's manifest untouched when it drops a layout", () => {
     const manifest = manifestWithLayouts({ hologram: known() });
     manifestToFrame(manifest, { resolveUrl: (p) => p });

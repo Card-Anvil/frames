@@ -1727,6 +1727,34 @@ export const FrameFontSchema = z.object({
 
 export type FrameFont = z.infer<typeof FrameFontSchema>;
 
+/**
+ * A frame that comes in another's bundle and is listed as a frame of its own.
+ *
+ * Without a `config` it is a style of the frame: the style's entry in
+ * `config.alternateLayouts` is drawn, so its layouts are the only ones the frame
+ * it makes has.
+ */
+export const FrameVariantSchema = z.object({
+  /** What the frame it makes is called, on its own in a list: "Ninja Glitch". */
+  name: z.string().min(1),
+  previewImage: AssetUrlSchema,
+  /** The frame's own, left out. */
+  description: z.string().optional(),
+  /** The frame's own, left out. */
+  tags: z.array(z.string()).optional(),
+  /**
+   * All it is drawn with, for one that is more than a style: its layouts, with
+   * styles of their own in `alternateLayouts`, and its canvas and print size.
+   * Nothing of the frame's `config` is read then, so spread what they share.
+   * Apps older than contract 1.43 don't have the variant at all.
+   */
+  config: TemplateConfigSchema.optional(),
+  /** Its settings, for one with a `config`. The frame's own, left out. */
+  templateSettings: TemplateSettingsConfigSchema.optional(),
+});
+
+export type FrameVariant = z.infer<typeof FrameVariantSchema>;
+
 export const FrameSchema = z.object({
   name: z.string(),
   description: z.string(),
@@ -1736,6 +1764,26 @@ export const FrameSchema = z.object({
   templateSettings: TemplateSettingsConfigSchema.optional(),
   /** Fonts the frame ships. See `FrameFontSchema`. */
   fonts: z.array(FrameFontSchema).readonly().optional(),
+  /**
+   * The other frames in the bundle, listed as frames of their own: styles, by
+   * their name in `config.alternateLayouts`, and frames with a `config` of their
+   * own, by any other name. A card keeps which it is on by this key, so renaming
+   * one is taking it away. Leave each style in the `frameVariant` setting too: an
+   * app older than contract 1.43 offers it there, and one that lists it doesn't
+   * offer it twice.
+   */
+  variants: z
+    .record(
+      // It is in the names of files and in the id a card keeps.
+      z
+        .string()
+        .regex(
+          /^[A-Za-z0-9]+(?:[ _-][A-Za-z0-9]+)*$/,
+          "a variant's key is letters and digits, with single spaces, hyphens or underscores between them",
+        ),
+      FrameVariantSchema,
+    )
+    .optional(),
   config: TemplateConfigSchema,
 });
 
