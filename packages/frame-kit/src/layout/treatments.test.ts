@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import {
   basicLandMarkColor,
   isCompanionCard,
+  isDraftCard,
   isMiracleCard,
   isSpreeCard,
 } from "./treatments.js";
@@ -20,6 +21,27 @@ describe("isSpreeCard", () => {
     expect(isSpreeCard({ oracleText: "Go on a spree." })).toBe(false);
     expect(isSpreeCard({})).toBe(false);
   });
+});
+
+describe("isDraftCard", () => {
+  it("takes Scryfall's word for it", () => {
+    expect(isDraftCard({ frameEffects: ["draft"] })).toBe(true);
+    expect(isDraftCard({ frameEffects: ["legendary"] })).toBe(false);
+  });
+
+  it.each([
+    "Draft this card face up.\nFlying",
+    "Reveal Cogwork Spy as you draft it. You may look at the next card drafted.",
+  ])("takes what is done in the draft: %s", (oracleText) => {
+    expect(isDraftCard({ oracleText })).toBe(true);
+  });
+
+  it.each(["Draft a card from this card's spellbook.", "Flying", ""])(
+    "takes nothing else: %s",
+    (oracleText) => {
+      expect(isDraftCard({ oracleText })).toBe(false);
+    },
+  );
 });
 
 describe("isMiracleCard", () => {

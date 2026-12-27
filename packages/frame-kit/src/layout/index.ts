@@ -126,6 +126,7 @@ export { isSnowCard, usesSnowFrames, withSnowFrames } from "./snow.js";
 export {
   basicLandMarkColor,
   isCompanionCard,
+  isDraftCard,
   isMiracleCard,
   isSpreeCard,
 } from "./treatments.js";

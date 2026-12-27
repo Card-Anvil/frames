@@ -49,6 +49,7 @@ const EXEMPT_FIELDS: Readonly<Record<string, string>> = {
   snowPt: "newer than the frame-kit the template pins",
   miracle: "newer than the frame-kit the template pins",
   spree: "newer than the frame-kit the template pins",
+  draft: "newer than the frame-kit the template pins",
   fontStyle: "newer than the frame-kit the template pins",
   afterTitle: "newer than the frame-kit the template pins",
   companionInsert: "newer than the frame-kit the template pins",

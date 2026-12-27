@@ -1,5 +1,6 @@
 import { CardBoxes, LayoutConfig } from "@cardanvil/frame-kit";
 
+import conspiracySeal from "../conspiracy/seal.webp";
 import * as base from "./base";
 import * as basicMark from "./basicMark";
 import * as basicMarkSnow from "./basicMark/snow";
@@ -14,6 +15,7 @@ import titleNyx from "./misc/nyxTitle.png";
 import * as nickname from "./nickname";
 import * as nyx from "./nyx";
 import * as pt from "./pt";
+import * as draft from "./draft";
 import * as miracle from "./miracle";
 import * as spree from "./spree";
 import * as snow from "./snow";
@@ -116,7 +118,7 @@ export const regularLayoutConfig: LayoutConfig = {
 };
 
 /**
- * The `normal` layout. Its devoid and snow frames, its miracle and spree art and its basic
+ * The `normal` layout. Its devoid and snow frames, its miracle, spree and draft art and its basic
  * lands' mana symbols are kept out of `regularLayoutConfig`, which frames of
  * other shapes are built from.
  */
@@ -129,8 +131,13 @@ export const normalLayoutConfig: LayoutConfig = {
     snowLand,
     miracle,
     spree,
+    draft,
     basicLandMark: basicMark,
     snowBasicLandMark: basicMarkSnow,
   },
   devoidArt: seeThroughArt,
+  // Pressed in wax, as on the conspiracies, on cards that watch the draft.
+  watermarkConfig: {
+    images: { conspiracy: { src: conspiracySeal, x: 1214, y: 2891 } },
+  },
 };

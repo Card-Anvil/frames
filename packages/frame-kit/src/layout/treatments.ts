@@ -39,6 +39,23 @@ export function isSpreeCard({
 }
 
 /**
+ * Whether a card is drawn with the draft treatment (`frameAssets.draft`):
+ * Scryfall gives it the `draft` frame effect, or its rules begin with something
+ * to do as it is drafted, or before the game with what was.
+ */
+export function isDraftCard({
+  frameEffects,
+  oracleText,
+}: TreatmentSource): boolean {
+  return (
+    frameEffects?.includes("draft") === true ||
+    /^(?:draft|reveal) [^.\n]* (?:face up|as you draft it)\b/i.test(
+      oracleText ?? "",
+    )
+  );
+}
+
+/**
  * Whether a card is drawn with the companion crown
  * (`crown.companionInsert`): Scryfall gives it the `companion` frame effect,
  * or its rules begin a line with "Companion —".

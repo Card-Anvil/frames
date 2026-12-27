@@ -147,6 +147,12 @@ export const defaultSettings = {
     label: "Use Spree Frame For Spree Cards",
     defaultValue: true,
   },
+  /** The scalloped rim of the cards that do something in a draft. */
+  useDraftFrame: {
+    type: "boolean",
+    label: "Use Conspiracy Rim For Draft Cards",
+    defaultValue: true,
+  },
   /** What a companion has inside its crown. */
   useCompanionCrown: {
     type: "boolean",
