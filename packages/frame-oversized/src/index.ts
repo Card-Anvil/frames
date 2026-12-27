@@ -1,4 +1,4 @@
-import { Frame, omit } from "@cardanvil/frame-kit";
+import { Frame, Layout, LayoutConfig, omit } from "@cardanvil/frame-kit";
 import { m15Frame } from "@cardanvil/frame-m15";
 
 import { dungeonLayoutConfig, helperLayoutConfig } from "./dungeon/config";
@@ -41,7 +41,9 @@ const M15_DPI = 1200;
  *
  * All but planes, schemes, vanguards and dungeons, which reach nearer the card's
  * edges than M15's frame does and are in its middle, so M15's would be off center
- * here: they have art of their own, on the same layouts.
+ * here: they have art of their own, on the same layouts. Helper cards have the
+ * one look that was printed oversized. Theme cards, The Ring and minigames never
+ * were, and are M15's as they are, 0.6 mm above the middle on M15's own sheet.
  */
 export const oversizedFrame = {
   name: "Oversized",
@@ -58,7 +60,12 @@ export const oversizedFrame = {
       helper: helperLayoutConfig,
     },
     alternateLayouts: {
-      ...m15Frame.config.alternateLayouts,
+      // Its helper cards have the one look, so none of M15's stand in for it.
+      ...Object.fromEntries(
+        Object.entries<Partial<Record<Layout, LayoutConfig>>>(
+          m15Frame.config.alternateLayouts,
+        ).map(([name, layouts]) => [name, omit(layouts, ["helper"])]),
+      ),
       useUniversesBeyondPlanes: { planar: universesBeyondPlanarLayoutConfig },
       "Nicol Bolas": { scheme: nicolBolasSchemeLayoutConfig },
       Duskmourn: { scheme: duskmournSchemeLayoutConfig },
