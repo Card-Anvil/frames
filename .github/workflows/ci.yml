@@ -5,11 +5,46 @@ on:
     branches: [trunk]
   pull_request:
 
+# A push to a pull request ends the checks of the one before it.
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
 jobs:
+  # The check trunk requires. It has to run whatever happened to the others: a
+  # job that is skipped counts as passed.
   ci:
+    if: always()
+    needs: [code, frames]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Both halves passed
+        run: test "${{ needs.code.result }}" = success && test "${{ needs.frames.result }}" = success
+
+  code:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        with:
+          # Everything but the frames' art, which is over 2 GB and takes longer
+          # to fetch than this job takes to run.
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/attic/**/*.png
+            !/packages/frame-*/src/**/*.png
+            /packages/frame-kit/
+
+      # The frames' tests import every picture but never open one, so an empty
+      # file stands in for each.
+      - name: Stand in for the art
+        run: |
+          git ls-files -t | sed -n 's/^S //p' > "$RUNNER_TEMP/art"
+          sed 's|/[^/]*$||' "$RUNNER_TEMP/art" | sort -u | xargs -d '\n' mkdir -p
+          xargs -d '\n' touch < "$RUNNER_TEMP/art"
 
       - uses: pnpm/action-setup@v4
 
@@ -38,12 +73,26 @@ jobs:
       - run: pnpm run test
         if: success() || failure()
 
+  # The one job that opens the art.
+  frames:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: package.json
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
       # The same gate every author's repository runs, against our own frames.
       # Deliberately validate rather than build: the four frames come to some
       # 380 MB packed, and validate answers the correctness question in
       # seconds. Packing is exercised by build-frame-bundles.yml.
       - name: Validate frames with the packaging CLI
-        if: success() || failure()
         run: pnpm run frames:validate
 
   # The Frame Studio app and its UI package. Every story is a test, run in
@@ -55,6 +104,15 @@ jobs:
       HUSKY: 0
     steps:
       - uses: actions/checkout@v5
+        with:
+          # Everything but the frames' art, which is over 2 GB and takes longer
+          # to fetch than this job takes to run.
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/attic/**/*.png
+            !/packages/frame-*/src/**/*.png
+            /packages/frame-kit/
 
       - uses: pnpm/action-setup@v4
 
@@ -75,6 +133,15 @@ jobs:
       HUSKY: 0
     steps:
       - uses: actions/checkout@v5
+        with:
+          # Everything but the frames' art, which is over 2 GB and takes longer
+          # to fetch than this job takes to run.
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/attic/**/*.png
+            !/packages/frame-*/src/**/*.png
+            /packages/frame-kit/
 
       # Ubuntu's mirrors are sometimes out of reach from a runner: retry, and
       # give up in minutes rather than waiting out the job.
