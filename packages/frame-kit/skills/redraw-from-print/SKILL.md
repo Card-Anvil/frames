@@ -7,7 +7,7 @@ metadata:
     Make a frame's art from scans of printed cards: average the scans, trace the shapes, clean the textures, redraw at the frame's own resolution, and measure the result against print.
   type: core
   library: "@cardanvil/frame-kit"
-  library_version: "0.16.0"
+  library_version: "0.18.0"
 sources:
   - "Card-Anvil/frames:packages/frame-m15/src/planar/*.ts"
   - "Card-Anvil/frames:packages/frame-oversized/src/index.ts"
