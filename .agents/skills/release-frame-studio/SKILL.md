@@ -152,6 +152,15 @@ The platforms build independently (`fail-fast: false`). If one fails:
   draft with `gh workflow run release-frame-studio.yml --ref trunk -f platform=<windows|macos|linux>`.
   This works because the draft is found by `tauri.conf.json`'s version. If the fix changes what the
   other platforms built, build them all again (`-f platform=all`).
+- A Mac job cancelled after 15 minutes without starting: GitHub had no Mac free. Re-run it as for a
+  flaky step.
+
+To try a build without touching any release, add `-f dry_run=true`, with `--ref <branch>` for a
+branch's. Its installers are kept with the run for three days.
+
+The builds keep the Rust libraries they compile in the `rust-libraries` release, for the next one to
+start from. A build that compiles them all again, as after a new Rust version or a change to
+`Cargo.lock`, takes a few minutes longer. Deleting that release only means the next build does.
 
 ## 6. Check the draft
 
