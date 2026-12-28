@@ -1031,15 +1031,15 @@
       ]
     },
     "source:.github/workflows/ci.yml": {
-      "fingerprint": "f72883f0b2d07559195a653c46858860a0215a499de09dfad0966ab4e4a0276a",
+      "fingerprint": "93d6b7a0db4be08716788a6a9e26f0fb407fb30e4a167f3358bea9399e94087e",
       "snapshot": {
-        ".github/workflows/ci.yml": "2d10bd6110f020e78ee46472e4e94c7666cab52c83252020013519ce6d19633c"
+        ".github/workflows/ci.yml": "13fee597e5d3a89a0071ef140d6a152b8c6fc13215f8a0abbdf824dab8c114a3"
       },
-      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "head": "588d17a5ddda928523de0da9a97a9daa2707c450",
       "outcome": "no-change",
-      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "reason": "CI only: the workflow leaves the frames' art out of the jobs that never open it. psd-import and redraw-from-print cover making frame art and don't mention CI.",
       "evidence": [
-        "Changed: .github/workflows/ci.yml at b1bf0b29b959ce03e51111b752594979154378f1"
+        "Changed: .github/workflows/ci.yml at 588d17a5ddda928523de0da9a97a9daa2707c450"
       ]
     },
     "source:.github/workflows/release-frame-studio.yml": {
