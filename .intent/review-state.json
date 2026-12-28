@@ -1532,15 +1532,15 @@
       ]
     },
     "source:apps/frame-studio/src-tauri/tauri.conf.json": {
-      "fingerprint": "bc48b15c2a7359be77c66acb8ab34b2a0d1fadde69608a1b35009367181a78c0",
+      "fingerprint": "faa6b6d87cde6225ee9d2ec3800e434541ab64c1be35ab0e3bb4a89f3dd362e0",
       "snapshot": {
-        "apps/frame-studio/src-tauri/tauri.conf.json": "8ca69418e1180c908d73f34664aead7abf386b79b7976c08d80c840afff53eb2"
+        "apps/frame-studio/src-tauri/tauri.conf.json": "cf20614c55068cd91d0f7061d97699d7c275c0fff5f61263185fbe2b3445ec1d"
       },
-      "head": "5cd4fe77619ef02cb1c123618a4bf5bba45eb445",
+      "head": "b8b7f67b729e9d900a9ec37f4ddef6eef2581732",
       "outcome": "no-change",
-      "reason": "Release frame-kit 0.18.0: version and library_version stamped. The guidance was reviewed on each pull request that changed its sources. Frame Studio 0.6.0: tauri.conf.json's version raised. No skill describes Frame Studio's version.",
+      "reason": "Frame Studio's macOS bundle is now signed ad hoc. The skills cover authoring frames with frame-kit, not how the app is built or signed.",
       "evidence": [
-        "Changed: apps/frame-studio/src-tauri/tauri.conf.json at 5cd4fe77619ef02cb1c123618a4bf5bba45eb445"
+        "Changed: apps/frame-studio/src-tauri/tauri.conf.json at b8b7f67b729e9d900a9ec37f4ddef6eef2581732"
       ]
     },
     "source:apps/frame-studio/src-tauri/tauri.release.conf.json": {
