@@ -19,12 +19,17 @@ on:
         type: choice
         options: [all, windows, macos, linux]
         default: all
+      dry_run:
+        description: Only try the build. Its installers are kept with the run, and no release is touched
+        type: boolean
+        default: false
 
 permissions:
   contents: write
 
 concurrency:
-  group: release-frame-studio
+  # A dry run never waits for a release, or the reverse.
+  group: release-frame-studio${{ inputs.dry_run && '-dry-run' || '' }}
   cancel-in-progress: false
 
 env:
@@ -74,10 +79,10 @@ jobs:
           WANT: ${{ inputs.platform || 'all' }}
         run: |
           all='[
-            {"platform": "windows", "name": "Windows", "os": "windows-latest", "args": ""},
-            {"platform": "macos", "name": "macOS (Apple silicon)", "os": "macos-latest", "args": "--target aarch64-apple-darwin"},
-            {"platform": "macos", "name": "macOS (Intel)", "os": "macos-latest", "args": "--target x86_64-apple-darwin"},
-            {"platform": "linux", "name": "Linux", "os": "ubuntu-latest", "args": ""}
+            {"platform": "windows", "id": "windows", "name": "Windows", "os": "windows-latest", "args": ""},
+            {"platform": "macos", "id": "macos-arm64", "name": "macOS (Apple silicon)", "os": "macos-latest", "args": "--target aarch64-apple-darwin"},
+            {"platform": "macos", "id": "macos-x64", "name": "macOS (Intel)", "os": "macos-latest", "args": "--target x86_64-apple-darwin"},
+            {"platform": "linux", "id": "linux", "name": "Linux", "os": "ubuntu-latest", "args": ""}
           ]'
           echo "matrix=$(jq -c --arg want "$WANT" '[.[] | select($want == "all" or .platform == $want)]' <<< "$all")" >> "$GITHUB_OUTPUT"
 
@@ -92,6 +97,14 @@ jobs:
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          # Everything but the frames' art, which is over 2 GB and which this never opens.
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/attic/**/*.png
+            !/packages/frame-*/src/**/*.png
+            /packages/frame-kit/
 
       # Ubuntu's mirrors are sometimes out of reach from a runner: retry, and give up in minutes
       # rather than waiting out the job.
@@ -108,7 +121,30 @@ jobs:
         with:
           targets: ${{ matrix.platform == 'macos' && 'aarch64-apple-darwin,x86_64-apple-darwin' || '' }}
 
-      - uses: Swatinem/rust-cache@v2
+      # Most of what a build compiles, and it rarely changes. Kept as files of a release of this
+      # repository, as GitHub's own cache drops what isn't used for a week, or sooner once it is
+      # full. Each build has its own file, as the two Macs' libraries differ. To start over, delete
+      # the release named in RELEASE.
+      - name: Get the compiled Rust libraries
+        id: libraries
+        continue-on-error: true # They get compiled instead.
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE: rust-libraries
+        run: |
+          key=$( (rustc -vV; cat .cargo/config.toml Cargo.lock Cargo.toml crates/*/Cargo.toml apps/*/src-tauri/Cargo.toml) | git hash-object --stdin | cut -c1-16)
+          file="${{ matrix.id }}-$key.tar.zst"
+          echo "file=$file" >> "$GITHUB_OUTPUT"
+          if gh release download "$RELEASE" --repo "$GITHUB_REPOSITORY" --pattern "$file"; then
+            mkdir target
+            if ! zstd -dc "$file" | tar -x -C target -f -; then
+              rm -rf target
+              exit 1
+            fi
+            rm "$file"
+            echo "found=true" >> "$GITHUB_OUTPUT"
+          fi
 
       - uses: pnpm/action-setup@v6
 
@@ -140,8 +176,8 @@ jobs:
           projectPath: apps/frame-studio
           tauriScript: pnpm tauri
           # tauri-action fills __VERSION__ in from tauri.conf.json, so a run by hand makes the same
-          # release as the version's tag would.
-          tagName: frame-studio@v__VERSION__
+          # release as the version's tag would. Without a name, as on a dry run, it only builds.
+          tagName: ${{ !inputs.dry_run && 'frame-studio@v__VERSION__' || '' }}
           releaseName: Frame Studio v__VERSION__
           releaseBody: See the assets below to download and install this version.
           releaseDraft: true
@@ -150,3 +186,53 @@ jobs:
           args: --config src-tauri/tauri.release.conf.json ${{ matrix.args }}
           # The per-user NSIS installer, which updates without asking for an administrator.
           updaterJsonPreferNsis: true
+
+      - name: Keep the installers (dry run)
+        if: inputs.dry_run
+        uses: actions/upload-artifact@v7
+        with:
+          name: frame-studio-${{ matrix.id }}
+          # target/<triple>/release with --target, target/release without.
+          path: |
+            target/**/release/bundle/dmg/*.dmg
+            target/**/release/bundle/msi/*.msi
+            target/**/release/bundle/nsis/*.exe
+            target/**/release/bundle/appimage/*.AppImage
+            target/**/release/bundle/deb/*.deb
+            target/**/release/bundle/rpm/*.rpm
+          if-no-files-found: error
+          retention-days: 3
+
+      # Last, so that the installers never wait for it.
+      - name: Keep the compiled Rust libraries
+        if: steps.libraries.outputs.file && !steps.libraries.outputs.found
+        continue-on-error: true # The next build tries again.
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RELEASE: rust-libraries
+          FILE: ${{ steps.libraries.outputs.file }}
+          COPYFILE_DISABLE: "1" # A Mac's tar adds files of its own otherwise.
+        run: |
+          # The build's own, and with --target the ones that run during it. Without Frame Studio
+          # itself, which every build compiles.
+          shopt -s nullglob
+          cd target
+          folders=({.,*}/release/{.fingerprint*,build*,deps*})
+          tar -c --format=posix --exclude='*frame[-_]studio*' -f - "${folders[@]}" | zstd -T0 -10 -f -o "../$FILE"
+          cd ..
+          ls -l "$FILE"
+          # The builds finish at about the same time: another may have just made it.
+          gh release view "$RELEASE" > /dev/null 2>&1 ||
+            gh release create "$RELEASE" --prerelease --latest=false \
+              --title "Compiled Rust libraries" \
+              --notes "Not a release to download. The Release frame-studio workflow keeps the libraries it compiled here." ||
+            gh release view "$RELEASE" > /dev/null
+          gh release upload "$RELEASE" "$FILE" --clobber
+          # The two newest of this build's, for a branch that updates a library.
+          gh release view "$RELEASE" --json assets \
+            --jq '[.assets[] | select(.name | startswith("${{ matrix.id }}-"))] | sort_by(.createdAt) | .[:-2][].name' |
+            while read -r old; do
+              gh release delete-asset "$RELEASE" "$old" --yes
+            done
