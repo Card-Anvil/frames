@@ -14,7 +14,8 @@ serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 ts-rs = "12"
 
+# "thin" and the default 16 codegen units build Frame Studio's own code in about half the time of
+# "fat" and one, for an app 2.4 MB bigger once installed.
 [profile.release]
-codegen-units = 1
-lto = true
+lto = "thin"
 strip = true
