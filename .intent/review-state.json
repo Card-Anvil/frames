@@ -968,15 +968,15 @@
       ]
     },
     "source:.agents/skills/release-frame-studio/SKILL.md": {
-      "fingerprint": "aa5464458c3e5a2d7249701bc4b65830f8a59582d21df52cbc7ac72707e343f8",
+      "fingerprint": "9e42778735dda48bf6108c3cca04f3a521b502a7cbb871acf94b826923bbd277",
       "snapshot": {
-        ".agents/skills/release-frame-studio/SKILL.md": "9d82efe3391753521b66bd64e88691ef409ba294a6ccd6d9d5394991dfa9cbf5"
+        ".agents/skills/release-frame-studio/SKILL.md": "ecb9c2bc7786edb9c6317de3e2705af0fbaa7a38d9480d3037407dd82c741213"
       },
-      "head": "b97297300b9f28835eeeed0bcd63973cc6c0fc92",
+      "head": "a714c70dd58944bc2b6e42197b8dc7277094dfa0",
       "outcome": "no-change",
-      "reason": "Frame Studio running a repository's frame-kit, and frameStudio.api, change nothing a frame author's skills tell them",
+      "reason": "Only the release workflows, Cargo's release profile and the repo's own release skill changed. No frame-kit skill describes how Frame Studio is built.",
       "evidence": [
-        "Changed: .agents/skills/release-frame-studio/SKILL.md at b97297300b9f28835eeeed0bcd63973cc6c0fc92"
+        "Changed: .agents/skills/release-frame-studio/SKILL.md at a714c70dd58944bc2b6e42197b8dc7277094dfa0"
       ]
     },
     "source:.agents/skills/screenshots-frame-studio/SKILL.md": {
@@ -1052,15 +1052,15 @@
       ]
     },
     "source:.github/workflows/release-frame-studio.yml": {
-      "fingerprint": "23d74ac2acd6633e8fcca9b7cfd45a2230137f31808d2bda7b7545aee388b5be",
+      "fingerprint": "69e3178873a2f96add771003e27bcbd679c68f7d887142734ae6acbb711f8900",
       "snapshot": {
-        ".github/workflows/release-frame-studio.yml": "a092bbb7058e1bb4ac6bf6dbe9ea463d4f558f4783def286e59d07982bb19bf4"
+        ".github/workflows/release-frame-studio.yml": "a848bac2e78cdaab1c331b8a0d3c18c49b7bdc66f076f1083f67b9a883d2490e"
       },
-      "head": "5ccf63367770e995bc3f0838406ff2d5080cc82b",
+      "head": "a714c70dd58944bc2b6e42197b8dc7277094dfa0",
       "outcome": "no-change",
-      "reason": "The frame-kit release workflow renamed and extended to release Frame Studio too; the version, checks, skill stamping and publishing steps for frame-kit are unchanged, and no skill guidance describes them.",
+      "reason": "Only the release workflows, Cargo's release profile and the repo's own release skill changed. No frame-kit skill describes how Frame Studio is built.",
       "evidence": [
-        "Changed: .github/workflows/release-frame-studio.yml at 5ccf63367770e995bc3f0838406ff2d5080cc82b"
+        "Changed: .github/workflows/release-frame-studio.yml at a714c70dd58944bc2b6e42197b8dc7277094dfa0"
       ]
     },
     "source:.github/workflows/updater-frame-studio.yml": {
@@ -1148,15 +1148,15 @@
       ]
     },
     "source:Cargo.toml": {
-      "fingerprint": "12c4a280beb7224ead38c3f47e39a167de8a3168237273c43bb9d1bc5c488b30",
+      "fingerprint": "d0e302cb603c969ba41f9df30978b768ceb00f5870bea30a03c777caddb5e062",
       "snapshot": {
-        "Cargo.toml": "ca0711a5c40d436d844a424e4c2cd7053c3375091bf783fcd71690d80efd6aad"
+        "Cargo.toml": "c0c22c49fe272db8861959a93999b4db3b5700d4732887fcfa52a6544a58f335"
       },
-      "head": "b1bf0b29b959ce03e51111b752594979154378f1",
+      "head": "a714c70dd58944bc2b6e42197b8dc7277094dfa0",
       "outcome": "no-change",
-      "reason": "Frame Studio app scaffold, its UI package, Rust core, CI and Sentry: none of it is a source of the psd-import skill (src/cli/psd, extendscript, layout/frameLayers.ts), whose guidance is unchanged.",
+      "reason": "Only the release workflows, Cargo's release profile and the repo's own release skill changed. No frame-kit skill describes how Frame Studio is built.",
       "evidence": [
-        "Changed: Cargo.toml at b1bf0b29b959ce03e51111b752594979154378f1"
+        "Changed: Cargo.toml at a714c70dd58944bc2b6e42197b8dc7277094dfa0"
       ]
     },
     "source:apps/frame-studio/.oxlintrc.json": {
@@ -2456,15 +2456,15 @@
       ]
     },
     "source:.github/workflows/publish-frame-kit.yml": {
-      "fingerprint": "7bf8260089a407dbc8eb99884d40a124f61b5a440732cc5719ada1d6e31a757f",
+      "fingerprint": "641662836a372b21d2ed87681865bcc96e092c0c8c3b485760949b468fffaade",
       "snapshot": {
-        ".github/workflows/publish-frame-kit.yml": "68bb2323b9854ba5e2b2056d51692506b9b9e26aef30e2bf290ea271d2506e65"
+        ".github/workflows/publish-frame-kit.yml": "8684c46702fb04b94d7393becb9f2b6b638908666ed64dae419abbacb13cb8b1"
       },
-      "head": "5ccf63367770e995bc3f0838406ff2d5080cc82b",
+      "head": "a714c70dd58944bc2b6e42197b8dc7277094dfa0",
       "outcome": "no-change",
-      "reason": "The frame-kit release workflow renamed and extended to release Frame Studio too; the version, checks, skill stamping and publishing steps for frame-kit are unchanged, and no skill guidance describes them.",
+      "reason": "Only the release workflows, Cargo's release profile and the repo's own release skill changed. No frame-kit skill describes how Frame Studio is built.",
       "evidence": [
-        "Changed: .github/workflows/publish-frame-kit.yml at 5ccf63367770e995bc3f0838406ff2d5080cc82b"
+        "Changed: .github/workflows/publish-frame-kit.yml at a714c70dd58944bc2b6e42197b8dc7277094dfa0"
       ]
     },
     "source:apps/frame-studio/sidecar/main.ts": {
