@@ -6,6 +6,11 @@ import {
   universesBeyondPlanarLayoutConfig,
 } from "./planar/config";
 import oversizedPreview from "./preview.jpg";
+import {
+  duskmournSchemeLayoutConfig,
+  nicolBolasSchemeLayoutConfig,
+  schemeLayoutConfig,
+} from "./scheme/config";
 
 /**
  * An oversized card's face. Two meld cards laid side by side make one, and so
@@ -29,9 +34,9 @@ const M15_DPI = 1200;
  * and all, on M15's canvas, and says only how large that is printed, and where
  * the card is on it.
  *
- * All but planes, which reach nearer the card's edges than M15's frame does and
- * are in its middle, so M15's would be off center here: they have art of their
- * own, on the same layout.
+ * All but planes and schemes, which reach nearer the card's edges than M15's
+ * frame does and are in its middle, so M15's would be off center here: they have
+ * art of their own, on the same layouts.
  */
 export const oversizedFrame = {
   name: "Oversized",
@@ -39,10 +44,16 @@ export const oversizedFrame = {
   previewImage: oversizedPreview,
   config: {
     ...m15Frame.config,
-    layouts: { ...m15Frame.config.layouts, planar: planarLayoutConfig },
+    layouts: {
+      ...m15Frame.config.layouts,
+      planar: planarLayoutConfig,
+      scheme: schemeLayoutConfig,
+    },
     alternateLayouts: {
       ...m15Frame.config.alternateLayouts,
       useUniversesBeyondPlanes: { planar: universesBeyondPlanarLayoutConfig },
+      "Nicol Bolas": { scheme: nicolBolasSchemeLayoutConfig },
+      Duskmourn: { scheme: duskmournSchemeLayoutConfig },
     },
     printSize: {
       widthMm: FACE_MM.width,
