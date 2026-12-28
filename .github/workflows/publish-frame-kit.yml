@@ -33,6 +33,14 @@ jobs:
         with:
           # Tags are how this decides whether the release already exists.
           fetch-depth: 0
+          # Everything but the frames' art, which is over 2 GB and which this
+          # never opens.
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/attic/**/*.png
+            !/packages/frame-*/src/**/*.png
+            /packages/frame-kit/
 
       - uses: pnpm/action-setup@v4
 
