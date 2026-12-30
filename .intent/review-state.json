@@ -32022,27 +32022,27 @@
       ]
     },
     "source:packages/frame-kit/src/layout/tombstone.test.ts": {
-      "fingerprint": "238b24310ba424bd14c25f3a91e841390531ac32e5ef6ff0e981b2100684fe86",
+      "fingerprint": "6bbfc3175864aa0f21ba759ac5e59b0e758631dcec2ea24b1c206a8246b78c8b",
       "snapshot": {
-        "packages/frame-kit/src/layout/tombstone.test.ts": "c032b22f3309744dae30abe73c790e55bb6c5763b1526327dc9739cdca5acde3"
+        "packages/frame-kit/src/layout/tombstone.test.ts": "b40baccbf70e385e29e9d4b6ab3f493ff9caf9c47c3a05588c3cdbc3b46a8c12"
       },
-      "head": "b446621263caec33620e80a49556662fc0911d2f",
+      "head": "b256ac8bb3bcb39cecda5559bb7088936c720718",
       "outcome": "no-change",
-      "reason": "Review fixes to the tombstone: the keyword check wants what follows a keyword, Retro adds the tombstone in its own normal layout and not the one other frames derive from, and a transform back's mana box ends short of its arrow. The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, layouts or settings.",
+      "reason": "The tombstone's keyword check also takes a hyphen typed for the dash before a cost in words; no skill covers rules text matching",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/tombstone.test.ts at b446621263caec33620e80a49556662fc0911d2f"
+        "Changed: packages/frame-kit/src/layout/tombstone.test.ts at b256ac8bb3bcb39cecda5559bb7088936c720718"
       ]
     },
     "source:packages/frame-kit/src/layout/tombstone.ts": {
-      "fingerprint": "96e43d8170b72f848b98f3b7cbbaedf43e41fd4d0bf189930762d36cf92cbdd3",
+      "fingerprint": "06c024730027675f51c58c9b195b3077c5cf1fb71f93acb14143acd598556571",
       "snapshot": {
-        "packages/frame-kit/src/layout/tombstone.ts": "c035aa8886044347e0b1d9c498ccd8790109a82010f5db31e06caf186cb6ba0c"
+        "packages/frame-kit/src/layout/tombstone.ts": "f7099db7e48c5413c9a7eb45ea9759b01c0662b966cb35067f87d7f6a3c4fce8"
       },
-      "head": "b446621263caec33620e80a49556662fc0911d2f",
+      "head": "b256ac8bb3bcb39cecda5559bb7088936c720718",
       "outcome": "no-change",
-      "reason": "Review fixes to the tombstone: the keyword check wants what follows a keyword, Retro adds the tombstone in its own normal layout and not the one other frames derive from, and a transform back's mana box ends short of its arrow. The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, layouts or settings.",
+      "reason": "The tombstone's keyword check also takes a hyphen typed for the dash before a cost in words; no skill covers rules text matching",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/tombstone.ts at b446621263caec33620e80a49556662fc0911d2f"
+        "Changed: packages/frame-kit/src/layout/tombstone.ts at b256ac8bb3bcb39cecda5559bb7088936c720718"
       ]
     },
     "source:packages/frame-retro/src/regular/icons/arrowDown.png": {
