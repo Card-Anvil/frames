@@ -714,9 +714,7 @@
       "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
       "outcome": "no-change",
       "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
-      "evidence": [
-        "packages/frame-kit/skills/psd-import/SKILL.md"
-      ]
+      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
     },
     "source:packages/frame-borderless/src/index.test.ts": {
       "fingerprint": "9314d8e5188aacd9f69aec8f18c153d6484636978264af02895c30ab939f7d79",
@@ -750,9 +748,7 @@
       "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
       "outcome": "no-change",
       "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
-      "evidence": [
-        "packages/frame-kit/skills/psd-import/SKILL.md"
-      ]
+      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
     },
     "source:packages/frame-borderless/src/station/config.ts": {
       "fingerprint": "b636007a64329d734b583ae562b59e170eaa79b426cfe0689bfc0f72ff177c6a",
@@ -774,9 +770,7 @@
       "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
       "outcome": "no-change",
       "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
-      "evidence": [
-        "packages/frame-kit/skills/psd-import/SKILL.md"
-      ]
+      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
     },
     "source:packages/frame-kit/src/cli/studio/boxSets.test.ts": {
       "fingerprint": "ed4ad1b46569f86457059d7a78bbd992065f00554e62e0f4289b3f78d3fb4bd4",
@@ -798,9 +792,7 @@
       "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
       "outcome": "no-change",
       "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
-      "evidence": [
-        "packages/frame-kit/skills/psd-import/SKILL.md"
-      ]
+      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
     },
     "source:packages/frame-kit/src/layout/assetPlacement.ts": {
       "fingerprint": "082fbe773c1feed19e7151ef208d5945e63dc2bb2efb4f8a5250436430d6ced1",
