@@ -967,12 +967,15 @@ one place to change each of them.
 
 ## Designing boxes visually
 
+Frame Studio, the desktop app in `apps/frame-studio`, is downloaded from
+[cardanvil.com/frame-studio](https://cardanvil.com/frame-studio), for Windows,
+macOS and Linux. To run it from this checkout instead:
+
 ```bash
 pnpm tauri-dev
 ```
 
-Opens Frame Studio, the desktop app in `apps/frame-studio`. Open this folder (or any frames
-repository) and it shows every frame in it,
+Open this folder (or any frames repository) and it shows every frame in it,
 every layout, every box drawn over the real frame art. Drag or resize a box, or
 type in the inspector, and the literal in the source is rewritten — just that
 number, with comments and formatting untouched.
