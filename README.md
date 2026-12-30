@@ -687,7 +687,9 @@ frame effect, or whose rules begin a line with a keyword such cards are printed
 with it for (`hasTombstone`, `TOMBSTONE_KEYWORDS`). Give the frame `tombstoneSetting` under
 the name `tombstone` to let people draw it or leave it out. It is drawn in place
 of the face's transform icon, so a transform layout's front ships the two in one
-picture, as a disturb card prints them, and its back ships none.
+picture, as a disturb card prints them. Scryfall's frame effect is the whole
+card's, so leaving the art out of a face's assets is what keeps the tombstone off
+a face that prints none: that layout's back ships none.
 
 A modal card names its other face at the foot of its text box: `frameAssets.flipside`,
 a plate by that face's color, with `boxes.flipsideType`, `flipsideManaCost` and

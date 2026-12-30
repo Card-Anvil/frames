@@ -20,9 +20,15 @@ export const TOMBSTONE_KEYWORDS = [
   "Eternalize",
 ] as const;
 
-/** A line of rules that begins with one of `TOMBSTONE_KEYWORDS`. */
+/**
+ * A line of rules that is one of `TOMBSTONE_KEYWORDS`: the keyword, then what
+ * a keyword has after it. That is a cost in braces, a number, a dash before a
+ * cost in words, its reminder text, or nothing. A sentence that only begins
+ * with the word (Catalyst Stone's "Flashback costs you pay cost {2} less.")
+ * is not one.
+ */
 const KEYWORD_LINE = new RegExp(
-  `^(?:${TOMBSTONE_KEYWORDS.join("|")})(?![\\w-])`,
+  `^(?:${TOMBSTONE_KEYWORDS.join("|")})(?:[ \\t]*(?:[—–{(]|$)|[ \\t]+\\d)`,
   "im",
 );
 
@@ -30,10 +36,14 @@ const KEYWORD_LINE = new RegExp(
  * Whether a card is drawn with the tombstone (`frameAssets.tombstoneIcon`): as
  * the `tombstone` setting says, and left to the card when it says "Automatic"
  * or nothing the setting offers. A card has it that Scryfall gives the
- * `tombstone` frame effect, or whose rules begin a line with one of
+ * `tombstone` frame effect, or whose rules have a line that is one of
  * `TOMBSTONE_KEYWORDS`. The rules cover a card typed in by hand, and one
- * imported from a printing in a frame with no tombstone. They are the rules of
- * the face being drawn, so the back of a disturb card has none.
+ * imported from a printing in a frame with no tombstone.
+ *
+ * The rules are the face's, but Scryfall's effect is the whole card's: it is
+ * on a disturb card's back too, which prints no tombstone. So this says the
+ * card has one, not the face, and a face that prints none ships no art for it
+ * (see `resolveTombstoneIcon`).
  *
  * @param chosen - The `tombstone` setting
  */
@@ -55,8 +65,9 @@ export function hasTombstone(
 
 /**
  * The tombstone to draw on a face with `assets`, if the card has one
- * (`hasTombstone`) and the face has the art. It takes the place of the face's
- * transform icon.
+ * (`hasTombstone`) and the face has the art. A face that prints none, as the
+ * back of a transform card, has none in its assets: that, and nothing here,
+ * is what keeps it off. It takes the place of the face's transform icon.
  *
  * @param chosen - The `tombstone` setting
  */

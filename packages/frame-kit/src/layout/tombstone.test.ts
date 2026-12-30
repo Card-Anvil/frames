@@ -22,6 +22,13 @@ describe("hasTombstone", () => {
     expect(hasTombstone({ oracleText: "Flashback—Sacrifice a land." })).toBe(
       true,
     );
+    expect(hasTombstone({ oracleText: "Flashback" })).toBe(true);
+    expect(
+      hasTombstone({ oracleText: "Eternalize {4}{W}{W} (Exile this card.)" }),
+    ).toBe(true);
+    expect(
+      hasTombstone({ oracleText: "Flying\nDisturb {3}{U}\nWard {1}" }),
+    ).toBe(true);
   });
 
   it("is not on a card with neither", () => {
@@ -44,6 +51,22 @@ describe("hasTombstone", () => {
       }),
     ).toBe(false);
     expect(hasTombstone({ oracleText: "Dredger's Insight" })).toBe(false);
+  });
+
+  // Catalyst Stone's lines begin with the word, and are about other cards'.
+  it("is not on a card whose rules begin a sentence with a keyword", () => {
+    expect(
+      hasTombstone({
+        oracleText:
+          "Flashback costs you pay cost {2} less.\nFlashback costs your opponents pay cost {2} more.",
+      }),
+    ).toBe(false);
+    expect(hasTombstone({ oracleText: "Unearth abilities cost more." })).toBe(
+      false,
+    );
+    expect(hasTombstone({ oracleText: "Dredge-heavy decks beware." })).toBe(
+      false,
+    );
   });
 
   it("is as the setting says, whatever the card does", () => {
