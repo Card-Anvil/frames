@@ -169,4 +169,10 @@ export {
   turnedSheetSize,
   turnedVectorOnSheet,
 } from "./turn.js";
+export {
+  TOMBSTONE_EFFECT,
+  TOMBSTONE_KEYWORDS,
+  hasTombstone,
+  resolveTombstoneIcon,
+} from "./tombstone.js";
 export { resolveTransformIcon } from "./transformIcon.js";

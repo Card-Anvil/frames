@@ -680,6 +680,15 @@ to give it a `transformIcon` setting of its own, which offers each icon it has b
 name (`TRANSFORM_ICON_NAMES`) beside "Automatic". The app draws the one chosen
 (`resolveTransformIcon`).
 
+A card that works from the graveyard prints a tombstone beside its name in the
+old frame. Ship one as `frameAssets.tombstoneIcon`, art on the whole sheet as a
+transform icon is, and the app draws it on a card with Scryfall's `tombstone`
+frame effect, or whose rules begin a line with a keyword such cards are printed
+with it for (`hasTombstone`, `TOMBSTONE_KEYWORDS`). Give the frame `tombstoneSetting` under
+the name `tombstone` to let people draw it or leave it out. It is drawn in place
+of the face's transform icon, so a transform layout's front ships the two in one
+picture, as a disturb card prints them, and its back ships none.
+
 Any select setting can show pictures for its options: give it `optionImages`, a
 picture by option name, and the select opens on a grid of the pictures in place
 of a list of names. The transform icons are offered that way. A picture is shown
