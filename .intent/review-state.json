@@ -74,15 +74,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "ec52cd798257a9d81f16a1bb3ba2a70fdd5604c78c574d95b6f49b35e5cdfd9a",
+      "fingerprint": "1b99b0e2c31221fefee8604953daf9112fb48d57b9b1ea02463da219fbc44341",
       "snapshot": {
-        "README.md": "fddd65fd3742d8f5142a692832ad26050b2bee932101da4f7889a7a16bb4164e"
+        "README.md": "f821e8246f97645972bc9848f674e466ffd11faf87bc4206fee13d586c498fd5"
       },
-      "head": "2fb74754bc76df0d19cb57f072789ddb06dee0f2",
+      "head": "b98b5373c51aa8ce4c8cd58735cff20549fe644c",
       "outcome": "no-change",
-      "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
+      "reason": "Retro's modal back gets both arrows side by side, and its modal layout a showOtherFaceBadge setting that names an alternate layout with a plate for the other face (frameAssets.flipside). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, layouts or settings.",
       "evidence": [
-        "Changed: README.md at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
+        "Changed: README.md at b98b5373c51aa8ce4c8cd58735cff20549fe644c"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -355,15 +355,15 @@
       ]
     },
     "source:packages/frame-retro/src/regular/config.ts": {
-      "fingerprint": "457d99918726c67b671de7b85c39db1b018d63812a571d86f7a9c8cdefdf7b09",
+      "fingerprint": "0be725d829f84c9dafdb335fdd611a132b7f43fcc1b47e7c0bcff5989bd9ebad",
       "snapshot": {
-        "packages/frame-retro/src/regular/config.ts": "f44d19aee463f754b2957051a6b3acccc7168ea4e674607ee2c268e08eaa53e3"
+        "packages/frame-retro/src/regular/config.ts": "b398e00f63f306643ecac5f999c98340f8e356926f34fb74de4f6686e14decbe"
       },
-      "head": "2fb74754bc76df0d19cb57f072789ddb06dee0f2",
+      "head": "b98b5373c51aa8ce4c8cd58735cff20549fe644c",
       "outcome": "no-change",
-      "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
+      "reason": "Retro's modal back gets both arrows side by side, and its modal layout a showOtherFaceBadge setting that names an alternate layout with a plate for the other face (frameAssets.flipside). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, layouts or settings.",
       "evidence": [
-        "Changed: packages/frame-retro/src/regular/config.ts at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
+        "Changed: packages/frame-retro/src/regular/config.ts at b98b5373c51aa8ce4c8cd58735cff20549fe644c"
       ]
     },
     "source:packages/frame-kit/src/layout/manaSlot.test.ts": {
@@ -6688,27 +6688,27 @@
       ]
     },
     "source:packages/frame-retro/src/index.test.ts": {
-      "fingerprint": "8ba1808b1afb311355467a02d1f225caa79ab904b60fbdc369604544d76a63b9",
+      "fingerprint": "1f39893b27babd32dd11bdde9f31a9403c15ad3e5fde5b1f4842ebe799ab53ed",
       "snapshot": {
-        "packages/frame-retro/src/index.test.ts": "11a13f965f3af4a319f25c99a2e3944e497750da62f6a132ad7e77b943242538"
+        "packages/frame-retro/src/index.test.ts": "cada064a804703312ad57c5df0564a779d607867c6f394826cc945d434823cc8"
       },
-      "head": "2fb74754bc76df0d19cb57f072789ddb06dee0f2",
+      "head": "b98b5373c51aa8ce4c8cd58735cff20549fe644c",
       "outcome": "no-change",
-      "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
+      "reason": "Retro's modal back gets both arrows side by side, and its modal layout a showOtherFaceBadge setting that names an alternate layout with a plate for the other face (frameAssets.flipside). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, layouts or settings.",
       "evidence": [
-        "Changed: packages/frame-retro/src/index.test.ts at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
+        "Changed: packages/frame-retro/src/index.test.ts at b98b5373c51aa8ce4c8cd58735cff20549fe644c"
       ]
     },
     "source:packages/frame-retro/src/index.ts": {
-      "fingerprint": "2f7e728ffd73e0b847c8789ca6288438cda13f079a352c2643846098af6d41a1",
+      "fingerprint": "5af6b8a9238293d8f0c2fe72997577fc4112d5fc10f01c1e0547a82a2f0538f3",
       "snapshot": {
-        "packages/frame-retro/src/index.ts": "66250ea6d7fd2928cabde251c8675fca2c05d0808befa4d7739db79a9be6ef7c"
+        "packages/frame-retro/src/index.ts": "454010ee6a985e806f961d9a15a1e34cd14351d65781ac7f37067fb2ff9e360f"
       },
-      "head": "2fb74754bc76df0d19cb57f072789ddb06dee0f2",
+      "head": "b98b5373c51aa8ce4c8cd58735cff20549fe644c",
       "outcome": "no-change",
-      "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
+      "reason": "Retro's modal back gets both arrows side by side, and its modal layout a showOtherFaceBadge setting that names an alternate layout with a plate for the other face (frameAssets.flipside). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, layouts or settings.",
       "evidence": [
-        "Changed: packages/frame-retro/src/index.ts at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
+        "Changed: packages/frame-retro/src/index.ts at b98b5373c51aa8ce4c8cd58735cff20549fe644c"
       ]
     },
     "source:packages/frame-m15/src/index.test.ts": {
@@ -32094,15 +32094,15 @@
       ]
     },
     "source:packages/frame-retro/src/regular/icons/index.ts": {
-      "fingerprint": "baecd2c3a0c71d6b032e54da1787af74df9c802fd4fc62148da764031cbb7725",
+      "fingerprint": "faff1b68752ef1d9c2e0131aef28ebb5422a8929d49a3bb316513a5805ac9eed",
       "snapshot": {
-        "packages/frame-retro/src/regular/icons/index.ts": "e68cd6fa89f42590691e4b532f2645020792eaa7ab31d9f70721e08efc64f6a8"
+        "packages/frame-retro/src/regular/icons/index.ts": "3052f57688ebb3b19cdfd45c81e0fb81b220ed05da9c89db3e423dadbaaec6d1"
       },
-      "head": "2fb74754bc76df0d19cb57f072789ddb06dee0f2",
+      "head": "b98b5373c51aa8ce4c8cd58735cff20549fe644c",
       "outcome": "no-change",
-      "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
+      "reason": "Retro's modal back gets both arrows side by side, and its modal layout a showOtherFaceBadge setting that names an alternate layout with a plate for the other face (frameAssets.flipside). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, layouts or settings.",
       "evidence": [
-        "Changed: packages/frame-retro/src/regular/icons/index.ts at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
+        "Changed: packages/frame-retro/src/regular/icons/index.ts at b98b5373c51aa8ce4c8cd58735cff20549fe644c"
       ]
     },
     "source:packages/frame-retro/src/regular/icons/tombstone.png": {
@@ -32115,6 +32115,42 @@
       "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
       "evidence": [
         "Changed: packages/frame-retro/src/regular/icons/tombstone.png at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
+      ]
+    },
+    "source:packages/frame-retro/src/regular/icons/arrowUpDown.png": {
+      "fingerprint": "dc9dadfbd81fef6b6a1d6abbad1913bb83a9c9bf761b8969577005d5a9400587",
+      "snapshot": {
+        "packages/frame-retro/src/regular/icons/arrowUpDown.png": "31801419a91c30270c9b9aa345aa988c239029002c1d0ab49b2efd80b3726799"
+      },
+      "head": "b98b5373c51aa8ce4c8cd58735cff20549fe644c",
+      "outcome": "no-change",
+      "reason": "Retro's modal back gets both arrows side by side, and its modal layout a showOtherFaceBadge setting that names an alternate layout with a plate for the other face (frameAssets.flipside). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, layouts or settings.",
+      "evidence": [
+        "Changed: packages/frame-retro/src/regular/icons/arrowUpDown.png at b98b5373c51aa8ce4c8cd58735cff20549fe644c"
+      ]
+    },
+    "source:packages/frame-retro/src/regular/icons/flipsideDown.png": {
+      "fingerprint": "fc109ba6e7607b50cc3e5acf906bf34775598cb103e7a722f1536d21278a4180",
+      "snapshot": {
+        "packages/frame-retro/src/regular/icons/flipsideDown.png": "74cf1ea61b2416b4ef6f50efa5d7bc7c11d1811e9b5cb9562818c52257170cf1"
+      },
+      "head": "b98b5373c51aa8ce4c8cd58735cff20549fe644c",
+      "outcome": "no-change",
+      "reason": "Retro's modal back gets both arrows side by side, and its modal layout a showOtherFaceBadge setting that names an alternate layout with a plate for the other face (frameAssets.flipside). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, layouts or settings.",
+      "evidence": [
+        "Changed: packages/frame-retro/src/regular/icons/flipsideDown.png at b98b5373c51aa8ce4c8cd58735cff20549fe644c"
+      ]
+    },
+    "source:packages/frame-retro/src/regular/icons/flipsideUp.png": {
+      "fingerprint": "48e2eb1c8d822fff37cf2d007fe5aa49ba6a196491ba1d8e225020fe2a34cca2",
+      "snapshot": {
+        "packages/frame-retro/src/regular/icons/flipsideUp.png": "5f4e6a07477453e7dec27dd6d3e96e3d48906d3883771779bcd147ff0487150b"
+      },
+      "head": "b98b5373c51aa8ce4c8cd58735cff20549fe644c",
+      "outcome": "no-change",
+      "reason": "Retro's modal back gets both arrows side by side, and its modal layout a showOtherFaceBadge setting that names an alternate layout with a plate for the other face (frameAssets.flipside). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, layouts or settings.",
+      "evidence": [
+        "Changed: packages/frame-retro/src/regular/icons/flipsideUp.png at b98b5373c51aa8ce4c8cd58735cff20549fe644c"
       ]
     }
   }
