@@ -1,5 +1,8 @@
 import { Frame, TemplateSettingsConfig, TextBox } from "@cardanvil/frame-kit";
-import { withCollectorInfoDefaults } from "@cardanvil/frame-kit";
+import {
+  withCollectorInfoDefaults,
+  withTransformIconSetting,
+} from "@cardanvil/frame-kit";
 
 import { borderlessAdventureLayoutConfig } from "./adventureStorybooks/config";
 import {
@@ -72,6 +75,12 @@ export const borderlessSettings = {
     type: "boolean",
     label: "Use Nyx Insert For Legendary Enchantments",
     defaultValue: false,
+  },
+  useLegendaryCrown: {
+    type: "boolean",
+    label: "Show Legendary Crown",
+    helperText: "Off, a legendary card is drawn without its crown.",
+    defaultValue: true,
   },
   /** What a companion has inside its crown. */
   useCompanionCrown: {
@@ -158,15 +167,15 @@ export const borderlessFrame = {
         defaultCollectorInfoBounds,
       ),
       saga_transform: withCollectorInfoDefaults(
-        borderlessSagaTransformLayoutConfig,
+        withTransformIconSetting(borderlessSagaTransformLayoutConfig),
         defaultCollectorInfoBounds,
       ),
       saga_transform_creature: withCollectorInfoDefaults(
-        borderlessSagaTransformCreatureLayoutConfig,
+        withTransformIconSetting(borderlessSagaTransformCreatureLayoutConfig),
         defaultCollectorInfoBounds,
       ),
       transform: withCollectorInfoDefaults(
-        borderlessTransformLayoutConfig,
+        withTransformIconSetting(borderlessTransformLayoutConfig),
         defaultCollectorInfoBounds,
       ),
       modal_dfc: withCollectorInfoDefaults(

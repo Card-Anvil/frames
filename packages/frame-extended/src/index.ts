@@ -1,5 +1,8 @@
 ﻿import { Frame } from "@cardanvil/frame-kit";
-import { withCollectorInfoDefaults } from "@cardanvil/frame-kit";
+import {
+  withCollectorInfoDefaults,
+  withTransformIconSetting,
+} from "@cardanvil/frame-kit";
 import {
   adventureStyleSettings,
   defaultCollectorInfoBounds,
@@ -78,7 +81,7 @@ export const extendedFrame = {
         defaultCollectorInfoBounds,
       ),
       transform: withCollectorInfoDefaults(
-        extendedTransformLayoutConfig,
+        withTransformIconSetting(extendedTransformLayoutConfig),
         defaultCollectorInfoBounds,
       ),
       modal_dfc: withCollectorInfoDefaults(
@@ -86,7 +89,7 @@ export const extendedFrame = {
         defaultCollectorInfoBounds,
       ),
       transform_planeswalker: withCollectorInfoDefaults(
-        extendedTransformPlaneswalkerLayoutConfig,
+        withTransformIconSetting(extendedTransformPlaneswalkerLayoutConfig),
         defaultCollectorInfoBounds,
       ),
       modal_dfc_planeswalker: withCollectorInfoDefaults(
