@@ -74,16 +74,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "ab42900916884372f11fa397895728dd1b19e61d134b855789b71cb789e6fcba",
+      "fingerprint": "bdab5cf6b3a57f240192af6b225a76121d3ba7faac37e6992ce1e0c7b79174dc",
       "snapshot": {
-        "README.md": "27cac298d329829ea43e1c7aa9a45fa8230cd0af8971be8a9150a41c949d6546"
+        "README.md": "56c41dcf8ada171182b51214d72482f2a1798d802018a2124d078ef8fb2564f2"
       },
-      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+      "head": "69e2c054a46856064ce7d05cdb2139a6e3e978a5",
       "outcome": "no-change",
-      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
+      "reason": "The README's Frame Studio section now links its download page on cardanvil.com. No frame-kit API, schema or authoring guidance changed, so no skill needs updating.",
       "evidence": [
-        "Changed: README.md at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
-        "Compared: packages/frame-kit/skills"
+        "git diff origin/trunk -- README.md: four lines added under 'Designing boxes visually', one sentence reworded."
       ]
     },
     "source:packages/frame-kit/README.md": {
