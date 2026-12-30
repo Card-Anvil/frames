@@ -74,15 +74,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "1b99b0e2c31221fefee8604953daf9112fb48d57b9b1ea02463da219fbc44341",
+      "fingerprint": "8461894efb914afe87767425242d1d89711bc6c68518539b37a9752f8118cef1",
       "snapshot": {
-        "README.md": "f821e8246f97645972bc9848f674e466ffd11faf87bc4206fee13d586c498fd5"
+        "README.md": "c79acff269b7ec8338f03aed4281a2361b7a72c9409bcce4cb6d556ec889d269"
       },
-      "head": "b98b5373c51aa8ce4c8cd58735cff20549fe644c",
+      "head": "b446621263caec33620e80a49556662fc0911d2f",
       "outcome": "no-change",
-      "reason": "Retro's modal back gets both arrows side by side, and its modal layout a showOtherFaceBadge setting that names an alternate layout with a plate for the other face (frameAssets.flipside). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, layouts or settings.",
+      "reason": "Review fixes to the tombstone: the keyword check wants what follows a keyword, Retro adds the tombstone in its own normal layout and not the one other frames derive from, and a transform back's mana box ends short of its arrow. The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, layouts or settings.",
       "evidence": [
-        "Changed: README.md at b98b5373c51aa8ce4c8cd58735cff20549fe644c"
+        "Changed: README.md at b446621263caec33620e80a49556662fc0911d2f"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -355,15 +355,15 @@
       ]
     },
     "source:packages/frame-retro/src/regular/config.ts": {
-      "fingerprint": "0be725d829f84c9dafdb335fdd611a132b7f43fcc1b47e7c0bcff5989bd9ebad",
+      "fingerprint": "5b13404c0f50315df1a31ea9a952d9d82691d2b820ab7d32edc973773b435d2a",
       "snapshot": {
-        "packages/frame-retro/src/regular/config.ts": "b398e00f63f306643ecac5f999c98340f8e356926f34fb74de4f6686e14decbe"
+        "packages/frame-retro/src/regular/config.ts": "1bc8de9b738861a181f1a2f4d7aab3c93082e8a5ed35c83fea2ad7475517ddf0"
       },
-      "head": "b98b5373c51aa8ce4c8cd58735cff20549fe644c",
+      "head": "b446621263caec33620e80a49556662fc0911d2f",
       "outcome": "no-change",
-      "reason": "Retro's modal back gets both arrows side by side, and its modal layout a showOtherFaceBadge setting that names an alternate layout with a plate for the other face (frameAssets.flipside). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, layouts or settings.",
+      "reason": "Review fixes to the tombstone: the keyword check wants what follows a keyword, Retro adds the tombstone in its own normal layout and not the one other frames derive from, and a transform back's mana box ends short of its arrow. The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, layouts or settings.",
       "evidence": [
-        "Changed: packages/frame-retro/src/regular/config.ts at b98b5373c51aa8ce4c8cd58735cff20549fe644c"
+        "Changed: packages/frame-retro/src/regular/config.ts at b446621263caec33620e80a49556662fc0911d2f"
       ]
     },
     "source:packages/frame-kit/src/layout/manaSlot.test.ts": {
@@ -807,15 +807,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frameAssets.ts": {
-      "fingerprint": "1422da6209890ec27d8b7da5f8edacfe74f16cba8b31844bdc83cc0c71282fbb",
+      "fingerprint": "99b9ea769c2bf0837e737f3283d5838225df9aaa6bd5e067a0956ba1ff617b33",
       "snapshot": {
-        "packages/frame-kit/src/schema/frameAssets.ts": "6cf9de558f72f87c0d0c0930ecc53e7fd8d67a5ac21d5da14fecd9fa6cfca4af"
+        "packages/frame-kit/src/schema/frameAssets.ts": "2f9637980f3939148fd27670b2410652a3960bcbc5f93497729c75b3f6d86bda"
       },
-      "head": "2fb74754bc76df0d19cb57f072789ddb06dee0f2",
+      "head": "b446621263caec33620e80a49556662fc0911d2f",
       "outcome": "no-change",
-      "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
+      "reason": "Review fixes to the tombstone: the keyword check wants what follows a keyword, Retro adds the tombstone in its own normal layout and not the one other frames derive from, and a transform back's mana box ends short of its arrow. The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, layouts or settings.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frameAssets.ts at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
+        "Changed: packages/frame-kit/src/schema/frameAssets.ts at b446621263caec33620e80a49556662fc0911d2f"
       ]
     },
     "source:packages/frame-kit/src/schema/layout.ts": {
@@ -6688,27 +6688,27 @@
       ]
     },
     "source:packages/frame-retro/src/index.test.ts": {
-      "fingerprint": "1f39893b27babd32dd11bdde9f31a9403c15ad3e5fde5b1f4842ebe799ab53ed",
+      "fingerprint": "cf8a3fe32a0f9cde3460ca79b627392b264f8b271ca7f6c982807c78e9b979cc",
       "snapshot": {
-        "packages/frame-retro/src/index.test.ts": "cada064a804703312ad57c5df0564a779d607867c6f394826cc945d434823cc8"
+        "packages/frame-retro/src/index.test.ts": "f40e9913e7fcb9e703ff731bf0dbfdb9fe60fe6e3006e129646c8f1b8fd8a3c1"
       },
-      "head": "b98b5373c51aa8ce4c8cd58735cff20549fe644c",
+      "head": "b446621263caec33620e80a49556662fc0911d2f",
       "outcome": "no-change",
-      "reason": "Retro's modal back gets both arrows side by side, and its modal layout a showOtherFaceBadge setting that names an alternate layout with a plate for the other face (frameAssets.flipside). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, layouts or settings.",
+      "reason": "Review fixes to the tombstone: the keyword check wants what follows a keyword, Retro adds the tombstone in its own normal layout and not the one other frames derive from, and a transform back's mana box ends short of its arrow. The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, layouts or settings.",
       "evidence": [
-        "Changed: packages/frame-retro/src/index.test.ts at b98b5373c51aa8ce4c8cd58735cff20549fe644c"
+        "Changed: packages/frame-retro/src/index.test.ts at b446621263caec33620e80a49556662fc0911d2f"
       ]
     },
     "source:packages/frame-retro/src/index.ts": {
-      "fingerprint": "5af6b8a9238293d8f0c2fe72997577fc4112d5fc10f01c1e0547a82a2f0538f3",
+      "fingerprint": "60bffa6260df21ac07b53abee93ca6f4b808fa7fef6a4410235fed9d395f2b58",
       "snapshot": {
-        "packages/frame-retro/src/index.ts": "454010ee6a985e806f961d9a15a1e34cd14351d65781ac7f37067fb2ff9e360f"
+        "packages/frame-retro/src/index.ts": "804e465dae61a34a8d506e35bab6b9ec06e9bdefec05a08f048924c412b68d6d"
       },
-      "head": "b98b5373c51aa8ce4c8cd58735cff20549fe644c",
+      "head": "b446621263caec33620e80a49556662fc0911d2f",
       "outcome": "no-change",
-      "reason": "Retro's modal back gets both arrows side by side, and its modal layout a showOtherFaceBadge setting that names an alternate layout with a plate for the other face (frameAssets.flipside). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, layouts or settings.",
+      "reason": "Review fixes to the tombstone: the keyword check wants what follows a keyword, Retro adds the tombstone in its own normal layout and not the one other frames derive from, and a transform back's mana box ends short of its arrow. The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, layouts or settings.",
       "evidence": [
-        "Changed: packages/frame-retro/src/index.ts at b98b5373c51aa8ce4c8cd58735cff20549fe644c"
+        "Changed: packages/frame-retro/src/index.ts at b446621263caec33620e80a49556662fc0911d2f"
       ]
     },
     "source:packages/frame-m15/src/index.test.ts": {
@@ -32022,27 +32022,27 @@
       ]
     },
     "source:packages/frame-kit/src/layout/tombstone.test.ts": {
-      "fingerprint": "0e1d5e28fdf3e687eab973b362631cd45f521e7eb6ce25aaa95c044593a8ce59",
+      "fingerprint": "238b24310ba424bd14c25f3a91e841390531ac32e5ef6ff0e981b2100684fe86",
       "snapshot": {
-        "packages/frame-kit/src/layout/tombstone.test.ts": "ce9810829cdae4eff9ba67aebac113aa493b81e1bee8ada143af32ec08603aad"
+        "packages/frame-kit/src/layout/tombstone.test.ts": "c032b22f3309744dae30abe73c790e55bb6c5763b1526327dc9739cdca5acde3"
       },
-      "head": "2fb74754bc76df0d19cb57f072789ddb06dee0f2",
+      "head": "b446621263caec33620e80a49556662fc0911d2f",
       "outcome": "no-change",
-      "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
+      "reason": "Review fixes to the tombstone: the keyword check wants what follows a keyword, Retro adds the tombstone in its own normal layout and not the one other frames derive from, and a transform back's mana box ends short of its arrow. The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, layouts or settings.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/tombstone.test.ts at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
+        "Changed: packages/frame-kit/src/layout/tombstone.test.ts at b446621263caec33620e80a49556662fc0911d2f"
       ]
     },
     "source:packages/frame-kit/src/layout/tombstone.ts": {
-      "fingerprint": "0f318fcf2b4a9ae0545e3da7c63361c92af3b553910ba3317df43861650da584",
+      "fingerprint": "96e43d8170b72f848b98f3b7cbbaedf43e41fd4d0bf189930762d36cf92cbdd3",
       "snapshot": {
-        "packages/frame-kit/src/layout/tombstone.ts": "7c7e3a1a518a21889bc4ac38dc7067b3bf642475127a75f78400168f4ae507b5"
+        "packages/frame-kit/src/layout/tombstone.ts": "c035aa8886044347e0b1d9c498ccd8790109a82010f5db31e06caf186cb6ba0c"
       },
-      "head": "2fb74754bc76df0d19cb57f072789ddb06dee0f2",
+      "head": "b446621263caec33620e80a49556662fc0911d2f",
       "outcome": "no-change",
-      "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
+      "reason": "Review fixes to the tombstone: the keyword check wants what follows a keyword, Retro adds the tombstone in its own normal layout and not the one other frames derive from, and a transform back's mana box ends short of its arrow. The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, layouts or settings.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/tombstone.ts at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
+        "Changed: packages/frame-kit/src/layout/tombstone.ts at b446621263caec33620e80a49556662fc0911d2f"
       ]
     },
     "source:packages/frame-retro/src/regular/icons/arrowDown.png": {
