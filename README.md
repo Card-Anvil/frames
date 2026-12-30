@@ -661,6 +661,14 @@ with Scryfall's `miracle` and `companion` frame effects, or with rules that say
 so (`isMiracleCard`, `isCompanionCard`). Settings named `useMiracleFrame` and
 `useCompanionCrown` let people turn them off.
 
+A legendary card with a nickname gets its crown over the `nickname` banner. Where
+the two are one piece in print, as M15's are, ship them as one picture in
+`crown.nickname` (and `crown.nicknameUb`): a crown with the banner in it, drawn in
+place of both, where the crown goes or at `crownConfig.nicknameCrownX`/`Y`. A
+setting named `useNicknameCrown` lets people go back to the plain crown over the
+plain banner (`withNicknameCrown`), so keep `frameAssets.nickname` for it and for
+cards with no crown.
+
 `frameAssets.spree` and `frameAssets.draft` are laid over the frame in the same way:
 the end of a spree card's name bar, and the rim of a card that does something as it
 is drafted. The app draws them on cards with Scryfall's `spree` and `draft` frame

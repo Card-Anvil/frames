@@ -66,6 +66,7 @@ export {
   resolveNicknameAsset,
   resolveNyxInsertAsset,
   resolvePtBoxAsset,
+  withNicknameCrown,
 } from "./decorations.js";
 export {
   COLOR_ORDER,

@@ -15,6 +15,10 @@ import { FrameSchema } from "../schema/frame.js";
  *   render with reduced fidelity.
  *
  * Version history:
+ * - 1.44: added the `useNicknameCrown` setting, for a frame whose crown carries
+ *   a nickname banner (`crown.nickname`): off, a legendary card with a nickname
+ *   is drawn with its plain crown over the plain banner. An older app draws the
+ *   crown that carries the banner whatever the setting says.
  * - 1.43: added the optional `variants` on a frame, the other frames in its bundle:
  *   styles listed as frames of their own, and frames with a `config` of their own.
  *   An older app lists the one frame. It offers the styles where the frame's
@@ -245,7 +249,7 @@ import { FrameSchema } from "../schema/frame.js";
  * - 1.2: added the optional `mask` asset URL on text boxes (shaped text).
  * - 1.1: added the optional `license` field on the manifest.
  */
-export const CONTRACT_VERSION = "1.43";
+export const CONTRACT_VERSION = "1.44";
 
 /** The only manifest kind any loader understands today. */
 export const DECLARATIVE_KIND = "declarative";

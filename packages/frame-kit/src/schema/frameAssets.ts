@@ -68,7 +68,14 @@ export type BaseColorSet = z.infer<typeof BaseColorSetSchema>;
 export const CrownAssetsSchema = z.object({
   base: ColorSetSchema.optional(),
   ub: ColorSetSchema.optional(),
+  /**
+   * The crown of a legendary card with a nickname: the crown and the nickname
+   * banner in one picture, drawn in place of both. A template setting named
+   * `useNicknameCrown` turns it off, and the card gets `base` over the
+   * frame's `nickname` banner.
+   */
   nickname: ColorSetSchema.optional(),
+  /** `nickname`, for the Universes Beyond crown. */
   nicknameUb: ColorSetSchema.optional(),
   nyxInsert: ColorSetSchema.optional(),
   nyxInsertUb: ColorSetSchema.optional(),
