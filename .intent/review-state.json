@@ -74,15 +74,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "bdab5cf6b3a57f240192af6b225a76121d3ba7faac37e6992ce1e0c7b79174dc",
+      "fingerprint": "b4e15cd517e6d6a058a14b1da12b9bd85d3a39844086f0a16318acd545d60189",
       "snapshot": {
-        "README.md": "56c41dcf8ada171182b51214d72482f2a1798d802018a2124d078ef8fb2564f2"
+        "README.md": "df796fe9405e8f1ff0d08a25b304178e9a649754255d939c27d3cb17e207f8f4"
       },
-      "head": "69e2c054a46856064ce7d05cdb2139a6e3e978a5",
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
       "outcome": "no-change",
-      "reason": "The README's Frame Studio section now links its download page on cardanvil.com. No frame-kit API, schema or authoring guidance changed, so no skill needs updating.",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
       "evidence": [
-        "git diff origin/trunk -- README.md: four lines added under 'Designing boxes visually', one sentence reworded."
+        "Changed: README.md at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -209,29 +209,27 @@
       ]
     },
     "source:packages/frame-kit/src/layout/index.ts": {
-      "fingerprint": "70689e6be68b53a0b010f21df362f170dccace08f1cbd68391da6b4e955f6f4d",
+      "fingerprint": "a5f03393edf6bea5ee415e30474dc87db33ffbb11d57aa61644d4c2671b2f945",
       "snapshot": {
-        "packages/frame-kit/src/layout/index.ts": "39b3513a991dfc02af8ac2cfc9ab2564d7b4c902e0c758c0a57da5275c3d549d"
+        "packages/frame-kit/src/layout/index.ts": "266bd96a7caf77e73a8f3d0c4382f9bfacc2e61a234c90d583767a4ee9636e7e"
       },
-      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
       "outcome": "no-change",
-      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/index.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
-        "Compared: packages/frame-kit/skills"
+        "Changed: packages/frame-kit/src/layout/index.ts at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "aab6fe8301a4dfd5d95f7691571ba9a37ee0baee1ecdf018743e47711de0f16b",
+      "fingerprint": "e8d5963386691fed042ed900271f4b43ba24b8e762a7cb74db4173a7a8866bb7",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "1130841bc49baf6caa719d9d63cf2c8c99eded964a268009a3990a02761f50d3"
+        "packages/frame-kit/src/manifest/contract.ts": "8d58c8696439a59bfbb6aa9000a091724c0a6aa8d0291bb894ebce4d2b703335"
       },
-      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
       "outcome": "no-change",
-      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
-        "Compared: packages/frame-kit/skills"
+        "Changed: packages/frame-kit/src/manifest/contract.ts at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
@@ -716,7 +714,9 @@
       "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
       "outcome": "no-change",
       "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "evidence": [
+        "packages/frame-kit/skills/psd-import/SKILL.md"
+      ]
     },
     "source:packages/frame-borderless/src/index.test.ts": {
       "fingerprint": "9314d8e5188aacd9f69aec8f18c153d6484636978264af02895c30ab939f7d79",
@@ -750,7 +750,9 @@
       "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
       "outcome": "no-change",
       "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "evidence": [
+        "packages/frame-kit/skills/psd-import/SKILL.md"
+      ]
     },
     "source:packages/frame-borderless/src/station/config.ts": {
       "fingerprint": "b636007a64329d734b583ae562b59e170eaa79b426cfe0689bfc0f72ff177c6a",
@@ -772,7 +774,9 @@
       "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
       "outcome": "no-change",
       "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "evidence": [
+        "packages/frame-kit/skills/psd-import/SKILL.md"
+      ]
     },
     "source:packages/frame-kit/src/cli/studio/boxSets.test.ts": {
       "fingerprint": "ed4ad1b46569f86457059d7a78bbd992065f00554e62e0f4289b3f78d3fb4bd4",
@@ -794,7 +798,9 @@
       "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
       "outcome": "no-change",
       "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "evidence": [
+        "packages/frame-kit/skills/psd-import/SKILL.md"
+      ]
     },
     "source:packages/frame-kit/src/layout/assetPlacement.ts": {
       "fingerprint": "082fbe773c1feed19e7151ef208d5945e63dc2bb2efb4f8a5250436430d6ced1",
@@ -809,16 +815,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frameAssets.ts": {
-      "fingerprint": "e4e3080ba9f04f4530165fd2efb2d7197446e0e717efee9201312fa525b88145",
+      "fingerprint": "1f669a08f83ef33d6d0b20ea957fc1431ec1483685c6956dcb231fb4381cb0b3",
       "snapshot": {
-        "packages/frame-kit/src/schema/frameAssets.ts": "b391a691c00d88f25f7b8409444908faf94a3ae075810493668e50e5c983f07f"
+        "packages/frame-kit/src/schema/frameAssets.ts": "28171546af81cdef41d8193ebe50745b997643f2c554c135f1cffe008aa24444"
       },
-      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
       "outcome": "no-change",
-      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frameAssets.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
-        "Compared: packages/frame-kit/skills"
+        "Changed: packages/frame-kit/src/schema/frameAssets.ts at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
       ]
     },
     "source:packages/frame-kit/src/schema/layout.ts": {
@@ -6716,41 +6721,39 @@
       ]
     },
     "source:packages/frame-m15/src/index.test.ts": {
-      "fingerprint": "81bb8268911153c47aaa821ab6a8b60523e2fa51054fbe9435de59057776791d",
+      "fingerprint": "b1b108c1f98a30c1f990153af81a8a197c5d62137bbe804ec5ba79ce595c0482",
       "snapshot": {
-        "packages/frame-m15/src/index.test.ts": "68de4f78669cbed1ff2efe1e5bc7a6148fa86d017d1327e6a6f38b4a7046245c"
+        "packages/frame-m15/src/index.test.ts": "da2c94ed7a48f9a17ede431e07e7a476af83fad522c57829cba87245d81a2a19"
       },
-      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
       "outcome": "no-change",
-      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.test.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
-        "Compared: packages/frame-kit/skills"
+        "Changed: packages/frame-m15/src/index.test.ts at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
       ]
     },
     "source:packages/frame-m15/src/index.ts": {
-      "fingerprint": "2890aa0bb2815e79eafcb9ab723d2b1b020b2ece6405acac85ae831a7e6cf8e8",
+      "fingerprint": "50919dd1bf67208bb53dad55ba21c6eb800c84bfe81ca6e80682722987f47601",
       "snapshot": {
-        "packages/frame-m15/src/index.ts": "a8d22b22ddd3105d0c906932bbc7bc28004bef7af295926d3339bc6edab272a4"
+        "packages/frame-m15/src/index.ts": "975e2d9120a5cae52b56274c021525fed83b1d210ab0d469ab3408b353b16dcd"
       },
-      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
       "outcome": "no-change",
-      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
-        "Compared: packages/frame-kit/skills"
+        "Changed: packages/frame-m15/src/index.ts at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
       ]
     },
     "source:packages/frame-m15/src/mdfc/config.ts": {
-      "fingerprint": "19d78802a364abe3ed0210e80bb49d058e3ceeb40c63be7b6be7396a1e33d7c4",
+      "fingerprint": "b8a1399300a2f663acac5c26fb2f273981a9679da0495ef4ab693519868a37d6",
       "snapshot": {
-        "packages/frame-m15/src/mdfc/config.ts": "b5217851592522977803bc2369b78dc00baea8947b7b5c7a44983f79c036ecfe"
+        "packages/frame-m15/src/mdfc/config.ts": "68f805437e5d4634357df7a40cfcc8dc01e68d745db5a102f2d8b35d16a41807"
       },
-      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
       "outcome": "no-change",
-      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
       "evidence": [
-        "Changed: packages/frame-m15/src/mdfc/config.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+        "Changed: packages/frame-m15/src/mdfc/config.ts at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
       ]
     },
     "source:packages/frame-m15/src/mdfc/flipside/back/a.png": {
@@ -7882,15 +7885,15 @@
       ]
     },
     "source:packages/frame-m15/src/transform/config.ts": {
-      "fingerprint": "0c8e576174b11596a77d497cbc2a6e1012f9e73f6e618cd89cd9201f28555f01",
+      "fingerprint": "5bea9a9cb86ea94e2cf6ea6de1ebdb103bbc63c50ab95cbda5c444b705ebffd5",
       "snapshot": {
-        "packages/frame-m15/src/transform/config.ts": "cb55be2964a66d138b3e590a08b30e39334c70210915f290ac67a71c49985504"
+        "packages/frame-m15/src/transform/config.ts": "53faef278f7e2f08654dfa80d72d12063dc53f60bcf9b928f74b622c9d3e2769"
       },
-      "head": "63e76962c4b0c55e3a035692a4a5eebceea33425",
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
       "outcome": "no-change",
-      "reason": "Double-faced snow frames: frame-kit gains optional frameAssets.snowPt, a snow render condition and usesSnowFrames (still contract 1.32), and M15 ships transform and modal snow frames exported from the PSB with the existing recipe format; the PSD import steps and recipe format are unchanged.",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
       "evidence": [
-        "Changed: packages/frame-m15/src/transform/config.ts at 63e76962c4b0c55e3a035692a4a5eebceea33425"
+        "Changed: packages/frame-m15/src/transform/config.ts at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
       ]
     },
     "source:packages/frame-m15/src/transform/icons/back/compasslanddfc.png": {
@@ -11594,16 +11597,15 @@
       ]
     },
     "source:packages/frame-m15/src/regular/config.ts": {
-      "fingerprint": "1a146601309a331cecc7c3e77f8336dd4e219f6e69c097c35e95d3d8c55e50d5",
+      "fingerprint": "99f9a1a4c18f0c3dfe628059430ca2d27c0ff2df737a20ff71d764de80758a10",
       "snapshot": {
-        "packages/frame-m15/src/regular/config.ts": "01bfcb4fdded29a34c4a56fb8740bbb82c2d8f7c302096f5a82bb5cbb7ec1daf"
+        "packages/frame-m15/src/regular/config.ts": "a24065b0153ca9595fbc6dcad7e939eabbe605861ac969a229b8defdf4f62d4b"
       },
-      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
       "outcome": "no-change",
-      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
       "evidence": [
-        "Changed: packages/frame-m15/src/regular/config.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
-        "Compared: packages/frame-kit/skills"
+        "Changed: packages/frame-m15/src/regular/config.ts at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
       ]
     },
     "source:packages/frame-m15/src/regular/devoid/b.png": {
@@ -11691,15 +11693,15 @@
       ]
     },
     "source:packages/frame-m15/src/saga/config.ts": {
-      "fingerprint": "5a2556ba60dbb37cc12c654d29c6454fd5525bf08a3715a029e2a889199fe432",
+      "fingerprint": "9678cec7344237b972bda1bfe7fed7e79b3c41463df21f07edb7e6b7d1ce6ca4",
       "snapshot": {
-        "packages/frame-m15/src/saga/config.ts": "cfc8a0b65257e7480e356e44186de2d48e4c1b5c861dd16dfbf2d47eabc9f728"
+        "packages/frame-m15/src/saga/config.ts": "60fedafa1a5834bef81791f81579b82816f035e69151cf15811544343aec566e"
       },
-      "head": "072ea2ccf07acb55dd1375abb16488d3c4901dbf",
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
       "outcome": "no-change",
-      "reason": "New frames, redrawn art, a setting and optional schema fields for tokens, Classes, Cases, transforming Sagas and double-faced planeswalkers; the PSD import steps and recipe format are unchanged.",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
       "evidence": [
-        "Changed: packages/frame-m15/src/saga/config.ts at 072ea2ccf07acb55dd1375abb16488d3c4901dbf"
+        "Changed: packages/frame-m15/src/saga/config.ts at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
       ]
     },
     "source:packages/frame-extended/src/doubleFaced/modal.png": {
@@ -29541,16 +29543,15 @@
       ]
     },
     "source:packages/frame-m15/src/host/config.ts": {
-      "fingerprint": "18f74442d5cb8e4b0a1a570ad5140ccccd5e24110ae0295217154bc77adf3863",
+      "fingerprint": "b9eae420097c3fc30fba79e3c465c8bb94231860fd7d123e492bc7f2e1870a31",
       "snapshot": {
-        "packages/frame-m15/src/host/config.ts": "7d85464a79fa3b008c159f4131d4ff311bb9a75670288828e0f16d34e1403966"
+        "packages/frame-m15/src/host/config.ts": "d3946da9d9c98a65f7b76db744515a7d39256fa2bcddb24cb702288aa7a3e437"
       },
-      "head": "d2674652e11e7b125ae1454974618f235673d52a",
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
       "outcome": "no-change",
-      "reason": "A review fix to one layout's boxes or a sticker's cut-out, or the test of it. It changes no field, option or step the skills describe.",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
       "evidence": [
-        "Changed: packages/frame-m15/src/host/config.ts at d2674652e11e7b125ae1454974618f235673d52a",
-        "Compared: packages/frame-kit/skills"
+        "Changed: packages/frame-m15/src/host/config.ts at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
       ]
     },
     "source:packages/frame-m15/src/host/nameGap.webp": {
@@ -31319,6 +31320,630 @@
       "evidence": [
         "Changed: packages/frame-kit/src/manifest/serialize.test.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
         "Compared: packages/frame-kit/skills"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/decorations.test.ts": {
+      "fingerprint": "3caa6a9f1980aff13ab032e99ece5b1bbfe5c25b287d7ccdc0d52340a4f72036",
+      "snapshot": {
+        "packages/frame-kit/src/layout/decorations.test.ts": "aa5cf01139eb585a9ce535984f9c8308d1ecc1331dc2123f9979bb7b72f701c6"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/decorations.test.ts at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/decorations.ts": {
+      "fingerprint": "725cbf14a54757c736bcbf01b08df284bf58a8e04f876a52ed9f2b6e321c1b39",
+      "snapshot": {
+        "packages/frame-kit/src/layout/decorations.ts": "beec5343bd28cf248494a7ef3c9c34e812b00c3adda31d4b3affc9da8d265317"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/decorations.ts at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/crowns/nickname/L.png": {
+      "fingerprint": "2df8f737a270fbca1570737502aceef584ed45e2f8373a94a2aa9bc973c57163",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/crowns/nickname/L.png": "68ef24be8933d3bf269087ecd98dc53bf529a32d6fa5536e6aeec9867728182a"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/crowns/nickname/L.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/crowns/nickname/a.png": {
+      "fingerprint": "cdb30654f327002bad04699f3729cf2f2963024abf6d0e655e87e21af751a243",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/crowns/nickname/a.png": "9418acd9d81e933e489c42166fe266064669f65aba4047a69e10b9cde4d0ecc8"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/crowns/nickname/a.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/crowns/nickname/b.png": {
+      "fingerprint": "141617f40a5a2fe7f5116c40173823858272f2a83885dbd4be6b54b3500ce32d",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/crowns/nickname/b.png": "166a880cad84ed75c0d25ec8e547cc917fad68204bf3edbcadb690bd90fed270"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/crowns/nickname/b.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/crowns/nickname/c.png": {
+      "fingerprint": "e8f9e82c9dc2559e45dc51144fe9e3ecf53be00bff44528ce343549d6f59b9aa",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/crowns/nickname/c.png": "06c95e2f3d5fe62018be49ea491a4088731679a7ee35f2fe7b93e98d731a0a50"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/crowns/nickname/c.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/crowns/nickname/g.png": {
+      "fingerprint": "cc3ff32bb7e8eeda36f37667a02d974c50658d381d246ee561ee2c7dd1ecb64e",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/crowns/nickname/g.png": "af22071a957c5b938b103d2d485dad446f9eecb831c95dae38deb92c22681be9"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/crowns/nickname/g.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/crowns/nickname/index.ts": {
+      "fingerprint": "8202744bd1584e5f35bf3795225434e497448c54eb98aa14df6879534608ef46",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/crowns/nickname/index.ts": "5cd3112e16d613836bd530eb79a11289851686723f882ce2f48138d2801fe49c"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/crowns/nickname/index.ts at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/crowns/nickname/m.png": {
+      "fingerprint": "8084353e7286d37156b901a993b8fab9430a1367eb61cd4f773a694fd5fc885d",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/crowns/nickname/m.png": "759b0bb03a020151c17e4406c12f9776dadec59e3eda19beed2fbcb1edf8a268"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/crowns/nickname/m.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/crowns/nickname/r.png": {
+      "fingerprint": "5d6013e71ec16be38ea8b5c3c686e2215d3dedc71e2068b012882aa822e947bc",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/crowns/nickname/r.png": "6540b63b8ddd54c3ff8e73744e963c7819d5efd5dfb7a84cc5a050c907512f1a"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/crowns/nickname/r.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/crowns/nickname/u.png": {
+      "fingerprint": "13e4759f18ef867f447e927a96413a1505dc598022837de677b80889c4101b8b",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/crowns/nickname/u.png": "5c8c4395f927f70d1ca8676eb5c839b8dc83f44a5c507f83d09629d07fd2e371"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/crowns/nickname/u.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/mdfc/regular/crowns/nickname/w.png": {
+      "fingerprint": "14c83b8096bfc6588620bc37d2a67b39b601375d5f25b05d43156630a97c9118",
+      "snapshot": {
+        "packages/frame-m15/src/mdfc/regular/crowns/nickname/w.png": "ab2a0ccadfcf72e8237e7a58bdab1046455d8ca9dc5aadbfbaf0c130f9e91fdf"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/mdfc/regular/crowns/nickname/w.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/nickname/L.png": {
+      "fingerprint": "d831f13bb8094c9654d53537db860cf77e86084a0d3226372ccd75609544cbaf",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/nickname/L.png": "d37dcee6c547dc8a2055b549418689731e55a3ab778d96ab81b43e30ce6ff510"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/nickname/L.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/nickname/a.png": {
+      "fingerprint": "4c0fbf607924e47c60aa761264bd5596b671c4cf0fcf8e1b68e4d259e22c00e5",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/nickname/a.png": "ff0087b4141e4703d5f19609ba2ac22af54b760f9ec1314801f41553101111b9"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/nickname/a.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/nickname/b.png": {
+      "fingerprint": "4e758ee6f2ce57e4acabe2dec0d5b4207aeae51b19e02ba23cced5da86a9a7bf",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/nickname/b.png": "adcf0bdf43178177636291eb6de0287979a26ffd75e54eecb38f46b0f29f363c"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/nickname/b.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/nickname/c.png": {
+      "fingerprint": "e63609f0d8413068cd106be88c7ff11145c70ad5529b0164324d0c9d3784a354",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/nickname/c.png": "541ad8b78802674927512df4de94b450c244b47b7ac06b88527fb40b10855dbb"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/nickname/c.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/nickname/g.png": {
+      "fingerprint": "7d5b4828105c13da803cbaed120e4fab0ac107cd01bbf83d5cf736d899d6e3b9",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/nickname/g.png": "8784ad91644dcc6e3a1bb0f3ba72c8db4b450e08f8e4a4dd94c3352747859ba5"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/nickname/g.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/nickname/index.ts": {
+      "fingerprint": "ed380ebb9398385fb315d3161b47e7e2065449e35c90463a43184526390078fa",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/nickname/index.ts": "5cd3112e16d613836bd530eb79a11289851686723f882ce2f48138d2801fe49c"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/nickname/index.ts at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/nickname/m.png": {
+      "fingerprint": "11f5798b79b2ab0fa6cce5851bf80d2ea6fa7ed612b2d4142e56f1c0f4049a83",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/nickname/m.png": "01a56e472bcaf13d403f00cae10f215f5fad05d24ea8fee81706c534e92ea7f3"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/nickname/m.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/nickname/r.png": {
+      "fingerprint": "dbf286895acc89527cbbb9ba1c27b16d56f6e63e341ee310e5faf0b2b16b6357",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/nickname/r.png": "56d52b0d352cc7330a13cee6d8239824f5072243edfe80012fc8abbfd69e520c"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/nickname/r.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/nickname/u.png": {
+      "fingerprint": "506c135c4979266564baa67a428e78314b9257eaf6763a351d24acdf1d42a112",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/nickname/u.png": "8be345eb45ed01a35d6133b24c8769c3e190c1e20001d6f04fe14b2976859bd5"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/nickname/u.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/regular/crowns/nickname/w.png": {
+      "fingerprint": "60b63cbb7fe56c31198608bfad9a9181a2ef358b59ded0ad7e700b0e56c73b85",
+      "snapshot": {
+        "packages/frame-m15/src/regular/crowns/nickname/w.png": "3a70cdf8ca82b50ccdd067b207e16e6f656aba8d5b4f6377427c54488b8852ac"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/regular/crowns/nickname/w.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/crowns/nickname/L.png": {
+      "fingerprint": "da64290a0a0aa307b90b5c3c6b28ec70cf11f72978b342d9f0119239ba7fbaf1",
+      "snapshot": {
+        "packages/frame-m15/src/saga/crowns/nickname/L.png": "ab1dd0cf1777d9faa0afef18a19a225ef5150281398e52d8c77a8852fa915e37"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/crowns/nickname/L.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/crowns/nickname/a.png": {
+      "fingerprint": "a08216c20305baad91c5e91222bab15c3bd124c07045e443fcbf4f3efbd416d5",
+      "snapshot": {
+        "packages/frame-m15/src/saga/crowns/nickname/a.png": "246941ab3ab011fa670e41b06393d8caf01d295e1fba4453cffcc5924dc228cc"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/crowns/nickname/a.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/crowns/nickname/b.png": {
+      "fingerprint": "9402e3241c424383cbdc41d38f1f236dfa342737c6b5b0f72cd81668ce967b16",
+      "snapshot": {
+        "packages/frame-m15/src/saga/crowns/nickname/b.png": "0a7bd0fb5dbe66ef7aceb46b34413f99dbd03019c4e698278e828cebc6d77b13"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/crowns/nickname/b.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/crowns/nickname/c.png": {
+      "fingerprint": "a36bec67d2fb0fb5f751f0bda7f3afb6db29a584c42a4c7465f965047b89fc2e",
+      "snapshot": {
+        "packages/frame-m15/src/saga/crowns/nickname/c.png": "180ab8defc843a97b33091ce982b240c12f9274be402a29b784088e15181a43f"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/crowns/nickname/c.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/crowns/nickname/g.png": {
+      "fingerprint": "7b4342a7da163d7dd7ccdea0f7918ee637aef9e5ed659ee201db9fbf4c3d37a6",
+      "snapshot": {
+        "packages/frame-m15/src/saga/crowns/nickname/g.png": "4e4e59174bc10f95179f3b8c38c8c8896b521f398386ac40a9af73dec8f13a76"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/crowns/nickname/g.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/crowns/nickname/index.ts": {
+      "fingerprint": "28129cedfeec7416dab3b5dad915debf7f2589f6fa1d1a98804d33b4c604093d",
+      "snapshot": {
+        "packages/frame-m15/src/saga/crowns/nickname/index.ts": "5cd3112e16d613836bd530eb79a11289851686723f882ce2f48138d2801fe49c"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/crowns/nickname/index.ts at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/crowns/nickname/m.png": {
+      "fingerprint": "b073edb2bb12efbbfe1c20218cfa3bbfb5d2c82286c27e33302015d6b9e5147a",
+      "snapshot": {
+        "packages/frame-m15/src/saga/crowns/nickname/m.png": "e38717fe577a6dcf122cb6c5c4ab6f4e880bb58df83624633108510d1eb6e56e"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/crowns/nickname/m.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/crowns/nickname/r.png": {
+      "fingerprint": "1780bb8f10375ebc3dc631df016c5b1174b9f92e79283ece3ad30d75f9c9ef89",
+      "snapshot": {
+        "packages/frame-m15/src/saga/crowns/nickname/r.png": "bb2b29bd5034d8e7049c54f515d93712090fcd72c78d7b2967d189a93a622458"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/crowns/nickname/r.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/crowns/nickname/u.png": {
+      "fingerprint": "bfa8dd5c2a03ec5c7718791cc563b8605a5c667cf27ffc503b78dafa802ada95",
+      "snapshot": {
+        "packages/frame-m15/src/saga/crowns/nickname/u.png": "2860665de3fb127dff01498d2cabe96ddd3ac8ee95849dd510815a3941038e0d"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/crowns/nickname/u.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/saga/crowns/nickname/w.png": {
+      "fingerprint": "48ceade5ce362f03c7043ac34056c88bc242e03819cfde8bca7989ff4f5b5d22",
+      "snapshot": {
+        "packages/frame-m15/src/saga/crowns/nickname/w.png": "46f3ec27a9fbc380f1735f80e3b1f2d07fd4e8f4aa9e9f4d7697983191632d62"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/saga/crowns/nickname/w.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/crowns/nickname/L.png": {
+      "fingerprint": "55151219bded8c9327beb8d04a5e24c9d6c908c2a47cb650fc65e62997c8b4ad",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/crowns/nickname/L.png": "af569c988004984f55d131d513f648655155429ece3aff41852b513307bda43e"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/crowns/nickname/L.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/crowns/nickname/a.png": {
+      "fingerprint": "12559bbfc5c031f61e7ef92feecf7c7e60807285821b83ede47e7bc4106759bd",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/crowns/nickname/a.png": "f7aa5609aaf40e3bcb3d66c377eb61b14b8a1d9e27c08d8d7e401b6a08a31a67"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/crowns/nickname/a.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/crowns/nickname/b.png": {
+      "fingerprint": "bd87fc00cafa1a30ec0d272e8187dcbc11b98b0cb0c586167c397a5ef587ac5a",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/crowns/nickname/b.png": "65168120ffde77b826c115e18bba8be639f33c45f469bd7be3dd69c42e876984"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/crowns/nickname/b.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/crowns/nickname/c.png": {
+      "fingerprint": "34c3d72ae4be055ed18bf794a0adfb5bda8ba786a247703dd79ca3bc6d2bba8c",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/crowns/nickname/c.png": "6ec0661325c7c28a4f5cfc2f8be5d07dce8fb30b21aba7468aca0ca56792d13e"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/crowns/nickname/c.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/crowns/nickname/g.png": {
+      "fingerprint": "3bbe6520a73ba3e03b166b03e43290536b611cc068d4aa254317491cd373df6f",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/crowns/nickname/g.png": "59a16b09cf853b7544b663665d11126c0f3c475ae5b87e1c89b9f2481894623a"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/crowns/nickname/g.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/crowns/nickname/index.ts": {
+      "fingerprint": "8a0ee3093ddc2212a41b7b7fdbb9dcbc779cc0249d850a9144037fe9c9cf7c79",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/crowns/nickname/index.ts": "5cd3112e16d613836bd530eb79a11289851686723f882ce2f48138d2801fe49c"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/crowns/nickname/index.ts at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/crowns/nickname/m.png": {
+      "fingerprint": "a53a343bb97509f72bf8dc71934202203274c4f2cb9500c02dd53fe3705aa592",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/crowns/nickname/m.png": "7ec5f6cbf83427bc23244d38f2c119844cd4ae27257c3afbce4065d25cbc1a22"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/crowns/nickname/m.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/crowns/nickname/r.png": {
+      "fingerprint": "a74062e395d7bf6c7af853cf2bab33fc94243e753beeb8673838aff94e744ac1",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/crowns/nickname/r.png": "e9a9391e86d5d6fd5e66abdf8e38f194c41386dbea355a2942ca92186d0d7f0d"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/crowns/nickname/r.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/crowns/nickname/u.png": {
+      "fingerprint": "9dc700afb9afbbe11613331f4dce645bdc8c2d8c978da6b7bed7dac377f0de49",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/crowns/nickname/u.png": "6012b87f72f526234fa20415d62138d4c2da2f5d16e380334fd60bc9d90ee950"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/crowns/nickname/u.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/back/crowns/nickname/w.png": {
+      "fingerprint": "91bfb38876853a533cd86e4e370afe839baa51f267c26835c54522955e0dbc05",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/back/crowns/nickname/w.png": "d064ce6f5cb2a7c3c39c22122884e9f0456810662ff4278f474f1969366dafda"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/back/crowns/nickname/w.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/crowns/nickname/L.png": {
+      "fingerprint": "fbe52737fef71727fb503874b4559a6b406d61706d95f6d2e0979804ef0db7f1",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/crowns/nickname/L.png": "a3e6fe82a24128dae4655437397ca735fb1b02a186ec5c162b206f20d597543b"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/crowns/nickname/L.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/crowns/nickname/a.png": {
+      "fingerprint": "6ed988842cdfef0183e335b8ef42209ebe77d1a84af7f5d6fe4c73e49015ca87",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/crowns/nickname/a.png": "46a43b14e548560f8b974e138cac62ec922c5604e00a6b138b0a260243c9f25a"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/crowns/nickname/a.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/crowns/nickname/b.png": {
+      "fingerprint": "d51e3a3eab04cee41381e923f579916bbb636e03f1e9db2fb7b88911dc795be4",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/crowns/nickname/b.png": "c9bff6a1f496e7c4bde4771b2d0387082f6e203f307448add6fe589b30fca15b"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/crowns/nickname/b.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/crowns/nickname/c.png": {
+      "fingerprint": "6440925db13ed6d6d0134c4386750a5f3c68dc1bd47664f7545f8b5165ea089a",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/crowns/nickname/c.png": "46ddc6870f57012bcf1d22f3440af050b44fac8d812f4c59017527936ca4c141"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/crowns/nickname/c.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/crowns/nickname/g.png": {
+      "fingerprint": "b194d6a8f09f738cb5083f5184e7fe50e2ef90f6d886e9079a3d808df4bddbc2",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/crowns/nickname/g.png": "229fce5e645eb47e6773b4d1296607ea0afc3aa79d967ae00cefaeec3a163d5c"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/crowns/nickname/g.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/crowns/nickname/index.ts": {
+      "fingerprint": "a289d6bfc3bae321be66b2735b3f65e407a14c0bf590c0c2fbfa573dd9c8c3eb",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/crowns/nickname/index.ts": "5cd3112e16d613836bd530eb79a11289851686723f882ce2f48138d2801fe49c"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/crowns/nickname/index.ts at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/crowns/nickname/m.png": {
+      "fingerprint": "a53a73140594638738021255509ded1217c980f288bf6942b8f6a27523938ca6",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/crowns/nickname/m.png": "72c1dc6ce7007d893e200ea35d7b5f508ef2ca6f76abe5c5ef5174a62024c41c"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/crowns/nickname/m.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/crowns/nickname/r.png": {
+      "fingerprint": "237a1275c9a15c91b6809b2af3f3ce165657b85227eec40dc54094cb1cb77b5d",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/crowns/nickname/r.png": "6550a025037e712c20ad0f757f34efa026da33a41f7de23be2307c6685f95f32"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/crowns/nickname/r.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/crowns/nickname/u.png": {
+      "fingerprint": "76858fbf16a5e3288971ba673002728a5461171cbe73de240d713a92a4041e87",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/crowns/nickname/u.png": "84d150bcebb943aa0d6e256f8d6bbce2bb83e4d3d26a718a3b31738a88c3d5ca"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/crowns/nickname/u.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-m15/src/transform/regular/front/crowns/nickname/w.png": {
+      "fingerprint": "43745d9193dad0d24891e5f6e8a13a879b8330038288d8dbaeff83833b73dd6a",
+      "snapshot": {
+        "packages/frame-m15/src/transform/regular/front/crowns/nickname/w.png": "a97724df3c39ce436a6d886f51e304ce4a81d9c0a3e9bba8a82fb0cfe98b5c89"
+      },
+      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "outcome": "no-change",
+      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/transform/regular/front/crowns/nickname/w.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
       ]
     }
   }
