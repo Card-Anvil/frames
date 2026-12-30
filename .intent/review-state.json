@@ -74,15 +74,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "5f3a340fb87ab5cd4b453e8feb4698e36504b976fbaed450324269da2bdb889d",
+      "fingerprint": "ec52cd798257a9d81f16a1bb3ba2a70fdd5604c78c574d95b6f49b35e5cdfd9a",
       "snapshot": {
-        "README.md": "11c15d3d3785d7b84500471fc6ff2f15449bdd51bd7213a5f957c4784b06bb0e"
+        "README.md": "fddd65fd3742d8f5142a692832ad26050b2bee932101da4f7889a7a16bb4164e"
       },
-      "head": "7992492830f3bcb4156f04f853127b488842512b",
+      "head": "2fb74754bc76df0d19cb57f072789ddb06dee0f2",
       "outcome": "no-change",
-      "reason": "Adds three things a frame's settings can say (useLegendaryCrown, a layout's transformIcon, and optionImages and cardOnly on a setting) with helpers to author and read them. Neither skill covers template settings or transform icons: one imports a PSD's art, the other redraws art from print.",
+      "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
       "evidence": [
-        "Changed: README.md at 7992492830f3bcb4156f04f853127b488842512b"
+        "Changed: README.md at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -209,27 +209,27 @@
       ]
     },
     "source:packages/frame-kit/src/layout/index.ts": {
-      "fingerprint": "ae95fd859bf82de831c15d3186f9574c4892424ad247cbf9ef79d20a2a8578bc",
+      "fingerprint": "04bfd7d7b5a1a12553d253c63fc7b9599d48cd02b6042a163afdc41e68838eeb",
       "snapshot": {
-        "packages/frame-kit/src/layout/index.ts": "00a05d1017231df6f7fd4ea22be4fee2b9ef1dd45129e8805f301ec40ed73bd1"
+        "packages/frame-kit/src/layout/index.ts": "752cb2a590d5ea2cabc19e09c6ba4cb6d8d2bcd6274c9803e7fb09587f758924"
       },
-      "head": "7992492830f3bcb4156f04f853127b488842512b",
+      "head": "2fb74754bc76df0d19cb57f072789ddb06dee0f2",
       "outcome": "no-change",
-      "reason": "Adds three things a frame's settings can say (useLegendaryCrown, a layout's transformIcon, and optionImages and cardOnly on a setting) with helpers to author and read them. Neither skill covers template settings or transform icons: one imports a PSD's art, the other redraws art from print.",
+      "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/index.ts at 7992492830f3bcb4156f04f853127b488842512b"
+        "Changed: packages/frame-kit/src/layout/index.ts at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "501c412f387f685e48ec5baa2c0924b8227d66bf9a6d3a1eb246a0b8d3925ef0",
+      "fingerprint": "e2b30d787098fcba53f7accb7a63757377713f74cd75f0582c3e8778c060caea",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "c4cfbf8a0025d1ba8e41411c0f0d86f5f22b98ee5681d7fa52169b8b2fb7de31"
+        "packages/frame-kit/src/manifest/contract.ts": "8ddd76ee48821c9a36b714ee597de780dfe4efe9ee5dc3d89e6b1a058ccb8517"
       },
-      "head": "7992492830f3bcb4156f04f853127b488842512b",
+      "head": "2fb74754bc76df0d19cb57f072789ddb06dee0f2",
       "outcome": "no-change",
-      "reason": "Adds three things a frame's settings can say (useLegendaryCrown, a layout's transformIcon, and optionImages and cardOnly on a setting) with helpers to author and read them. Neither skill covers template settings or transform icons: one imports a PSD's art, the other redraws art from print.",
+      "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at 7992492830f3bcb4156f04f853127b488842512b"
+        "Changed: packages/frame-kit/src/manifest/contract.ts at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
@@ -355,15 +355,15 @@
       ]
     },
     "source:packages/frame-retro/src/regular/config.ts": {
-      "fingerprint": "4ee2ef2d0b58badd78b4a912675816f21f4c5c957577802b615292c5e65d81a9",
+      "fingerprint": "457d99918726c67b671de7b85c39db1b018d63812a571d86f7a9c8cdefdf7b09",
       "snapshot": {
-        "packages/frame-retro/src/regular/config.ts": "63fa16ced762b28f21b38161ccce529b4d0f057b68b7692e5073a65d0a17746b"
+        "packages/frame-retro/src/regular/config.ts": "f44d19aee463f754b2957051a6b3acccc7168ea4e674607ee2c268e08eaa53e3"
       },
-      "head": "dd408c018c91dca0abcf11dc5d5e02cf26b6c94f",
+      "head": "2fb74754bc76df0d19cb57f072789ddb06dee0f2",
       "outcome": "no-change",
-      "reason": "Devoid frames and the art box behind them add an optional layout field and asset set; PSD import's recipe, masks and two-color rules are unchanged",
+      "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
       "evidence": [
-        "Changed: packages/frame-retro/src/regular/config.ts at dd408c018c91dca0abcf11dc5d5e02cf26b6c94f"
+        "Changed: packages/frame-retro/src/regular/config.ts at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
       ]
     },
     "source:packages/frame-kit/src/layout/manaSlot.test.ts": {
@@ -795,27 +795,27 @@
       "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
     },
     "source:packages/frame-kit/src/layout/assetPlacement.ts": {
-      "fingerprint": "082fbe773c1feed19e7151ef208d5945e63dc2bb2efb4f8a5250436430d6ced1",
+      "fingerprint": "1915d3845dde5764fabf8d0f29d41bec917b1cf1e11221de5762fcb4a55f198d",
       "snapshot": {
-        "packages/frame-kit/src/layout/assetPlacement.ts": "1473ae9a04ce29a84f6566746b9fd3ba07375ca642cb8ab0f680153bc73fca88"
+        "packages/frame-kit/src/layout/assetPlacement.ts": "cede1e3f7ce303b81a6092a45c3a9c6af35f6c30e3e5e0fec26b4c65c121c0f4"
       },
-      "head": "072ea2ccf07acb55dd1375abb16488d3c4901dbf",
+      "head": "2fb74754bc76df0d19cb57f072789ddb06dee0f2",
       "outcome": "no-change",
-      "reason": "New frames, redrawn art, a setting and optional schema fields for tokens, Classes, Cases, transforming Sagas and double-faced planeswalkers; the PSD import steps and recipe format are unchanged.",
+      "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/assetPlacement.ts at 072ea2ccf07acb55dd1375abb16488d3c4901dbf"
+        "Changed: packages/frame-kit/src/layout/assetPlacement.ts at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
       ]
     },
     "source:packages/frame-kit/src/schema/frameAssets.ts": {
-      "fingerprint": "bc1464e36e3d2bc73d9e8ca0d37f547d3a151bfe98d686375c4d4198137b11ea",
+      "fingerprint": "1422da6209890ec27d8b7da5f8edacfe74f16cba8b31844bdc83cc0c71282fbb",
       "snapshot": {
-        "packages/frame-kit/src/schema/frameAssets.ts": "462a59a4ce652efb3b5eabbfdd361b708c181bf3bb22664e0ca08826eaa6de20"
+        "packages/frame-kit/src/schema/frameAssets.ts": "6cf9de558f72f87c0d0c0930ecc53e7fd8d67a5ac21d5da14fecd9fa6cfca4af"
       },
-      "head": "7992492830f3bcb4156f04f853127b488842512b",
+      "head": "2fb74754bc76df0d19cb57f072789ddb06dee0f2",
       "outcome": "no-change",
-      "reason": "Adds three things a frame's settings can say (useLegendaryCrown, a layout's transformIcon, and optionImages and cardOnly on a setting) with helpers to author and read them. Neither skill covers template settings or transform icons: one imports a PSD's art, the other redraws art from print.",
+      "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frameAssets.ts at 7992492830f3bcb4156f04f853127b488842512b"
+        "Changed: packages/frame-kit/src/schema/frameAssets.ts at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
       ]
     },
     "source:packages/frame-kit/src/schema/layout.ts": {
@@ -6242,15 +6242,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/coverage.ts": {
-      "fingerprint": "7fecbafbc70ade46ca7336fd727a4b3d9dcdd592f6b8c787008d4a43f2ebe992",
+      "fingerprint": "949b6148a06d528e3a2150937ef80abfe1049929f38610419c31d9bb89a8b943",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "313a2cf8c9295bca1753f2f28f63a5d5bd0711458895286ea3b5859545c1c579"
+        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "496279a1b12b28a889902a3d16a3c1af484742263e0557eadd86ab037f0c1d8f"
       },
-      "head": "7992492830f3bcb4156f04f853127b488842512b",
+      "head": "2fb74754bc76df0d19cb57f072789ddb06dee0f2",
       "outcome": "no-change",
-      "reason": "Adds three things a frame's settings can say (useLegendaryCrown, a layout's transformIcon, and optionImages and cardOnly on a setting) with helpers to author and read them. Neither skill covers template settings or transform icons: one imports a PSD's art, the other redraws art from print.",
+      "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 7992492830f3bcb4156f04f853127b488842512b"
+        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/encodePng.test.ts": {
@@ -6688,27 +6688,27 @@
       ]
     },
     "source:packages/frame-retro/src/index.test.ts": {
-      "fingerprint": "ea2cbb0019e1d9d6f9d1f5fd5ce88b3c89dfc68745a801f30a6eac56a940c7f7",
+      "fingerprint": "8ba1808b1afb311355467a02d1f225caa79ab904b60fbdc369604544d76a63b9",
       "snapshot": {
-        "packages/frame-retro/src/index.test.ts": "1e62e1c3a874c6aae602fa800848d56ac5746936703306210a9c8c44fcd09d7a"
+        "packages/frame-retro/src/index.test.ts": "11a13f965f3af4a319f25c99a2e3944e497750da62f6a132ad7e77b943242538"
       },
-      "head": "dc6205c0302ac3881808c2056659fb1de6d967ee",
+      "head": "2fb74754bc76df0d19cb57f072789ddb06dee0f2",
       "outcome": "no-change",
-      "reason": "Re-recorded after merging trunk's crown cutting. This PR's hybrid condition on RenderCondition lets a sectionColors rule reach hybrids and halve a base, Retro gains a Multicolor Frame setting, and Frame Studio falls back on a shared right-half mask. psd-import already tells authors to ship no rightHalf and says nothing about sectionColors rules or render conditions, and trunk's crown guidance is untouched, so no skill guidance changes.",
+      "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
       "evidence": [
-        "Changed: packages/frame-retro/src/index.test.ts at dc6205c0302ac3881808c2056659fb1de6d967ee"
+        "Changed: packages/frame-retro/src/index.test.ts at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
       ]
     },
     "source:packages/frame-retro/src/index.ts": {
-      "fingerprint": "320b557e94412f3ae093b000189bf403f4445f0292353b654d5282b38a73efe7",
+      "fingerprint": "2f7e728ffd73e0b847c8789ca6288438cda13f079a352c2643846098af6d41a1",
       "snapshot": {
-        "packages/frame-retro/src/index.ts": "d5698fe4b1472f3da183404ba61fcf2b8548db68ef83481bb2ecda3861b8a152"
+        "packages/frame-retro/src/index.ts": "66250ea6d7fd2928cabde251c8675fca2c05d0808befa4d7739db79a9be6ef7c"
       },
-      "head": "dc6205c0302ac3881808c2056659fb1de6d967ee",
+      "head": "2fb74754bc76df0d19cb57f072789ddb06dee0f2",
       "outcome": "no-change",
-      "reason": "Re-recorded after merging trunk's crown cutting. This PR's hybrid condition on RenderCondition lets a sectionColors rule reach hybrids and halve a base, Retro gains a Multicolor Frame setting, and Frame Studio falls back on a shared right-half mask. psd-import already tells authors to ship no rightHalf and says nothing about sectionColors rules or render conditions, and trunk's crown guidance is untouched, so no skill guidance changes.",
+      "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
       "evidence": [
-        "Changed: packages/frame-retro/src/index.ts at dc6205c0302ac3881808c2056659fb1de6d967ee"
+        "Changed: packages/frame-retro/src/index.ts at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
       ]
     },
     "source:packages/frame-m15/src/index.test.ts": {
@@ -31950,15 +31950,15 @@
       ]
     },
     "source:packages/frame-kit/src/authoring/index.ts": {
-      "fingerprint": "01d98d7d758c1e97f41f453c8f2167bdcbce2546ca2d804b2a84ae091faa450a",
+      "fingerprint": "400a742d9a9beea29bab5092bb70fa07d3735f5000d4c36f6cb48774b4e771cc",
       "snapshot": {
-        "packages/frame-kit/src/authoring/index.ts": "3f3428e756528606f1e7866e36e7f9a03a8c0c7e7fbe1f65054a7afbeef731bf"
+        "packages/frame-kit/src/authoring/index.ts": "d2afada0e27b130724a33634b88e8ae1d42e695f10cf20d9cae06c1e122a8382"
       },
-      "head": "7992492830f3bcb4156f04f853127b488842512b",
+      "head": "2fb74754bc76df0d19cb57f072789ddb06dee0f2",
       "outcome": "no-change",
-      "reason": "Adds three things a frame's settings can say (useLegendaryCrown, a layout's transformIcon, and optionImages and cardOnly on a setting) with helpers to author and read them. Neither skill covers template settings or transform icons: one imports a PSD's art, the other redraws art from print.",
+      "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
       "evidence": [
-        "Changed: packages/frame-kit/src/authoring/index.ts at 7992492830f3bcb4156f04f853127b488842512b"
+        "Changed: packages/frame-kit/src/authoring/index.ts at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
       ]
     },
     "source:packages/frame-kit/src/authoring/transformIcon.test.ts": {
@@ -32007,6 +32007,114 @@
       "reason": "Adds three things a frame's settings can say (useLegendaryCrown, a layout's transformIcon, and optionImages and cardOnly on a setting) with helpers to author and read them. Neither skill covers template settings or transform icons: one imports a PSD's art, the other redraws art from print.",
       "evidence": [
         "Changed: packages/frame-kit/src/layout/transformIcon.ts at 7992492830f3bcb4156f04f853127b488842512b"
+      ]
+    },
+    "source:packages/frame-kit/src/authoring/tombstone.ts": {
+      "fingerprint": "7e73c1e6be5709a0ee8a636324a14099dc173bc1fec7ae38cd5d8bb8098a8d5c",
+      "snapshot": {
+        "packages/frame-kit/src/authoring/tombstone.ts": "5b7c60894cd8b70672bf88f373f0326c0600486a216b9157cb8c1a56957586f4"
+      },
+      "head": "2fb74754bc76df0d19cb57f072789ddb06dee0f2",
+      "outcome": "no-change",
+      "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/authoring/tombstone.ts at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/tombstone.test.ts": {
+      "fingerprint": "0e1d5e28fdf3e687eab973b362631cd45f521e7eb6ce25aaa95c044593a8ce59",
+      "snapshot": {
+        "packages/frame-kit/src/layout/tombstone.test.ts": "ce9810829cdae4eff9ba67aebac113aa493b81e1bee8ada143af32ec08603aad"
+      },
+      "head": "2fb74754bc76df0d19cb57f072789ddb06dee0f2",
+      "outcome": "no-change",
+      "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/tombstone.test.ts at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/tombstone.ts": {
+      "fingerprint": "0f318fcf2b4a9ae0545e3da7c63361c92af3b553910ba3317df43861650da584",
+      "snapshot": {
+        "packages/frame-kit/src/layout/tombstone.ts": "7c7e3a1a518a21889bc4ac38dc7067b3bf642475127a75f78400168f4ae507b5"
+      },
+      "head": "2fb74754bc76df0d19cb57f072789ddb06dee0f2",
+      "outcome": "no-change",
+      "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/tombstone.ts at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
+      ]
+    },
+    "source:packages/frame-retro/src/regular/icons/arrowDown.png": {
+      "fingerprint": "e88d26b06085945942a6f637cfa577fb2ded48dfde2201c96ce438d16f149ecb",
+      "snapshot": {
+        "packages/frame-retro/src/regular/icons/arrowDown.png": "e2f888e83c8f28261194a4349c93624ec54ada6226d9a0d4a064c8e11f3f6fe6"
+      },
+      "head": "2fb74754bc76df0d19cb57f072789ddb06dee0f2",
+      "outcome": "no-change",
+      "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
+      "evidence": [
+        "Changed: packages/frame-retro/src/regular/icons/arrowDown.png at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
+      ]
+    },
+    "source:packages/frame-retro/src/regular/icons/arrowDownLeft.png": {
+      "fingerprint": "3b5e1618a2f5b99a924007eeaad4a1b0ddd51b53ceadcecadf636cd5841403c0",
+      "snapshot": {
+        "packages/frame-retro/src/regular/icons/arrowDownLeft.png": "520f57accc4a1025cf07021206bc4796e04f3a081dc4f35687b8aab640a7c982"
+      },
+      "head": "2fb74754bc76df0d19cb57f072789ddb06dee0f2",
+      "outcome": "no-change",
+      "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
+      "evidence": [
+        "Changed: packages/frame-retro/src/regular/icons/arrowDownLeft.png at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
+      ]
+    },
+    "source:packages/frame-retro/src/regular/icons/arrowUp.png": {
+      "fingerprint": "04298c7b2d4e210c779dab136f104a2506c19c8d998cc596aeaeb4bb294d494b",
+      "snapshot": {
+        "packages/frame-retro/src/regular/icons/arrowUp.png": "4f5a3184cdde7c70976be74cfa371d3937201d85526120aa4b7ae0f5593200ef"
+      },
+      "head": "2fb74754bc76df0d19cb57f072789ddb06dee0f2",
+      "outcome": "no-change",
+      "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
+      "evidence": [
+        "Changed: packages/frame-retro/src/regular/icons/arrowUp.png at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
+      ]
+    },
+    "source:packages/frame-retro/src/regular/icons/arrowUpTombstone.png": {
+      "fingerprint": "ea968c819ad122f794d1590d5409fa9e88f6cebde0139c6c896bf0268652b17e",
+      "snapshot": {
+        "packages/frame-retro/src/regular/icons/arrowUpTombstone.png": "7d236db77fa27031d7b773a705c2181cb17a6f7b7b311ee8c2b1ad4a886f7b2b"
+      },
+      "head": "2fb74754bc76df0d19cb57f072789ddb06dee0f2",
+      "outcome": "no-change",
+      "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
+      "evidence": [
+        "Changed: packages/frame-retro/src/regular/icons/arrowUpTombstone.png at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
+      ]
+    },
+    "source:packages/frame-retro/src/regular/icons/index.ts": {
+      "fingerprint": "baecd2c3a0c71d6b032e54da1787af74df9c802fd4fc62148da764031cbb7725",
+      "snapshot": {
+        "packages/frame-retro/src/regular/icons/index.ts": "e68cd6fa89f42590691e4b532f2645020792eaa7ab31d9f70721e08efc64f6a8"
+      },
+      "head": "2fb74754bc76df0d19cb57f072789ddb06dee0f2",
+      "outcome": "no-change",
+      "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
+      "evidence": [
+        "Changed: packages/frame-retro/src/regular/icons/index.ts at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
+      ]
+    },
+    "source:packages/frame-retro/src/regular/icons/tombstone.png": {
+      "fingerprint": "ac1b062d982eb19d200d01ffe396850451cae7f898a18ed40569ad8470c8a82d",
+      "snapshot": {
+        "packages/frame-retro/src/regular/icons/tombstone.png": "63aaee9b7f0f630d9763d8f36e74e1bed99b5c5b2dd17774611aade0548a2fa2"
+      },
+      "head": "2fb74754bc76df0d19cb57f072789ddb06dee0f2",
+      "outcome": "no-change",
+      "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
+      "evidence": [
+        "Changed: packages/frame-retro/src/regular/icons/tombstone.png at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
       ]
     }
   }
