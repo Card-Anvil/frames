@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "baseline": "5cd4fe77619ef02cb1c123618a4bf5bba45eb445",
+  "baseline": "63d3d69eb39fd46ec363d354a41cc603676a863c",
   "items": {
     "skill:packages/frame-kit/skills/psd-import/SKILL.md": {
       "fingerprint": "b5a814f3b4ceb876e1f71afb169e6b2f201281a13c8b48f3532724b3b0aab987",
@@ -1531,15 +1531,15 @@
       ]
     },
     "source:apps/frame-studio/src-tauri/tauri.conf.json": {
-      "fingerprint": "faa6b6d87cde6225ee9d2ec3800e434541ab64c1be35ab0e3bb4a89f3dd362e0",
+      "fingerprint": "729ccfc6e6257b935cebc901f013ccb5b30106bbfe1facdd55582b2767c9e2be",
       "snapshot": {
-        "apps/frame-studio/src-tauri/tauri.conf.json": "cf20614c55068cd91d0f7061d97699d7c275c0fff5f61263185fbe2b3445ec1d"
+        "apps/frame-studio/src-tauri/tauri.conf.json": "c98dbbfc5120315429aa03f96cde5b373fab89e5db77983b8efd6fb5606d581d"
       },
-      "head": "b8b7f67b729e9d900a9ec37f4ddef6eef2581732",
+      "head": "63d3d69eb39fd46ec363d354a41cc603676a863c",
       "outcome": "no-change",
-      "reason": "Frame Studio's macOS bundle is now signed ad hoc. The skills cover authoring frames with frame-kit, not how the app is built or signed.",
+      "reason": "Release Frame Studio 0.7.0: tauri.conf.json's version raised. No skill describes Frame Studio's version.",
       "evidence": [
-        "Changed: apps/frame-studio/src-tauri/tauri.conf.json at b8b7f67b729e9d900a9ec37f4ddef6eef2581732"
+        "Changed: apps/frame-studio/src-tauri/tauri.conf.json at 63d3d69eb39fd46ec363d354a41cc603676a863c"
       ]
     },
     "source:apps/frame-studio/src-tauri/tauri.release.conf.json": {
