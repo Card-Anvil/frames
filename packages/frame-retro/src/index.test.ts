@@ -113,6 +113,12 @@ describe("Retro frame", () => {
       transform.backFrameAssets?.dfcIconSet?.convertdfc,
     );
     expect(modal.backBoxes?.title).toEqual(modal.boxes.title);
+    // The back is cast in its own right, so it has a tombstone of its own,
+    // with both arrows in the picture. A transform card's back has none.
+    const backTombstone = modal.backFrameAssets?.tombstoneIcon;
+    expect(backTombstone).toBeDefined();
+    expect(backTombstone).not.toBe(modal.frameAssets.tombstoneIcon);
+    expect(transform.backFrameAssets?.tombstoneIcon).toBeUndefined();
   });
 
   // No card prints one in this frame, so the plate that names the other face
