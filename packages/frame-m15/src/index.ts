@@ -510,6 +510,15 @@ export const m15Frame = {
   templateSettings: {
     ...defaultSettings,
     ...meldBackSettings,
+    // Not in `defaultSettings`: a frame built on M15 with crowns of its own,
+    // as Extended Art is, has no such crown for it to turn off.
+    useNicknameCrown: {
+      type: "boolean",
+      label: "Join Nickname Banner To Crown",
+      helperText:
+        "A legendary card's nickname banner is drawn as part of its crown, as newer cards print it. Off, it is the plain banner under the crown.",
+      defaultValue: true,
+    },
     useNoBorder: {
       type: "boolean",
       label: "No Border",

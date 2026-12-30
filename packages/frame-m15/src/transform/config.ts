@@ -8,6 +8,7 @@ import * as backIcons from "./icons/back";
 import * as frontIcons from "./icons/front";
 import * as backBase from "./regular/back";
 import * as backCrowns from "./regular/back/crowns";
+import * as backCrownNickname from "./regular/back/crowns/nickname";
 import * as backLand from "./regular/back/land";
 import * as backMasks from "./regular/back/masks";
 import * as backNyx from "./regular/back/nyx";
@@ -15,6 +16,7 @@ import * as backSnow from "./regular/back/snow";
 import * as backSnowLand from "./regular/back/snow/land";
 import * as base from "./regular/front";
 import * as crowns from "./regular/front/crowns";
+import * as crownNickname from "./regular/front/crowns/nickname";
 import * as land from "./regular/front/land";
 import * as masks from "./regular/front/masks";
 import * as nyx from "./regular/front/nyx";
@@ -88,7 +90,11 @@ export const transformLayoutConfig: LayoutConfig = {
     snow,
     snowLand,
     pt,
-    crown: { base: crowns, nyxInsert: crownNyxInsert },
+    crown: {
+      base: crowns,
+      nickname: crownNickname,
+      nyxInsert: crownNyxInsert,
+    },
     // Keyed by `frame_effects`, which has no Lesson: that icon is its own.
     dfcIconSet: omit(frontIcons, ["lesson"]),
     lessonIcon: frontIcons.lesson,
@@ -105,7 +111,11 @@ export const transformLayoutConfig: LayoutConfig = {
     snowLand: backSnowLand,
     snowPt: pt,
     pt: darkPt,
-    crown: { base: backCrowns, nyxInsert: crownNyxInsert },
+    crown: {
+      base: backCrowns,
+      nickname: backCrownNickname,
+      nyxInsert: crownNyxInsert,
+    },
     dfcIconSet: backIcons,
   },
   backMasks: {

@@ -16,6 +16,7 @@ import * as frontIcons from "./icons/front";
 import * as backBase from "./regular/back";
 import * as backLand from "./regular/back/land";
 import * as crowns from "./regular/crowns";
+import * as crownNickname from "./regular/crowns/nickname";
 import * as base from "./regular/front";
 import * as devoid from "./regular/front/devoid";
 import * as land from "./regular/front/land";
@@ -75,7 +76,7 @@ const masks = { ...mdfcMasks, rules: regular.masks?.rules };
 // its edge. No nyx insert: printed modal cards have no nyx frame, so `nyx`
 // below is the ordinary art. It is named rather than left out, which would
 // drop a two-color card's second color.
-const crown = { base: crowns };
+const crown = { base: crowns, nickname: crownNickname };
 
 export const mdfcLayoutConfig: LayoutConfig = {
   boxes,
