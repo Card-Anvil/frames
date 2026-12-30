@@ -14,10 +14,21 @@ import { api } from "#/api";
 import { GitHubRepos } from "#/components/setup/GitHubRepos";
 import { openLink, returnFromBrowser } from "#/openLink";
 import type { GitHubStatus } from "#/bindings/GitHubStatus";
+import type { NewGitHubRepo } from "#/bindings/NewGitHubRepo";
 import type { SignInCode } from "#/bindings/SignInCode";
 
 /** Where to choose Frame Studio's repositories when the status couldn't be read. */
 const INSTALLATIONS = "https://github.com/settings/installations";
+
+/**
+ * The repository GitHub's form is filled in with when the user has none: public, since Card
+ * Anvil's gallery reads a frames repository's releases.
+ */
+const NEW_REPO: NewGitHubRepo = {
+  name: "frames",
+  description: "",
+  private: false,
+};
 
 /**
  * Signs in to GitHub with a code entered on github.com (the device flow). The token stays in
@@ -107,6 +118,21 @@ export function GitHubStep() {
     setChoosing(true);
   };
 
+  // A new account has no repository to choose. Frame Studio can't make one, so the user makes it
+  // on GitHub's page, filled in; the list then watches, as it does while they choose, since an
+  // app given every repository reaches the new one at once.
+  const createRepository = async () => {
+    let url: string;
+    try {
+      url = await api.githubNewRepoUrl(NEW_REPO);
+    } catch (error) {
+      showError("Couldn't open GitHub's page for a new repository", error);
+      return;
+    }
+    await openLink(url);
+    setChoosing(true);
+  };
+
   const signOut = async () => {
     try {
       await api.githubSignOut();
@@ -191,6 +217,7 @@ export function GitHubStep() {
             onWatchEnd={() => {
               setChoosing(false);
             }}
+            onCreate={() => void createRepository()}
           />
         </Stack>
       ) : code ? (

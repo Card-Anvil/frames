@@ -37,6 +37,11 @@ export interface GitHubReposProps {
   readonly watching?: boolean;
   /** Once the list changed while `watching`, or watching gave up waiting for it. */
   readonly onWatchEnd?: () => void;
+  /**
+   * Sends the user to GitHub to make a repository, offered while it can reach none: a new GitHub
+   * account has none to choose.
+   */
+  readonly onCreate?: () => void;
 }
 
 /**
@@ -47,6 +52,7 @@ export interface GitHubReposProps {
 export function GitHubRepos({
   watching = false,
   onWatchEnd,
+  onCreate,
 }: GitHubReposProps) {
   const [reach, setReach] = useState<Reach>({ state: "checking" });
   const [refreshing, setRefreshing] = useState(false);
@@ -144,10 +150,30 @@ export function GitHubRepos({
         {refresh}
       </HStack>
       {repos.length === 0 ? (
-        <Text fontSize="sm" color="fg.muted">
-          Choose your frames repository on GitHub, or come back to it once
-          you&apos;ve made one.
-        </Text>
+        onCreate ? (
+          <Text fontSize="sm" color="fg.muted">
+            Choose your frames repository on GitHub. No repositories?{" "}
+            <Link asChild variant="underline">
+              <Button
+                variant="plain"
+                size="xs"
+                h="auto"
+                p="0"
+                fontSize="inherit"
+                verticalAlign="baseline"
+                onClick={onCreate}
+              >
+                Create one
+              </Button>
+            </Link>
+            , then choose it.
+          </Text>
+        ) : (
+          <Text fontSize="sm" color="fg.muted">
+            Choose your frames repository on GitHub, or come back to it once
+            you&apos;ve made one.
+          </Text>
+        )
       ) : (
         <List.Root
           variant="plain"

@@ -143,6 +143,38 @@ export const SignedIn: Story = {
   },
 };
 
+/**
+ * Signed in, with no repository to choose: "Create one" opens GitHub's page for a new one, filled
+ * in, and watches for it, since an app given every repository reaches it at once.
+ */
+export const CreatesARepository: Story = {
+  beforeEach: () => {
+    mocked(api.githubStatus).mockResolvedValue({
+      available: true,
+      account: ADA,
+      installUrl: "https://github.com/apps/frame-studio/installations/new",
+    });
+  },
+  play: async ({ canvas, userEvent }) => {
+    await userEvent.click(
+      await canvas.findByRole("button", { name: "Create one" }),
+    );
+    await expect(api.githubNewRepoUrl).toHaveBeenCalledWith({
+      name: "frames",
+      description: "",
+      private: false,
+    });
+    await waitFor(() =>
+      expect(api.openInBrowser).toHaveBeenCalledWith(
+        "https://github.com/new?name=frames&visibility=public",
+      ),
+    );
+    await expect(
+      await canvas.findByText(/Waiting for what you choose on GitHub/),
+    ).toBeVisible();
+  },
+};
+
 /** Cancelling stops the wait, and offers signing in again. */
 export const CancelsSigningIn: Story = {
   beforeEach: () => {
