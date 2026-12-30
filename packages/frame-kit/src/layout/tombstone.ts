@@ -26,10 +26,24 @@ export const TOMBSTONE_KEYWORDS = [
  * cost in words, its reminder text, or nothing. A sentence that only begins
  * with the word (Catalyst Stone's "Flashback costs you pay cost {2} less.")
  * is not one.
+ *
+ * The dash may be a hyphen typed with a space on each side, as a type line's
+ * may. One typed with none is `HYPHEN_COST_LINE`'s.
  */
 const KEYWORD_LINE = new RegExp(
-  `^(?:${TOMBSTONE_KEYWORDS.join("|")})(?:[ \\t]*(?:[—–{(]|$)|[ \\t]+\\d)`,
+  `^(?:${TOMBSTONE_KEYWORDS.join("|")})(?:[ \\t]*(?:[—–{(]|$)|[ \\t]+(?:\\d|-[ \\t]))`,
   "im",
+);
+
+/**
+ * A line of rules that is one of `TOMBSTONE_KEYWORDS` with a hyphen typed
+ * where print has the dash, and no space either side: "Flashback-Sacrifice a
+ * land." The cost begins with a capital letter, which is what tells it from a
+ * word of its own ("Dredge-heavy"), so this reads the case as it is typed.
+ */
+const HYPHEN_COST_LINE = new RegExp(
+  `^(?:${TOMBSTONE_KEYWORDS.join("|")})-[A-Z]`,
+  "m",
 );
 
 /**
@@ -59,7 +73,8 @@ export function hasTombstone(
   }
   return (
     frameEffects?.includes(TOMBSTONE_EFFECT) === true ||
-    KEYWORD_LINE.test(oracleText ?? "")
+    KEYWORD_LINE.test(oracleText ?? "") ||
+    HYPHEN_COST_LINE.test(oracleText ?? "")
   );
 }
 
