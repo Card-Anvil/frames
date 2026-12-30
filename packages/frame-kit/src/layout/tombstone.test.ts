@@ -22,6 +22,13 @@ describe("hasTombstone", () => {
     expect(hasTombstone({ oracleText: "Flashback—Sacrifice a land." })).toBe(
       true,
     );
+    // A dash typed as a hyphen, with a space on each side or with none.
+    expect(
+      hasTombstone({ oracleText: "Flashback - Sacrifice three creatures." }),
+    ).toBe(true);
+    expect(hasTombstone({ oracleText: "Flashback-Sacrifice a land." })).toBe(
+      true,
+    );
     expect(hasTombstone({ oracleText: "Flashback" })).toBe(true);
     expect(
       hasTombstone({ oracleText: "Eternalize {4}{W}{W} (Exile this card.)" }),
