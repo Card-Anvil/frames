@@ -7,6 +7,8 @@ import {
   nicknameColors,
   ptBoxColor,
   resolveCrownAsset,
+  resolveCrownNicknameAsset,
+  withNicknameCrown,
 } from "./decorations.js";
 import { type CardShape, frameDetailsFor } from "./frameLayers.js";
 
@@ -133,5 +135,48 @@ describe("resolveCrownAsset", () => {
     expect(
       resolveCrownAsset(plain, "w", { nickname: true, useUBCrowns: true }),
     ).toBe("/c.png");
+  });
+});
+
+describe("withNicknameCrown", () => {
+  const assets: FrameAssets = {
+    base: { w: "/w.png" },
+    nickname: { w: "/banner.png" },
+    crown: {
+      base: { w: "/crown.png" },
+      ub: { w: "/crown-ub.png" },
+      nickname: { w: "/crown-nick.png" },
+      nicknameUb: { w: "/crown-nick-ub.png" },
+      nyxInsert: { w: "/stars.png" },
+    },
+  };
+
+  it("leaves the art alone while the setting is on", () => {
+    expect(withNicknameCrown(assets)).toBe(assets);
+    expect(withNicknameCrown(assets, true)).toBe(assets);
+  });
+
+  // Off, the card is drawn as a frame with no combined crown draws it: the
+  // plain crown, and the banner on its own under it.
+  it("takes out the crowns that carry a banner when it is off", () => {
+    const plain = withNicknameCrown(assets, false);
+    expect(plain.crown).toEqual({
+      base: { w: "/crown.png" },
+      ub: { w: "/crown-ub.png" },
+      nyxInsert: { w: "/stars.png" },
+    });
+    expect(plain.nickname).toBe(assets.nickname);
+    expect(resolveCrownNicknameAsset(plain, "w", true)).toBeUndefined();
+    expect(
+      resolveCrownAsset(plain, "w", { nickname: true, useUBCrowns: false }),
+    ).toBe("/crown.png");
+    expect(
+      resolveCrownAsset(plain, "w", { nickname: true, useUBCrowns: true }),
+    ).toBe("/crown-ub.png");
+  });
+
+  it("has nothing to take from a frame with no crown", () => {
+    const crownless: FrameAssets = { base: { w: "/w.png" } };
+    expect(withNicknameCrown(crownless, false)).toBe(crownless);
   });
 });

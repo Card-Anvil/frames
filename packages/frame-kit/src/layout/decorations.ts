@@ -1,3 +1,4 @@
+import { omit } from "../authoring/omit.js";
 import type { FrameAssets, FrameColor } from "../schema/frameAssets.js";
 import { type FrameDetails, splitTwoColor } from "./frameLayers.js";
 
@@ -98,6 +99,24 @@ export function resolveCrownNicknameAsset(
     (useUBCrowns ? assets.crown?.nicknameUb?.[color] : undefined) ??
     assets.crown?.nickname?.[color]
   );
+}
+
+/**
+ * The frame art to draw a card with under the `useNicknameCrown` setting:
+ * `assets`, or with the setting off, `assets` without the crowns that carry a
+ * nickname banner. A legendary card with a nickname then gets its plain crown
+ * over the plain banner, as a frame with no such crown draws it.
+ *
+ * @param useNicknameCrown - The `useNicknameCrown` setting
+ */
+export function withNicknameCrown(
+  assets: FrameAssets,
+  useNicknameCrown = true,
+): FrameAssets {
+  if (useNicknameCrown || assets.crown === undefined) {
+    return assets;
+  }
+  return { ...assets, crown: omit(assets.crown, ["nickname", "nicknameUb"]) };
 }
 
 /**
