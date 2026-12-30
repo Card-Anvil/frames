@@ -86,6 +86,7 @@ export function placeAsset(
     case "dfcIcon":
     case "dfcIconSet":
     case "dfcIconColorSet":
+    case "tombstoneIcon":
       return { kind: "at", at: { x: 0, y: 0 } };
 
     case "crown": {

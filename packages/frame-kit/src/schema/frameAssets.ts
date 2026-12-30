@@ -333,6 +333,16 @@ export const FrameAssetsSchema = z.object({
    */
   lessonIcon: AssetUrlSchema.optional(),
   /**
+   * The tombstone beside the name of a card that works from the graveyard, as
+   * cards in the old frame print one: art on the whole sheet, drawn as
+   * `dfcIconSet`'s is, on a card with Scryfall's `tombstone` frame effect or
+   * rules with a keyword printed with one (`hasTombstone`). A setting named `tombstone`
+   * lets people draw it or leave it out (`tombstoneSetting`). It takes the
+   * place of the face's transform icon, so a transform layout's is the two
+   * together, as a disturb card prints them.
+   */
+  tombstoneIcon: AssetUrlSchema.optional(),
+  /**
    * Selects a built-in rules-text divider bar (between oracle and flavor
    * text) instead of the app's default. Not an `AssetUrlSchema` — these are
    * shared app assets any layout can opt into, not something a frame package

@@ -41,6 +41,7 @@ const EXEMPT_FIELDS: Readonly<Record<string, string>> = {
   variants: "newer than the frame-kit the template pins",
   optionImages: "newer than the frame-kit the template pins",
   cardOnly: "newer than the frame-kit the template pins",
+  tombstoneIcon: "newer than the frame-kit the template pins",
   uppercase: "newer than the frame-kit the template pins",
   fontWeight: "newer than the frame-kit the template pins",
   secondFace: "newer than the frame-kit the template pins",
