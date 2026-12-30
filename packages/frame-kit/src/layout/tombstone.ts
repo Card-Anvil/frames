@@ -29,10 +29,14 @@ export const TOMBSTONE_KEYWORDS = [
  *
  * The dash may be a hyphen typed with a space on each side, as a type line's
  * may. One typed with none is `HYPHEN_COST_LINE`'s.
+ *
+ * The keyword has its capital, as one that begins an ability does. One a card
+ * gives to others has none ("has unearth {2}{B}"), and may begin a line of
+ * rules that are read a wrapped line at a time.
  */
 const KEYWORD_LINE = new RegExp(
   `^(?:${TOMBSTONE_KEYWORDS.join("|")})(?:[ \\t]*(?:[—–{(]|$)|[ \\t]+(?:\\d|-[ \\t]))`,
-  "im",
+  "m",
 );
 
 /**

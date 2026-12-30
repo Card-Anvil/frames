@@ -18,7 +18,7 @@ describe("hasTombstone", () => {
   it("is on a card whose rules begin a line with a keyword printed with one", () => {
     expect(hasTombstone({ oracleText: looting })).toBe(true);
     expect(hasTombstone({ oracleText: "Dredge 3" })).toBe(true);
-    expect(hasTombstone({ oracleText: "Flying\nunearth {2}{U}" })).toBe(true);
+    expect(hasTombstone({ oracleText: "Flying\nUnearth {2}{U}" })).toBe(true);
     expect(hasTombstone({ oracleText: "Flashback—Sacrifice a land." })).toBe(
       true,
     );
@@ -71,6 +71,12 @@ describe("hasTombstone", () => {
     expect(hasTombstone({ oracleText: "Unearth abilities cost more." })).toBe(
       false,
     );
+    // Sedris, the Traitor King gives the keyword, here on a wrapped line.
+    expect(
+      hasTombstone({
+        oracleText: "Each creature card in your graveyard has\nunearth {2}{B}.",
+      }),
+    ).toBe(false);
     expect(hasTombstone({ oracleText: "Dredge-heavy decks beware." })).toBe(
       false,
     );
