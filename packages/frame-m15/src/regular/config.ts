@@ -6,6 +6,7 @@ import * as basicMark from "./basicMark";
 import * as basicMarkSnow from "./basicMark/snow";
 import * as crowns from "./crowns";
 import * as crownCompanionInsert from "./crowns/companionInsert";
+import * as crownNickname from "./crowns/nickname";
 import * as crownNyxInsert from "./crowns/nyxInsert";
 import * as devoid from "./devoid";
 import * as land from "./land";
@@ -98,6 +99,12 @@ export const regularLayoutConfig: LayoutConfig = {
     pt,
     crown: {
       base: crowns,
+      // The crown of a card with a nickname, as cards printed in 2026 have
+      // it: the banner's outline is the crown's own material, in one piece
+      // with the bar under the name. It is the crown above with the `nickname`
+      // banner under it, so it only fits a layout that puts both where this
+      // one does. The `useNicknameCrown` setting turns it off.
+      nickname: crownNickname,
       nyxInsert: crownNyxInsert,
       companionInsert: crownCompanionInsert,
     },

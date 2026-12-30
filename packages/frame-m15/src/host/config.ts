@@ -40,9 +40,13 @@ const lineHeight = 122;
  * that an augment covers both.
  */
 export const hostLayoutConfig: LayoutConfig = {
-  // No nickname: the strap would cut through its banner.
+  // No nickname: the strap would cut through its banner, the one a crown
+  // carries as much as the plain one.
   ...omit(regularLayoutConfig, ["nicknameConfig"]),
-  frameAssets: omit(frameAssets, ["nickname"]),
+  frameAssets: {
+    ...omit(frameAssets, ["nickname"]),
+    crown: frameAssets.crown && omit(frameAssets.crown, ["nickname"]),
+  },
   boxes: {
     ...omit(boxes, ["nicknameTitle"]),
     title: { ...boxes.title, x: 384, width: 834, textAlign: "right" },

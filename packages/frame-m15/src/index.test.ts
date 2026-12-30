@@ -10,7 +10,12 @@ import { resolveBoxOverrides } from "@cardanvil/frame-kit/layout";
 import frameMeta from "../frame.meta.json";
 import * as exported from "./index";
 import { m15Frame } from "./index";
+import * as modalCrownNickname from "./mdfc/regular/crowns/nickname";
 import { regularLayoutConfig } from "./regular/config";
+import * as regularCrownNickname from "./regular/crowns/nickname";
+import * as sagaCrownNickname from "./saga/crowns/nickname";
+import * as transformBackCrownNickname from "./transform/regular/back/crowns/nickname";
+import * as transformCrownNickname from "./transform/regular/front/crowns/nickname";
 
 describe("M15 frame", () => {
   // The schemas are the contract every frame — built-in or third-party — is
@@ -348,6 +353,110 @@ describe("M15 frame", () => {
     expect(regularLayoutConfig.frameAssets.miracle).toBeUndefined();
     expect(m15Frame.templateSettings.useMiracleFrame.defaultValue).toBe(true);
     expect(m15Frame.templateSettings.useCompanionCrown.defaultValue).toBe(true);
+  });
+
+  // The crown a card with a nickname gets is its plain crown over the plain
+  // banner, in one picture. So it fits only a face that has a banner, and puts
+  // the banner and the crown where the picture has them.
+  it("has a nickname crown only where a face's crown and banner sit as it was drawn", () => {
+    const place = (crown: number[], banner: number[]) => ({ crown, banner });
+    const regular = place([217, 221], [377, 575]);
+    const doubleFaced = place([217, 223], [377, 575]);
+    const drawnFor = new Map([
+      [regularCrownNickname.w, regular],
+      [sagaCrownNickname.w, place([215, 221], [378, 577])],
+      [transformCrownNickname.w, doubleFaced],
+      [transformBackCrownNickname.w, doubleFaced],
+      [modalCrownNickname.w, doubleFaced],
+    ]);
+    const { layouts, alternateLayouts } = FrameSchema.parse(m15Frame).config;
+    const named = [
+      ...Object.entries(layouts),
+      ...Object.entries(alternateLayouts ?? {}).flatMap(([style, styled]) =>
+        Object.entries(styled).map(
+          ([name, layout]) => [`${style}.${name}`, layout] as const,
+        ),
+      ),
+    ];
+    const wrong = named.flatMap(([name, layout]) => {
+      const backCrown = layout.backCrownConfig ?? layout.crownConfig;
+      const faces = [
+        ["front", layout.frameAssets, layout.boxes, layout.crownConfig],
+        [
+          "back",
+          layout.backFrameAssets,
+          layout.backBoxes ?? layout.boxes,
+          backCrown,
+        ],
+        [
+          "saga front",
+          layout.sagaFrontFrameAssets,
+          layout.sagaFrontBoxes ?? layout.boxes,
+          layout.crownConfig,
+        ],
+        [
+          "saga back",
+          layout.sagaBackFrameAssets,
+          layout.sagaBackBoxes ?? layout.backBoxes ?? layout.boxes,
+          backCrown,
+        ],
+      ] as const;
+      return faces.flatMap(([face, assets, boxes, crown]) => {
+        const picture = assets?.crown?.nickname?.w;
+        if (picture === undefined) {
+          return [];
+        }
+        const drawn = drawnFor.get(picture);
+        const fits =
+          drawn !== undefined &&
+          // Every one of them is drawn over the regular banner.
+          assets?.nickname?.w === regularLayoutConfig.frameAssets.nickname?.w &&
+          boxes.nicknameTitle !== undefined &&
+          crown?.nicknameCrownX === undefined &&
+          crown?.nicknameCrownY === undefined &&
+          crown?.x === drawn.crown[0] &&
+          crown?.y === drawn.crown[1] &&
+          layout.nicknameConfig?.x === drawn.banner[0] &&
+          layout.nicknameConfig?.y === drawn.banner[1];
+        return fits ? [] : [`${name}, ${face}`];
+      });
+    });
+    // A battle's back is a transforming card's, crown and all, but a layout has
+    // one `nicknameConfig` and a battle's is its front's, turned. So the plain
+    // banner is misplaced on that back, and the crown's own is where it belongs.
+    expect(wrong).toEqual(["battle, back"]);
+  });
+
+  it("gives a host's crown no banner either", () => {
+    const { host, normal } = m15Frame.config.layouts;
+    expect(host.frameAssets.crown?.nickname).toBeUndefined();
+    expect(host.frameAssets.crown?.base).toBe(normal.frameAssets.crown?.base);
+  });
+
+  // A token's crown has no bar under the name for a banner to grow from, so
+  // it keeps the plain banner under it.
+  it("ships a nickname crown in every color of the crowns it is drawn from", () => {
+    const { normal, saga, transform, modal_dfc, token } =
+      m15Frame.config.layouts;
+    for (const assets of [
+      normal.frameAssets,
+      saga.frameAssets,
+      transform.frameAssets,
+      transform.backFrameAssets,
+      modal_dfc.frameAssets,
+      modal_dfc.backFrameAssets,
+    ]) {
+      expect(Object.keys(assets?.crown?.nickname ?? {}).sort()).toEqual(
+        Object.keys(assets?.crown?.base ?? {}).sort(),
+      );
+    }
+    expect(token.frameAssets.crown?.nickname).toBeUndefined();
+    expect(m15Frame.templateSettings.useNicknameCrown.defaultValue).toBe(true);
+  });
+
+  // Extended Art takes these settings and has crowns of its own.
+  it("keeps the nickname crown's setting out of the settings others spread", () => {
+    expect(exported.defaultSettings).not.toHaveProperty("useNicknameCrown");
   });
 
   // Forest and the rest, and Wastes; a snow basic land has its own.
