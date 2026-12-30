@@ -4186,27 +4186,27 @@
       ]
     },
     "source:apps/frame-studio/src/components/setup/GitHubStep.stories.tsx": {
-      "fingerprint": "df4dfb34f31afb20685a26114668f5de7a84c33134e374c4478e4d43309fd144",
+      "fingerprint": "de5956ea2ed6567152008878c29338700f1a99c9b6caa1592a68f7720c182772",
       "snapshot": {
-        "apps/frame-studio/src/components/setup/GitHubStep.stories.tsx": "fe19b839abb436e7cf25a1f18c652d56a05e5e3c013e85565c5046f54f8c34b5"
+        "apps/frame-studio/src/components/setup/GitHubStep.stories.tsx": "f53b8159f73b98eed364190e6939492674b19d063d25995c6fa8f3ebe5e39d8a"
       },
-      "head": "d41ac713f6984f6f9d2ccb5e896e961971067ce7",
+      "head": "3f265e90b3d9ca1afc67521d6173a7f02999aac6",
       "outcome": "no-change",
-      "reason": "Frame Studio app only: the window comes back after GitHub sign-in and repository grants; nothing frame-kit's skills teach changes",
+      "reason": "Frame Studio's GitHub setup now offers to create a repository when none is reachable. The skills cover authoring frames with frame-kit, not Frame Studio's setup screen.",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/setup/GitHubStep.stories.tsx at d41ac713f6984f6f9d2ccb5e896e961971067ce7"
+        "Changed: apps/frame-studio/src/components/setup/GitHubStep.stories.tsx at 3f265e90b3d9ca1afc67521d6173a7f02999aac6"
       ]
     },
     "source:apps/frame-studio/src/components/setup/GitHubStep.tsx": {
-      "fingerprint": "edd39f1e22688cfdab7d1fdebefea2dafdee0a1278b4ff3b5a0b33e964a5384d",
+      "fingerprint": "d9a6535af86762690cf5c2f3180ab6b2ac792ac89222ca0db97bbe7044b2a31c",
       "snapshot": {
-        "apps/frame-studio/src/components/setup/GitHubStep.tsx": "7df2281d41691f629e67bb588627d9df30131925ab9e990c8c591b344bc9a2d4"
+        "apps/frame-studio/src/components/setup/GitHubStep.tsx": "84cc4f2f124a8058e21ca03e37e9c5e6aa90621388a686d795ec241cad1525aa"
       },
-      "head": "d41ac713f6984f6f9d2ccb5e896e961971067ce7",
+      "head": "3f265e90b3d9ca1afc67521d6173a7f02999aac6",
       "outcome": "no-change",
-      "reason": "Frame Studio app only: the window comes back after GitHub sign-in and repository grants; nothing frame-kit's skills teach changes",
+      "reason": "Frame Studio's GitHub setup now offers to create a repository when none is reachable. The skills cover authoring frames with frame-kit, not Frame Studio's setup screen.",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/setup/GitHubStep.tsx at d41ac713f6984f6f9d2ccb5e896e961971067ce7"
+        "Changed: apps/frame-studio/src/components/setup/GitHubStep.tsx at 3f265e90b3d9ca1afc67521d6173a7f02999aac6"
       ]
     },
     "source:apps/frame-studio/src/components/setup/GitStep.stories.tsx": {
@@ -5896,27 +5896,27 @@
       ]
     },
     "source:apps/frame-studio/src/components/setup/GitHubRepos.stories.tsx": {
-      "fingerprint": "f619595ef726b7a451ec0b5cbee99aa0f3ffb8b5f71b1ac0fdf619571564cb93",
+      "fingerprint": "28d69cb7b50a98c4c1591f2bdd7afd1377a4a8075f2775c4a4c3d622fc546a36",
       "snapshot": {
-        "apps/frame-studio/src/components/setup/GitHubRepos.stories.tsx": "2811764e84b93f3503fd3d7ab9e757007db48c213da2ba410f298aa2322fa264"
+        "apps/frame-studio/src/components/setup/GitHubRepos.stories.tsx": "0e94a30c77e3f105a0c4c346987cae377304f40281d34c6fd6694aa9fd38c3db"
       },
-      "head": "955656d5154d8c6c5d76bfa9c24765de4d73a9ee",
+      "head": "3f265e90b3d9ca1afc67521d6173a7f02999aac6",
       "outcome": "no-change",
-      "reason": "Frame Studio's GitHub card listing reachable repositories changes nothing a frame author's skills tell them",
+      "reason": "Frame Studio's GitHub setup now offers to create a repository when none is reachable. The skills cover authoring frames with frame-kit, not Frame Studio's setup screen.",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/setup/GitHubRepos.stories.tsx at 955656d5154d8c6c5d76bfa9c24765de4d73a9ee"
+        "Changed: apps/frame-studio/src/components/setup/GitHubRepos.stories.tsx at 3f265e90b3d9ca1afc67521d6173a7f02999aac6"
       ]
     },
     "source:apps/frame-studio/src/components/setup/GitHubRepos.tsx": {
-      "fingerprint": "2d39b1aeb6a94942ab2efe9604629e043b88636d98ff91b65d5064fec2d3f126",
+      "fingerprint": "641fdca3846c0073036ab81482391f9dce7110a8a6685fe8f2d4ad34d6d07562",
       "snapshot": {
-        "apps/frame-studio/src/components/setup/GitHubRepos.tsx": "c5ed6d48bd2a91680c51e43518cef9afca80ba5e7bd95ef39fff5527b1353757"
+        "apps/frame-studio/src/components/setup/GitHubRepos.tsx": "afd4395d55c1df3377290ce4d0290cf1bcaad4e4960bbb88eb15029c1802e168"
       },
-      "head": "d41ac713f6984f6f9d2ccb5e896e961971067ce7",
+      "head": "3f265e90b3d9ca1afc67521d6173a7f02999aac6",
       "outcome": "no-change",
-      "reason": "Frame Studio app only: the window comes back after GitHub sign-in and repository grants; nothing frame-kit's skills teach changes",
+      "reason": "Frame Studio's GitHub setup now offers to create a repository when none is reachable. The skills cover authoring frames with frame-kit, not Frame Studio's setup screen.",
       "evidence": [
-        "Changed: apps/frame-studio/src/components/setup/GitHubRepos.tsx at d41ac713f6984f6f9d2ccb5e896e961971067ce7"
+        "Changed: apps/frame-studio/src/components/setup/GitHubRepos.tsx at 3f265e90b3d9ca1afc67521d6173a7f02999aac6"
       ]
     },
     "source:apps/frame-studio/src/hooks/useOnFocus.ts": {
