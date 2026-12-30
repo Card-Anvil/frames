@@ -339,7 +339,8 @@ export const FrameAssetsSchema = z.object({
    * rules with a keyword printed with one (`hasTombstone`). A setting named `tombstone`
    * lets people draw it or leave it out (`tombstoneSetting`). It takes the
    * place of the face's transform icon, so a transform layout's is the two
-   * together, as a disturb card prints them. The frame effect is the whole
+   * together, as a disturb card prints them, and the layout's `transformIcon`
+   * setting is not read for a card that has one. The frame effect is the whole
    * card's, so a face that prints no tombstone, as that card's back, ships
    * none.
    */

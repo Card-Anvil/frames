@@ -179,7 +179,9 @@ export const transformLayoutConfig: LayoutConfig = {
     ...regularLayoutConfig.frameAssets,
     // The one icon, whichever a card's `frame_effects` name.
     dfcIconSet: { convertdfc: icons.arrowUp },
-    // A disturb card's front has a smaller arrow over a smaller tombstone.
+    // A disturb card's front has a smaller arrow over a smaller tombstone. A
+    // Lesson, drawn through this layout with no other face and so no arrow,
+    // is given the normal layout's tombstone by the app in place of this one.
     tombstoneIcon: icons.arrowUpTombstone,
   },
   backFrameAssets: {
@@ -222,7 +224,9 @@ export const modalBadgeSettings = {
  * transform card's arrow on the front, and both arrows side by side on the
  * back, as the back of a modal card in a newer frame has two triangles. Both
  * are left of the name, since the back has a mana cost of its own where a
- * transform card's back has its arrow.
+ * transform card's back has its arrow. The back is a card to cast in its own
+ * right, so unlike a transform card's it can have a tombstone: its arrows over
+ * the smaller one.
  */
 export const modalLayoutConfig: LayoutConfig = {
   ...transformLayoutConfig,
@@ -230,6 +234,7 @@ export const modalLayoutConfig: LayoutConfig = {
     base,
     land,
     dfcIconSet: { convertdfc: icons.arrowUpDown },
+    tombstoneIcon: icons.arrowUpDownTombstone,
   },
   backBoxes: boxes,
   templateSettings: modalBadgeSettings,
