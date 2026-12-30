@@ -1,9 +1,23 @@
-import { CardBoxes, LayoutConfig } from "@cardanvil/frame-kit";
+import {
+  CardBoxes,
+  ColorSet,
+  LayoutConfig,
+  TemplateSettingsConfig,
+} from "@cardanvil/frame-kit";
 
 import * as base from "./base";
 import * as icons from "./icons";
 import * as land from "./land";
 import * as masks from "./masks";
+
+/** The rules box. A modal card has a shorter one, over the plate for its other face. */
+const rules = {
+  x: 520,
+  y: 2680,
+  width: 2230,
+  height: 1110,
+  fontSize: 116,
+};
 
 // Text box boundaries for the normal Retro frame (3264x4440 canvas).
 //
@@ -56,13 +70,7 @@ const boxes: CardBoxes = {
     width: 300,
     height: 158,
   },
-  rules: {
-    x: 520,
-    y: 2680,
-    width: 2230,
-    height: 1110,
-    fontSize: 116,
-  },
+  rules,
   pt: {
     x: 2310,
     y: 3826,
@@ -177,16 +185,104 @@ export const transformLayoutConfig: LayoutConfig = {
 };
 
 /**
+ * The modal layout's own setting: a plate at the foot of the text box that
+ * names the card's other face, looked up in the frame's `alternateLayouts` by
+ * this setting's name. Off unless asked for: no card prints one in this frame.
+ */
+export const modalBadgeSettings = {
+  showOtherFaceBadge: {
+    type: "boolean",
+    label: "Other Face Badge",
+    helperText:
+      "A plate under the rules that names the card's other face, as modal cards in newer frames have.",
+    defaultValue: false,
+  },
+} as const satisfies TemplateSettingsConfig;
+
+/**
  * A modal double-faced card, which no set has printed in this frame: a
- * transform card's arrows, both left of the name. The back has a mana cost of
- * its own where a transform card's back has its arrow.
+ * transform card's arrow on the front, and both arrows side by side on the
+ * back, as the back of a modal card in a newer frame has two triangles. Both
+ * are left of the name, since the back has a mana cost of its own where a
+ * transform card's back has its arrow.
  */
 export const modalLayoutConfig: LayoutConfig = {
   ...transformLayoutConfig,
   backFrameAssets: {
     base,
     land,
-    dfcIconSet: { convertdfc: icons.arrowDownLeft },
+    dfcIconSet: { convertdfc: icons.arrowUpDown },
   },
   backBoxes: boxes,
+  templateSettings: modalBadgeSettings,
+};
+
+/**
+ * The plate at the foot of a modal card's text box that names its other face,
+ * on the sheet, and the room its text keeps from its ends.
+ */
+const BADGE = { x: 500, y: 3636, width: 1460, height: 128 };
+/** Where the plate's words start, past the arrow at its start. */
+const BADGE_TEXT_X = 626;
+const BADGE_TEXT_END = 34;
+
+/** What the plate's words and costs share. */
+const badgeText = {
+  x: BADGE_TEXT_X,
+  y: BADGE.y,
+  width: BADGE.x + BADGE.width - BADGE_TEXT_END - BADGE_TEXT_X,
+  height: BADGE.height,
+  color: "black",
+  shadow: false,
+};
+
+// The rules end above the plate.
+const badgeBoxes = {
+  ...boxes,
+  rules: { ...rules, height: BADGE.y - 24 - rules.y },
+  flipsideType: { ...badgeText, fontSize: 74 },
+  flipsideManaCost: {
+    ...badgeText,
+    y: BADGE.y + 9,
+    height: 110,
+    fontSize: 20,
+    textAlign: "right",
+  },
+  // Where the other face is a land, which has no mana cost, its mana ability.
+  flipsideRules: { ...badgeText, fontSize: 70, textAlign: "right" },
+} satisfies CardBoxes;
+
+/** One plate whatever the other face's color: it is gray, as the arrows are. */
+const badgeFor = (plate: string): ColorSet => ({
+  w: plate,
+  u: plate,
+  b: plate,
+  r: plate,
+  g: plate,
+  m: plate,
+  a: plate,
+  c: plate,
+  l: plate,
+});
+
+/**
+ * A modal card with the "Other Face Badge" setting on. Each face names the
+ * other at the foot of its text box, as M15's modal cards do: a plate drawn as
+ * the arrows are, with the other face's arrow, the last word of its type line
+ * and its mana cost, or its mana ability where it is a land.
+ */
+export const modalBadgeLayoutConfig: LayoutConfig = {
+  ...modalLayoutConfig,
+  boxes: badgeBoxes,
+  frameAssets: {
+    ...modalLayoutConfig.frameAssets,
+    // For the back, whose arrow points down.
+    flipside: badgeFor(icons.flipsideDown),
+  },
+  backFrameAssets: {
+    ...modalLayoutConfig.backFrameAssets,
+    base,
+    flipside: badgeFor(icons.flipsideUp),
+  },
+  backBoxes: badgeBoxes,
 };

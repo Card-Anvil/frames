@@ -93,18 +93,57 @@ describe("Retro frame", () => {
     expect(backBoxes?.title.width).toBeLessThan(boxes.title.width);
   });
 
-  // A modal back has a mana cost where a transform back has its arrow.
-  it("keeps a modal card's back arrow clear of its mana cost", () => {
+  // A modal back has a mana cost where a transform back has its arrow, so its
+  // icon is on the left too: both arrows, as a newer frame's has two triangles.
+  it("keeps a modal card's back arrows clear of its mana cost", () => {
     const { transform, modal_dfc: modal } = retroFrame.config.layouts;
     expect(modal.frameAssets.dfcIconSet).toEqual(
       transform.frameAssets.dfcIconSet,
     );
-    const backArrow = modal.backFrameAssets?.dfcIconSet?.convertdfc;
-    expect(backArrow).toBeDefined();
-    expect(backArrow).not.toBe(
+    const backArrows = modal.backFrameAssets?.dfcIconSet?.convertdfc;
+    expect(backArrows).toBeDefined();
+    expect(backArrows).not.toBe(modal.frameAssets.dfcIconSet?.convertdfc);
+    expect(backArrows).not.toBe(
       transform.backFrameAssets?.dfcIconSet?.convertdfc,
     );
     expect(modal.backBoxes?.title).toEqual(modal.boxes.title);
+  });
+
+  // No card prints one in this frame, so the plate that names the other face
+  // is the modal layout's own setting, and off until it is asked for.
+  it("names a modal card's other face under its rules when asked to", () => {
+    const modal = retroFrame.config.layouts.modal_dfc;
+    expect(modal.frameAssets.flipside).toBeUndefined();
+    expect(modal.boxes.flipsideType).toBeUndefined();
+    expect(modal.boxes.rules).toEqual(
+      retroFrame.config.layouts.normal.boxes.rules,
+    );
+    expect(modal.templateSettings?.showOtherFaceBadge).toMatchObject({
+      type: "boolean",
+      defaultValue: false,
+    });
+
+    const badged =
+      retroFrame.config.alternateLayouts.showOtherFaceBadge.modal_dfc;
+    const { boxes, backBoxes, frameAssets, backFrameAssets } = badged;
+    const front = Object.values(frameAssets.flipside ?? {});
+    const back = Object.values(backFrameAssets?.flipside ?? {});
+    // One plate whatever the other face's color, with that face's arrow.
+    expect(new Set(front).size).toBe(1);
+    expect(new Set(back).size).toBe(1);
+    expect(front).toHaveLength(9);
+    expect(back[0]).not.toBe(front[0]);
+    // The rules end above the plate, on both faces.
+    const rules = boxes.rules ?? { y: 0, height: 0 };
+    expect(rules.y + rules.height).toBeLessThan(boxes.flipsideType?.y ?? 0);
+    expect(rules.height).toBeLessThan(modal.boxes.rules?.height ?? 0);
+    expect(backBoxes?.rules).toEqual(boxes.rules);
+    expect(backBoxes?.flipsideType).toEqual(boxes.flipsideType);
+    // The arrows are the plain layout's.
+    expect(frameAssets.dfcIconSet).toEqual(modal.frameAssets.dfcIconSet);
+    expect(backFrameAssets?.dfcIconSet).toEqual(
+      modal.backFrameAssets?.dfcIconSet,
+    );
   });
 
   it("draws the tombstone on a card that works from the graveyard", () => {

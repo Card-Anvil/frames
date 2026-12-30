@@ -689,6 +689,13 @@ the name `tombstone` to let people draw it or leave it out. It is drawn in place
 of the face's transform icon, so a transform layout's front ships the two in one
 picture, as a disturb card prints them, and its back ships none.
 
+A modal card names its other face at the foot of its text box: `frameAssets.flipside`,
+a plate by that face's color, with `boxes.flipsideType`, `flipsideManaCost` and
+`flipsideRules` for the last word of its type line, its mana cost, and its mana
+ability where it is a land. A frame with one look for every color gives each color
+the same picture. Retro does, and offers its plate as the modal layout's own
+setting, off until asked for, since no card prints one in that frame.
+
 Any select setting can show pictures for its options: give it `optionImages`, a
 picture by option name, and the select opens on a grid of the pictures in place
 of a list of names. The transform icons are offered that way. A picture is shown
