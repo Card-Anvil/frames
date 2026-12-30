@@ -19,6 +19,17 @@ import { FrameSchema } from "../schema/frame.js";
  *   a nickname banner (`crown.nickname`): off, a legendary card with a nickname
  *   is drawn with its plain crown over the plain banner. An older app draws the
  *   crown that carries the banner whatever the setting says.
+ *   Also the `useLegendaryCrown` setting: off, a legendary card has no crown,
+ *   and nothing cut from its frame for one. And `transformIcon`, a layout's own
+ *   setting, which names the transform icon to draw (`TRANSFORM_ICON_NAMES`)
+ *   in place of the one the card's `frame_effects` name. An older app draws the
+ *   crown, and the card's own icon, whatever the settings say.
+ *   And the optional `optionImages` on a select setting, a picture for each of
+ *   its options, which the select then opens on a grid of. An older app lists
+ *   their names. And the optional `cardOnly` on a setting, for one that is a
+ *   card's to choose and no default for a frame, as the icon is: it is offered
+ *   among a card's settings alone. An older app offers it with the frame's
+ *   defaults too.
  * - 1.43: added the optional `variants` on a frame, the other frames in its bundle:
  *   styles listed as frames of their own, and frames with a `config` of their own.
  *   An older app lists the one frame. It offers the styles where the frame's

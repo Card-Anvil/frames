@@ -89,6 +89,32 @@ describe("decorationsFor", () => {
     });
   });
 
+  // Cards printed before 2018 have none, legendary or not.
+  it("draws no crown while the crown setting is off", () => {
+    expect(
+      decorationsFor({ isLegendary: true }, { useLegendaryCrown: false }),
+    ).toMatchObject({ crown: false, crownBlackBar: false });
+  });
+
+  // Only an explicit `false` is off: a frame with no such setting, and a card
+  // saved before it had one, keep their crowns.
+  it("keeps the crown on any other value of the setting", () => {
+    for (const useLegendaryCrown of [true, undefined, "false", 0]) {
+      expect(
+        decorationsFor({ isLegendary: true }, { useLegendaryCrown }).crown,
+      ).toBe(true);
+    }
+  });
+
+  it("leaves the nickname plate to a card with no crown", () => {
+    expect(
+      decorationsFor(
+        { isLegendary: true, nickname: "The Fallen" },
+        { useLegendaryCrown: false },
+      ),
+    ).toMatchObject({ crown: false, nickname: true });
+  });
+
   it("draws a nickname plate only with nickname text", () => {
     expect(decorationsFor({ nickname: "The Fallen" }).nickname).toBe(true);
     expect(decorationsFor({ nickname: "" }).nickname).toBe(false);

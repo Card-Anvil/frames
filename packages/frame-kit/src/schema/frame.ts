@@ -1352,31 +1352,51 @@ export const defaultNicknameConfig: NicknameRenderConfig = {
  */
 const helperText = z.string().optional();
 
+/**
+ * True for a setting that is one card's to choose, with no sense as a default
+ * for every card on the frame: which icon a card has. It is offered among a
+ * card's own settings and left out of the frame's defaults. An app older than
+ * contract 1.44 offers it in both.
+ */
+const cardOnly = z.boolean().optional();
+
 export const TemplateSettingConfigSchema = z.union([
   z.object({
     type: z.literal("boolean"),
     label: z.string(),
     helperText,
+    cardOnly,
     defaultValue: z.boolean(),
   }),
   z.object({
     type: z.literal("string"),
     label: z.string(),
     helperText,
+    cardOnly,
     defaultValue: z.string(),
   }),
   z.object({
     type: z.literal("number"),
     label: z.string(),
     helperText,
+    cardOnly,
     defaultValue: z.string(),
   }),
   z.object({
     type: z.literal("select"),
     label: z.string(),
     helperText,
+    cardOnly,
     defaultValue: z.string(),
     options: z.array(z.string()),
+    /**
+     * A picture for an option, by the option's name. Where any option has one,
+     * the select opens on a grid of the pictures in place of a list of names,
+     * and an option with none shows its name there. A picture is shown cut
+     * down to what it draws, so art made on the whole sheet can be given as it
+     * is. An app older than contract 1.44 lists the names.
+     */
+    optionImages: z.record(z.string(), AssetUrlSchema).optional(),
   }),
 ]);
 

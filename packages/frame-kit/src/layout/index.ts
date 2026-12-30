@@ -55,6 +55,7 @@ export {
   type BannerColors,
   type DecorationCard,
   type DecorationFacts,
+  type DecorationSettings,
   type DecorationState,
   crownColors,
   decorationsFor,
@@ -168,3 +169,4 @@ export {
   turnedSheetSize,
   turnedVectorOnSheet,
 } from "./turn.js";
+export { resolveTransformIcon } from "./transformIcon.js";

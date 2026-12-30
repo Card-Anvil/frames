@@ -309,7 +309,9 @@ export const FrameAssetsSchema = z.object({
    * Transform DFC icons keyed by `frame_effects` variant (e.g. "sunmoondfc",
    * "convertdfc") — the icon actually drawn is whichever variant the card's
    * own `frame_effects` names, so every transform card gets its correct mark
-   * (not just legendary ones, and not always the "convertdfc" mark).
+   * (not just legendary ones, and not always the "convertdfc" mark). A layout's
+   * `transformIcon` setting names another to draw instead (see
+   * `withTransformIconSetting`).
    */
   dfcIconSet: DfcIconSetSchema.optional(),
   /**
