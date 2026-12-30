@@ -669,6 +669,26 @@ setting named `useNicknameCrown` lets people go back to the plain crown over the
 plain banner (`withNicknameCrown`), so keep `frameAssets.nickname` for it and for
 cards with no crown.
 
+A setting named `useLegendaryCrown` lets people draw a legendary card with no
+crown at all, as cards printed before 2018 have none: the frame is not cut for
+one (`masks.legendary`), and a nickname gets the plain banner.
+
+A transform card's icon is whichever of its layout's `dfcIconSet` the card's
+`frame_effects` name, and the triangle (`convertdfc`) where they name none, as a
+card typed in by hand never does. Wrap such a layout in `withTransformIconSetting`
+to give it a `transformIcon` setting of its own, which offers each icon it has by
+name (`TRANSFORM_ICON_NAMES`) beside "Automatic". The app draws the one chosen
+(`resolveTransformIcon`).
+
+Any select setting can show pictures for its options: give it `optionImages`, a
+picture by option name, and the select opens on a grid of the pictures in place
+of a list of names. The transform icons are offered that way. A picture is shown
+cut down to what it draws, so art made on the whole sheet needs no copy.
+
+A setting that is one card's to choose, and no default for every card on the
+frame, says so with `cardOnly: true`: the app offers it among a card's own
+settings and leaves it out of the frame's defaults. The transform icon is one.
+
 `frameAssets.spree` and `frameAssets.draft` are laid over the frame in the same way:
 the end of a spree card's name bar, and the rim of a card that does something as it
 is drafted. The app draws them on cards with Scryfall's `spree` and `draft` frame

@@ -176,6 +176,15 @@ export interface DecorationCard {
   readonly toughness?: string;
 }
 
+/** The settings that decide which banners a card draws. */
+export interface DecorationSettings {
+  /**
+   * The `useLegendaryCrown` setting. Off, a legendary card has no crown, as
+   * cards printed before 2018 have none. Anything but `false` is on.
+   */
+  readonly useLegendaryCrown?: unknown;
+}
+
 export interface DecorationState {
   readonly crown: boolean;
   /** The bar behind the crown, drawn on the same condition. */
@@ -187,15 +196,23 @@ export interface DecorationState {
 /**
  * Which banners a card draws.
  *
- * Mirrors the renderer's conditions: crowns are legendary-only, the nickname
- * plate needs nickname text, and the PT box needs *both* a power and a
- * toughness — a card with only one is not a creature and gets no plate.
+ * Mirrors the renderer's conditions: crowns are legendary-only, and only while
+ * the `useLegendaryCrown` setting is on; the nickname plate needs nickname
+ * text; and the PT box needs *both* a power and a toughness — a card with only
+ * one is not a creature and gets no plate.
+ *
+ * A card with no crown has nothing cut from its frame for one either
+ * (`masks.legendary`), and its nickname banner is the plain one.
  */
-export function decorationsFor(card: DecorationCard): DecorationState {
-  const legendary = card.isLegendary === true;
+export function decorationsFor(
+  card: DecorationCard,
+  settings: DecorationSettings = {},
+): DecorationState {
+  const crowned =
+    card.isLegendary === true && settings.useLegendaryCrown !== false;
   return {
-    crown: legendary,
-    crownBlackBar: legendary,
+    crown: crowned,
+    crownBlackBar: crowned,
     nickname: (card.nickname ?? "") !== "",
     ptBox: (card.power ?? "") !== "" && (card.toughness ?? "") !== "",
   };
