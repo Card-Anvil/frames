@@ -11,6 +11,7 @@ import {
   omit,
   withCollectorInfoDefaults,
   withSettingsDefaults,
+  withTransformIconSetting,
 } from "@cardanvil/frame-kit";
 
 import { adventureLayoutConfig } from "./adventure/config";
@@ -157,6 +158,14 @@ export const defaultSettings = {
     label: "Use Conspiracy Rim For Draft Cards",
     defaultValue: true,
   },
+  /** Off, a legendary card is drawn as cards before Dominaria were. */
+  useLegendaryCrown: {
+    type: "boolean",
+    label: "Show Legendary Crown",
+    helperText:
+      "Off, a legendary card has a plain top, as cards printed before 2018 do.",
+    defaultValue: true,
+  },
   /** What a companion has inside its crown. */
   useCompanionCrown: {
     type: "boolean",
@@ -293,11 +302,11 @@ export const m15Frame = {
       ),
       // A Saga on either face; the other is drawn as `transform` draws it.
       saga_transform: withCollectorInfoDefaults(
-        sagaTransformLayoutConfig,
+        withTransformIconSetting(sagaTransformLayoutConfig),
         defaultCollectorInfoBounds,
       ),
       saga_transform_creature: withCollectorInfoDefaults(
-        sagaTransformCreatureLayoutConfig,
+        withTransformIconSetting(sagaTransformCreatureLayoutConfig),
         defaultCollectorInfoBounds,
       ),
       class: withCollectorInfoDefaults(
@@ -310,12 +319,12 @@ export const m15Frame = {
         omit(defaultCollectorInfoBounds, ["overrides"]),
       ),
       transform: withCollectorInfoDefaults(
-        transformLayoutConfig,
+        withTransformIconSetting(transformLayoutConfig),
         defaultCollectorInfoBounds,
       ),
       // Its front alone is the battle; `transform` draws a planeswalker back.
       battle: withCollectorInfoDefaults(
-        battleLayoutConfig,
+        withTransformIconSetting(battleLayoutConfig),
         defaultCollectorInfoBounds,
       ),
       split: withCollectorInfoDefaults(
@@ -393,7 +402,7 @@ export const m15Frame = {
       // The planeswalker face of a double-faced planeswalker; its other face,
       // when it is not one, is drawn through `transform` or `modal_dfc`.
       transform_planeswalker: withCollectorInfoDefaults(
-        transformPlaneswalkerLayoutConfig,
+        withTransformIconSetting(transformPlaneswalkerLayoutConfig),
         defaultCollectorInfoBounds,
       ),
       modal_dfc_planeswalker: withCollectorInfoDefaults(

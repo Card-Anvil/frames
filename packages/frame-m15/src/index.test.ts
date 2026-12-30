@@ -4,6 +4,8 @@ import {
   FrameMetaSchema,
   FrameSchema,
   type LayoutConfig,
+  TRANSFORM_ICON_AUTOMATIC,
+  TRANSFORM_ICON_NAMES,
 } from "@cardanvil/frame-kit";
 import { resolveBoxOverrides } from "@cardanvil/frame-kit/layout";
 
@@ -457,6 +459,50 @@ describe("M15 frame", () => {
   // Extended Art takes these settings and has crowns of its own.
   it("keeps the nickname crown's setting out of the settings others spread", () => {
     expect(exported.defaultSettings).not.toHaveProperty("useNicknameCrown");
+  });
+
+  // Cards printed before 2018 have no crown. Extended Art has crowns too, so
+  // it takes this one with the rest.
+  it("offers a switch for the legendary crown, on, to every frame built on it", () => {
+    expect(exported.defaultSettings.useLegendaryCrown.defaultValue).toBe(true);
+    expect(m15Frame.templateSettings.useLegendaryCrown.defaultValue).toBe(true);
+  });
+
+  // A card made by hand names no icon, so each of these layouts offers its own.
+  it("lets every layout with transform icons choose between them", () => {
+    const layouts: Record<string, LayoutConfig> =
+      FrameSchema.parse(m15Frame).config.layouts;
+    const choosing = Object.entries(layouts).filter(
+      ([, layout]) => layout.templateSettings?.transformIcon,
+    );
+    expect(choosing.map(([name]) => name).sort()).toEqual([
+      "battle",
+      "saga_transform",
+      "saga_transform_creature",
+      "transform",
+      "transform_planeswalker",
+    ]);
+    for (const [name, layout] of choosing) {
+      const setting = layout.templateSettings?.transformIcon;
+      if (setting?.type !== "select") {
+        throw new Error(`${name}: transformIcon is not a select`);
+      }
+      const icons = [
+        layout.frameAssets,
+        layout.backFrameAssets,
+        layout.sagaFrontFrameAssets,
+        layout.sagaBackFrameAssets,
+      ].flatMap((assets) => Object.keys(assets?.dfcIconSet ?? {}));
+      expect(setting.defaultValue, name).toBe(TRANSFORM_ICON_AUTOMATIC);
+      expect(setting.options, name).toEqual([
+        TRANSFORM_ICON_AUTOMATIC,
+        ...Object.entries(TRANSFORM_ICON_NAMES)
+          .filter(([effect]) => icons.includes(effect))
+          .map(([, label]) => label),
+      ]);
+    }
+    // A meld card has the one icon, and nothing to choose.
+    expect(layouts.meld?.templateSettings?.transformIcon).toBeUndefined();
   });
 
   // Forest and the rest, and Wastes; a snow basic land has its own.

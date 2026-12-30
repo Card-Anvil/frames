@@ -18,6 +18,12 @@ export const defaultCollectorInfoBounds = {
 } as const satisfies TextBox;
 
 export const japanShowcaseSettings = {
+  useLegendaryCrown: {
+    type: "boolean",
+    label: "Show Legendary Crown",
+    helperText: "Off, a legendary card is drawn without its crown.",
+    defaultValue: true,
+  },
   // Without this toggle the layout's `noBorder` mask is never applied.
   useNoBorder: {
     type: "boolean",
