@@ -112,7 +112,6 @@ export const regularLayoutConfig: LayoutConfig = {
   frameAssets: {
     base,
     land,
-    tombstoneIcon: icons.tombstone,
   },
   masks,
   // The colorless frame's window ends 14px lower than the others'.
@@ -148,6 +147,20 @@ export const regularLayoutConfig: LayoutConfig = {
 };
 
 /**
+ * A card with one face: the regular frame, and the tombstone of a card that
+ * works from the graveyard. The tombstone is added here and not to
+ * `regularLayoutConfig`, which frames that derive from Retro spread over art
+ * of their own: they have no `tombstone` setting to leave it out with.
+ */
+export const normalLayoutConfig: LayoutConfig = {
+  ...regularLayoutConfig,
+  frameAssets: {
+    ...regularLayoutConfig.frameAssets,
+    tombstoneIcon: icons.tombstone,
+  },
+};
+
+/**
  * Where a transform card's back has its arrow, the mana cost's end of the name
  * bar, and the room a name keeps before it.
  */
@@ -180,6 +193,11 @@ export const transformLayoutConfig: LayoutConfig = {
     title: {
       ...boxes.title,
       width: BACK_ARROW_LEFT - NAME_TO_ARROW - boxes.title.x,
+    },
+    // A back made by hand can have a cost, which ends short of the arrow too.
+    mana: {
+      ...boxes.mana,
+      width: BACK_ARROW_LEFT - NAME_TO_ARROW - boxes.mana.x,
     },
   },
 };
