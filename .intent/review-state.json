@@ -26,7 +26,7 @@
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "d67ad3635bfdb70395f7803642f5e752856745673f19e42bed0e792dbeb4dba3",
+      "fingerprint": "42b48f8d6f688f0451808da720d5d240e724a6e838a2cf0c31a4194674f8bb30",
       "snapshot": {
         "_artifacts/domain_map.yaml": "3b8090731fd8276ebcd564719eb14b05311fe2da96193db43ed526eb825609d4",
         "_artifacts/skill_spec.md": "43aeebf633ede058517f6e1b8ea6aa788522fc730cf775017eb8a9d04e5e061b",
@@ -49,16 +49,16 @@
         "packages/frame-kit/src/cli/psd/recipe.test.ts": "a00c0a2b9431f33a5d22baeb384aea83e09450662d13959d56e060530f708bc3",
         "packages/frame-kit/src/cli/psd/recipe.ts": "346f1f5336661f92d1c028e4717e029d85e39e9b2c02f08244a03b3b03dd597b",
         "packages/frame-kit/src/layout/frameLayers.ts": "068f69a7f01061b8b931a810a22f427afbf4851e41509dfba419206736d01f3a",
-        "packages/frame-kit/src/schema/frame.ts": "b3c9c9add88617c7b9d467c60efa0abc9b37c588f530817763e60867b454dddd",
+        "packages/frame-kit/src/schema/frame.ts": "e1b5c45e609680c75dd95d33479dbcfc4fa3a0e7ace39bbc74c5fec2ebe89b7e",
         "packages/frame-m15/src/planar/config.ts": "e57924b1e8598eeae1c422a2eea061ca8ac2c31da354a7e0aa64e4f0365e64ea",
         "packages/frame-m15/src/planar/layouts.ts": "6fabfc0ba91c740ac08d4e59b384862b44d6f9dc561ac8adcebcd10f10913461",
         "packages/frame-oversized/src/index.ts": "98a40466c0f2906ed563624732c0fd4f3f16ca3a873d90eb55d20c3bfb6b5d54"
       },
-      "head": "5cd4fe77619ef02cb1c123618a4bf5bba45eb445",
+      "head": "7992492830f3bcb4156f04f853127b488842512b",
       "outcome": "no-change",
-      "reason": "Release frame-kit 0.18.0: version and library_version stamped. The guidance was reviewed on each pull request that changed its sources. Frame Studio 0.6.0: tauri.conf.json's version raised. No skill describes Frame Studio's version.",
+      "reason": "Adds three things a frame's settings can say (useLegendaryCrown, a layout's transformIcon, and optionImages and cardOnly on a setting) with helpers to author and read them. Neither skill covers template settings or transform icons: one imports a PSD's art, the other redraws art from print.",
       "evidence": [
-        "Changed: packages/frame-kit/skills/psd-import/SKILL.md, packages/frame-kit/skills/redraw-from-print/SKILL.md at 5cd4fe77619ef02cb1c123618a4bf5bba45eb445"
+        "Changed: packages/frame-kit/src/schema/frame.ts at 7992492830f3bcb4156f04f853127b488842512b"
       ]
     },
     "source:.prettierignore": {
@@ -74,15 +74,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "b4e15cd517e6d6a058a14b1da12b9bd85d3a39844086f0a16318acd545d60189",
+      "fingerprint": "5f3a340fb87ab5cd4b453e8feb4698e36504b976fbaed450324269da2bdb889d",
       "snapshot": {
-        "README.md": "df796fe9405e8f1ff0d08a25b304178e9a649754255d939c27d3cb17e207f8f4"
+        "README.md": "11c15d3d3785d7b84500471fc6ff2f15449bdd51bd7213a5f957c4784b06bb0e"
       },
-      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "head": "7992492830f3bcb4156f04f853127b488842512b",
       "outcome": "no-change",
-      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "reason": "Adds three things a frame's settings can say (useLegendaryCrown, a layout's transformIcon, and optionImages and cardOnly on a setting) with helpers to author and read them. Neither skill covers template settings or transform icons: one imports a PSD's art, the other redraws art from print.",
       "evidence": [
-        "Changed: README.md at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+        "Changed: README.md at 7992492830f3bcb4156f04f853127b488842512b"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -209,27 +209,27 @@
       ]
     },
     "source:packages/frame-kit/src/layout/index.ts": {
-      "fingerprint": "a5f03393edf6bea5ee415e30474dc87db33ffbb11d57aa61644d4c2671b2f945",
+      "fingerprint": "ae95fd859bf82de831c15d3186f9574c4892424ad247cbf9ef79d20a2a8578bc",
       "snapshot": {
-        "packages/frame-kit/src/layout/index.ts": "266bd96a7caf77e73a8f3d0c4382f9bfacc2e61a234c90d583767a4ee9636e7e"
+        "packages/frame-kit/src/layout/index.ts": "00a05d1017231df6f7fd4ea22be4fee2b9ef1dd45129e8805f301ec40ed73bd1"
       },
-      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "head": "7992492830f3bcb4156f04f853127b488842512b",
       "outcome": "no-change",
-      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "reason": "Adds three things a frame's settings can say (useLegendaryCrown, a layout's transformIcon, and optionImages and cardOnly on a setting) with helpers to author and read them. Neither skill covers template settings or transform icons: one imports a PSD's art, the other redraws art from print.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/index.ts at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+        "Changed: packages/frame-kit/src/layout/index.ts at 7992492830f3bcb4156f04f853127b488842512b"
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
-      "fingerprint": "e8d5963386691fed042ed900271f4b43ba24b8e762a7cb74db4173a7a8866bb7",
+      "fingerprint": "501c412f387f685e48ec5baa2c0924b8227d66bf9a6d3a1eb246a0b8d3925ef0",
       "snapshot": {
-        "packages/frame-kit/src/manifest/contract.ts": "8d58c8696439a59bfbb6aa9000a091724c0a6aa8d0291bb894ebce4d2b703335"
+        "packages/frame-kit/src/manifest/contract.ts": "c4cfbf8a0025d1ba8e41411c0f0d86f5f22b98ee5681d7fa52169b8b2fb7de31"
       },
-      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "head": "7992492830f3bcb4156f04f853127b488842512b",
       "outcome": "no-change",
-      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "reason": "Adds three things a frame's settings can say (useLegendaryCrown, a layout's transformIcon, and optionImages and cardOnly on a setting) with helpers to author and read them. Neither skill covers template settings or transform icons: one imports a PSD's art, the other redraws art from print.",
       "evidence": [
-        "Changed: packages/frame-kit/src/manifest/contract.ts at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+        "Changed: packages/frame-kit/src/manifest/contract.ts at 7992492830f3bcb4156f04f853127b488842512b"
       ]
     },
     "source:packages/frame-kit/src/schema/condition.ts": {
@@ -729,15 +729,15 @@
       ]
     },
     "source:packages/frame-borderless/src/index.ts": {
-      "fingerprint": "7f6a93937e7ce39ec3f94978204c9e972b8b63f1a70530c0a8a0c6f52770ce94",
+      "fingerprint": "b91e6e93cab53135f579bdf886540ad1be0a4786522e80492e3ab3e5d9ad86fd",
       "snapshot": {
-        "packages/frame-borderless/src/index.ts": "0a973578c2f817c751bbc8b8d1fd0b6507ebe9993741431becfc08cd1645b11a"
+        "packages/frame-borderless/src/index.ts": "68e11b85dc10720b989114d4aa8536c5dbe375b6336a8988e1c7d7b663654956"
       },
-      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "head": "7992492830f3bcb4156f04f853127b488842512b",
       "outcome": "no-change",
-      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds three things a frame's settings can say (useLegendaryCrown, a layout's transformIcon, and optionImages and cardOnly on a setting) with helpers to author and read them. Neither skill covers template settings or transform icons: one imports a PSD's art, the other redraws art from print.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/index.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
+        "Changed: packages/frame-borderless/src/index.ts at 7992492830f3bcb4156f04f853127b488842512b"
       ]
     },
     "source:packages/frame-borderless/src/station/badges/index.ts": {
@@ -807,15 +807,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frameAssets.ts": {
-      "fingerprint": "1f669a08f83ef33d6d0b20ea957fc1431ec1483685c6956dcb231fb4381cb0b3",
+      "fingerprint": "bc1464e36e3d2bc73d9e8ca0d37f547d3a151bfe98d686375c4d4198137b11ea",
       "snapshot": {
-        "packages/frame-kit/src/schema/frameAssets.ts": "28171546af81cdef41d8193ebe50745b997643f2c554c135f1cffe008aa24444"
+        "packages/frame-kit/src/schema/frameAssets.ts": "462a59a4ce652efb3b5eabbfdd361b708c181bf3bb22664e0ca08826eaa6de20"
       },
-      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "head": "7992492830f3bcb4156f04f853127b488842512b",
       "outcome": "no-change",
-      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "reason": "Adds three things a frame's settings can say (useLegendaryCrown, a layout's transformIcon, and optionImages and cardOnly on a setting) with helpers to author and read them. Neither skill covers template settings or transform icons: one imports a PSD's art, the other redraws art from print.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frameAssets.ts at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+        "Changed: packages/frame-kit/src/schema/frameAssets.ts at 7992492830f3bcb4156f04f853127b488842512b"
       ]
     },
     "source:packages/frame-kit/src/schema/layout.ts": {
@@ -6242,16 +6242,15 @@
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/coverage.ts": {
-      "fingerprint": "8791093c27fa63173624159ef758e2743829d93f0795c4697f9f687b1dc08e81",
+      "fingerprint": "7fecbafbc70ade46ca7336fd727a4b3d9dcdd592f6b8c787008d4a43f2ebe992",
       "snapshot": {
-        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "66747be7527db1e361453c0df4f7d647742be99e3286c934bdda123ae7512152"
+        "apps/frame-studio/sidecar/scaffold/example/coverage.ts": "313a2cf8c9295bca1753f2f28f63a5d5bd0711458895286ea3b5859545c1c579"
       },
-      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+      "head": "7992492830f3bcb4156f04f853127b488842512b",
       "outcome": "no-change",
-      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
+      "reason": "Adds three things a frame's settings can say (useLegendaryCrown, a layout's transformIcon, and optionImages and cardOnly on a setting) with helpers to author and read them. Neither skill covers template settings or transform icons: one imports a PSD's art, the other redraws art from print.",
       "evidence": [
-        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
-        "Compared: packages/frame-kit/skills"
+        "Changed: apps/frame-studio/sidecar/scaffold/example/coverage.ts at 7992492830f3bcb4156f04f853127b488842512b"
       ]
     },
     "source:apps/frame-studio/sidecar/scaffold/example/encodePng.test.ts": {
@@ -6713,27 +6712,27 @@
       ]
     },
     "source:packages/frame-m15/src/index.test.ts": {
-      "fingerprint": "b1b108c1f98a30c1f990153af81a8a197c5d62137bbe804ec5ba79ce595c0482",
+      "fingerprint": "979e856bac5090a197922d426a38d96692b7654476cc3b45a2d5ea32aeccaa8d",
       "snapshot": {
-        "packages/frame-m15/src/index.test.ts": "da2c94ed7a48f9a17ede431e07e7a476af83fad522c57829cba87245d81a2a19"
+        "packages/frame-m15/src/index.test.ts": "ac52db1b95c5e4cde339110d348d39dae41f504979cae104eb6d4bdea838c764"
       },
-      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "head": "7992492830f3bcb4156f04f853127b488842512b",
       "outcome": "no-change",
-      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "reason": "Adds three things a frame's settings can say (useLegendaryCrown, a layout's transformIcon, and optionImages and cardOnly on a setting) with helpers to author and read them. Neither skill covers template settings or transform icons: one imports a PSD's art, the other redraws art from print.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.test.ts at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+        "Changed: packages/frame-m15/src/index.test.ts at 7992492830f3bcb4156f04f853127b488842512b"
       ]
     },
     "source:packages/frame-m15/src/index.ts": {
-      "fingerprint": "50919dd1bf67208bb53dad55ba21c6eb800c84bfe81ca6e80682722987f47601",
+      "fingerprint": "34ed7b1bfedb698678c2546febc55e055ed58a69519429699f72f7964fea1ef7",
       "snapshot": {
-        "packages/frame-m15/src/index.ts": "975e2d9120a5cae52b56274c021525fed83b1d210ab0d469ab3408b353b16dcd"
+        "packages/frame-m15/src/index.ts": "6f5ef93d3730783236676b934811877bd786158ce250653e4ee1d8a4434dd3f5"
       },
-      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "head": "7992492830f3bcb4156f04f853127b488842512b",
       "outcome": "no-change",
-      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "reason": "Adds three things a frame's settings can say (useLegendaryCrown, a layout's transformIcon, and optionImages and cardOnly on a setting) with helpers to author and read them. Neither skill covers template settings or transform icons: one imports a PSD's art, the other redraws art from print.",
       "evidence": [
-        "Changed: packages/frame-m15/src/index.ts at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+        "Changed: packages/frame-m15/src/index.ts at 7992492830f3bcb4156f04f853127b488842512b"
       ]
     },
     "source:packages/frame-m15/src/mdfc/config.ts": {
@@ -11822,15 +11821,15 @@
       ]
     },
     "source:packages/frame-extended/src/index.ts": {
-      "fingerprint": "f13bc445791fec187cadcc9ef2146e6d16b16cb9249b354c72279263d4dfae94",
+      "fingerprint": "e4e5433dcb23cb6edb90707c2ee5f7d66e9975cef07a5c522e8af35637a43795",
       "snapshot": {
-        "packages/frame-extended/src/index.ts": "0c6dd45eed6d8074f25e69c7ca3bd4066ff1c26ac24690d326b6083a218c8ae9"
+        "packages/frame-extended/src/index.ts": "3a8dc49994ce1d89ad0c5697ae170db78aa205f489c38fc58602ca782673ac74"
       },
-      "head": "421ef79c6bcf649b6e42fe7d318fc251e4c38eae",
+      "head": "7992492830f3bcb4156f04f853127b488842512b",
       "outcome": "no-change",
-      "reason": "Extended Art gained two settings for masks and crowns it already shares; the PSD import steps and recipe format are unchanged.",
+      "reason": "Adds three things a frame's settings can say (useLegendaryCrown, a layout's transformIcon, and optionImages and cardOnly on a setting) with helpers to author and read them. Neither skill covers template settings or transform icons: one imports a PSD's art, the other redraws art from print.",
       "evidence": [
-        "Changed: packages/frame-extended/src/index.ts at 421ef79c6bcf649b6e42fe7d318fc251e4c38eae"
+        "Changed: packages/frame-extended/src/index.ts at 7992492830f3bcb4156f04f853127b488842512b"
       ]
     },
     "source:packages/frame-m15/src/extend.ts": {
@@ -25614,7 +25613,7 @@
       ]
     },
     "skill:packages/frame-kit/skills/redraw-from-print/SKILL.md": {
-      "fingerprint": "3cf0ffee8774e7f06d00ca5cb43e9cdfa985511e5f9c0a8448506eac011188d3",
+      "fingerprint": "1ec0cf311836dbbf2d59f461ce72f7ce2ab926ea7ef1367e2766180610ba5765",
       "snapshot": {
         "packages/frame-kit/skills/redraw-from-print/SKILL.md": "85137ef5c7e734a7f81dda363066dd4ea7d21c3e5f3e9de66656daeba613b6a0",
         "packages/frame-kit/skills/redraw-from-print/references/textures.md": "9b78d171ac711d4125f3c63d9381463ee64691cc2b13e9a4a8c3aac4075b695f",
@@ -25622,16 +25621,16 @@
         "packages/frame-kit/skills/redraw-from-print/scripts/outline.py": "77282621ff99c5673ed2330b80c79250030b5a228b17f9173fe597b666cc89ea",
         "packages/frame-kit/skills/redraw-from-print/scripts/selftest.py": "33c0d20f6af463eb5479c03432c421243a64f485a90bd60372fe0e2892bab5b3",
         "packages/frame-kit/skills/redraw-from-print/scripts/stack_scans.py": "db9bf67baa1654a55bb07a1c804e7281bcc3dbb40c94da69307a76a086b7eb1a",
-        "packages/frame-kit/src/schema/frame.ts": "b3c9c9add88617c7b9d467c60efa0abc9b37c588f530817763e60867b454dddd",
+        "packages/frame-kit/src/schema/frame.ts": "e1b5c45e609680c75dd95d33479dbcfc4fa3a0e7ace39bbc74c5fec2ebe89b7e",
         "packages/frame-m15/src/planar/config.ts": "e57924b1e8598eeae1c422a2eea061ca8ac2c31da354a7e0aa64e4f0365e64ea",
         "packages/frame-m15/src/planar/layouts.ts": "6fabfc0ba91c740ac08d4e59b384862b44d6f9dc561ac8adcebcd10f10913461",
         "packages/frame-oversized/src/index.ts": "98a40466c0f2906ed563624732c0fd4f3f16ca3a873d90eb55d20c3bfb6b5d54"
       },
-      "head": "5cd4fe77619ef02cb1c123618a4bf5bba45eb445",
+      "head": "7992492830f3bcb4156f04f853127b488842512b",
       "outcome": "no-change",
-      "reason": "Release frame-kit 0.18.0: version and library_version stamped. The guidance was reviewed on each pull request that changed its sources. Frame Studio 0.6.0: tauri.conf.json's version raised. No skill describes Frame Studio's version.",
+      "reason": "Adds three things a frame's settings can say (useLegendaryCrown, a layout's transformIcon, and optionImages and cardOnly on a setting) with helpers to author and read them. Neither skill covers template settings or transform icons: one imports a PSD's art, the other redraws art from print.",
       "evidence": [
-        "Changed: packages/frame-kit/skills/redraw-from-print/SKILL.md at 5cd4fe77619ef02cb1c123618a4bf5bba45eb445"
+        "Changed: packages/frame-kit/src/schema/frame.ts at 7992492830f3bcb4156f04f853127b488842512b"
       ]
     },
     "source:packages/frame-m15/src/scheme/config.ts": {
@@ -31315,27 +31314,27 @@
       ]
     },
     "source:packages/frame-kit/src/layout/decorations.test.ts": {
-      "fingerprint": "3caa6a9f1980aff13ab032e99ece5b1bbfe5c25b287d7ccdc0d52340a4f72036",
+      "fingerprint": "fea8872e0c2131a962b35f53f3c76c4995714eceda99ceb0a81860340ce9c983",
       "snapshot": {
-        "packages/frame-kit/src/layout/decorations.test.ts": "aa5cf01139eb585a9ce535984f9c8308d1ecc1331dc2123f9979bb7b72f701c6"
+        "packages/frame-kit/src/layout/decorations.test.ts": "fd56f84c622bb0fb92517d24316f786fdf09aa7a728b6f67abe9a316f2c0b5eb"
       },
-      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "head": "7992492830f3bcb4156f04f853127b488842512b",
       "outcome": "no-change",
-      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "reason": "Adds three things a frame's settings can say (useLegendaryCrown, a layout's transformIcon, and optionImages and cardOnly on a setting) with helpers to author and read them. Neither skill covers template settings or transform icons: one imports a PSD's art, the other redraws art from print.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/decorations.test.ts at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+        "Changed: packages/frame-kit/src/layout/decorations.test.ts at 7992492830f3bcb4156f04f853127b488842512b"
       ]
     },
     "source:packages/frame-kit/src/layout/decorations.ts": {
-      "fingerprint": "725cbf14a54757c736bcbf01b08df284bf58a8e04f876a52ed9f2b6e321c1b39",
+      "fingerprint": "e5b0911f5a8c69268bb7de2d3b29eb0978e10788708521124f89bf7823ea6535",
       "snapshot": {
-        "packages/frame-kit/src/layout/decorations.ts": "beec5343bd28cf248494a7ef3c9c34e812b00c3adda31d4b3affc9da8d265317"
+        "packages/frame-kit/src/layout/decorations.ts": "35e5a8a8ecae1f9cd3346a52163a78c7fb9e9f6f6494bc2ec4bd2179b57c0f49"
       },
-      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "head": "7992492830f3bcb4156f04f853127b488842512b",
       "outcome": "no-change",
-      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "reason": "Adds three things a frame's settings can say (useLegendaryCrown, a layout's transformIcon, and optionImages and cardOnly on a setting) with helpers to author and read them. Neither skill covers template settings or transform icons: one imports a PSD's art, the other redraws art from print.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/decorations.ts at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+        "Changed: packages/frame-kit/src/layout/decorations.ts at 7992492830f3bcb4156f04f853127b488842512b"
       ]
     },
     "source:packages/frame-m15/src/mdfc/regular/crowns/nickname/L.png": {
@@ -31936,6 +31935,78 @@
       "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
       "evidence": [
         "Changed: packages/frame-m15/src/transform/regular/front/crowns/nickname/w.png at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+      ]
+    },
+    "source:packages/frame-japan-showcase/src/index.ts": {
+      "fingerprint": "890cd8275dad70ed72b3458640618ce1d2472048211057a20fd2b24b37432ea9",
+      "snapshot": {
+        "packages/frame-japan-showcase/src/index.ts": "22cdf646cd9654ff0f8073c9a26ad9357cf92dac7f97f11d95539a7096aef9b6"
+      },
+      "head": "7992492830f3bcb4156f04f853127b488842512b",
+      "outcome": "no-change",
+      "reason": "Adds three things a frame's settings can say (useLegendaryCrown, a layout's transformIcon, and optionImages and cardOnly on a setting) with helpers to author and read them. Neither skill covers template settings or transform icons: one imports a PSD's art, the other redraws art from print.",
+      "evidence": [
+        "Changed: packages/frame-japan-showcase/src/index.ts at 7992492830f3bcb4156f04f853127b488842512b"
+      ]
+    },
+    "source:packages/frame-kit/src/authoring/index.ts": {
+      "fingerprint": "01d98d7d758c1e97f41f453c8f2167bdcbce2546ca2d804b2a84ae091faa450a",
+      "snapshot": {
+        "packages/frame-kit/src/authoring/index.ts": "3f3428e756528606f1e7866e36e7f9a03a8c0c7e7fbe1f65054a7afbeef731bf"
+      },
+      "head": "7992492830f3bcb4156f04f853127b488842512b",
+      "outcome": "no-change",
+      "reason": "Adds three things a frame's settings can say (useLegendaryCrown, a layout's transformIcon, and optionImages and cardOnly on a setting) with helpers to author and read them. Neither skill covers template settings or transform icons: one imports a PSD's art, the other redraws art from print.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/authoring/index.ts at 7992492830f3bcb4156f04f853127b488842512b"
+      ]
+    },
+    "source:packages/frame-kit/src/authoring/transformIcon.test.ts": {
+      "fingerprint": "b13874a7ddeb5650ff193ce62e5e1048949fe6331074cf760e9e31ddb27a47b1",
+      "snapshot": {
+        "packages/frame-kit/src/authoring/transformIcon.test.ts": "1ab5bcc9a1f7d634e0c75a98c315ef05ad9cc301325b7b64f0f216634ade7dd8"
+      },
+      "head": "7992492830f3bcb4156f04f853127b488842512b",
+      "outcome": "no-change",
+      "reason": "Adds three things a frame's settings can say (useLegendaryCrown, a layout's transformIcon, and optionImages and cardOnly on a setting) with helpers to author and read them. Neither skill covers template settings or transform icons: one imports a PSD's art, the other redraws art from print.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/authoring/transformIcon.test.ts at 7992492830f3bcb4156f04f853127b488842512b"
+      ]
+    },
+    "source:packages/frame-kit/src/authoring/transformIcon.ts": {
+      "fingerprint": "c2589fccff75021735d4b233bcec3f51577921abc81d528ad94aabac39a9352d",
+      "snapshot": {
+        "packages/frame-kit/src/authoring/transformIcon.ts": "0afba37b23007dcfce455fe25f0284b335c208685ebeb044ae6c2d0a3621d491"
+      },
+      "head": "7992492830f3bcb4156f04f853127b488842512b",
+      "outcome": "no-change",
+      "reason": "Adds three things a frame's settings can say (useLegendaryCrown, a layout's transformIcon, and optionImages and cardOnly on a setting) with helpers to author and read them. Neither skill covers template settings or transform icons: one imports a PSD's art, the other redraws art from print.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/authoring/transformIcon.ts at 7992492830f3bcb4156f04f853127b488842512b"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/transformIcon.test.ts": {
+      "fingerprint": "76bf136364dc69003adc8e3773285eeacc64a4b9527a15cd0c31f5bceea4e2f2",
+      "snapshot": {
+        "packages/frame-kit/src/layout/transformIcon.test.ts": "1ee46c218f7839a5bd0b68494ff712a64359fb4778093c06a2e5712a95bcc90b"
+      },
+      "head": "7992492830f3bcb4156f04f853127b488842512b",
+      "outcome": "no-change",
+      "reason": "Adds three things a frame's settings can say (useLegendaryCrown, a layout's transformIcon, and optionImages and cardOnly on a setting) with helpers to author and read them. Neither skill covers template settings or transform icons: one imports a PSD's art, the other redraws art from print.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/transformIcon.test.ts at 7992492830f3bcb4156f04f853127b488842512b"
+      ]
+    },
+    "source:packages/frame-kit/src/layout/transformIcon.ts": {
+      "fingerprint": "0bebec6dc6cbfbe2082b5141941f182a7747d3c2193a8ec3beee1fedbdbd9d25",
+      "snapshot": {
+        "packages/frame-kit/src/layout/transformIcon.ts": "03ba70571ce07b734aa724af54e3f5efe0f2604b647cd69f58a28127016c470f"
+      },
+      "head": "7992492830f3bcb4156f04f853127b488842512b",
+      "outcome": "no-change",
+      "reason": "Adds three things a frame's settings can say (useLegendaryCrown, a layout's transformIcon, and optionImages and cardOnly on a setting) with helpers to author and read them. Neither skill covers template settings or transform icons: one imports a PSD's art, the other redraws art from print.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/transformIcon.ts at 7992492830f3bcb4156f04f853127b488842512b"
       ]
     }
   }
