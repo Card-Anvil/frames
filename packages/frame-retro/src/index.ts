@@ -9,6 +9,7 @@ import {
 
 import preview from "./preview.png";
 import {
+  modalBadgeLayoutConfig,
   modalLayoutConfig,
   multicolorFrameOptions,
   regularLayoutConfig,
@@ -78,6 +79,15 @@ export const retroFrame = {
         modalLayoutConfig,
         defaultCollectorInfoBounds,
       ),
+    },
+    alternateLayouts: {
+      // Named by the modal layout's own setting.
+      showOtherFaceBadge: {
+        modal_dfc: withCollectorInfoDefaults(
+          modalBadgeLayoutConfig,
+          defaultCollectorInfoBounds,
+        ),
+      },
     },
   },
   templateSettings: {
