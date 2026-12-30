@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import { expect, mocked, waitFor } from "storybook/test";
+import { expect, fn, mocked, waitFor } from "storybook/test";
 
 import { api } from "#/api";
 import type { AccessibleRepo } from "#/bindings/AccessibleRepo";
@@ -54,6 +54,30 @@ export const NoneYet: Story = {
       await canvas.findByText("Frame Studio can't reach any repositories yet"),
     ).toBeVisible();
     await expect(canvas.queryByRole("list")).toBeNull();
+  },
+};
+
+/** None given, with somewhere to make one: a new GitHub account has none to choose. */
+export const OffersToCreateOne: Story = {
+  args: { onCreate: fn() },
+  play: async ({ args, canvas, userEvent }) => {
+    await expect(await canvas.findByText(/No repositories\?/)).toBeVisible();
+    await userEvent.click(canvas.getByRole("button", { name: "Create one" }));
+    await expect(args.onCreate).toHaveBeenCalled();
+  },
+};
+
+/** Some given: no offer to make one. */
+export const NoOfferOnceGiven: Story = {
+  args: { onCreate: fn() },
+  beforeEach: () => {
+    mocked(api.githubRepositories).mockResolvedValue([FRAMES]);
+  },
+  play: async ({ canvas }) => {
+    await canvas.findByText("Frame Studio can reach 1 repository");
+    await expect(
+      canvas.queryByRole("button", { name: "Create one" }),
+    ).toBeNull();
   },
 };
 
