@@ -1,6 +1,7 @@
 import { CardBoxes, LayoutConfig } from "@cardanvil/frame-kit";
 
 import * as base from "./base";
+import * as icons from "./icons";
 import * as land from "./land";
 import * as masks from "./masks";
 
@@ -103,6 +104,7 @@ export const regularLayoutConfig: LayoutConfig = {
   frameAssets: {
     base,
     land,
+    tombstoneIcon: icons.tombstone,
   },
   masks,
   // The colorless frame's window ends 14px lower than the others'.
@@ -135,4 +137,56 @@ export const regularLayoutConfig: LayoutConfig = {
       when: { frameColor: "m", hybrid: false },
     },
   ],
+};
+
+/**
+ * Where a transform card's back has its arrow, the mana cost's end of the name
+ * bar, and the room a name keeps before it.
+ */
+const BACK_ARROW_LEFT = 2820;
+const NAME_TO_ARROW = 50;
+
+/**
+ * A transform card, as Innistrad Remastered prints them in this frame: the
+ * same frame on both faces, with an arrow beside the name. It points up on the
+ * front, left of the name, and down on the back, where the mana cost would be.
+ * The name stays where it is on any other card.
+ */
+export const transformLayoutConfig: LayoutConfig = {
+  ...regularLayoutConfig,
+  frameAssets: {
+    ...regularLayoutConfig.frameAssets,
+    // The one icon, whichever a card's `frame_effects` name.
+    dfcIconSet: { convertdfc: icons.arrowUp },
+    // A disturb card's front has a smaller arrow over a smaller tombstone.
+    tombstoneIcon: icons.arrowUpTombstone,
+  },
+  backFrameAssets: {
+    base,
+    land,
+    dfcIconSet: { convertdfc: icons.arrowDown },
+  },
+  backBoxes: {
+    ...boxes,
+    // No cost to stop the name short of the arrow.
+    title: {
+      ...boxes.title,
+      width: BACK_ARROW_LEFT - NAME_TO_ARROW - boxes.title.x,
+    },
+  },
+};
+
+/**
+ * A modal double-faced card, which no set has printed in this frame: a
+ * transform card's arrows, both left of the name. The back has a mana cost of
+ * its own where a transform card's back has its arrow.
+ */
+export const modalLayoutConfig: LayoutConfig = {
+  ...transformLayoutConfig,
+  backFrameAssets: {
+    base,
+    land,
+    dfcIconSet: { convertdfc: icons.arrowDownLeft },
+  },
+  backBoxes: boxes,
 };

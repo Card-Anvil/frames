@@ -9,6 +9,8 @@ import {
   pinlineColors,
   resolveBaseFrame,
   resolveBoxOverrides,
+  resolveTombstoneIcon,
+  resolveTransformIcon,
   sectionColorsFor,
   selectFrameLayers,
 } from "@cardanvil/frame-kit/layout";
@@ -75,6 +77,61 @@ describe("Retro frame", () => {
       expect(frameFor(shape, {})).toBe(byDefault);
     },
   );
+
+  // Innistrad Remastered's: one frame on both faces, the arrow up beside the
+  // front's name and down where the back's mana cost would be.
+  it("draws a transform card's arrow on each face", () => {
+    const { frameAssets, backFrameAssets, boxes, backBoxes } =
+      retroFrame.config.layouts.transform;
+    const front = resolveTransformIcon(frameAssets, ["sunmoondfc"]);
+    const back = resolveTransformIcon(backFrameAssets ?? {}, undefined);
+    expect(front).toBeDefined();
+    expect(back).toBeDefined();
+    expect(back).not.toBe(front);
+    expect(backFrameAssets?.base).toBe(frameAssets.base);
+    // The back's name stops short of its arrow, with no cost to stop it.
+    expect(backBoxes?.title.width).toBeLessThan(boxes.title.width);
+  });
+
+  // A modal back has a mana cost where a transform back has its arrow.
+  it("keeps a modal card's back arrow clear of its mana cost", () => {
+    const { transform, modal_dfc: modal } = retroFrame.config.layouts;
+    expect(modal.frameAssets.dfcIconSet).toEqual(
+      transform.frameAssets.dfcIconSet,
+    );
+    const backArrow = modal.backFrameAssets?.dfcIconSet?.convertdfc;
+    expect(backArrow).toBeDefined();
+    expect(backArrow).not.toBe(
+      transform.backFrameAssets?.dfcIconSet?.convertdfc,
+    );
+    expect(modal.backBoxes?.title).toEqual(modal.boxes.title);
+  });
+
+  it("draws the tombstone on a card that works from the graveyard", () => {
+    const { normal, transform } = retroFrame.config.layouts;
+    const flashback = { oracleText: "Flashback {2}{R}" };
+    expect(resolveTombstoneIcon(normal.frameAssets, flashback)).toBe(
+      normal.frameAssets.tombstoneIcon,
+    );
+    expect(resolveTombstoneIcon(normal.frameAssets, {})).toBeUndefined();
+    expect(
+      resolveTombstoneIcon(normal.frameAssets, flashback, "Off"),
+    ).toBeUndefined();
+    // A disturb card's front has its arrow and tombstone in one picture, and
+    // its back the arrow alone.
+    const disturb = { frameEffects: ["tombstone"] };
+    const stacked = resolveTombstoneIcon(transform.frameAssets, disturb);
+    expect(stacked).toBeDefined();
+    expect(stacked).not.toBe(normal.frameAssets.tombstoneIcon);
+    expect(
+      resolveTombstoneIcon(transform.backFrameAssets ?? {}, disturb),
+    ).toBeUndefined();
+    expect(retroFrame.templateSettings.tombstone.options).toEqual([
+      "Automatic",
+      "On",
+      "Off",
+    ]);
+  });
 
   // The collector line sits on the frame body, not the border ring, so it
   // keeps its own white-with-shadow look whatever the border settings do.
