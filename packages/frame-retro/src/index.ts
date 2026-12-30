@@ -3,11 +3,17 @@ import {
   Frame,
   retroCollectorInfoLines,
   TemplateSettingsConfig,
+  tombstoneSetting,
   withCollectorInfoDefaults,
 } from "@cardanvil/frame-kit";
 
 import preview from "./preview.png";
-import { multicolorFrameOptions, regularLayoutConfig } from "./regular/config";
+import {
+  modalLayoutConfig,
+  multicolorFrameOptions,
+  regularLayoutConfig,
+  transformLayoutConfig,
+} from "./regular/config";
 
 // Matches M15's collector info bounds — the Retro boxes were copied from M15
 // as a starting point and share its canvas size.
@@ -50,6 +56,7 @@ export const retroSettings = {
     defaultValue: "none",
     options: ["none", "modern", "portal"],
   },
+  tombstone: tombstoneSetting,
 } as const satisfies TemplateSettingsConfig;
 
 export const retroFrame = {
@@ -61,6 +68,14 @@ export const retroFrame = {
     layouts: {
       normal: withCollectorInfoDefaults(
         regularLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      transform: withCollectorInfoDefaults(
+        transformLayoutConfig,
+        defaultCollectorInfoBounds,
+      ),
+      modal_dfc: withCollectorInfoDefaults(
+        modalLayoutConfig,
         defaultCollectorInfoBounds,
       ),
     },
