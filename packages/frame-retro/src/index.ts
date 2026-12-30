@@ -12,7 +12,7 @@ import {
   modalBadgeLayoutConfig,
   modalLayoutConfig,
   multicolorFrameOptions,
-  regularLayoutConfig,
+  normalLayoutConfig,
   transformLayoutConfig,
 } from "./regular/config";
 
@@ -68,7 +68,7 @@ export const retroFrame = {
   config: {
     layouts: {
       normal: withCollectorInfoDefaults(
-        regularLayoutConfig,
+        normalLayoutConfig,
         defaultCollectorInfoBounds,
       ),
       transform: withCollectorInfoDefaults(

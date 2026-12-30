@@ -15,6 +15,7 @@ import {
   selectFrameLayers,
 } from "@cardanvil/frame-kit/layout";
 
+import { regularLayoutConfig } from "./regular/config";
 import { defaultCollectorInfoBounds, retroFrame } from "./index";
 
 /** The frame a card is drawn on: one color, or two for a halved one. */
@@ -89,8 +90,13 @@ describe("Retro frame", () => {
     expect(back).toBeDefined();
     expect(back).not.toBe(front);
     expect(backFrameAssets?.base).toBe(frameAssets.base);
-    // The back's name stops short of its arrow, with no cost to stop it.
+    // The back's name stops short of its arrow, with no cost to stop it, and
+    // so does a cost given to a back made by hand.
     expect(backBoxes?.title.width).toBeLessThan(boxes.title.width);
+    const arrowLeft = 2820;
+    for (const box of [backBoxes?.title, backBoxes?.mana]) {
+      expect((box?.x ?? 0) + (box?.width ?? 0)).toBeLessThan(arrowLeft);
+    }
   });
 
   // A modal back has a mana cost where a transform back has its arrow, so its
@@ -144,6 +150,15 @@ describe("Retro frame", () => {
     expect(backFrameAssets?.dfcIconSet).toEqual(
       modal.backFrameAssets?.dfcIconSet,
     );
+  });
+
+  // A frame that derives from Retro spreads `regularLayoutConfig` over art of
+  // its own, and has no `tombstone` setting to leave Retro's tombstone out.
+  it("keeps the tombstone out of the layout other frames derive from", () => {
+    expect(regularLayoutConfig.frameAssets.tombstoneIcon).toBeUndefined();
+    expect(
+      retroFrame.config.layouts.normal.frameAssets.tombstoneIcon,
+    ).toBeDefined();
   });
 
   it("draws the tombstone on a card that works from the graveyard", () => {
