@@ -683,8 +683,9 @@ name (`TRANSFORM_ICON_NAMES`) beside "Automatic". The app draws the one chosen
 A card that works from the graveyard prints a tombstone beside its name in the
 old frame. Ship one as `frameAssets.tombstoneIcon`, art on the whole sheet as a
 transform icon is, and the app draws it on a card with Scryfall's `tombstone`
-frame effect, or whose rules begin a line with a keyword such cards are printed
-with it for (`hasTombstone`, `TOMBSTONE_KEYWORDS`). Give the frame `tombstoneSetting` under
+frame effect, or whose rules, reminder text included, speak of the card as in
+your graveyard or as cast, returned or exiled from it (`hasTombstone`,
+`worksFromGraveyard`). Give the frame `tombstoneSetting` under
 the name `tombstone` to let people draw it or leave it out. It is drawn in place
 of the face's transform icon, so a transform layout's front ships the two in one
 picture, as a disturb card prints them. Scryfall's frame effect is the whole
