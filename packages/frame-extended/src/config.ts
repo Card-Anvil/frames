@@ -28,12 +28,23 @@ import legendaryMask from "./legendary.png";
 
 type Crown = LayoutConfig["frameAssets"]["crown"];
 
+/**
+ * How far below M15's the type line sits. Print is not of one mind: of 42
+ * printings since late 2023, 8 have it where M15's is, 12 some 20 px lower,
+ * and the rest between, most often about 9 px lower.
+ */
+const TYPE_LOWER = 9;
+
 /** M15's boxes, with the art out to the sides and the type on a dark bar. */
 const extendedBoxes = (boxes: CardBoxes): CardBoxes => ({
   ...boxes,
   art: { x: 0, y: 412, width: 3264, height: 2344 },
   // On every card, so nothing M15 changes the color of its type for applies.
-  type: { ...omit(boxes.type, ["overrides"]), color: "white" },
+  type: {
+    ...omit(boxes.type, ["overrides"]),
+    y: boxes.type.y + TYPE_LOWER,
+    color: "white",
+  },
 });
 
 /**
