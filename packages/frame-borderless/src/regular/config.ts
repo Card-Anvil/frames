@@ -36,6 +36,11 @@ import * as tokenTitlePair from "./tokenTitle/pair";
 // Exported (typed via `satisfies` rather than `: CardBoxes`) so sibling packs
 // (transform, mdfc) can spread concretely-typed boxes off of it instead of
 // redefining shared positions.
+//
+// Printed borderless cards set their text where the M15 frame's cards do, at
+// the same sizes: the name from x 396 on a baseline at y 512, the type line
+// at 8 pt on one at 2632, rules of 9 pt at the most from x 405, and the power
+// and toughness centered on x 2704 on a baseline at 4005.
 export const borderlessNormalBoxes = {
   art: {
     x: 0,
@@ -51,19 +56,19 @@ export const borderlessNormalBoxes = {
     fontSize: 45,
   },
   title: {
-    x: 400,
-    y: 390,
-    width: 2464,
+    x: 396,
+    y: 383,
+    width: 2468,
     height: 172,
     fontSize: 120,
     color: "white",
   },
   type: {
-    x: 400,
-    y: 2532,
-    width: 2500,
+    x: 396,
+    y: 2517.5,
+    width: 2504,
     height: 155,
-    fontSize: 110,
+    fontSize: 101,
     color: "white",
   },
   setSymbol: {
@@ -73,19 +78,19 @@ export const borderlessNormalBoxes = {
     height: 170,
   },
   rules: {
-    x: 400,
-    y: 2780,
-    width: 2470,
-    height: 1160,
-    fontSize: 110,
+    x: 405,
+    y: 2749,
+    width: 2476,
+    height: 1190,
+    fontSize: 112.5,
     color: "white",
   },
   pt: {
-    x: 2450,
-    y: 3823,
+    x: 2446,
+    y: 3821,
     width: 515,
     height: 265,
-    fontSize: 120,
+    fontSize: 118,
     color: "white",
   },
   ptImage: {
@@ -103,9 +108,8 @@ export const borderlessNormalBoxes = {
 } as const satisfies CardBoxes;
 
 /**
- * The color indicator as printed: 108 px across, as M15's. This frame sets
- * its type line in a larger `fontSize` for the same capitals, so the size
- * the defaults would take from it is given instead.
+ * The color indicator as printed: 108 px across, as M15's, whatever the size
+ * of the type line beside it.
  */
 export const borderlessColorIndicator: ColorIndicator = { size: 108 };
 
@@ -158,9 +162,11 @@ export const borderlessNormalLayoutConfig: LayoutConfig = {
 // to be spelled out — shared positions stay in sync with the regular layout.
 export const borderlessShortBoxes: CardBoxes = {
   ...borderlessNormalBoxes,
+  // As printed tokens with the short box have them: the type line's baseline
+  // at y 3100, and a single line of rules on one at 3635.
   type: {
     ...borderlessNormalBoxes.type,
-    y: 2994,
+    y: 2983.5,
   },
   setSymbol: {
     ...borderlessNormalBoxes.setSymbol,
@@ -168,8 +174,8 @@ export const borderlessShortBoxes: CardBoxes = {
   },
   rules: {
     ...borderlessNormalBoxes.rules,
-    y: 3242,
-    height: 698,
+    y: 3235,
+    height: 704,
   },
 };
 
@@ -198,7 +204,10 @@ export const borderlessTokenBoxes: CardBoxes = {
   ...borderlessNormalBoxes,
   title: {
     ...borderlessNormalBoxes.title,
+    // Centered on the card, whatever the normal title's box.
+    x: 400,
     y: 373,
+    width: 2464,
     fontSize: 129,
     textAlign: "center",
     fontFamily: "Beleren Small Caps",
@@ -244,9 +253,10 @@ export const borderlessTokenShortLayoutConfig: LayoutConfig = {
 // stay in sync with the regular layout automatically.
 export const textlessBoxes: CardBoxes = {
   ...borderlessNormalBoxes,
+  // Its baseline at y 3804, where a printed Saga's is in the same bar.
   type: {
     ...borderlessNormalBoxes.type,
-    y: 3705,
+    y: 3689.5,
   },
   setSymbol: {
     ...borderlessNormalBoxes.setSymbol,
@@ -268,7 +278,7 @@ const textlessCreatureBoxOverrides: Pick<
 > = {
   type: {
     ...textlessBoxes.type,
-    y: 3650,
+    y: 3634.5,
   },
   setSymbol: {
     ...textlessBoxes.setSymbol,

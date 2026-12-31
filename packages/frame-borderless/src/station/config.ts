@@ -30,14 +30,16 @@ const ptPlate = { x: 2500, y: 3650, width: 450, height: 214 } as const;
 const boxes: CardBoxes = omit(
   {
     ...borderlessNormalBoxes,
+    // A printed station card's name sits 4 px above an ordinary card's.
+    title: { ...borderlessNormalBoxes.title, y: 379.5 },
     // The text box inside its borders, shared by the rules and the bands, as
     // measured off the printed borderless station cards (Hearthhull,
     // Inspirit and Starship Enterprise): Card Anvil sets station text in it
     // as printed station cards are set, whatever the frame.
     abilities: {
-      x: 400,
+      x: 405,
       y: 2744,
-      width: 2470,
+      width: 2476,
       height: 1221,
       fontSize: 110,
       color: "white",

@@ -30,9 +30,12 @@ const caseBoxes: CardBoxes = omit(
   {
     ...borderlessNormalBoxes,
     abilities: caseAbilities,
+    // As a printed Class or Case has them: the name 4 px above an ordinary
+    // card's, and the type line's baseline at y 3804.
+    title: { ...borderlessNormalBoxes.title, y: 379.5 },
     type: {
       ...borderlessNormalBoxes.type,
-      y: 3705,
+      y: 3689.5,
     },
     setSymbol: {
       ...borderlessNormalBoxes.setSymbol,

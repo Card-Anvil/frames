@@ -19,7 +19,7 @@ const boxes = {
     y: 2775,
     width: 1190,
     height: 1165,
-    fontSize: 98,
+    fontSize: 112.5,
     color: "black",
   },
   // The box's height sets the size of its symbols.

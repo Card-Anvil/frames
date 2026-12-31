@@ -39,9 +39,10 @@ import * as transformMasks from "./regular/front/masks";
 // bottom-right of the rules area.
 const boxes: CardBoxes = {
   ...borderlessNormalBoxes,
+  // Past the circle: 238 px right of an ordinary card's name, as printed.
   title: {
     ...borderlessNormalBoxes.title,
-    x: 640,
+    x: 634,
   },
   // The other face's power/toughness, shown in a small box near the bottom-right
   // of the rules area so the reader knows the transform stats without flipping.
@@ -102,10 +103,7 @@ export const borderlessTransformLayoutConfig: LayoutConfig = {
   // that differ) here; the rest fall back to the shared `boxes` above.
   backBoxes: {
     ...boxes,
-    title: {
-      ...borderlessNormalBoxes.title,
-      y: 382,
-    },
+    title: borderlessNormalBoxes.title,
   },
   crownConfig: {
     x: 227,

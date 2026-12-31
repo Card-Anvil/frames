@@ -29,9 +29,12 @@ export const borderlessSagaLayoutConfig = {
   boxes: omit(
     {
       ...borderlessNormalLayoutConfig.boxes,
+      // A printed Saga's name sits 4 px above an ordinary card's.
+      title: { ...borderlessNormalLayoutConfig.boxes.title, y: 379.5 },
+      // Its baseline at y 3804, as printed.
       type: {
         ...borderlessNormalLayoutConfig.boxes.type,
-        y: 3705,
+        y: 3689.5,
       },
       setSymbol: {
         ...borderlessNormalLayoutConfig.boxes.setSymbol,
@@ -110,9 +113,10 @@ export const borderlessSagaCreatureLayoutConfig = {
       color: "white",
       textAlign: "center",
     },
+    // Its baseline at y 3467, as printed.
     type: {
       ...borderlessSagaLayoutConfig.boxes.type,
-      y: 3370,
+      y: 3358.5,
       height: 144,
     },
     setSymbol: {
