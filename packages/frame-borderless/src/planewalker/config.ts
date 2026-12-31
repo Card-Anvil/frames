@@ -35,9 +35,9 @@ const sharedBoxes = {
     fontSize: 45,
   },
   title: {
-    x: 370,
-    y: 320,
-    width: 2540,
+    x: 396,
+    y: 323,
+    width: 2514,
     height: 172,
     fontSize: 120,
     ...barText,
@@ -56,11 +56,11 @@ const sharedBoxes = {
 const regularBoxes = {
   ...sharedBoxes,
   type: {
-    x: 370,
-    y: 2537,
-    width: 2500,
+    x: 396,
+    y: 2524,
+    width: 2474,
     height: 144,
-    fontSize: 110,
+    fontSize: 99,
     ...barText,
   },
   setSymbol: {
@@ -102,11 +102,11 @@ const boxes3: CardBoxes = {
 const boxes4: CardBoxes = {
   ...regularBoxes,
   type: {
-    x: 370,
-    y: 2245,
-    width: 2500,
+    x: 396,
+    y: 2244,
+    width: 2474,
     height: 144,
-    fontSize: 110,
+    fontSize: 99,
     ...barText,
   },
   setSymbol: {

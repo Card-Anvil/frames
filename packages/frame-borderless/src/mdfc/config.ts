@@ -62,14 +62,14 @@ const boxes = {
   ...borderlessNormalBoxes,
   title: {
     ...borderlessNormalBoxes.title,
-    x: 640,
-    width: 2235,
+    x: 634,
+    width: 2241,
   },
   // Shorter than the regular rules box to leave room for the flipside
   // type/mana-cost badges near the bottom of the rules area.
   rules: {
     ...borderlessNormalBoxes.rules,
-    height: 1040,
+    height: 1060,
   },
   // The other face's type line, shown in a small badge near the bottom-left of
   // the rules area. The badge art (per-color) is resolved from `frameAssets.
