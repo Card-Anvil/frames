@@ -171,8 +171,8 @@ export {
 } from "./turn.js";
 export {
   TOMBSTONE_EFFECT,
-  TOMBSTONE_KEYWORDS,
   hasTombstone,
   resolveTombstoneIcon,
+  worksFromGraveyard,
 } from "./tombstone.js";
 export { resolveTransformIcon } from "./transformIcon.js";

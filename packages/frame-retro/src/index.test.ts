@@ -169,7 +169,10 @@ describe("Retro frame", () => {
 
   it("draws the tombstone on a card that works from the graveyard", () => {
     const { normal, transform } = retroFrame.config.layouts;
-    const flashback = { oracleText: "Flashback {2}{R}" };
+    const flashback = {
+      oracleText:
+        "Flashback {2}{R} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+    };
     expect(resolveTombstoneIcon(normal.frameAssets, flashback)).toBe(
       normal.frameAssets.tombstoneIcon,
     );

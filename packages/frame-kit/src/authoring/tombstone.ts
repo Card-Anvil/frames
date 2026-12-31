@@ -20,7 +20,7 @@ export const tombstoneSetting = {
   type: "select",
   label: "Tombstone",
   helperText:
-    "Automatic draws it on a card printed with one, and on a card with flashback, disturb, unearth, dredge or eternalize.",
+    "Automatic draws it on a card printed with one, and on a card whose rules or reminder text say it works from your graveyard, as flashback's do.",
   defaultValue: TOMBSTONE_OPTIONS.automatic,
   options: Object.values(TOMBSTONE_OPTIONS),
 } as const satisfies TemplateSettingConfig;

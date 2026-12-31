@@ -6,56 +6,58 @@ import type { TreatmentSource } from "./treatments.js";
 export const TOMBSTONE_EFFECT = "tombstone";
 
 /**
- * The keywords a card printed in the old frame since 2019 has the tombstone
- * for. Each is one printed with it there: every such card with one of these
- * has it, but for two Secret Lair cards. Other cards that work from the
- * graveyard have it too, for rules no keyword names (Gravecrawler, Arclight
- * Phoenix); those only a printing with the tombstone tells.
+ * What rules call the card they are on: "this card" where it is not on the
+ * battlefield, and by what it is where it is, or where older rules have it so
+ * (Genesis's "if this creature is in your graveyard", and "Cast this spell
+ * only from your graveyard" in aftermath's reminder text).
  */
-export const TOMBSTONE_KEYWORDS = [
-  "Flashback",
-  "Disturb",
-  "Unearth",
-  "Dredge",
-  "Eternalize",
-] as const;
+const ITSELF =
+  "this\\s+(?:card|spell|creature|artifact|enchantment|land|permanent|planeswalker)";
 
 /**
- * A line of rules that is one of `TOMBSTONE_KEYWORDS`: the keyword, then what
- * a keyword has after it. That is a cost in braces, a number, a dash before a
- * cost in words, its reminder text, or nothing. A sentence that only begins
- * with the word (Catalyst Stone's "Flashback costs you pay cost {2} less.")
- * is not one.
+ * Rules that work while the card is in its owner's graveyard, which is what a
+ * tombstone is printed for: they speak of the card as in your graveyard, or
+ * as cast, returned or exiled from it. Measured against every printing with a
+ * tombstone, these find all but a joke card, and of the cards printed beside
+ * them without one, three in 1,899.
  *
- * The dash may be a hyphen typed with a space on each side, as a type line's
- * may. One typed with none is `HYPHEN_COST_LINE`'s.
+ * Reminder text is read as the rules are, and is all that tells a keyword
+ * that works from the graveyard: flashback's says "You may cast this card
+ * from your graveyard", and so in their own words do unearth's, dredge's,
+ * disturb's, escape's and the rest. So no keyword is named here, and a
+ * keyword with its reminder text taken off has nothing to be told by.
  *
- * The keyword has its capital, as one that begins an ability does. One a card
- * gives to others has none ("has unearth {2}{B}"), and may begin a line of
- * rules that are read a wrapped line at a time.
+ * The second form is "this card" with more between: "if this card is the
+ * only creature card in your graveyard" (Nether Spirit), "Return this card
+ * and target land card from your graveyard" (Sandman). "A graveyard" is left
+ * out, as Pardic Firecat, which says it, is printed without a tombstone. A
+ * card named after "named" is another copy, whatever the app has made of the
+ * name ("cards named this card").
  */
-const KEYWORD_LINE = new RegExp(
-  `^(?:${TOMBSTONE_KEYWORDS.join("|")})(?:[ \\t]*(?:[—–{(]|$)|[ \\t]+(?:\\d|-[ \\t]))`,
-  "m",
+const WORKS_FROM_GRAVEYARD = new RegExp(
+  `(?<!named\\s)\\b${ITSELF}\\s+(?:is\\s+in|(?:only\\s+)?from)\\s+your\\s+graveyard` +
+    "|(?<!named\\s)\\bthis\\s+card\\s+(?:is\\s+[^.,:\\n]*?\\s+in|and\\s+[^.:\\n]*?\\s+from)\\s+your\\s+graveyard",
+  "i",
 );
 
+/** An ability in quotes: one the card gives to others, as Kethis does. */
+const QUOTED = /["“][^"”]*["”]/g;
+
 /**
- * A line of rules that is one of `TOMBSTONE_KEYWORDS` with a hyphen typed
- * where print has the dash, and no space either side: "Flashback-Sacrifice a
- * land." The cost begins with a capital letter, which is what tells it from a
- * word of its own ("Dredge-heavy"), so this reads the case as it is typed.
+ * Whether `oracleText` has an ability that works from its owner's graveyard
+ * (see `WORKS_FROM_GRAVEYARD`). The text names the card "this card": a caller
+ * with rules that use the card's name puts that in its place first.
  */
-const HYPHEN_COST_LINE = new RegExp(
-  `^(?:${TOMBSTONE_KEYWORDS.join("|")})-[A-Z]`,
-  "m",
-);
+export function worksFromGraveyard(oracleText: string): boolean {
+  return WORKS_FROM_GRAVEYARD.test(oracleText.replace(QUOTED, ""));
+}
 
 /**
  * Whether a card is drawn with the tombstone (`frameAssets.tombstoneIcon`): as
  * the `tombstone` setting says, and left to the card when it says "Automatic"
  * or nothing the setting offers. A card has it that Scryfall gives the
- * `tombstone` frame effect, or whose rules have a line that is one of
- * `TOMBSTONE_KEYWORDS`. The rules cover a card typed in by hand, and one
+ * `tombstone` frame effect, or whose rules work from the graveyard
+ * (`worksFromGraveyard`). The rules cover a card typed in by hand, and one
  * imported from a printing in a frame with no tombstone.
  *
  * The rules are the face's, but Scryfall's effect is the whole card's: it is
@@ -77,8 +79,7 @@ export function hasTombstone(
   }
   return (
     frameEffects?.includes(TOMBSTONE_EFFECT) === true ||
-    KEYWORD_LINE.test(oracleText ?? "") ||
-    HYPHEN_COST_LINE.test(oracleText ?? "")
+    worksFromGraveyard(oracleText ?? "")
   );
 }
 

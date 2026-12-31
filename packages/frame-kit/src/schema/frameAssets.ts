@@ -336,7 +336,7 @@ export const FrameAssetsSchema = z.object({
    * The tombstone beside the name of a card that works from the graveyard, as
    * cards in the old frame print one: art on the whole sheet, drawn as
    * `dfcIconSet`'s is, on a card with Scryfall's `tombstone` frame effect or
-   * rules with a keyword printed with one (`hasTombstone`). A setting named `tombstone`
+   * rules that work from the graveyard (`hasTombstone`). A setting named `tombstone`
    * lets people draw it or leave it out (`tombstoneSetting`). It takes the
    * place of the face's transform icon, so a transform layout's is the two
    * together, as a disturb card prints them, and the layout's `transformIcon`
