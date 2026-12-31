@@ -16,6 +16,7 @@ const lightsAt = [2774, 2974, 3175, 3375, 3576, 3776];
  * stars at its ends for a name, and the lights to roll for down the side.
  */
 export const attractionLayoutConfig: LayoutConfig = {
+  colorIndicator: regularLayoutConfig.colorIndicator,
   boxes: {
     // An attraction has no power, and the frame no banner for a nickname.
     ...omit(boxes, ["pt", "ptImage", "nicknameTitle"]),
@@ -31,7 +32,8 @@ export const attractionLayoutConfig: LayoutConfig = {
       textAlign: "center",
     },
     type: { ...boxes.type, color: "white" },
-    rules: { x: 390, y: 2766, width: 2440, height: 1180, fontSize: 116 },
+    // The regular box, narrower for the lights down the right.
+    rules: { x: 405, y: 2749, width: 2425, height: 1190, fontSize: 112.5 },
   },
   frameAssets: { base: inEveryColor(frame) },
   masks,

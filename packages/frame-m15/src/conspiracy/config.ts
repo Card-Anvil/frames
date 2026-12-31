@@ -12,6 +12,7 @@ const { boxes, masks } = regularLayoutConfig;
  * no color identity, which is most of them.
  */
 export const conspiracyLayoutConfig: LayoutConfig = {
+  colorIndicator: regularLayoutConfig.colorIndicator,
   boxes: {
     // A conspiracy has no power, and the frame no banner for a nickname.
     ...omit(boxes, ["pt", "ptImage", "nicknameTitle"]),

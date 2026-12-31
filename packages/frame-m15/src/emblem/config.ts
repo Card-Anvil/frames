@@ -35,6 +35,7 @@ export const emblemStyleSettings = {
 const { title, type, rules } = tokenShortLayoutConfig.boxes;
 
 export const emblemLayoutConfig: LayoutConfig = {
+  colorIndicator: regularLayoutConfig.colorIndicator,
   boxes: {
     ...omit(tokenShortLayoutConfig.boxes, ["pt", "ptImage", "nicknameTitle"]),
     // Where Scryfall's art was cut from the card.
@@ -55,6 +56,7 @@ export const emblemLayoutConfig: LayoutConfig = {
 };
 
 export const emblemSymbolLayoutConfig: LayoutConfig = {
+  colorIndicator: regularLayoutConfig.colorIndicator,
   ...emblemLayoutConfig,
   // Art of your own has nothing to line up with, so it starts where the symbol
   // first shows it, right under the name bar.

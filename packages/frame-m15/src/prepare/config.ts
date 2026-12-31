@@ -15,7 +15,7 @@ const boxes: CardBoxes = {
     y: 2775,
     width: 1190,
     height: 1165,
-    fontSize: 98,
+    fontSize: 112.5,
   },
   // The box's height sets the size of its symbols.
   insetMana: {

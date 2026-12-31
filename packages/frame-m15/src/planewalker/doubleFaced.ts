@@ -32,7 +32,7 @@ export function mapBoxSets(
 /** The name starts past the circle at the left end of its bar. */
 export const leftCircleTitle = (set: CardBoxes): CardBoxes => ({
   ...set,
-  title: { ...set.title, x: 600, width: 2310 },
+  title: { ...set.title, x: 634, width: 2276 },
 });
 
 /** The name and the mana cost end before the circle at the right end. */

@@ -19,7 +19,8 @@ const boxes = {
   reminder: { x: 407, y: 658, width: 2450, height: 292, fontSize: 95 },
   // From the divider under the reminder to the type bar.
   abilities: { x: 402, y: 992, width: 1222, height: 2270, fontSize: 86 },
-  type: { ...saga.boxes.type, y: 3364, height: 144, fontSize: 106 },
+  // Its baseline at y 3467, as printed.
+  type: { ...saga.boxes.type, y: 3358.5, height: 144 },
   setSymbol: { x: 2590, y: 3336, width: 300, height: 175 },
   // Its keywords or flavor text.
   keyword: {
