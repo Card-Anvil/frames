@@ -12,11 +12,11 @@ import * as masks from "./masks";
 
 /** The rules box. A modal card has a shorter one, over the plate for its other face. */
 const rules = {
-  x: 520,
+  x: 515,
   y: 2680,
-  width: 2230,
+  width: 2235,
   height: 1110,
-  fontSize: 116,
+  fontSize: 112.5,
 };
 
 // Text box boundaries for the normal Retro frame (3264x4440 canvas).
@@ -39,10 +39,14 @@ const boxes: CardBoxes = {
     fontSize: 55,
     shadow: false,
   },
+  // As the retro printings since 2024 (Ravnica Remastered, Innistrad
+  // Remastered) have them: the name from x 479 on a baseline at y 473, the
+  // type line at 8 pt from x 451 on one at 2565, rules of 9 pt at the most
+  // from x 515, and the power and toughness centered on x 2746.
   title: {
-    x: 470,
-    y: 349,
-    width: 2540,
+    x: 479,
+    y: 353,
+    width: 2531,
     height: 172,
     fontFamily: "Goudy Medieval",
     color: "white",
@@ -53,13 +57,13 @@ const boxes: CardBoxes = {
     letterSpacing: 1.8,
   },
   type: {
-    x: 458,
-    y: 2458,
-    width: 2500,
+    x: 451,
+    y: 2449.5,
+    width: 2507,
     height: 144,
     fontFamily: "MPlantin",
     color: "white",
-    fontSize: 98,
+    fontSize: 101,
     shadow: true,
     shadowOffsetX: 5,
     shadowOffsetY: 7,
@@ -72,16 +76,16 @@ const boxes: CardBoxes = {
   },
   rules,
   pt: {
-    x: 2310,
-    y: 3826,
+    x: 2484,
+    y: 3823.5,
     width: 530,
     height: 260,
     color: "white",
-    fontSize: 130,
+    fontSize: 122,
     shadow: true,
     shadowOffsetX: 7,
     shadowOffsetY: 7,
-    textAlign: "right",
+    textAlign: "center",
     letterSpacing: 6,
   },
   ptImage: {
