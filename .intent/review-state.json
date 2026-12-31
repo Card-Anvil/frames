@@ -74,15 +74,15 @@
       ]
     },
     "source:README.md": {
-      "fingerprint": "8461894efb914afe87767425242d1d89711bc6c68518539b37a9752f8118cef1",
+      "fingerprint": "9d2bab9fc7d5d4073a7a50740bfa919dfd3e62f032cd28aaf2cb6866aa7e30d8",
       "snapshot": {
-        "README.md": "c79acff269b7ec8338f03aed4281a2361b7a72c9409bcce4cb6d556ec889d269"
+        "README.md": "df2b88a8a5a4cd6aa3d0499f31df723561ff2669dbc7cfe9ab2c97a003be9527"
       },
-      "head": "b446621263caec33620e80a49556662fc0911d2f",
+      "head": "d1b447252a12bd6dbe60041b2c3cfbce74229eb3",
       "outcome": "no-change",
-      "reason": "Review fixes to the tombstone: the keyword check wants what follows a keyword, Retro adds the tombstone in its own normal layout and not the one other frames derive from, and a transform back's mana box ends short of its arrow. The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, layouts or settings.",
+      "reason": "The tombstone is told by rules that work from the graveyard, with no keyword list; no skill covers rules text matching",
       "evidence": [
-        "Changed: README.md at b446621263caec33620e80a49556662fc0911d2f"
+        "Changed: README.md at d1b447252a12bd6dbe60041b2c3cfbce74229eb3"
       ]
     },
     "source:packages/frame-kit/README.md": {
@@ -209,15 +209,15 @@
       ]
     },
     "source:packages/frame-kit/src/layout/index.ts": {
-      "fingerprint": "04bfd7d7b5a1a12553d253c63fc7b9599d48cd02b6042a163afdc41e68838eeb",
+      "fingerprint": "65d0f74385515a757cc9c25316f78054212389d03f636ef2694a90f750bc369c",
       "snapshot": {
-        "packages/frame-kit/src/layout/index.ts": "752cb2a590d5ea2cabc19e09c6ba4cb6d8d2bcd6274c9803e7fb09587f758924"
+        "packages/frame-kit/src/layout/index.ts": "a2bcd32080e789cc95d0372e0908b99dbcc7dc0a4c857e0a6a6a83dd351ed438"
       },
-      "head": "2fb74754bc76df0d19cb57f072789ddb06dee0f2",
+      "head": "d1b447252a12bd6dbe60041b2c3cfbce74229eb3",
       "outcome": "no-change",
-      "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
+      "reason": "The tombstone is told by rules that work from the graveyard, with no keyword list; no skill covers rules text matching",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/index.ts at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
+        "Changed: packages/frame-kit/src/layout/index.ts at d1b447252a12bd6dbe60041b2c3cfbce74229eb3"
       ]
     },
     "source:packages/frame-kit/src/manifest/contract.ts": {
@@ -807,15 +807,15 @@
       ]
     },
     "source:packages/frame-kit/src/schema/frameAssets.ts": {
-      "fingerprint": "a23a7770fce72688160e13d50ef60072f1895bc5c25f71bc1a667951631001c9",
+      "fingerprint": "4e63183beb540a6138a33df36f2176eac58058b329c18fd27fc5bd599c1ef090",
       "snapshot": {
-        "packages/frame-kit/src/schema/frameAssets.ts": "873df3fae47b37dee56cc97d10956f2d7f69ac1c79d6f38406064e45034f0b4c"
+        "packages/frame-kit/src/schema/frameAssets.ts": "e27650a953180744c212ce6538c2b138669f9cb2db5498e6db6d901df296ec84"
       },
-      "head": "9dc2c8ed687ac415dafd3a1949031f333add11f9",
+      "head": "d1b447252a12bd6dbe60041b2c3cfbce74229eb3",
       "outcome": "no-change",
-      "reason": "Retro's modal back ships a tombstone picture with both arrows, and the tombstone icon's docs say it carries the transform icon. The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, layouts or settings.",
+      "reason": "The tombstone is told by rules that work from the graveyard, with no keyword list; no skill covers rules text matching",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frameAssets.ts at 9dc2c8ed687ac415dafd3a1949031f333add11f9"
+        "Changed: packages/frame-kit/src/schema/frameAssets.ts at d1b447252a12bd6dbe60041b2c3cfbce74229eb3"
       ]
     },
     "source:packages/frame-kit/src/schema/layout.ts": {
@@ -6688,15 +6688,15 @@
       ]
     },
     "source:packages/frame-retro/src/index.test.ts": {
-      "fingerprint": "2abad1ad90f1aac7ac91930137061b1452490b7394a13dfac2972d420cef2097",
+      "fingerprint": "7d51aaebb3ef2c848259314950a1718db80e6d24dfb72515171c42c19233ccc9",
       "snapshot": {
-        "packages/frame-retro/src/index.test.ts": "101b9fdf060135ff66e557d19e7a655cbd63d696d7bbbe05f91bd516037956e3"
+        "packages/frame-retro/src/index.test.ts": "05ca6aa437d1f53d487c1d55937faf2f179fa68387e56dafd5c0d8661c7987fe"
       },
-      "head": "9dc2c8ed687ac415dafd3a1949031f333add11f9",
+      "head": "d1b447252a12bd6dbe60041b2c3cfbce74229eb3",
       "outcome": "no-change",
-      "reason": "Retro's modal back ships a tombstone picture with both arrows, and the tombstone icon's docs say it carries the transform icon. The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, layouts or settings.",
+      "reason": "The tombstone is told by rules that work from the graveyard, with no keyword list; no skill covers rules text matching",
       "evidence": [
-        "Changed: packages/frame-retro/src/index.test.ts at 9dc2c8ed687ac415dafd3a1949031f333add11f9"
+        "Changed: packages/frame-retro/src/index.test.ts at d1b447252a12bd6dbe60041b2c3cfbce74229eb3"
       ]
     },
     "source:packages/frame-retro/src/index.ts": {
@@ -32010,39 +32010,39 @@
       ]
     },
     "source:packages/frame-kit/src/authoring/tombstone.ts": {
-      "fingerprint": "7e73c1e6be5709a0ee8a636324a14099dc173bc1fec7ae38cd5d8bb8098a8d5c",
+      "fingerprint": "af1da1032765ce056780e31f9c203b3850b25b2193820a7ea8d718c49d94339c",
       "snapshot": {
-        "packages/frame-kit/src/authoring/tombstone.ts": "5b7c60894cd8b70672bf88f373f0326c0600486a216b9157cb8c1a56957586f4"
+        "packages/frame-kit/src/authoring/tombstone.ts": "1c11da2fe39a22c05822cb56fd8fae32b9ab8968f42f4f0234a9c3525e1c9117"
       },
-      "head": "2fb74754bc76df0d19cb57f072789ddb06dee0f2",
+      "head": "d1b447252a12bd6dbe60041b2c3cfbce74229eb3",
       "outcome": "no-change",
-      "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
+      "reason": "The tombstone is told by rules that work from the graveyard, with no keyword list; no skill covers rules text matching",
       "evidence": [
-        "Changed: packages/frame-kit/src/authoring/tombstone.ts at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
+        "Changed: packages/frame-kit/src/authoring/tombstone.ts at d1b447252a12bd6dbe60041b2c3cfbce74229eb3"
       ]
     },
     "source:packages/frame-kit/src/layout/tombstone.test.ts": {
-      "fingerprint": "525e67649f0aea182b997880ce4b4b3ce6c521badbd42e946e1643f08e6c8ad5",
+      "fingerprint": "f84d4d8f0a59f0f2b31a4de518fb8f38ab5b3c15782b0cbc46ac435290246ab9",
       "snapshot": {
-        "packages/frame-kit/src/layout/tombstone.test.ts": "69441409ec259e983edd25f32449e84e8bab04f17c4bab756811197363943100"
+        "packages/frame-kit/src/layout/tombstone.test.ts": "26d245dd2b2c2c1036a2fa985006dc25b25be719f9787d871c2a9edb3e83eb39"
       },
-      "head": "c3ba5c2d1581b47d68ece24729193a1fc8c962e6",
+      "head": "d1b447252a12bd6dbe60041b2c3cfbce74229eb3",
       "outcome": "no-change",
-      "reason": "The tombstone's keyword check reads the keyword's case as typed; no skill covers rules text matching",
+      "reason": "The tombstone is told by rules that work from the graveyard, with no keyword list; no skill covers rules text matching",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/tombstone.test.ts at c3ba5c2d1581b47d68ece24729193a1fc8c962e6"
+        "Changed: packages/frame-kit/src/layout/tombstone.test.ts at d1b447252a12bd6dbe60041b2c3cfbce74229eb3"
       ]
     },
     "source:packages/frame-kit/src/layout/tombstone.ts": {
-      "fingerprint": "dad147a86e6eb692408ef9d16c21a4300584a1c97e06da92b84a49708941840e",
+      "fingerprint": "1c95f178005ab9a024e979b65f93949efa5d9281328fe618b2bcff697f412d25",
       "snapshot": {
-        "packages/frame-kit/src/layout/tombstone.ts": "1c41681ab59ef38ee1ce48bdc2471537d491f6e5379b557777421faf3877af04"
+        "packages/frame-kit/src/layout/tombstone.ts": "573108931b5afa424c3f250c8c3a9f55d2713b3762b0fa40fb46ae5d1004d360"
       },
-      "head": "c3ba5c2d1581b47d68ece24729193a1fc8c962e6",
+      "head": "d1b447252a12bd6dbe60041b2c3cfbce74229eb3",
       "outcome": "no-change",
-      "reason": "The tombstone's keyword check reads the keyword's case as typed; no skill covers rules text matching",
+      "reason": "The tombstone is told by rules that work from the graveyard, with no keyword list; no skill covers rules text matching",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/tombstone.ts at c3ba5c2d1581b47d68ece24729193a1fc8c962e6"
+        "Changed: packages/frame-kit/src/layout/tombstone.ts at d1b447252a12bd6dbe60041b2c3cfbce74229eb3"
       ]
     },
     "source:packages/frame-retro/src/regular/icons/arrowDown.png": {
