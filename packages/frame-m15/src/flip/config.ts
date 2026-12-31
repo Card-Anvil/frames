@@ -39,6 +39,7 @@ const secondFaceBoxes: SecondFaceBoxes = {
 
 /** A flip card, whose two faces are one color, as every one printed is. */
 export const flipLayoutConfig: LayoutConfig = {
+  colorIndicator: regularLayoutConfig.colorIndicator,
   boxes,
   secondFaceBoxes,
   frameAssets: { base, pt },

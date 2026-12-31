@@ -28,10 +28,10 @@ const asToken = (boxes: CardBoxes): CardBoxes => ({
   ...(boxes.nicknameTitle && { nicknameTitle: lowered(boxes.nicknameTitle) }),
   title: {
     x: 390,
-    y: 373,
+    y: 372,
     width: 2484,
     height: 172,
-    fontSize: 129,
+    fontSize: 131.5,
     textAlign: "center",
     fontFamily: "Beleren Small Caps",
     color: "white",

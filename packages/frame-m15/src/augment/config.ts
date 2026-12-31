@@ -1,6 +1,10 @@
 import { LayoutConfig, omit } from "@cardanvil/frame-kit";
 
-import { regularLayoutConfig, seeThroughArt } from "../regular/config";
+import {
+  printedColorIndicator,
+  regularLayoutConfig,
+  seeThroughArt,
+} from "../regular/config";
 import * as base from "./base";
 import * as masks from "./masks";
 import strap from "./strap.webp";
@@ -82,7 +86,7 @@ export const augmentLayoutConfig: LayoutConfig = {
   colorArtOverrides: {
     c: { ...seeThroughArt, width: sheetWidth - seeThroughArt.x },
   },
-  colorIndicator: { x: -6 },
+  colorIndicator: { ...printedColorIndicator, x: -6 },
   tintedImages: [
     { src: strap, x: 2844, y: 610, color: "#000000", keepColors: true },
   ],

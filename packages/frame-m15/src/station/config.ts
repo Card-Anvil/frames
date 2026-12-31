@@ -23,8 +23,10 @@ const boxes: CardBoxes = omit(
   {
     ...regularLayoutConfig.boxes,
     art: seeThroughArt,
+    // A printed station card's name sits 4 px above an ordinary card's.
+    title: { ...regularLayoutConfig.boxes.title, y: 379.5 },
     // The text box inside its outline, shared by the rules and the bands.
-    abilities: { x: 392, y: 2744, width: 2478, height: 1222, fontSize: 116 },
+    abilities: { x: 405, y: 2744, width: 2465, height: 1222, fontSize: 116 },
     pt: { ...ptPlate, fontSize: 95, color: "white" },
     ptImage: { x: ptPlate.x, y: ptPlate.y },
   },

@@ -31,7 +31,7 @@ const boxes: CardBoxes = {
     y: 2155,
     width: 3294,
     height: 806,
-    fontSize: 116,
+    fontSize: 112.5,
   },
   // In the badge drawn on the frame at the corner of the text box.
   defense: {
@@ -64,6 +64,7 @@ const boxes: CardBoxes = {
 
 /** A battle on the front, and an ordinary transforming card's back. */
 export const battleLayoutConfig: LayoutConfig = {
+  colorIndicator: regularLayoutConfig.colorIndicator,
   boxes,
   frameAssets: { base, nickname, dfcIconSet: icons },
   masks,

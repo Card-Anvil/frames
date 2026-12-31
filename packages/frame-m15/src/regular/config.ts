@@ -1,4 +1,4 @@
-import { CardBoxes, LayoutConfig } from "@cardanvil/frame-kit";
+import { CardBoxes, ColorIndicator, LayoutConfig } from "@cardanvil/frame-kit";
 
 import conspiracySeal from "../conspiracy/seal.webp";
 import * as base from "./base";
@@ -93,8 +93,16 @@ const boxes: CardBoxes = {
 /** Everything inside the border, for a frame the art shows through. */
 export const seeThroughArt = { x: 238, y: 240, width: 2784, height: 3800 };
 
+/**
+ * The color indicator as printed: 108 px across. Given, because the default
+ * takes its size from the type box's `fontSize`, and print's 8 pt type line
+ * would make it 103.
+ */
+export const printedColorIndicator: ColorIndicator = { size: 108 };
+
 export const regularLayoutConfig: LayoutConfig = {
   boxes,
+  colorIndicator: printedColorIndicator,
   frameAssets: {
     base,
     land,

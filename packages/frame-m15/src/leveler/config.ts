@@ -9,11 +9,11 @@ const FONT_SIZE = 96;
 
 /** A power and toughness set on the plate whose top is at `y`. */
 const ptAt = (y: number) => ({
-  x: 2446,
-  y,
+  x: 2440,
+  y: y - 4,
   width: 530,
   height: 238,
-  fontSize: 116,
+  fontSize: 118,
 });
 
 /** A level's band, from `top` to `bottom`, with its arrow and its plate. */
@@ -43,7 +43,7 @@ export const levelerLayoutConfig: LayoutConfig = {
   ...regularLayoutConfig,
   boxes: {
     ...omit(boxes, ["ptImage"]),
-    rules: { x: 390, y: 2764, width: 2040, height: 354, fontSize: 100 },
+    rules: { x: 405, y: 2764, width: 2025, height: 354, fontSize: 100 },
     pt: ptAt(2815),
   },
   rulesParts: [level(3131, 3531, 3183, 3207), level(3531, 3966, 3603, 3623)],

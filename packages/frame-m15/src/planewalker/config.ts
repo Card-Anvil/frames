@@ -7,6 +7,7 @@ import abilityMinus from "./abilities/minus.png";
 import abilityPlus from "./abilities/plus.png";
 import abilitySeparator from "./abilities/separator.png";
 import abilityStartingLoyalty from "./abilities/startingLoyalty.png";
+import { printedColorIndicator } from "../regular/config";
 import * as nickname from "./nickname";
 // Regular frames (3-ability) + tall frames (4-ability)
 import * as base from "./regular";
@@ -41,10 +42,11 @@ const sharedBoxes = {
     height: 172,
     fontSize: 45,
   },
+  // From the same x as an ordinary card's name, its baseline at y 452.
   title: {
-    x: 370,
-    y: 320,
-    width: 2540,
+    x: 396,
+    y: 323,
+    width: 2514,
     height: 172,
     fontSize: 120,
   },
@@ -67,18 +69,25 @@ const sharedBoxes = {
   },
 };
 
+/**
+ * A type line in the bar whose text sits at `y`. Printed planeswalkers set it
+ * a touch smaller than other cards' type lines (7.9 pt), from an ordinary
+ * card's x, with its baseline at y 2632, or 2352 in the tall frame.
+ */
+const typeAt = (y: number) => ({
+  x: 396,
+  y,
+  width: 2474,
+  height: 144,
+  fontSize: 99,
+});
+
 // Boxes for 2-ability planeswalkers (normal frame, larger ability font). Each
 // abilities box's `fontSize` is the largest its text is set at, in quarter
 // printed points (3.125 here), as on printed cards: 9, 8.75 and 6.75 pt.
 const boxes2: CardBoxes = {
   ...sharedBoxes,
-  type: {
-    x: 370,
-    y: 2537,
-    width: 2500,
-    height: 144,
-    fontSize: 110,
-  },
+  type: typeAt(2524),
   setSymbol: {
     x: 2506,
     y: 2510,
@@ -104,13 +113,7 @@ const boxes2: CardBoxes = {
 // Boxes for 3-ability planeswalkers (normal frame)
 const boxes3: CardBoxes = {
   ...sharedBoxes,
-  type: {
-    x: 370,
-    y: 2537,
-    width: 2500,
-    height: 144,
-    fontSize: 110,
-  },
+  type: typeAt(2524),
   setSymbol: {
     x: 2506,
     y: 2510,
@@ -136,13 +139,7 @@ const boxes3: CardBoxes = {
 // Boxes for 4-ability planeswalkers (tall frame)
 const boxes4: CardBoxes = {
   ...sharedBoxes,
-  type: {
-    x: 370,
-    y: 2245,
-    width: 2500,
-    height: 144,
-    fontSize: 110,
-  },
+  type: typeAt(2244),
   setSymbol: {
     x: 2506,
     y: 2225,
@@ -167,6 +164,7 @@ const boxes4: CardBoxes = {
 
 export const planeswalkerLayoutConfig: LayoutConfig = {
   boxes: boxes3,
+  colorIndicator: printedColorIndicator,
   tallBoxes: boxes4,
   twoAbilityBoxes: boxes2,
   frameAssets: {

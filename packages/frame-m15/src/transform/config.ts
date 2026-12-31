@@ -25,11 +25,14 @@ import * as snowLand from "./regular/front/snow/land";
 
 const regular = regularLayoutConfig;
 
-/** The name starts past the circle at the left end of its bar. */
+/**
+ * The name starts past the circle at the left end of its bar: 238 px right of
+ * an ordinary card's, as printed transforming, modal and meld cards have it.
+ */
 export const frontTitle = {
   ...regular.boxes.title,
-  x: 620,
-  width: 2310,
+  x: 634,
+  width: 2296,
 };
 
 // A snow card's back has the light bars and plate of its front, as Kaldring,
@@ -81,6 +84,7 @@ const backBoxes: CardBoxes = {
 export const doubleFacedCrownConfig = { x: 217, y: 223 };
 
 export const transformLayoutConfig: LayoutConfig = {
+  colorIndicator: regularLayoutConfig.colorIndicator,
   boxes,
   frameAssets: {
     ...regular.frameAssets,

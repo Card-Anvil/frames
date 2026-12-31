@@ -45,10 +45,13 @@ export const tokenSizeSettings = {
   },
 } as const satisfies TemplateSettingsConfig;
 
+// The type line and rules as the regular layout has them. A line or two of
+// rules is centered in print about x 1637, so the box is as much narrower on
+// the right as it starts in from the left.
 const barBoxes = {
-  type: { x: 390, y: 2532, width: 2500, height: 144, fontSize: 101 },
+  type: { x: 397, y: 2523.5, width: 2493, height: 144, fontSize: 101 },
   setSymbol: { x: 2590, y: 2505, width: 300, height: 175 },
-  rules: { x: 390, y: 2766, width: 2471, height: 1180, fontSize: 113 },
+  rules: { x: 405, y: 2749, width: 2465, height: 1190, fontSize: 112.5 },
 } as const satisfies Partial<CardBoxes>;
 
 const normalBoxes: CardBoxes = {
@@ -57,10 +60,10 @@ const normalBoxes: CardBoxes = {
   art: seeThroughArt,
   title: {
     x: 390,
-    y: 373,
+    y: 372,
     width: 2484,
     height: 172,
-    fontSize: 129,
+    fontSize: 131.5,
     textAlign: "center",
     fontFamily: "Beleren Small Caps",
     color: "white",
@@ -88,20 +91,19 @@ const normalBoxes: CardBoxes = {
   },
 };
 
+// Printed tokens with the short box set their type line 4 px lower in its
+// bar than a card's is (its baseline at y 3100), and a single line of rules
+// with its baseline at y 3635.
 const shortBoxes: CardBoxes = {
   ...normalBoxes,
-  type: { ...barBoxes.type, y: barBoxes.type.y + SHORT_DROP },
+  type: { ...barBoxes.type, y: barBoxes.type.y + SHORT_DROP + 4 },
   setSymbol: { ...barBoxes.setSymbol, y: barBoxes.setSymbol.y + SHORT_DROP },
-  rules: {
-    ...barBoxes.rules,
-    y: barBoxes.rules.y + SHORT_DROP,
-    height: barBoxes.rules.height - SHORT_DROP,
-  },
+  rules: { ...barBoxes.rules, y: 3235, height: 704 },
 };
 
 const textlessBoxes: CardBoxes = {
   ...omit(normalBoxes, ["rules"]),
-  type: { ...barBoxes.type, y: barBoxes.type.y + TEXTLESS_DROP },
+  type: { ...barBoxes.type, y: barBoxes.type.y + TEXTLESS_DROP + 4 },
   setSymbol: { ...barBoxes.setSymbol, y: barBoxes.setSymbol.y + TEXTLESS_DROP },
 };
 

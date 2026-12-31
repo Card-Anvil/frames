@@ -15,20 +15,20 @@ export const prototypeLayoutConfig: LayoutConfig = {
   ...regularLayoutConfig,
   boxes: {
     ...boxes,
-    rules: { x: 390, y: 3244, width: 2471, height: 702, fontSize: 97 },
+    rules: { x: 405, y: 3244, width: 2476, height: 702, fontSize: 97 },
   },
   rulesParts: [
     {
-      rules: { x: 390, y: 2770, width: 2030, height: 418, fontSize: 97 },
+      rules: { x: 405, y: 2770, width: 2015, height: 418, fontSize: 97 },
       mana: { x: 2160, y: 2784, width: 716, height: 136, fontSize: 52 },
       // Drawn from the cost's left to the box's right edge, however long it is.
       manaPlate: { right: 2889, y: 2760, padding: 46, end: 40 },
       pt: {
-        x: 2446,
-        y: 2967,
+        x: 2440,
+        y: 2963,
         width: 530,
         height: 238,
-        fontSize: 116,
+        fontSize: 118,
         color: "white",
       },
     },

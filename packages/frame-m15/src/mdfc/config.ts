@@ -31,13 +31,8 @@ const regular = regularLayoutConfig;
 const boxes = {
   ...regular.boxes,
   title: frontTitle,
-  rules: {
-    x: 390,
-    y: 2766,
-    width: 2471,
-    height: 1050,
-    fontSize: 116,
-  },
+  // The regular box, ending 130 px higher to clear the badge.
+  rules: { x: 405, y: 2749, width: 2476, height: 1060, fontSize: 112.5 },
   flipsideType: {
     x: 360,
     y: 3846,
@@ -79,6 +74,7 @@ const masks = { ...mdfcMasks, rules: regular.masks?.rules };
 const crown = { base: crowns, nickname: crownNickname };
 
 export const mdfcLayoutConfig: LayoutConfig = {
+  colorIndicator: regular.colorIndicator,
   boxes,
   frameAssets: {
     ...regular.frameAssets,

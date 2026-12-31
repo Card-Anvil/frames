@@ -36,6 +36,7 @@ const secondFaceBoxes: SecondFaceBoxes = {
  * sideways under it, each in its own colors.
  */
 export const aftermathLayoutConfig: LayoutConfig = {
+  colorIndicator: regularLayoutConfig.colorIndicator,
   boxes,
   secondFaceBoxes,
   frameAssets: { base },

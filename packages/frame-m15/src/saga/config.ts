@@ -15,7 +15,7 @@ import * as crownNickname from "./crowns/nickname";
 import * as bannerTransform from "./abilities/banner/transform";
 import * as bannerTransformMasks from "./abilities/banner/transform/masks";
 // Base + nyx frames from the saga folder (nyx used for enchantments).
-import { seeThroughArt } from "../regular/config";
+import { printedColorIndicator, seeThroughArt } from "../regular/config";
 import * as base from "./regular";
 import * as masks from "./regular/masks";
 import * as nyx from "./regular/nyx";
@@ -35,19 +35,22 @@ const boxes: CardBoxes = {
     height: 177,
     fontSize: 55,
   },
+  // As printed Sagas, Classes and Cases have them: the name's baseline at
+  // y 508, 4 px above an ordinary card's, and the type line's at 3804, at the
+  // 8 pt every type line is set at.
   title: {
-    x: 390,
-    y: 385,
+    x: 397,
+    y: 379.5,
     width: 2540,
     height: 172,
     fontSize: 120,
   },
   type: {
-    x: 390,
-    y: 3710,
-    width: 2500,
+    x: 397,
+    y: 3695,
+    width: 2493,
     height: 144,
-    fontSize: 110,
+    fontSize: 101,
   },
   setSymbol: {
     x: 2590,
@@ -87,6 +90,7 @@ const boxes: CardBoxes = {
 
 export const sagaLayoutConfig = {
   boxes,
+  colorIndicator: printedColorIndicator,
   frameAssets: {
     // Base includes a gold-aliased colorless (`c`); nyx has no artifact/land
     // frames and falls back to the base color frames — both baked into the
