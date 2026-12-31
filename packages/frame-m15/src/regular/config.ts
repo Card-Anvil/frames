@@ -32,24 +32,25 @@ const boxes: CardBoxes = {
   },
   mana: {
     x: 370,
-    y: 373,
+    y: 370,
     width: 2536,
     height: 177,
     fontSize: 55,
   },
   title: {
-    x: 390,
-    y: 385,
+    x: 396,
+    y: 383,
     width: 2540,
     height: 172,
     fontSize: 120,
   },
   type: {
-    x: 390,
-    y: 2532,
-    width: 2500,
+    x: 396,
+    y: 2523.5,
+    width: 2494,
     height: 144,
-    fontSize: 106,
+    // Print's type line is 8 pt.
+    fontSize: 101,
   },
   setSymbol: {
     x: 2590,
@@ -57,19 +58,21 @@ const boxes: CardBoxes = {
     width: 300,
     height: 175,
   },
+  // Print's rules text: 9 pt at its largest, the block centered 3325 px down
+  // the sheet and no taller than 1190 px, its lines from x 405 to 2881.
   rules: {
-    x: 390,
-    y: 2766,
-    width: 2471,
-    height: 1180,
-    fontSize: 116,
+    x: 405,
+    y: 2749,
+    width: 2476,
+    height: 1190,
+    fontSize: 112.5,
   },
   pt: {
-    x: 2446,
-    y: 3826,
+    x: 2440,
+    y: 3822,
     width: 530,
     height: 260,
-    fontSize: 116,
+    fontSize: 118,
     // The vehicle plate is dark, so a vehicle's P/T is white.
     overrides: [{ when: { frameColor: "v" }, style: { color: "white" } }],
   },
