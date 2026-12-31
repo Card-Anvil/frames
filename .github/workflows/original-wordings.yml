@@ -1,0 +1,60 @@
+name: Original wordings
+
+# Keeps original-wordings.json on the card-data branch up to date: what each printing of a
+# card said when it was printed, built from MTGJSON's AllPrintings. Card Anvil reads it from
+# that branch to offer a card its older wordings.
+#
+# The builder, its tests and its corrections live on card-data beside the table, not here: that
+# branch shares no history with trunk. Only this file is on trunk, because GitHub runs a
+# schedule from the default branch alone.
+
+on:
+  schedule:
+    # Mondays, after MTGJSON's own daily build.
+    - cron: "17 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: original-wordings
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: Update the table
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the card-data branch
+        uses: actions/checkout@v5
+        with:
+          ref: card-data
+
+      - name: Test the builder
+        run: python3 -m unittest test_build.py
+
+      - name: Fetch MTGJSON's printings
+        run: >-
+          curl --fail --location --silent --show-error --retry 3
+          --output "$RUNNER_TEMP/AllPrintings.json.xz"
+          https://mtgjson.com/api/v5/AllPrintings.json.xz
+
+      # Writes nothing if no wording changed, and fails without writing if MTGJSON's file
+      # gives far fewer cards than it should.
+      - name: Build the table
+        run: >-
+          python3 build.py "$RUNNER_TEMP/AllPrintings.json.xz" original-wordings.json
+          --report report.txt
+
+      - name: Commit it if it changed
+        run: |
+          git add original-wordings.json report.txt
+          if git diff --cached --quiet; then
+            echo "No wording changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(data): update the original wordings"
+          git push
