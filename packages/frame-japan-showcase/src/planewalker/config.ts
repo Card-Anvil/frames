@@ -27,7 +27,7 @@ const sharedBoxes = {
   },
   mana: {
     x: 370,
-    y: 373,
+    y: 370,
     width: 2536,
     height: 177,
     fontSize: 55,
@@ -35,9 +35,9 @@ const sharedBoxes = {
     outlineWidth: 38,
   },
   title: {
-    x: 390,
-    y: 385,
-    width: 2540,
+    x: 399,
+    y: 383,
+    width: 2531,
     height: 172,
     fontSize: 120,
     color: "white",
@@ -71,11 +71,11 @@ const sharedBoxes = {
 const regularBoxes = {
   ...sharedBoxes,
   type: {
-    x: 390,
-    y: 2525,
-    width: 2500,
+    x: 396,
+    y: 2524,
+    width: 2494,
     height: 144,
-    fontSize: 106,
+    fontSize: 99,
     color: "white",
     outlineColor: "black",
     outlineWidth: 38,
@@ -117,7 +117,7 @@ const boxes4: CardBoxes = {
   ...sharedBoxes,
   type: {
     ...regularBoxes.type,
-    y: 2245,
+    y: 2244,
   },
   setSymbol: {
     ...regularBoxes.setSymbol,
