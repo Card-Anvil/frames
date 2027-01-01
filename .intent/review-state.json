@@ -31940,15 +31940,15 @@
       ]
     },
     "source:packages/frame-japan-showcase/src/index.ts": {
-      "fingerprint": "890cd8275dad70ed72b3458640618ce1d2472048211057a20fd2b24b37432ea9",
+      "fingerprint": "e871b05a0307c40090cfdd66aca114f030a0ffee0e9e72fcef7185bfab8b4b1d",
       "snapshot": {
-        "packages/frame-japan-showcase/src/index.ts": "22cdf646cd9654ff0f8073c9a26ad9357cf92dac7f97f11d95539a7096aef9b6"
+        "packages/frame-japan-showcase/src/index.ts": "ff3121b501bbc442388e493bcee0b6dd95d4cf16e1234b94a3c1a45e740b068a"
       },
-      "head": "7992492830f3bcb4156f04f853127b488842512b",
+      "head": "e2fc8c3f97bfd73026aa7d37f35f65072ae30e0b",
       "outcome": "no-change",
-      "reason": "Adds three things a frame's settings can say (useLegendaryCrown, a layout's transformIcon, and optionImages and cardOnly on a setting) with helpers to author and read them. Neither skill covers template settings or transform icons: one imports a PSD's art, the other redraws art from print.",
+      "reason": "Japan Showcase no longer offers Show Legendary Crown: it ships no crown, so the setting did nothing. The skills cover importing art from a PSD and redrawing it from print; neither teaches a frame's settings.",
       "evidence": [
-        "Changed: packages/frame-japan-showcase/src/index.ts at 7992492830f3bcb4156f04f853127b488842512b"
+        "Changed: packages/frame-japan-showcase/src/index.ts at e2fc8c3f97bfd73026aa7d37f35f65072ae30e0b"
       ]
     },
     "source:packages/frame-kit/src/authoring/index.ts": {
