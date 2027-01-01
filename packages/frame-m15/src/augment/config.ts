@@ -86,7 +86,7 @@ export const augmentLayoutConfig: LayoutConfig = {
   colorArtOverrides: {
     c: { ...seeThroughArt, width: sheetWidth - seeThroughArt.x },
   },
-  colorIndicator: { ...printedColorIndicator, x: -6 },
+  colorIndicator: { ...printedColorIndicator, x: -12 },
   tintedImages: [
     { src: strap, x: 2844, y: 610, color: "#000000", keepColors: true },
   ],

@@ -41,7 +41,7 @@ const boxes: CardBoxes = {
   title: {
     x: 397,
     y: 379.5,
-    width: 2540,
+    width: 2533,
     height: 172,
     fontSize: 120,
   },
