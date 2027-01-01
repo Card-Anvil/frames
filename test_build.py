@@ -194,6 +194,12 @@ class MendNamesAndLines(unittest.TestCase):
             "Phoebe, Head of S.N.E.A.K. can't be blocked.",
         )
 
+    def test_a_legend_s_short_name_is_not_broken(self):
+        self.assertEqual(
+            build.mend("McCoy gets +1/+1.", "This creature gets +1/+1.", "McCoy, Ship's Doctor"),
+            "McCoy gets +1/+1.",
+        )
+
     def test_a_break_lost_beside_the_name_is_still_put_back(self):
         self.assertEqual(
             build.mend("FlyingHenry Wu, InGen Geneticist has exploit.", "", "Henry Wu, InGen Geneticist"),
@@ -235,8 +241,30 @@ class BrokenSymbols(unittest.TestCase):
         )
         self.assertEqual(build.broken("o2, {T}: Draw a card.", self.SYMBOLS), "a symbol nothing draws")
 
+    def test_nor_can_a_run_of_them(self):
+        self.assertEqual(build.broken("o1oG, ocT: Draw a card.", self.SYMBOLS), "a symbol nothing draws")
+        self.assertEqual(build.broken("Pay o10 or oWoW.", self.SYMBOLS), "a symbol nothing draws")
+
+    def test_words_that_start_with_o_are_no_symbols(self):
+        self.assertIsNone(build.broken("Target ox or owl gets +1/+1. Look out. OK?", self.SYMBOLS))
+
     def test_whole_symbols_can(self):
         self.assertIsNone(build.broken("{3}, {T}: Add {C}. Go to it.", self.SYMBOLS))
+
+
+class OfALaterDay(unittest.TestCase):
+    def test_the_battlefield_and_exile_came_with_magic_2010(self):
+        self.assertTrue(build.of_a_later_day("When this enters the battlefield, draw.", "2003-07-28"))
+        self.assertTrue(build.of_a_later_day("You may exile target creature.", "2009-07-16"))
+        self.assertFalse(build.of_a_later_day("When this enters the battlefield, draw.", "2009-07-17"))
+
+    def test_older_words_are_of_their_day(self):
+        self.assertFalse(build.of_a_later_day("When this comes into play, draw.", "2003-07-28"))
+        self.assertFalse(build.of_a_later_day("Remove target creature from the game.", "1994-01-01"))
+
+    def test_a_card_s_name_and_reminder_text_are_not_read(self):
+        self.assertFalse(build.of_a_later_day("Exile Ward comes into play tapped.", "2003-07-28"))
+        self.assertFalse(build.of_a_later_day("Phasing (It leaves the battlefield.)", "1997-01-01"))
 
 
 class Lost(unittest.TestCase):

@@ -39,6 +39,8 @@ VERSION = 1
 ID_LENGTH = 8
 # Bloomburrow, the first set printed with "enters" for "enters the battlefield".
 ENTERS_SINCE = "2024-08-02"
+# Magic 2010, the first set printed with "the battlefield" and "exile".
+BATTLEFIELD_SINCE = "2009-07-17"
 # Eighth Edition, the first printed with the modern frame. Older printings were worded so
 # differently from today's text that likeness to it says little.
 MODERN_SINCE = "2003-07-28"
@@ -97,8 +99,9 @@ def read_source(path: str) -> tuple[dict, list[dict]]:
 # ---------------------------------------------------------------------------------------------
 
 SYMBOL = re.compile(r"\{[^{}]*\}")
-# Gatherer's oldest way of writing a symbol: "oC", "o2", and "oc\nT" in the record of 2023.
-OLD_SYMBOL = re.compile(r"\bo+c?\n?[TWUBRGXC0-9]\b")
+# Gatherer's oldest way of writing a symbol: "oC", "o2", a run of them such as "o1oG", and
+# "oc\nT" in the record of 2023.
+OLD_SYMBOL = re.compile(r"\b(?:o+c?\n?[TWUBRGXCSYZ0-9]+)+\b")
 # "{(}g/w)", Gatherer's broken hybrid symbol; a run of them ends in one more "}".
 HYBRID = r"[a-zA-Z0-9](?:/[a-zA-Z]){1,2}"
 BROKEN_HYBRID_RUN = re.compile(r"((?:\{\(\}" + HYBRID + r"\))+)\}?")
@@ -147,7 +150,13 @@ def mend_line_breaks(text: str, today: str, name: str = "") -> str:
     """
 
     def mended(pattern: str, text: str) -> str:
-        named = [found.span() for found in re.finditer(re.escape(name), text)] if name else []
+        # In full, and a legend's short name: "McCoy" of "McCoy, Ship's Doctor".
+        named = [
+            found.span()
+            for own in {name, name.split(",")[0]}
+            if own
+            for found in re.finditer(re.escape(own), text)
+        ]
 
         def split(match: re.Match) -> str:
             if match.group(0) in today:
@@ -292,6 +301,17 @@ def younger_than_its_printing(printed: str, released: str) -> bool:
         re.search(r"\b(?:When|Whenever|As) [^.,\n]*?\benters?\b(?! the battlefield)", rules)
         or re.search(r"\b[Tt]his [A-Za-z]+ enters?\b(?! the battlefield)", rules)
     )
+
+
+def of_a_later_day(printed: str, released: str) -> bool:
+    """Whether a text of the record of 2023 is worded as no card of its printing's day was:
+    "the battlefield" and "exile" came with Magic 2010. That record gives many an old
+    printing the card's own text of 2023, which is no wording of the printing's. Asked only
+    of that record: today's is told apart from the card's own text by other means."""
+    if released >= BATTLEFIELD_SINCE:
+        return False
+    rules = re.sub(r"\([^)]*\)", " ", printed)
+    return bool(re.search(r"\bbattlefield\b|\bexile[sd]?\b", rules))
 
 
 def type_words(line: str) -> set[str]:
@@ -593,7 +613,7 @@ def build(
             older_text, older_decision, older_likeness = printed_text(face, older, index)
             if older_decision == "same as today's":
                 text, decision, likeness = None, older_decision, 1.0
-            elif older_decision == "kept" and not OLD_SYMBOL.search(older_text):
+            elif older_decision == "kept" and not of_a_later_day(older_text, row["released"]):
                 text, decision, likeness = older_text, "kept", older_likeness
                 decisions["kept, from the 2023 record"] += 1
         if key in replaced:
