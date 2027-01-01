@@ -169,8 +169,25 @@ Rules for the app:
   `.github/workflows/updater-frame-studio.yml` points at a release when its draft is published.
   Release builds sign updates with the `FRAME_STUDIO_UPDATER_KEY` and
   `FRAME_STUDIO_UPDATER_KEY_PASSWORD` secrets; `pnpm --filter frame-studio updater:keys --secrets`
-  sets them from the key in `~/.tauri`, which must never be lost or committed. A new key strands
-  every installed copy.
+  sets them from the key in `~/.tauri`, which must never be lost or committed.
+- **Updates and the key that signs them.** A copy takes an update only if it is signed with the key
+  it trusts (`plugins.updater.pubkey`), and asks one address (`endpoints`); both are built into it.
+  The key was changed after **0.7.0**, so the updater's release carries two files
+  (`apps/frame-studio/scripts/update-files.ts`):
+  - `update.json`, which 0.7.0 and every copy since asks for: the newest release, signed with the
+    key they trust.
+  - `latest.json`, which every copy before 0.7.0 asks for: 0.7.0, and never anything else. They
+    take it, and it finds the newest by itself. Nobody installs by hand; a copy that skipped 0.7.0
+    updates twice.
+
+  0.7.0 is signed with the old key and trusts the new one, which is what lets it stand between
+  them. **Never build or publish 0.7.0 again** once the secrets hold the new key, and never replace
+  its files: `latest.json` points at them. The workflow stops at a release signed with a key its
+  copies don't trust, at one with an installer missing, and at a later release published before
+  0.7.0 is what older copies are offered. To change the key again, do the same with one more stop:
+  a new file name in `endpoints`, a release signed with the old key that trusts the new one, then
+  the secrets, and teach the script the new stop.
+
 - **It releases with frame-kit, from one workflow** (see [Releasing](#releasing)): the Release
   workflow's pull request sets the version in `apps/frame-studio/src-tauri/tauri.conf.json`, and
   merging it starts `.github/workflows/release-frame-studio.yml`, which builds the installers into

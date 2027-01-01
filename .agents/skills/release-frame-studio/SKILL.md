@@ -18,8 +18,10 @@ Hold on to these throughout:
   the Release workflow, and ask again before publishing. Until the draft is published, nothing
   reaches anyone: a PR can be closed, and a draft deleted.
 - **Publishing is also the update.** Publishing makes
-  `.github/workflows/updater-frame-studio.yml` copy the release's `latest.json` to the
-  `frame-studio-updater` release, and every installed copy offers the update the next time it starts.
+  `.github/workflows/updater-frame-studio.yml` put the release's `latest.json` on the
+  `frame-studio-updater` release as `update.json`, and every installed copy offers the update the
+  next time it starts. (`latest.json` there is what copies from before 0.7.0 ask for, and stays
+  0.7.0: see "Updates and the key that signs them" in AGENTS.md.)
   Setting the release back to a draft doesn't undo that: see step 8.
 - **The version is `tauri.conf.json`'s, and only the Release workflow changes it.** The build
   names the draft from it (`tagName: frame-studio@v__VERSION__`), and starts when a push to trunk
@@ -211,10 +213,13 @@ at this release. Watch it, then check what installed copies now see:
 
 ```bash
 gh run watch $(gh run list --workflow updater-frame-studio.yml --limit 5 --json databaseId,event --jq '[.[] | select(.event=="release")][0].databaseId') --exit-status
-curl -sL https://github.com/Card-Anvil/frames/releases/download/frame-studio-updater/latest.json | jq -r .version   # <version>
+curl -sL https://github.com/Card-Anvil/frames/releases/download/frame-studio-updater/update.json | jq -r .version   # <version>
+curl -sL https://github.com/Card-Anvil/frames/releases/download/frame-studio-updater/latest.json | jq -r .version   # 0.7.0, always
 ```
 
-If the run failed, installed copies aren't offered the update yet: re-run it with
+If the run failed, installed copies aren't offered the update yet. Read why first: it stops at a
+release signed with the wrong key or with an installer missing from `latest.json`, and running it
+again won't change that. Otherwise re-run it with
 `gh api -X POST 'repos/{owner}/{repo}/actions/runs/<run-id>/rerun'`.
 
 Report the release's URL.
@@ -228,9 +233,13 @@ It doesn't stop the update, though: installed copies are offered it until `frame
 points back at the last good release:
 
 ```bash
-gh release download <last-good-tag> --pattern latest.json --dir <scratch dir>
-gh release upload frame-studio-updater <scratch dir>/latest.json --clobber
+gh release download <last-good-tag> --pattern latest.json --output <scratch dir>/update.json
+gh release upload frame-studio-updater <scratch dir>/update.json --clobber
 ```
+
+As `update.json`, and only that: never replace the updater's `latest.json`, which older copies
+follow to 0.7.0. The last good release has to be 0.7.0 or later, since the copies that ask for
+`update.json` can't take one signed with the key from before it.
 
 Copies that already updated stay on the bad build.
 The fix ships as the next patch release, not by replacing files on this one.
