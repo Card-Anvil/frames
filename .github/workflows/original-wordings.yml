@@ -13,6 +13,11 @@ on:
     # Mondays, after MTGJSON's own daily build.
     - cron: "17 9 * * 1"
   workflow_dispatch:
+    inputs:
+      allow_loss:
+        description: Write the table though it has lost over 0.5% of its cards, wordings or printings
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -40,12 +45,17 @@ jobs:
           --output "$RUNNER_TEMP/AllPrintings.json.xz"
           https://mtgjson.com/api/v5/AllPrintings.json.xz
 
-      # Writes nothing if no wording changed, and fails without writing if MTGJSON's file
-      # gives far fewer cards than it should.
+      # Writes nothing if no wording changed. Fails without writing if MTGJSON's file gives
+      # far fewer cards than it should, or a table that has lost over 0.5% of the cards, the
+      # wordings or the printings of the one on the branch: MTGJSON has dropped printed text
+      # before, and the app would stop offering those wordings. Someone then looks at what was
+      # lost, and runs this by hand with the box ticked if the loss is right.
       - name: Build the table
+        env:
+          ALLOW_LOSS: ${{ inputs.allow_loss && '--allow-loss' || '' }}
         run: >-
           python3 build.py "$RUNNER_TEMP/AllPrintings.json.xz" original-wordings.json
-          --report report.txt
+          --report report.txt $ALLOW_LOSS
 
       - name: Commit it if it changed
         run: |
