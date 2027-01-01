@@ -145,6 +145,41 @@ describe("helpers", () => {
     expect(outcome(box("wide", "title", "x"))).toBe("400");
   });
 
+  it("sees through frame-kit's withTransformIconSetting()", () => {
+    expect(outcome(box("icons", "title", "x"))).toBe("400");
+    expect(
+      outcome(
+        at(
+          "shape3-helpers.ts",
+          "helperFrame",
+          "config",
+          "layouts",
+          "icons",
+          "templateSettings",
+          "useNoBorder",
+          "label",
+        ),
+      ),
+    ).toBe('"No Border"');
+  });
+
+  it("reports the setting withTransformIconSetting() adds as not written", () => {
+    expect(
+      outcome(
+        at(
+          "shape3-helpers.ts",
+          "helperFrame",
+          "config",
+          "layouts",
+          "icons",
+          "templateSettings",
+          "transformIcon",
+          "label",
+        ),
+      ),
+    ).toBe("missing-property");
+  });
+
   // Building an object then mutating it is beyond static resolution, and
   // guessing would be worse than refusing.
   it("refuses a function that mutates what it returns", () => {

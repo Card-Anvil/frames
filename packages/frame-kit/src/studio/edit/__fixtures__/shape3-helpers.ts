@@ -1,5 +1,7 @@
 // Helper shapes: frame-kit's `omit`, and a local single-expression function.
 import { omit } from "../../../authoring/omit.js";
+import { withTransformIconSetting } from "../../../authoring/transformIcon.js";
+import type { LayoutConfig } from "../../../schema/frame.js";
 
 const baseBoxes = {
   art: { x: 144, y: 144, width: 2976, height: 2172 },
@@ -32,6 +34,14 @@ function mutating(boxes: typeof baseBoxes) {
   return result;
 }
 
+/** A layout handed to a helper that only adds a setting to it. */
+const iconLayout = {
+  boxes: baseBoxes,
+  templateSettings: {
+    useNoBorder: { type: "boolean", label: "No Border", defaultValue: false },
+  },
+} as unknown as LayoutConfig;
+
 export const helperFrame = {
   name: "Helpers",
   description: "Helper-shaped fixture frame.",
@@ -42,6 +52,7 @@ export const helperFrame = {
       textless: { boxes: stripRules(baseBoxes) },
       wide: { boxes: widenTitle(baseBoxes) },
       mutated: { boxes: mutating(baseBoxes) },
+      icons: withTransformIconSetting(iconLayout),
     },
   },
 } as const;

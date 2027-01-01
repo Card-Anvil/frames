@@ -81,6 +81,7 @@ const COLLECTOR_BOX_SETS = new Set([
 const KIT_HELPERS = new Set([
   "withCollectorInfoDefaults",
   "withSettingsDefaults",
+  "withTransformIconSetting",
   "omit",
 ]);
 
@@ -468,7 +469,7 @@ function kitHelper(
   call: ts.CallExpression,
   scope: Scope | undefined,
   depth: number,
-): "collectorInfo" | "settings" | "omit" | undefined {
+): "collectorInfo" | "settings" | "omit" | "sameConfig" | undefined {
   const { api } = ctx;
   if (!api.isIdentifier(call.expression)) {
     return undefined;
@@ -494,6 +495,9 @@ function kitHelper(
   }
   if (name === "omit") {
     return "omit";
+  }
+  if (name === "withTransformIconSetting") {
+    return "sameConfig";
   }
   return name === "withCollectorInfoDefaults" ? "collectorInfo" : "settings";
 }
@@ -669,7 +673,19 @@ function deref(ctx: ResolveContext, target: Target, depth: number): Step {
       }
     }
 
-    if (helper && helper !== "omit" && first && second) {
+    // `withTransformIconSetting` returns its config with one setting more,
+    // made from the layout's icons: all that is written is in the config.
+    if (helper === "sameConfig" && first) {
+      return deref(ctx, expr(file, first, scope), depth + 1);
+    }
+
+    if (
+      helper &&
+      helper !== "omit" &&
+      helper !== "sameConfig" &&
+      first &&
+      second
+    ) {
       return {
         ok: true,
         target: {
