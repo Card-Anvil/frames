@@ -101,6 +101,9 @@ const boxes: CardBoxes = {
 // inherited from M15, so there is no nyx, land, crown or nickname art.
 export const japanShowcaseLayoutConfig: LayoutConfig = {
   boxes,
+  // Given, so the dot keeps its size whatever the type line is set at: the
+  // default takes it from the type box's `fontSize`.
+  colorIndicator: { size: 99 },
   frameAssets: {
     base,
     pt,

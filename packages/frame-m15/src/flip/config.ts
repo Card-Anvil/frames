@@ -32,7 +32,7 @@ const secondFaceBoxes: SecondFaceBoxes = {
   title: { ...title, y: 326 + FOOT },
   rules: { x: 390, y: 562 + FOOT, width: 2471, height: 508, fontSize: 108 },
   // Stops short of the plate, with no set symbol before it to stop at.
-  type: { ...type, y: 1165 + FOOT, width: 2070 },
+  type: { ...type, y: 1165 + FOOT, width: 2064 },
   pt: { x: 2570, y: 1106 + FOOT, width: 370, height: 254, fontSize: 116 },
   ptImage: { x: 2500, y: 1096 + FOOT },
 };

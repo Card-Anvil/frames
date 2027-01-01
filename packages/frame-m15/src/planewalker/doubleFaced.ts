@@ -38,7 +38,8 @@ export const leftCircleTitle = (set: CardBoxes): CardBoxes => ({
 /** The name and the mana cost end before the circle at the right end. */
 export const rightCircleTitle = (set: CardBoxes): CardBoxes => ({
   ...set,
-  title: { ...set.title, width: 2290 },
+  // Both end at x 2660: the name starts 26 px right of the mana cost's box.
+  title: { ...set.title, width: 2264 },
   mana: { ...set.mana, width: 2290 },
 });
 

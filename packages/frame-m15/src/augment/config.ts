@@ -30,8 +30,8 @@ export const augmentLayoutConfig: LayoutConfig = {
   boxes: {
     ...omit(boxes, ["nicknameTitle"]),
     art: { ...boxes.art, width: sheetWidth - boxes.art.x },
-    title: { ...boxes.title, width: 2690, textAlign: "right" },
-    type: { ...boxes.type, width: 2670, textAlign: "right" },
+    title: { ...boxes.title, width: 2684, textAlign: "right" },
+    type: { ...boxes.type, width: 2664, textAlign: "right" },
     setSymbol: {
       x: 384,
       y: 2505,
