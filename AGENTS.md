@@ -194,7 +194,8 @@ Rules for the app:
   Publishing a draft runs the updater's workflow **as it is at the commit the draft was made
   from**, not as it is on trunk. A draft from before a change to that workflow, or to what the app
   trusts and asks for, is deleted and built again, never built into: a build that stops early
-  leaves the older build's installers in its `latest.json`.
+  leaves the older build's installers in its `latest.json`. Build it with a new run from trunk.
+  Running an old run again builds the old commit, and no check on the files can tell.
 
 - **It releases with frame-kit, from one workflow** (see [Releasing](#releasing)): the Release
   workflow's pull request sets the version in `apps/frame-studio/src-tauri/tauri.conf.json`, and

@@ -224,6 +224,23 @@ function read(file: string | undefined): UpdateFile | undefined {
     : undefined;
 }
 
+/**
+ * The `update.json` the updater's release has. One that can't be read offers nothing to anyone, so
+ * it is no reason to stop: it is replaced.
+ */
+function readCurrent(file: string | undefined): UpdateFile | undefined {
+  try {
+    const current = read(file);
+    if (current) {
+      numbers(current.version);
+    }
+    return current;
+  } catch {
+    console.warn("the update.json there can't be read, and is replaced");
+    return undefined;
+  }
+}
+
 function main() {
   const { tag, made, offered, current, out } = parseArgs({
     options: {
@@ -238,7 +255,7 @@ function main() {
   if (!tag || !release || !out) {
     throw new Error("--tag, --made and --out are needed");
   }
-  const newest = read(current);
+  const newest = readCurrent(current);
   const files = updateFiles(tag, release, read(offered), newest);
   fs.mkdirSync(out, { recursive: true });
   for (const [name, file] of Object.entries(files)) {

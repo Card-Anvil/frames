@@ -187,9 +187,10 @@ jq '{version, platforms: (.platforms | keys)}' <scratch dir>/latest.json
 a build can still be added to the draft:
 
 ```bash
-gh release download frame-studio-updater --pattern latest.json --output <scratch dir>/offered.json
+gh release download frame-studio-updater --pattern '*.json' --dir <scratch dir>/updater
 node apps/frame-studio/scripts/update-files.ts --tag frame-studio@v<version> \
-  --made <scratch dir>/latest.json --offered <scratch dir>/offered.json --out <scratch dir>/update-files
+  --made <scratch dir>/latest.json --offered <scratch dir>/updater/latest.json \
+  --current <scratch dir>/updater/update.json --out <scratch dir>/update-files
 ```
 
 It writes only to that folder. It says which files the updater's release would get, or why it
@@ -197,17 +198,22 @@ wouldn't: an installer missing from `platforms` (a copy on that platform gets no
 signed with a key its copies don't trust. Fix that before publishing. Once published, a release's
 files are not replaced.
 
-Last, where the draft was made from:
+Last, where the draft was made from, which the script can't see:
 
 ```bash
 gh api 'repos/{owner}/{repo}/releases/<release-id>' --jq .target_commitish
+git fetch origin trunk
+git merge-base --is-ancestor <that commit> origin/trunk && echo "on trunk"
+git diff --stat <that commit> origin/trunk -- .github/workflows/updater-frame-studio.yml apps/frame-studio/src-tauri/tauri.conf.json
 ```
 
-It must be this release's commit on trunk. Publishing tags that commit, and runs the updater's
-workflow as it is there. A draft made from an older commit is deleted
-(`gh api -X DELETE 'repos/{owner}/{repo}/releases/<release-id>'`, after asking the user) and built
-again with step 5's `-f platform=all`: building into it keeps the old commit, and a build that
-stops early keeps the older build's installers in `latest.json`.
+It must be on trunk, and the diff must show nothing, or nothing under `plugins.updater` in the
+config. Publishing tags that commit and runs the updater's workflow as it is there, and the
+installers trust the key and ask the address that commit's config has. If either is older than
+trunk's, delete the draft (`gh api -X DELETE 'repos/{owner}/{repo}/releases/<release-id>'`, after
+asking the user) and build it again with a new run, step 5's `-f platform=all` on trunk. Building
+into it keeps the old commit, a build that stops early keeps the older build's installers in
+`latest.json`, and running an old run again builds the old commit.
 
 Offer the user the chance to install one of the draft's installers before publishing: download it
 by its asset id (`gh api 'repos/{owner}/{repo}/releases/assets/<asset-id>' -H 'Accept: application/octet-stream'`)
@@ -241,9 +247,9 @@ curl -sL https://github.com/Card-Anvil/frames/releases/download/frame-studio-upd
 ```
 
 If the run failed, installed copies aren't offered the update yet. Read why first: it stops at a
-release signed with the wrong key, at one with an installer missing from `latest.json`, and at any
-release while the updater's own `latest.json` is not 0.7.0, and running it again won't change
-that. Otherwise re-run it with
+release signed with the wrong key, at one with an installer missing from `latest.json`, at a
+0.7.0 built before it trusted the new key, and at a later release while the updater's own
+`latest.json` is not 0.7.0, and running it again won't change that. Otherwise re-run it with
 `gh api -X POST 'repos/{owner}/{repo}/actions/runs/<run-id>/rerun'`.
 
 Report the release's URL.
@@ -269,5 +275,6 @@ As `update.json`, and only that: never replace the updater's `latest.json`, whic
 follow to 0.7.0. The last good release has to be 0.7.0 or later, since the copies that ask for
 `update.json` can't take one signed with the key from before it.
 
-Copies that already updated stay on the bad build.
+Copies that already updated stay on the bad build. Don't run the bad release's updater run again:
+it would offer it once more.
 The fix ships as the next patch release, not by replacing files on this one.
