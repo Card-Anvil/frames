@@ -141,9 +141,10 @@ jobs:
           STUDIO_BASE="$(jq -r .version apps/frame-studio/src-tauri/tauri.conf.json)"
 
           # Both go into shell arithmetic below, which runs a command written into one. Only three
-          # numbers get that far.
+          # numbers get that far, and none with a zero before it, which would be read as octal.
+          number='(0|[1-9][0-9]*)'
           for base in "$KIT_BASE" "$STUDIO_BASE"; do
-            if ! [[ "$base" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            if ! [[ "$base" =~ ^$number\.$number\.$number$ ]]; then
               echo "::error::A version in packages/frame-kit/package.json or tauri.conf.json is not three numbers." >&2
               exit 1
             fi
