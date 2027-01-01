@@ -785,25 +785,27 @@
       ]
     },
     "source:packages/frame-kit/src/layout/assetPlacement.test.ts": {
-      "fingerprint": "05d260248e566a39558e5bb7c65635853df02bc3a89370e2d6939dbe999df2b6",
+      "fingerprint": "75e3486a76ef809e27a8acbf44d31b270378011cad6a08a6d4cf125d2a6ef9b8",
       "snapshot": {
-        "packages/frame-kit/src/layout/assetPlacement.test.ts": "72e23c3aaadbdb50c0cb598c7a4442c5eb6ad8712899b37e3487b92353dda944"
+        "packages/frame-kit/src/layout/assetPlacement.test.ts": "e5bb5cc5db2cf359e09cc4142e7a22c27ddd66652497bd3568d2ea0d2a845960"
       },
-      "head": "5ea9e9cf0f9b844e0bdb24cacb1f94adf6926090",
+      "head": "4704ce7e5649e27adde82ae0e212770353f10e4b",
       "outcome": "no-change",
-      "reason": "Station layouts, their badge assets and band backing are layout keys and render knobs; the psd-import skill builds frames from PSD layers and covers neither.",
-      "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
+      "reason": "A crown's nickname positions apply only to the crown that carries the nickname banner, in placeAsset (PlacementConfig.crownCarriesNickname) and in Frame Studio's preview. The skills cover importing art from a PSD and redrawing it from print; neither teaches crowns, nicknames or where they are placed.",
+      "evidence": [
+        "Changed: packages/frame-kit/src/layout/assetPlacement.test.ts at 4704ce7e5649e27adde82ae0e212770353f10e4b"
+      ]
     },
     "source:packages/frame-kit/src/layout/assetPlacement.ts": {
-      "fingerprint": "1915d3845dde5764fabf8d0f29d41bec917b1cf1e11221de5762fcb4a55f198d",
+      "fingerprint": "df2302c8822022d6f8d285d65ce7a53e49ac385c79a80bc42dd939cc79e6bb03",
       "snapshot": {
-        "packages/frame-kit/src/layout/assetPlacement.ts": "cede1e3f7ce303b81a6092a45c3a9c6af35f6c30e3e5e0fec26b4c65c121c0f4"
+        "packages/frame-kit/src/layout/assetPlacement.ts": "1392272070dc67315be46db0e1a78bb803267f44c703aa34794582c6ba569b1f"
       },
-      "head": "2fb74754bc76df0d19cb57f072789ddb06dee0f2",
+      "head": "4704ce7e5649e27adde82ae0e212770353f10e4b",
       "outcome": "no-change",
-      "reason": "Retro draws an arrow beside a transform or modal card's name and a tombstone beside the name of a card that works from the graveyard: frameAssets.tombstoneIcon, the tombstone setting and hasTombstone (contract 1.45). The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, frame effects or settings.",
+      "reason": "A crown's nickname positions apply only to the crown that carries the nickname banner, in placeAsset (PlacementConfig.crownCarriesNickname) and in Frame Studio's preview. The skills cover importing art from a PSD and redrawing it from print; neither teaches crowns, nicknames or where they are placed.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/assetPlacement.ts at 2fb74754bc76df0d19cb57f072789ddb06dee0f2"
+        "Changed: packages/frame-kit/src/layout/assetPlacement.ts at 4704ce7e5649e27adde82ae0e212770353f10e4b"
       ]
     },
     "source:packages/frame-kit/src/schema/frameAssets.ts": {
@@ -2755,27 +2757,27 @@
       ]
     },
     "source:apps/frame-studio/src/editor/lib/composite.test.ts": {
-      "fingerprint": "5a33545cb272bee85d823cd90be51112e775e840e74c474e9c51cc45471de278",
+      "fingerprint": "0af420009878a7cfce6378488d8fae5b46bcba586e5760eada2dd2b000f02d70",
       "snapshot": {
-        "apps/frame-studio/src/editor/lib/composite.test.ts": "dc3fc5dda710fc56ca41d39b0ae320ce69c5f2ecbfadd62feae3b12a662b61e2"
+        "apps/frame-studio/src/editor/lib/composite.test.ts": "185044ff8c38dcb2ee2a5b8e937332a36afe6fefe58e8204351268f4ab502ac9"
       },
-      "head": "dc6205c0302ac3881808c2056659fb1de6d967ee",
+      "head": "4704ce7e5649e27adde82ae0e212770353f10e4b",
       "outcome": "no-change",
-      "reason": "Re-recorded after merging trunk's crown cutting. This PR's hybrid condition on RenderCondition lets a sectionColors rule reach hybrids and halve a base, Retro gains a Multicolor Frame setting, and Frame Studio falls back on a shared right-half mask. psd-import already tells authors to ship no rightHalf and says nothing about sectionColors rules or render conditions, and trunk's crown guidance is untouched, so no skill guidance changes.",
+      "reason": "A crown's nickname positions apply only to the crown that carries the nickname banner, in placeAsset (PlacementConfig.crownCarriesNickname) and in Frame Studio's preview. The skills cover importing art from a PSD and redrawing it from print; neither teaches crowns, nicknames or where they are placed.",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/lib/composite.test.ts at dc6205c0302ac3881808c2056659fb1de6d967ee"
+        "Changed: apps/frame-studio/src/editor/lib/composite.test.ts at 4704ce7e5649e27adde82ae0e212770353f10e4b"
       ]
     },
     "source:apps/frame-studio/src/editor/lib/composite.ts": {
-      "fingerprint": "2773113f59ed93e2a3fd999807bf4b8a691fc176cd6fb7d81d06c1af3d23b426",
+      "fingerprint": "a98a725d427295803e30a40be35c401f8bf91f608b5c41240f37c06434009a27",
       "snapshot": {
-        "apps/frame-studio/src/editor/lib/composite.ts": "65821a14cf05049adcc1d820dafa8285915ab3bc48f29f3753c8d19ffcb55ee1"
+        "apps/frame-studio/src/editor/lib/composite.ts": "bfee67cb9f68dc1a34a6c17a2a0d6a11f6756ef76d6bceaaa7ecf25b15cb03d9"
       },
-      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "head": "4704ce7e5649e27adde82ae0e212770353f10e4b",
       "outcome": "no-change",
-      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "reason": "A crown's nickname positions apply only to the crown that carries the nickname banner, in placeAsset (PlacementConfig.crownCarriesNickname) and in Frame Studio's preview. The skills cover importing art from a PSD and redrawing it from print; neither teaches crowns, nicknames or where they are placed.",
       "evidence": [
-        "Changed: apps/frame-studio/src/editor/lib/composite.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
+        "Changed: apps/frame-studio/src/editor/lib/composite.ts at 4704ce7e5649e27adde82ae0e212770353f10e4b"
       ]
     },
     "source:apps/frame-studio/src/editor/lib/frameModel.test.ts": {
@@ -3400,15 +3402,15 @@
       ]
     },
     "source:packages/frame-kit/src/studio/edit/__fixtures__/shape3-helpers.ts": {
-      "fingerprint": "d00f31571447be31f74e792073c08a37b126cb7bf419154d980dfbd9bf5bdbb7",
+      "fingerprint": "0fc80c34e8cf43b6374b21f191abff82619e6abf7f4c42244069242504410945",
       "snapshot": {
-        "packages/frame-kit/src/studio/edit/__fixtures__/shape3-helpers.ts": "b5846b2726814e5fc4538f2b8a3119d43cee161c6212f516becc9d50a5abcce2"
+        "packages/frame-kit/src/studio/edit/__fixtures__/shape3-helpers.ts": "9676d01811f6e8df5641b73c1dbdead9b843bb2f279b6f474a54f849b1ae8fda"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "4704ce7e5649e27adde82ae0e212770353f10e4b",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's resolver follows withTransformIconSetting to the layout it is handed, so a transform layout's values can be edited. The skills cover importing art from a PSD and redrawing it from print; neither teaches the studio's source editing or layout settings.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: packages/frame-kit/src/studio/edit/__fixtures__/shape3-helpers.ts at 4704ce7e5649e27adde82ae0e212770353f10e4b"
       ]
     },
     "source:packages/frame-kit/src/studio/edit/applyEdits.test.ts": {
@@ -3472,27 +3474,27 @@
       ]
     },
     "source:packages/frame-kit/src/studio/edit/resolvePath.test.ts": {
-      "fingerprint": "2e3763705f09c0b578b7ab240136c0cabb7e6b9c8710f3e2ec27cf8b612ad1d2",
+      "fingerprint": "711b5ea0cc88a61523ad42280ffa49ec2015121d01bddc5e460aef8995612b03",
       "snapshot": {
-        "packages/frame-kit/src/studio/edit/resolvePath.test.ts": "a3052611960899747735b2ab81069cedc10d6cb8e5cf87d3162efcac3d3c16db"
+        "packages/frame-kit/src/studio/edit/resolvePath.test.ts": "cb267ad1a6b49dc5e8181c1674b09fe8c8cfca64d457a34162890333f05fa5b4"
       },
-      "head": "6dd240ee0c136b7753c06d5f5199e3fc6a04b4da",
+      "head": "4704ce7e5649e27adde82ae0e212770353f10e4b",
       "outcome": "no-change",
-      "reason": "Frame Studio's app, sidecar and frame-kit's studio export; not a source of the psd-import skill, whose PSD recipe flow is unchanged.",
+      "reason": "Frame Studio's resolver follows withTransformIconSetting to the layout it is handed, so a transform layout's values can be edited. The skills cover importing art from a PSD and redrawing it from print; neither teaches the studio's source editing or layout settings.",
       "evidence": [
-        "The diff touches the studio, its UI and its docs, not packages/frame-kit/src/cli/psd beyond one comment."
+        "Changed: packages/frame-kit/src/studio/edit/resolvePath.test.ts at 4704ce7e5649e27adde82ae0e212770353f10e4b"
       ]
     },
     "source:packages/frame-kit/src/studio/edit/resolvePath.ts": {
-      "fingerprint": "701203ae4e0ea70c9c40a485e4649fb3c0d98de02fffe53c59c108f584e1fa6a",
+      "fingerprint": "5d78830c5c5d94a10fc66a99bb3c8ff5616490de22e53f37bc7555ea8a1858f0",
       "snapshot": {
-        "packages/frame-kit/src/studio/edit/resolvePath.ts": "879c99e95e4716870ab5552eb9dbce2dc24a499323a2d50d7e35a2adf307a2c2"
+        "packages/frame-kit/src/studio/edit/resolvePath.ts": "6d476b2f9cea90d40dfde7858871887b86973062bc8f476ed03e9b19c1f9812d"
       },
-      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "head": "4704ce7e5649e27adde82ae0e212770353f10e4b",
       "outcome": "no-change",
-      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "reason": "Frame Studio's resolver follows withTransformIconSetting to the layout it is handed, so a transform layout's values can be edited. The skills cover importing art from a PSD and redrawing it from print; neither teaches the studio's source editing or layout settings.",
       "evidence": [
-        "Changed: packages/frame-kit/src/studio/edit/resolvePath.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+        "Changed: packages/frame-kit/src/studio/edit/resolvePath.ts at 4704ce7e5649e27adde82ae0e212770353f10e4b"
       ]
     },
     "source:packages/frame-kit/src/studio/edit/sourceIndex.ts": {
@@ -32022,27 +32024,27 @@
       ]
     },
     "source:packages/frame-kit/src/layout/tombstone.test.ts": {
-      "fingerprint": "f84d4d8f0a59f0f2b31a4de518fb8f38ab5b3c15782b0cbc46ac435290246ab9",
+      "fingerprint": "cd75debd7a35afdcac09b8a819c115f9a5dfade5bcf8ab6bd246345eeb2ef5cb",
       "snapshot": {
-        "packages/frame-kit/src/layout/tombstone.test.ts": "26d245dd2b2c2c1036a2fa985006dc25b25be719f9787d871c2a9edb3e83eb39"
+        "packages/frame-kit/src/layout/tombstone.test.ts": "3b26ddf6355da5bf7d0830748bab15200c1b18dfaecf660f3561e01df89be232"
       },
-      "head": "d1b447252a12bd6dbe60041b2c3cfbce74229eb3",
+      "head": "4704ce7e5649e27adde82ae0e212770353f10e4b",
       "outcome": "no-change",
-      "reason": "The tombstone is told by rules that work from the graveyard, with no keyword list; no skill covers rules text matching",
+      "reason": "The graveyard rule's longer form stays inside one clause: it stops at a comma or a semicolon too. The skills cover importing art from a PSD and redrawing it from print; neither teaches the tombstone or the rules it is told by.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/tombstone.test.ts at d1b447252a12bd6dbe60041b2c3cfbce74229eb3"
+        "Changed: packages/frame-kit/src/layout/tombstone.test.ts at 4704ce7e5649e27adde82ae0e212770353f10e4b"
       ]
     },
     "source:packages/frame-kit/src/layout/tombstone.ts": {
-      "fingerprint": "1c95f178005ab9a024e979b65f93949efa5d9281328fe618b2bcff697f412d25",
+      "fingerprint": "3d9a29a183a713eb30ee40962705532c80c02a497d9d818f2eadf3b57d06a78b",
       "snapshot": {
-        "packages/frame-kit/src/layout/tombstone.ts": "573108931b5afa424c3f250c8c3a9f55d2713b3762b0fa40fb46ae5d1004d360"
+        "packages/frame-kit/src/layout/tombstone.ts": "0f75c6fdcfacc00ebf3542fadcea6c484ff0b2747163b944c827f9189a9b89e4"
       },
-      "head": "d1b447252a12bd6dbe60041b2c3cfbce74229eb3",
+      "head": "4704ce7e5649e27adde82ae0e212770353f10e4b",
       "outcome": "no-change",
-      "reason": "The tombstone is told by rules that work from the graveyard, with no keyword list; no skill covers rules text matching",
+      "reason": "The graveyard rule's longer form stays inside one clause: it stops at a comma or a semicolon too. The skills cover importing art from a PSD and redrawing it from print; neither teaches the tombstone or the rules it is told by.",
       "evidence": [
-        "Changed: packages/frame-kit/src/layout/tombstone.ts at d1b447252a12bd6dbe60041b2c3cfbce74229eb3"
+        "Changed: packages/frame-kit/src/layout/tombstone.ts at 4704ce7e5649e27adde82ae0e212770353f10e4b"
       ]
     },
     "source:packages/frame-retro/src/regular/icons/arrowDown.png": {
