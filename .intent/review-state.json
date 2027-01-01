@@ -21385,16 +21385,14 @@
       ]
     },
     "source:packages/frame-m15/src/flip/config.ts": {
-      "fingerprint": "720c4e6ca441866dac891022e22dcb16d1da5c60dab8a1035b945eb709e6f323",
+      "fingerprint": "aa0c983b589f436c779b2db33b48ad0dfe3c7de59aa5e3a6b765dbd858947f29",
       "snapshot": {
-        "packages/frame-m15/src/flip/config.ts": "4f41d4529cc2f614c0ce8f906913f3b61200b74817e8e10955b4bc0988c58e67"
+        "packages/frame-m15/src/flip/config.ts": "5d4389ab7993301d41c82e4e1374d1579f10b765fc6359e8603a39b378f59dc3"
       },
-      "head": "35839f93062701e3b1c93ca9641680ad0c5d6229",
+      "head": "957b0e3ff12a7d01fea040b09703ce0996f7c5f3",
       "outcome": "no-change",
-      "reason": "Text boxes placed and sized as print sets them, over trunk's crown and icon changes, with the layouts that follow the name and type line kept in step and the color indicator given its size. The skills cover importing art from a PSD and redrawing it from print; neither teaches where a layout's text boxes go.",
-      "evidence": [
-        "Changed: packages/frame-m15/src/flip/config.ts at 35839f93062701e3b1c93ca9641680ad0c5d6229"
-      ]
+      "reason": "Drops the fixed width that held a flip card's second type line short of the plate: both type lines now have the whole bar, and the app stops a line before the plate on a face that has a power and toughness. A number in the frame's own layout: the skills describe how a frame is authored, not a built-in frame's boxes.",
+      "evidence": ["Changed: packages/frame-m15/src/flip/config.ts at 957b0e3"]
     },
     "source:packages/frame-m15/src/flip/g.png": {
       "fingerprint": "66b82ce70e5d7c072fccae4448c068a8ceba7f4bd3ee5776c0f0507b59ba2855",
@@ -32215,6 +32213,18 @@
       "reason": "Text boxes placed and sized as print sets them, over trunk's crown and icon changes, with the layouts that follow the name and type line kept in step and the color indicator given its size. The skills cover importing art from a PSD and redrawing it from print; neither teaches where a layout's text boxes go.",
       "evidence": [
         "Changed: packages/frame-borderless/src/saga/transform/config.ts at 35839f93062701e3b1c93ca9641680ad0c5d6229"
+      ]
+    },
+    "source:packages/frame-borderless-source-material/src/turned/config.ts": {
+      "fingerprint": "1ae07b67ab7b349c6fc82aa4b2e7c5fa12c914302e44aef4375e1c43c640fbc4",
+      "snapshot": {
+        "packages/frame-borderless-source-material/src/turned/config.ts": "562907ab2bb5c958361114eb4b61fe50594c423990f339b29afc1c9ae52b636f"
+      },
+      "head": "957b0e3ff12a7d01fea040b09703ce0996f7c5f3",
+      "outcome": "no-change",
+      "reason": "Widens a flip card's second type line from 1950 to the first face's 2500: the app stops either line before a power and toughness that is there, and a face without them has the whole line. A number in the frame's own layout: the skills describe how a frame is authored, not a built-in frame's boxes.",
+      "evidence": [
+        "Changed: packages/frame-borderless-source-material/src/turned/config.ts at 957b0e3"
       ]
     }
   }
