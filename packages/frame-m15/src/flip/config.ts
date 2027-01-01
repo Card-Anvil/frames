@@ -10,6 +10,9 @@ const { mana, title, type } = regularLayoutConfig.boxes;
 // Each face is a name bar, its rules, and a type bar that ends in a plate for
 // the power and toughness. The first is upright at the top of the card, and
 // the second is the same upside down at its foot, with the art between them.
+//
+// A type line has the whole bar, which a face with no power and toughness
+// leaves it: the app stops it short of the plate on a face that has one.
 const boxes: CardBoxes = {
   art: { x: 376, y: 1385, width: 2512, height: 1360 },
   mana: { ...mana, y: 314 },
@@ -31,8 +34,7 @@ const secondFaceBoxes: SecondFaceBoxes = {
   rotation: 180,
   title: { ...title, y: 326 + FOOT },
   rules: { x: 390, y: 562 + FOOT, width: 2471, height: 508, fontSize: 108 },
-  // Stops short of the plate, with no set symbol before it to stop at.
-  type: { ...type, y: 1165 + FOOT, width: 2064 },
+  type: { ...type, y: 1165 + FOOT },
   pt: { x: 2570, y: 1106 + FOOT, width: 370, height: 254, fontSize: 116 },
   ptImage: { x: 2500, y: 1096 + FOOT },
 };
