@@ -428,12 +428,12 @@ const flipSecondFaceBoxes: SecondFaceBoxes = {
     outlineWidth: 41,
     verticalAlign: "top",
   },
-  // Stops short of the power and toughness beside it: with no set symbol on
-  // this face to shrink away from, the box's own width is the limit.
+  // The whole line, as the first face has: the app stops it short of the
+  // power and toughness beside it on a face that has them.
   type: {
     x: 394,
     y: 1384,
-    width: 1950,
+    width: 2500,
     height: 144,
     fontSize: 101,
     color: "white",
