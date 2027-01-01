@@ -6,7 +6,8 @@
 //   pnpm --filter frame-studio updater:keys --secrets   also give it to GitHub, for release builds
 //
 // Back up the key file and its password (both in ~/.tauri). Lose them and installed copies can't
-// be updated: a new key means everyone reinstalls by hand.
+// be updated. Changing the key takes a release signed with the old one that trusts the new one:
+// see "Updates and the key that signs them" in AGENTS.md before making another.
 
 import { spawnSync, type SpawnSyncOptions } from "node:child_process";
 import { randomBytes } from "node:crypto";
