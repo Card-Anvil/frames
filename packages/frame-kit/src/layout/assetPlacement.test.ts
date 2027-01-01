@@ -28,7 +28,7 @@ describe("placeAsset", () => {
     ).toEqual({ kind: "at", at: { x: 300, y: 40 } });
   });
 
-  it("moves the crown when the card has a nickname", () => {
+  it("moves the crown that carries the nickname", () => {
     const crownConfig = {
       x: 192,
       y: 220,
@@ -36,12 +36,15 @@ describe("placeAsset", () => {
       nicknameCrownY: 90,
     };
     expect(
-      placeAsset("crown.nickname", { crownConfig, hasNickname: true }),
+      placeAsset("crown.nickname", {
+        crownConfig,
+        crownCarriesNickname: true,
+      }),
     ).toEqual({
       kind: "at",
       at: { x: 210, y: 90 },
     });
-    // Without a nickname the plain position still applies.
+    // The plain crown keeps the plain position, nickname or not.
     expect(placeAsset("crown.base", { crownConfig })).toEqual({
       kind: "at",
       at: { x: 192, y: 220 },

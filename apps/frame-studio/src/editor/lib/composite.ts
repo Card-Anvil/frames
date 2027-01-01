@@ -243,6 +243,30 @@ export function composite(input: CompositeInput): CompositeResult {
     isLegendary: shape.isLegendary,
   });
   const hasNickname = wanted.nickname;
+
+  /** A banner colour is one token, or two halves for a two-colour card. */
+  const halves = (colors: BannerColors): FrameColorToken[] =>
+    Array.isArray(colors) ? colors : [colors];
+
+  // A frame whose crown art already includes the nickname needs no separate
+  // plate, and it is that crown the nickname positions are for: the same
+  // tests the renderer makes.
+  const crown = decided.crown ?? kitLayout.crownColors(details, shape);
+  const crownCarriesNickname =
+    hasNickname &&
+    wanted.crown &&
+    halves(crown).some(
+      (color) =>
+        kitLayout.resolveCrownAsset(assets, color, {
+          nickname: true,
+          useUBCrowns,
+        }) !==
+        kitLayout.resolveCrownAsset(assets, color, {
+          nickname: false,
+          useUBCrowns,
+        }),
+    );
+
   const crownAt = (key: string) =>
     asRecord(atPath(payload.frame, [...layoutPath, key])) as
       | PlacementConfig["crownConfig"]
@@ -254,12 +278,8 @@ export function composite(input: CompositeInput): CompositeResult {
       crownAt("crownConfig"),
     nicknameConfig: numbersAt(...layoutPath, "nicknameConfig"),
     ...(boxSlot ? { ptImage: numbersAt(...boxSlot.path, "ptImage") } : {}),
-    hasNickname,
+    crownCarriesNickname,
   };
-
-  /** A banner colour is one token, or two halves for a two-colour card. */
-  const halves = (colors: BannerColors): FrameColorToken[] =>
-    Array.isArray(colors) ? colors : [colors];
 
   const addDecoration = (
     id: string,
@@ -283,7 +303,6 @@ export function composite(input: CompositeInput): CompositeResult {
     addDecoration("black", assets.black, borderColor ?? undefined);
   }
 
-  const crown = decided.crown ?? kitLayout.crownColors(details, shape);
   if (wanted.crown) {
     for (const color of halves(crown)) {
       addDecoration(
@@ -303,22 +322,6 @@ export function composite(input: CompositeInput): CompositeResult {
       }
     }
   }
-
-  // A frame whose crown art already includes the nickname needs no separate
-  // plate — the same test the renderer makes.
-  const crownCarriesNickname =
-    wanted.crown &&
-    halves(crown).some(
-      (color) =>
-        kitLayout.resolveCrownAsset(assets, color, {
-          nickname: true,
-          useUBCrowns,
-        }) !==
-        kitLayout.resolveCrownAsset(assets, color, {
-          nickname: false,
-          useUBCrowns,
-        }),
-    );
 
   if (hasNickname && !crownCarriesNickname) {
     for (const color of halves(

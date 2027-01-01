@@ -22,8 +22,13 @@ export interface PlacementConfig {
   readonly crownConfig?: CrownRenderConfig | undefined;
   readonly nicknameConfig?: NicknameRenderConfig | undefined;
   readonly ptImage?: { readonly x: number; readonly y: number } | undefined;
-  /** Whether the card being previewed has a nickname; moves the crown. */
-  readonly hasNickname?: boolean;
+  /**
+   * Whether the crown drawn is the one that carries the nickname banner
+   * (`crown.nickname`): it is that art `nicknameCrownX`, `nicknameCrownY` and
+   * `nyxInsertNicknameY` place. A nicknamed card drawn with its plain crown,
+   * as under `useNicknameCrown` off, keeps the plain position.
+   */
+  readonly crownCarriesNickname?: boolean;
 }
 
 export interface Placed {
@@ -91,7 +96,7 @@ export function placeAsset(
 
     case "crown": {
       const crown = config.crownConfig ?? defaultCrownConfig;
-      const nicknamed = config.hasNickname === true;
+      const nicknamed = config.crownCarriesNickname === true;
       const x = (nicknamed ? crown.nicknameCrownX : undefined) ?? crown.x;
       const y = (nicknamed ? crown.nicknameCrownY : undefined) ?? crown.y;
 

@@ -329,22 +329,31 @@ describe("decorations are derived from the card", () => {
     expect(layers.some((l) => l.id.startsWith("nickname"))).toBe(false);
   });
 
-  it("moves the crown when the card is nicknamed", () => {
-    const { layers } = run(
-      { colors: ["w"], isLegendary: true },
-      { nickname: "The Fallen" },
-      {
-        crownConfig: {
-          x: 192,
-          y: 220,
-          nicknameCrownX: 210,
-          nicknameCrownY: 90,
-        },
-      },
-    );
-    expect(layers.find((l) => l.id.startsWith("crown"))?.placement).toEqual({
+  // The nickname position is the crown's that carries the banner: a plain
+  // crown stays where it is, whatever the card is called.
+  it("moves the crown that carries the nickname", () => {
+    const crownConfig = {
+      x: 192,
+      y: 220,
+      nicknameCrownX: 210,
+      nicknameCrownY: 90,
+    };
+    const crownAt = (crown: Record<string, unknown>) =>
+      run(
+        { colors: ["w"], isLegendary: true },
+        { nickname: "The Fallen" },
+        { crownConfig, frameAssets: { base: { w: "/w.png" }, crown } },
+      ).layers.find((l) => l.id.startsWith("crown"))?.placement;
+
+    expect(
+      crownAt({
+        base: { w: "/crown.png" },
+        nickname: { w: "/crown-nick.png" },
+      }),
+    ).toEqual({ kind: "at", at: { x: 210, y: 90 } });
+    expect(crownAt({ base: { w: "/crown.png" } })).toEqual({
       kind: "at",
-      at: { x: 210, y: 90 },
+      at: { x: 192, y: 220 },
     });
   });
 });
