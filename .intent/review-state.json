@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "baseline": "63d3d69eb39fd46ec363d354a41cc603676a863c",
+  "baseline": "062a5dfeee51f96a566441c0200de5a6f51f2d7d",
   "items": {
     "skill:packages/frame-kit/skills/psd-import/SKILL.md": {
-      "fingerprint": "b5a814f3b4ceb876e1f71afb169e6b2f201281a13c8b48f3532724b3b0aab987",
+      "fingerprint": "d3f963b81ddadd20d3f57a775c358591f521c8786150fc4779bbfeb65d8e16f8",
       "snapshot": {
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
-        "packages/frame-kit/skills/psd-import/SKILL.md": "33fd3d8c0c3aa8f1fdad2216658a8d98776ff08c041d2a150661f0724c893559",
+        "packages/frame-kit/skills/psd-import/SKILL.md": "8653ae06a0c730d3e65bca98655c78aa1bf9a32ad4c33ee076ed667b8313459c",
         "packages/frame-kit/skills/psd-import/references/recipe.md": "9bb07a07628a7064d06b0ccc4e87c05613dd17c375751955582f8878d6bed889",
         "packages/frame-kit/src/cli/psd/assets.test.ts": "8371ab920d4a9f279685a50f93a7a31ea26cbe36a4dc7ff3db1788f922f5f5eb",
         "packages/frame-kit/src/cli/psd/assets.ts": "c2dfea421eeb27d0c838e1c2499e02a612d1f4eb129d2e7117eb2f6bce08b510",
@@ -18,23 +18,23 @@
         "packages/frame-kit/src/cli/psd/recipe.ts": "346f1f5336661f92d1c028e4717e029d85e39e9b2c02f08244a03b3b03dd597b",
         "packages/frame-kit/src/layout/frameLayers.ts": "068f69a7f01061b8b931a810a22f427afbf4851e41509dfba419206736d01f3a"
       },
-      "head": "5cd4fe77619ef02cb1c123618a4bf5bba45eb445",
+      "head": "062a5dfeee51f96a566441c0200de5a6f51f2d7d",
       "outcome": "no-change",
-      "reason": "Release frame-kit 0.18.0: version and library_version stamped. The guidance was reviewed on each pull request that changed its sources. Frame Studio 0.6.0: tauri.conf.json's version raised. No skill describes Frame Studio's version.",
+      "reason": "Release frame-kit 0.19.0: version and library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
       "evidence": [
-        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 5cd4fe77619ef02cb1c123618a4bf5bba45eb445"
+        "Changed: packages/frame-kit/skills/psd-import/SKILL.md at 062a5dfeee51f96a566441c0200de5a6f51f2d7d"
       ]
     },
     "planning:_artifacts": {
-      "fingerprint": "42b48f8d6f688f0451808da720d5d240e724a6e838a2cf0c31a4194674f8bb30",
+      "fingerprint": "d1982621d7ae4e1438fb8282b344d108d6ba680b8e1e7e0e5fffb8f8d55a721c",
       "snapshot": {
         "_artifacts/domain_map.yaml": "3b8090731fd8276ebcd564719eb14b05311fe2da96193db43ed526eb825609d4",
         "_artifacts/skill_spec.md": "43aeebf633ede058517f6e1b8ea6aa788522fc730cf775017eb8a9d04e5e061b",
         "_artifacts/skill_tree.yaml": "a14437103c286ac5633200ff6119a1d22da5992efd9931240497ae2ec4f1236f",
         "packages/frame-kit/extendscript/psd-export.jsx": "92bde93c84f5d8a463ed4b2fcc968815a4d722e324761e7af74deefd1f8d3c52",
-        "packages/frame-kit/skills/psd-import/SKILL.md": "33fd3d8c0c3aa8f1fdad2216658a8d98776ff08c041d2a150661f0724c893559",
+        "packages/frame-kit/skills/psd-import/SKILL.md": "8653ae06a0c730d3e65bca98655c78aa1bf9a32ad4c33ee076ed667b8313459c",
         "packages/frame-kit/skills/psd-import/references/recipe.md": "9bb07a07628a7064d06b0ccc4e87c05613dd17c375751955582f8878d6bed889",
-        "packages/frame-kit/skills/redraw-from-print/SKILL.md": "85137ef5c7e734a7f81dda363066dd4ea7d21c3e5f3e9de66656daeba613b6a0",
+        "packages/frame-kit/skills/redraw-from-print/SKILL.md": "949aea9f2e3c6df6a46b6c6d6957c25f3af1f08ab43b2662168b40f6ea17053b",
         "packages/frame-kit/skills/redraw-from-print/references/textures.md": "9b78d171ac711d4125f3c63d9381463ee64691cc2b13e9a4a8c3aac4075b695f",
         "packages/frame-kit/skills/redraw-from-print/scripts/compare.py": "753df968d26e5fd3df6f904ce8ff2f54a90dcd749f919870126040dfe9b2b51d",
         "packages/frame-kit/skills/redraw-from-print/scripts/outline.py": "77282621ff99c5673ed2330b80c79250030b5a228b17f9173fe597b666cc89ea",
@@ -54,11 +54,11 @@
         "packages/frame-m15/src/planar/layouts.ts": "6fabfc0ba91c740ac08d4e59b384862b44d6f9dc561ac8adcebcd10f10913461",
         "packages/frame-oversized/src/index.ts": "98a40466c0f2906ed563624732c0fd4f3f16ca3a873d90eb55d20c3bfb6b5d54"
       },
-      "head": "7992492830f3bcb4156f04f853127b488842512b",
+      "head": "062a5dfeee51f96a566441c0200de5a6f51f2d7d",
       "outcome": "no-change",
-      "reason": "Adds three things a frame's settings can say (useLegendaryCrown, a layout's transformIcon, and optionImages and cardOnly on a setting) with helpers to author and read them. Neither skill covers template settings or transform icons: one imports a PSD's art, the other redraws art from print.",
+      "reason": "Release frame-kit 0.19.0: version and library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts at 7992492830f3bcb4156f04f853127b488842512b"
+        "Changed: packages/frame-kit/skills/psd-import/SKILL.md, packages/frame-kit/skills/redraw-from-print/SKILL.md at 062a5dfeee51f96a566441c0200de5a6f51f2d7d"
       ]
     },
     "source:.prettierignore": {
@@ -25608,9 +25608,9 @@
       ]
     },
     "skill:packages/frame-kit/skills/redraw-from-print/SKILL.md": {
-      "fingerprint": "1ec0cf311836dbbf2d59f461ce72f7ce2ab926ea7ef1367e2766180610ba5765",
+      "fingerprint": "895254e997fdf385a2b82cbdef47a201b3182d73be512aa2eb2de1aa9c699ac0",
       "snapshot": {
-        "packages/frame-kit/skills/redraw-from-print/SKILL.md": "85137ef5c7e734a7f81dda363066dd4ea7d21c3e5f3e9de66656daeba613b6a0",
+        "packages/frame-kit/skills/redraw-from-print/SKILL.md": "949aea9f2e3c6df6a46b6c6d6957c25f3af1f08ab43b2662168b40f6ea17053b",
         "packages/frame-kit/skills/redraw-from-print/references/textures.md": "9b78d171ac711d4125f3c63d9381463ee64691cc2b13e9a4a8c3aac4075b695f",
         "packages/frame-kit/skills/redraw-from-print/scripts/compare.py": "753df968d26e5fd3df6f904ce8ff2f54a90dcd749f919870126040dfe9b2b51d",
         "packages/frame-kit/skills/redraw-from-print/scripts/outline.py": "77282621ff99c5673ed2330b80c79250030b5a228b17f9173fe597b666cc89ea",
@@ -25621,11 +25621,11 @@
         "packages/frame-m15/src/planar/layouts.ts": "6fabfc0ba91c740ac08d4e59b384862b44d6f9dc561ac8adcebcd10f10913461",
         "packages/frame-oversized/src/index.ts": "98a40466c0f2906ed563624732c0fd4f3f16ca3a873d90eb55d20c3bfb6b5d54"
       },
-      "head": "7992492830f3bcb4156f04f853127b488842512b",
+      "head": "062a5dfeee51f96a566441c0200de5a6f51f2d7d",
       "outcome": "no-change",
-      "reason": "Adds three things a frame's settings can say (useLegendaryCrown, a layout's transformIcon, and optionImages and cardOnly on a setting) with helpers to author and read them. Neither skill covers template settings or transform icons: one imports a PSD's art, the other redraws art from print.",
+      "reason": "Release frame-kit 0.19.0: version and library_version stamped. The guidance was reviewed on each pull request that changed its sources.",
       "evidence": [
-        "Changed: packages/frame-kit/src/schema/frame.ts at 7992492830f3bcb4156f04f853127b488842512b"
+        "Changed: packages/frame-kit/skills/redraw-from-print/SKILL.md at 062a5dfeee51f96a566441c0200de5a6f51f2d7d"
       ]
     },
     "source:packages/frame-m15/src/scheme/config.ts": {
