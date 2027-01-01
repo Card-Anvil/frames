@@ -181,12 +181,20 @@ Rules for the app:
     updates twice.
 
   0.7.0 is signed with the old key and trusts the new one, which is what lets it stand between
-  them. **Never build or publish 0.7.0 again** once the secrets hold the new key, and never replace
-  its files: `latest.json` points at them. The workflow stops at a release signed with a key its
-  copies don't trust, at one with an installer missing, and at a later release published before
-  0.7.0 is what older copies are offered. To change the key again, do the same with one more stop:
-  a new file name in `endpoints`, a release signed with the old key that trusts the new one, then
-  the secrets, and teach the script the new stop.
+  them. Once it is published, **never build 0.7.0 again, never set it back to a draft and never
+  replace its files**: `latest.json` points at them, a draft's files can't be downloaded, and a
+  build now would be signed with a key older copies don't trust. The workflow stops at a release
+  signed with a key its copies don't trust, at one with an installer missing, at a 0.7.0 from
+  before it trusted the new key, and at a later release published before 0.7.0 is what older
+  copies are offered. It leaves `update.json` be when that already offers a newer release. To
+  change the key again, do the same with one more stop: a new file name in `endpoints`, a release
+  signed with the old key that trusts the new one, then the secrets, and teach the script the new
+  stop.
+
+  Publishing a draft runs the updater's workflow **as it is at the commit the draft was made
+  from**, not as it is on trunk. A draft from before a change to that workflow, or to what the app
+  trusts and asks for, is deleted and built again, never built into: a build that stops early
+  leaves the older build's installers in its `latest.json`.
 
 - **It releases with frame-kit, from one workflow** (see [Releasing](#releasing)): the Release
   workflow's pull request sets the version in `apps/frame-studio/src-tauri/tauri.conf.json`, and

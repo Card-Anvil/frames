@@ -183,8 +183,31 @@ gh api 'repos/{owner}/{repo}/releases/assets/<asset-id>' -H 'Accept: application
 jq '{version, platforms: (.platforms | keys)}' <scratch dir>/latest.json
 ```
 
-`version` must be `<version>`, and `platforms` must cover `windows-x86_64`, `darwin-aarch64`,
-`darwin-x86_64` and `linux-x86_64`. A platform missing from it gets no update.
+`version` must be `<version>`. Then have the script that runs after publishing read it now, while
+a build can still be added to the draft:
+
+```bash
+gh release download frame-studio-updater --pattern latest.json --output <scratch dir>/offered.json
+node apps/frame-studio/scripts/update-files.ts --tag frame-studio@v<version> \
+  --made <scratch dir>/latest.json --offered <scratch dir>/offered.json --out <scratch dir>/update-files
+```
+
+It writes only to that folder. It says which files the updater's release would get, or why it
+wouldn't: an installer missing from `platforms` (a copy on that platform gets no update), or one
+signed with a key its copies don't trust. Fix that before publishing. Once published, a release's
+files are not replaced.
+
+Last, where the draft was made from:
+
+```bash
+gh api 'repos/{owner}/{repo}/releases/<release-id>' --jq .target_commitish
+```
+
+It must be this release's commit on trunk. Publishing tags that commit, and runs the updater's
+workflow as it is there. A draft made from an older commit is deleted
+(`gh api -X DELETE 'repos/{owner}/{repo}/releases/<release-id>'`, after asking the user) and built
+again with step 5's `-f platform=all`: building into it keeps the old commit, and a build that
+stops early keeps the older build's installers in `latest.json`.
 
 Offer the user the chance to install one of the draft's installers before publishing: download it
 by its asset id (`gh api 'repos/{owner}/{repo}/releases/assets/<asset-id>' -H 'Accept: application/octet-stream'`)
@@ -218,13 +241,18 @@ curl -sL https://github.com/Card-Anvil/frames/releases/download/frame-studio-upd
 ```
 
 If the run failed, installed copies aren't offered the update yet. Read why first: it stops at a
-release signed with the wrong key or with an installer missing from `latest.json`, and running it
-again won't change that. Otherwise re-run it with
+release signed with the wrong key, at one with an installer missing from `latest.json`, and at any
+release while the updater's own `latest.json` is not 0.7.0, and running it again won't change
+that. Otherwise re-run it with
 `gh api -X POST 'repos/{owner}/{repo}/actions/runs/<run-id>/rerun'`.
 
 Report the release's URL.
 
 ## 8. If a bad build went out
+
+**Not for 0.7.0.** Every older copy is sent to its files, and a draft's files can't be downloaded:
+leave it published, whatever is wrong with it, and tell the user. See "Updates and the key that
+signs them" in `AGENTS.md`.
 
 Setting the release back to a draft
 (`gh api -X PATCH 'repos/{owner}/{repo}/releases/<release-id>' -F draft=true`) takes it off the

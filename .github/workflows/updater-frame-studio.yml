@@ -17,6 +17,11 @@ on:
 permissions:
   contents: write
 
+# One at a time: two releases published together would each replace the other's files.
+concurrency:
+  group: frame-studio-updater
+  cancel-in-progress: false
+
 jobs:
   publish:
     name: Point the updater at ${{ github.event.release.tag_name }}
@@ -49,17 +54,26 @@ jobs:
               --title "Frame Studio updates" \
               --notes "Where installed copies of Frame Studio look for updates. Not a release to download."
 
+      # Only what is there is downloaded, so a download that fails stops the run and is not read
+      # as a file the updater's release doesn't have.
       - name: Make the update files
         run: |
-          gh release download "$UPDATER" --pattern latest.json --output "$RUNNER_TEMP/offered.json" || true
+          there=$(gh release view "$UPDATER" --json assets --jq '.assets[].name')
+          for name in latest update; do
+            if grep -qxF "$name.json" <<< "$there"; then
+              gh release download "$UPDATER" --pattern "$name.json" --output "$RUNNER_TEMP/$name-there.json"
+            fi
+          done
           node apps/frame-studio/scripts/update-files.ts --tag "$TAG" \
-            --made "$RUNNER_TEMP/made.json" --offered "$RUNNER_TEMP/offered.json" \
-            --out "$RUNNER_TEMP/update-files"
+            --made "$RUNNER_TEMP/made.json" --offered "$RUNNER_TEMP/latest-there.json" \
+            --current "$RUNNER_TEMP/update-there.json" --out "$RUNNER_TEMP/update-files"
 
-      # update.json first: the copies that ask for it are the ones waiting for this release.
+      # update.json first: the copies that ask for it are the ones waiting for this release. It is
+      # not made when it already offers a newer release.
       - name: Put them on the updater's release
         run: |
-          gh release upload "$UPDATER" "$RUNNER_TEMP/update-files/update.json" --clobber
-          if [ -f "$RUNNER_TEMP/update-files/latest.json" ]; then
-            gh release upload "$UPDATER" "$RUNNER_TEMP/update-files/latest.json" --clobber
-          fi
+          for name in update latest; do
+            if [ -f "$RUNNER_TEMP/update-files/$name.json" ]; then
+              gh release upload "$UPDATER" "$RUNNER_TEMP/update-files/$name.json" --clobber
+            fi
+          done
