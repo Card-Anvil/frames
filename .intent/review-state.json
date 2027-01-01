@@ -32166,6 +32166,18 @@
       "evidence": [
         "Changed: packages/frame-retro/src/regular/icons/arrowUpDownTombstone.png at 9dc2c8ed687ac415dafd3a1949031f333add11f9"
       ]
+    },
+    "source:.github/workflows/original-wordings.yml": {
+      "fingerprint": "b1e389c8e7f49029a6d1c2315f25bc7f0e4774cc1aea1917d524a63a80147f7c",
+      "snapshot": {
+        ".github/workflows/original-wordings.yml": "7ec5d2907895c12fb79a5d9b188c234d5da1b13d92eeec9017bba592a02a1258"
+      },
+      "head": "d99046f76e84f4149bae2cc67cbec21145ec2eb2",
+      "outcome": "no-change",
+      "reason": "A scheduled workflow that builds a data file on the card-data branch; it changes nothing a frame author does or reads",
+      "evidence": [
+        "Changed: .github/workflows/original-wordings.yml at d99046f76e84f4149bae2cc67cbec21145ec2eb2"
+      ]
     }
   }
 }
