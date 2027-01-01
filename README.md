@@ -24,8 +24,10 @@ Two records go into it:
   cards became today's ("Creature — Elf Druid" for a card printed "Summon Elves"), and whole
   sets were given other cards' text. The file of 2023 still has both. The builder takes a
   printing's type line from it, and falls back on its text where today's is missing or was left
-  out. It holds every printed text of that day, so a printing whose text MTGJSON later drops
-  still has one. `archive.py` made it; its docstring says how.
+  out. It holds the printed texts of that day that can be trusted, so a printing whose text
+  MTGJSON later drops still has one: those that differed from the card's own text then, and
+  those that were the card's own where the printing is recent or a later copy of MTGJSON
+  recorded the same. `archive.py` made it; its docstring says how.
 
 ### The table
 

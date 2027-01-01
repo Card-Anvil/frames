@@ -2,6 +2,7 @@
 
 import unittest
 
+import archive
 import build
 
 
@@ -252,19 +253,37 @@ class BrokenSymbols(unittest.TestCase):
         self.assertIsNone(build.broken("{3}, {T}: Add {C}. Go to it.", self.SYMBOLS))
 
 
-class OfALaterDay(unittest.TestCase):
-    def test_the_battlefield_and_exile_came_with_magic_2010(self):
-        self.assertTrue(build.of_a_later_day("When this enters the battlefield, draw.", "2003-07-28"))
-        self.assertTrue(build.of_a_later_day("You may exile target creature.", "2009-07-16"))
-        self.assertFalse(build.of_a_later_day("When this enters the battlefield, draw.", "2009-07-17"))
+class Archive(unittest.TestCase):
+    OWN = "When this creature enters the battlefield, draw a card."
 
-    def test_older_words_are_of_their_day(self):
-        self.assertFalse(build.of_a_later_day("When this comes into play, draw.", "2003-07-28"))
-        self.assertFalse(build.of_a_later_day("Remove target creature from the game.", "1994-01-01"))
+    def kept(self, released: str, original: str, witness: list[dict] | None = None) -> dict:
+        found = archive.archive(
+            [row(released=released, text=self.OWN, original=original, originalType="Creature - Elf")],
+            {},
+            witness,
+        )
+        return found["printings"]["00000000-0000-0000-0000-000000000001"]["Test Card"]
 
-    def test_a_card_s_name_and_reminder_text_are_not_read(self):
-        self.assertFalse(build.of_a_later_day("Exile Ward comes into play tapped.", "2003-07-28"))
-        self.assertFalse(build.of_a_later_day("Phasing (It leaves the battlefield.)", "1997-01-01"))
+    def test_a_text_that_was_not_the_card_s_own_is_kept(self):
+        self.assertEqual(
+            self.kept("2003-07-28", "When this comes into play, draw a card.")["text"],
+            "When this comes into play, draw a card.",
+        )
+
+    def test_the_card_s_own_text_is_no_record_of_an_old_printing(self):
+        self.assertNotIn("text", self.kept("2003-07-28", self.OWN))
+        # Its type line is kept all the same.
+        self.assertEqual(self.kept("2003-07-28", self.OWN)["type"], "Creature - Elf")
+
+    def test_it_is_kept_for_a_printing_of_the_record_s_own_day(self):
+        self.assertEqual(self.kept("2022-06-10", self.OWN)["text"], self.OWN)
+
+    def test_it_is_kept_where_a_later_record_says_the_same(self):
+        same = [row(original=self.OWN.replace("draw", " draw"))]
+        other = [row(original="When this comes into play, draw a card.")]
+        self.assertEqual(self.kept("2015-07-17", self.OWN, same)["text"], self.OWN)
+        self.assertNotIn("text", self.kept("2015-07-17", self.OWN, other))
+        self.assertNotIn("text", self.kept("2015-07-17", self.OWN, [row(original=None)]))
 
 
 class Lost(unittest.TestCase):

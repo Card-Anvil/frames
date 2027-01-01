@@ -39,8 +39,6 @@ VERSION = 1
 ID_LENGTH = 8
 # Bloomburrow, the first set printed with "enters" for "enters the battlefield".
 ENTERS_SINCE = "2024-08-02"
-# Magic 2010, the first set printed with "the battlefield" and "exile".
-BATTLEFIELD_SINCE = "2009-07-17"
 # Eighth Edition, the first printed with the modern frame. Older printings were worded so
 # differently from today's text that likeness to it says little.
 MODERN_SINCE = "2003-07-28"
@@ -301,17 +299,6 @@ def younger_than_its_printing(printed: str, released: str) -> bool:
         re.search(r"\b(?:When|Whenever|As) [^.,\n]*?\benters?\b(?! the battlefield)", rules)
         or re.search(r"\b[Tt]his [A-Za-z]+ enters?\b(?! the battlefield)", rules)
     )
-
-
-def of_a_later_day(printed: str, released: str) -> bool:
-    """Whether a text of the record of 2023 is worded as no card of its printing's day was:
-    "the battlefield" and "exile" came with Magic 2010. That record gives many an old
-    printing the card's own text of 2023, which is no wording of the printing's. Asked only
-    of that record: today's is told apart from the card's own text by other means."""
-    if released >= BATTLEFIELD_SINCE:
-        return False
-    rules = re.sub(r"\([^)]*\)", " ", printed)
-    return bool(re.search(r"\bbattlefield\b|\bexile[sd]?\b", rules))
 
 
 def type_words(line: str) -> set[str]:
@@ -613,7 +600,7 @@ def build(
             older_text, older_decision, older_likeness = printed_text(face, older, index)
             if older_decision == "same as today's":
                 text, decision, likeness = None, older_decision, 1.0
-            elif older_decision == "kept" and not of_a_later_day(older_text, row["released"]):
+            elif older_decision == "kept":
                 text, decision, likeness = older_text, "kept", older_likeness
                 decisions["kept, from the 2023 record"] += 1
         if key in replaced:
