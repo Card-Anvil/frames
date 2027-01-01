@@ -140,6 +140,15 @@ jobs:
           KIT_BASE="$(node -p "require('./packages/frame-kit/package.json').version")"
           STUDIO_BASE="$(jq -r .version apps/frame-studio/src-tauri/tauri.conf.json)"
 
+          # Both go into shell arithmetic below, which runs a command written into one. Only three
+          # numbers get that far.
+          for base in "$KIT_BASE" "$STUDIO_BASE"; do
+            if ! [[ "$base" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+              echo "::error::A version in packages/frame-kit/package.json or tauri.conf.json is not three numbers." >&2
+              exit 1
+            fi
+          done
+
           # Frame Studio runs a repository's frame-kit when it shares its studio
           # API's major (apps/frame-studio/sidecar/kit.ts). Installed copies are
           # the last published release, built with the frame-kit on trunk then.
