@@ -6,16 +6,19 @@ import { describe, expect, it } from "vitest";
 import {
   compareVersions,
   FIRST_RELEASE,
+  FIRST_RELEASE_SIGNED_SINCE,
   KEY_BEFORE,
   KEY_SINCE,
   PLATFORMS,
+  PLATFORMS_BEFORE,
   publicKeyId,
   signatureKeyId,
+  signatureTime,
   type UpdateFile,
   updateFiles,
 } from "./update-files";
 
-/** The key every copy before FIRST_RELEASE trusts, and a signature it made. */
+/** The key every copy before FIRST_RELEASE trusts, and a signature it made, of 0.6.0. */
 const KEY_BEFORE_PUBLIC =
   "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDc3MUZCNUQzQUFGNTBEQzYKUldUR0RmV3EwN1VmZHpLVFp4YSszTXppNjJHMEsyT3pXcUZ4eXdzbjRHUnZDZjJUOGlSd05rSkkK";
 const SIGNED_BEFORE =
@@ -40,7 +43,21 @@ const release = (
   ),
 });
 
-const first = release(FIRST_RELEASE, SIGNED_BEFORE);
+/**
+ * A signature with another time on it. It would not verify, which only a copy checks; the script
+ * reads who signed and when.
+ */
+function signedAt(signature: string, seconds: number): string {
+  const text = Buffer.from(signature, "base64").toString("utf8");
+  return Buffer.from(
+    text.replace(/timestamp:\d+/, `timestamp:${String(seconds)}`),
+  ).toString("base64");
+}
+
+/** The old key's signature of FIRST_RELEASE as it has to be: made since it trusts the new key. */
+const SIGNED_FIRST = signedAt(SIGNED_BEFORE, FIRST_RELEASE_SIGNED_SINCE + 60);
+
+const first = release(FIRST_RELEASE, SIGNED_FIRST, PLATFORMS_BEFORE);
 const firstTag = `frame-studio@v${FIRST_RELEASE}`;
 const later = release("0.8.0", SIGNED_SINCE);
 
@@ -49,6 +66,14 @@ describe("the keys", () => {
     expect(publicKeyId(KEY_BEFORE_PUBLIC)).toBe(KEY_BEFORE);
     expect(signatureKeyId(SIGNED_BEFORE)).toBe(KEY_BEFORE);
     expect(signatureKeyId(SIGNED_SINCE)).toBe(KEY_SINCE);
+    expect(signatureKeyId(SIGNED_FIRST)).toBe(KEY_BEFORE);
+  });
+
+  it("read when a signature was made", () => {
+    // 0.6.0's, from 28 December 2026.
+    expect(signatureTime(SIGNED_BEFORE)).toBe(1798430912);
+    expect(signatureTime(SIGNED_FIRST)).toBe(FIRST_RELEASE_SIGNED_SINCE + 60);
+    expect(() => signatureTime(KEY_BEFORE_PUBLIC)).toThrow("without its time");
   });
 
   it("has the app trust the key every release since is signed with", () => {
@@ -112,14 +137,69 @@ describe("updateFiles", () => {
     ).toThrow(`trust ${KEY_BEFORE}`);
   });
 
-  it("refuses a later release still signed with the old key", () => {
-    // The secrets never changed: no copy since the first could take it.
+  it("refuses the first release as it was built before it trusted the new key", () => {
+    // That build's installers ask for latest.json, and would be offered themselves forever.
+    expect(() =>
+      updateFiles(firstTag, release(FIRST_RELEASE, SIGNED_BEFORE), undefined),
+    ).toThrow("built before it trusted the new key");
+    // One build stopped early, and the file still has what the build before wrote for it.
+    const stale: UpdateFile = {
+      ...first,
+      platforms: {
+        ...first.platforms,
+        "windows-x86_64": {
+          signature: SIGNED_BEFORE,
+          url: "https://example.test/old",
+        },
+      },
+    };
+    expect(() => updateFiles(firstTag, stale, undefined)).toThrow(
+      "latest.json: windows-x86_64 is from the 0.7.0 built before",
+    );
+    expect(() => updateFiles("frame-studio@v0.8.0", later, stale)).toThrow(
+      "the updater's latest.json: windows-x86_64 is from the 0.7.0 built before",
+    );
+  });
+
+  it("leaves update.json be when it already offers a newer release", () => {
+    // An older release published again, or its run made again.
+    expect(updateFiles(firstTag, first, first, later)).toEqual({
+      "latest.json": first,
+    });
+    expect(
+      updateFiles(
+        "frame-studio@v0.8.0",
+        later,
+        first,
+        release("0.9.0", SIGNED_SINCE),
+      ),
+    ).toEqual({});
+    // The same release, or an older one there: written as ever.
+    expect(updateFiles("frame-studio@v0.8.0", later, first, later)).toEqual({
+      "update.json": later,
+    });
+    expect(updateFiles("frame-studio@v0.8.0", later, first, first)).toEqual({
+      "update.json": later,
+    });
+  });
+
+  it("asks a later release for what copies since ask for, and the first for what older ones do", () => {
+    // A build added later is no reason to refuse what older copies are offered.
+    const withoutOne = PLATFORMS_BEFORE.slice(1);
     expect(() =>
       updateFiles(
         "frame-studio@v0.8.0",
-        release("0.8.0", SIGNED_BEFORE),
-        first,
+        later,
+        release(FIRST_RELEASE, SIGNED_FIRST, withoutOne),
       ),
+    ).toThrow("the updater's latest.json has no installer for darwin-aarch64");
+    expect(PLATFORMS).toEqual(expect.arrayContaining(PLATFORMS_BEFORE));
+  });
+
+  it("refuses a later release still signed with the old key", () => {
+    // The secrets never changed: no copy since the first could take it.
+    expect(() =>
+      updateFiles("frame-studio@v0.8.0", release("0.8.0", SIGNED_FIRST), first),
     ).toThrow(`trust ${KEY_SINCE}`);
   });
 
@@ -143,7 +223,7 @@ describe("updateFiles", () => {
     expect(() =>
       updateFiles(
         firstTag,
-        release(FIRST_RELEASE, SIGNED_BEFORE, noLinux),
+        release(FIRST_RELEASE, SIGNED_FIRST, noLinux),
         undefined,
       ),
     ).toThrow(
