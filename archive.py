@@ -3,10 +3,10 @@
 Gatherer was rebuilt in 2025, and its record of printed cards lost things on the way: the type
 lines of old cards ("Summon Elves", "Enchant Creature", "Mono Artifact", "Interrupt") became
 today's, and whole sets were given other cards' text. MTGJSON's files from before then still
-have both. This reads one such file and writes each printing's printed type line, and its
-printed text where that differed from the card's own of that day, by Scryfall id and the face's
-name. Every type line is kept, the same as the card's own or not: a card's own has changed
-since ("Tribal" is "Kindred" now), and will again.
+have both. This reads one such file and writes each printing's printed type line and printed
+text, by Scryfall id and the face's name. Every one is kept, the same as the card's own of that
+day or not: a card's own has changed since ("Tribal" is "Kindred" now, "enters the battlefield"
+is "enters"), and will again, and what was the card's own text then is a wording of its own now.
 
 Run once for a copy; the result is committed beside the builder, which reads it every week.
 The copy used is the Wayback Machine's of 2023-05-30:
@@ -33,7 +33,7 @@ def archive(rows: list[dict], meta: dict) -> dict:
         line, text = row["originalType"], row["original"]
         if line:
             kept["type"] = re.sub(r"\s+", " ", line).strip()
-        if text and text != row["text"] and not re.fullmatch(r"[WUBRGC]", text):
+        if text and not re.fullmatch(r"[WUBRGC]", text):
             kept["text"] = text
         if kept:
             printings.setdefault(row["id"], {})[row["name"]] = kept

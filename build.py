@@ -97,6 +97,8 @@ def read_source(path: str) -> tuple[dict, list[dict]]:
 # ---------------------------------------------------------------------------------------------
 
 SYMBOL = re.compile(r"\{[^{}]*\}")
+# Gatherer's oldest way of writing a symbol: "oC", "o2", and "oc\nT" in the record of 2023.
+OLD_SYMBOL = re.compile(r"\bo+c?\n?[TWUBRGXC0-9]\b")
 # "{(}g/w)", Gatherer's broken hybrid symbol; a run of them ends in one more "}".
 HYBRID = r"[a-zA-Z0-9](?:/[a-zA-Z]){1,2}"
 BROKEN_HYBRID_RUN = re.compile(r"((?:\{\(\}" + HYBRID + r"\))+)\}?")
@@ -136,22 +138,49 @@ def mend_symbols(text: str) -> str:
     return JOINED.sub(split_joined, text)
 
 
-def mend_line_breaks(text: str, today: str) -> str:
+def mend_line_breaks(text: str, today: str, name: str = "") -> str:
     """Puts back a line break Gatherer lost: "FlyingVigilance", "library.-3: Target".
 
     Only where today's text does not run the same letters together, so a name such as
-    "McCoy" is left alone.
+    "McCoy" is left alone, and never inside the card's own name: today's text of "Henry Wu,
+    InGen Geneticist" no longer names him, and "S.N.E.A.K." is no five sentences.
     """
 
-    def split(match: re.Match) -> str:
-        return match.group(0) if match.group(0) in today else match.group(1) + "\n" + match.group(2)
+    def mended(pattern: str, text: str) -> str:
+        named = [found.span() for found in re.finditer(re.escape(name), text)] if name else []
 
-    text = re.sub(r"([a-z)])([A-Z][a-z])", split, text)
-    text = re.sub(r"([.)])([A-Z+\-\u2212{])", split, text)
-    return text
+        def split(match: re.Match) -> str:
+            if match.group(0) in today:
+                return match.group(0)
+            if any(start <= match.start() and match.end() <= end for start, end in named):
+                return match.group(0)
+            return match.group(1) + "\n" + match.group(2)
+
+        return re.sub(pattern, split, text)
+
+    text = mended(r"([a-z)])([A-Z][a-z])", text)
+    return mended(r"([.)])([A-Z+\-\u2212{])", text)
 
 
-def mend(original: str, today: str = "") -> str:
+def mend_wrapped_lines(lines: list[str], today: str) -> list[str]:
+    """Puts back together a sentence Gatherer broke where the card's own lines ended: "When
+    this creature enters the battlefield," and then "you may draw a card." A line that ends
+    in a small letter or a comma and is followed by one that starts with a small letter."""
+    joined: list[str] = []
+    for line in lines:
+        before = joined[-1] if joined else ""
+        if (
+            re.search(r"[a-z,]$", before)
+            and re.match(r"[a-z]", line)
+            and f"{before}\n{line}" not in today
+        ):
+            joined[-1] = f"{before} {line}"
+        else:
+            joined.append(line)
+    return joined
+
+
+def mend(original: str, today: str = "", name: str = "") -> str:
     """A printed text as Gatherer has it, written as Scryfall would write it."""
     text = original.replace("\\r", "").replace("\r\n", "\n").replace("\r", "\n")
     text = text.replace("\u00a0", " ").replace("\u2028", "\n")
@@ -161,10 +190,10 @@ def mend(original: str, today: str = "") -> str:
     text = mend_symbols(text)
     # A spaced hyphen or en dash stands for the long dash of an ability word or a list of modes.
     text = re.sub(r" [-\u2013] ", " \u2014 ", text)
-    text = mend_line_breaks(text, today)
+    text = mend_line_breaks(text, today, name)
     text = LOYALTY.sub(loyalty_cost, text)
     lines = [re.sub(r" {2,}", " ", line).strip() for line in text.split("\n")]
-    return "\n".join(line for line in lines if line)
+    return "\n".join(mend_wrapped_lines([line for line in lines if line], today))
 
 
 def broken(text: str, symbols: set[str], today: str = "") -> str | None:
@@ -174,6 +203,9 @@ def broken(text: str, symbols: set[str], today: str = "") -> str | None:
     for symbol in SYMBOL.findall(text):
         if symbol not in symbols:
             return "a symbol nothing draws"
+    # "{o{\u00bd}}", one symbol inside another, and "oC", Gatherer's oldest form.
+    if re.search(r"[{}]", SYMBOL.sub("", text)) or OLD_SYMBOL.search(text):
+        return "a symbol nothing draws"
     # Square brackets are a cleave card's own; nothing else prints them.
     if re.search(r"[\u00a3<>#_]|//", text) or ("[" in text and "[" not in today):
         return "markup left in the text"
@@ -347,7 +379,7 @@ def texts_of(printing: list[dict]) -> dict[str, tuple[str, float]]:
         return {}
     scores = [
         [(alike(text, face["text"], face["name"]), text) for text in
-         (mend(piece, face["text"]) for piece in pieces)]
+         (mend(piece, face["text"], face["name"]) for piece in pieces)]
         for face in faces
     ]
     if len(pieces) < len(faces) or len(faces) > 5:
@@ -482,7 +514,7 @@ class Index:
         # A printed text close to its own card's is that card's, wherever else it turns up.
         for row in rows:
             if row["original"] and row["text"] and "//" not in row["original"]:
-                text = mend(row["original"], row["text"])
+                text = mend(row["original"], row["text"], row["name"])
                 if alike(text, row["text"], row["name"]) >= 0.8:
                     self.owners[key_of(text)].add(row["oracle"])
 
@@ -491,9 +523,6 @@ class Index:
 # The table
 # ---------------------------------------------------------------------------------------------
 
-
-# Gatherer's oldest way of writing a symbol, in the record of 2023: "oc\nT", "o\nG".
-OLD_SYMBOL = re.compile(r"\bo+c?\n?[TWUBRGXC0-9]\b")
 
 
 def with_archived_text(printing: list[dict], archived: dict) -> list[dict]:
@@ -644,28 +673,51 @@ def as_text(table: dict) -> str:
     return packed(head)[:-1] + ',"cards":{\n' + cards + "\n}}\n"
 
 
-# The most of the table one build may lose before someone has to look at it.
-MOST_LOST = 0.02
+# The most of the table one build may lose before someone has to look at it: half a
+# percent, which a set's worth of printed text is over and a week's corrections are not.
+MOST_LOST = 0.005
 
 
 def lost(before: dict, after: dict) -> list[str]:
-    """What `after` has lost of the cards and wordings of `before`, the table as it
-    was, where that is more than a week's corrections take. MTGJSON has dropped the
-    printed text of whole runs of printings before, and a table short of them would
-    still be far over the fewest cards a table may have."""
+    """What `after` has lost of `before`, the table as it was, where that is more than a
+    week's corrections take: its cards, its wordings and the printings that read them.
+    MTGJSON has dropped the printed text of whole runs of printings before, and a table
+    short of them would still be far over the fewest cards a table may have.
 
-    def wordings(cards: dict) -> int:
-        return sum(len(listed) for faces in cards.values() for listed in faces.values())
+    Each is counted as what is no longer there, not as a difference of two totals, so what
+    a new set adds hides nothing; and printings are counted as well as wordings, since a
+    wording that keeps one of its printings is still there when the rest are gone.
+    """
 
-    old, new = before.get("cards") or {}, after["cards"]
-    gone = sum(1 for oracle in old if oracle not in new)
-    fewer = wordings(old) - wordings(new)
-    found = []
-    if gone > MOST_LOST * len(old):
-        found.append(f"{gone} of {len(old)} cards are gone")
-    if fewer > MOST_LOST * wordings(old):
-        found.append(f"{fewer} of {wordings(old)} wordings are gone")
-    return found
+    def wordings(table: dict) -> set[tuple]:
+        return {
+            (oracle, name, wording.get("text"), wording.get("type"))
+            for oracle, faces in (table.get("cards") or {}).items()
+            for name, listed in faces.items()
+            for wording in listed
+        }
+
+    def printings(table: dict, length: int) -> set[tuple]:
+        return {
+            (oracle, name, printing[:length])
+            for oracle, faces in (table.get("cards") or {}).items()
+            for name, listed in faces.items()
+            for wording in listed
+            for printing in wording.get("ids", [])
+        }
+
+    # The two may keep different lengths of an id: compared by the shorter.
+    length = min(before.get("idLength") or ID_LENGTH, after.get("idLength") or ID_LENGTH)
+    counted = [
+        ("cards", set(before.get("cards") or {}), set(after.get("cards") or {})),
+        ("wordings", wordings(before), wordings(after)),
+        ("printings", printings(before, length), printings(after, length)),
+    ]
+    return [
+        f"{len(old - new)} of {len(old)} {what} are gone"
+        for what, old, new in counted
+        if len(old - new) > MOST_LOST * len(old)
+    ]
 
 
 def main(argv: list[str]) -> int:

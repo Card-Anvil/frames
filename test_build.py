@@ -183,34 +183,133 @@ class ArchivedType(unittest.TestCase):
             self.assertIsNone(build.archived_type(face, [face], {"Test Card": {"type": junk}}), junk)
 
 
+class MendNamesAndLines(unittest.TestCase):
+    def test_a_card_s_own_name_is_not_broken(self):
+        self.assertEqual(
+            build.mend("Henry Wu, InGen Geneticist has exploit.", "Exploit", "Henry Wu, InGen Geneticist"),
+            "Henry Wu, InGen Geneticist has exploit.",
+        )
+        self.assertEqual(
+            build.mend("Phoebe, Head of S.N.E.A.K. can't be blocked.", "", "Phoebe, Head of S.N.E.A.K."),
+            "Phoebe, Head of S.N.E.A.K. can't be blocked.",
+        )
+
+    def test_a_break_lost_beside_the_name_is_still_put_back(self):
+        self.assertEqual(
+            build.mend("FlyingHenry Wu, InGen Geneticist has exploit.", "", "Henry Wu, InGen Geneticist"),
+            "Flying\nHenry Wu, InGen Geneticist has exploit.",
+        )
+
+    def test_a_sentence_broken_where_the_card_s_line_ended_is_joined(self):
+        self.assertEqual(
+            build.mend("When this creature enters the battlefield,\nyou may draw a card.\nFlying"),
+            "When this creature enters the battlefield, you may draw a card.\nFlying",
+        )
+        self.assertEqual(
+            build.mend("target player adds {C} to his or her mana\npool. Otherwise, that\nplayer loses."),
+            "target player adds {C} to his or her mana pool. Otherwise, that player loses.",
+        )
+
+    def test_lines_that_are_abilities_stay_apart(self):
+        self.assertEqual(build.mend("Flying\nFirst strike"), "Flying\nFirst strike")
+        self.assertEqual(build.mend("Choose one \u2014\n\u2022 Draw a card."), "Choose one \u2014\n\u2022 Draw a card.")
+        # As today's text has it, a small letter and all.
+        self.assertEqual(build.mend("Flying\nfirst strike", "Flying\nfirst strike"), "Flying\nfirst strike")
+        self.assertEqual(build.mend("flying,\nfirst strike", "flying,\nfirst strike"), "flying,\nfirst strike")
+
+
+class BrokenSymbols(unittest.TestCase):
+    SYMBOLS = {"{T}", "{C}", "{3}", "{\u00bd}"}
+
+    def test_a_symbol_inside_another_cannot_be_used(self):
+        self.assertEqual(
+            build.broken("Spells you play cost {o{\u00bd}} less to play.", self.SYMBOLS),
+            "a symbol nothing draws",
+        )
+        self.assertEqual(build.broken("{{3}}: Draw a card.", self.SYMBOLS), "a symbol nothing draws")
+
+    def test_gatherer_s_oldest_symbols_cannot_be_used(self):
+        self.assertEqual(
+            build.broken("target player adds oC to his or her mana pool.", self.SYMBOLS),
+            "a symbol nothing draws",
+        )
+        self.assertEqual(build.broken("o2, {T}: Draw a card.", self.SYMBOLS), "a symbol nothing draws")
+
+    def test_whole_symbols_can(self):
+        self.assertIsNone(build.broken("{3}, {T}: Add {C}. Go to it.", self.SYMBOLS))
+
+
 class Lost(unittest.TestCase):
     @staticmethod
-    def table(cards: int, wordings: int = 1) -> dict:
-        listed = [{"text": str(n), "year": 2000, "sets": ["TST"], "ids": ["0"]} for n in range(wordings)]
-        return {"cards": {f"oracle-{n}": {"Card": listed} for n in range(cards)}}
+    def table(cards: int, wordings: int = 1, printings: int = 1, first: int = 0) -> dict:
+        def listed(card: int) -> list[dict]:
+            return [
+                {
+                    "text": f"wording {n}",
+                    "year": 2000,
+                    "sets": ["TST"],
+                    "ids": [f"{card:04d}{n:02d}{p:02d}" for p in range(printings)],
+                }
+                for n in range(wordings)
+            ]
+
+        return {
+            "idLength": 8,
+            "cards": {f"oracle-{n}": {"Card": listed(n)} for n in range(first, first + cards)},
+        }
 
     def test_a_week_s_corrections_are_no_loss(self):
-        self.assertEqual(build.lost(self.table(1000), self.table(980)), [])
+        self.assertEqual(build.lost(self.table(1000), self.table(995)), [])
 
     def test_a_table_that_grew_has_lost_nothing(self):
-        self.assertEqual(build.lost(self.table(1000), self.table(1200, 2)), [])
+        self.assertEqual(build.lost(self.table(1000), self.table(1200, 2, 2)), [])
 
     def test_cards_gone_are_a_loss(self):
         self.assertEqual(
-            build.lost(self.table(1000), self.table(979)),
-            ["21 of 1000 cards are gone", "21 of 1000 wordings are gone"],
+            build.lost(self.table(1000), self.table(994)),
+            [
+                "6 of 1000 cards are gone",
+                "6 of 1000 wordings are gone",
+                "6 of 1000 printings are gone",
+            ],
         )
 
-    def test_cards_gone_are_a_loss_though_as_many_are_new(self):
-        before = self.table(1000)
-        after = {"cards": {f"new-{n}": faces for n, faces in enumerate(before["cards"].values())}}
-        self.assertEqual(build.lost(before, after), ["1000 of 1000 cards are gone"])
+    def test_what_is_new_hides_nothing_that_is_gone(self):
+        # As many cards and wordings as before, and none of them the same.
+        self.assertEqual(
+            build.lost(self.table(1000), self.table(1000, first=1000)),
+            [
+                "1000 of 1000 cards are gone",
+                "1000 of 1000 wordings are gone",
+                "1000 of 1000 printings are gone",
+            ],
+        )
 
     def test_wordings_gone_are_a_loss_with_every_card_still_there(self):
         self.assertEqual(
             build.lost(self.table(100, 2), self.table(100, 1)),
-            ["100 of 200 wordings are gone"],
+            ["100 of 200 wordings are gone", "100 of 200 printings are gone"],
         )
+
+    def test_printings_gone_are_a_loss_with_every_wording_still_there(self):
+        self.assertEqual(
+            build.lost(self.table(100, 1, 3), self.table(100, 1, 1)),
+            ["200 of 300 printings are gone"],
+        )
+
+    def test_a_reworded_wording_is_gone(self):
+        after = self.table(100)
+        for faces in after["cards"].values():
+            faces["Card"][0]["text"] = "reworded"
+        self.assertEqual(build.lost(self.table(100), after), ["100 of 100 wordings are gone"])
+
+    def test_printings_are_told_by_the_shorter_of_the_ids_kept(self):
+        longer = self.table(100)
+        longer["idLength"] = 10
+        for faces in longer["cards"].values():
+            faces["Card"][0]["ids"] = [printing + "ab" for printing in faces["Card"][0]["ids"]]
+        self.assertEqual(build.lost(self.table(100), longer), [])
+        self.assertEqual(build.lost(longer, self.table(100)), [])
 
     def test_nothing_is_lost_of_no_table(self):
         self.assertEqual(build.lost({}, self.table(10)), [])
