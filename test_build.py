@@ -183,6 +183,39 @@ class ArchivedType(unittest.TestCase):
             self.assertIsNone(build.archived_type(face, [face], {"Test Card": {"type": junk}}), junk)
 
 
+class Lost(unittest.TestCase):
+    @staticmethod
+    def table(cards: int, wordings: int = 1) -> dict:
+        listed = [{"text": str(n), "year": 2000, "sets": ["TST"], "ids": ["0"]} for n in range(wordings)]
+        return {"cards": {f"oracle-{n}": {"Card": listed} for n in range(cards)}}
+
+    def test_a_week_s_corrections_are_no_loss(self):
+        self.assertEqual(build.lost(self.table(1000), self.table(980)), [])
+
+    def test_a_table_that_grew_has_lost_nothing(self):
+        self.assertEqual(build.lost(self.table(1000), self.table(1200, 2)), [])
+
+    def test_cards_gone_are_a_loss(self):
+        self.assertEqual(
+            build.lost(self.table(1000), self.table(979)),
+            ["21 of 1000 cards are gone", "21 of 1000 wordings are gone"],
+        )
+
+    def test_cards_gone_are_a_loss_though_as_many_are_new(self):
+        before = self.table(1000)
+        after = {"cards": {f"new-{n}": faces for n, faces in enumerate(before["cards"].values())}}
+        self.assertEqual(build.lost(before, after), ["1000 of 1000 cards are gone"])
+
+    def test_wordings_gone_are_a_loss_with_every_card_still_there(self):
+        self.assertEqual(
+            build.lost(self.table(100, 2), self.table(100, 1)),
+            ["100 of 200 wordings are gone"],
+        )
+
+    def test_nothing_is_lost_of_no_table(self):
+        self.assertEqual(build.lost({}, self.table(10)), [])
+
+
 class Build(unittest.TestCase):
     def rows(self):
         today = "When this creature enters, draw a card."

@@ -123,5 +123,10 @@ python build.py rows.jsonl original-wordings.json --report report.txt
 ```
 
 The builder writes nothing if no wording changed, and refuses to write a table with fewer than
-15,000 cards, which would mean MTGJSON's file was not what it should be. It reads
+15,000 cards, which would mean MTGJSON's file was not what it should be. It also refuses a
+table that has lost more than 2% of the cards or the wordings of the one it would replace:
+MTGJSON has dropped the printed text of whole runs of printings before, and that much is more
+than a week's corrections take. The weekly workflow then fails and the table stays as it was.
+Once someone has seen what was lost and the loss is right, build with `--allow-loss` (the
+workflow, run by hand, has a box for it). It reads
 `printed-2023.json` and `corrections.json` from its own folder.

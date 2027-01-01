@@ -644,6 +644,30 @@ def as_text(table: dict) -> str:
     return packed(head)[:-1] + ',"cards":{\n' + cards + "\n}}\n"
 
 
+# The most of the table one build may lose before someone has to look at it.
+MOST_LOST = 0.02
+
+
+def lost(before: dict, after: dict) -> list[str]:
+    """What `after` has lost of the cards and wordings of `before`, the table as it
+    was, where that is more than a week's corrections take. MTGJSON has dropped the
+    printed text of whole runs of printings before, and a table short of them would
+    still be far over the fewest cards a table may have."""
+
+    def wordings(cards: dict) -> int:
+        return sum(len(listed) for faces in cards.values() for listed in faces.values())
+
+    old, new = before.get("cards") or {}, after["cards"]
+    gone = sum(1 for oracle in old if oracle not in new)
+    fewer = wordings(old) - wordings(new)
+    found = []
+    if gone > MOST_LOST * len(old):
+        found.append(f"{gone} of {len(old)} cards are gone")
+    if fewer > MOST_LOST * wordings(old):
+        found.append(f"{fewer} of {wordings(old)} wordings are gone")
+    return found
+
+
 def main(argv: list[str]) -> int:
     if len(argv) >= 3 and argv[0] == "--rows":
         meta, rows = read_source(argv[1])
@@ -673,6 +697,13 @@ def main(argv: list[str]) -> int:
             # MTGJSON's date moves every day; a table that says the same is left as it is.
             print("no wording changed, nothing written")
             return 0
+        losses = [] if "--allow-loss" in argv else lost(before, table)
+        if losses:
+            print(
+                "; ".join(losses) + ": more than a week's corrections take, nothing written.\n"
+                "See what MTGJSON's file has lost. If the loss is right, build with --allow-loss."
+            )
+            return 1
     out.write_text(as_text(table), encoding="utf-8", newline="\n")
     if "--report" in argv:
         Path(argv[argv.index("--report") + 1]).write_text(
