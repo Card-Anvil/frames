@@ -966,15 +966,15 @@
       ]
     },
     "source:.agents/skills/release-frame-studio/SKILL.md": {
-      "fingerprint": "06c7552d804b6c0f3805ce029f9fc3c7cde54f560b88601cbed308d2960e8cbb",
+      "fingerprint": "7389aee34e992245e5776c575c16999535789fe95d758c18533ca56d140f3084",
       "snapshot": {
-        ".agents/skills/release-frame-studio/SKILL.md": "73369d653a699d80170f33b311c3c6beb5b7128c6ed871b603d5fcf9b31e046c"
+        ".agents/skills/release-frame-studio/SKILL.md": "1d25690ba510c56d0cdac17a296ce2e38eea22a304c0444c5cd5604be3ad155d"
       },
-      "head": "a61855aea0f0bd0eeba9f697fdcbd4807f1f048a",
+      "head": "3746767f3bdc89981e77f65d10bed6ca502093c0",
       "outcome": "updated",
-      "reason": "Frame Studio's updater key changed after 0.7.0: the release-frame-studio skill now covers update.json beside a latest.json that stays 0.7.0, checking a draft with update-files.ts before publishing, and never setting 0.7.0 back to a draft. The Release workflow only takes a version of three numbers.",
+      "reason": "Frame Studio's updater key changed after 0.7.0: the release-frame-studio skill covers update.json beside a latest.json that stays 0.7.0, checking a draft with update-files.ts and where it was built from before publishing, and never setting 0.7.0 back to a draft. The Release workflow only takes a version of three numbers.",
       "evidence": [
-        "Changed: .agents/skills/release-frame-studio/SKILL.md at a61855aea0f0bd0eeba9f697fdcbd4807f1f048a"
+        "Changed: .agents/skills/release-frame-studio/SKILL.md at 3746767f3bdc89981e77f65d10bed6ca502093c0"
       ]
     },
     "source:.agents/skills/screenshots-frame-studio/SKILL.md": {
@@ -32240,15 +32240,15 @@
       ]
     },
     "source:apps/frame-studio/scripts/update-files.ts": {
-      "fingerprint": "c1a0a2242afda8cd39b3fd8c4d3b66b39e941149f6698e2e25c3e15716cf6084",
+      "fingerprint": "477a259c20941e998a81acccba33483e5147e7b4794ddd6b809889464bbb8eb7",
       "snapshot": {
-        "apps/frame-studio/scripts/update-files.ts": "83c0ddcd83c3af230c4f667b5cc4af0b9ad74cd472ba023fd3757b2b864f6a71"
+        "apps/frame-studio/scripts/update-files.ts": "a4431314b5ba4c675bda31cef002d5259254fe5ff64dd9f931693e748c790546"
       },
-      "head": "a61855aea0f0bd0eeba9f697fdcbd4807f1f048a",
+      "head": "3746767f3bdc89981e77f65d10bed6ca502093c0",
       "outcome": "updated",
-      "reason": "Frame Studio's updater key changed after 0.7.0: the release-frame-studio skill now covers update.json beside a latest.json that stays 0.7.0, checking a draft with update-files.ts before publishing, and never setting 0.7.0 back to a draft. The Release workflow only takes a version of three numbers.",
+      "reason": "Frame Studio's updater key changed after 0.7.0: the release-frame-studio skill covers update.json beside a latest.json that stays 0.7.0, checking a draft with update-files.ts and where it was built from before publishing, and never setting 0.7.0 back to a draft. The Release workflow only takes a version of three numbers.",
       "evidence": [
-        "Changed: apps/frame-studio/scripts/update-files.ts at a61855aea0f0bd0eeba9f697fdcbd4807f1f048a"
+        "Changed: apps/frame-studio/scripts/update-files.ts at 3746767f3bdc89981e77f65d10bed6ca502093c0"
       ]
     }
   }
