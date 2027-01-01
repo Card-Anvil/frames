@@ -15,6 +15,13 @@ const ITSELF =
   "this\\s+(?:card|spell|creature|artifact|enchantment|land|permanent|planeswalker)";
 
 /**
+ * A character inside one clause of one ability: none that ends a clause, and
+ * no line break, which ends an ability. A caller with rules wrapped over
+ * lines, as a rich card's are, joins each ability's lines first.
+ */
+const WITHIN_CLAUSE = "[^.,;:\\n]";
+
+/**
  * Rules that work while the card is in its owner's graveyard, which is what a
  * tombstone is printed for: they speak of the card as in your graveyard, or
  * as cast, returned or exiled from it. Measured against every printing with a
@@ -33,10 +40,16 @@ const ITSELF =
  * out, as Pardic Firecat, which says it, is printed without a tombstone. A
  * card named after "named" is another copy, whatever the app has made of the
  * name ("cards named this card").
+ *
+ * What is between stays in one clause (`WITHIN_CLAUSE`): "Discard this card
+ * and a land, then return a card from your graveyard" is of another card.
+ *
+ * The rules are read in English, as oracle text is. A card worded in another
+ * language is told by Scryfall's frame effect, or by the setting.
  */
 const WORKS_FROM_GRAVEYARD = new RegExp(
   `(?<!named\\s)\\b${ITSELF}\\s+(?:is\\s+in|(?:only\\s+)?from)\\s+your\\s+graveyard` +
-    "|(?<!named\\s)\\bthis\\s+card\\s+(?:is\\s+[^.,:\\n]*?\\s+in|and\\s+[^.:\\n]*?\\s+from)\\s+your\\s+graveyard",
+    `|(?<!named\\s)\\bthis\\s+card\\s+(?:is\\s+${WITHIN_CLAUSE}*?\\s+in|and\\s+${WITHIN_CLAUSE}*?\\s+from)\\s+your\\s+graveyard`,
   "i",
 );
 

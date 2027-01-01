@@ -86,6 +86,24 @@ describe("worksFromGraveyard", () => {
     ).toBe(true);
   });
 
+  it("does not read on into the next ability or clause", () => {
+    expect(
+      worksFromGraveyard(
+        "Discard this card and draw a card\nReturn target creature card from your graveyard to your hand.",
+      ),
+    ).toBe(false);
+    expect(
+      worksFromGraveyard(
+        "Discard this card and a land, then return a card from your graveyard to your hand.",
+      ),
+    ).toBe(false);
+    expect(
+      worksFromGraveyard(
+        "If this card is revealed; otherwise exile a card in your graveyard.",
+      ),
+    ).toBe(false);
+  });
+
   it("is not for a keyword with no reminder text to read", () => {
     expect(worksFromGraveyard("Flashback {2}{R}")).toBe(false);
   });
