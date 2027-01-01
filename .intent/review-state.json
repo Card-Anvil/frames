@@ -355,15 +355,15 @@
       ]
     },
     "source:packages/frame-retro/src/regular/config.ts": {
-      "fingerprint": "9c1e9cf36717128bcb2a140dedb9c8970de2d42fc7a7f7e030fa6bd73b4ed778",
+      "fingerprint": "32c64f794aa3ebb6ae6b1190ca9d26163ac0b7153fa10fb752ccb8b4f9595b65",
       "snapshot": {
-        "packages/frame-retro/src/regular/config.ts": "250430900e1ec1e0eda1c2d2674cd03bb89aeb8959d013a4fa8254ccb361929d"
+        "packages/frame-retro/src/regular/config.ts": "549cdfdab48a710333e8e6312f93c8a8dab622f89193171b60184ae236241769"
       },
-      "head": "9dc2c8ed687ac415dafd3a1949031f333add11f9",
+      "head": "35839f93062701e3b1c93ca9641680ad0c5d6229",
       "outcome": "no-change",
-      "reason": "Retro's modal back ships a tombstone picture with both arrows, and the tombstone icon's docs say it carries the transform icon. The skills cover importing art from a PSD and redrawing it from print; neither teaches icons, layouts or settings.",
+      "reason": "Text boxes placed and sized as print sets them, over trunk's crown and icon changes, with the layouts that follow the name and type line kept in step and the color indicator given its size. The skills cover importing art from a PSD and redrawing it from print; neither teaches where a layout's text boxes go.",
       "evidence": [
-        "Changed: packages/frame-retro/src/regular/config.ts at 9dc2c8ed687ac415dafd3a1949031f333add11f9"
+        "Changed: packages/frame-retro/src/regular/config.ts at 35839f93062701e3b1c93ca9641680ad0c5d6229"
       ]
     },
     "source:packages/frame-kit/src/layout/manaSlot.test.ts": {
@@ -751,15 +751,15 @@
       "evidence": ["packages/frame-kit/skills/psd-import/SKILL.md"]
     },
     "source:packages/frame-borderless/src/station/config.ts": {
-      "fingerprint": "b636007a64329d734b583ae562b59e170eaa79b426cfe0689bfc0f72ff177c6a",
+      "fingerprint": "54ff8bc2eb712daed3902b2e7238614ddb6409135f40712c6ac0d8d400aef192",
       "snapshot": {
-        "packages/frame-borderless/src/station/config.ts": "4eab5531e90ea0b81efd2c6f63146f5ce7f7d0eb392bc8118da782a44c1fc1d4"
+        "packages/frame-borderless/src/station/config.ts": "56be25d912553f875d6b573d55381ab48751e56f36b7832c37a5504cc196fcac"
       },
-      "head": "51f766654114a18d37d2215925545690ef8c298c",
+      "head": "9911d2d77e6010c81b1810ca2f325dcbd748c099",
       "outcome": "no-change",
-      "reason": "Borderless's station layout draws lands on its plain frame art, a frame data change only. The only shipped skill, psd-import, covers turning a PSD into frame art and boxes and names no station layout or land frame choice, so its guidance does not change.",
+      "reason": "Box places and sizes in the built-in frames' layout configs only: no schema, helper or authoring guidance changed.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/station/config.ts at 51f766654114a18d37d2215925545690ef8c298c"
+        "Changed: packages/frame-borderless/src/station/config.ts at 9911d2d77e6010c81b1810ca2f325dcbd748c099"
       ]
     },
     "source:packages/frame-borderless/src/station/pt/index.ts": {
@@ -834,63 +834,63 @@
       ]
     },
     "source:packages/frame-borderless/src/mdfc/config.ts": {
-      "fingerprint": "92b8b4ce18074a226fe62379edf8df5d15f17ee5c8218319081f92b6ff4a5267",
+      "fingerprint": "56d177bc98b60a3e9a0d7dbe4faab01d6d987ff5aac2a5758e1ae785ad7a69d9",
       "snapshot": {
-        "packages/frame-borderless/src/mdfc/config.ts": "471e0d1860572ce5e11e430b164ed8079f47d9d6f315cc09fcfa575d3a534093"
+        "packages/frame-borderless/src/mdfc/config.ts": "9718caa10f71c8c09c75ce61da4ee4824b687f242f3449653a42241b2e717dc7"
       },
-      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "head": "9911d2d77e6010c81b1810ca2f325dcbd748c099",
       "outcome": "no-change",
-      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "reason": "Box places and sizes in the built-in frames' layout configs only: no schema, helper or authoring guidance changed.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/mdfc/config.ts at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+        "Changed: packages/frame-borderless/src/mdfc/config.ts at 9911d2d77e6010c81b1810ca2f325dcbd748c099"
       ]
     },
     "source:packages/frame-borderless/src/planewalker/config.ts": {
-      "fingerprint": "7a350110e0ab1aca9661d3ae3019d7e309aae2e5e3c6281b0a09eee52de6bc60",
+      "fingerprint": "f8dd380342d17530d65b13810edac8c76aa6bdc01c0f8c31a58cce8deab43f40",
       "snapshot": {
-        "packages/frame-borderless/src/planewalker/config.ts": "25fe808f815225930ac899aa59c4541c7b27f56fdd51320d7135f688f4a8ff46"
+        "packages/frame-borderless/src/planewalker/config.ts": "a2019ef4b2b81736295bf4fe98b2eefb06b4d9d008ac84dcca7b14599825e930"
       },
-      "head": "939c4a93769315c7188fae535f3a6fe2ad5934fd",
+      "head": "9911d2d77e6010c81b1810ca2f325dcbd748c099",
       "outcome": "no-change",
-      "reason": "Art, boxes and masks of the planeswalker layouts only; no schema, helper or workflow the skills describe changed.",
+      "reason": "Box places and sizes in the built-in frames' layout configs only: no schema, helper or authoring guidance changed.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/planewalker/config.ts at 939c4a93769315c7188fae535f3a6fe2ad5934fd"
+        "Changed: packages/frame-borderless/src/planewalker/config.ts at 9911d2d77e6010c81b1810ca2f325dcbd748c099"
       ]
     },
     "source:packages/frame-borderless/src/regular/config.ts": {
-      "fingerprint": "95e1aefb6cba7d1be582970409691ff96a1c133d4f752a37b5cedad5b72f71d9",
+      "fingerprint": "099c7efdffae2db9c955cddd88a567640c24a406e3b3cc091de5d2a7cb92019e",
       "snapshot": {
-        "packages/frame-borderless/src/regular/config.ts": "b3f83df49412989cd6a9f48da76503e972e0711845f89a8c83cf24e8e46f7519"
+        "packages/frame-borderless/src/regular/config.ts": "56d4ea405b7dade3891efd11e60fd71643f8017f8a4fafdc161ddf97fd634494"
       },
-      "head": "99881b790b3d8409d39183656c2765ffbff1d975",
+      "head": "9911d2d77e6010c81b1810ca2f325dcbd748c099",
       "outcome": "no-change",
-      "reason": "Adds basic land symbols, snow token name bars and a back crown position to frame-kit as optional fields (contract 1.33), M15 layouts for emblems and meld cards with snow tokens, and a Borderless companion crown insert; the PSD import steps and recipe format are unchanged.",
+      "reason": "Box places and sizes in the built-in frames' layout configs only: no schema, helper or authoring guidance changed.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/regular/config.ts at 99881b790b3d8409d39183656c2765ffbff1d975"
+        "Changed: packages/frame-borderless/src/regular/config.ts at 9911d2d77e6010c81b1810ca2f325dcbd748c099"
       ]
     },
     "source:packages/frame-borderless/src/saga/config.ts": {
-      "fingerprint": "4548a84824d7d15c07ed00bec64f6f5d0233ca5fcacd5ac78225f2d988825195",
+      "fingerprint": "9f13963ec96eb54bb3eeb34507fa2291418a51bccc0b8a081ecde194077b71f8",
       "snapshot": {
-        "packages/frame-borderless/src/saga/config.ts": "6702d261cbc6bd32c38a0e3943e5252b664d6370b9e2bd7689098f1da47c51f1"
+        "packages/frame-borderless/src/saga/config.ts": "fbb757142fe87c71c2c645efdd6ef5dba568df270d8bf7fd437ab1b57dd73ab7"
       },
-      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "head": "9911d2d77e6010c81b1810ca2f325dcbd748c099",
       "outcome": "no-change",
-      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "reason": "Box places and sizes in the built-in frames' layout configs only: no schema, helper or authoring guidance changed.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/saga/config.ts at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+        "Changed: packages/frame-borderless/src/saga/config.ts at 9911d2d77e6010c81b1810ca2f325dcbd748c099"
       ]
     },
     "source:packages/frame-borderless/src/transform/config.ts": {
-      "fingerprint": "fd36c09d841a98907fecb0de381c241e64e89f28b3915844f1ad7c5edb7c5fe4",
+      "fingerprint": "a3282cb208b534025cd743f756dc319eb456226ffe4e377852a7b5304fd33f15",
       "snapshot": {
-        "packages/frame-borderless/src/transform/config.ts": "2e3b968c710852f57cf4a4f4583c76c0810ad9d19e587d03b149f724125cd975"
+        "packages/frame-borderless/src/transform/config.ts": "a81ab6fd110ff7a36a75896f97f4cc116413bb5a7d8cb5cfeb112f2efe30c476"
       },
-      "head": "84f45cd688bbeed3a402de4fdae0cf7e655e205c",
+      "head": "9911d2d77e6010c81b1810ca2f325dcbd748c099",
       "outcome": "no-change",
-      "reason": "Changes crown art and where the crowns are placed; the PSD import steps and recipe format are unchanged.",
+      "reason": "Box places and sizes in the built-in frames' layout configs only: no schema, helper or authoring guidance changed.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/transform/config.ts at 84f45cd688bbeed3a402de4fdae0cf7e655e205c"
+        "Changed: packages/frame-borderless/src/transform/config.ts at 9911d2d77e6010c81b1810ca2f325dcbd748c099"
       ]
     },
     "source:packages/frame-kit/src/layout/colorIndicator.test.ts": {
@@ -6738,15 +6738,15 @@
       ]
     },
     "source:packages/frame-m15/src/mdfc/config.ts": {
-      "fingerprint": "b8a1399300a2f663acac5c26fb2f273981a9679da0495ef4ab693519868a37d6",
+      "fingerprint": "8803c7880fd6292109da5a6a19b5303ac6d3e113bc5a7f5edb44abffcfc2827f",
       "snapshot": {
-        "packages/frame-m15/src/mdfc/config.ts": "68f805437e5d4634357df7a40cfcc8dc01e68d745db5a102f2d8b35d16a41807"
+        "packages/frame-m15/src/mdfc/config.ts": "88ce6d4f4ee9d0e6345fd82d7626748e62808f849ec1fcc32be8cbb1bded694f"
       },
-      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "head": "35839f93062701e3b1c93ca9641680ad0c5d6229",
       "outcome": "no-change",
-      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "reason": "Text boxes placed and sized as print sets them, over trunk's crown and icon changes, with the layouts that follow the name and type line kept in step and the color indicator given its size. The skills cover importing art from a PSD and redrawing it from print; neither teaches where a layout's text boxes go.",
       "evidence": [
-        "Changed: packages/frame-m15/src/mdfc/config.ts at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+        "Changed: packages/frame-m15/src/mdfc/config.ts at 35839f93062701e3b1c93ca9641680ad0c5d6229"
       ]
     },
     "source:packages/frame-m15/src/mdfc/flipside/back/a.png": {
@@ -7878,15 +7878,15 @@
       ]
     },
     "source:packages/frame-m15/src/transform/config.ts": {
-      "fingerprint": "5bea9a9cb86ea94e2cf6ea6de1ebdb103bbc63c50ab95cbda5c444b705ebffd5",
+      "fingerprint": "e7b5580103f1ac323f923ec2b475364a8adcf213e790fa962b7979baab6aaa8e",
       "snapshot": {
-        "packages/frame-m15/src/transform/config.ts": "53faef278f7e2f08654dfa80d72d12063dc53f60bcf9b928f74b622c9d3e2769"
+        "packages/frame-m15/src/transform/config.ts": "985ba858e2e9f7435d63f03670c90f1557387226858ba3e06d4b8f6a1b7c64fb"
       },
-      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "head": "35839f93062701e3b1c93ca9641680ad0c5d6229",
       "outcome": "no-change",
-      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "reason": "Text boxes placed and sized as print sets them, over trunk's crown and icon changes, with the layouts that follow the name and type line kept in step and the color indicator given its size. The skills cover importing art from a PSD and redrawing it from print; neither teaches where a layout's text boxes go.",
       "evidence": [
-        "Changed: packages/frame-m15/src/transform/config.ts at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+        "Changed: packages/frame-m15/src/transform/config.ts at 35839f93062701e3b1c93ca9641680ad0c5d6229"
       ]
     },
     "source:packages/frame-m15/src/transform/icons/back/compasslanddfc.png": {
@@ -9188,15 +9188,15 @@
       ]
     },
     "source:packages/frame-m15/src/planewalker/doubleFaced.ts": {
-      "fingerprint": "379933d7a8dedc2bc73eb4bebc3cdc5fc9c5c9fcad8f548f35c74fbfffa5b911",
+      "fingerprint": "040f16b38c404bdc8956bd950c89b1de6ac949722937f5d31d9946415b956954",
       "snapshot": {
-        "packages/frame-m15/src/planewalker/doubleFaced.ts": "3b26cb446e8c83dc4f9505e0ec0c6e8e80ee6c2e3a66d8fce48babea56a6bab7"
+        "packages/frame-m15/src/planewalker/doubleFaced.ts": "5694d6bffb28d41989087d4c2038e16698ca78ba14e2108c051a3968c1c94125"
       },
-      "head": "242f8fda161b4d9c9ce2971e1c6040da0382c46b",
+      "head": "35839f93062701e3b1c93ca9641680ad0c5d6229",
       "outcome": "no-change",
-      "reason": "The new optional fields (backTallBoxes, backTwoAbilityBoxes, backTallMasks) and frame-effect alternates are documented in the schema and README. The psd-import skill covers building art from a PSD and describes neither box sets, alternate layouts nor M15's planeswalkers, so its guidance is unchanged.",
+      "reason": "Text boxes placed and sized as print sets them, over trunk's crown and icon changes, with the layouts that follow the name and type line kept in step and the color indicator given its size. The skills cover importing art from a PSD and redrawing it from print; neither teaches where a layout's text boxes go.",
       "evidence": [
-        "Changed: packages/frame-m15/src/planewalker/doubleFaced.ts at 242f8fda161b4d9c9ce2971e1c6040da0382c46b"
+        "Changed: packages/frame-m15/src/planewalker/doubleFaced.ts at 35839f93062701e3b1c93ca9641680ad0c5d6229"
       ]
     },
     "source:packages/frame-m15/src/planewalker/mdfc/back/regular/a.png": {
@@ -11481,16 +11481,15 @@
       ]
     },
     "source:packages/frame-extended/src/config.ts": {
-      "fingerprint": "d011f7be8d5f95fc1f99e04812f8680fc1eaa3442996899c460c9e6763404e71",
+      "fingerprint": "48cc85e1a7546413127b3240521028d4d5c1d4029d8e2facb8c22ea5699f3fc2",
       "snapshot": {
-        "packages/frame-extended/src/config.ts": "05fe658081caa9f71f034e842611ded5f5faa1b66b803a5e43aa8a4ed25d2ae5"
+        "packages/frame-extended/src/config.ts": "6006f8be7694b5249a870c78a8a153d4e2a910d619d6b8425c9e96896496a274"
       },
-      "head": "95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
+      "head": "9911d2d77e6010c81b1810ca2f325dcbd748c099",
       "outcome": "no-change",
-      "reason": "Part of letting one bundle hold several frames, or of the Extended Art frame's masks. It changes no option or step the skills describe.",
+      "reason": "Box places and sizes in the built-in frames' layout configs only: no schema, helper or authoring guidance changed.",
       "evidence": [
-        "Changed: packages/frame-extended/src/config.ts at 95ee435f3aecb9eaf6dc03da4b663d7ab9b30eb0",
-        "Compared: packages/frame-kit/skills"
+        "Changed: packages/frame-extended/src/config.ts at 9911d2d77e6010c81b1810ca2f325dcbd748c099"
       ]
     },
     "source:packages/frame-kit/src/layout/resolveFrameAsset.ts": {
@@ -11590,15 +11589,15 @@
       ]
     },
     "source:packages/frame-m15/src/regular/config.ts": {
-      "fingerprint": "99f9a1a4c18f0c3dfe628059430ca2d27c0ff2df737a20ff71d764de80758a10",
+      "fingerprint": "13f06103111c0e0b675bb1c29bc5dd09dad144cb494ecb6cee9b112cd13a7e2a",
       "snapshot": {
-        "packages/frame-m15/src/regular/config.ts": "a24065b0153ca9595fbc6dcad7e939eabbe605861ac969a229b8defdf4f62d4b"
+        "packages/frame-m15/src/regular/config.ts": "b13c956386a252ff8c2e416d390cfab7baa031b8b9b7e4636d33ce267ef376d8"
       },
-      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "head": "f3f08960d11bcbbb0b50fee80ea741e4899e262d",
       "outcome": "no-change",
-      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
+      "reason": "Narrows the name's box 6 px so it ends where it did before it moved right. A number in M15's own layout: the skills describe how a frame is authored, not M15's boxes.",
       "evidence": [
-        "Changed: packages/frame-m15/src/regular/config.ts at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
+        "Changed: packages/frame-m15/src/regular/config.ts at f3f0896"
       ]
     },
     "source:packages/frame-m15/src/regular/devoid/b.png": {
@@ -11686,16 +11685,14 @@
       ]
     },
     "source:packages/frame-m15/src/saga/config.ts": {
-      "fingerprint": "9678cec7344237b972bda1bfe7fed7e79b3c41463df21f07edb7e6b7d1ce6ca4",
+      "fingerprint": "727dba0655737154b660c147264f0904b7ddfb12f4488f759d4ca36ad5c5b222",
       "snapshot": {
-        "packages/frame-m15/src/saga/config.ts": "60fedafa1a5834bef81791f81579b82816f035e69151cf15811544343aec566e"
+        "packages/frame-m15/src/saga/config.ts": "a613aa39336d2c60c89c6faa214e0c3d1c40b5c233aa37f3405342d825272135"
       },
-      "head": "278aeba3dfa013d95d248366fbaa3d3ac0374fc4",
+      "head": "f3f08960d11bcbbb0b50fee80ea741e4899e262d",
       "outcome": "no-change",
-      "reason": "M15's crown now carries the nickname banner, behind a useNicknameCrown setting that frame-kit's withNicknameCrown reads (contract 1.44). The skills cover importing art from a PSD and redrawing it from print; neither teaches crown settings or what a nickname crown is.",
-      "evidence": [
-        "Changed: packages/frame-m15/src/saga/config.ts at 278aeba3dfa013d95d248366fbaa3d3ac0374fc4"
-      ]
+      "reason": "Narrows the Saga name's box 7 px so it ends where it did before it moved right. A number in M15's own layout: the skills describe how a frame is authored, not M15's boxes.",
+      "evidence": ["Changed: packages/frame-m15/src/saga/config.ts at f3f0896"]
     },
     "source:packages/frame-extended/src/doubleFaced/modal.png": {
       "fingerprint": "c2739af618918a676e816aac9c24a3685756a554e0f976a1498d218325626b9f",
@@ -12388,15 +12385,15 @@
       ]
     },
     "source:packages/frame-borderless/src/adventureStorybooks/config.ts": {
-      "fingerprint": "1fac9635f7f1ffd72458202a0e62ae28e2fc8b00ee8b991d4a543a552f3229e1",
+      "fingerprint": "e25a6c62d8569ea877532a07cc29491e4912c4c805aee84c55438de9e5b20cb6",
       "snapshot": {
-        "packages/frame-borderless/src/adventureStorybooks/config.ts": "c1dcf6c6c57cffb11fa955abb1c0c2917e93b7bc30b5c5b5bdb1b6620a99e93e"
+        "packages/frame-borderless/src/adventureStorybooks/config.ts": "3cd2e906c6c2b99e3fca16f3ff583c2be0ecb68f196d53410356bc0de9c76b57"
       },
-      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "head": "9911d2d77e6010c81b1810ca2f325dcbd748c099",
       "outcome": "no-change",
-      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "reason": "Box places and sizes in the built-in frames' layout configs only: no schema, helper or authoring guidance changed.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/adventureStorybooks/config.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+        "Changed: packages/frame-borderless/src/adventureStorybooks/config.ts at 9911d2d77e6010c81b1810ca2f325dcbd748c099"
       ]
     },
     "source:packages/frame-borderless/src/adventureStorybooks/g.png": {
@@ -12532,15 +12529,15 @@
       ]
     },
     "source:packages/frame-borderless/src/omen/config.ts": {
-      "fingerprint": "a6cd22fda542d325326b3c8c9b14dfcb9fee76a72ba5f58dc21cfe15a341be50",
+      "fingerprint": "d7cbf8c3b79dbf0b1bcbab509ce7535411598f34dbc097451a63487fa7024003",
       "snapshot": {
-        "packages/frame-borderless/src/omen/config.ts": "3fb7ff1df5e89264dc3f26e74cb84a9d05fd5cc08a58ecf4bc7484ec4c9ce86d"
+        "packages/frame-borderless/src/omen/config.ts": "2fe05ca9329e7bc8614805f6da03aa1139562ca923fb31a9a4fd09944b2f5deb"
       },
-      "head": "6a135aa5ff8e5330aabe0ad8261929c64a11c4a0",
+      "head": "9911d2d77e6010c81b1810ca2f325dcbd748c099",
       "outcome": "no-change",
-      "reason": "Changes frame art, masks and one text box height; the PSD import steps and recipe format are unchanged.",
+      "reason": "Box places and sizes in the built-in frames' layout configs only: no schema, helper or authoring guidance changed.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/omen/config.ts at 6a135aa5ff8e5330aabe0ad8261929c64a11c4a0"
+        "Changed: packages/frame-borderless/src/omen/config.ts at 9911d2d77e6010c81b1810ca2f325dcbd748c099"
       ]
     },
     "source:packages/frame-borderless/src/omen/g.png": {
@@ -12772,15 +12769,15 @@
       ]
     },
     "source:packages/frame-borderless/src/prepare/config.ts": {
-      "fingerprint": "df7fe7d180d5ce8006caa0b24453f2cd6ecff2fef60e1612c1e6533bece59b60",
+      "fingerprint": "0a928fa6f4fdc71c189085105b02a8d5f5b4582b3496bff4c92fd6c2cc4b9fbc",
       "snapshot": {
-        "packages/frame-borderless/src/prepare/config.ts": "db99d531218401378cf54aa20f4649eef0c73121a0dac29246e7ec064cd81ce8"
+        "packages/frame-borderless/src/prepare/config.ts": "4fd8799550d3e900050e5f943213ca8a2d283cb5985a5cc375ad3cf8f03551e8"
       },
-      "head": "1427d9b3ff7e37e7a44fd38e119c60650133f8a8",
+      "head": "9911d2d77e6010c81b1810ca2f325dcbd748c099",
       "outcome": "no-change",
-      "reason": "Changes frame art and masks and adds two styles built from them; the PSD import steps and recipe format are unchanged.",
+      "reason": "Box places and sizes in the built-in frames' layout configs only: no schema, helper or authoring guidance changed.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/prepare/config.ts at 1427d9b3ff7e37e7a44fd38e119c60650133f8a8"
+        "Changed: packages/frame-borderless/src/prepare/config.ts at 9911d2d77e6010c81b1810ca2f325dcbd748c099"
       ]
     },
     "source:packages/frame-borderless/src/prepare/g.png": {
@@ -13012,15 +13009,15 @@
       ]
     },
     "source:packages/frame-m15/src/adventure/config.ts": {
-      "fingerprint": "7d072523d446cd0373e4f010562685abcd57370a6facfa60458c77f5fbfc0036",
+      "fingerprint": "67e5f342f1e5d782cacf620d584d21c83b9a304d54bc091411c5800469824b5f",
       "snapshot": {
-        "packages/frame-m15/src/adventure/config.ts": "c6dd62eab6f4223bed3de26e837c6853d52aeb52e7ebcfb3f1ff30a423fe4d23"
+        "packages/frame-m15/src/adventure/config.ts": "3f9244052db28ae772245418a5d4a970e7fce183c56232e34ab28b415d11c897"
       },
-      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "head": "9911d2d77e6010c81b1810ca2f325dcbd748c099",
       "outcome": "no-change",
-      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "reason": "Box places and sizes in the built-in frames' layout configs only: no schema, helper or authoring guidance changed.",
       "evidence": [
-        "Changed: packages/frame-m15/src/adventure/config.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+        "Changed: packages/frame-m15/src/adventure/config.ts at 9911d2d77e6010c81b1810ca2f325dcbd748c099"
       ]
     },
     "source:packages/frame-m15/src/adventure/g.png": {
@@ -13348,15 +13345,15 @@
       ]
     },
     "source:packages/frame-m15/src/omen/config.ts": {
-      "fingerprint": "b7d3689df7679b5c25824e9841665fbfa6bdfea28968d943d58834c4f7345609",
+      "fingerprint": "8ff65cdfa91b86b42ea03739ebc05c47fc5cf3a5036ba0a56fff1f445c3041b5",
       "snapshot": {
-        "packages/frame-m15/src/omen/config.ts": "fc2bd7407d7e2a3de4ecec9147c2df66e82faf5146e6266010a87412145b12b7"
+        "packages/frame-m15/src/omen/config.ts": "a92548a470be9eaff7faa6ddf65f559d035c6b4ba1f56742b869e7eaef82d887"
       },
-      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "head": "9911d2d77e6010c81b1810ca2f325dcbd748c099",
       "outcome": "no-change",
-      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "reason": "Box places and sizes in the built-in frames' layout configs only: no schema, helper or authoring guidance changed.",
       "evidence": [
-        "Changed: packages/frame-m15/src/omen/config.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+        "Changed: packages/frame-m15/src/omen/config.ts at 9911d2d77e6010c81b1810ca2f325dcbd748c099"
       ]
     },
     "source:packages/frame-m15/src/omen/g.png": {
@@ -13576,15 +13573,15 @@
       ]
     },
     "source:packages/frame-m15/src/prepare/config.ts": {
-      "fingerprint": "c1dba66ed621678a03282651be4d5a859a110ef4064750df71c00da0e666e873",
+      "fingerprint": "d935ddff3914492ce3f502b63bb30f4b71dc069cb037647f79d3a1dac5d5b2c7",
       "snapshot": {
-        "packages/frame-m15/src/prepare/config.ts": "e0ba08fea4b366118dce461de6740c1b87e54113a7b610aba28244f7530cd361"
+        "packages/frame-m15/src/prepare/config.ts": "f738d6ab43963becfccb4f741611612ba059d21acafee9550213667bdf08b408"
       },
-      "head": "09c5e0416dc195dadf329d88b76eae22c0b184c1",
+      "head": "9911d2d77e6010c81b1810ca2f325dcbd748c099",
       "outcome": "no-change",
-      "reason": "Adds frame art for Adventures, Omens and Prepare cards and an optional mask for an inset spell's bars; the PSD import steps and recipe format are unchanged.",
+      "reason": "Box places and sizes in the built-in frames' layout configs only: no schema, helper or authoring guidance changed.",
       "evidence": [
-        "Changed: packages/frame-m15/src/prepare/config.ts at 09c5e0416dc195dadf329d88b76eae22c0b184c1"
+        "Changed: packages/frame-m15/src/prepare/config.ts at 9911d2d77e6010c81b1810ca2f325dcbd748c099"
       ]
     },
     "source:packages/frame-m15/src/prepare/g.png": {
@@ -15724,15 +15721,15 @@
       ]
     },
     "source:packages/frame-borderless/src/caseClass/config.ts": {
-      "fingerprint": "59b258624fb7bbd1652f5438fbc18035dda8050d8ba6f94794eb3486b7153557",
+      "fingerprint": "db73b5d3598a8a58817f110b6bf2711e93bce1737ad847f104fd76f9e5415326",
       "snapshot": {
-        "packages/frame-borderless/src/caseClass/config.ts": "5a4aa6ac696302ceccd22c995f7b469586e77a56be522a9812ad88de22f20ef6"
+        "packages/frame-borderless/src/caseClass/config.ts": "4a54eb761da55a7d0ceae0c4085b85764cc22312da10b59965439a1e65caf02f"
       },
-      "head": "072ea2ccf07acb55dd1375abb16488d3c4901dbf",
+      "head": "9911d2d77e6010c81b1810ca2f325dcbd748c099",
       "outcome": "no-change",
-      "reason": "New frames, redrawn art, a setting and optional schema fields for tokens, Classes, Cases, transforming Sagas and double-faced planeswalkers; the PSD import steps and recipe format are unchanged.",
+      "reason": "Box places and sizes in the built-in frames' layout configs only: no schema, helper or authoring guidance changed.",
       "evidence": [
-        "Changed: packages/frame-borderless/src/caseClass/config.ts at 072ea2ccf07acb55dd1375abb16488d3c4901dbf"
+        "Changed: packages/frame-borderless/src/caseClass/config.ts at 9911d2d77e6010c81b1810ca2f325dcbd748c099"
       ]
     },
     "source:packages/frame-borderless/src/caseClass/levelBar.png": {
@@ -18064,28 +18061,27 @@
       ]
     },
     "source:packages/frame-m15/src/saga/transform.ts": {
-      "fingerprint": "3ecc584a1f717ac91c00dad53761f72e6404aa263247a400bd4a5bef0df3fb29",
+      "fingerprint": "46019f2544a8858e474d2d3d9c54622e1bbb026ba5ecf5a1912a38f0f3c86dab",
       "snapshot": {
-        "packages/frame-m15/src/saga/transform.ts": "6ce360b4e77db403a51f8889964d6ad3d7de49e44ba6cfee50766922cb437aeb"
+        "packages/frame-m15/src/saga/transform.ts": "782148e65b00fe33f65b3561b6b4eef1e07bdaf499b1ec4a64c891fa5b7b3085"
       },
-      "head": "072ea2ccf07acb55dd1375abb16488d3c4901dbf",
+      "head": "35839f93062701e3b1c93ca9641680ad0c5d6229",
       "outcome": "no-change",
-      "reason": "New frames, redrawn art, a setting and optional schema fields for tokens, Classes, Cases, transforming Sagas and double-faced planeswalkers; the PSD import steps and recipe format are unchanged.",
+      "reason": "Text boxes placed and sized as print sets them, over trunk's crown and icon changes, with the layouts that follow the name and type line kept in step and the color indicator given its size. The skills cover importing art from a PSD and redrawing it from print; neither teaches where a layout's text boxes go.",
       "evidence": [
-        "Changed: packages/frame-m15/src/saga/transform.ts at 072ea2ccf07acb55dd1375abb16488d3c4901dbf"
+        "Changed: packages/frame-m15/src/saga/transform.ts at 35839f93062701e3b1c93ca9641680ad0c5d6229"
       ]
     },
     "source:packages/frame-m15/src/token/config.ts": {
-      "fingerprint": "ff0a8d1413bddc22404e3a635b537f5ae13e42427da0da0ad833474bb2bc6445",
+      "fingerprint": "0929717560b62231732179e71e91305ade00af0f6c70c20dcf7d0b35d1914df0",
       "snapshot": {
-        "packages/frame-m15/src/token/config.ts": "418106c0561bd3da13ec44dd3c05d12bbe39c294d9da8d8cd4ce986dc9c8721a"
+        "packages/frame-m15/src/token/config.ts": "cff14fa8de7feb14a987151807544ad2a571ce3795169b7fcfc143737c01b036"
       },
-      "head": "ef4d3d5ede2b0c5bde22bfe281387d5d24e6d34c",
+      "head": "9911d2d77e6010c81b1810ca2f325dcbd748c099",
       "outcome": "no-change",
-      "reason": "A review fix to one frame's text colors, art box or art. It changes no field, option or step the skills describe.",
+      "reason": "Box places and sizes in the built-in frames' layout configs only: no schema, helper or authoring guidance changed.",
       "evidence": [
-        "Changed: packages/frame-m15/src/token/config.ts at ef4d3d5ede2b0c5bde22bfe281387d5d24e6d34c",
-        "Compared: packages/frame-kit/skills"
+        "Changed: packages/frame-m15/src/token/config.ts at 9911d2d77e6010c81b1810ca2f325dcbd748c099"
       ]
     },
     "source:packages/frame-m15/src/token/crowns/L.png": {
@@ -19325,15 +19321,15 @@
       ]
     },
     "source:packages/frame-m15/src/saga/creature/config.ts": {
-      "fingerprint": "24ccc212a8aeb0879ad62a537fd9d9d3d9cfd0c4010f60a7576dd018e9476cc1",
+      "fingerprint": "b2f205bab2c09a6e7532492162ca3192865a61dc558add3d6d3c92435b356c4e",
       "snapshot": {
-        "packages/frame-m15/src/saga/creature/config.ts": "291d638a5f71cae42e7294f4cad18efae4872b3bc84f8d79551a2ecedd617137"
+        "packages/frame-m15/src/saga/creature/config.ts": "0e3fd43a342501a6720b366c31a5ac8584c204c7c9fa2d87642a7ff7be34ba71"
       },
-      "head": "64a1d45716648f6d8023635125576514193df5d0",
+      "head": "9911d2d77e6010c81b1810ca2f325dcbd748c099",
       "outcome": "no-change",
-      "reason": "Adds the optional reminder box and sagaConfig.dividerSpan, and M15 frames for Saga creatures; the PSD import steps and recipe format are unchanged.",
+      "reason": "Box places and sizes in the built-in frames' layout configs only: no schema, helper or authoring guidance changed.",
       "evidence": [
-        "Changed: packages/frame-m15/src/saga/creature/config.ts at 64a1d45716648f6d8023635125576514193df5d0"
+        "Changed: packages/frame-m15/src/saga/creature/config.ts at 9911d2d77e6010c81b1810ca2f325dcbd748c099"
       ]
     },
     "source:packages/frame-m15/src/saga/creature/g.png": {
@@ -20141,15 +20137,15 @@
       ]
     },
     "source:packages/frame-m15/src/battle/config.ts": {
-      "fingerprint": "560fac2b99fc1eda4d4bc6008e98433b4319936e33688fe6a6a62d34ddcc9e1e",
+      "fingerprint": "dcd00eedb8bd0fa7df48a1870071ccdbc794470167cf69611ae3470fbcc4e13e",
       "snapshot": {
-        "packages/frame-m15/src/battle/config.ts": "ba2abedd836096fe81b5b95386168bfb8045c3a4761538c46d43a4896bef8e9f"
+        "packages/frame-m15/src/battle/config.ts": "7bb16047729e154a19f949a6ddaaaa8a1ae4dd44ef34a20bcc83322d79047f6c"
       },
-      "head": "619225c332e6f526db1d45613f43e40b538375a8",
+      "head": "9911d2d77e6010c81b1810ca2f325dcbd748c099",
       "outcome": "no-change",
-      "reason": "Adds M15 battle frames and their layout; the PSD import steps and recipe format are unchanged.",
+      "reason": "Box places and sizes in the built-in frames' layout configs only: no schema, helper or authoring guidance changed.",
       "evidence": [
-        "Changed: packages/frame-m15/src/battle/config.ts at 619225c332e6f526db1d45613f43e40b538375a8"
+        "Changed: packages/frame-m15/src/battle/config.ts at 9911d2d77e6010c81b1810ca2f325dcbd748c099"
       ]
     },
     "source:packages/frame-m15/src/battle/g.png": {
@@ -21113,15 +21109,15 @@
       ]
     },
     "source:packages/frame-m15/src/aftermath/config.ts": {
-      "fingerprint": "9a17f5dc5b1ee905ac8790c621a8e6768c78b5710908342281ccbdcce12f2484",
+      "fingerprint": "4f98cc30fa3580b5bfeb11181f43e2a02cb84c39f865c9525c03463eb19280dc",
       "snapshot": {
-        "packages/frame-m15/src/aftermath/config.ts": "d400feb1a352ad0dd9a28188504587ea3780123c1294c29fb669650b88bccc6c"
+        "packages/frame-m15/src/aftermath/config.ts": "066f44cc0ebf131f1cea20d9d7512c03cddc1c18180fc393ec7bd1a97ddc6371"
       },
-      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "head": "9911d2d77e6010c81b1810ca2f325dcbd748c099",
       "outcome": "no-change",
-      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "reason": "Box places and sizes in the built-in frames' layout configs only: no schema, helper or authoring guidance changed.",
       "evidence": [
-        "Changed: packages/frame-m15/src/aftermath/config.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+        "Changed: packages/frame-m15/src/aftermath/config.ts at 9911d2d77e6010c81b1810ca2f325dcbd748c099"
       ]
     },
     "source:packages/frame-m15/src/aftermath/g.png": {
@@ -21389,15 +21385,15 @@
       ]
     },
     "source:packages/frame-m15/src/flip/config.ts": {
-      "fingerprint": "9a8ec2fbbf945625c8d4b044152bc6704d4d6c807d82a945379e56939e6442a6",
+      "fingerprint": "720c4e6ca441866dac891022e22dcb16d1da5c60dab8a1035b945eb709e6f323",
       "snapshot": {
-        "packages/frame-m15/src/flip/config.ts": "c2e40bb00fa7ab10f87dfe61a85e74fd3e4e612d62730a6e9165064265004a1c"
+        "packages/frame-m15/src/flip/config.ts": "4f41d4529cc2f614c0ce8f906913f3b61200b74817e8e10955b4bc0988c58e67"
       },
-      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "head": "35839f93062701e3b1c93ca9641680ad0c5d6229",
       "outcome": "no-change",
-      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "reason": "Text boxes placed and sized as print sets them, over trunk's crown and icon changes, with the layouts that follow the name and type line kept in step and the color indicator given its size. The skills cover importing art from a PSD and redrawing it from print; neither teaches where a layout's text boxes go.",
       "evidence": [
-        "Changed: packages/frame-m15/src/flip/config.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+        "Changed: packages/frame-m15/src/flip/config.ts at 35839f93062701e3b1c93ca9641680ad0c5d6229"
       ]
     },
     "source:packages/frame-m15/src/flip/g.png": {
@@ -21749,15 +21745,15 @@
       ]
     },
     "source:packages/frame-m15/src/leveler/config.ts": {
-      "fingerprint": "853daf754fd2fcd256dba9a7467c5837798357710c43dfeb8a1342cfb14af532",
+      "fingerprint": "4f6c272a1b0b7cf1b767ac16280f6f3c9dd1e842b0159cc374198030dd34aa1d",
       "snapshot": {
-        "packages/frame-m15/src/leveler/config.ts": "4912f5c8d8e86a7fee13a56f23e5cde6852f7676b1a3e5918883b0eb251dc156"
+        "packages/frame-m15/src/leveler/config.ts": "172e2c253749075a90f174b50f146ce5a87136b34498ef8162587d07f982c203"
       },
-      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "head": "9911d2d77e6010c81b1810ca2f325dcbd748c099",
       "outcome": "no-change",
-      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "reason": "Box places and sizes in the built-in frames' layout configs only: no schema, helper or authoring guidance changed.",
       "evidence": [
-        "Changed: packages/frame-m15/src/leveler/config.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+        "Changed: packages/frame-m15/src/leveler/config.ts at 9911d2d77e6010c81b1810ca2f325dcbd748c099"
       ]
     },
     "source:packages/frame-m15/src/leveler/g.png": {
@@ -21893,15 +21889,15 @@
       ]
     },
     "source:packages/frame-m15/src/mutate/config.ts": {
-      "fingerprint": "73f4438f034460bd845f11b8fc63957a119cac76fe479287540a84f69262e8f1",
+      "fingerprint": "707d63ae32be745be3010ae8483b2310cacbe4f174fffaac7a8a074613d360fa",
       "snapshot": {
-        "packages/frame-m15/src/mutate/config.ts": "520fbfa1e51596c16eb8fba31cb75e55842bd7185e2d6335d9dfb5840a70ffb3"
+        "packages/frame-m15/src/mutate/config.ts": "5be1cbc2f4bce5e77781c847c5cb3ca3c417adfceed408b42570fceab934ac9e"
       },
-      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "head": "9911d2d77e6010c81b1810ca2f325dcbd748c099",
       "outcome": "no-change",
-      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "reason": "Box places and sizes in the built-in frames' layout configs only: no schema, helper or authoring guidance changed.",
       "evidence": [
-        "Changed: packages/frame-m15/src/mutate/config.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+        "Changed: packages/frame-m15/src/mutate/config.ts at 9911d2d77e6010c81b1810ca2f325dcbd748c099"
       ]
     },
     "source:packages/frame-m15/src/mutate/g.png": {
@@ -22037,15 +22033,15 @@
       ]
     },
     "source:packages/frame-m15/src/prototype/config.ts": {
-      "fingerprint": "cad18f0dc4fdecae32523f2232afe1791489c74ef2e135524aae914addb2591b",
+      "fingerprint": "e25327e5c9d9b5b3a048c79f8cc53e728cbd26635a636c916fc8094993881f20",
       "snapshot": {
-        "packages/frame-m15/src/prototype/config.ts": "575f7c2cb26f0d60d8f97e7f4ab9ef8f42a4173960ffb2dfdc7d6c7adfdfa373"
+        "packages/frame-m15/src/prototype/config.ts": "9cae95415d427e5bc449f6abf54ea44880f8fce9e442116124c3ecfccf8045cc"
       },
-      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "head": "9911d2d77e6010c81b1810ca2f325dcbd748c099",
       "outcome": "no-change",
-      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "reason": "Box places and sizes in the built-in frames' layout configs only: no schema, helper or authoring guidance changed.",
       "evidence": [
-        "Changed: packages/frame-m15/src/prototype/config.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+        "Changed: packages/frame-m15/src/prototype/config.ts at 9911d2d77e6010c81b1810ca2f325dcbd748c099"
       ]
     },
     "source:packages/frame-m15/src/prototype/cost/L.png": {
@@ -22733,15 +22729,15 @@
       ]
     },
     "source:packages/frame-m15/src/station/config.ts": {
-      "fingerprint": "956095f19c43cdd5b02702cf37f0f5c3538cc2b60451d5fd905eccd114673e05",
+      "fingerprint": "35aefd7b8d2d8cac4ddd95f2d46aefbd148e36fc216f36bab37ebd10098f0555",
       "snapshot": {
-        "packages/frame-m15/src/station/config.ts": "8a6947747774c1ecca372a6ad21a05a8234168abd884ab042d0839ec43edbc69"
+        "packages/frame-m15/src/station/config.ts": "298201c82bde679d98d24b708d39e738c999269fe134880cc051da89ab5db5f7"
       },
-      "head": "5f5a842d9407489a9441c439493a35344b644eed",
+      "head": "9911d2d77e6010c81b1810ca2f325dcbd748c099",
       "outcome": "no-change",
-      "reason": "Adds layouts to the M15 and Extended Art frames, cut by script from art the PSD import already made, their No Border masks and setting, and optional schema fields for them; the PSD import steps and recipe format are unchanged.",
+      "reason": "Box places and sizes in the built-in frames' layout configs only: no schema, helper or authoring guidance changed.",
       "evidence": [
-        "Changed: packages/frame-m15/src/station/config.ts at 5f5a842d9407489a9441c439493a35344b644eed"
+        "Changed: packages/frame-m15/src/station/config.ts at 9911d2d77e6010c81b1810ca2f325dcbd748c099"
       ]
     },
     "source:packages/frame-m15/src/station/g.png": {
@@ -23983,16 +23979,15 @@
       ]
     },
     "source:packages/frame-m15/src/emblem/config.ts": {
-      "fingerprint": "c0a3866a09efb19f66b38919306e2b0aa55f1499d6b1d047af7ebbe44ce3f14c",
+      "fingerprint": "b2c706585370c963337e61eafabb75cb9a056b618f9d075075fe09ec8ee0d33b",
       "snapshot": {
-        "packages/frame-m15/src/emblem/config.ts": "a5ec57727101a300e2644ab11945a39b1bbf4500f7148f08c918cbf44b7027a7"
+        "packages/frame-m15/src/emblem/config.ts": "39e3b304b75411bbfc4e382ff59324da7e81d6ffa23fd7828f60ff0b1df08540"
       },
-      "head": "ef4d3d5ede2b0c5bde22bfe281387d5d24e6d34c",
+      "head": "9911d2d77e6010c81b1810ca2f325dcbd748c099",
       "outcome": "no-change",
-      "reason": "A review fix to one frame's text colors, art box or art. It changes no field, option or step the skills describe.",
+      "reason": "Box places and sizes in the built-in frames' layout configs only: no schema, helper or authoring guidance changed.",
       "evidence": [
-        "Changed: packages/frame-m15/src/emblem/config.ts at ef4d3d5ede2b0c5bde22bfe281387d5d24e6d34c",
-        "Compared: packages/frame-kit/skills"
+        "Changed: packages/frame-m15/src/emblem/config.ts at 9911d2d77e6010c81b1810ca2f325dcbd748c099"
       ]
     },
     "source:packages/frame-m15/src/emblem/symbol.png": {
@@ -29289,16 +29284,15 @@
       ]
     },
     "source:packages/frame-m15/src/augment/config.ts": {
-      "fingerprint": "01de9090a256398b74d0aa861e4b69033026d3ac196dec83dd6a9cdacc42290f",
+      "fingerprint": "7f0e4bb8121923a53df734aa075279375616b1b548208ada44b179888773243c",
       "snapshot": {
-        "packages/frame-m15/src/augment/config.ts": "59c3cd4420e4f036de5f41287d85ee6ee9bcf29c4d36f60a37ddc785de5507a8"
+        "packages/frame-m15/src/augment/config.ts": "8eba78a51019e376481f5fd9e45e989001125b9abf2853d270e86c495cea238a"
       },
-      "head": "d2674652e11e7b125ae1454974618f235673d52a",
+      "head": "f3f08960d11bcbbb0b50fee80ea741e4899e262d",
       "outcome": "no-change",
-      "reason": "A review fix to one layout's boxes or a sticker's cut-out, or the test of it. It changes no field, option or step the skills describe.",
+      "reason": "Moves the augment's color indicator back to where it was, now that the type line it is placed from starts 6 px further right. A number in M15's own layout: the skills describe how a frame is authored, not M15's boxes.",
       "evidence": [
-        "Changed: packages/frame-m15/src/augment/config.ts at d2674652e11e7b125ae1454974618f235673d52a",
-        "Compared: packages/frame-kit/skills"
+        "Changed: packages/frame-m15/src/augment/config.ts at f3f0896"
       ]
     },
     "source:packages/frame-m15/src/augment/g.webp": {
@@ -29626,16 +29620,15 @@
       ]
     },
     "source:packages/frame-m15/src/attraction/config.ts": {
-      "fingerprint": "b14573b8b832f0d48aaa08cc3ac647a4e4c0f81f28c25409e8d3d215c489d609",
+      "fingerprint": "8ba27dafb552ee43d365bbc210da7d181973899560740c613f0d38a6a4cbc02e",
       "snapshot": {
-        "packages/frame-m15/src/attraction/config.ts": "7b9c9356385d3603d5ddc92a1f886d469696b891488975054da17e54a044ee89"
+        "packages/frame-m15/src/attraction/config.ts": "d6d6c34fd75e594ab58fbeb21751a1ef084098f59715d6d4ee696cbb7288e6c1"
       },
-      "head": "123568782cc037da93b800544fccb2a584c9953f",
+      "head": "9911d2d77e6010c81b1810ca2f325dcbd748c099",
       "outcome": "no-change",
-      "reason": "A review fix that changes no field, option or step the skills describe: the skills point to the schema and README rather than restating what this file does.",
+      "reason": "Box places and sizes in the built-in frames' layout configs only: no schema, helper or authoring guidance changed.",
       "evidence": [
-        "Changed: packages/frame-m15/src/attraction/config.ts at 123568782cc037da93b800544fccb2a584c9953f",
-        "Compared: packages/frame-kit/skills"
+        "Changed: packages/frame-m15/src/attraction/config.ts at 9911d2d77e6010c81b1810ca2f325dcbd748c099"
       ]
     },
     "source:packages/frame-m15/src/attraction/frame.webp": {
@@ -29821,16 +29814,15 @@
       ]
     },
     "source:packages/frame-m15/src/conspiracy/config.ts": {
-      "fingerprint": "a13e36e5d2cfa2a96c7fd3c0abc3cc9da48c2d8c875b90f69f437fe6e6fa3695",
+      "fingerprint": "4c52ec9ec9b7ec97440aa98ef2336cd78fa0e7f913e216dba25b7834b384b1db",
       "snapshot": {
-        "packages/frame-m15/src/conspiracy/config.ts": "a1946ab82b6f0a02904bb4fd07217d4ef70e25d08a7594ef4926a158b2095457"
+        "packages/frame-m15/src/conspiracy/config.ts": "a6c17900a3b074dcbed40239751e94f8e4d1f00b63655afdf748e0150f37772f"
       },
-      "head": "123568782cc037da93b800544fccb2a584c9953f",
+      "head": "35839f93062701e3b1c93ca9641680ad0c5d6229",
       "outcome": "no-change",
-      "reason": "A review fix that changes no field, option or step the skills describe: the skills point to the schema and README rather than restating what this file does.",
+      "reason": "Text boxes placed and sized as print sets them, over trunk's crown and icon changes, with the layouts that follow the name and type line kept in step and the color indicator given its size. The skills cover importing art from a PSD and redrawing it from print; neither teaches where a layout's text boxes go.",
       "evidence": [
-        "Changed: packages/frame-m15/src/conspiracy/config.ts at 123568782cc037da93b800544fccb2a584c9953f",
-        "Compared: packages/frame-kit/skills"
+        "Changed: packages/frame-m15/src/conspiracy/config.ts at 35839f93062701e3b1c93ca9641680ad0c5d6229"
       ]
     },
     "source:packages/frame-m15/src/conspiracy/g.webp": {
@@ -29912,16 +29904,15 @@
       ]
     },
     "source:packages/frame-m15/src/contraption/config.ts": {
-      "fingerprint": "d73eb3adfb2db9cc3379dce840f7eeb3a5611dcab23720b2fa9d3cac76f90e4c",
+      "fingerprint": "e5f3bf8678e165fda65221f71c0b370bf7f2fb23bf74d32caeb7e742b948b38b",
       "snapshot": {
-        "packages/frame-m15/src/contraption/config.ts": "34ac2ba48f54da0fa2bd838eb83b42670bd5e4655d36274be0e185fe1ee14b53"
+        "packages/frame-m15/src/contraption/config.ts": "cecf723dc58f373bdc5e5d7e172d20a13ec1134b446c620a27fb6eb388277db1"
       },
-      "head": "123568782cc037da93b800544fccb2a584c9953f",
+      "head": "9911d2d77e6010c81b1810ca2f325dcbd748c099",
       "outcome": "no-change",
-      "reason": "A review fix that changes no field, option or step the skills describe: the skills point to the schema and README rather than restating what this file does.",
+      "reason": "Box places and sizes in the built-in frames' layout configs only: no schema, helper or authoring guidance changed.",
       "evidence": [
-        "Changed: packages/frame-m15/src/contraption/config.ts at 123568782cc037da93b800544fccb2a584c9953f",
-        "Compared: packages/frame-kit/skills"
+        "Changed: packages/frame-m15/src/contraption/config.ts at 9911d2d77e6010c81b1810ca2f325dcbd748c099"
       ]
     },
     "source:packages/frame-m15/src/contraption/frame.webp": {
@@ -30341,16 +30332,15 @@
       ]
     },
     "source:packages/frame-m15/src/planewalker/token/config.ts": {
-      "fingerprint": "964ba628beac843321fa1572607c2e5d20b1b17b4c24d16a89e829489c289aa9",
+      "fingerprint": "7fe252c95eaee63ab29f8e58bfbb0e2e5acda5a38bf1647e5232d7004367a5b4",
       "snapshot": {
-        "packages/frame-m15/src/planewalker/token/config.ts": "046ea1af9493630722df3c13fffd2cfaf073dd832c8492c024b99a3ea8b1392e"
+        "packages/frame-m15/src/planewalker/token/config.ts": "f7b1b12e3659c8198283b45a41d413f23f33b4dcccf3e577b3388bea10b7b296"
       },
-      "head": "55ff1fb757bced35d52ffee240c8ecda4860e7b4",
+      "head": "9911d2d77e6010c81b1810ca2f325dcbd748c099",
       "outcome": "no-change",
-      "reason": "Part of the new layouts and styles: their art, config, schema fields, docs or tests. It changes no field, option or step the skills describe.",
+      "reason": "Box places and sizes in the built-in frames' layout configs only: no schema, helper or authoring guidance changed.",
       "evidence": [
-        "Changed: packages/frame-m15/src/planewalker/token/config.ts at 55ff1fb757bced35d52ffee240c8ecda4860e7b4",
-        "Compared: packages/frame-kit/skills"
+        "Changed: packages/frame-m15/src/planewalker/token/config.ts at 9911d2d77e6010c81b1810ca2f325dcbd748c099"
       ]
     },
     "source:packages/frame-m15/src/planewalker/token/regular/a.webp": {
@@ -32177,6 +32167,54 @@
       "reason": "A scheduled workflow that builds a data file on the card-data branch; it changes nothing a frame author does or reads",
       "evidence": [
         "Changed: .github/workflows/original-wordings.yml at d99046f76e84f4149bae2cc67cbec21145ec2eb2"
+      ]
+    },
+    "source:packages/frame-japan-showcase/src/config.ts": {
+      "fingerprint": "6ab91eeb50506c39ed55c38802c4d9dbedccaa51bea65bc5d67f35430b90cbbc",
+      "snapshot": {
+        "packages/frame-japan-showcase/src/config.ts": "9455936ff5b29abd3819a39db5219dfc750a19826c17182c608baa05701e4310"
+      },
+      "head": "35839f93062701e3b1c93ca9641680ad0c5d6229",
+      "outcome": "no-change",
+      "reason": "Text boxes placed and sized as print sets them, over trunk's crown and icon changes, with the layouts that follow the name and type line kept in step and the color indicator given its size. The skills cover importing art from a PSD and redrawing it from print; neither teaches where a layout's text boxes go.",
+      "evidence": [
+        "Changed: packages/frame-japan-showcase/src/config.ts at 35839f93062701e3b1c93ca9641680ad0c5d6229"
+      ]
+    },
+    "source:packages/frame-japan-showcase/src/planewalker/config.ts": {
+      "fingerprint": "eb14f006c86e50467d1f1513b66c1742e93023d34d347e8454d876ee3b0a47c1",
+      "snapshot": {
+        "packages/frame-japan-showcase/src/planewalker/config.ts": "4cd9a885e1f308f293b00d999e3cc8bbf04fafeda478c744ae7dde4e8cb30918"
+      },
+      "head": "35839f93062701e3b1c93ca9641680ad0c5d6229",
+      "outcome": "no-change",
+      "reason": "Text boxes placed and sized as print sets them, over trunk's crown and icon changes, with the layouts that follow the name and type line kept in step and the color indicator given its size. The skills cover importing art from a PSD and redrawing it from print; neither teaches where a layout's text boxes go.",
+      "evidence": [
+        "Changed: packages/frame-japan-showcase/src/planewalker/config.ts at 35839f93062701e3b1c93ca9641680ad0c5d6229"
+      ]
+    },
+    "source:packages/frame-m15/src/planewalker/config.ts": {
+      "fingerprint": "268597ad8f42898fede274b9e860cf4af4ea808e4edb904b157c5971c5a23e93",
+      "snapshot": {
+        "packages/frame-m15/src/planewalker/config.ts": "d74d6e832c0001d7f734b3d581c509aeb549423bdcad28ebc125cbd9eea7ba6c"
+      },
+      "head": "9911d2d77e6010c81b1810ca2f325dcbd748c099",
+      "outcome": "no-change",
+      "reason": "Box places and sizes in the built-in frames' layout configs only: no schema, helper or authoring guidance changed.",
+      "evidence": [
+        "Changed: packages/frame-m15/src/planewalker/config.ts at 9911d2d77e6010c81b1810ca2f325dcbd748c099"
+      ]
+    },
+    "source:packages/frame-borderless/src/saga/transform/config.ts": {
+      "fingerprint": "1b39bf017443e859efcf7d0b435aa0df267da29d2b4f772a8bb511f30149104e",
+      "snapshot": {
+        "packages/frame-borderless/src/saga/transform/config.ts": "b8d0e72d2779ad7b60358666e4ccbe6a87ec09d1610e71fffa67abd0f8e5dcb5"
+      },
+      "head": "35839f93062701e3b1c93ca9641680ad0c5d6229",
+      "outcome": "no-change",
+      "reason": "Text boxes placed and sized as print sets them, over trunk's crown and icon changes, with the layouts that follow the name and type line kept in step and the color indicator given its size. The skills cover importing art from a PSD and redrawing it from print; neither teaches where a layout's text boxes go.",
+      "evidence": [
+        "Changed: packages/frame-borderless/src/saga/transform/config.ts at 35839f93062701e3b1c93ca9641680ad0c5d6229"
       ]
     }
   }
