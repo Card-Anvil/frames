@@ -133,6 +133,8 @@ const boxes4: CardBoxes = {
 
 export const japanShowcasePlaneswalkerLayoutConfig: LayoutConfig = {
   boxes: boxes3,
+  // As the normal layout's.
+  colorIndicator: { size: 99 },
   tallBoxes: boxes4,
   twoAbilityBoxes: boxes2,
   frameAssets: {

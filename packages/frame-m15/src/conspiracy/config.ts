@@ -18,8 +18,8 @@ export const conspiracyLayoutConfig: LayoutConfig = {
     ...omit(boxes, ["pt", "ptImage", "nicknameTitle"]),
     // Both bars end in the rolled-up end of the scroll.
     mana: { ...boxes.mana, width: 2430 },
-    title: { ...boxes.title, width: 2410 },
-    type: { ...boxes.type, width: 2410 },
+    title: { ...boxes.title, width: 2404 },
+    type: { ...boxes.type, width: 2404 },
     // In the middle of the ribbon round the scroll.
     setSymbol: { x: 2585, y: 2518, width: 240, height: 156, align: "center" },
   },

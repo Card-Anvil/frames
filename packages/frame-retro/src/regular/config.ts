@@ -113,6 +113,9 @@ const twoColors = { 1: ["w", "u", "b", "r", "g"] } as const;
 
 export const regularLayoutConfig: LayoutConfig = {
   boxes,
+  // Given, so the dot keeps its size whatever the type line is set at: the
+  // default takes it from the type box's `fontSize`.
+  colorIndicator: { size: 100 },
   frameAssets: {
     base,
     land,

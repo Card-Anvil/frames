@@ -35,7 +35,7 @@ const sagaFrontBoxes: CardBoxes = {
   // Shifted right to leave room for the DFC icon on the crown.
   title: {
     ...borderlessSagaLayoutConfig.boxes.title,
-    x: 640,
+    x: 634,
   },
   flipsidePt: {
     x: 364,
@@ -69,7 +69,7 @@ const sagaCreatureFrontBoxes: CardBoxes = {
   ...borderlessSagaCreatureLayoutConfig.boxes,
   title: {
     ...borderlessSagaCreatureLayoutConfig.boxes.title,
-    x: 640,
+    x: 634,
   },
   flipsidePt: sagaFrontBoxes.flipsidePt,
 };
@@ -91,23 +91,12 @@ const sagaCreatureFrontBoxesWithFlipsidePt: CardBoxes = {
   },
 };
 
-// Saga-face boxes when the Saga is on the back — title shifted down to match
-// the borderless transform back face convention (no DFC-icon x shift; that
-// only ever applies to face 0).
-const sagaBackBoxes: CardBoxes = {
-  ...borderlessSagaLayoutConfig.boxes,
-  title: {
-    ...borderlessSagaLayoutConfig.boxes.title,
-    y: 382,
-  },
-};
+// Saga-face boxes when the Saga is on the back: a Saga's own, its name where
+// every Saga's is (no DFC-icon x shift; that only ever applies to face 0).
+const sagaBackBoxes: CardBoxes = { ...borderlessSagaLayoutConfig.boxes };
 
 const sagaCreatureBackBoxes: CardBoxes = {
   ...borderlessSagaCreatureLayoutConfig.boxes,
-  title: {
-    ...borderlessSagaCreatureLayoutConfig.boxes.title,
-    y: 382,
-  },
 };
 
 // Saga on either the front or back face of a transform DFC (which physical

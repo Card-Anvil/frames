@@ -20,7 +20,8 @@ const saga = sagaLayoutConfig;
 
 const sagaFrontBoxes: CardBoxes = {
   ...saga.boxes,
-  title: frontTitle,
+  // Past the circle as a transforming card's is, at a Saga's height.
+  title: { ...frontTitle, y: saga.boxes.title.y },
   // The back's power and toughness, in gray beside the arrow at the foot of
   // the chapters.
   flipsidePt: {
@@ -49,7 +50,13 @@ const flipsidePtBoxes: CardBoxes = {
 // the right end of its name bar.
 const sagaBackBoxes: CardBoxes = {
   ...saga.boxes,
-  title: { ...saga.boxes.title, ...darkBoxes.title, width: 2300 },
+  // A Saga's place, and the back's white. It ends at x 2690, before the circle.
+  title: {
+    ...darkBoxes.title,
+    x: saga.boxes.title.x,
+    y: saga.boxes.title.y,
+    width: 2293,
+  },
   type: { ...saga.boxes.type, color: "white" },
 };
 

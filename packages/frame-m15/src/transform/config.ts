@@ -73,7 +73,8 @@ const boxes: CardBoxes = {
 const backBoxes: CardBoxes = {
   ...regular.boxes,
   ...darkBoxes,
-  title: { ...darkBoxes.title, width: 2300 },
+  // It ends at x 2690, before the circle.
+  title: { ...darkBoxes.title, width: 2294 },
   mana: { ...regular.boxes.mana, width: 2306 },
 };
 
