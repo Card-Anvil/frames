@@ -1,15 +1,15 @@
-113543 printings read, 22137 cards and 30033 wordings written
-    43739  kept
+113543 printings read, 22137 cards and 30032 wordings written
+    43725  kept
     43228  no printed text
-    22656  same as today's
+    22642  same as today's
      6353  type line kept
-     5037  kept, mended
+     5023  kept, mended
      1889  a basic land's letter
      1103  no text today
       640  dropped by hand
-      340  kept, from the 2023 record
+      326  kept, from the 2023 record
       116  too unlike the card
-       69  another card's text
+       97  another card's text
        49  lines missing
        27  markup left in the text
        21  worded younger than its printing
@@ -1920,6 +1920,13 @@
 - a symbol nothing draws: [UNF 175] Myra the Magnificent: 'Whenever you cast an instant or sorcery spell from your hand, open an Attraction.\\r\n{{X}}, {oT}: Exile target instant or sorcery card with mana value X from you'
 - a symbol nothing draws: [UNF 182] Tusk and Whiskers: 'Whenever you put an ability sticker on a creature, put a +1/+1 counter on that creature.\\r\n{{2}{G}{W}}, {oT}: You get {TK}. You may put a sticker on a nonland p'
 - a symbol nothing draws: [UST 154] Mad Science Fair Project: '{T}: Roll a six-sided die. On a 3 or lower,\ntarget player adds oC to his or her mana\npool. Otherwise, that player adds one\nmana of any color he or she chooses t'
+- another card's text: [C18 60] Adarkar Valkyrie: '{T}: Add {G}.'
+- another card's text: [C18 61] Ajani's Chosen: 'If you control a commander, you may cast this spell without paying its mana cost.\nYou may choose new targets for target spell or ability.'
+- another card's text: [C18 62] Akroma's Vengeance: 'Cumulative upkeep-Add {R}.'
+- another card's text: [C18 63] Banishing Stroke: 'At the beginning of your upkeep, create a 2/2 green Wolf creature token.\n{T}: Tap all untapped Wolf creatures you control. Each Wolf tapped this way deals damag'
+- another card's text: [C18 64] Celestial Archon: 'Flying, haste\nWhen Karrthus, Tyrant of Jund enters the battlefield, gain control of all Dragons, then untap all Dragons.\nOther Dragon creatures you control have'
+- another card's text: [C18 65] Crib Swap: "+1: Untap target Mountain. It becomes a 4/4 red Elemental creature until end of turn. It's still a land.\n−2: Add {R} for each Mountain you control.\n−5: You get "
+- another card's text: [C19 105] Beacon of Unrest: "Flying\nPrince of Chaos - When Be'lakor, the Dark Master enters the battlefield, you draw X cards and you lose X life, where X is the number of Demons you contro"
 - another card's text: [CLB 452] Plains: 'If a creature attacking causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time.'
 - another card's text: [CLB 453] Plains: '{2}, {T}: Roll a d20 and subtract the number of cards in your hand. If the result is 0 or less, discard your hand. \n1-9 | Return a card at random from your grav'
 - another card's text: [CLB 454] Plains: '{1}, {T}: Create a Food token.\nWhenever you sacrifice a Food, create a tapped Treasure token.'
@@ -1929,6 +1936,9 @@
 - another card's text: [CLB 564] Illithid Harvester: 'Menace\nWhenever Don & Raph attack, the next noncreature spell you cast this turn has affinity for artifacts.'
 - another card's text: [CLB 564] Plant Tadpoles: 'Menace\nWhenever Don & Raph attack, the next noncreature spell you cast this turn has affinity for artifacts.'
 - another card's text: [DMU 268] Swamp: 'Haste\nOther Goblin creatures you control get +1/+1 and have haste.'
+- another card's text: [GK2 10] Detention Sphere: 'Trample\nMark of Chaos Ascendant - During your turn, spells you cast from your hand with mana value X or less have cascade, where X is the total amount of life y'
+- another card's text: [GK2 12] Dramatic Rescue: 'Flying\nMy Will Be Done - Whenever Szarekh, the Silent King attacks, mill three cards. You may put an artifact creature card or Vehicle card from among the cards'
+- another card's text: [GK2 9] Azorius Guildmage: 'Double strike\nMaster Tactician - Whenever one or more tokens enter the battlefield under your control, draw a card.\nChapter Master - {6}: Create two 2/2 white A'
 - another card's text: [HBG 300] Swamp: "Vigilance (Attacking doesn't cause this creature to tap.)\n{T}: Draw a card."
 - another card's text: [HBG 302] Mountain: "Menace (This creature can't be blocked except by two or more creatures.)\nWhenever Kirk attacks while creatures you control have total power 8 or greater, exile "
 - another card's text: [HBG 303] Mountain: 'Play with the top card of your library revealed. \nYou may play lands and cast creature spells from the top of your library.'
@@ -1983,11 +1993,29 @@
 - another card's text: [SIR 36] Lone Rider: 'First strike, trample, lifelink'
 - another card's text: [SIR 90] Startled Awake: "Skulk (This creature can't be blocked by creatures with greater power.)\nWhen Persistent Nightmare deals combat damage to a player, return it to its owner's hand"
 - another card's text: [SIR 97] Accursed Witch: "Enchant player\nSpells you cast that target enchanted player cost {1} less to cast.\nAt the beginning of enchanted player's upkeep, that player loses 1 life and y"
+- another card's text: [SLD 11] The Ur-Dragon: 'Trample\nNightbound (If a player casts at least two spells during their own turn, it becomes day next turn.)'
+- another card's text: [SLD 12] Bitterblossom: 'Flying\nWhenever one or more creature cards are put into graveyards from anywhere, investigate. This ability triggers only once each turn. (Create a colorless Cl'
+- another card's text: [SLD 18] Goblin Sharpshooter: "Flying\nNoncreature spells you control can't be countered.\nIf Benevolent Geist would be put into a graveyard from anywhere, exile it instead."
+- another card's text: [SLD 19] Goblin King: '{1}, {T}: Tap target nonland permanent. Transform Chilling Chronicle.'
 - another card's text: [SLD 1] Snow-Covered Plains: 'Flying\nIf Waildrifter would be put into a graveyard from anywhere, exile it instead.'
+- another card's text: [SLD 20] Goblin Lackey: 'Whenever Creeping Inn attacks, you may exile a creature card from your graveyard. If you do, each opponent loses X life and you gain X life, where X is the numb'
+- another card's text: [SLD 22] Leonin Warleader: "Menace (This creature can't be blocked except by two or more creatures.)\nNightbound (If a player casts at least two spells during their own turn, it becomes day"
+- another card's text: [SLD 23] Regal Caracal: 'Whenever Baneclaw Marauder becomes blocked, each creature blocking it gets -1/-1 until end of turn.\nWhenever a creature blocking Baneclaw Marauder dies, that cr'
+- another card's text: [SLD 24] Qasali Slingers: 'Flying, deathtouch\nIf Covetous Geist would be put into a graveyard from anywhere, exile it instead.'
+- another card's text: [SLD 25] Arahbo, Roar of the World: "Whenever Tovolar's Packleader enters the battlefield or attacks, create two 2/2 green Wolf creature tokens.\n{2GG}: Another target Wolf or Werewolf you control f"
+- another card's text: [SLD 26] Mirri, Weatherlight Duelist: 'Whenever you cast an instant or sorcery spell, Spellrune Howler gets +2/+2 until end of turn.\nNightbound (If a player casts at least two spells during their own'
+- another card's text: [SLD 29] Serum Visions: 'Whenever a spell you control deals damage, put a flame counter on Embodiment of Flame.\n{1}, Remove a flame counter from Embodiment of Flame: Exile the top card '
 - another card's text: [SLD 2] Snow-Covered Island: 'Flying, first strike\nEach creature you control has ward {1}. (Whenever it becomes the target of a spell or ability an opponent controls, counter it unless that '
+- another card's text: [SLD 30] Serum Visions: 'Flying\nWhenever you cast an instant or sorcery spell, Ashmouth Dragon deals 2 damage to any target.'
+- another card's text: [SLD 31] Serum Visions: 'Lifelink\nNightbound (If a player casts at least two spells during their own turn, it becomes day next turn.)'
+- another card's text: [SLD 32] Serum Visions: 'First strike\nWard-Pay 3 life.\nNightbound (If a player casts at least two spells during their own turn, it becomes day next turn.)'
+- another card's text: [SLD 34] Marrow-Gnawer: 'Lands you control have "{T}: Add one mana of any color."'
+- another card's text: [SLD 35] Pack Rat: 'Whenever Dauntless Avenger attacks, return target creature card with mana value 2 or less from your graveyard to the battlefield tapped and attacking.'
+- another card's text: [SLD 36] Rat Colony: 'Whenever a Wolf or Werewolf you control deals combat damage to a player, draw a card.\n{XRG}: Target Wolf or Werewolf you control gets +X/+0 and gains trample un'
 - another card's text: [SLD 3] Snow-Covered Swamp: 'Flying\nWhenever another creature you control leaves the battlefield, you gain 1 life.\nIf Luminous Phantom would be put into a graveyard from anywhere, exile it '
 - another card's text: [SLD 4] Snow-Covered Mountain: 'Trample\nOther Wolves and Werewolves you control have trample.\n{3G}: Put a +1/+1 counter on target creature.\nNightbound (If a player casts at least two spells du'
 - another card's text: [SLD 5] Snow-Covered Forest: '{1}, Sacrifice Frenzied Trapbreaker: Destroy target artifact or enchantment.\nWhenever Frenzied Trapbreaker attacks, destroy target artifact or enchantment defen'
+- another card's text: [SLD 6] Bloodghast: 'Flying, trample, lifelink\nSacrifice another creature: Draw a card.'
 - another card's text: [SOK 35] Erayo's Essence: "Flying\nWhenever the fourth spell of a turn is played, flip Erayo, Soratami Ascendant.\n-----\nErayo's Essence\nLegendary Enchantment\nCounter the first spell played"
 - lines missing: [CMD 198] Ice: 'Fire deals 2 damage divided as you choose among one or two target creatures and/or players. // Draw a card.\nFranz Vohwinkel'
 - lines missing: [DDJ 32] Ice: 'Fire deals 2 damage divided as you choose among one or two target creatures and/or players. // Draw a card.\nDan Scott'
